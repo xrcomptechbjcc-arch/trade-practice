@@ -1,0 +1,392 @@
+[
+[
+"What does data availability mean?",
+"Data can be accessed when it is needed",
+"Data is always deleted",
+"A network cable",
+"A CPU core"
+],
+[
+"Which describes local data storage?",
+"Data stored on-site on local devices/servers",
+"Data only in the cloud",
+"A network cable",
+"A CPU core"
+],
+[
+"Which describes cloud data storage?",
+"Data stored on a provider's internet-accessed systems",
+"Data only on your hard drive",
+"A cable",
+"A CPU core"
+],
+[
+"Which is a benefit of cloud availability?",
+"Access from anywhere with internet",
+"Access only on-site",
+"No access",
+"Routing networks"
+],
+[
+"Which is a benefit of local availability?",
+"Fast access and works offline on the LAN",
+"Requires internet always",
+"No access",
+"Routing networks"
+],
+[
+"Which is true about online access?",
+"It requires a network/internet connection",
+"It works with no connection",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is true about offline access?",
+"Local data can be used without a connection",
+"Offline needs the internet",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a drawback of cloud availability?",
+"It depends on internet connectivity and the provider",
+"It never depends on internet",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a drawback of local-only availability?",
+"It may be inaccessible remotely and risks local disasters",
+"It is accessible everywhere",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to combine local and cloud?",
+"Fast local access plus remote availability/backup",
+"To reduce availability",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about availability and uptime?",
+"Higher uptime means data is available more of the time",
+"Uptime is irrelevant",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason redundancy improves availability?",
+"Backup copies/systems keep data reachable if one fails",
+"Redundancy reduces availability",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about cloud and collaboration?",
+"Shared online access lets teams reach the same data",
+"Only one user can access it",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason offline-capable apps are useful?",
+"They keep working when the connection drops",
+"They stop entirely offline",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about availability during an internet outage?",
+"Cloud data may be unreachable; local data may still work",
+"Both always work",
+"Neither ever works",
+"They are cables"
+],
+[
+"Which is a reason businesses value high availability?",
+"Downtime of critical data disrupts operations",
+"Downtime helps operations",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about syncing online and offline data?",
+"Offline changes sync to the cloud when reconnected",
+"They never sync",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to replicate data across locations?",
+"Availability survives a single site's failure",
+"It reduces availability",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about local data and disasters?",
+"A local disaster (fire/theft) can make it unavailable without off-site copies",
+"Local data is disaster-proof",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason cloud provides off-site availability?",
+"Copies exist away from your premises",
+"Copies are only on-site",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about latency for local vs cloud?",
+"Local access is often faster (lower latency) than cloud",
+"Cloud is always faster locally",
+"They are identical",
+"They are cables"
+],
+[
+"Which is a reason to plan for availability?",
+"Ensure users can reach data when needed, even on failures",
+"Make data unreachable",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about hybrid availability?",
+"Keep some data local and some in the cloud for balance",
+"All data must be one place",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason mobile apps cache data locally?",
+"To remain usable offline and feel fast",
+"To require constant internet",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about availability and backups?",
+"Backups restore availability after data loss",
+"Backups reduce availability",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to monitor availability?",
+"To detect and fix outages quickly",
+"To ignore outages",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about online services and dependence?",
+"If the service is down, its data may be inaccessible",
+"It is always accessible",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason local storage suits sensitive data sometimes?",
+"Keeping it on-site gives direct control over access",
+"It gives no control",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about cloud availability guarantees?",
+"Providers often offer uptime SLAs for availability",
+"There are never guarantees",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to test failover?",
+"To confirm data stays available if a system fails",
+"To cause outages",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about offline edits in cloud apps?",
+"They are queued and applied when back online",
+"They are lost always",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason availability and security must balance?",
+"Data must be reachable to the right people but protected from others",
+"They never relate",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about choosing local vs cloud by need?",
+"Match it to access, speed, and resilience requirements",
+"Always pick one regardless",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason cloud suits remote/distributed teams?",
+"Everyone can access the same data over the internet",
+"Only on-site users can",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures data availability?",
+"Ensuring data is accessible when needed, via local and/or cloud, online or offline",
+"Deleting data",
+"A network cable",
+"A CPU core"
+],
+[
+"A remote worker needs files from anywhere with internet. Which storage fits?",
+"Cloud storage",
+"Local-only on an office PC",
+"A cable",
+"An overclock"
+],
+[
+"An office loses internet but staff still need shared files on-site. What helps?",
+"Local network storage (works offline on the LAN)",
+"Cloud-only storage",
+"A cable",
+"An overclock"
+],
+[
+"A firm wants data to survive a building fire. What ensures availability?",
+"Off-site/cloud copies",
+"Only local copies in the building",
+"A cable",
+"An overclock"
+],
+[
+"A mobile app must keep working on a subway with no signal. What design helps?",
+"Local caching with later sync",
+"Requiring constant internet",
+"A cable",
+"An overclock"
+],
+[
+"A team spread across cities must all reach the same up-to-date data. What fits best?",
+"Cloud storage with sync",
+"A single local PC",
+"A cable",
+"An overclock"
+],
+{
+"q": "Which TWO describe cloud storage availability? (Select TWO.)",
+"correct": [
+"Access from anywhere online",
+"Off-site copies"
+],
+"wrong": [
+"Works with no internet",
+"On-site only"
+]
+},
+{
+"q": "Which TWO describe local storage availability? (Select TWO.)",
+"correct": [
+"Fast local access",
+"Works offline on the LAN"
+],
+"wrong": [
+"Access from anywhere online",
+"Off-site by default"
+]
+},
+{
+"q": "Which TWO improve availability? (Select TWO.)",
+"correct": [
+"Redundancy/replication",
+"Backups and off-site copies"
+],
+"wrong": [
+"Single point of failure",
+"No backups"
+]
+},
+{
+"q": "Which TWO are true about online vs offline? (Select TWO.)",
+"correct": [
+"Online needs a connection",
+"Offline uses local data without a connection"
+],
+"wrong": [
+"Online works with no connection",
+"Offline needs the internet"
+]
+},
+{
+"q": "Which TWO are cloud drawbacks? (Select TWO.)",
+"correct": [
+"Depends on internet",
+"Depends on provider uptime"
+],
+"wrong": [
+"Never fails",
+"On-site only"
+]
+},
+{
+"q": "Which TWO are local-only risks? (Select TWO.)",
+"correct": [
+"Hard to access remotely",
+"Vulnerable to local disasters"
+],
+"wrong": [
+"Always off-site",
+"Always reachable anywhere"
+]
+},
+{
+"q": "Which TWO benefits come from hybrid storage? (Select TWO.)",
+"correct": [
+"Fast local access",
+"Remote cloud availability/backup"
+],
+"wrong": [
+"Less availability",
+"No redundancy"
+]
+},
+{
+"q": "Which TWO keep apps usable offline? (Select TWO.)",
+"correct": [
+"Local caching",
+"Queuing edits to sync later"
+],
+"wrong": [
+"Requiring constant internet",
+"Discarding offline changes"
+]
+},
+{
+"q": "Which TWO support availability planning? (Select TWO.)",
+"correct": [
+"Monitoring for outages",
+"Testing failover"
+],
+"wrong": [
+"Ignoring outages",
+"Single-point storage"
+]
+},
+{
+"q": "Which TWO factors guide local vs cloud? (Select TWO.)",
+"correct": [
+"Access needs (remote vs on-site)",
+"Resilience and speed requirements"
+],
+"wrong": [
+"Monitor size",
+"Cable length"
+]
+}
+]

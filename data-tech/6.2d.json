@@ -1,0 +1,392 @@
+[
+[
+"What does a valid certificate indicate?",
+"The site's identity is verified and the connection is encrypted",
+"The site is malicious",
+"A cable type",
+"A CPU core"
+],
+[
+"What does HTTPS indicate?",
+"The connection is encrypted (secure)",
+"The site is unencrypted",
+"A cable type",
+"A CPU core"
+],
+[
+"What does an invalid certificate warning suggest?",
+"The site may be unsafe or impersonated",
+"The site is always safe",
+"A cable issue",
+"A CPU fault"
+],
+[
+"Which is a safe browsing habit?",
+"Check for HTTPS and a valid certificate before entering data",
+"Enter data on any site",
+"Ignore warnings",
+"Disable the address bar"
+],
+[
+"What is the padlock icon in a browser?",
+"An indicator the connection is secured (HTTPS)",
+"A download button",
+"A CPU gauge",
+"A cable icon"
+],
+[
+"Which is a reason to heed certificate warnings?",
+"They may indicate interception or a fake site",
+"They are always wrong",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason HTTPS matters for logins?",
+"It encrypts credentials in transit",
+"It exposes credentials",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a sign of a phishing site despite looking real?",
+"A misspelled or odd domain name",
+"The exact official domain",
+"A valid certificate from the real org",
+"Your own bookmark"
+],
+[
+"Which issues certificates?",
+"A trusted Certificate Authority (CA)",
+"The user's keyboard",
+"A network cable",
+"A CPU"
+],
+[
+"Which is a reason an HTTPS site can still be risky?",
+"HTTPS encrypts but doesn't guarantee the site is honest",
+"HTTPS makes all sites safe",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a safe habit for sensitive transactions?",
+"Ensure HTTPS and the correct, valid certificate/domain",
+"Use any HTTP site",
+"Ignore the URL",
+"Disable security"
+],
+[
+"Which is a reason expired certificates trigger warnings?",
+"An outdated cert can't be fully trusted",
+"Expiry improves trust",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to avoid 'Proceed anyway' on cert errors for sensitive sites?",
+"The connection may be intercepted or fake",
+"It's always safe to proceed",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to keep the browser updated?",
+"Updates fix security flaws and improve warnings",
+"Updates add flaws",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to type known URLs or use bookmarks?",
+"To avoid lookalike/typo-squatting sites",
+"Bookmarks are dangerous",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to check the full domain, not just the start?",
+"Attackers hide real domains after a trusted-looking prefix",
+"Domains don't matter",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to avoid entering data on HTTP pages?",
+"Data is sent unencrypted and can be intercepted",
+"HTTP encrypts data",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason browsers trust certain CAs?",
+"They're in a trusted root store validated by the browser",
+"Random trust",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason a self-signed cert may warn?",
+"It isn't validated by a trusted CA",
+"It's CA-validated",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason safe browsing includes checking links first?",
+"Links may lead to malicious or spoofed sites",
+"Links are always safe",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to use reputable search results carefully?",
+"Malicious ads/sites can appear in results",
+"Results are always safe",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to avoid saving passwords on shared PCs?",
+"Others could access your accounts",
+"It's always safe",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason HTTPS is now standard?",
+"It protects user data and privacy broadly",
+"It harms privacy",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to verify a site before downloading?",
+"Downloads from fake sites may be malware",
+"All downloads are safe",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason browsers mark HTTP as 'Not secure'?",
+"To warn data isn't encrypted",
+"To praise the site",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason certificate details can be inspected?",
+"To confirm who the cert was issued to",
+"Details are hidden",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to be wary of urgent 'verify your account' links?",
+"They often lead to phishing pages",
+"They are always legit",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to log out of sensitive sites when done?",
+"To prevent session hijacking/unauthorized use",
+"Logging out is risky",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to avoid public Wi-Fi for banking without a VPN?",
+"Traffic could be intercepted on open networks",
+"Open Wi-Fi is fully secure",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason extensions should be from trusted sources?",
+"Malicious extensions can steal data",
+"All extensions are safe",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to clear cookies/cache on shared devices?",
+"To remove saved sessions and tracking data",
+"It exposes sessions",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to check for 'https' specifically on payment pages?",
+"Payment data must be encrypted",
+"Payment data needs no encryption",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason a green/secure indicator can still be abused?",
+"Phishing sites can also get valid certificates",
+"Phishers can't get certs",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to keep pop-up blockers on?",
+"To reduce malicious or scam pop-ups",
+"To invite pop-ups",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures safe browsing?",
+"Verify HTTPS/certificates, check domains, and avoid risky links/downloads",
+"Ignore warnings and click freely",
+"Use HTTP for logins",
+"Disable updates"
+],
+[
+"A banking site shows 'Your connection is not secure—invalid certificate.' What should you do?",
+"Do not enter credentials; leave the site",
+"Proceed and log in",
+"Enter your PIN anyway",
+"Overclock"
+],
+[
+"Before entering a password, a user checks for the padlock and correct domain. What are they doing?",
+"Verifying a secure, legitimate connection",
+"Overclocking",
+"Cabling",
+"Disabling security"
+],
+[
+"A login page uses http:// not https://. What's the concern?",
+"Credentials would be sent unencrypted",
+"It's fully secure",
+"A cabling issue",
+"Overclocking"
+],
+[
+"A site 'paypa1.com' asks for your PayPal login. What is this?",
+"A phishing/lookalike domain",
+"The real PayPal",
+"A CPU upgrade",
+"A cabling issue"
+],
+[
+"On public Wi-Fi, a user wants to bank safely. What should they use?",
+"A VPN with HTTPS sites",
+"Plain HTTP",
+"A longer cable",
+"Overclocking"
+],
+{
+"q": "Which TWO indicate a secure web connection? (Select TWO.)",
+"correct": [
+"HTTPS in the URL",
+"A valid certificate/padlock"
+],
+"wrong": [
+"HTTP in the URL",
+"An invalid cert warning"
+]
+},
+{
+"q": "Which TWO are safe browsing habits? (Select TWO.)",
+"correct": [
+"Verify the full domain",
+"Heed certificate warnings"
+],
+"wrong": [
+"Ignore all warnings",
+"Enter data on HTTP"
+]
+},
+{
+"q": "Which TWO suggest a fake/phishing site? (Select TWO.)",
+"correct": [
+"Misspelled domain",
+"Invalid/expired certificate"
+],
+"wrong": [
+"The exact official domain",
+"A valid cert from the real org"
+]
+},
+{
+"q": "Which TWO are true about HTTPS? (Select TWO.)",
+"correct": [
+"Encrypts data in transit",
+"Doesn't guarantee the site is honest"
+],
+"wrong": [
+"Sends data in clear text",
+"Proves the site is trustworthy"
+]
+},
+{
+"q": "Which TWO should you do on a certificate error for a bank? (Select TWO.)",
+"correct": [
+"Avoid entering credentials",
+"Leave the site"
+],
+"wrong": [
+"Proceed anyway",
+"Enter your PIN"
+]
+},
+{
+"q": "Which TWO reduce risk of lookalike sites? (Select TWO.)",
+"correct": [
+"Use bookmarks for known sites",
+"Type/verify the exact domain"
+],
+"wrong": [
+"Click random result links",
+"Ignore the URL"
+]
+},
+{
+"q": "Which TWO protect data on public Wi-Fi? (Select TWO.)",
+"correct": [
+"Use a VPN",
+"Stick to HTTPS sites"
+],
+"wrong": [
+"Use HTTP for logins",
+"Disable encryption"
+]
+},
+{
+"q": "Which TWO are reasons certificates can warn? (Select TWO.)",
+"correct": [
+"Expired certificate",
+"Self-signed/untrusted issuer"
+],
+"wrong": [
+"Issued by a trusted CA",
+"Matching valid domain"
+]
+},
+{
+"q": "Which TWO keep browsing safer? (Select TWO.)",
+"correct": [
+"Keep the browser updated",
+"Use trusted extensions only"
+],
+"wrong": [
+"Install any extension",
+"Skip updates"
+]
+},
+{
+"q": "Which TWO are true about the padlock/HTTPS? (Select TWO.)",
+"correct": [
+"Shows the connection is encrypted",
+"Can still appear on phishing sites"
+],
+"wrong": [
+"Guarantees the site is honest",
+"Means data is unencrypted"
+]
+}
+]

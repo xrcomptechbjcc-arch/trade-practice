@@ -1,0 +1,392 @@
+[
+[
+"What is a password reset process?",
+"A procedure to regain access when a password is forgotten/compromised",
+"A way to share passwords",
+"A cable spec",
+"A CPU core"
+],
+[
+"Why must reset processes verify identity?",
+"To stop attackers from hijacking accounts",
+"To let anyone reset",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a common secure reset method?",
+"A one-time link/code sent to a verified email or phone",
+"Telling anyone the new password",
+"No verification",
+"A cable"
+],
+[
+"Why are security questions considered weaker?",
+"Answers can be guessed or found online",
+"They're unbreakable",
+"To route networks",
+"To overclock"
+],
+[
+"Which strengthens a reset process?",
+"Requiring MFA or multiple verifications",
+"No checks",
+"Public reset",
+"Shared answers"
+],
+[
+"Why should reset links expire quickly?",
+"To limit the window for misuse",
+"To keep them valid forever",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a risk of weak reset flows?",
+"Account takeover by attackers",
+"Stronger security",
+"Routing networks",
+"Overclocking"
+],
+[
+"Why notify users of password changes?",
+"To alert them if a change was unauthorized",
+"To hide changes",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a secure reset best practice?",
+"Send a single-use, time-limited reset token",
+"Email the old password",
+"Skip verification",
+"Share via public chat"
+],
+[
+"Why avoid revealing whether an email exists during reset?",
+"To prevent account enumeration",
+"To help attackers",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason recovery email/phone must be secured?",
+"They can reset the account",
+"They're irrelevant",
+"To route networks",
+"To overclock"
+],
+[
+"Why require a new, different password on reset?",
+"To avoid reusing a possibly-compromised one",
+"To reuse the old one",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to log reset events?",
+"To detect suspicious reset activity",
+"Logging is useless",
+"To route networks",
+"To overclock"
+],
+[
+"Why can SMS reset codes be risky?",
+"SIM-swapping or interception",
+"They're unbreakable",
+"To route networks",
+"To overclock"
+],
+[
+"Which is safer than SMS for reset codes?",
+"An authenticator app or email with MFA",
+"Public posting",
+"No code",
+"A cable"
+],
+[
+"Why throttle reset attempts?",
+"To slow brute-force/abuse of the reset flow",
+"To speed abuse",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to re-authenticate before sensitive changes?",
+"To confirm the real user is making changes",
+"To skip checks",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid emailing a plaintext temporary password?",
+"It can be intercepted and reused",
+"It's fully secure",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to verify recovery info periodically?",
+"Outdated email/phone can block legitimate resets",
+"It never matters",
+"To route networks",
+"To overclock"
+],
+[
+"Why invalidate active sessions after a reset?",
+"To log out any attacker using the old password",
+"To keep attackers in",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason help-desk resets need strict identity checks?",
+"Social engineers target help desks",
+"Help desks are never targeted",
+"To route networks",
+"To overclock"
+],
+[
+"Why use account-recovery options you control?",
+"So only you can complete a reset",
+"So anyone can",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a secure self-service reset element?",
+"Identity verification plus a one-time token",
+"No verification",
+"Public token",
+"Shared answers"
+],
+[
+"Why set strong security-question answers if required?",
+"Weak answers are easily guessed/found",
+"They're unbreakable",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to avoid reusing reset tokens?",
+"Reused tokens could be replayed by attackers",
+"Reuse is safe",
+"To route networks",
+"To overclock"
+],
+[
+"Why alert on resets from new locations/devices?",
+"They may indicate an attacker",
+"They never matter",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to require current password for a change (when logged in)?",
+"To confirm the user, not an intruder",
+"To skip checks",
+"To route networks",
+"To overclock"
+],
+[
+"Why keep reset flows simple yet secure?",
+"Usable security reduces risky workarounds",
+"Usability doesn't matter",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to protect the email used for resets?",
+"It's a master key to many accounts",
+"It's unimportant",
+"To route networks",
+"To overclock"
+],
+[
+"Why confirm the reset was user-initiated?",
+"To catch attacker-triggered resets",
+"To ignore them",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason enterprises use identity verification apps?",
+"Stronger, standardized reset verification",
+"Weaker verification",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid predictable temporary passwords?",
+"Attackers could guess them",
+"They're unguessable",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to force a change on first login after reset?",
+"To replace the temporary credential",
+"To keep the temp forever",
+"To route networks",
+"To overclock"
+],
+[
+"Why is a layered reset process best?",
+"Multiple checks resist takeover attempts",
+"One check is enough",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures a secure reset process?",
+"Verify identity, use one-time time-limited tokens, and notify/log changes",
+"Reset without verification",
+"Email old passwords",
+"Route networks"
+],
+[
+"A reset link in an email works for days and can be reused. What's the security flaw?",
+"Tokens should be single-use and short-lived",
+"It's perfectly secure",
+"A cabling issue",
+"Overclocking"
+],
+[
+"An attacker calls the help desk pretending to be an employee to reset a password. What stops this?",
+"Strict identity verification before reset",
+"No verification",
+"A longer cable",
+"Overclocking"
+],
+[
+"After resetting, a user wants attackers logged out. What should the system do?",
+"Invalidate all active sessions",
+"Keep sessions active",
+"Do nothing",
+"Overclock"
+],
+[
+"A site reveals 'no account with that email' during reset. Why is that a problem?",
+"It allows account enumeration",
+"It's helpful and safe",
+"A cabling issue",
+"Overclocking"
+],
+[
+"A user's reset relies only on SMS. What's a safer upgrade?",
+"Use an authenticator app or MFA",
+"Keep SMS only",
+"Use no code",
+"Overclock"
+],
+{
+"q": "Which TWO make a reset process secure? (Select TWO.)",
+"correct": [
+"Verify identity",
+"Use single-use, time-limited tokens"
+],
+"wrong": [
+"Skip verification",
+"Email old passwords"
+]
+},
+{
+"q": "Which TWO are weaknesses to avoid? (Select TWO.)",
+"correct": [
+"Weak security questions",
+"Non-expiring reset links"
+],
+"wrong": [
+"MFA verification",
+"Session invalidation"
+]
+},
+{
+"q": "Which TWO strengthen reset verification? (Select TWO.)",
+"correct": [
+"MFA",
+"Multiple identity checks"
+],
+"wrong": [
+"No checks",
+"Public tokens"
+]
+},
+{
+"q": "Which TWO should happen after a reset? (Select TWO.)",
+"correct": [
+"Notify the user",
+"Invalidate active sessions"
+],
+"wrong": [
+"Keep attacker sessions",
+"Hide the change"
+]
+},
+{
+"q": "Which TWO reduce reset abuse? (Select TWO.)",
+"correct": [
+"Throttle attempts",
+"Log reset events"
+],
+"wrong": [
+"Allow unlimited attempts",
+"Disable logging"
+]
+},
+{
+"q": "Which TWO are risks of SMS-only reset codes? (Select TWO.)",
+"correct": [
+"SIM swapping",
+"Interception"
+],
+"wrong": [
+"Being unbreakable",
+"No risk"
+]
+},
+{
+"q": "Which TWO protect the reset-linked email? (Select TWO.)",
+"correct": [
+"Use a strong unique password",
+"Enable MFA on it"
+],
+"wrong": [
+"Reuse its password",
+"Share it"
+]
+},
+{
+"q": "Which TWO are good help-desk reset controls? (Select TWO.)",
+"correct": [
+"Strict identity verification",
+"Logging/approval of resets"
+],
+"wrong": [
+"Resetting on request with no checks",
+"Sharing new passwords openly"
+]
+},
+{
+"q": "Which TWO belong in temporary-credential handling? (Select TWO.)",
+"correct": [
+"Force change on first login",
+"Avoid predictable temp passwords"
+],
+"wrong": [
+"Keep the temp forever",
+"Use guessable temps"
+]
+},
+{
+"q": "Which TWO prevent account enumeration? (Select TWO.)",
+"correct": [
+"Generic reset responses",
+"Not revealing if an email exists"
+],
+"wrong": [
+"Saying 'no such account'",
+"Listing valid emails"
+]
+}
+]

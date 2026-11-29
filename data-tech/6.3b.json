@@ -1,0 +1,392 @@
+[
+[
+"What is password complexity?",
+"Using a mix of character types (upper, lower, numbers, symbols)",
+"Using one character type",
+"A cable spec",
+"A CPU core"
+],
+[
+"Which is a more complex password?",
+"'Tr7#mK9!qP'",
+"'aaaaaa'",
+"'111111'",
+"'password'"
+],
+[
+"Why does complexity help?",
+"It enlarges the character set attackers must try",
+"It shrinks the character set",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which character types add complexity?",
+"Uppercase, lowercase, digits, and symbols",
+"Only lowercase",
+"Only digits",
+"Only one letter"
+],
+[
+"Why avoid dictionary words alone?",
+"They're vulnerable to dictionary attacks",
+"They're the most complex",
+"They route networks",
+"They overclock"
+],
+[
+"Which is a reason to avoid predictable substitutions only?",
+"Attackers know 'p@ssw0rd'-style swaps",
+"They can't guess swaps",
+"Swaps route networks",
+"Swaps overclock"
+],
+[
+"Which combines complexity and length well?",
+"A long passphrase with mixed characters",
+"A 3-char symbol string",
+"'abc'",
+"'1234'"
+],
+[
+"Why is 'Password1!' still weak despite complexity?",
+"It's a common, predictable pattern",
+"It's uncrackable",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which is true about complexity rules?",
+"They encourage varied character types",
+"They forbid all symbols",
+"They route networks",
+"They are cables"
+],
+[
+"Why avoid keyboard patterns like 'qwerty'?",
+"They are extremely common and guessable",
+"They are the most secure",
+"They route networks",
+"They overclock"
+],
+[
+"Which adds complexity without hurting memorability much?",
+"Inserting numbers/symbols into a passphrase",
+"Using only 'a'",
+"Using '1111'",
+"Using your name"
+],
+[
+"Why not use only numbers?",
+"A digits-only set is small and quick to crack",
+"It's the largest set",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which is a reason complexity + length beats either alone?",
+"Together they maximize keyspace and resistance",
+"They cancel out",
+"They route networks",
+"They overclock"
+],
+[
+"Why avoid personal info in passwords?",
+"Names/birthdays are easy to find and guess",
+"They add complexity",
+"They route networks",
+"They overclock"
+],
+[
+"Which is a complex, strong example?",
+"'brook!Ember42vane'",
+"'john2020'",
+"'aaaa'",
+"'abc123'"
+],
+[
+"Why can forced complexity sometimes backfire?",
+"Users make predictable tweaks (e.g., add '1!')",
+"It never backfires",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which is true about symbols in complexity?",
+"They expand the possible character set",
+"They shrink it",
+"They route networks",
+"They are cables"
+],
+[
+"Why is random complexity stronger than patterned?",
+"Randomness is unpredictable to attackers",
+"Patterns are unpredictable",
+"Random routes networks",
+"Random overclocks"
+],
+[
+"Which is a reason managers help with complexity?",
+"They generate random complex passwords",
+"They force simple ones",
+"They route networks",
+"They overclock"
+],
+[
+"Why avoid reusing a complex password everywhere?",
+"One breach exposes all accounts",
+"Reuse is safe",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which weakens complexity?",
+"Using only lowercase letters",
+"Mixing four character types",
+"Adding random symbols",
+"Using a long random string"
+],
+[
+"Why is 'aaaaaaaaaa' weak despite length?",
+"No variety; trivially guessable",
+"It's maximally complex",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which is a good complexity habit?",
+"Avoid common words, patterns, and personal info",
+"Use your birthday",
+"Use 'qwerty'",
+"Use '123456'"
+],
+[
+"Why do systems reject very common passwords?",
+"They're on breach/blocklists and easily cracked",
+"They're the strongest",
+"They route networks",
+"They overclock"
+],
+[
+"Which is true about mixing case?",
+"Upper and lower together add variety",
+"Case doesn't matter",
+"Only caps matter",
+"Case is a cable"
+],
+[
+"Why pair complexity with uniqueness?",
+"Complex but reused passwords still fail on breach",
+"Reuse is fine",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason complexity alone isn't enough?",
+"Short complex strings can still be cracked",
+"It's always enough",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a strong complexity practice for Wi-Fi?",
+"A long passphrase with mixed characters",
+"'password'",
+"'12345678'",
+"The SSID itself"
+],
+[
+"Why avoid sequential characters like '12345'?",
+"They are predictable and common",
+"They are random",
+"They route networks",
+"They overclock"
+],
+[
+"Which is true about complexity and entropy?",
+"More character variety raises entropy",
+"Variety lowers entropy",
+"Entropy is a cable",
+"Entropy is a CPU"
+],
+[
+"Why is a mix of unrelated words plus symbols strong?",
+"It's long, varied, and unpredictable",
+"It's short and simple",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which weak habit should complexity rules discourage?",
+"Appending '1!' to a common word",
+"Using random generated strings",
+"Using long passphrases",
+"Using a manager"
+],
+[
+"Why can a passphrase be both strong and usable?",
+"Length gives strength; words give memorability",
+"It can't be both",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures password complexity?",
+"Mix character types and avoid predictable patterns",
+"Use one character type",
+"Use common words",
+"Use '1234'"
+],
+[
+"Why do breach blocklists improve complexity enforcement?",
+"They reject known-weak passwords regardless of rules",
+"They accept weak passwords",
+"They route networks",
+"They overclock"
+],
+[
+"A user picks 'Summer2024!'. Why might it still be weak?",
+"It's a common, predictable pattern",
+"It's uncrackable",
+"A cabling issue",
+"Overclocking"
+],
+[
+"A policy requires a symbol, so a user uses 'password!'. What's the issue?",
+"A predictable tweak on a common word",
+"It's maximally secure",
+"A cabling issue",
+"Overclocking"
+],
+[
+"A user wants complex and memorable. What's a good choice?",
+"'copper!Lantern9-tide'",
+"'111111'",
+"Their name",
+"'qwerty'"
+],
+[
+"A new password is 'aaaaaaaaaaaa' (12 chars). Why is it weak?",
+"No character variety—easily guessed",
+"It's the strongest",
+"A cabling issue",
+"Overclocking"
+],
+[
+"A user struggles to create complex passwords. What tool helps?",
+"A password manager's generator",
+"A sticky note of '1234'",
+"Reusing one password",
+"Overclocking"
+],
+{
+"q": "Which TWO increase complexity? (Select TWO.)",
+"correct": [
+"Mixing upper/lowercase",
+"Adding numbers and symbols"
+],
+"wrong": [
+"Using only lowercase",
+"Using only digits"
+]
+},
+{
+"q": "Which TWO are weak despite looking complex? (Select TWO.)",
+"correct": [
+"'Password1!'",
+"'Summer2024!'"
+],
+"wrong": [
+"A random 16-char string",
+"A long unrelated-word passphrase"
+]
+},
+{
+"q": "Which TWO should be avoided? (Select TWO.)",
+"correct": [
+"Dictionary words alone",
+"Keyboard patterns like 'qwerty'"
+],
+"wrong": [
+"Random symbols",
+"Mixed-type passphrases"
+]
+},
+{
+"q": "Which TWO pair well for strength? (Select TWO.)",
+"correct": [
+"Complexity",
+"Length"
+],
+"wrong": [
+"Reuse",
+"Personal info"
+]
+},
+{
+"q": "Which TWO raise entropy? (Select TWO.)",
+"correct": [
+"More character variety",
+"Greater randomness"
+],
+"wrong": [
+"Repetition",
+"Predictable patterns"
+]
+},
+{
+"q": "Which TWO are complexity best practices? (Select TWO.)",
+"correct": [
+"Avoid personal info",
+"Avoid common patterns"
+],
+"wrong": [
+"Use your birthday",
+"Use '123456'"
+]
+},
+{
+"q": "Which TWO help achieve complexity easily? (Select TWO.)",
+"correct": [
+"Password manager generators",
+"Random mixed-character strings"
+],
+"wrong": [
+"Reusing simple words",
+"Sequential digits"
+]
+},
+{
+"q": "Which TWO are true about complexity limits? (Select TWO.)",
+"correct": [
+"Short complex strings can still be cracked",
+"Forced rules can cause predictable tweaks"
+],
+"wrong": [
+"Complexity alone is always enough",
+"Length never matters"
+]
+},
+{
+"q": "Which TWO are strong complex examples? (Select TWO.)",
+"correct": [
+"'brook!Ember42vane'",
+"'copper-Lantern9!tide'"
+],
+"wrong": [
+"'abc123'",
+"'aaaa'"
+]
+},
+{
+"q": "Which TWO improve real-world complexity enforcement? (Select TWO.)",
+"correct": [
+"Breach blocklists",
+"Rejecting known-weak passwords"
+],
+"wrong": [
+"Allowing '123456'",
+"Accepting 'password'"
+]
+}
+]

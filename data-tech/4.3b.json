@@ -1,0 +1,392 @@
+[
+[
+"What is an array?",
+"An ordered collection of values stored under one name",
+"A single value",
+"A network cable",
+"A CPU core"
+],
+[
+"How are array elements accessed?",
+"By their index (position)",
+"By their color",
+"By a cable",
+"By the CPU"
+],
+[
+"In many languages, what is the first array index?",
+"0 (zero-based)",
+"1 always",
+"-1",
+"A cable"
+],
+[
+"Which is a reason to use an array?",
+"Store and manage many related values together",
+"Store only one value",
+"Route networks",
+"Overclock"
+],
+[
+"Which is true about array elements' type?",
+"They are often all the same type",
+"They must all differ",
+"They are cables",
+"They route networks"
+],
+[
+"Which property gives the number of elements?",
+"Its length/size",
+"Its color",
+"Its cable",
+"Its CPU"
+],
+[
+"Which is a common array operation?",
+"Looping through each element",
+"Dividing numbers only",
+"Routing packets",
+"Overclocking"
+],
+[
+"Which is true about accessing index 2 in [10,20,30]?",
+"It returns 30 (third element, zero-based)",
+"It returns 20",
+"It returns 10",
+"It is a cable"
+],
+[
+"Which is a reason arrays are efficient for lists?",
+"Fast indexed access to any element",
+"Slow access always",
+"They can't store lists",
+"They are cables"
+],
+[
+"Which is true about an out-of-range index?",
+"Accessing it often causes an error",
+"It always works",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to loop over an array?",
+"To process or display each element",
+"To ignore elements",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about adding elements to some arrays/lists?",
+"Dynamic arrays/lists can grow as needed",
+"They can never change size",
+"They are cables",
+"They route networks"
+],
+[
+"Which is a reason indices matter?",
+"They identify each element's position",
+"They store colors",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about a 2D array?",
+"It stores data in rows and columns (like a grid)",
+"It stores one value",
+"It is a cable",
+"It routes networks"
+],
+[
+"Which is a reason arrays suit collections like test scores?",
+"Many values of the same kind grouped together",
+"A single value only",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about iterating with an index?",
+"A loop counter can access each element by index",
+"Indices can't be used in loops",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to know an array's length?",
+"To loop correctly without going out of range",
+"Length never matters",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about storing a list of names in an array?",
+"Each name is an element at an index",
+"Only one name fits",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason arrays are a fundamental structure?",
+"They underpin many algorithms and data handling",
+"They are rarely used",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about modifying an element?",
+"You can assign a new value at an index",
+"Elements can't change",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to use arrays over many separate variables?",
+"Easier to manage and iterate many values",
+"Harder to manage",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about searching an array?",
+"You can scan elements to find a value",
+"You can't search",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason sorting arrays is useful?",
+"Ordered data is easier to search and present",
+"Order never helps",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which is true about an empty array?",
+"It is valid and has length 0",
+"It is invalid",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason indices start at 0 in many languages?",
+"It reflects offset-based memory addressing",
+"It is random",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about iterating safely?",
+"Loop from the first to the last valid index",
+"Loop past the end",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason arrays pair with loops?",
+"Loops conveniently process each element",
+"Loops can't use arrays",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about storing mixed data in arrays?",
+"Some languages allow mixed types; many prefer uniform types",
+"All languages require mixed types",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to validate an index before use?",
+"To avoid out-of-range errors",
+"To cause errors",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about the relationship of arrays and memory?",
+"Elements are stored in sequence for fast access",
+"They are scattered randomly only",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason arrays are used for lookup tables?",
+"Index-based access retrieves values quickly",
+"Access is always slow",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about adding beyond a fixed array's capacity?",
+"Fixed-size arrays can't grow; you need a larger or dynamic one",
+"They grow infinitely",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to use a loop variable as an index?",
+"To systematically visit each element",
+"To skip all elements",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about arrays in data processing?",
+"They hold datasets to compute totals, averages, etc.",
+"They can't hold data",
+"They route networks",
+"They are cables"
+],
+[
+"Which best captures arrays?",
+"Ordered collections of values accessed by index",
+"Single values",
+"Network cables",
+"CPU cores"
+],
+[
+"A program must store 30 students' test scores together. Which structure fits?",
+"An array",
+"A single variable",
+"A boolean",
+"A cable"
+],
+[
+"To print every item in a shopping list stored in an array, what is used?",
+"A loop over the array",
+"A single print only",
+"A cable",
+"A GPU"
+],
+[
+"Accessing index 5 in a 5-element array causes an error. Why?",
+"Valid indices are 0–4; 5 is out of range",
+"Arrays have no indices",
+"The CPU is slow",
+"It is a cable"
+],
+[
+"A developer needs the value at the third position in [7,8,9]. Which index (zero-based)?",
+"Index 2 (value 9)",
+"Index 3",
+"Index 1",
+"A cable"
+],
+[
+"A program must compute the average of numbers in an array. What approach fits?",
+"Loop to sum elements, then divide by the length",
+"Ignore the array",
+"Use a cable",
+"Overclock the CPU"
+],
+{
+"q": "Which TWO describe arrays? (Select TWO.)",
+"correct": [
+"Ordered collections",
+"Accessed by index"
+],
+"wrong": [
+"Single values",
+"Network cables"
+]
+},
+{
+"q": "Which TWO are array operations? (Select TWO.)",
+"correct": [
+"Looping over elements",
+"Accessing by index"
+],
+"wrong": [
+"Routing packets",
+"Overclocking"
+]
+},
+{
+"q": "Which TWO are true about indexing? (Select TWO.)",
+"correct": [
+"Often zero-based",
+"Identifies element position"
+],
+"wrong": [
+"Starts at 10",
+"Stores colors"
+]
+},
+{
+"q": "Which TWO are reasons to use arrays? (Select TWO.)",
+"correct": [
+"Manage many related values",
+"Iterate efficiently"
+],
+"wrong": [
+"Store a single value",
+"Route networks"
+]
+},
+{
+"q": "Which TWO can cause array errors? (Select TWO.)",
+"correct": [
+"Out-of-range index",
+"Exceeding fixed capacity"
+],
+"wrong": [
+"Looping within bounds",
+"Reading length"
+]
+},
+{
+"q": "Which TWO are true about array elements? (Select TWO.)",
+"correct": [
+"Often the same type",
+"Accessed/updated by index"
+],
+"wrong": [
+"Always different types",
+"Can't be changed"
+]
+},
+{
+"q": "Which TWO pair well with arrays? (Select TWO.)",
+"correct": [
+"Loops",
+"Index/counter variables"
+],
+"wrong": [
+"Network cables",
+"GPUs"
+]
+},
+{
+"q": "Which TWO are true about array length? (Select TWO.)",
+"correct": [
+"It's the number of elements",
+"It helps loop safely"
+],
+"wrong": [
+"It's the element's color",
+"It routes networks"
+]
+},
+{
+"q": "Which TWO are good array practices? (Select TWO.)",
+"correct": [
+"Validate indices",
+"Loop within bounds"
+],
+"wrong": [
+"Access out of range",
+"Ignore length"
+]
+},
+{
+"q": "Which TWO are array uses? (Select TWO.)",
+"correct": [
+"Storing a list of scores",
+"Lookup tables"
+],
+"wrong": [
+"Storing one boolean",
+"Routing packets"
+]
+}
+]

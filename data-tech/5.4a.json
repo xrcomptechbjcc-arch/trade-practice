@@ -1,0 +1,392 @@
+[
+[
+"What is a backup?",
+"A copy of data kept so it can be restored if the original is lost",
+"The only copy of data",
+"A network cable",
+"A CPU core"
+],
+[
+"What is a restore?",
+"Recovering data from a backup to usable form",
+"Deleting data permanently",
+"A cable",
+"A CPU core"
+],
+[
+"What is a file backup?",
+"A copy of specific files/folders",
+"A copy of the entire system image",
+"A cable",
+"A CPU core"
+],
+[
+"What is a system backup/image?",
+"A full copy of the OS, settings, and data to rebuild a system",
+"Only one file",
+"A cable",
+"A CPU core"
+],
+[
+"Which is a reason to back up data?",
+"To recover from loss, failure, ransomware, or mistakes",
+"Backups serve no purpose",
+"To route networks",
+"To overclock"
+],
+[
+"What is a full backup?",
+"A complete copy of all selected data each time",
+"Only changed files",
+"A cable",
+"A CPU core"
+],
+[
+"What is an incremental backup?",
+"Backs up only data changed since the last backup",
+"Copies everything every time",
+"A cable",
+"A CPU core"
+],
+[
+"What is a differential backup?",
+"Backs up data changed since the last full backup",
+"Backs up nothing",
+"A cable",
+"A CPU core"
+],
+[
+"Which is a reason to test restores?",
+"To confirm backups actually work when needed",
+"Testing is pointless",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about backup frequency?",
+"Back up often enough to limit data loss",
+"Once ever is enough",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to keep multiple backup copies?",
+"Redundancy protects if one copy fails",
+"One copy is always enough",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about the 3-2-1 backup rule?",
+"3 copies, 2 media types, 1 offsite",
+"1 copy on one device",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to automate backups?",
+"To ensure they happen consistently without being forgotten",
+"Manual-only is more reliable",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about a recovery point?",
+"It reflects how far back you can restore data",
+"It has nothing to do with backups",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason incremental backups save space/time?",
+"They copy only what changed",
+"They copy everything daily",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about restoring from a full backup?",
+"It's simplest—one set restores everything",
+"It can't restore data",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to version backups?",
+"To recover an earlier good copy if a file is corrupted",
+"Versions are useless",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about ransomware and backups?",
+"Good offline backups let you recover without paying",
+"Backups make ransomware worse",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to encrypt backups?",
+"To protect the data if the backup is stolen",
+"Encryption exposes data",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about restore time?",
+"Full-image restores can rebuild a whole system",
+"Restores can't rebuild systems",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to document the backup plan?",
+"So anyone can restore correctly when needed",
+"Documentation hurts recovery",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about scheduling backups off-hours?",
+"It reduces impact on users and performance",
+"It must run at peak hours",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason a single drive copy is risky?",
+"If that drive fails, the backup is lost too",
+"Single drives never fail",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about restoring individual files?",
+"File backups let you restore specific files quickly",
+"You must restore the whole system",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to verify backup integrity?",
+"Corrupt backups can't be restored",
+"Corruption never matters",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about full vs incremental trade-offs?",
+"Full is simpler to restore; incremental is faster to create",
+"They are identical",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to keep a backup offsite?",
+"To survive local disasters (fire, theft, flood)",
+"Offsite copies are pointless",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about restoring to new hardware?",
+"A system image can restore to a replacement machine",
+"Images can't move hardware",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to monitor backup jobs?",
+"To catch failures before a restore is needed",
+"Monitoring is unnecessary",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about the cost of no backups?",
+"Permanent data loss from failure or attack",
+"There is no risk",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to retain backups for a period?",
+"To recover older data and meet policies",
+"Retention is never needed",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about restoring settings/configs?",
+"System backups can restore OS settings too",
+"Settings can't be backed up",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason incremental chains need the full backup?",
+"Each incremental depends on prior backups to restore",
+"They are fully independent",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about a backup window?",
+"The time allotted to complete a backup job",
+"A physical window",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which best captures backups and restore?",
+"Keep recoverable copies and verify you can restore them",
+"Keep only one copy and never test it",
+"Route networks",
+"Overclock"
+],
+[
+"A user's laptop drive fails and they lose their only copy of files. What would have prevented the loss?",
+"Having a backup of the files",
+"A faster CPU",
+"A longer cable",
+"A bigger monitor"
+],
+[
+"Ransomware encrypts a company's files. What lets them recover without paying?",
+"Restoring from clean offline backups",
+"Buying a new monitor",
+"A longer cable",
+"Overclocking"
+],
+[
+"An admin wants fast daily backups that only copy what changed. Which type fits?",
+"Incremental backup",
+"A full backup every time",
+"A cable",
+"A GPU"
+],
+[
+"A failed server must be rebuilt exactly, OS and all. Which backup helps?",
+"A full system image",
+"A single file copy",
+"A cable",
+"A GPU"
+],
+[
+"A company fears a fire destroying both PCs and their local backup. What should they add?",
+"An offsite/cloud backup copy",
+"A faster CPU",
+"A longer cable",
+"A bigger monitor"
+],
+{
+"q": "Which TWO are backup types? (Select TWO.)",
+"correct": [
+"Full",
+"Incremental"
+],
+"wrong": [
+"Network cable",
+"CPU core"
+]
+},
+{
+"q": "Which TWO are reasons to back up data? (Select TWO.)",
+"correct": [
+"Recover from hardware failure",
+"Recover from ransomware/mistakes"
+],
+"wrong": [
+"To route networks",
+"To overclock"
+]
+},
+{
+"q": "Which TWO describe the 3-2-1 rule? (Select TWO.)",
+"correct": [
+"Keep multiple copies",
+"Keep one copy offsite"
+],
+"wrong": [
+"Keep one copy only",
+"Never test restores"
+]
+},
+{
+"q": "Which TWO are good backup practices? (Select TWO.)",
+"correct": [
+"Automate backups",
+"Test restores regularly"
+],
+"wrong": [
+"Keep a single untested copy",
+"Store only on the same drive"
+]
+},
+{
+"q": "Which TWO are true about incremental backups? (Select TWO.)",
+"correct": [
+"Copy only changed data",
+"Depend on prior backups to restore"
+],
+"wrong": [
+"Copy everything each time",
+"Are fully independent"
+]
+},
+{
+"q": "Which TWO protect backups? (Select TWO.)",
+"correct": [
+"Encrypt them",
+"Keep an offline/offsite copy"
+],
+"wrong": [
+"Leave them unprotected",
+"Keep only one online copy"
+]
+},
+{
+"q": "Which TWO can a system image restore? (Select TWO.)",
+"correct": [
+"OS and settings",
+"Installed apps and data"
+],
+"wrong": [
+"Only a network route",
+"Only one text file"
+]
+},
+{
+"q": "Which TWO verify backups are reliable? (Select TWO.)",
+"correct": [
+"Check integrity",
+"Perform test restores"
+],
+"wrong": [
+"Never check them",
+"Assume they work"
+]
+},
+{
+"q": "Which TWO reduce data loss between backups? (Select TWO.)",
+"correct": [
+"Back up frequently",
+"Use versioning"
+],
+"wrong": [
+"Back up once ever",
+"Keep no versions"
+]
+},
+{
+"q": "Which TWO are reasons to keep backups offsite/cloud? (Select TWO.)",
+"correct": [
+"Survive local disasters",
+"Access from elsewhere if the site is down"
+],
+"wrong": [
+"They are useless",
+"They increase local risk"
+]
+}
+]

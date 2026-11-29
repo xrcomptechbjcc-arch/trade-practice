@@ -1,0 +1,392 @@
+[
+[
+"What is an integer data type?",
+"A whole number without a fractional part",
+"A number with decimals",
+"A single character",
+"A true/false value"
+],
+[
+"What is a float (floating-point) data type?",
+"A number with a fractional/decimal part",
+"A whole number only",
+"A character",
+"A boolean"
+],
+[
+"Which is an integer value?",
+"42",
+"3.14",
+"'A'",
+"true"
+],
+[
+"Which is a float value?",
+"3.14",
+"42",
+"'A'",
+"false"
+],
+[
+"Which is a reason to use an integer?",
+"Counting items where no fraction is needed",
+"Measuring with decimals",
+"Storing text",
+"Storing true/false"
+],
+[
+"Which is a reason to use a float?",
+"Representing measurements like 2.5 meters",
+"Counting whole items",
+"Storing text",
+"Storing true/false"
+],
+[
+"Which is true about integer division in some languages?",
+"It may drop the remainder (e.g., 7/2 = 3)",
+"It always keeps decimals",
+"It stores text",
+"It is a cable"
+],
+[
+"Which is a limitation of floats?",
+"They can have small rounding/precision errors",
+"They are always exact",
+"They can't store decimals",
+"They are cables"
+],
+[
+"Which is true about integers and memory?",
+"They use a fixed size with a value range",
+"They are unlimited always",
+"They store text",
+"They are cables"
+],
+[
+"Which is a reason to pick the right numeric type?",
+"To match the data (whole vs fractional) and range needs",
+"Type never matters",
+"To store text",
+"To route networks"
+],
+[
+"Which is true about a negative integer?",
+"Integers can be negative, zero, or positive",
+"Integers are only positive",
+"Integers store text",
+"Integers are cables"
+],
+[
+"Which is a reason overflow can occur with integers?",
+"A value exceeds the type's maximum range",
+"Values never exceed range",
+"Integers store text",
+"They are cables"
+],
+[
+"Which is true about float precision for money?",
+"Floats can cause rounding issues; care is needed for currency",
+"Floats are perfect for money",
+"Money can't be stored",
+"They are cables"
+],
+[
+"Which is a reason integers are faster for counting?",
+"They avoid fractional computation overhead",
+"They are slower",
+"They store text",
+"They are cables"
+],
+[
+"Which is true about mixing integers and floats in math?",
+"The result is often a float to keep precision",
+"It is always an integer",
+"It becomes text",
+"It is a cable"
+],
+[
+"Which is a reason numeric ranges matter?",
+"Choosing a type that can hold the needed values",
+"Ranges never matter",
+"To store text",
+"To route networks"
+],
+[
+"Which is true about 10 as an integer vs 10.0 as a float?",
+"10 is whole; 10.0 is floating-point",
+"They are identical types",
+"10 is text",
+"They are cables"
+],
+[
+"Which is a reason floats represent scientific data?",
+"They handle fractions and very large/small values",
+"They handle only whole numbers",
+"They store text",
+"They are cables"
+],
+[
+"Which is true about rounding floats for display?",
+"You often round to a set number of decimals",
+"Floats can't be rounded",
+"Rounding stores text",
+"It is a cable"
+],
+[
+"Which is a reason to use integers for IDs/counts?",
+"They are exact whole numbers",
+"They are fractional",
+"They store text",
+"They are cables"
+],
+[
+"Which is true about the result of 5 + 2?",
+"7 (an integer)",
+"\"52\"",
+"true",
+"a cable"
+],
+[
+"Which is a reason float comparisons need care?",
+"Tiny precision errors can make equal-looking values differ",
+"Floats are always exactly equal",
+"They can't be compared",
+"They are cables"
+],
+[
+"Which is true about numeric literals?",
+"42 is an integer literal; 3.14 is a float literal",
+"Both are text",
+"Both are booleans",
+"Both are cables"
+],
+[
+"Which is a reason to validate numeric input?",
+"To ensure the text is a valid number before converting",
+"To slow input",
+"To add malware",
+"To crimp cables"
+],
+[
+"Which is true about dividing 10 by 3 as floats?",
+"It yields about 3.333...",
+"It yields 3 exactly",
+"It yields text",
+"It yields a cable"
+],
+[
+"Which is a reason to choose a larger integer type?",
+"To store very large whole numbers without overflow",
+"To store text",
+"To reduce range",
+"To route networks"
+],
+[
+"Which is true about integers in loops/counters?",
+"They are ideal for counting iterations",
+"They can't count",
+"They store text",
+"They are cables"
+],
+[
+"Which is a reason floats are called 'floating-point'?",
+"The decimal point can 'float' to represent various magnitudes",
+"They never have decimals",
+"They store text",
+"They are cables"
+],
+[
+"Which is true about converting a float to an integer?",
+"It typically truncates or rounds, losing the fraction",
+"It keeps the fraction",
+"It stores text",
+"It is a cable"
+],
+[
+"Which is a reason to use the right precision for floats?",
+"Higher precision reduces rounding error in calculations",
+"Precision never matters",
+"To store text",
+"To route networks"
+],
+[
+"Which is true about integer and float both being numbers?",
+"Both represent numeric values but differ in fractions",
+"Only one is numeric",
+"Both store text",
+"Both are cables"
+],
+[
+"Which is a reason arithmetic type choice matters for accuracy?",
+"Integers are exact; floats approximate fractions",
+"Both are exact always",
+"Both store text",
+"Both are cables"
+],
+[
+"Which is true about a percentage like 12.5?",
+"It needs a float to store the decimal",
+"It fits an integer exactly",
+"It is text",
+"It is a cable"
+],
+[
+"Which is a reason numeric types are fundamental?",
+"Computation and data processing rely on numbers",
+"Numbers are never used",
+"They are cables",
+"They are GPUs"
+],
+[
+"Which best captures integers and floats?",
+"Integers are whole numbers; floats hold decimals/fractions",
+"Both are single characters",
+"Both are true/false",
+"Both are cables"
+],
+[
+"A program counts how many users signed up. Which numeric type fits?",
+"An integer",
+"A float",
+"A string",
+"A boolean"
+],
+[
+"A program stores a temperature like 98.6. Which numeric type fits?",
+"A float",
+"An integer",
+"A char",
+"A boolean"
+],
+[
+"Integer division of 7 by 2 gives 3, not 3.5. Why?",
+"Integer division drops the fractional remainder",
+"The CPU is slow",
+"RAM is full",
+"It is a cable"
+],
+[
+"Money calculations show tiny rounding errors with floats. What's a safer approach?",
+"Use careful precision/decimal handling for currency",
+"Ignore the errors",
+"Store money as text",
+"Crimp a cable"
+],
+[
+"A huge whole number exceeds the integer type's max and wraps around. What happened?",
+"Integer overflow",
+"A float error",
+"A string error",
+"A cable fault"
+],
+{
+"q": "Which TWO are integer values? (Select TWO.)",
+"correct": [
+"42",
+"-7"
+],
+"wrong": [
+"3.14",
+"'A'"
+]
+},
+{
+"q": "Which TWO are float values? (Select TWO.)",
+"correct": [
+"3.14",
+"2.5"
+],
+"wrong": [
+"42",
+"true"
+]
+},
+{
+"q": "Which TWO describe integers? (Select TWO.)",
+"correct": [
+"Whole numbers",
+"Can be negative/zero/positive"
+],
+"wrong": [
+"Have decimals",
+"Store text"
+]
+},
+{
+"q": "Which TWO describe floats? (Select TWO.)",
+"correct": [
+"Hold fractional values",
+"Can have rounding errors"
+],
+"wrong": [
+"Are always exact",
+"Store text"
+]
+},
+{
+"q": "Which TWO are good uses of integers? (Select TWO.)",
+"correct": [
+"Counting items",
+"IDs/counters"
+],
+"wrong": [
+"Storing 2.5 meters",
+"Storing text"
+]
+},
+{
+"q": "Which TWO are good uses of floats? (Select TWO.)",
+"correct": [
+"Measurements with decimals",
+"Scientific values"
+],
+"wrong": [
+"Whole-item counts",
+"Text"
+]
+},
+{
+"q": "Which TWO are numeric-type concerns? (Select TWO.)",
+"correct": [
+"Integer overflow",
+"Float precision/rounding"
+],
+"wrong": [
+"Text encoding",
+"Cable length"
+]
+},
+{
+"q": "Which TWO are true about choosing numeric types? (Select TWO.)",
+"correct": [
+"Match whole vs fractional data",
+"Ensure the range fits"
+],
+"wrong": [
+"Type never matters",
+"Use text for numbers"
+]
+},
+{
+"q": "Which TWO contrast integer and float math? (Select TWO.)",
+"correct": [
+"Integer division can drop remainders",
+"Float division keeps decimals"
+],
+"wrong": [
+"Both always keep decimals",
+"Both store text"
+]
+},
+{
+"q": "Which TWO are true about float-to-integer conversion? (Select TWO.)",
+"correct": [
+"The fraction is lost (truncated/rounded)",
+"The whole part remains"
+],
+"wrong": [
+"The fraction is kept",
+"It becomes text"
+]
+}
+]

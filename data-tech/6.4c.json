@@ -1,0 +1,392 @@
+[
+[
+"What is data in transit?",
+"Data moving across a network",
+"Data stored on a disk",
+"A cable type",
+"A CPU core"
+],
+[
+"How is email secured in transit?",
+"With TLS encryption between mail servers/clients",
+"By storing it on disk",
+"With a cable",
+"With a CPU"
+],
+[
+"What does HTTPS provide?",
+"Encrypted web traffic in transit (TLS)",
+"Unencrypted web traffic",
+"A cable type",
+"A CPU core"
+],
+[
+"What is a VPN?",
+"An encrypted tunnel for network traffic",
+"A plaintext connection",
+"A cable type",
+"A CPU core"
+],
+[
+"How can mobile apps protect data in transit?",
+"Use TLS/HTTPS for their network connections",
+"Send plaintext",
+"Use a cable",
+"Use a CPU"
+],
+[
+"Why encrypt data in transit?",
+"To stop interception/eavesdropping on networks",
+"To expose it",
+"To route networks",
+"To overclock"
+],
+[
+"Which protocol underlies HTTPS and secure email?",
+"TLS",
+"A cable standard",
+"A CPU instruction",
+"A monitor spec"
+],
+[
+"Which is a reason to use a VPN on public Wi-Fi?",
+"To encrypt traffic others could intercept",
+"To expose traffic",
+"To route networks",
+"To overclock"
+],
+[
+"Why is plain HTTP risky for logins?",
+"Credentials travel unencrypted",
+"It encrypts credentials",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason TLS uses certificates?",
+"To verify the server's identity and set up encryption",
+"To expose identity",
+"To route networks",
+"To overclock"
+],
+[
+"Why does a VPN help remote workers?",
+"It securely connects them to the company network",
+"It exposes the network",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to prefer HTTPS everywhere?",
+"It protects all web data in transit",
+"It exposes web data",
+"To route networks",
+"To overclock"
+],
+[
+"Why can email still be exposed despite TLS?",
+"It may be stored in plaintext at endpoints",
+"TLS protects stored email too",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to use end-to-end encryption (E2EE)?",
+"Only sender and recipient can read the content",
+"Everyone can read it",
+"To route networks",
+"To overclock"
+],
+[
+"Why is a VPN described as a 'tunnel'?",
+"It wraps traffic in an encrypted channel",
+"It's a physical tube",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason mobile apps must validate certificates?",
+"To prevent interception by fake servers",
+"To accept any server",
+"To route networks",
+"To overclock"
+],
+[
+"Why is in-transit encryption vital on untrusted networks?",
+"Others may capture unencrypted traffic",
+"Traffic is private by default",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason corporate VPNs enforce policies?",
+"Route and secure remote traffic under company control",
+"Expose all traffic",
+"To overclock",
+"To cable devices"
+],
+[
+"Why does HTTPS show a padlock?",
+"To indicate the connection is encrypted",
+"To indicate HTTP",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to secure email with TLS between servers?",
+"To protect messages as they traverse the internet",
+"To expose them",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid sending sensitive data over unencrypted channels?",
+"It can be intercepted in transit",
+"It's always safe",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason VPNs mask traffic from local networks?",
+"The local network sees only encrypted tunnel traffic",
+"It sees everything in plaintext",
+"To route networks",
+"To overclock"
+],
+[
+"Why do banking apps require HTTPS/TLS?",
+"To protect financial data in transit",
+"To expose financial data",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to keep TLS versions up to date?",
+"Old versions have known weaknesses",
+"Old versions are strongest",
+"To route networks",
+"To overclock"
+],
+[
+"Why is a man-in-the-middle attack relevant to transit?",
+"Attackers intercept/alter unprotected traffic",
+"They can't touch traffic",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to verify HTTPS before entering data?",
+"To ensure the connection is encrypted",
+"To use HTTP",
+"To route networks",
+"To overclock"
+],
+[
+"Why can a VPN protect all apps' traffic?",
+"It encrypts traffic at the device/network level",
+"It only affects one file",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to use secure email gateways?",
+"They enforce encryption and scan threats in transit",
+"They expose email",
+"To route networks",
+"To overclock"
+],
+[
+"Why pair in-transit with at-rest encryption?",
+"Protect data both while moving and while stored",
+"Only transit matters",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason messaging apps advertise E2EE?",
+"To assure only participants can read messages",
+"To expose messages",
+"To route networks",
+"To overclock"
+],
+[
+"Why is public Wi-Fi without a VPN risky for sensitive tasks?",
+"Traffic may be intercepted on shared networks",
+"It's always private",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason TLS does key exchange at connection start?",
+"To establish a shared encryption session securely",
+"To skip encryption",
+"To route networks",
+"To overclock"
+],
+[
+"Why do mobile banking apps pin certificates?",
+"To reject fraudulent certificates/interception",
+"To accept any cert",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason corporate data should use VPN off-site?",
+"To protect sensitive traffic over the internet",
+"To expose it",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures data-in-transit protection?",
+"Encrypt moving data with TLS/HTTPS, VPNs, and secure app connections",
+"Send everything in plaintext",
+"Only encrypt stored data",
+"Route networks"
+],
+[
+"A remote worker connects to the office network securely over the internet. What are they using?",
+"A VPN",
+"Plain HTTP",
+"A longer cable",
+"Overclocking"
+],
+[
+"A login page uses https:// with a padlock. What does this protect?",
+"Credentials in transit via TLS encryption",
+"Nothing",
+"The CPU",
+"The cable"
+],
+[
+"On coffee-shop Wi-Fi, a user wants to protect all their traffic. What should they use?",
+"A VPN",
+"Plain HTTP",
+"A longer cable",
+"Overclocking"
+],
+[
+"A mobile app sends data over plain HTTP. What's the fix?",
+"Switch to HTTPS/TLS",
+"Keep HTTP",
+"Use a longer cable",
+"Overclock"
+],
+[
+"A company wants email protected as it crosses the internet. What should be enabled?",
+"TLS encryption for email in transit",
+"Plaintext email",
+"A longer cable",
+"Overclocking"
+],
+{
+"q": "Which TWO protect data in transit? (Select TWO.)",
+"correct": [
+"HTTPS/TLS",
+"VPN"
+],
+"wrong": [
+"Plain HTTP",
+"Plaintext email"
+]
+},
+{
+"q": "Which TWO use TLS? (Select TWO.)",
+"correct": [
+"HTTPS websites",
+"Secure email between servers"
+],
+"wrong": [
+"A network cable",
+"A CPU core"
+]
+},
+{
+"q": "Which TWO are reasons to use a VPN? (Select TWO.)",
+"correct": [
+"Encrypt traffic on public Wi-Fi",
+"Securely connect remote workers"
+],
+"wrong": [
+"To overclock",
+"To cable devices"
+]
+},
+{
+"q": "Which TWO are risky in transit? (Select TWO.)",
+"correct": [
+"Plain HTTP logins",
+"Unencrypted public Wi-Fi traffic"
+],
+"wrong": [
+"HTTPS connections",
+"VPN tunnels"
+]
+},
+{
+"q": "Which TWO does TLS provide? (Select TWO.)",
+"correct": [
+"Encryption of the connection",
+"Server identity verification (certificates)"
+],
+"wrong": [
+"Overclocking",
+"Cabling"
+]
+},
+{
+"q": "Which TWO describe E2EE? (Select TWO.)",
+"correct": [
+"Only endpoints can read content",
+"Protects messages from intermediaries"
+],
+"wrong": [
+"Everyone can read it",
+"Exposes content"
+]
+},
+{
+"q": "Which TWO protect mobile app traffic? (Select TWO.)",
+"correct": [
+"Use HTTPS/TLS",
+"Validate/pin certificates"
+],
+"wrong": [
+"Send plaintext",
+"Accept any certificate"
+]
+},
+{
+"q": "Which TWO threats target data in transit? (Select TWO.)",
+"correct": [
+"Eavesdropping/interception",
+"Man-in-the-middle attacks"
+],
+"wrong": [
+"A completed backup",
+"A valid certificate"
+]
+},
+{
+"q": "Which TWO are good transit-security practices? (Select TWO.)",
+"correct": [
+"Keep TLS versions updated",
+"Verify HTTPS before entering data"
+],
+"wrong": [
+"Use outdated TLS",
+"Enter data on HTTP"
+]
+},
+{
+"q": "Which TWO pair for full data protection? (Select TWO.)",
+"correct": [
+"In-transit encryption",
+"At-rest encryption"
+],
+"wrong": [
+"Plaintext storage",
+"Plaintext transmission"
+]
+}
+]

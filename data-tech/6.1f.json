@@ -1,0 +1,392 @@
+[
+[
+"What are logs (in accounting)?",
+"Records of system/user events and actions",
+"A way to prove identity",
+"A cable type",
+"A CPU core"
+],
+[
+"What is location tracking?",
+"Recording where a device/user is or has been",
+"Hiding location",
+"A cable type",
+"A CPU core"
+],
+[
+"What is web browser history?",
+"A record of sites a user has visited",
+"A list of CPUs",
+"A cable type",
+"A firewall rule"
+],
+[
+"Which is a reason to keep logs?",
+"Accountability, troubleshooting, and investigations",
+"Logs are useless",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a privacy concern with location tracking?",
+"It can reveal sensitive movement patterns",
+"It reveals nothing",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason browser history is sensitive?",
+"It can reveal personal interests and activity",
+"It reveals nothing",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to protect logs?",
+"They may contain sensitive data and must stay trustworthy",
+"Logs never matter",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a security use of logs?",
+"Detecting intrusions and unusual activity",
+"Hiding activity",
+"Routing networks",
+"Overclocking"
+],
+[
+"Which is true about log retention?",
+"Keep logs long enough for audits/investigations",
+"Delete logs instantly always",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason apps request location?",
+"For features like maps or local results",
+"Location is never used",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a privacy-protective location setting?",
+"Allow location only while using the app",
+"Always share with all apps",
+"Post location publicly",
+"Overclock"
+],
+[
+"Which is a reason to clear browser history sometimes?",
+"To reduce stored personal browsing data",
+"History can't be cleared",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about logs and timestamps?",
+"Timestamps show when each event occurred",
+"Logs have no times",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to centralize logs?",
+"Easier analysis and tamper resistance",
+"Harder to analyze",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason employers may log activity?",
+"Security, compliance, and acceptable-use enforcement",
+"No reason",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason location history can aid recovery?",
+"Finding a lost or stolen device",
+"It can't help find devices",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about browser history and shared computers?",
+"Others may see your history if not cleared/private",
+"History is always private",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to log administrative actions?",
+"Admins' powerful actions need accountability",
+"Admins need no accountability",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to review logs regularly?",
+"To catch problems and attacks early",
+"Reviewing is pointless",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about private/incognito browsing?",
+"It reduces locally stored history, not all tracking",
+"It stops all tracking everywhere",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason logs support non-repudiation?",
+"They record who did what, when",
+"They hide actions",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a privacy concern with always-on location?",
+"Continuous tracking of your movements",
+"No concern",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to limit who can read logs?",
+"Logs may contain sensitive info",
+"Logs are always public",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about log tampering?",
+"Altered logs can hide attacker activity",
+"Tampering helps defenders",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason browsers store history?",
+"To let users revisit and autocomplete sites",
+"No reason",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable login/access logging?",
+"To know who accessed systems and when",
+"To hide access",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about location data sharing with apps?",
+"Review and limit which apps get location",
+"Give all apps location always",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to secure log storage?",
+"To preserve evidence integrity",
+"Logs need no security",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about history sync across devices?",
+"Signed-in browsers may sync history across devices",
+"History never syncs",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to monitor failed access in logs?",
+"Repeated failures may signal an attack",
+"Failures mean nothing",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason logs aid troubleshooting?",
+"They show what happened before an error",
+"They hide errors",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about disabling location when not needed?",
+"It improves privacy and saves battery",
+"It harms privacy",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason organizations log web usage?",
+"Enforce acceptable-use and detect threats",
+"No reason",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures accounting (logs/tracking/history)?",
+"Recording activity for accountability, security, and troubleshooting",
+"Hiding all activity",
+"Routing packets",
+"Overclocking"
+],
+[
+"Which is a reason to combine logs with alerts?",
+"To respond quickly to suspicious events",
+"Alerts slow response",
+"To route networks",
+"To overclock"
+],
+[
+"An admin needs to know who deleted a shared file and when. Which accounting feature helps?",
+"System/audit logs",
+"A faster CPU",
+"A longer cable",
+"A bigger monitor"
+],
+[
+"A user wants to limit an app from tracking them constantly. What setting helps?",
+"Allow location only while using the app",
+"Always allow location",
+"Overclock the CPU",
+"Buy a longer cable"
+],
+[
+"A shared library PC shows the previous user's visited sites. What should have been done?",
+"Clear browser history / use private browsing",
+"Overclock the CPU",
+"Add a cable",
+"Upgrade the monitor"
+],
+[
+"Security sees many failed logins from one account overnight in the logs. What might this indicate?",
+"A possible brute-force attack attempt",
+"A faster CPU",
+"A cabling fault",
+"A bigger monitor"
+],
+[
+"A company must prove which employee approved a transaction. Which records help?",
+"Audit logs tied to unique user IDs",
+"Shared anonymous logins",
+"A faster CPU",
+"A longer cable"
+],
+{
+"q": "Which TWO are accounting/tracking records? (Select TWO.)",
+"correct": [
+"System logs",
+"Web browser history"
+],
+"wrong": [
+"A CPU core",
+"A network cable"
+]
+},
+{
+"q": "Which TWO are reasons to keep logs? (Select TWO.)",
+"correct": [
+"Accountability",
+"Intrusion detection"
+],
+"wrong": [
+"To route networks",
+"To overclock"
+]
+},
+{
+"q": "Which TWO are privacy concerns? (Select TWO.)",
+"correct": [
+"Always-on location tracking",
+"Exposed browser history"
+],
+"wrong": [
+"A matching hash",
+"A UPS"
+]
+},
+{
+"q": "Which TWO protect log integrity? (Select TWO.)",
+"correct": [
+"Restrict who can edit/read logs",
+"Centralize/secure log storage"
+],
+"wrong": [
+"Let anyone alter logs",
+"Disable logging"
+]
+},
+{
+"q": "Which TWO improve location privacy? (Select TWO.)",
+"correct": [
+"Allow location only while in use",
+"Disable location when not needed"
+],
+"wrong": [
+"Share with all apps always",
+"Post location publicly"
+]
+},
+{
+"q": "Which TWO reduce exposure of browsing data? (Select TWO.)",
+"correct": [
+"Clear history on shared PCs",
+"Use private/incognito mode"
+],
+"wrong": [
+"Leave history on shared PCs",
+"Sync history publicly"
+]
+},
+{
+"q": "Which TWO security signals appear in logs? (Select TWO.)",
+"correct": [
+"Repeated failed logins",
+"Unusual access times/locations"
+],
+"wrong": [
+"A valid routine backup",
+"A normal successful login"
+]
+},
+{
+"q": "Which TWO make logs useful forensically? (Select TWO.)",
+"correct": [
+"Timestamps",
+"Attribution to unique IDs"
+],
+"wrong": [
+"No times recorded",
+"Anonymous shared accounts"
+]
+},
+{
+"q": "Which TWO are reasons organizations log web usage? (Select TWO.)",
+"correct": [
+"Enforce acceptable use",
+"Detect threats"
+],
+"wrong": [
+"To overclock",
+"To cable devices"
+]
+},
+{
+"q": "Which TWO are true about incognito/private browsing? (Select TWO.)",
+"correct": [
+"Reduces locally stored history",
+"Does not stop all network/site tracking"
+],
+"wrong": [
+"Stops all tracking everywhere",
+"Routes networks"
+]
+}
+]

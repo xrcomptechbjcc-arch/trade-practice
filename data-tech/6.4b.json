@@ -1,0 +1,392 @@
+[
+[
+"What is data at rest?",
+"Stored data on a disk, device, or media",
+"Data moving over a network",
+"A cable type",
+"A CPU core"
+],
+[
+"What is file-level encryption?",
+"Encrypting individual files or folders",
+"Encrypting the whole disk only",
+"A cable type",
+"A CPU core"
+],
+[
+"What is disk-level (full-disk) encryption?",
+"Encrypting the entire drive's contents",
+"Encrypting one file only",
+"A cable type",
+"A CPU core"
+],
+[
+"What is mobile device encryption?",
+"Encrypting data stored on a phone/tablet",
+"Encrypting network traffic only",
+"A cable type",
+"A CPU core"
+],
+[
+"Why encrypt data at rest?",
+"To protect stored data if the device is lost/stolen",
+"To expose stored data",
+"To route networks",
+"To overclock"
+],
+[
+"Which is an example of full-disk encryption?",
+"BitLocker or FileVault",
+"A network cable",
+"A monitor",
+"A CPU core"
+],
+[
+"Which is a reason full-disk encryption is convenient?",
+"It protects everything automatically once set up",
+"You must encrypt each file manually",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason file-level encryption is flexible?",
+"You can protect only chosen sensitive files",
+"It must encrypt everything",
+"To route networks",
+"To overclock"
+],
+[
+"Why is mobile encryption important?",
+"Phones are easily lost and hold personal data",
+"Phones hold no data",
+"To route networks",
+"To overclock"
+],
+[
+"Which unlocks full-disk encryption at boot?",
+"A password/PIN or key (e.g., TPM-backed)",
+"Nothing",
+"A cable",
+"A monitor"
+],
+[
+"Why does at-rest encryption protect against theft?",
+"Stolen media is unreadable without the key",
+"Thieves can read it easily",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to encrypt USB/external drives?",
+"They're portable and easily lost",
+"They can't be lost",
+"To route networks",
+"To overclock"
+],
+[
+"What does a TPM help with?",
+"Securely storing encryption keys for disk encryption",
+"Cooling the CPU",
+"Routing networks",
+"Displaying video"
+],
+[
+"Why is at-rest encryption part of compliance?",
+"Regulations often require protecting stored sensitive data",
+"It's never required",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to encrypt laptops company-wide?",
+"Many are lost/stolen with sensitive data",
+"Laptops are never lost",
+"To route networks",
+"To overclock"
+],
+[
+"Why can file-level encryption complement full-disk?",
+"Extra protection for specific sensitive files",
+"It replaces all security",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason modern phones encrypt by default?",
+"To protect user data automatically",
+"To expose data",
+"To route networks",
+"To overclock"
+],
+[
+"Why protect the disk-encryption password/key?",
+"It's needed to decrypt the drive",
+"It's unnecessary",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason at-rest encryption doesn't protect running systems fully?",
+"Data is decrypted in memory while in use",
+"It protects memory too",
+"To route networks",
+"To overclock"
+],
+[
+"Why back up recovery keys for full-disk encryption?",
+"To regain access if the password is lost",
+"Recovery keys are useless",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to encrypt servers' stored data?",
+"They hold large volumes of sensitive data",
+"They hold nothing",
+"To route networks",
+"To overclock"
+],
+[
+"Why encrypt data on SD cards?",
+"They're removable and easily lost",
+"They can't be removed",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason full-disk encryption is transparent to users?",
+"It works automatically after unlock at boot",
+"Users encrypt each file manually",
+"To route networks",
+"To overclock"
+],
+[
+"Why is at-rest encryption a key mobile-device-management policy?",
+"To ensure lost devices don't leak data",
+"To leak data",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to encrypt databases at rest?",
+"Stored records may contain sensitive PII",
+"Records are never sensitive",
+"To route networks",
+"To overclock"
+],
+[
+"Why pair at-rest encryption with strong authentication?",
+"The unlock credential must be strong too",
+"Any credential is fine",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason file-level encryption helps sharing?",
+"Encrypt a file before sending or storing in the cloud",
+"It can't protect shared files",
+"To route networks",
+"To overclock"
+],
+[
+"Why does losing an encrypted device cause less worry?",
+"Data remains protected without the key",
+"Data is exposed instantly",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to verify encryption is actually enabled?",
+"A device may ship with it off",
+"It's always on",
+"To route networks",
+"To overclock"
+],
+[
+"Why encrypt removable backups stored offsite?",
+"They could be lost or stolen in transit",
+"They can't be lost",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason hardware-based encryption (SEDs) helps?",
+"Self-encrypting drives encrypt transparently in hardware",
+"They can't encrypt",
+"To route networks",
+"To overclock"
+],
+[
+"Why is at-rest encryption only one layer?",
+"It should combine with access control and in-transit encryption",
+"It's the only control needed",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to encrypt mobile app data stores?",
+"Apps may hold tokens/PII locally",
+"Apps store nothing",
+"To route networks",
+"To overclock"
+],
+[
+"Why does at-rest encryption matter for disposed drives?",
+"Old drives may still contain readable data if unencrypted",
+"Disposed drives are blank",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures data-at-rest encryption?",
+"Encrypt stored data at file, disk, or device level to protect it if lost/stolen",
+"Only encrypt network traffic",
+"Never encrypt storage",
+"Route networks"
+],
+[
+"A stolen company laptop had BitLocker enabled. What protects its data?",
+"Full-disk encryption makes data unreadable",
+"A longer cable",
+"Overclocking",
+"A bigger screen"
+],
+[
+"A user wants to protect just a few sensitive files, not the whole drive. What fits?",
+"File-level encryption",
+"Disabling encryption",
+"A longer cable",
+"Overclocking"
+],
+[
+"An employee loses a phone with personal data. What should have protected it?",
+"Mobile device encryption (plus a passcode)",
+"A longer cable",
+"Overclocking",
+"A bigger screen"
+],
+[
+"IT must ensure lost external drives don't leak data. What should they require?",
+"Encryption on all external/removable drives",
+"Longer cables",
+"Overclocking",
+"Bigger monitors"
+],
+[
+"A user forgot their disk password but saved the recovery key. What happens?",
+"They can unlock the drive with the recovery key",
+"Data is lost forever",
+"The CPU resets",
+"The cable fails"
+],
+{
+"q": "Which TWO are at-rest encryption levels? (Select TWO.)",
+"correct": [
+"File-level",
+"Disk-level (full-disk)"
+],
+"wrong": [
+"Network routing",
+"Overclocking"
+]
+},
+{
+"q": "Which TWO are full-disk encryption tools? (Select TWO.)",
+"correct": [
+"BitLocker",
+"FileVault"
+],
+"wrong": [
+"A network cable",
+"A monitor"
+]
+},
+{
+"q": "Which TWO are reasons to encrypt at rest? (Select TWO.)",
+"correct": [
+"Protect lost/stolen devices",
+"Meet compliance requirements"
+],
+"wrong": [
+"To route networks",
+"To overclock"
+]
+},
+{
+"q": "Which TWO need at-rest encryption most? (Select TWO.)",
+"correct": [
+"Laptops",
+"Removable/external drives"
+],
+"wrong": [
+"A spare cable",
+"A mouse pad"
+]
+},
+{
+"q": "Which TWO support disk encryption keys? (Select TWO.)",
+"correct": [
+"A TPM chip",
+"A strong password/PIN"
+],
+"wrong": [
+"A network cable",
+"A monitor"
+]
+},
+{
+"q": "Which TWO are true about at-rest limits? (Select TWO.)",
+"correct": [
+"In-use data is decrypted in memory",
+"It's one layer among several"
+],
+"wrong": [
+"It protects running memory fully",
+"It's the only control needed"
+]
+},
+{
+"q": "Which TWO protect against data lockout? (Select TWO.)",
+"correct": [
+"Back up recovery keys",
+"Store keys securely"
+],
+"wrong": [
+"Lose the key",
+"Share keys publicly"
+]
+},
+{
+"q": "Which TWO are mobile at-rest practices? (Select TWO.)",
+"correct": [
+"Enable device encryption",
+"Set a strong passcode"
+],
+"wrong": [
+"Disable encryption",
+"Use no lock"
+]
+},
+{
+"q": "Which TWO complement at-rest encryption? (Select TWO.)",
+"correct": [
+"Strong authentication",
+"In-transit encryption"
+],
+"wrong": [
+"Open access",
+"Plaintext storage"
+]
+},
+{
+"q": "Which TWO situations show at-rest value? (Select TWO.)",
+"correct": [
+"A stolen encrypted laptop",
+"A lost encrypted phone"
+],
+"wrong": [
+"Routing packets",
+"Overclocking"
+]
+}
+]

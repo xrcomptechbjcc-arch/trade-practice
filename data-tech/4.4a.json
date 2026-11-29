@@ -1,0 +1,392 @@
+[
+[
+"What is pseudocode?",
+"A plain-language outline of program logic, not real code",
+"Compiled machine code",
+"A network cable",
+"A CPU core"
+],
+[
+"What is a flowchart?",
+"A diagram of a process using shapes and arrows",
+"A line of real code",
+"A network cable",
+"A CPU core"
+],
+[
+"What are comments in code?",
+"Notes for humans that the program ignores when running",
+"Executable instructions",
+"Network cables",
+"CPU cores"
+],
+[
+"What are object-oriented methods (as an organizing technique)?",
+"Structuring code around objects with data and behavior",
+"Avoiding all structure",
+"A cable",
+"A CPU core"
+],
+[
+"Which is a reason to write pseudocode first?",
+"Plan logic before writing real code",
+"To skip planning",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason flowcharts help?",
+"They visualize the flow of a process/decision",
+"They hide the process",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to add comments?",
+"Explain why code does something for future readers",
+"To slow the program",
+"To route networks",
+"To overclock"
+],
+[
+"Which shape in a flowchart represents a decision?",
+"A diamond",
+"A rectangle only",
+"A cable",
+"A CPU"
+],
+[
+"Which flowchart shape represents a process/step?",
+"A rectangle",
+"A diamond",
+"A cable",
+"A CPU"
+],
+[
+"Which is true about documentation?",
+"It describes how code/software works for users or developers",
+"It is executable code",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason pseudocode is language-agnostic?",
+"It focuses on logic, not a specific syntax",
+"It uses one language only",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a benefit of good documentation?",
+"Easier onboarding and maintenance",
+"Harder maintenance",
+"Routing networks",
+"Overclocking"
+],
+[
+"Which is true about comments and execution?",
+"The program ignores comments at runtime",
+"Comments run as code",
+"Comments route networks",
+"Comments are cables"
+],
+[
+"Which is a reason flowcharts aid communication?",
+"Non-programmers can follow the logic visually",
+"Only experts can read them",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to break a program into objects/methods?",
+"Organize complex code into manageable parts",
+"Make it one huge block",
+"Route networks",
+"Overclock"
+],
+[
+"Which is a reason too many comments can be bad?",
+"Redundant comments add clutter; code should be clear too",
+"Comments are always needed everywhere",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about pseudocode and syntax errors?",
+"It isn't run, so exact syntax doesn't matter",
+"It must compile",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which flowchart element shows start/end?",
+"A terminator (oval/rounded) shape",
+"A diamond",
+"A cable",
+"A CPU"
+],
+[
+"Which is a reason to document function inputs/outputs?",
+"So others can use the function correctly",
+"To hide usage",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about arrows in a flowchart?",
+"They show the direction/order of flow",
+"They store data",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to use meaningful comments?",
+"Explain intent, not just restate the code",
+"Restate every line",
+"Route networks",
+"Overclock"
+],
+[
+"Which is a reason pseudocode helps teams?",
+"Agree on logic before implementation",
+"Avoid agreement",
+"Route networks",
+"Overclock"
+],
+[
+"Which is true about OO organization and maintenance?",
+"Related data and behavior grouped eases changes",
+"It scatters everything",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason flowcharts precede coding sometimes?",
+"Map the logic/decisions before writing code",
+"Skip planning",
+"Route networks",
+"Overclock"
+],
+[
+"Which is true about documentation staying updated?",
+"Outdated docs can mislead; keep them current",
+"Docs never go stale",
+"Docs route networks",
+"Docs are cables"
+],
+[
+"Which is a reason comments help debugging?",
+"They clarify tricky logic for whoever fixes it",
+"They hide logic",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about pseudocode readability?",
+"It reads close to plain English with logic steps",
+"It is pure binary",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason flowcharts show decision branches?",
+"Different paths follow yes/no outcomes",
+"There are no paths",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason documentation includes examples?",
+"Examples show how to use the software/API",
+"Examples hide usage",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about combining these techniques?",
+"Pseudocode, flowcharts, comments, and OO together aid clarity",
+"They conflict and can't combine",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to design before coding?",
+"Catch logic issues early and save rework",
+"Increase rework",
+"Route networks",
+"Overclock"
+],
+[
+"Which is true about a flowchart's input/output shape?",
+"A parallelogram often represents input/output",
+"A diamond represents it",
+"A cable represents it",
+"A CPU represents it"
+],
+[
+"Which is a reason comments should be kept accurate?",
+"Wrong comments mislead readers worse than none",
+"Comments can't mislead",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about OO methods as organization?",
+"They encapsulate behavior with related data",
+"They separate behavior from all data",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason pseudocode eases translation to code?",
+"Logic is already worked out, so coding is straightforward",
+"It makes coding harder",
+"It routes networks",
+"It is a cable"
+],
+[
+"A developer wants to plan a program's logic before coding in any language. What should they write?",
+"Pseudocode",
+"Compiled binary",
+"A cable diagram",
+"A GPU spec"
+],
+[
+"A team wants a visual of a login process with decision points. What should they make?",
+"A flowchart",
+"A spreadsheet of numbers",
+"A cable",
+"A GPU"
+],
+[
+"A new developer struggles to understand why code does something. What helps most?",
+"Clear comments and documentation",
+"Removing all notes",
+"A cable",
+"Overclocking"
+],
+[
+"A complex app is hard to maintain as one big script. What technique helps organize it?",
+"Object-oriented methods (objects grouping data/behavior)",
+"One larger script",
+"A cable",
+"A GPU"
+],
+[
+"Documentation hasn't been updated and now misleads users. What's the lesson?",
+"Keep documentation current with the software",
+"Never document",
+"Use a cable",
+"Overclock"
+],
+{
+"q": "Which TWO are organizational/documentation techniques? (Select TWO.)",
+"correct": [
+"Pseudocode",
+"Flowcharts"
+],
+"wrong": [
+"Network routing",
+"Overclocking"
+]
+},
+{
+"q": "Which TWO are true about comments? (Select TWO.)",
+"correct": [
+"Explain code for humans",
+"Ignored at runtime"
+],
+"wrong": [
+"Run as instructions",
+"Route networks"
+]
+},
+{
+"q": "Which TWO flowchart shapes are common? (Select TWO.)",
+"correct": [
+"Diamond (decision)",
+"Rectangle (process)"
+],
+"wrong": [
+"Cable (data)",
+"CPU (start)"
+]
+},
+{
+"q": "Which TWO benefits do flowcharts offer? (Select TWO.)",
+"correct": [
+"Visualize process flow",
+"Communicate logic to non-coders"
+],
+"wrong": [
+"Route networks",
+"Overclock"
+]
+},
+{
+"q": "Which TWO are reasons to use pseudocode? (Select TWO.)",
+"correct": [
+"Plan logic before coding",
+"Language-agnostic design"
+],
+"wrong": [
+"Compile to machine code",
+"Route networks"
+]
+},
+{
+"q": "Which TWO are good documentation practices? (Select TWO.)",
+"correct": [
+"Keep it current",
+"Include examples"
+],
+"wrong": [
+"Let it go stale",
+"Hide usage"
+]
+},
+{
+"q": "Which TWO describe OO as organization? (Select TWO.)",
+"correct": [
+"Groups data and behavior",
+"Modularizes complex code"
+],
+"wrong": [
+"Scatters related code",
+"Routes networks"
+]
+},
+{
+"q": "Which TWO are reasons to plan/design first? (Select TWO.)",
+"correct": [
+"Catch logic issues early",
+"Reduce rework"
+],
+"wrong": [
+"Increase rework",
+"Route networks"
+]
+},
+{
+"q": "Which TWO are true about comments' quality? (Select TWO.)",
+"correct": [
+"Explain intent, not restate code",
+"Keep them accurate"
+],
+"wrong": [
+"Comment every trivial line",
+"Let them go wrong"
+]
+},
+{
+"q": "Which TWO flowchart elements show flow/terminals? (Select TWO.)",
+"correct": [
+"Arrows (flow direction)",
+"Ovals (start/end)"
+],
+"wrong": [
+"Diamonds for start",
+"Rectangles for decisions"
+]
+}
+]

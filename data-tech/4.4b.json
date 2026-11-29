@@ -1,0 +1,392 @@
+[
+[
+"What is branching in programming?",
+"Choosing different code paths based on conditions",
+"Repeating code",
+"A network cable",
+"A CPU core"
+],
+[
+"What is looping in programming?",
+"Repeating a block of code multiple times",
+"Choosing a path once",
+"A network cable",
+"A CPU core"
+],
+[
+"Which statement is used for branching?",
+"if / else",
+"for only",
+"A cable",
+"A CPU"
+],
+[
+"Which statement is used for looping?",
+"for or while",
+"if only",
+"A cable",
+"A CPU"
+],
+[
+"Which is a reason to use branching?",
+"Run different code depending on a condition",
+"Always run the same code",
+"Route networks",
+"Overclock"
+],
+[
+"Which is a reason to use a loop?",
+"Avoid repeating the same code manually",
+"Repeat code by hand",
+"Route networks",
+"Overclock"
+],
+[
+"Which is true about an if-statement?",
+"Its block runs only if the condition is true",
+"It always runs",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is true about a while loop?",
+"It repeats while its condition remains true",
+"It runs once only",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is true about a for loop?",
+"It typically repeats a set number of times",
+"It never repeats",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a risk of a loop with a condition that never becomes false?",
+"An infinite loop that never stops",
+"It stops immediately",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is true about else in branching?",
+"It runs when the if-condition is false",
+"It runs when the condition is true",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to combine conditions in branching?",
+"To test multiple requirements with AND/OR",
+"To test nothing",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about iterating over a list with a loop?",
+"The loop processes each item in turn",
+"It skips all items",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to use else-if (elif) chains?",
+"Handle several distinct conditions in order",
+"Handle only one condition ever",
+"Route networks",
+"Overclock"
+],
+[
+"Which is true about a loop counter?",
+"It tracks how many times the loop has run",
+"It never changes",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to ensure a loop can end?",
+"To prevent infinite loops that hang the program",
+"To cause hangs",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about nested loops?",
+"A loop inside another loop (e.g., for a grid)",
+"Loops can't nest",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason branching is fundamental?",
+"Programs must make decisions to behave correctly",
+"Programs never decide",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about a condition in an if-statement?",
+"It evaluates to true or false",
+"It evaluates to text only",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason loops are efficient?",
+"They repeat logic without rewriting it",
+"They force rewriting",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about a 'break' in a loop?",
+"It exits the loop early",
+"It restarts the program",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is true about 'continue' in a loop?",
+"It skips to the next iteration",
+"It ends the program",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to use a for loop over a while loop sometimes?",
+"When the number of iterations is known",
+"When it's unknown only",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to use a while loop over a for loop sometimes?",
+"When repeating until a condition changes, count unknown",
+"When the count is fixed only",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about decision logic and user input?",
+"Branching can respond differently to different inputs",
+"It ignores input",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason nested branching is used?",
+"To handle conditions within conditions",
+"To handle no conditions",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about looping through an array's indices?",
+"A counter from 0 to length-1 accesses each element",
+"It accesses none",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to keep conditions clear?",
+"Readable conditions reduce logic bugs",
+"Confusing conditions are better",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about an if with no else?",
+"If false, nothing in that block runs",
+"It always runs the block",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to validate loop bounds?",
+"To avoid running past valid data (errors)",
+"To cause errors",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about switch/case (a branching form)?",
+"It selects a path based on a value's cases",
+"It loops forever",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason loops pair with arrays/collections?",
+"To process each element systematically",
+"To ignore elements",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about combining branching and looping?",
+"A loop can contain branching to decide per iteration",
+"They can't combine",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason logic concepts are fundamental to programming?",
+"Branching and looping control program behavior",
+"They have no role",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about a condition that is always true in a loop?",
+"The loop may never stop unless broken out of",
+"It stops immediately",
+"It routes networks",
+"It is a cable"
+],
+[
+"A program must show 'pass' if score >= 60, else 'fail'. Which concept is this?",
+"Branching (if/else)",
+"Looping",
+"A cable",
+"A GPU"
+],
+[
+"A program must print numbers 1 through 10. Which concept fits?",
+"A loop (for)",
+"A single if",
+"A cable",
+"A GPU"
+],
+[
+"A program freezes and never finishes a repeating section. What likely happened?",
+"An infinite loop (condition never false)",
+"A single if ran",
+"The CPU unplugged",
+"A cable fault"
+],
+[
+"A program must process every item in a shopping list. Which concept fits?",
+"A loop over the list",
+"A single branch",
+"A cable",
+"A GPU"
+],
+[
+"Within a loop, different actions are needed depending on each item. What combines to do this?",
+"A loop containing branching (if/else)",
+"Only branching, no loop",
+"A cable",
+"A GPU"
+],
+{
+"q": "Which TWO are core logic concepts? (Select TWO.)",
+"correct": [
+"Branching",
+"Looping"
+],
+"wrong": [
+"Network routing",
+"Overclocking"
+]
+},
+{
+"q": "Which TWO implement branching? (Select TWO.)",
+"correct": [
+"if/else",
+"switch/case"
+],
+"wrong": [
+"for loop",
+"while loop"
+]
+},
+{
+"q": "Which TWO implement looping? (Select TWO.)",
+"correct": [
+"for loop",
+"while loop"
+],
+"wrong": [
+"if/else",
+"switch/case"
+]
+},
+{
+"q": "Which TWO are reasons to use branching? (Select TWO.)",
+"correct": [
+"Make decisions",
+"Run different code per condition"
+],
+"wrong": [
+"Repeat code",
+"Route networks"
+]
+},
+{
+"q": "Which TWO are reasons to use loops? (Select TWO.)",
+"correct": [
+"Repeat actions efficiently",
+"Process each item in a collection"
+],
+"wrong": [
+"Decide a path once",
+"Route networks"
+]
+},
+{
+"q": "Which TWO relate to loop control? (Select TWO.)",
+"correct": [
+"break (exit early)",
+"continue (skip iteration)"
+],
+"wrong": [
+"if (decide)",
+"switch (branch)"
+]
+},
+{
+"q": "Which TWO risks/concerns involve loops? (Select TWO.)",
+"correct": [
+"Infinite loops",
+"Out-of-range iteration"
+],
+"wrong": [
+"Making a single decision",
+"Routing networks"
+]
+},
+{
+"q": "Which TWO are true about conditions? (Select TWO.)",
+"correct": [
+"They evaluate to true/false",
+"They drive branching/looping"
+],
+"wrong": [
+"They store text only",
+"They route networks"
+]
+},
+{
+"q": "Which TWO contrast for and while loops? (Select TWO.)",
+"correct": [
+"for suits a known count",
+"while suits unknown count until a condition changes"
+],
+"wrong": [
+"for suits unknown count",
+"while suits fixed counts only"
+]
+},
+{
+"q": "Which TWO combine in real programs? (Select TWO.)",
+"correct": [
+"Loops containing branching",
+"Branching that calls loops"
+],
+"wrong": [
+"Logic that never decides",
+"Logic that never repeats"
+]
+}
+]

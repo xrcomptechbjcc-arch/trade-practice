@@ -1,0 +1,392 @@
+[
+[
+"What are permissions?",
+"Rules defining what actions a user can perform on resources",
+"A way to prove identity",
+"A cable type",
+"A CPU core"
+],
+[
+"What is the least privilege model?",
+"Granting only the access needed to do a job",
+"Granting everyone admin",
+"A cable type",
+"A CPU core"
+],
+[
+"Which is a reason to use least privilege?",
+"To limit damage if an account is compromised",
+"To maximize access",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a typical file permission?",
+"Read, write, or execute",
+"Overclock",
+"Cable",
+"Ping"
+],
+[
+"Which is true about authorization vs authentication?",
+"Authorization sets access; authentication proves identity",
+"They are the same",
+"Both route networks",
+"Both are cables"
+],
+[
+"Which is a reason to avoid giving all users admin rights?",
+"It increases risk if any account is abused/compromised",
+"It improves security",
+"To route networks",
+"To overclock"
+],
+[
+"Which is role-based access control (RBAC)?",
+"Permissions assigned via roles users belong to",
+"Random permissions",
+"A cable standard",
+"A CPU feature"
+],
+[
+"Which is a reason to review permissions regularly?",
+"To remove access no longer needed",
+"Permissions never change",
+"To route networks",
+"To overclock"
+],
+[
+"Which is 'privilege creep'?",
+"Accumulating unneeded access over time",
+"Losing all access",
+"A cable issue",
+"A CPU feature"
+],
+[
+"Which follows least privilege for a new intern?",
+"Give only the access their tasks require",
+"Give full admin",
+"Give domain admin",
+"Give everything"
+],
+[
+"Which is a reason permissions are set on folders?",
+"To control who can read/modify their contents",
+"To route networks",
+"To overclock",
+"They are cables"
+],
+[
+"Which is true about inheritance of permissions?",
+"Subfolders can inherit parent folder permissions",
+"Permissions never inherit",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to use groups for permissions?",
+"Easier to manage access for many users at once",
+"Harder management",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a least-privilege practice for admins?",
+"Use a standard account for daily work, admin only when needed",
+"Always stay logged in as admin",
+"Share admin passwords",
+"Disable logging"
+],
+[
+"Which is a reason to revoke access at offboarding?",
+"Former users shouldn't retain access",
+"They should keep access",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about read vs write permission?",
+"Read allows viewing; write allows changing",
+"They are identical",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to deny by default?",
+"Grant access explicitly only where needed",
+"Allow everything by default",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a risk of excessive permissions?",
+"A compromised account can do more harm",
+"Less harm",
+"No effect",
+"Faster CPU"
+],
+[
+"Which is true about execute permission?",
+"It allows running a file/program",
+"It only allows viewing",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to separate duties?",
+"No single user should control a whole sensitive process",
+"One user should do everything",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason least privilege helps compliance?",
+"It demonstrates controlled, minimal access",
+"It shows uncontrolled access",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about permission auditing?",
+"It verifies who has access to what",
+"It can't verify access",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to limit write/delete rights?",
+"To protect data integrity from accidental/malicious changes",
+"To encourage changes",
+"To route networks",
+"To overclock"
+],
+[
+"Which fits least privilege for a help-desk role?",
+"Reset passwords but not access financial records",
+"Full domain admin",
+"Access to everything",
+"Database owner"
+],
+[
+"Which is true about shared drives and permissions?",
+"Set permissions so only the right teams access data",
+"Open to everyone always",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to document access decisions?",
+"To justify and review who was granted what",
+"Documentation is pointless",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a least-privilege approach to app permissions?",
+"Grant apps only the data/features they require",
+"Grant apps everything",
+"Route networks",
+"Overclock"
+],
+[
+"Which is true about elevated (admin) privileges?",
+"They can change system settings and other users' data",
+"They can't change anything",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to use time-limited access?",
+"Access expires when no longer needed",
+"Access should never expire",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason least privilege reduces malware spread?",
+"Limited rights restrict what malware can do",
+"It helps malware spread",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about owner vs user permissions?",
+"Owners may have broader control than standard users",
+"They are always identical",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason to restrict permission-granting ability?",
+"To prevent users from escalating their own access",
+"To allow self-escalation",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a least-privilege database practice?",
+"Give apps only the queries/tables they need",
+"Give apps full admin",
+"Route networks",
+"Overclock"
+],
+[
+"Which best captures authorization?",
+"Defining and enforcing what each identity may do, minimally",
+"Proving identity only",
+"Routing packets",
+"Overclocking"
+],
+[
+"Which is a reason to combine least privilege with monitoring?",
+"Detect misuse of the access that is granted",
+"Monitoring is useless",
+"To route networks",
+"To overclock"
+],
+[
+"A new employee only needs to view reports, not edit them. Which permission fits least privilege?",
+"Read-only access",
+"Full admin",
+"Delete rights",
+"Owner rights"
+],
+[
+"An IT admin browses the web while logged in as domain admin. What's the least-privilege fix?",
+"Use a standard account for daily tasks",
+"Stay as admin",
+"Share the admin password",
+"Disable logging"
+],
+[
+"An employee changes roles and keeps old access plus new. What problem is this?",
+"Privilege creep",
+"Least privilege",
+"A cable fault",
+"Overclocking"
+],
+[
+"A departing worker still has active accounts a week later. What should have happened?",
+"Access revoked at offboarding",
+"Access expanded",
+"Nothing",
+"A CPU upgrade"
+],
+[
+"An app requests access to all files but only needs one folder. What principle applies?",
+"Grant least privilege—only the needed folder",
+"Grant all files",
+"Grant admin",
+"Overclock"
+],
+{
+"q": "Which TWO describe least privilege? (Select TWO.)",
+"correct": [
+"Grant only needed access",
+"Reduce impact of compromise"
+],
+"wrong": [
+"Give everyone admin",
+"Expand access freely"
+]
+},
+{
+"q": "Which TWO are common permissions? (Select TWO.)",
+"correct": [
+"Read",
+"Write"
+],
+"wrong": [
+"Overclock",
+"Ping"
+]
+},
+{
+"q": "Which TWO help manage authorization at scale? (Select TWO.)",
+"correct": [
+"Groups",
+"Roles (RBAC)"
+],
+"wrong": [
+"Random grants",
+"Shared admin"
+]
+},
+{
+"q": "Which TWO are least-privilege practices? (Select TWO.)",
+"correct": [
+"Deny by default",
+"Review/revoke unused access"
+],
+"wrong": [
+"Grant admin to all",
+"Never review access"
+]
+},
+{
+"q": "Which TWO reduce privilege creep? (Select TWO.)",
+"correct": [
+"Regular access reviews",
+"Revoke old access on role change"
+],
+"wrong": [
+"Keep all past access",
+"Never audit"
+]
+},
+{
+"q": "Which TWO are risks of excessive permissions? (Select TWO.)",
+"correct": [
+"Greater breach impact",
+"Easier malware spread"
+],
+"wrong": [
+"Less harm on compromise",
+"Better containment"
+]
+},
+{
+"q": "Which TWO support secure admin practice? (Select TWO.)",
+"correct": [
+"Standard account for daily work",
+"Elevate only when needed"
+],
+"wrong": [
+"Always stay admin",
+"Share admin passwords"
+]
+},
+{
+"q": "Which TWO should happen at offboarding? (Select TWO.)",
+"correct": [
+"Revoke accounts/access",
+"Disable credentials"
+],
+"wrong": [
+"Keep access active",
+"Expand permissions"
+]
+},
+{
+"q": "Which TWO describe authorization? (Select TWO.)",
+"correct": [
+"Defines allowed actions",
+"Enforces least privilege"
+],
+"wrong": [
+"Proves identity",
+"Routes packets"
+]
+},
+{
+"q": "Which TWO pair well with least privilege? (Select TWO.)",
+"correct": [
+"Monitoring/auditing access",
+"Separation of duties"
+],
+"wrong": [
+"Open shares to all",
+"Self-service escalation"
+]
+}
+]

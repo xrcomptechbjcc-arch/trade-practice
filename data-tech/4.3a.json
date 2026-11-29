@@ -1,0 +1,392 @@
+[
+[
+"What is a variable?",
+"A named storage location whose value can change",
+"A value that never changes",
+"A network cable",
+"A CPU core"
+],
+[
+"What is a constant?",
+"A named value that does not change once set",
+"A value that changes freely",
+"A network cable",
+"A CPU core"
+],
+[
+"What is an identifier in programming?",
+"A name given to a variable, constant, function, etc.",
+"A network cable",
+"A CPU core",
+"A monitor"
+],
+[
+"Which is a reason to use a variable?",
+"To store and reuse data that may change",
+"To store nothing",
+"To route networks",
+"To overclock the CPU"
+],
+[
+"Which is a reason to use a constant?",
+"To store a fixed value like PI that shouldn't change",
+"To store changing data",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a good variable name practice?",
+"Use descriptive names like 'totalPrice'",
+"Use single random letters always",
+"Use spaces and symbols",
+"Use a cable"
+],
+[
+"Which is true about assigning a value to a variable?",
+"The variable then holds that value until changed",
+"The value can never be read",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is true about a constant's value after assignment?",
+"It remains the same for the program's run",
+"It changes each line",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason identifiers have naming rules?",
+"Languages restrict characters/format for valid names",
+"Any characters are always allowed",
+"Names route networks",
+"Names are cables"
+],
+[
+"Which is a reason descriptive identifiers help?",
+"Code is easier to read and maintain",
+"Code is harder to read",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about variable scope?",
+"Where a variable is accessible in the code",
+"Its color",
+"Its network route",
+"Its cable"
+],
+[
+"Which is a reason to prefer constants for fixed config?",
+"Prevent accidental changes to important values",
+"Allow accidental changes",
+"Route networks",
+"Overclock"
+],
+[
+"Which is true about declaring a variable?",
+"It introduces the name (and often a type) for use",
+"It deletes the program",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason naming conventions matter in teams?",
+"Consistent names make shared code clearer",
+"Random names are clearer",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about a variable storing user input?",
+"It can hold whatever value the user provides",
+"It never changes",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason constants improve clarity?",
+"A name like MAX_USERS explains a magic number",
+"Numbers are always clear",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about case sensitivity in many languages?",
+"'Total' and 'total' may be different identifiers",
+"Case never matters",
+"Identifiers route networks",
+"Identifiers are cables"
+],
+[
+"Which is a reason to avoid reserved keywords as names?",
+"They have special meaning and can't be used as identifiers",
+"They are the best names",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about a variable's value changing over time?",
+"It can be updated as the program runs",
+"It is fixed forever",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to initialize variables?",
+"To give them a starting value before use",
+"To leave them undefined always",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about constants and magic numbers?",
+"Constants replace unexplained literal numbers with names",
+"They add more magic numbers",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason identifiers can't start with a digit in many languages?",
+"Naming rules require starting with a letter or underscore",
+"Digits are required first",
+"Names route networks",
+"Names are cables"
+],
+[
+"Which is true about a well-named boolean variable?",
+"A name like isReady conveys its true/false meaning",
+"A name conveys nothing",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to keep variable scope small?",
+"Reduces bugs by limiting where it can be changed",
+"Increases bugs",
+"Routes networks",
+"Is a cable"
+],
+[
+"Which is true about reassigning a constant?",
+"It is typically not allowed and causes an error",
+"It is always allowed",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to use meaningful identifiers in long programs?",
+"They make large codebases understandable",
+"They confuse everyone",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about a variable and its data type?",
+"It stores values of a certain type (e.g., int, string)",
+"It stores no type",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason constants are often written in UPPER_CASE?",
+"A convention signaling the value won't change",
+"It changes the value",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is true about using a variable before declaring it?",
+"It often causes an error in many languages",
+"It always works fine",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to choose clear identifiers over comments alone?",
+"Self-explaining names reduce the need for comments",
+"Names can't explain anything",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about a counter variable in a loop?",
+"It changes each iteration to track progress",
+"It never changes",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason constants aid maintenance?",
+"Change the value in one place to update everywhere it's used",
+"You must change it everywhere manually",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about identifiers and readability?",
+"Good names make intent obvious",
+"Names hide intent",
+"Names route networks",
+"Names are cables"
+],
+[
+"Which is a reason to avoid single-letter names generally?",
+"They can obscure a variable's purpose",
+"They always clarify purpose",
+"They route networks",
+"They are cables"
+],
+[
+"Which best captures identifiers (variables and constants)?",
+"Named storage for data; variables change, constants don't",
+"Both change freely",
+"Both never change",
+"Both are cables"
+],
+[
+"A program tracks a running score that increases during play. Which should store it?",
+"A variable",
+"A constant",
+"A cable",
+"A GPU"
+],
+[
+"A program needs the fixed value of PI used in formulas. Which should store it?",
+"A constant",
+"A variable that changes",
+"A cable",
+"A GPU"
+],
+[
+"A developer sees the number 100 scattered in code as a user limit. What improves clarity?",
+"Define a constant MAX_USERS = 100",
+"Leave the magic numbers",
+"Use a cable",
+"Overclock the CPU"
+],
+[
+"Code errors because a name is used before it's declared. What's the fix?",
+"Declare/initialize the variable before using it",
+"Use it anyway",
+"Replace the CPU",
+"Crimp a cable"
+],
+[
+"A teammate can't tell what a variable 'x' is for. What helps?",
+"Rename it descriptively (e.g., 'totalPrice')",
+"Keep it as 'x'",
+"Add a cable",
+"Overclock"
+],
+{
+"q": "Which TWO are identifiers? (Select TWO.)",
+"correct": [
+"A variable name",
+"A constant name"
+],
+"wrong": [
+"A network cable",
+"A CPU core"
+]
+},
+{
+"q": "Which TWO contrast variables and constants? (Select TWO.)",
+"correct": [
+"Variables can change",
+"Constants stay fixed"
+],
+"wrong": [
+"Variables stay fixed",
+"Constants change freely"
+]
+},
+{
+"q": "Which TWO are good naming practices? (Select TWO.)",
+"correct": [
+"Descriptive names",
+"Consistent conventions"
+],
+"wrong": [
+"Random single letters",
+"Reserved keywords"
+]
+},
+{
+"q": "Which TWO are reasons to use constants? (Select TWO.)",
+"correct": [
+"Prevent accidental changes",
+"Name magic numbers"
+],
+"wrong": [
+"Store changing data",
+"Route networks"
+]
+},
+{
+"q": "Which TWO are true about variables? (Select TWO.)",
+"correct": [
+"Hold changeable data",
+"Have a scope"
+],
+"wrong": [
+"Never change",
+"Are cables"
+]
+},
+{
+"q": "Which TWO are identifier naming rules (common)? (Select TWO.)",
+"correct": [
+"Can't start with a digit",
+"Can't be a reserved keyword"
+],
+"wrong": [
+"Can include spaces freely",
+"Must be single letters"
+]
+},
+{
+"q": "Which TWO improve code readability? (Select TWO.)",
+"correct": [
+"Meaningful identifiers",
+"Named constants for magic numbers"
+],
+"wrong": [
+"Single-letter names",
+"Unexplained literals"
+]
+},
+{
+"q": "Which TWO are true about constants? (Select TWO.)",
+"correct": [
+"Value fixed after assignment",
+"Often UPPER_CASE by convention"
+],
+"wrong": [
+"Change each line",
+"Are cables"
+]
+},
+{
+"q": "Which TWO relate to variable use? (Select TWO.)",
+"correct": [
+"Initialize before use",
+"Keep scope small"
+],
+"wrong": [
+"Use before declaring",
+"Give random names"
+]
+},
+{
+"q": "Which TWO are reasons to pick variable vs constant? (Select TWO.)",
+"correct": [
+"Variable for changing data",
+"Constant for fixed values"
+],
+"wrong": [
+"Variable for fixed values",
+"Constant for changing data"
+]
+}
+]

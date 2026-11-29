@@ -1,0 +1,392 @@
+[
+[
+"What is Big Data?",
+"Extremely large, complex datasets beyond traditional tools",
+"A small text file",
+"A network cable",
+"A CPU core"
+],
+[
+"Which is one of the classic 'V's of Big Data?",
+"Volume (amount of data)",
+"Voltage",
+"VGA",
+"A cable"
+],
+[
+"Which 'V' refers to the speed of data generation?",
+"Velocity",
+"Volume",
+"VGA",
+"A cable"
+],
+[
+"Which 'V' refers to different types/formats of data?",
+"Variety",
+"Voltage",
+"VGA",
+"A cable"
+],
+[
+"Which is a reason traditional tools struggle with Big Data?",
+"Its size, speed, and variety exceed their capacity",
+"It is too small",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a source of Big Data?",
+"Sensors, social media, and transactions",
+"A single spreadsheet only",
+"A cable",
+"A GPU"
+],
+[
+"Which is a reason organizations analyze Big Data?",
+"To find insights not visible in smaller datasets",
+"To avoid insight",
+"To route networks",
+"To overclock"
+],
+[
+"Which 'V' refers to trustworthiness/quality of data?",
+"Veracity",
+"Voltage",
+"VGA",
+"A cable"
+],
+[
+"Which is a technology associated with Big Data processing?",
+"Distributed systems (e.g., Hadoop/Spark)",
+"A single floppy disk",
+"A cable",
+"A GPU alone"
+],
+[
+"Which is true about Big Data storage?",
+"It often uses scalable, distributed storage",
+"It fits on one small drive",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason Big Data includes unstructured data?",
+"Text, images, and video are common at scale",
+"Only tables exist",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a benefit of Big Data analytics?",
+"Patterns and trends across massive datasets",
+"No insight",
+"Routing networks",
+"Overclocking"
+],
+[
+"Which is a reason velocity matters?",
+"Fast-arriving data may need real-time processing",
+"Speed is irrelevant",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about Big Data and decision-making?",
+"It can power more informed, large-scale decisions",
+"It can't inform decisions",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a challenge of Big Data?",
+"Storing, processing, and securing huge volumes",
+"It is trivial to handle",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason data variety is challenging?",
+"Different formats require different handling",
+"All formats are the same",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about cloud and Big Data?",
+"Cloud platforms provide scalable Big Data resources",
+"Cloud can't handle Big Data",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a use of Big Data in business?",
+"Understanding customers and optimizing operations",
+"Ignoring customers",
+"Routing networks",
+"Overclocking"
+],
+[
+"Which is a reason veracity matters?",
+"Low-quality data at scale leads to poor insights",
+"Quality never matters",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about Big Data and privacy?",
+"Large personal datasets raise privacy/security concerns",
+"There are no concerns",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason Big Data uses parallel processing?",
+"To analyze huge volumes faster across many machines",
+"To slow analysis",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about Big Data value?",
+"Insight (the 'value' V) is the goal of handling the data",
+"There is no value",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason streaming data is part of Big Data?",
+"Continuous data (e.g., from IoT) arrives at high velocity",
+"Data never streams",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about analyzing social media data?",
+"It is large, varied, and fast — classic Big Data",
+"It is tiny and simple",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to secure Big Data?",
+"Large sensitive datasets are attractive targets",
+"Security isn't needed",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about Big Data and specialized skills?",
+"Data engineers/scientists help manage and analyze it",
+"No skills are needed",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to use data lakes for Big Data?",
+"They store large volumes of varied raw data",
+"They store tiny data only",
+"They route networks",
+"They are cables"
+],
+[
+"Which is true about Big Data growth?",
+"Data volumes keep increasing rapidly",
+"Data is shrinking",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason Big Data analytics can be predictive?",
+"Large histories improve forecasting models",
+"History is useless",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about combining Big Data sources?",
+"Integrating varied data can yield richer insights",
+"Integration never helps",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason Big Data requires governance?",
+"To manage quality, privacy, and access at scale",
+"Governance isn't needed",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about real-time Big Data use cases?",
+"Fraud detection and recommendations act on live data",
+"They can't use live data",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason the 'Vs' describe Big Data well?",
+"They capture its scale, speed, variety, and quality",
+"They describe cables",
+"They describe CPUs",
+"They are random"
+],
+[
+"Which best captures Big Data?",
+"Massive, fast, varied data needing special tools to gain value",
+"A tiny simple file",
+"A network cable",
+"A CPU core"
+],
+[
+"Which is a reason Big Data matters across industries?",
+"Healthcare, finance, retail, and more derive insights from it",
+"No industry uses it",
+"To route networks",
+"To overclock"
+],
+[
+"A company collects billions of sensor readings per day. Which concept applies?",
+"Big Data (high volume and velocity)",
+"A small spreadsheet",
+"A cable",
+"An overclock"
+],
+[
+"A dataset mixes text, images, and video at huge scale. Which 'V' is highlighted?",
+"Variety (and volume)",
+"Voltage",
+"VGA",
+"A cable"
+],
+[
+"A bank must detect fraud from live transactions instantly. Which Big Data trait is key?",
+"Velocity (real-time processing)",
+"Low volume",
+"A cable",
+"An overclock"
+],
+[
+"Analysts worry some of the huge dataset is inaccurate. Which 'V' is the concern?",
+"Veracity (data quality/trustworthiness)",
+"Voltage",
+"VGA",
+"A cable"
+],
+[
+"A firm needs scalable infrastructure to store and process petabytes. What fits?",
+"Distributed/cloud Big Data platforms",
+"One small hard drive",
+"A cable",
+"A single GPU"
+],
+{
+"q": "Which TWO are Big Data 'V's? (Select TWO.)",
+"correct": [
+"Volume",
+"Velocity"
+],
+"wrong": [
+"Voltage",
+"VGA"
+]
+},
+{
+"q": "Which TWO are Big Data sources? (Select TWO.)",
+"correct": [
+"Sensors/IoT",
+"Social media"
+],
+"wrong": [
+"A single floppy",
+"A cable"
+]
+},
+{
+"q": "Which TWO describe Big Data challenges? (Select TWO.)",
+"correct": [
+"Storing huge volumes",
+"Processing varied, fast data"
+],
+"wrong": [
+"Handling tiny data",
+"Routing networks"
+]
+},
+{
+"q": "Which TWO technologies help with Big Data? (Select TWO.)",
+"correct": [
+"Distributed frameworks (Hadoop/Spark)",
+"Cloud platforms"
+],
+"wrong": [
+"A single floppy",
+"A cable"
+]
+},
+{
+"q": "Which TWO are Big Data 'V's too? (Select TWO.)",
+"correct": [
+"Variety",
+"Veracity"
+],
+"wrong": [
+"Voltage",
+"A cable"
+]
+},
+{
+"q": "Which TWO are Big Data uses? (Select TWO.)",
+"correct": [
+"Customer insight",
+"Operational optimization"
+],
+"wrong": [
+"Ignoring data",
+"Routing networks"
+]
+},
+{
+"q": "Which TWO concerns arise with Big Data? (Select TWO.)",
+"correct": [
+"Privacy of large personal datasets",
+"Security of sensitive data"
+],
+"wrong": [
+"No concerns",
+"Too little data"
+]
+},
+{
+"q": "Which TWO store large varied data? (Select TWO.)",
+"correct": [
+"Data lakes",
+"Scalable distributed storage"
+],
+"wrong": [
+"A single small drive",
+"A cable"
+]
+},
+{
+"q": "Which TWO are real-time Big Data use cases? (Select TWO.)",
+"correct": [
+"Fraud detection",
+"Live recommendations"
+],
+"wrong": [
+"Offline-only reports",
+"Routing cables"
+]
+},
+{
+"q": "Which TWO support managing Big Data well? (Select TWO.)",
+"correct": [
+"Data governance",
+"Specialized data roles"
+],
+"wrong": [
+"No management",
+"Ignoring quality"
+]
+}
+]

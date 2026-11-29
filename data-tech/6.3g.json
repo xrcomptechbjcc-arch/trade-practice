@@ -1,0 +1,392 @@
+[
+[
+"What is password privacy?",
+"Keeping your passwords secret from others",
+"Sharing passwords openly",
+"A cable spec",
+"A CPU core"
+],
+[
+"Why not share your password with coworkers?",
+"It breaks accountability and can be misused",
+"Sharing is best practice",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a poor password-privacy habit?",
+"Writing passwords on a sticky note on the monitor",
+"Using a manager",
+"Keeping them secret",
+"Using MFA"
+],
+[
+"Why avoid typing passwords where others can see?",
+"Shoulder surfing can capture them",
+"It's always private",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason not to email passwords?",
+"Email can be intercepted or stored",
+"Email is always secure",
+"To route networks",
+"To overclock"
+],
+[
+"Why not reuse the same password others know?",
+"A known password isn't private or secure",
+"It's fine if others know",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a secure way to share a credential if required?",
+"A password manager's secure sharing feature",
+"A public chat message",
+"A sticky note",
+"An email in plaintext"
+],
+[
+"Why be cautious entering passwords on shared PCs?",
+"They may save or log your password",
+"They never store anything",
+"To route networks",
+"To overclock"
+],
+[
+"Which protects privacy when entering a PIN?",
+"Shield the keypad from view",
+"Announce it aloud",
+"Show your screen",
+"Overclock"
+],
+[
+"Why avoid saving passwords in a plain text file?",
+"Anyone with file access can read them",
+"It's encrypted automatically",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason IT won't ask for your password?",
+"Legitimate IT never needs your actual password",
+"IT always needs it",
+"To route networks",
+"To overclock"
+],
+[
+"Why log out on shared devices?",
+"To prevent others using your session",
+"To expose your session",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a privacy risk of browser-saved passwords on shared PCs?",
+"Others can view/use them",
+"They're private to you",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid dictating passwords over the phone?",
+"They can be overheard or recorded",
+"It's always private",
+"To route networks",
+"To overclock"
+],
+[
+"Which keeps a written backup password private?",
+"Store it in a locked safe, not on a desk",
+"Tape it to the monitor",
+"Post it publicly",
+"Email it"
+],
+[
+"Why not share streaming/app passwords widely?",
+"Each share increases exposure/misuse risk",
+"Sharing is risk-free",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to cover your screen at login?",
+"To block onlookers from seeing input",
+"To show it off",
+"To route networks",
+"To overclock"
+],
+[
+"Why change a password others have learned?",
+"It's no longer private or trustworthy",
+"It's still private",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to avoid auto-save prompts on public kiosks?",
+"The next user could access your accounts",
+"It's private to you",
+"To route networks",
+"To overclock"
+],
+[
+"Why keep recovery codes private?",
+"They can bypass normal login",
+"They're useless",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to use a privacy screen filter?",
+"To reduce shoulder surfing in public",
+"To broadcast your screen",
+"To route networks",
+"To overclock"
+],
+[
+"Why not store passwords in unsecured phone notes?",
+"Notes may sync/backup unencrypted",
+"They're always encrypted",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to be alert to fake login prompts?",
+"They try to capture your password",
+"They protect it",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid sharing a password 'just this once'?",
+"Once shared, you lose control of it",
+"It stays private",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to keep work passwords off personal devices?",
+"Personal devices may be less secure",
+"They're more secure always",
+"To route networks",
+"To overclock"
+],
+[
+"Why not let apps you don't trust store your passwords?",
+"They might leak or misuse them",
+"They always protect them",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to verify who's asking for credentials?",
+"Attackers impersonate support to steal them",
+"Everyone is trustworthy",
+"To route networks",
+"To overclock"
+],
+[
+"Why keep your master password unshared and secret?",
+"It protects your entire vault",
+"It can be public",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to clear saved passwords on a sold device?",
+"The new owner could access accounts",
+"They can't access them",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid screen-sharing while a password is visible?",
+"Viewers could capture it",
+"It stays hidden",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to use hidden/masked password fields?",
+"They prevent on-screen exposure",
+"They show the password",
+"To route networks",
+"To overclock"
+],
+[
+"Why not keep passwords in shared documents?",
+"Anyone with access can read them",
+"They're private there",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to lock your screen when away?",
+"To stop others accessing your logged-in accounts",
+"To expose them",
+"To route networks",
+"To overclock"
+],
+[
+"Why treat passwords like keys to your home?",
+"Giving them out risks unauthorized access",
+"They're meant to be shared",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures password privacy?",
+"Keep passwords secret, unseen, and unshared",
+"Share and display them freely",
+"Email them",
+"Post them"
+],
+[
+"A coworker asks for your login 'to save time.' What's the right response?",
+"Decline; passwords shouldn't be shared",
+"Give it to them",
+"Email it",
+"Write it down for them"
+],
+[
+"You notice a sticky note with a password on a monitor. What's the concern?",
+"Anyone passing by can see/use it",
+"It's perfectly private",
+"A cabling issue",
+"Overclocking"
+],
+[
+"At a public library PC, the browser offers to save your password. What should you do?",
+"Decline and log out when done",
+"Save it",
+"Share it",
+"Overclock"
+],
+[
+"A caller claims to be IT and needs your password to 'verify' you. What's the move?",
+"Refuse—IT never needs your password",
+"Give it",
+"Read it aloud",
+"Email it"
+],
+[
+"You think someone watched you type your password. What should you do?",
+"Change it promptly",
+"Do nothing",
+"Share it",
+"Overclock"
+],
+{
+"q": "Which TWO protect password privacy? (Select TWO.)",
+"correct": [
+"Keep passwords secret",
+"Shield input from onlookers"
+],
+"wrong": [
+"Post them on a note",
+"Email them"
+]
+},
+{
+"q": "Which TWO are poor privacy habits? (Select TWO.)",
+"correct": [
+"Sticky note on the monitor",
+"Emailing passwords in plaintext"
+],
+"wrong": [
+"Using a manager",
+"Using MFA"
+]
+},
+{
+"q": "Which TWO reduce shoulder surfing? (Select TWO.)",
+"correct": [
+"Privacy screen filters",
+"Shielding the keypad"
+],
+"wrong": [
+"Announcing passwords",
+"Screen sharing while typing"
+]
+},
+{
+"q": "Which TWO are true about sharing passwords? (Select TWO.)",
+"correct": [
+"It breaks accountability",
+"It loses control of the credential"
+],
+"wrong": [
+"It improves security",
+"It's recommended"
+]
+},
+{
+"q": "Which TWO should you do on shared/public PCs? (Select TWO.)",
+"correct": [
+"Decline to save passwords",
+"Log out when finished"
+],
+"wrong": [
+"Save passwords",
+"Stay logged in"
+]
+},
+{
+"q": "Which TWO are safe credential-handling steps? (Select TWO.)",
+"correct": [
+"Use a manager's secure sharing",
+"Store backups in a locked safe"
+],
+"wrong": [
+"Put them in shared docs",
+"Tape them to the monitor"
+]
+},
+{
+"q": "Which TWO signal a password may be exposed? (Select TWO.)",
+"correct": [
+"Someone watched you type it",
+"It was emailed in plaintext"
+],
+"wrong": [
+"It's stored in a manager",
+"It's protected by MFA"
+]
+},
+{
+"q": "Which TWO keep passwords private on devices? (Select TWO.)",
+"correct": [
+"Lock the screen when away",
+"Clear saved passwords before selling"
+],
+"wrong": [
+"Leave sessions open",
+"Keep saved passwords on sold devices"
+]
+},
+{
+"q": "Which TWO are reasons IT requests for passwords are suspicious? (Select TWO.)",
+"correct": [
+"Real IT never needs your password",
+"It may be an impersonation attack"
+],
+"wrong": [
+"IT always needs it",
+"It's routine"
+]
+},
+{
+"q": "Which TWO protect the master password's privacy? (Select TWO.)",
+"correct": [
+"Never share it",
+"Keep it secret and unique"
+],
+"wrong": [
+"Post it publicly",
+"Reuse it elsewhere"
+]
+}
+]

@@ -1,0 +1,392 @@
+[
+[
+"What is plaintext?",
+"Readable, unencrypted data",
+"Encrypted unreadable data",
+"A network cable",
+"A CPU core"
+],
+[
+"What is ciphertext?",
+"Encrypted data that is unreadable without a key",
+"Readable plain data",
+"A cable type",
+"A CPU core"
+],
+[
+"What is encryption?",
+"Converting plaintext into ciphertext",
+"Deleting data",
+"A cable type",
+"A CPU core"
+],
+[
+"What is decryption?",
+"Converting ciphertext back to plaintext",
+"Corrupting data",
+"A cable type",
+"A CPU core"
+],
+[
+"What is a key (in encryption)?",
+"A secret value used to encrypt/decrypt data",
+"A keyboard key",
+"A cable",
+"A monitor"
+],
+[
+"Why encrypt data?",
+"To keep it confidential if intercepted or stolen",
+"To make it public",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about ciphertext without the key?",
+"It's unreadable/meaningless",
+"It's fully readable",
+"It routes networks",
+"It is a cable"
+],
+[
+"What is symmetric encryption?",
+"The same key encrypts and decrypts",
+"Two different keys always",
+"No keys",
+"A cable type"
+],
+[
+"What is asymmetric encryption?",
+"A public/private key pair encrypts and decrypts",
+"One shared key only",
+"No keys",
+"A cable type"
+],
+[
+"Which is an example of a symmetric algorithm?",
+"AES",
+"A network cable",
+"A monitor",
+"A CPU core"
+],
+[
+"Which is an example of asymmetric cryptography?",
+"RSA",
+"A cable",
+"A monitor",
+"A CPU core"
+],
+[
+"Why is key secrecy critical?",
+"Anyone with the key can decrypt the data",
+"Keys can be public always",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason plaintext is risky to store?",
+"It's readable by anyone who accesses it",
+"It's encrypted",
+"To route networks",
+"To overclock"
+],
+[
+"What is a hash (related concept)?",
+"A one-way function producing a fixed-size digest",
+"Reversible encryption",
+"A cable",
+"A monitor"
+],
+[
+"Why hash passwords instead of storing plaintext?",
+"To avoid storing readable passwords",
+"To expose them",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about strong encryption?",
+"It's infeasible to break without the key",
+"It's trivial to break",
+"It routes networks",
+"It is a cable"
+],
+[
+"Why use public-key crypto for sharing?",
+"Others encrypt with your public key; only you decrypt",
+"Everyone shares one secret",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason symmetric encryption is fast?",
+"One key and efficient algorithms (e.g., AES)",
+"It's the slowest",
+"To route networks",
+"To overclock"
+],
+[
+"Why combine symmetric and asymmetric (hybrid)?",
+"Asymmetric shares a key; symmetric encrypts bulk data fast",
+"To avoid encryption",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to protect encryption keys carefully?",
+"Keys are the weakest point if exposed",
+"Keys don't matter",
+"To route networks",
+"To overclock"
+],
+[
+"Why is 'encoding' (e.g., Base64) not encryption?",
+"Encoding is reversible without a secret key",
+"Encoding needs a secret key",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about ciphertext length vs plaintext?",
+"It's unreadable and often different in form",
+"It's identical readable text",
+"It routes networks",
+"It is a cable"
+],
+[
+"Why is key length important?",
+"Longer keys resist brute-force better",
+"Shorter is stronger",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason encryption supports confidentiality (CIA)?",
+"Only key holders can read the data",
+"Everyone can read it",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid weak/outdated ciphers (e.g., DES)?",
+"They can be broken with modern computing",
+"They're the strongest",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to encrypt before sending sensitive data?",
+"It protects data from interception in transit",
+"It exposes data",
+"To route networks",
+"To overclock"
+],
+[
+"Why do digital signatures use asymmetric keys?",
+"A private key signs; a public key verifies",
+"One shared key signs/verifies",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about losing a decryption key?",
+"The encrypted data may become unrecoverable",
+"Data is always recoverable",
+"To route networks",
+"To overclock"
+],
+[
+"Why is AES widely used?",
+"It's strong, fast, and standardized",
+"It's broken",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to use a secure key exchange?",
+"To share symmetric keys without interception",
+"To expose keys",
+"To route networks",
+"To overclock"
+],
+[
+"Why does encryption not guarantee integrity by itself?",
+"Separate measures (e.g., MAC) detect tampering",
+"Encryption always proves integrity",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason ciphertext can be safely stored/transmitted?",
+"It's unreadable without the key",
+"It's plain readable",
+"To route networks",
+"To overclock"
+],
+[
+"Why encrypt backups?",
+"To protect data if backup media is stolen",
+"To expose backups",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures plaintext vs ciphertext?",
+"Plaintext is readable; ciphertext is encrypted and unreadable without a key",
+"They're identical",
+"Both are cables",
+"Both are CPUs"
+],
+[
+"Why rotate encryption keys periodically?",
+"To limit exposure if a key is compromised",
+"Rotation exposes data",
+"To route networks",
+"To overclock"
+],
+[
+"A file reads 'Xf9$kLz...' and can't be understood without a key. What is it?",
+"Ciphertext",
+"Plaintext",
+"A cable",
+"A GPU"
+],
+[
+"A note reads 'Meet at noon' in plain readable text. What is it?",
+"Plaintext",
+"Ciphertext",
+"A cable",
+"A GPU"
+],
+[
+"A company wants stolen laptops' data to be unreadable. What should they apply?",
+"Encryption (plaintext → ciphertext)",
+"Base64 encoding only",
+"A longer cable",
+"Overclocking"
+],
+[
+"Two parties want to exchange a secret key safely over the internet. What helps?",
+"Asymmetric key exchange",
+"Posting the key publicly",
+"A longer cable",
+"Overclocking"
+],
+[
+"A developer 'encodes' data in Base64 and calls it encrypted. Why is that wrong?",
+"Encoding is reversible without a key—not secret",
+"It's actually strong encryption",
+"A cabling issue",
+"Overclocking"
+],
+{
+"q": "Which TWO describe the plaintext/ciphertext pair? (Select TWO.)",
+"correct": [
+"Plaintext is readable",
+"Ciphertext is encrypted/unreadable"
+],
+"wrong": [
+"Plaintext is encrypted",
+"Ciphertext is readable"
+]
+},
+{
+"q": "Which TWO are encryption types? (Select TWO.)",
+"correct": [
+"Symmetric",
+"Asymmetric"
+],
+"wrong": [
+"Cabling",
+"Overclocking"
+]
+},
+{
+"q": "Which TWO are algorithms/standards? (Select TWO.)",
+"correct": [
+"AES (symmetric)",
+"RSA (asymmetric)"
+],
+"wrong": [
+"A network cable",
+"A monitor"
+]
+},
+{
+"q": "Which TWO protect encrypted data's security? (Select TWO.)",
+"correct": [
+"Keep keys secret",
+"Use strong, long keys"
+],
+"wrong": [
+"Publish keys",
+"Use short keys"
+]
+},
+{
+"q": "Which TWO are reasons to encrypt? (Select TWO.)",
+"correct": [
+"Protect data in transit",
+"Protect data if devices are stolen"
+],
+"wrong": [
+"To route networks",
+"To overclock"
+]
+},
+{
+"q": "Which TWO are true about keys? (Select TWO.)",
+"correct": [
+"Symmetric uses one shared key",
+"Asymmetric uses a public/private pair"
+],
+"wrong": [
+"Symmetric uses a key pair",
+"Asymmetric uses one shared key"
+]
+},
+{
+"q": "Which TWO are NOT encryption? (Select TWO.)",
+"correct": [
+"Base64 encoding",
+"Plain hashing for lookup (not secrecy by key)"
+],
+"wrong": [
+"AES encryption",
+"RSA encryption"
+]
+},
+{
+"q": "Which TWO weaken encryption? (Select TWO.)",
+"correct": [
+"Exposed keys",
+"Weak/outdated ciphers"
+],
+"wrong": [
+"Strong keys",
+"Standard algorithms"
+]
+},
+{
+"q": "Which TWO are good crypto practices? (Select TWO.)",
+"correct": [
+"Use standardized strong algorithms",
+"Rotate keys periodically"
+],
+"wrong": [
+"Invent your own secret cipher",
+"Use short keys"
+]
+},
+{
+"q": "Which TWO are true about ciphertext? (Select TWO.)",
+"correct": [
+"Unreadable without the key",
+"Safe to store/transmit"
+],
+"wrong": [
+"Readable by anyone",
+"Identical to plaintext"
+]
+}
+]

@@ -1,0 +1,392 @@
+[
+[
+"Which Wi-Fi option is unencrypted?",
+"Open (no security)",
+"WPA2",
+"WPA3",
+"Pre-shared key"
+],
+[
+"What is a pre-shared key (PSK)?",
+"A shared Wi-Fi password used to join the network",
+"An open network",
+"A CPU core",
+"A cable type"
+],
+[
+"What is WPA2?",
+"A widely used Wi-Fi encryption standard",
+"An open network",
+"A cable type",
+"A CPU core"
+],
+[
+"What is WPA3?",
+"The newest, strongest Wi-Fi encryption standard",
+"An open network",
+"A cable type",
+"A CPU core"
+],
+[
+"Why avoid open (unencrypted) Wi-Fi for sensitive use?",
+"Traffic can be intercepted by anyone nearby",
+"It's the most secure",
+"To route networks",
+"To overclock"
+],
+[
+"Which is the most secure option listed?",
+"WPA3",
+"WPA2",
+"Open",
+"No encryption"
+],
+[
+"Which should be avoided as outdated/weak?",
+"WEP (and open networks)",
+"WPA3",
+"WPA2 (AES)",
+"A strong PSK"
+],
+[
+"Why is WPA2 still acceptable if WPA3 is unavailable?",
+"WPA2 (AES) provides strong encryption",
+"WPA2 is unencrypted",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to use a strong PSK?",
+"A weak Wi-Fi password can be cracked",
+"Any password is equally safe",
+"To route networks",
+"To overclock"
+],
+[
+"Why does WPA3 improve on WPA2?",
+"Better protection against offline password guessing",
+"It removes encryption",
+"To route networks",
+"To overclock"
+],
+[
+"Which encryption protects data over the air?",
+"WPA2/WPA3",
+"Open network",
+"WEP only",
+"No encryption"
+],
+[
+"Why can open networks still show a 'connected' status safely-looking?",
+"Connection works, but traffic isn't encrypted",
+"They're encrypted",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason businesses may use WPA2/WPA3-Enterprise?",
+"Per-user authentication instead of one shared key",
+"No authentication",
+"To route networks",
+"To overclock"
+],
+[
+"Why prefer WPA3 on new devices?",
+"Stronger, modern protections",
+"It's weaker",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to disable WEP if present?",
+"WEP is easily broken",
+"WEP is strongest",
+"To route networks",
+"To overclock"
+],
+[
+"Why use encryption plus a strong password together?",
+"Encryption secures traffic; the key controls access",
+"Only one is needed",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason PSK (personal) mode is common at home?",
+"Simple single shared password for the household",
+"It needs a server",
+"To route networks",
+"To overclock"
+],
+[
+"Why is open Wi-Fi risky even with HTTPS sites?",
+"Not all traffic is HTTPS; metadata/other data may leak",
+"Everything is encrypted",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to choose WPA2-AES over WPA2-TKIP?",
+"AES is stronger than the older TKIP",
+"TKIP is stronger",
+"To route networks",
+"To overclock"
+],
+[
+"Why upgrade routers that only support WEP/WPA?",
+"They lack modern, strong encryption",
+"They're the most secure",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason guest networks should still be encrypted?",
+"To protect guest traffic and isolate it",
+"Guests need no security",
+"To route networks",
+"To overclock"
+],
+[
+"Why does WPA3 help on public networks (enhanced open)?",
+"It can encrypt even open networks' traffic",
+"It disables encryption",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to avoid sharing the PSK publicly?",
+"Anyone with it can join and snoop",
+"Sharing adds security",
+"To route networks",
+"To overclock"
+],
+[
+"Why is encryption essential for Wi-Fi vs wired?",
+"Wireless signals travel through the air to anyone in range",
+"Wireless is naturally private",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to set WPA3/WPA2 mixed mode sometimes?",
+"To support older devices while preferring WPA3",
+"To disable encryption",
+"To route networks",
+"To overclock"
+],
+[
+"Why rotate the PSK after staff turnover?",
+"Former staff may still know the key",
+"Keys never spread",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason open hotspots use captive portals (still unencrypted)?",
+"They control access but may not encrypt traffic",
+"They always encrypt",
+"To route networks",
+"To overclock"
+],
+[
+"Why is a long random PSK better than a short word?",
+"It resists offline cracking far better",
+"Short words are stronger",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason encryption standard matters on IoT Wi-Fi?",
+"Weak encryption exposes many connected devices",
+"IoT needs no encryption",
+"To route networks",
+"To overclock"
+],
+[
+"Why does WPA3 use stronger key establishment?",
+"To better resist password-guessing attacks",
+"To weaken keys",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to verify your Wi-Fi uses WPA2/WPA3?",
+"To ensure traffic is actually encrypted",
+"Encryption is automatic always",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid 'no password' networks for work?",
+"Unencrypted traffic risks corporate data",
+"They're safe for work",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason encryption + VPN helps on untrusted Wi-Fi?",
+"Layered protection for sensitive traffic",
+"It removes protection",
+"To route networks",
+"To overclock"
+],
+[
+"Why is WPA2/WPA3 the baseline recommendation?",
+"They provide strong, modern wireless encryption",
+"They're unencrypted",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures Wi-Fi encryption choices?",
+"Prefer WPA3, then WPA2; avoid WEP and open networks",
+"Prefer open networks",
+"Prefer WEP",
+"Avoid all encryption"
+],
+[
+"A coffee shop offers Wi-Fi with no password. What's the security concern?",
+"Open network—traffic isn't encrypted",
+"It's fully secure",
+"A cabling issue",
+"Overclocking"
+],
+[
+"A home router supports WEP, WPA2, and WPA3. Which should be chosen?",
+"WPA3 (or WPA2 if WPA3 unavailable)",
+"WEP",
+"Open",
+"No encryption"
+],
+[
+"A user's Wi-Fi password is 'wifi1234'. Why is this weak with WPA2?",
+"A weak PSK can be cracked despite strong encryption",
+"It's uncrackable",
+"A cabling issue",
+"Overclocking"
+],
+[
+"Several employees left but the Wi-Fi key hasn't changed. What should happen?",
+"Rotate the PSK to a new strong key",
+"Keep the old key",
+"Disable encryption",
+"Overclock"
+],
+[
+"An office still runs WEP on an old access point. What's the fix?",
+"Upgrade to WPA2/WPA3 (replace the AP if needed)",
+"Keep WEP",
+"Switch to open",
+"Overclock"
+],
+{
+"q": "Which TWO are strong Wi-Fi encryption standards? (Select TWO.)",
+"correct": [
+"WPA2",
+"WPA3"
+],
+"wrong": [
+"WEP",
+"Open"
+]
+},
+{
+"q": "Which TWO should be avoided? (Select TWO.)",
+"correct": [
+"WEP",
+"Open (no encryption)"
+],
+"wrong": [
+"WPA3",
+"WPA2-AES"
+]
+},
+{
+"q": "Which TWO describe a pre-shared key (PSK)? (Select TWO.)",
+"correct": [
+"A shared Wi-Fi password",
+"Used to join the network"
+],
+"wrong": [
+"An open network",
+"A per-user server login"
+]
+},
+{
+"q": "Which TWO make Wi-Fi secure together? (Select TWO.)",
+"correct": [
+"Strong encryption (WPA2/WPA3)",
+"A strong PSK"
+],
+"wrong": [
+"Open network",
+"A weak key"
+]
+},
+{
+"q": "Which TWO are reasons to prefer WPA3? (Select TWO.)",
+"correct": [
+"Resists offline password guessing",
+"Stronger key establishment"
+],
+"wrong": [
+"Removes encryption",
+"Is older/weaker"
+]
+},
+{
+"q": "Which TWO are risks of open networks? (Select TWO.)",
+"correct": [
+"Traffic interception",
+"Data leakage to others nearby"
+],
+"wrong": [
+"Strong encryption",
+"Per-user authentication"
+]
+},
+{
+"q": "Which TWO are good key practices? (Select TWO.)",
+"correct": [
+"Use a long random PSK",
+"Rotate it after wide sharing/turnover"
+],
+"wrong": [
+"Use a short word",
+"Share it publicly"
+]
+},
+{
+"q": "Which TWO are true about WPA2? (Select TWO.)",
+"correct": [
+"Strong when using AES",
+"Acceptable if WPA3 is unavailable"
+],
+"wrong": [
+"Unencrypted",
+"Weaker than WEP"
+]
+},
+{
+"q": "Which TWO layer protection on untrusted Wi-Fi? (Select TWO.)",
+"correct": [
+"Wi-Fi encryption (WPA2/WPA3)",
+"A VPN"
+],
+"wrong": [
+"Open network",
+"Disabled encryption"
+]
+},
+{
+"q": "Which TWO summarize Wi-Fi encryption guidance? (Select TWO.)",
+"correct": [
+"Prefer WPA3, then WPA2",
+"Avoid WEP and open networks"
+],
+"wrong": [
+"Prefer WEP",
+"Use open networks for work"
+]
+}
+]

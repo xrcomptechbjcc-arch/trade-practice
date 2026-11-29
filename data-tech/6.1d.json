@@ -1,0 +1,392 @@
+[
+[
+"What is single-factor authentication?",
+"Using one type of credential (e.g., a password)",
+"Using three factors",
+"A cable type",
+"A CPU core"
+],
+[
+"What is multifactor authentication (MFA)?",
+"Using two or more different factor types",
+"Using one password only",
+"A cable type",
+"A CPU core"
+],
+[
+"What is single sign-on (SSO)?",
+"One login grants access to multiple apps/services",
+"A separate login per app always",
+"A cable type",
+"A CPU core"
+],
+[
+"Which is a 'something you know' factor?",
+"A password or PIN",
+"A fingerprint",
+"A security token",
+"A smart card"
+],
+[
+"Which is a 'something you have' factor?",
+"A phone app code or security token",
+"A password",
+"A fingerprint",
+"A memorized PIN"
+],
+[
+"Which is a 'something you are' factor?",
+"A fingerprint or face scan",
+"A password",
+"A token",
+"A PIN"
+],
+[
+"Which is true MFA (two different types)?",
+"Password + phone code",
+"Password + another password",
+"PIN + password",
+"Two security questions"
+],
+[
+"Which is a reason MFA is stronger than a password alone?",
+"A stolen password alone isn't enough to log in",
+"MFA removes all security",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which is a benefit of SSO?",
+"Fewer passwords to remember and manage",
+"More passwords to remember",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which is a risk of SSO?",
+"If the SSO account is breached, many apps are exposed",
+"It has no risk",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a common MFA second factor?",
+"A one-time code from an authenticator app",
+"A second password",
+"A longer username",
+"A faster CPU"
+],
+[
+"Which is a reason to protect the SSO credential strongly?",
+"It unlocks many systems at once",
+"It unlocks nothing",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about biometrics?",
+"They authenticate using physical traits",
+"They are passwords",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason SMS codes are weaker MFA?",
+"SMS can be intercepted or SIM-swapped",
+"SMS is unbreakable",
+"It routes networks",
+"It overclocks"
+],
+[
+"Which is a reason to enable MFA on email?",
+"Email resets many other accounts",
+"Email never matters",
+"To route networks",
+"To overclock"
+],
+[
+"Which pairing is NOT true MFA?",
+"Two passwords",
+"Password + fingerprint",
+"Password + token",
+"PIN + authenticator app"
+],
+[
+"Which is true about SSO and productivity?",
+"It streamlines access across many apps",
+"It blocks all access",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason MFA helps against phishing?",
+"A phished password alone can't complete login",
+"MFA invites phishing",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a hardware MFA option?",
+"A security key (e.g., FIDO/USB key)",
+"A longer password",
+"A second username",
+"A faster CPU"
+],
+[
+"Which is true about single-factor risk?",
+"One stolen factor fully compromises the account",
+"It is the most secure method",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason organizations adopt SSO?",
+"Central control and fewer password resets",
+"More help-desk calls",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about push-based MFA approval?",
+"The user approves a prompt on a trusted device",
+"It needs no device",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to combine SSO with MFA?",
+"Protect the powerful single login with extra factors",
+"MFA weakens SSO",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about biometrics and privacy?",
+"Biometric data must be stored/protected carefully",
+"Biometrics need no protection",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason MFA may be required by policy?",
+"To meet security/compliance standards",
+"To reduce security",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a common first factor?",
+"A password",
+"A fingerprint only",
+"A security key only",
+"A VPN"
+],
+[
+"Which is true about authenticator apps vs SMS?",
+"App codes are generally more secure than SMS",
+"SMS is always safer",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a reason SSO reduces password reuse?",
+"Users have fewer separate passwords to reuse",
+"It forces more reuse",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about losing an MFA device?",
+"You need backup codes or a recovery method",
+"You can never recover",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to register backup MFA methods?",
+"To avoid lockout if one factor is lost",
+"Backups cause lockout",
+"To route networks",
+"To overclock"
+],
+[
+"Which best describes MFA's core idea?",
+"Require multiple independent proofs of identity",
+"Require one proof only",
+"Require no proof",
+"Route packets"
+],
+[
+"Which is a reason MFA matters for remote access?",
+"Remote logins are higher risk and need stronger proof",
+"Remote access has no risk",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about SSO federation?",
+"Trust lets one identity work across organizations/apps",
+"Each app needs a new identity always",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason single-factor passwords remain risky?",
+"They can be guessed, reused, or phished",
+"They are unbreakable",
+"They route networks",
+"They are cables"
+],
+[
+"Which best captures the authentication options?",
+"Single-factor, multifactor, and single sign-on each balance security and convenience",
+"They are all cables",
+"They are CPU brands",
+"They are monitors"
+],
+[
+"A login asks for a password and then a code from your phone app. What is this?",
+"Multifactor authentication",
+"Single-factor",
+"A VPN",
+"A GPU"
+],
+[
+"An employee logs in once and reaches email, HR, and chat without re-entering credentials. What is this?",
+"Single sign-on (SSO)",
+"Multifactor",
+"A firewall",
+"Overclocking"
+],
+[
+"A site requires only a password with nothing else. What authentication is this?",
+"Single-factor authentication",
+"Multifactor",
+"SSO",
+"A VPN"
+],
+[
+"An attacker steals a user's password but still can't log in due to a phone prompt. What stopped them?",
+"Multifactor authentication",
+"A longer cable",
+"A faster CPU",
+"A bigger monitor"
+],
+[
+"An org wants fewer password resets but worries one breach could expose many apps. What are they weighing?",
+"The benefits and risks of SSO (pair it with MFA)",
+"Cable length",
+"CPU speed",
+"Monitor size"
+],
+{
+"q": "Which TWO are authentication factor categories? (Select TWO.)",
+"correct": [
+"Something you know",
+"Something you have"
+],
+"wrong": [
+"Something you route",
+"Something you overclock"
+]
+},
+{
+"q": "Which TWO examples make true MFA together? (Select TWO.)",
+"correct": [
+"Password",
+"Phone authenticator code"
+],
+"wrong": [
+"A second password",
+"A security question"
+]
+},
+{
+"q": "Which TWO are benefits of SSO? (Select TWO.)",
+"correct": [
+"Fewer passwords to manage",
+"Centralized access control"
+],
+"wrong": [
+"More password resets",
+"Weaker security always"
+]
+},
+{
+"q": "Which TWO are strong MFA second factors? (Select TWO.)",
+"correct": [
+"Authenticator app code",
+"Hardware security key"
+],
+"wrong": [
+"A second password",
+"A longer username"
+]
+},
+{
+"q": "Which TWO are reasons MFA resists stolen passwords? (Select TWO.)",
+"correct": [
+"A second factor is still required",
+"The password alone can't finish login"
+],
+"wrong": [
+"MFA disables passwords entirely",
+"MFA shares the password"
+]
+},
+{
+"q": "Which TWO are risks or cautions with SSO? (Select TWO.)",
+"correct": [
+"One breach can expose many apps",
+"The SSO credential needs strong protection"
+],
+"wrong": [
+"It eliminates all risk",
+"It needs no protection"
+]
+},
+{
+"q": "Which TWO are 'something you are'? (Select TWO.)",
+"correct": [
+"Fingerprint",
+"Face scan"
+],
+"wrong": [
+"Password",
+"Token"
+]
+},
+{
+"q": "Which TWO improve MFA reliability? (Select TWO.)",
+"correct": [
+"Register backup methods",
+"Save backup codes"
+],
+"wrong": [
+"Use only SMS",
+"Keep no recovery option"
+]
+},
+{
+"q": "Which TWO are true about single-factor auth? (Select TWO.)",
+"correct": [
+"Uses one credential type",
+"Fully compromised if that factor is stolen"
+],
+"wrong": [
+"Requires two types",
+"Is the strongest method"
+]
+},
+{
+"q": "Which TWO pair well for secure, convenient access? (Select TWO.)",
+"correct": [
+"SSO for convenience",
+"MFA for protecting the master login"
+],
+"wrong": [
+"Password reuse",
+"Disabling logs"
+]
+}
+]

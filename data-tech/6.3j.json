@@ -1,0 +1,392 @@
+[
+[
+"What does 'enabling passwords' mean?",
+"Turning on password protection where it's off",
+"Removing all passwords",
+"A cable spec",
+"A CPU core"
+],
+[
+"Why enable a lock-screen password on devices?",
+"To prevent unauthorized access when unattended",
+"To allow open access",
+"To route networks",
+"To overclock"
+],
+[
+"Which device benefits from enabling a password?",
+"Phones, laptops, and routers",
+"Only cables",
+"Nothing",
+"Only monitors"
+],
+[
+"Why enable a BIOS/UEFI password?",
+"To protect firmware settings and boot order",
+"To expose settings",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable Wi-Fi passwords?",
+"To stop unauthorized network access",
+"To allow anyone on",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable a password on shared computers?",
+"To separate and protect user accounts",
+"To merge all access",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a risk of no password (open access)?",
+"Anyone can use the device/data",
+"It's more secure",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable passwords on admin/root accounts?",
+"They have powerful privileges to protect",
+"They need no protection",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable screen-lock timeouts?",
+"To auto-require a password after inactivity",
+"To never lock",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable a password on backup drives?",
+"To protect sensitive backup data",
+"To expose backups",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable device-encryption passwords?",
+"To tie decryption to a password/PIN",
+"To skip encryption",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable passwords on routers' admin pages?",
+"To stop others changing network settings",
+"To allow anyone to change them",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable a password on a new account?",
+"Accounts without passwords are open to misuse",
+"They're secure empty",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable a PIN/biometric on phones?",
+"To block access to personal data if lost",
+"To expose data",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable passwords on IoT admin access?",
+"Open IoT admin invites hijacking",
+"It's safe open",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable a password-protected screensaver at work?",
+"It secures the desktop when you step away",
+"It exposes the desktop",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to require a password on wake/boot?",
+"To verify the user before access",
+"To skip verification",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable passwords on cloud/account logins?",
+"To protect online data and identity",
+"To expose them",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable passwords on routers' remote management (or disable it)?",
+"Open remote admin is a major risk",
+"It's always safe",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable passwords before connecting devices to a network?",
+"To avoid exposing open devices",
+"To expose them",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason schools/labs enable account passwords?",
+"To separate student work and protect systems",
+"To merge all access",
+"To route networks",
+"To overclock"
+],
+[
+"Why pair enabling passwords with strong password rules?",
+"A password only helps if it's strong",
+"Any password is equal",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable passwords on mobile apps with sensitive data?",
+"Extra protection if the phone is unlocked/lost",
+"No protection needed",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable a password on a home Wi-Fi network?",
+"To keep neighbors/strangers off and secure traffic",
+"To share freely",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable login passwords on servers?",
+"Servers hold critical data/services",
+"Servers need no login",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable passwords on removable media with sensitive data?",
+"Lost media could expose data otherwise",
+"Media can't be lost",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable a guest-network password separately?",
+"To isolate guests from the main network",
+"To merge networks",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable account passwords instead of auto-login?",
+"Auto-login lets anyone in at the device",
+"Auto-login is more secure",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable passwords on admin consoles?",
+"They control critical configurations",
+"They control nothing",
+"To route networks",
+"To overclock"
+],
+[
+"Why enable passwords and then add MFA?",
+"MFA layers extra protection atop the password",
+"MFA replaces the need for a password poorly",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to enable passwords on point-of-sale systems?",
+"They handle payment/customer data",
+"They handle nothing",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid leaving kiosk/public devices without any password where sensitive?",
+"Sensitive functions need access control",
+"They never need it",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason enabling passwords is a baseline control?",
+"It's a first, essential access barrier",
+"It's optional and useless",
+"To route networks",
+"To overclock"
+],
+[
+"Why document which systems have passwords enabled?",
+"To ensure none are left unprotected",
+"Documentation is useless",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures 'enabling passwords'?",
+"Turn on password protection everywhere sensitive, and make them strong",
+"Leave devices open",
+"Use no passwords",
+"Route networks"
+],
+[
+"A laptop logs in automatically with no password. What should be enabled?",
+"A login password (and screen lock)",
+"Auto-login",
+"Open access",
+"Overclocking"
+],
+[
+"A home Wi-Fi is open with no password. What's the main risk?",
+"Strangers can use it and snoop traffic",
+"No risk",
+"A cabling issue",
+"Overclocking"
+],
+[
+"A new server has a blank root password. What must be done first?",
+"Set a strong root password",
+"Leave it blank",
+"Disable logging",
+"Overclock"
+],
+[
+"A phone has no screen lock and gets lost. What would have protected it?",
+"An enabled PIN/biometric lock",
+"A longer cable",
+"A faster CPU",
+"A bigger screen"
+],
+[
+"An admin wants idle workstations to require login again. What should they enable?",
+"A screen-lock timeout requiring a password",
+"Auto-login",
+"No lock",
+"Overclocking"
+],
+{
+"q": "Which TWO should have passwords enabled? (Select TWO.)",
+"correct": [
+"Laptops/phones",
+"Routers/Wi-Fi"
+],
+"wrong": [
+"Cables",
+"Mouse pads"
+]
+},
+{
+"q": "Which TWO are risks of no/blank passwords? (Select TWO.)",
+"correct": [
+"Open unauthorized access",
+"Data exposure if lost"
+],
+"wrong": [
+"Stronger security",
+"No risk"
+]
+},
+{
+"q": "Which TWO pair with enabling passwords? (Select TWO.)",
+"correct": [
+"Strong password rules",
+"MFA"
+],
+"wrong": [
+"Auto-login",
+"Blank passwords"
+]
+},
+{
+"q": "Which TWO enforce re-authentication? (Select TWO.)",
+"correct": [
+"Screen-lock timeouts",
+"Password on wake/boot"
+],
+"wrong": [
+"Auto-login",
+"No lock"
+]
+},
+{
+"q": "Which TWO accounts especially need passwords enabled? (Select TWO.)",
+"correct": [
+"Admin/root",
+"Server logins"
+],
+"wrong": [
+"A disabled guest with no access",
+"A cable"
+]
+},
+{
+"q": "Which TWO protect networks by enabling passwords? (Select TWO.)",
+"correct": [
+"Wi-Fi password",
+"Router admin password"
+],
+"wrong": [
+"Open Wi-Fi",
+"Blank admin page"
+]
+},
+{
+"q": "Which TWO are good baseline steps? (Select TWO.)",
+"correct": [
+"Enable passwords where sensitive",
+"Make them strong"
+],
+"wrong": [
+"Leave devices open",
+"Use blank passwords"
+]
+},
+{
+"q": "Which TWO should be reviewed/documented? (Select TWO.)",
+"correct": [
+"Which systems have passwords enabled",
+"Any blank/disabled passwords"
+],
+"wrong": [
+"Cable colors",
+"Monitor brands"
+]
+},
+{
+"q": "Which TWO protect sensitive data stores? (Select TWO.)",
+"correct": [
+"Password-protect backup drives",
+"Password-protect removable media"
+],
+"wrong": [
+"Leave them open",
+"Blank passwords"
+]
+},
+{
+"q": "Which TWO beat auto-login for security? (Select TWO.)",
+"correct": [
+"Requiring a login password",
+"Adding MFA"
+],
+"wrong": [
+"Auto-login",
+"Open access"
+]
+}
+]

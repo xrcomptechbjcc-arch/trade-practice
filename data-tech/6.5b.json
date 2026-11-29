@@ -1,0 +1,392 @@
+[
+[
+"Why change a router's default admin password?",
+"Defaults are publicly known and exploitable",
+"Defaults are secret",
+"To route networks",
+"To overclock"
+],
+[
+"Which password secures the router's admin interface?",
+"A strong, unique admin password",
+"The default 'admin'",
+"No password",
+"The SSID"
+],
+[
+"What is the difference between the admin password and the Wi-Fi password?",
+"Admin logs into the router; Wi-Fi joins the network",
+"They're identical",
+"Both are the SSID",
+"Neither exists"
+],
+[
+"Why change the default Wi-Fi password too?",
+"Default/printed keys may be guessable or shared",
+"Defaults are unbreakable",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a risk of leaving default router credentials?",
+"Attackers can reconfigure your network",
+"It's fully secure",
+"To route networks",
+"To overclock"
+],
+[
+"Why set a strong admin password specifically?",
+"Admin access controls all router settings",
+"Admin access does nothing",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason default credentials are dangerous on routers?",
+"They're listed in manuals and online",
+"They're hidden",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid reusing the admin password elsewhere?",
+"A breach elsewhere could expose the router",
+"Reuse is safe",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to change passwords before going online?",
+"To avoid exposure during initial setup",
+"To stay exposed",
+"To route networks",
+"To overclock"
+],
+[
+"Why can an attacker with the admin password be dangerous?",
+"They can change DNS, open ports, or add backdoors",
+"They can do nothing",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a strong admin password trait?",
+"Long, unique, and not the default",
+"'admin'",
+"'password'",
+"Blank"
+],
+[
+"Why change default credentials on mesh/extenders too?",
+"Each device's admin access must be secured",
+"Only the main router matters",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to disable remote admin if unused?",
+"It reduces exposure of the admin login",
+"It exposes the login",
+"To route networks",
+"To overclock"
+],
+[
+"Why record the new admin password securely?",
+"To avoid lockout while keeping it private",
+"To expose it",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason firmware setup prompts a password change?",
+"To ensure defaults aren't left in place",
+"To keep defaults",
+"To route networks",
+"To overclock"
+],
+[
+"Why is the default Wi-Fi key on a sticker a concern?",
+"Anyone with physical access can read it",
+"It's invisible",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to change both admin and Wi-Fi passwords?",
+"They protect different access paths",
+"They're the same thing",
+"To route networks",
+"To overclock"
+],
+[
+"Why change defaults on ISP-provided gateways?",
+"They often ship with known defaults",
+"They have no defaults",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason weak admin passwords get brute-forced?",
+"Short/common passwords are quickly guessed",
+"They're unbreakable",
+"To route networks",
+"To overclock"
+],
+[
+"Why verify the default password was actually changed?",
+"Setup steps can be skipped or fail",
+"It always changes itself",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to change passwords after a factory reset?",
+"Resets restore the default credentials",
+"Resets keep your settings",
+"To route networks",
+"To overclock"
+],
+[
+"Why avoid default credentials even on home networks?",
+"Neighbors or malware could access the router",
+"Home routers are never attacked",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to use a password manager for router creds?",
+"To store a strong unique admin password safely",
+"To force a weak password",
+"To route networks",
+"To overclock"
+],
+[
+"Why does admin-password security affect all users?",
+"Compromise affects the whole network's safety",
+"It affects no one",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to change the Wi-Fi key periodically or after sharing widely?",
+"Shared keys may reach untrusted people",
+"Keys never spread",
+"To route networks",
+"To overclock"
+],
+[
+"Why is changing defaults a basic security baseline?",
+"It closes a common, easy attack path",
+"It opens attacks",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to keep admin login off the open internet?",
+"Exposed admin pages invite attacks",
+"They're safe exposed",
+"To route networks",
+"To overclock"
+],
+[
+"Why update router firmware alongside changing passwords?",
+"Both close common vulnerabilities",
+"Only one matters",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason default admin pages are scanned by bots?",
+"Bots try known default logins automatically",
+"Bots can't try logins",
+"To route networks",
+"To overclock"
+],
+[
+"Why make the admin and Wi-Fi passwords different?",
+"So compromising one doesn't expose the other",
+"They must match",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to change the default on business APs?",
+"They control access for many users",
+"They control no one",
+"To route networks",
+"To overclock"
+],
+[
+"Why is 'the password is on the box' insufficient security?",
+"Anyone with the box/sticker can read it",
+"It's unreadable",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to change defaults immediately on install?",
+"To minimize the exposed window",
+"To extend exposure",
+"To route networks",
+"To overclock"
+],
+[
+"Why does a strong Wi-Fi password complement encryption?",
+"Encryption + a strong key resists cracking",
+"The key is irrelevant",
+"To route networks",
+"To overclock"
+],
+[
+"Which best captures changing default passwords on Wi-Fi gear?",
+"Set strong, unique admin and Wi-Fi passwords, not the defaults",
+"Keep the defaults for convenience",
+"Use blank passwords",
+"Route networks"
+],
+[
+"A router still uses the admin login printed in its manual. What's the risk?",
+"Anyone can log in and reconfigure the network",
+"It's fully secure",
+"A cabling issue",
+"Overclocking"
+],
+[
+"Guests have shared the Wi-Fi key widely over time. What should the owner do?",
+"Change the Wi-Fi password",
+"Keep it the same",
+"Disable encryption",
+"Overclock"
+],
+[
+"After a factory reset, the router works with old defaults. What must be done?",
+"Change the default admin and Wi-Fi passwords again",
+"Nothing",
+"Keep defaults",
+"Overclock"
+],
+[
+"An attacker changes a home router's DNS settings. How did they likely get in?",
+"Via unchanged default admin credentials",
+"Via a longer cable",
+"Via overclocking",
+"Via a bigger monitor"
+],
+[
+"A user sets the admin and Wi-Fi passwords to the same value. Why is that weaker?",
+"Compromising one exposes the other",
+"It's stronger",
+"A cabling issue",
+"Overclocking"
+],
+{
+"q": "Which TWO passwords should be changed on a router? (Select TWO.)",
+"correct": [
+"The admin login password",
+"The Wi-Fi password"
+],
+"wrong": [
+"The CPU model",
+"The cable type"
+]
+},
+{
+"q": "Which TWO are risks of default router credentials? (Select TWO.)",
+"correct": [
+"Attackers reconfigure the network",
+"Bots try known logins"
+],
+"wrong": [
+"Stronger security",
+"No risk"
+]
+},
+{
+"q": "Which TWO are strong admin-password traits? (Select TWO.)",
+"correct": [
+"Long and unique",
+"Not the default"
+],
+"wrong": [
+"'admin'",
+"Blank"
+]
+},
+{
+"q": "Which TWO should differ from each other? (Select TWO.)",
+"correct": [
+"Admin password",
+"Wi-Fi password"
+],
+"wrong": [
+"They must match",
+"Both equal the SSID"
+]
+},
+{
+"q": "Which TWO reduce admin-login exposure? (Select TWO.)",
+"correct": [
+"Disable remote admin if unused",
+"Keep admin off the open internet"
+],
+"wrong": [
+"Expose the admin page",
+"Use default creds"
+]
+},
+{
+"q": "Which TWO prompt re-checking router passwords? (Select TWO.)",
+"correct": [
+"After a factory reset",
+"After an ISP technician visit"
+],
+"wrong": [
+"Never",
+"Only on holidays"
+]
+},
+{
+"q": "Which TWO pair with changing default passwords? (Select TWO.)",
+"correct": [
+"Updating firmware",
+"Using strong encryption (WPA2/WPA3)"
+],
+"wrong": [
+"Keeping defaults",
+"Disabling encryption"
+]
+},
+{
+"q": "Which TWO explain why printed/default keys are weak? (Select TWO.)",
+"correct": [
+"Readable by anyone with the box",
+"Often guessable/known"
+],
+"wrong": [
+"They're unbreakable",
+"They're secret"
+]
+},
+{
+"q": "Which TWO are good credential practices? (Select TWO.)",
+"correct": [
+"Use unique passwords (not reused)",
+"Store them in a password manager"
+],
+"wrong": [
+"Reuse one everywhere",
+"Write them on the router"
+]
+},
+{
+"q": "Which TWO situations show default-password risk? (Select TWO.)",
+"correct": [
+"An attacker changing router DNS",
+"Bots logging in with 'admin/admin'"
+],
+"wrong": [
+"A completed backup",
+"A valid certificate"
+]
+}
+]

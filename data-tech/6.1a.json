@@ -1,0 +1,392 @@
+[
+[
+"What does the 'C' in the CIA triad stand for?",
+"Confidentiality",
+"Control",
+"Capacity",
+"Caching"
+],
+[
+"What does the 'I' in the CIA triad stand for?",
+"Integrity",
+"Internet",
+"Interface",
+"Index"
+],
+[
+"What does the 'A' in the CIA triad stand for?",
+"Availability",
+"Access",
+"Authentication",
+"Automation"
+],
+[
+"What is confidentiality?",
+"Keeping data private so only authorized people access it",
+"Making data public",
+"Deleting all data",
+"Routing networks"
+],
+[
+"What is integrity in security?",
+"Ensuring data is accurate and unaltered",
+"Making data available",
+"Hiding all data",
+"Routing networks"
+],
+[
+"What is availability?",
+"Ensuring data/systems are accessible when needed",
+"Hiding data from everyone",
+"Corrupting data",
+"Routing networks"
+],
+[
+"Which protects confidentiality?",
+"Encryption and access controls",
+"Publishing passwords",
+"Deleting backups",
+"Overclocking"
+],
+[
+"Which protects integrity?",
+"Hashing and checksums to detect changes",
+"Random deletion",
+"Public posting",
+"Overclocking"
+],
+[
+"Which protects availability?",
+"Redundancy, backups, and uptime measures",
+"Turning systems off",
+"Deleting data",
+"Overclocking"
+],
+[
+"Which is a confidentiality breach?",
+"An unauthorized person reads private data",
+"A backup completes",
+"A system stays online",
+"A cable is plugged in"
+],
+[
+"Which is an integrity breach?",
+"Data is altered without authorization",
+"Data is read by its owner",
+"A system is available",
+"A cable is plugged in"
+],
+[
+"Which is an availability breach?",
+"A system is down when users need it",
+"Data is encrypted",
+"A hash matches",
+"A cable is plugged in"
+],
+[
+"Which is a reason the CIA triad matters?",
+"It frames the core goals of information security",
+"It routes networks",
+"It overclocks CPUs",
+"It is a cable standard"
+],
+[
+"Which attack most threatens availability?",
+"A denial-of-service (DoS) attack",
+"A spelling error",
+"A backup",
+"A valid login"
+],
+[
+"Which threatens confidentiality most?",
+"Data theft or eavesdropping",
+"A completed backup",
+"A checksum match",
+"A UPS"
+],
+[
+"Which threatens integrity most?",
+"Tampering or malware altering files",
+"A valid user reading data",
+"A UPS",
+"A cable"
+],
+[
+"Which is a reason to use access controls?",
+"To enforce confidentiality by limiting who can see data",
+"To share data with everyone",
+"To route networks",
+"To overclock"
+],
+[
+"Which is a reason to use digital signatures?",
+"To verify integrity and authenticity of data",
+"To delete data",
+"To route networks",
+"To overclock"
+],
+[
+"Which supports availability during outages?",
+"Failover systems and uninterruptible power",
+"Unplugging servers",
+"Deleting backups",
+"Overclocking"
+],
+[
+"Which is true about balancing the CIA triad?",
+"Security often balances all three goals",
+"Only one goal ever matters",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a confidentiality control for laptops?",
+"Full-disk encryption",
+"Posting the password",
+"Removing all passwords",
+"Overclocking"
+],
+[
+"Which verifies a downloaded file wasn't altered?",
+"Comparing its hash to the published hash",
+"Reading its name",
+"Its file size color",
+"Its icon"
+],
+[
+"Which improves availability of a website?",
+"Load balancing across multiple servers",
+"Using one fragile server",
+"Deleting the site",
+"Overclocking a mouse"
+],
+[
+"Which is a reason integrity matters for records?",
+"Decisions rely on accurate, unaltered data",
+"Accuracy is irrelevant",
+"To route networks",
+"To overclock"
+],
+[
+"Which is true about confidentiality and need-to-know?",
+"Limit access to those who need it",
+"Give everyone full access",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to log changes to data?",
+"To detect and track integrity violations",
+"Logs reduce integrity",
+"To route networks",
+"To overclock"
+],
+[
+"Which event reduces availability?",
+"A ransomware lockout of files",
+"A successful backup",
+"A matching hash",
+"A valid certificate"
+],
+[
+"Which is true about the relationship of the three goals?",
+"Strengthening one can sometimes affect another",
+"They never interact",
+"They route networks",
+"They are cables"
+],
+[
+"Which is a confidentiality measure for data in transit?",
+"Encrypting the connection (e.g., HTTPS)",
+"Sending in plain text",
+"Posting publicly",
+"Overclocking"
+],
+[
+"Which maintains integrity during transfers?",
+"Checksums/hashes to confirm nothing changed",
+"Ignoring errors",
+"Routing networks",
+"Overclocking"
+],
+[
+"Which maintains availability of data?",
+"Regular backups and redundancy",
+"A single copy only",
+"Deleting data",
+"Overclocking"
+],
+[
+"Which is a reason to classify data sensitivity?",
+"To apply the right confidentiality controls",
+"Classification is pointless",
+"To route networks",
+"To overclock"
+],
+[
+"Which best describes a goal of availability?",
+"Minimizing downtime so services stay usable",
+"Maximizing downtime",
+"Hiding all data",
+"Altering data"
+],
+[
+"Which is true about confidentiality vs availability tension?",
+"Heavy restrictions can slow legitimate access",
+"They never conflict",
+"They route networks",
+"They are cables"
+],
+[
+"Which best captures the CIA triad?",
+"Confidentiality, Integrity, and Availability of information",
+"Three cable types",
+"Three CPU brands",
+"Three monitors"
+],
+[
+"A hospital must ensure patient records are accurate and unchanged. Which CIA goal is this?",
+"Integrity",
+"Availability",
+"Overclocking",
+"Cabling"
+],
+[
+"An online store must stay up during a sale rush. Which CIA goal is prioritized?",
+"Availability",
+"Confidentiality",
+"Cabling",
+"Overclocking"
+],
+[
+"A company encrypts laptops so lost devices don't leak data. Which CIA goal is this?",
+"Confidentiality",
+"Availability",
+"Cabling",
+"Overclocking"
+],
+[
+"A DDoS attack knocks a site offline. Which CIA goal is harmed?",
+"Availability",
+"Integrity",
+"Cabling",
+"Overclocking"
+],
+[
+"Malware silently edits financial figures in a database. Which CIA goal is harmed?",
+"Integrity",
+"Availability",
+"Cabling",
+"Overclocking"
+],
+{
+"q": "Which THREE make up the CIA triad? (Select THREE.)",
+"correct": [
+"Confidentiality",
+"Integrity",
+"Availability"
+],
+"wrong": [
+"Overclocking"
+]
+},
+{
+"q": "Which TWO protect confidentiality? (Select TWO.)",
+"correct": [
+"Encryption",
+"Access controls"
+],
+"wrong": [
+"Publishing passwords",
+"Deleting backups"
+]
+},
+{
+"q": "Which TWO protect integrity? (Select TWO.)",
+"correct": [
+"Hashing",
+"Digital signatures"
+],
+"wrong": [
+"Random edits",
+"Public posting"
+]
+},
+{
+"q": "Which TWO protect availability? (Select TWO.)",
+"correct": [
+"Redundancy",
+"Backups"
+],
+"wrong": [
+"Unplugging servers",
+"Deleting data"
+]
+},
+{
+"q": "Which TWO threaten confidentiality? (Select TWO.)",
+"correct": [
+"Eavesdropping",
+"Data theft"
+],
+"wrong": [
+"A valid login",
+"A backup"
+]
+},
+{
+"q": "Which TWO threaten integrity? (Select TWO.)",
+"correct": [
+"Tampering",
+"Malware altering files"
+],
+"wrong": [
+"A matching hash",
+"A UPS"
+]
+},
+{
+"q": "Which TWO threaten availability? (Select TWO.)",
+"correct": [
+"DoS attacks",
+"Ransomware lockouts"
+],
+"wrong": [
+"A completed backup",
+"A valid certificate"
+]
+},
+{
+"q": "Which TWO verify data integrity? (Select TWO.)",
+"correct": [
+"Checksums",
+"Hash comparison"
+],
+"wrong": [
+"File icon color",
+"File name length"
+]
+},
+{
+"q": "Which TWO support availability? (Select TWO.)",
+"correct": [
+"Failover systems",
+"Uninterruptible power supplies"
+],
+"wrong": [
+"Deleting backups",
+"Unplugging servers"
+]
+},
+{
+"q": "Which TWO enforce confidentiality for data in transit? (Select TWO.)",
+"correct": [
+"HTTPS/TLS encryption",
+"VPN tunnels"
+],
+"wrong": [
+"Plain-text sending",
+"Public posting"
+]
+}
+]

@@ -1,0 +1,392 @@
+[
+[
+"What is a compiled language?",
+"Source code is translated to machine code before running",
+"Code runs line-by-line at runtime only",
+"A type of hardware",
+"A network protocol"
+],
+[
+"Which is an example of a compiled language?",
+"C or C++",
+"HTML",
+"A network cable",
+"A GPU"
+],
+[
+"What does a compiler do?",
+"Translates source code into executable machine code",
+"Runs code line-by-line",
+"Routes networks",
+"Cools the CPU"
+],
+[
+"Which is a benefit of compiled languages?",
+"Fast execution as native machine code",
+"Always slower than interpreted",
+"No execution possible",
+"They are hardware"
+],
+[
+"Which is a drawback of compiled languages?",
+"A separate compile step is needed before running",
+"They can't be optimized",
+"They never run",
+"They are hardware"
+],
+[
+"Which is true about a compiled executable?",
+"It can run without the source code or compiler present",
+"It needs the compiler each run",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason compiled code is often faster?",
+"It is already translated to the CPU's native instructions",
+"It is interpreted each run",
+"It is hardware",
+"It is a cable"
+],
+[
+"Which is true about compiling for different platforms?",
+"Code may need recompiling for each OS/CPU architecture",
+"One binary runs everywhere always",
+"It never compiles",
+"It is hardware"
+],
+[
+"Which is a reason compiled languages suit performance-critical software?",
+"They maximize speed and efficiency",
+"They minimize speed",
+"They can't run",
+"They are hardware"
+],
+[
+"Which is true about compile-time error checking?",
+"Many errors are caught before the program runs",
+"No errors are caught",
+"Errors appear only as hardware faults",
+"It is a cable"
+],
+[
+"Which is an example of software often written in compiled languages?",
+"Operating systems and games",
+"A web page's markup",
+"A network cable",
+"A GPU"
+],
+[
+"Which is true about the build process?",
+"Source is compiled (and linked) into an executable",
+"Source runs without any build",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to distribute a compiled binary?",
+"Users can run it without needing the source or tools",
+"They need the compiler installed",
+"It can't be distributed",
+"It is hardware"
+],
+[
+"Which is true about compiled vs interpreted startup?",
+"Compiled programs start as ready-to-run binaries",
+"They must be interpreted each start",
+"They never start",
+"They are hardware"
+],
+[
+"Which is a reason compiled code can be optimized?",
+"The compiler can optimize for the target hardware",
+"It can't be optimized",
+"It is hardware",
+"It is a cable"
+],
+[
+"Which is true about C/C++ and system software?",
+"They are widely used for low-level, high-performance software",
+"They can't be used for systems",
+"They are markup",
+"They are cables"
+],
+[
+"Which is a reason compiling catches type errors early?",
+"Static typing is checked at compile time in many compiled languages",
+"No types exist",
+"Types are hardware",
+"Types are cables"
+],
+[
+"Which is true about recompiling after code changes?",
+"You must rebuild to run the updated program",
+"Changes run instantly without rebuilding",
+"You never rebuild",
+"It is hardware"
+],
+[
+"Which is a reason compiled languages are chosen for drivers?",
+"They offer the speed and low-level control needed",
+"They are too slow",
+"They can't access hardware",
+"They are cables"
+],
+[
+"Which is true about the output of a compiler?",
+"A machine-executable file (binary)",
+"A human-readable document only",
+"A network route",
+"A cable"
+],
+[
+"Which is a reason compiled apps don't need the source shipped?",
+"The binary is self-contained to run",
+"The source must ship too",
+"It can't run",
+"It is hardware"
+],
+[
+"Which is true about compiled code and the CPU architecture?",
+"The binary targets a specific instruction set",
+"It runs on any architecture unchanged",
+"It is hardware",
+"It is a cable"
+],
+[
+"Which is a reason enterprises use compiled languages for backends sometimes?",
+"Performance and efficiency at scale",
+"To slow backends",
+"They can't scale",
+"They are cables"
+],
+[
+"Which is true about debugging compiled programs?",
+"Debuggers and compile-time checks help find issues",
+"They can't be debugged",
+"Debugging is hardware",
+"It is a cable"
+],
+[
+"Which is a reason compiled code protects source somewhat?",
+"The distributed binary isn't the original source",
+"The source is always visible",
+"It can't be distributed",
+"It is hardware"
+],
+[
+"Which is true about compile then run workflow?",
+"Edit, compile, then run the resulting program",
+"Run then compile",
+"Never compile",
+"It is hardware"
+],
+[
+"Which is a reason games favor compiled languages?",
+"High frame rates need fast native code",
+"They need slow code",
+"They can't render",
+"They are cables"
+],
+[
+"Which is true about linking in compilation?",
+"It combines compiled parts and libraries into one executable",
+"It deletes code",
+"It routes networks",
+"It is a cable"
+],
+[
+"Which is a reason to choose compiled for resource-limited devices?",
+"Efficient native code uses fewer resources",
+"It wastes resources",
+"It can't run on devices",
+"It is a cable"
+],
+[
+"Which is true about compiled languages and portability trade-off?",
+"Faster but may require recompiling per platform",
+"Slower and fully portable without recompiling",
+"They never run",
+"They are hardware"
+],
+[
+"Which is a reason compile-time optimization matters?",
+"It can make programs run faster and use less memory",
+"It slows programs",
+"It uses more memory always",
+"It is a cable"
+],
+[
+"Which is true about a syntax error in compiled code?",
+"The compiler reports it and won't produce a binary until fixed",
+"The program runs anyway",
+"It is ignored",
+"It is hardware"
+],
+[
+"Which is a reason C++ is used for high-performance applications?",
+"It compiles to efficient native code with control over resources",
+"It is interpreted and slow",
+"It is markup",
+"It is a cable"
+],
+[
+"Which best captures compiled languages?",
+"Languages translated to fast native executables before running",
+"Languages run line-by-line only",
+"Hardware components",
+"Network cables"
+],
+[
+"Which is true about compiled code and runtime dependencies?",
+"It may still need shared libraries present to run",
+"It never needs any libraries",
+"It needs the compiler each run",
+"It is a cable"
+],
+[
+"A team needs maximum performance for a game engine. Which language category fits?",
+"A compiled language like C++",
+"An interpreted scripting language only",
+"A markup language",
+"A query language"
+],
+[
+"A developer changes C++ code but the old program still runs. Why?",
+"They must recompile to build the updated program",
+"Changes apply instantly without rebuilding",
+"C++ can't change",
+"It is hardware"
+],
+[
+"A company ships software so users run it without the source or compiler. What did they distribute?",
+"A compiled binary/executable",
+"The raw source only",
+"A markup file",
+"A query"
+],
+[
+"A binary built for one CPU architecture won't run on a different one. Why?",
+"Compiled binaries target a specific instruction set",
+"Binaries run anywhere unchanged",
+"It is interpreted",
+"It is hardware"
+],
+[
+"A compiler reports a syntax error. What happens next?",
+"No executable is produced until the error is fixed",
+"It runs anyway",
+"The error is ignored",
+"It becomes hardware"
+],
+{
+"q": "Which TWO are compiled languages? (Select TWO.)",
+"correct": [
+"C",
+"C++"
+],
+"wrong": [
+"HTML",
+"JavaScript"
+]
+},
+{
+"q": "Which TWO describe compiled languages? (Select TWO.)",
+"correct": [
+"Translated to machine code first",
+"Run as native executables"
+],
+"wrong": [
+"Interpreted line-by-line",
+"Are hardware"
+]
+},
+{
+"q": "Which TWO are benefits of compiled languages? (Select TWO.)",
+"correct": [
+"Fast native execution",
+"Compile-time error checking"
+],
+"wrong": [
+"No build step",
+"Always slower than interpreted"
+]
+},
+{
+"q": "Which TWO are considerations/drawbacks of compiled languages? (Select TWO.)",
+"correct": [
+"Need a compile/build step",
+"May need recompiling per platform"
+],
+"wrong": [
+"Can't be optimized",
+"Never run"
+]
+},
+{
+"q": "Which TWO are true about compiled executables? (Select TWO.)",
+"correct": [
+"Run without the compiler",
+"Target a specific architecture"
+],
+"wrong": [
+"Need the source each run",
+"Are markup files"
+]
+},
+{
+"q": "Which TWO use compiled languages often? (Select TWO.)",
+"correct": [
+"Operating systems",
+"Games/engines"
+],
+"wrong": [
+"Web page markup",
+"Network cables"
+]
+},
+{
+"q": "Which TWO steps are in a typical build? (Select TWO.)",
+"correct": [
+"Compiling source",
+"Linking parts/libraries"
+],
+"wrong": [
+"Running without building",
+"Routing networks"
+]
+},
+{
+"q": "Which TWO contrast compiled and interpreted? (Select TWO.)",
+"correct": [
+"Compiled is often faster",
+"Interpreted is more flexible to iterate"
+],
+"wrong": [
+"Interpreted is always faster",
+"Compiled needs no build"
+]
+},
+{
+"q": "Which TWO happen on a compile error? (Select TWO.)",
+"correct": [
+"The compiler reports it",
+"No binary is produced until fixed"
+],
+"wrong": [
+"The program runs anyway",
+"It becomes hardware"
+]
+},
+{
+"q": "Which TWO are reasons to choose compiled for performance? (Select TWO.)",
+"correct": [
+"Native speed",
+"Efficient resource use"
+],
+"wrong": [
+"Slowest execution",
+"No optimization"
+]
+}
+]
