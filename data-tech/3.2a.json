@@ -1,0 +1,392 @@
+[
+[
+"What is a core purpose of an operating system?",
+"To act as an interface between applications and hardware",
+"To replace the CPU",
+"To store only user photos",
+"To act as a network cable"
+],
+[
+"How do applications access hardware?",
+"Through the OS, which manages hardware resources",
+"Directly, ignoring the OS",
+"Only via the monitor",
+"Only via cables"
+],
+[
+"Which does the OS provide to applications for common tasks?",
+"APIs and system calls",
+"Only cables",
+"Only wallpaper",
+"Only fonts"
+],
+[
+"Which is a reason apps don't talk to hardware directly?",
+"The OS safely manages and shares hardware among apps",
+"Hardware has no interface",
+"Apps can't run",
+"Cables block it"
+],
+[
+"Which hardware does the OS manage for applications?",
+"CPU, memory, storage, and devices",
+"Only the monitor",
+"Only the keyboard",
+"Only cables"
+],
+[
+"Which is a benefit of the OS abstracting hardware?",
+"Apps work across different hardware without custom code",
+"Apps must target each device",
+"Apps can't run",
+"Hardware is unusable"
+],
+[
+"Which is a reason the OS allocates memory to apps?",
+"To give each app the RAM it needs while isolating them",
+"To delete apps",
+"To slow apps",
+"To block apps"
+],
+[
+"Which is true about system calls?",
+"Apps use them to request OS services like file access",
+"They are user documents",
+"They are cables",
+"They are wallpaper"
+],
+[
+"Which is a reason drivers fit into this interface role?",
+"The OS uses drivers to communicate with specific hardware",
+"Drivers replace the OS",
+"Drivers are user files",
+"Drivers are cables"
+],
+[
+"Which best describes the OS as a mediator?",
+"It coordinates app requests and hardware resources",
+"It ignores apps",
+"It is just a file",
+"It is a cable"
+],
+[
+"Which is a reason APIs are important?",
+"They give apps consistent ways to use OS/hardware features",
+"They block apps",
+"They are cables",
+"They slow the CPU"
+],
+[
+"Which is true when two apps want the CPU at once?",
+"The OS schedules CPU time between them",
+"Both stop",
+"Neither runs",
+"The monitor decides"
+],
+[
+"Which is a reason the OS controls hardware access?",
+"Security and stability by preventing unsafe direct access",
+"To slow apps",
+"To block all access",
+"To delete hardware"
+],
+[
+"Which is true about app portability via the OS?",
+"Apps written for an OS run on its supported hardware",
+"Apps run on any OS unchanged",
+"Apps need no OS",
+"Apps are cables"
+],
+[
+"Which is a reason the OS manages input/output?",
+"To route data between apps and devices like keyboards and disks",
+"To block I/O",
+"To slow I/O",
+"To delete I/O"
+],
+[
+"Which is true about the OS and printing?",
+"Apps send print jobs to the OS, which handles the printer",
+"Apps control printers directly always",
+"Printing needs no OS",
+"Printers are cables"
+],
+[
+"Which is a reason the OS provides a file system interface?",
+"So apps can read/write files without managing disks directly",
+"To block files",
+"To slow files",
+"To delete files"
+],
+[
+"Which is true about hardware differences and the OS?",
+"The OS hides differences so apps use a consistent interface",
+"Apps must handle every difference",
+"Differences break all apps",
+"The OS ignores hardware"
+],
+[
+"Which is a reason the OS is essential to run software?",
+"Without it, apps have no managed access to hardware",
+"Apps run fine without an OS",
+"The OS blocks software",
+"The OS is a cable"
+],
+[
+"Which is true about the OS kernel's role?",
+"It is the core that manages hardware and core services",
+"It is a user document",
+"It is a cable",
+"It is wallpaper"
+],
+[
+"Which is a reason the OS mediates memory access?",
+"To prevent apps from corrupting each other's memory",
+"To share all memory openly",
+"To delete memory",
+"To slow memory"
+],
+[
+"Which is true about graphics and the OS?",
+"Apps draw via OS/graphics APIs that use the GPU",
+"Apps bypass the OS for graphics always",
+"Graphics need no OS",
+"Graphics are cables"
+],
+[
+"Which is a reason the OS handles device communication?",
+"So apps don't need to know each device's hardware details",
+"To block devices",
+"To slow devices",
+"To delete devices"
+],
+[
+"Which is true about multiple apps sharing storage?",
+"The OS manages access so they don't conflict",
+"They corrupt each other freely",
+"Storage needs no management",
+"Storage is a cable"
+],
+[
+"Which is a reason the OS enforces resource limits?",
+"To keep one app from starving others of resources",
+"To give one app everything",
+"To block all apps",
+"To delete apps"
+],
+[
+"Which is true about the OS and networking for apps?",
+"Apps use OS networking services to communicate",
+"Apps build their own network stack always",
+"Networking needs no OS",
+"Networking is a cable only"
+],
+[
+"Which is a reason app crashes don't always crash the system?",
+"The OS isolates apps so one failure is contained",
+"Apps share everything",
+"The OS ignores crashes",
+"Crashes are cables"
+],
+[
+"Which is true about the OS providing a consistent environment?",
+"Developers target the OS, not each hardware variant",
+"Developers target each chip",
+"No environment exists",
+"The OS is a cable"
+],
+[
+"Which is a reason the OS manages the CPU?",
+"To schedule and share processing among tasks",
+"To block the CPU",
+"To delete the CPU",
+"To slow the CPU"
+],
+[
+"Which is true about the OS and user applications?",
+"It loads, runs, and provides services to applications",
+"It prevents all apps",
+"It is a cable",
+"It is wallpaper"
+],
+[
+"Which is a reason the OS translates app requests?",
+"To convert them into hardware operations safely",
+"To ignore them",
+"To slow them",
+"To delete them"
+],
+[
+"Which is true about the OS and device drivers together?",
+"Drivers plug into the OS to extend hardware support",
+"Drivers replace the OS",
+"Drivers are user files",
+"Drivers are cables"
+],
+[
+"Which is a reason the OS is called a platform?",
+"Apps are built to run on top of its services",
+"It is a cable",
+"It is a file extension",
+"It is a monitor"
+],
+[
+"Which is true about low-level hardware control?",
+"The OS and drivers handle it so apps don't have to",
+"Apps handle all of it",
+"No one handles it",
+"Cables handle it"
+],
+[
+"Which is a reason the OS interface matters for stability?",
+"Controlled access prevents apps from destabilizing hardware",
+"Direct access is safer",
+"Apps can't destabilize anything",
+"Stability is a cable"
+],
+[
+"A game needs to use the GPU and read files. How does it do this?",
+"Through OS APIs and drivers that manage the hardware",
+"By controlling the GPU and disk directly",
+"Without any OS",
+"Through a cable only"
+],
+[
+"Two apps both want to save to the same disk at once. What prevents conflict?",
+"The OS manages shared storage access",
+"They corrupt each other",
+"Nothing; it always fails",
+"A cable decides"
+],
+[
+"An app crashes but the rest of the system keeps running. Why?",
+"The OS isolates apps so one failure is contained",
+"Apps share all memory",
+"The OS ignores crashes",
+"Crashes are cables"
+],
+[
+"A developer wants their app to run on many PCs with different hardware. How does the OS help?",
+"It abstracts hardware so the app targets the OS, not each device",
+"The app must target every chip",
+"The OS blocks the app",
+"The OS is a cable"
+],
+[
+"An app needs to send data over the network. What does it use?",
+"OS networking services/APIs",
+"Its own hardware stack always",
+"No OS involvement",
+"A monitor"
+],
+{
+"q": "Which TWO describe the OS as an interface? (Select TWO.)",
+"correct": [
+"Mediates between apps and hardware",
+"Manages hardware resources"
+],
+"wrong": [
+"Replaces the CPU",
+"Is a network cable"
+]
+},
+{
+"q": "Which TWO does the OS provide to apps? (Select TWO.)",
+"correct": [
+"APIs",
+"System calls"
+],
+"wrong": [
+"Cables",
+"Wallpaper"
+]
+},
+{
+"q": "Which TWO hardware resources does the OS manage? (Select TWO.)",
+"correct": [
+"CPU",
+"Memory"
+],
+"wrong": [
+"Wallpaper",
+"Font color"
+]
+},
+{
+"q": "Which TWO benefits come from hardware abstraction? (Select TWO.)",
+"correct": [
+"Apps run on varied hardware",
+"Developers target the OS, not each chip"
+],
+"wrong": [
+"Apps must handle every device",
+"Apps can't run"
+]
+},
+{
+"q": "Which TWO improve stability/security via the OS interface? (Select TWO.)",
+"correct": [
+"Controlled hardware access",
+"App memory isolation"
+],
+"wrong": [
+"Direct unsafe access",
+"Shared memory free-for-all"
+]
+},
+{
+"q": "Which TWO rely on the OS for apps? (Select TWO.)",
+"correct": [
+"File access",
+"Networking"
+],
+"wrong": [
+"Nothing",
+"Only cables"
+]
+},
+{
+"q": "Which TWO are true about drivers and the OS? (Select TWO.)",
+"correct": [
+"Drivers plug into the OS",
+"They extend hardware support"
+],
+"wrong": [
+"They replace the OS",
+"They are user files"
+]
+},
+{
+"q": "Which TWO describe the kernel? (Select TWO.)",
+"correct": [
+"Core of the OS",
+"Manages hardware/core services"
+],
+"wrong": [
+"A user document",
+"A cable"
+]
+},
+{
+"q": "Which TWO happen when apps share the CPU? (Select TWO.)",
+"correct": [
+"The OS schedules CPU time",
+"Tasks take turns"
+],
+"wrong": [
+"Both stop forever",
+"The monitor decides"
+]
+},
+{
+"q": "Which TWO are reasons apps don't access hardware directly? (Select TWO.)",
+"correct": [
+"Safety",
+"Shared, managed access"
+],
+"wrong": [
+"Apps can't run at all",
+"Hardware has no interface"
+]
+}
+]

@@ -1,0 +1,392 @@
+[
+[
+"What is an IP address?",
+"A numeric address identifying a device on a network",
+"A hardware serial burned into the NIC",
+"A display resolution",
+"A file path"
+],
+[
+"What is a MAC address?",
+"A unique hardware address assigned to a NIC",
+"A temporary network address",
+"A file name",
+"A display setting"
+],
+[
+"What is a port (in networking)?",
+"A numbered endpoint identifying a service/application",
+"A physical USB port only",
+"A display connector",
+"A file folder"
+],
+[
+"Which is true about IP vs MAC addresses?",
+"IP can change (logical); MAC is fixed hardware (physical)",
+"IP is fixed hardware; MAC changes",
+"They are identical",
+"Both are file paths"
+],
+[
+"Which port number is standard for HTTPS?",
+"443",
+"21",
+"25",
+"3389"
+],
+[
+"Which port number is standard for HTTP?",
+"80",
+"443",
+"53",
+"22"
+],
+[
+"Which describes IPv4 format?",
+"Four numbers 0–255 separated by dots (e.g., 192.168.1.1)",
+"Six hex pairs",
+"A single letter",
+"A file path"
+],
+[
+"Which describes IPv6?",
+"A longer address format with many more possible addresses",
+"Shorter than IPv4",
+"The same as IPv4",
+"A MAC address"
+],
+[
+"Which is a reason IPv6 was introduced?",
+"IPv4 addresses were running out",
+"IPv4 had too many addresses",
+"To shorten addresses",
+"To replace MAC addresses"
+],
+[
+"Which identifier does a switch use to forward frames locally?",
+"MAC address",
+"IP address only",
+"Port 443",
+"A file path"
+],
+[
+"Which identifier does a router use to route between networks?",
+"IP address",
+"MAC address only",
+"A file name",
+"A display setting"
+],
+[
+"Which port is standard for SSH?",
+"22",
+"80",
+"443",
+"25"
+],
+[
+"Which port is standard for DNS?",
+"53",
+"80",
+"443",
+"21"
+],
+[
+"Which is true about private IP addresses?",
+"They are used inside local networks and not routed on the internet",
+"They are public internet addresses",
+"They are MAC addresses",
+"They are file paths"
+],
+[
+"Which describes a public IP address?",
+"A globally unique address reachable on the internet",
+"A local-only address",
+"A MAC address",
+"A port number"
+],
+[
+"Which is a reason ports matter?",
+"They let one device run many services, each on a port",
+"They store files",
+"They display video",
+"They supply power"
+],
+[
+"Which port is standard for SMTP (email send)?",
+"25",
+"80",
+"443",
+"22"
+],
+[
+"Which is true about a MAC address format?",
+"It is a 48-bit hardware address, often shown as hex pairs",
+"It is dotted decimal",
+"It is a port number",
+"It is a file path"
+],
+[
+"Which identifier is assigned by DHCP to a device?",
+"An IP address",
+"A MAC address",
+"A port number",
+"A file name"
+],
+[
+"Which is true about ports and firewalls?",
+"Firewalls can allow or block traffic by port",
+"Firewalls ignore ports",
+"Ports are files",
+"Ports are MAC addresses"
+],
+[
+"Which is true about the loopback address 127.0.0.1?",
+"It refers to the device itself (localhost)",
+"It is a public internet address",
+"It is a MAC address",
+"It is a port"
+],
+[
+"Which identifier stays with the hardware even if the network changes?",
+"MAC address",
+"IP address",
+"Port number",
+"Hostname"
+],
+[
+"Which port is standard for RDP (Remote Desktop)?",
+"3389",
+"80",
+"443",
+"53"
+],
+[
+"Which is true about IP addresses and location on a network?",
+"They identify where a device is logically on the network",
+"They are physical hardware IDs",
+"They are file paths",
+"They are display settings"
+],
+[
+"Which is a reason to know common port numbers?",
+"To configure services and firewall rules correctly",
+"To change wallpaper",
+"To add RAM",
+"To speed the CPU"
+],
+[
+"Which is true about NAT and private IPs?",
+"NAT lets many private IPs share one public IP",
+"NAT assigns MAC addresses",
+"NAT is a port",
+"NAT is a file"
+],
+[
+"Which identifier does a web browser use to reach a site after DNS lookup?",
+"The site's IP address",
+"The site's MAC address",
+"A file path",
+"A display setting"
+],
+[
+"Which port is standard for FTP control?",
+"21",
+"80",
+"443",
+"22"
+],
+[
+"Which is true about hostnames vs IP addresses?",
+"Hostnames are human-friendly names resolved to IPs by DNS",
+"Hostnames are MAC addresses",
+"IPs are easier to remember than names",
+"They are identical"
+],
+[
+"Which is a reason each device on a LAN needs a unique IP?",
+"To avoid address conflicts and ensure correct delivery",
+"To change wallpaper",
+"To add RAM",
+"To speed the CPU"
+],
+[
+"Which is true about well-known ports?",
+"Ports 0–1023 are reserved for common services",
+"They are random",
+"They store files",
+"They are MAC addresses"
+],
+[
+"Which identifier is used at the data link layer?",
+"MAC address",
+"IP address",
+"Port number",
+"URL"
+],
+[
+"Which identifier is used at the network layer?",
+"IP address",
+"MAC address",
+"Port number",
+"File name"
+],
+[
+"Which is a reason ports are part of a connection?",
+"They identify the specific service on the destination device",
+"They identify the hardware",
+"They store files",
+"They render video"
+],
+[
+"Which best captures network identifiers?",
+"IP (logical address), MAC (hardware address), and ports (services)",
+"Only file paths",
+"Only display settings",
+"Only power levels"
+],
+[
+"A device gets a new address when it joins a different Wi-Fi network, but its hardware ID stays the same. Which is which?",
+"The IP changes; the MAC stays fixed",
+"The MAC changes; the IP stays fixed",
+"Both change",
+"Neither changes"
+],
+[
+"A firewall must allow secure web traffic. Which port should it permit?",
+"443 (HTTPS)",
+"25 (SMTP)",
+"3389 (RDP)",
+"21 (FTP)"
+],
+[
+"Two devices on a LAN have the same IP and can't connect. What is the issue?",
+"An IP address conflict",
+"A MAC address conflict only",
+"A port number",
+"A file path error"
+],
+[
+"A switch forwards a frame to the correct device on the LAN. Which identifier does it use?",
+"The destination MAC address",
+"The destination IP only",
+"A port 443",
+"A file path"
+],
+[
+"A browser needs to reach example.com. What must happen to the name first?",
+"DNS resolves it to an IP address",
+"It resolves to a MAC address",
+"It becomes a file path",
+"It becomes a port"
+],
+{
+"q": "Which TWO are network identifiers? (Select TWO.)",
+"correct": [
+"IP address",
+"MAC address"
+],
+"wrong": [
+"File path",
+"Display resolution"
+]
+},
+{
+"q": "Which TWO contrast IP and MAC? (Select TWO.)",
+"correct": [
+"IP is logical/changeable",
+"MAC is fixed hardware"
+],
+"wrong": [
+"IP is fixed hardware",
+"MAC changes per network"
+]
+},
+{
+"q": "Which TWO port numbers are correct? (Select TWO.)",
+"correct": [
+"HTTPS = 443",
+"HTTP = 80"
+],
+"wrong": [
+"HTTPS = 25",
+"HTTP = 22"
+]
+},
+{
+"q": "Which TWO are true about ports? (Select TWO.)",
+"correct": [
+"Identify services on a device",
+"Let one device run many services"
+],
+"wrong": [
+"Store files",
+"Are hardware IDs"
+]
+},
+{
+"q": "Which TWO are true about IP addresses? (Select TWO.)",
+"correct": [
+"Can be private or public",
+"Can change (logical)"
+],
+"wrong": [
+"Are burned into the NIC",
+"Are the same as MACs"
+]
+},
+{
+"q": "Which TWO devices use which identifier? (Select TWO.)",
+"correct": [
+"Switches forward by MAC",
+"Routers route by IP"
+],
+"wrong": [
+"Switches route by IP",
+"Routers forward by MAC only"
+]
+},
+{
+"q": "Which TWO port numbers are correct? (Select TWO.)",
+"correct": [
+"SSH = 22",
+"DNS = 53"
+],
+"wrong": [
+"SSH = 80",
+"DNS = 443"
+]
+},
+{
+"q": "Which TWO are reasons unique IPs matter? (Select TWO.)",
+"correct": [
+"Avoid conflicts",
+"Ensure correct delivery"
+],
+"wrong": [
+"Change wallpaper",
+"Add RAM"
+]
+},
+{
+"q": "Which TWO relate hostnames and IPs? (Select TWO.)",
+"correct": [
+"Hostnames are human-friendly",
+"DNS resolves names to IPs"
+],
+"wrong": [
+"Hostnames are MACs",
+"IPs are easier to remember"
+]
+},
+{
+"q": "Which TWO are true about MAC addresses? (Select TWO.)",
+"correct": [
+"48-bit hardware address",
+"Used by switches locally"
+],
+"wrong": [
+"Assigned by DHCP",
+"Change per network"
+]
+}
+]

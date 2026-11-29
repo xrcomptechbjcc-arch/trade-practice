@@ -1,0 +1,392 @@
+[
+[
+"What is the primary purpose of RAM?",
+"To temporarily hold data and programs the CPU is actively using",
+"To permanently store files",
+"To render video to the monitor",
+"To supply power"
+],
+[
+"Which characteristic defines RAM?",
+"It is volatile — contents are lost when power is removed",
+"It keeps data forever without power",
+"It is optical media",
+"It is a network protocol"
+],
+[
+"How does more RAM generally affect a computer?",
+"It lets more programs/data stay in fast memory, improving multitasking",
+"It permanently stores more files",
+"It increases monitor size",
+"It adds network ports"
+],
+[
+"Which is true about RAM speed versus storage drive speed?",
+"RAM is much faster than storage drives",
+"RAM is slower than a hard drive",
+"They are identical",
+"RAM is optical"
+],
+[
+"What happens to unsaved work in RAM if the power fails?",
+"It is lost because RAM is volatile",
+"It is saved automatically forever",
+"It moves to the GPU",
+"It prints"
+],
+[
+"Which module form holds RAM in a desktop?",
+"A DIMM",
+"An HDD",
+"A GPU",
+"A NIC"
+],
+[
+"Which smaller RAM module is used in laptops?",
+"SO-DIMM",
+"ATX",
+"NVMe",
+"RJ45"
+],
+[
+"What does DDR stand for in modern RAM?",
+"Double Data Rate",
+"Direct Disk Read",
+"Digital Display Resolution",
+"Dynamic Drive Record"
+],
+[
+"Which is a reason a system 'pages' to disk?",
+"When RAM is full, the OS uses slower disk space as virtual memory",
+"When the monitor is off",
+"When the browser closes",
+"When RAM is empty"
+],
+[
+"Which best describes the trade-off of using virtual memory (paging)?",
+"It extends memory but is much slower than RAM",
+"It is faster than RAM",
+"It is permanent storage for the CPU",
+"It has no downside"
+],
+[
+"Which RAM feature detects and corrects memory errors in servers/workstations?",
+"ECC (error-correcting code)",
+"VGA",
+"NVMe",
+"RJ45"
+],
+[
+"Which unit measures RAM capacity today?",
+"Gigabytes (GB)",
+"Megahertz only",
+"Volts",
+"Pixels"
+],
+[
+"Which is true when you close a program?",
+"The RAM it used is freed for other programs",
+"The RAM is permanently erased from the chip",
+"The GPU stores it forever",
+"It prints the data"
+],
+[
+"Why is RAM called 'random access'?",
+"Any memory location can be accessed directly and quickly",
+"Data is accessed only in sequence",
+"It is accessed randomly by luck",
+"It cannot be accessed"
+],
+[
+"Which is the effect of insufficient RAM?",
+"Slowdowns and heavy disk paging under load",
+"Faster performance",
+"More storage capacity",
+"A larger monitor"
+],
+[
+"Which describes how the CPU uses RAM?",
+"It reads instructions and data from RAM to process them",
+"It ignores RAM",
+"It stores files in RAM permanently",
+"It prints from RAM"
+],
+[
+"Which generation of RAM is newer and faster?",
+"DDR5 compared to DDR4",
+"DDR2 compared to DDR5",
+"DDR1 compared to DDR4",
+"They are all identical"
+],
+[
+"Which is true about mixing RAM with the motherboard?",
+"RAM type (e.g., DDR4 vs DDR5) must match the board's slots",
+"Any RAM fits any slot",
+"RAM plugs into PCIe",
+"RAM plugs into SATA"
+],
+[
+"Which describes 'dual-channel' memory?",
+"Using paired modules to increase memory bandwidth",
+"Two monitors",
+"Two power supplies",
+"Two network cards"
+],
+[
+"What is the relationship between RAM and running applications?",
+"Open applications load into RAM to run",
+"Applications run from the monitor",
+"Applications run from the keyboard",
+"Applications never use RAM"
+],
+[
+"Which is a sign a user may need more RAM?",
+"Frequent slowdowns when many apps/tabs are open",
+"The monitor is too bright",
+"The keyboard is sticky",
+"The mouse is slow"
+],
+[
+"Which is true about RAM and the OS at shutdown?",
+"RAM is cleared when the system powers off",
+"RAM keeps data after shutdown",
+"RAM moves data to the GPU",
+"RAM prints its contents"
+],
+[
+"Which describes the speed rating like 'DDR4-3200'?",
+"The memory's data transfer rate (3200 MT/s)",
+"The storage capacity",
+"The number of pixels",
+"The voltage only"
+],
+[
+"Which is a correct statement about RAM vs cache?",
+"CPU cache is smaller and faster than main RAM",
+"Cache is larger and slower than RAM",
+"They are the same",
+"RAM is inside the monitor"
+],
+[
+"Which action requires loading data into RAM first?",
+"Opening and running a program",
+"Turning on the monitor",
+"Plugging in a mouse",
+"Printing a blank page"
+],
+[
+"Which is true about adding RAM?",
+"You must use modules compatible with the motherboard's type and limits",
+"Any module works in any board",
+"RAM is soldered and never added",
+"RAM is added to the GPU"
+],
+[
+"Which best explains why RAM improves performance?",
+"Data in fast RAM avoids slow disk access during active work",
+"RAM permanently stores the OS",
+"RAM increases disk capacity",
+"RAM powers the monitor"
+],
+[
+"Which is a typical RAM amount for a modern general-use PC?",
+"8–16 GB or more",
+"8–16 KB",
+"8–16 TB",
+"8–16 bits"
+],
+[
+"Which describes what 'volatile' means for RAM?",
+"It needs continuous power to retain data",
+"It never needs power",
+"It is optical",
+"It is a network type"
+],
+[
+"Which is true about RAM and gaming/graphics work?",
+"Sufficient RAM helps, but dedicated GPU VRAM handles graphics memory",
+"RAM is unused in games",
+"RAM replaces the GPU",
+"RAM stores games permanently"
+],
+[
+"Which statement about RAM slots is accurate?",
+"Boards have a limited number of DIMM slots and a maximum capacity",
+"Boards have unlimited RAM slots",
+"RAM uses PCIe slots",
+"RAM uses USB ports"
+],
+[
+"Which is the effect of faster RAM (higher MT/s)?",
+"Potentially quicker data transfer to the CPU",
+"More permanent storage",
+"A bigger monitor",
+"More USB ports"
+],
+[
+"Which describes RAM's role relative to storage?",
+"RAM is working memory; storage holds data long-term",
+"RAM is long-term; storage is temporary",
+"They are identical",
+"RAM is a network drive"
+],
+[
+"Which best captures why saving work matters?",
+"Unsaved data in volatile RAM is lost if power is interrupted",
+"RAM saves everything automatically forever",
+"Storage is volatile, RAM is not",
+"Saving has no effect"
+],
+[
+"Which is true about ECC vs non-ECC RAM for typical home PCs?",
+"Most home PCs use non-ECC RAM; ECC is for servers/workstations",
+"Home PCs always require ECC",
+"ECC is slower storage",
+"ECC is a GPU feature"
+],
+[
+"A user's PC slows to a crawl with many browser tabs and apps open. Which upgrade most likely helps?",
+"Adding more RAM",
+"A larger monitor",
+"A new keyboard",
+"A louder speaker"
+],
+[
+"A user loses an unsaved document when the power flickers. Why did this happen?",
+"The document was in volatile RAM and not saved to storage",
+"The GPU erased it",
+"The monitor deleted it",
+"The NIC removed it"
+],
+[
+"A technician buying RAM for a DDR5 board grabs DDR4 modules. What will happen?",
+"They won't be compatible with the DDR5 slots",
+"They will work faster",
+"They become storage",
+"They power the CPU"
+],
+[
+"A server must avoid crashes from rare memory bit errors during long jobs. Which RAM should it use?",
+"ECC RAM",
+"Non-ECC RAM",
+"Optical media",
+"A USB flash drive"
+],
+[
+"A user wants faster performance but the disk is constantly 'paging.' What is the likely cause?",
+"Not enough RAM, forcing use of slower virtual memory",
+"Too much RAM",
+"The monitor resolution",
+"The mouse speed"
+],
+{
+"q": "Which TWO describe RAM? (Select TWO.)",
+"correct": [
+"Volatile working memory",
+"Fast temporary storage for active data"
+],
+"wrong": [
+"Permanent file storage",
+"Optical media"
+]
+},
+{
+"q": "Which TWO are RAM module types? (Select TWO.)",
+"correct": [
+"DIMM (desktop)",
+"SO-DIMM (laptop)"
+],
+"wrong": [
+"NVMe",
+"RJ45"
+]
+},
+{
+"q": "Which TWO are effects of adding more RAM? (Select TWO.)",
+"correct": [
+"Better multitasking",
+"Less disk paging under load"
+],
+"wrong": [
+"More permanent storage",
+"A bigger monitor"
+]
+},
+{
+"q": "Which TWO must match the motherboard for RAM? (Select TWO.)",
+"correct": [
+"DDR generation (e.g., DDR4/DDR5)",
+"Supported capacity/speed limits"
+],
+"wrong": [
+"Monitor size",
+"Keyboard color"
+]
+},
+{
+"q": "Which TWO are true about RAM volatility? (Select TWO.)",
+"correct": [
+"Data is lost when power is removed",
+"It needs continuous power to retain data"
+],
+"wrong": [
+"It keeps data forever",
+"It is optical media"
+]
+},
+{
+"q": "Which TWO relate to running out of RAM? (Select TWO.)",
+"correct": [
+"The OS uses slower virtual memory/paging",
+"Performance slows under load"
+],
+"wrong": [
+"Storage capacity increases",
+"The monitor enlarges"
+]
+},
+{
+"q": "Which TWO describe ECC RAM? (Select TWO.)",
+"correct": [
+"Detects/corrects memory errors",
+"Common in servers/workstations"
+],
+"wrong": [
+"Is optical storage",
+"Is a GPU feature"
+]
+},
+{
+"q": "Which TWO compare RAM and storage? (Select TWO.)",
+"correct": [
+"RAM is faster than storage",
+"RAM is temporary; storage is long-term"
+],
+"wrong": [
+"RAM is slower than a hard drive",
+"They are identical"
+]
+},
+{
+"q": "Which TWO are RAM specs? (Select TWO.)",
+"correct": [
+"Capacity in GB",
+"Speed in MT/s (e.g., DDR4-3200)"
+],
+"wrong": [
+"Resolution in pixels",
+"Voltage of the wall outlet"
+]
+},
+{
+"q": "Which TWO are good reasons to save work frequently? (Select TWO.)",
+"correct": [
+"RAM is volatile",
+"Power loss erases unsaved RAM data"
+],
+"wrong": [
+"Storage is volatile",
+"Saving enlarges the monitor"
+]
+}
+]

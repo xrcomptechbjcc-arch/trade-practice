@@ -1,0 +1,392 @@
+[
+[
+"What does 'processing' mean in computing?",
+"Transforming input data into useful information by following instructions",
+"Entering data into the computer",
+"Displaying results on a screen",
+"Saving files for later use"
+],
+[
+"Which component is the primary processor of a computer?",
+"CPU",
+"Monitor",
+"Hard drive",
+"Keyboard"
+],
+[
+"What does CPU stand for?",
+"Central Processing Unit",
+"Computer Power Unit",
+"Central Program Utility",
+"Core Peripheral Unit"
+],
+[
+"In the IPOS model, which stage transforms input into output?",
+"Process",
+"Input",
+"Output",
+"Storage"
+],
+[
+"Which CPU component performs arithmetic and logic operations?",
+"Arithmetic logic unit (ALU)",
+"Control unit",
+"Power supply",
+"Cache"
+],
+[
+"Which CPU component directs the flow of instructions and data?",
+"Control unit",
+"ALU",
+"Hard drive",
+"GPU"
+],
+[
+"What are the small, very fast storage locations inside the CPU called?",
+"Registers",
+"Hard drives",
+"Monitors",
+"Ports"
+],
+[
+"CPU clock speed is most commonly measured in which unit?",
+"Gigahertz (GHz)",
+"Gigabytes (GB)",
+"Megapixels (MP)",
+"Watts (W)"
+],
+[
+"What is the main benefit of a CPU having multiple cores?",
+"It can process multiple tasks at the same time",
+"It stores more files",
+"It displays sharper images",
+"It needs no power"
+],
+[
+"What is the name of the repeating cycle a CPU uses to run instructions?",
+"Fetch-decode-execute cycle",
+"Input-output cycle",
+"Boot cycle",
+"Refresh cycle"
+],
+[
+"Which processor is specialized for handling graphics and images?",
+"GPU",
+"HDD",
+"NIC",
+"PSU"
+],
+[
+"What does GPU stand for?",
+"Graphics Processing Unit",
+"General Power Unit",
+"Global Processing Utility",
+"Graphic Peripheral Unit"
+],
+[
+"A higher CPU clock speed generally results in what?",
+"Faster processing",
+"More storage space",
+"A brighter screen",
+"Louder audio"
+],
+[
+"Which of the following is an example of processing?",
+"Calculating the total of a spreadsheet column",
+"Typing on a keyboard",
+"Printing a document",
+"Saving a file to disk"
+],
+[
+"What is RAM's role during processing?",
+"To temporarily hold the data and instructions the CPU is actively using",
+"To permanently store files",
+"To display images",
+"To print documents"
+],
+[
+"What is the purpose of CPU cache?",
+"To store frequently used data for very fast access",
+"To permanently archive files",
+"To output sound",
+"To connect to the network"
+],
+[
+"How does a single CPU core execute instructions?",
+"One at a time, as a stream (thread)",
+"All at once with no order",
+"Only after printing",
+"Only when offline"
+],
+[
+"A 'dual-core' CPU has how many processing cores?",
+"Two",
+"One",
+"Four",
+"Eight"
+],
+[
+"Internally, the data a CPU processes is represented in which form?",
+"Binary (1s and 0s)",
+"Decimal only",
+"Printed letters",
+"Sound waves"
+],
+[
+"Which best describes a single machine instruction?",
+"A command that tells the CPU what operation to perform",
+"A saved document",
+"A printed page",
+"A network cable"
+],
+[
+"Why is the CPU often called the 'brain' of the computer?",
+"It carries out the processing of instructions and data",
+"It stores all files",
+"It displays the screen image",
+"It supplies electrical power"
+],
+[
+"Which component would you upgrade to speed up general processing performance?",
+"CPU",
+"Monitor",
+"Speakers",
+"Keyboard"
+],
+[
+"What does overclocking a CPU do?",
+"Runs it faster than its default clock speed to process more quickly",
+"Adds more storage",
+"Increases screen resolution",
+"Disables the GPU"
+],
+[
+"Which of the following is NOT a processing task?",
+"Displaying the result on a monitor",
+"Sorting a list of numbers",
+"Calculating an average",
+"Comparing two values"
+],
+[
+"What does hyper-threading allow a CPU core to do?",
+"Handle more than one thread of instructions at once",
+"Store more files",
+"Print faster",
+"Use less storage"
+],
+[
+"Which measurement indicates how many cycles a CPU completes per second?",
+"Clock speed",
+"Capacity",
+"Resolution",
+"Bandwidth"
+],
+[
+"Where does the CPU retrieve the next instruction to execute?",
+"From memory (RAM)",
+"From the monitor",
+"From the speaker",
+"From the printer"
+],
+[
+"A faster CPU primarily improves which of the following?",
+"How quickly data and instructions are processed",
+"How much data can be stored",
+"How loud the speakers are",
+"How large the monitor is"
+],
+[
+"Which component temporarily holds intermediate results between processing steps?",
+"Registers",
+"Hard drive",
+"Monitor",
+"Optical disc"
+],
+[
+"Rendering a 3D game frame is handled mostly by which processor?",
+"GPU",
+"HDD",
+"PSU",
+"NIC"
+],
+[
+"Which statement about the CPU is correct?",
+"It processes data and executes program instructions",
+"It permanently stores files",
+"It displays images to the user",
+"It connects the computer to the internet"
+],
+[
+"In the fetch-decode-execute cycle, what happens immediately after an instruction is fetched?",
+"It is decoded",
+"It is printed",
+"It is deleted",
+"It is emailed"
+],
+[
+"What is a 'thread' in the context of processing?",
+"A sequence of instructions that a core can execute",
+"A type of cable",
+"A storage unit",
+"A display setting"
+],
+[
+"Which two-part measure best describes a modern CPU's capability?",
+"Clock speed and number of cores",
+"Screen size and weight",
+"Cable length and color",
+"Price and brand only"
+],
+[
+"What happens during the 'execute' step of the CPU cycle?",
+"The instruction is carried out",
+"The instruction is stored on disk",
+"The instruction is displayed",
+"The computer shuts down"
+],
+[
+"A user complains that large spreadsheets recalculate very slowly, even though plenty of storage is free. Which component most affects this?",
+"The CPU",
+"The monitor",
+"The hard drive capacity",
+"The keyboard"
+],
+[
+"A video editor's renders take hours. Which upgrade would most speed up processing the video effects?",
+"A faster GPU",
+"A larger monitor",
+"A new keyboard",
+"More USB ports"
+],
+[
+"An application must run many tasks at once without slowing down. Which CPU feature helps most?",
+"Multiple cores",
+"A brighter screen",
+"More storage",
+"A louder speaker"
+],
+[
+"During the fetch-decode-execute cycle, the CPU has just fetched an instruction from RAM. What should happen next?",
+"Decode the instruction",
+"Print the instruction",
+"Delete the instruction",
+"Store the instruction on an optical disc"
+],
+[
+"A technician explains why adding RAM can help performance. What is RAM's role during processing?",
+"It holds the data and instructions the CPU is actively working with",
+"It permanently stores all programs",
+"It outputs sound to speakers",
+"It prints documents"
+],
+{
+"q": "Which TWO components are found inside a CPU? (Select TWO.)",
+"correct": [
+"Arithmetic logic unit (ALU)",
+"Control unit"
+],
+"wrong": [
+"Hard disk drive",
+"Monitor"
+]
+},
+{
+"q": "Which TWO factors most increase a CPU's processing performance? (Select TWO.)",
+"correct": [
+"Higher clock speed",
+"More cores"
+],
+"wrong": [
+"A larger monitor",
+"More USB ports"
+]
+},
+{
+"q": "Which TWO of the following are examples of processing tasks? (Select TWO.)",
+"correct": [
+"Sorting a list of names",
+"Calculating a sum"
+],
+"wrong": [
+"Printing a page",
+"Plugging in a keyboard"
+]
+},
+{
+"q": "Which TWO kinds of operations does the ALU perform? (Select TWO.)",
+"correct": [
+"Arithmetic",
+"Logic"
+],
+"wrong": [
+"Displaying graphics",
+"Storing files"
+]
+},
+{
+"q": "Which TWO processors perform computation in a typical PC? (Select TWO.)",
+"correct": [
+"CPU",
+"GPU"
+],
+"wrong": [
+"SSD",
+"Monitor"
+]
+},
+{
+"q": "Which TWO statements describe a multi-core CPU? (Select TWO.)",
+"correct": [
+"It can run tasks in parallel",
+"It has more than one processing core"
+],
+"wrong": [
+"It has no cache",
+"It cannot multitask"
+]
+},
+{
+"q": "Which TWO values are commonly used to describe a CPU? (Select TWO.)",
+"correct": [
+"Clock speed in GHz",
+"Number of cores"
+],
+"wrong": [
+"Screen size",
+"Cable length"
+]
+},
+{
+"q": "After the 'fetch' step, which TWO steps complete the CPU instruction cycle? (Select TWO.)",
+"correct": [
+"Decode",
+"Execute"
+],
+"wrong": [
+"Print",
+"Save"
+]
+},
+{
+"q": "Which TWO fast memory types does the CPU use during processing? (Select TWO.)",
+"correct": [
+"Registers",
+"Cache"
+],
+"wrong": [
+"Optical disc",
+"Magnetic tape"
+]
+},
+{
+"q": "Which TWO statements about the CPU are true? (Select TWO.)",
+"correct": [
+"It executes instructions",
+"It performs calculations"
+],
+"wrong": [
+"It permanently stores files",
+"It displays images"
+]
+}
+]

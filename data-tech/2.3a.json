@@ -1,0 +1,392 @@
+[
+[
+"What does 'volatile' memory mean?",
+"It loses its contents when power is removed",
+"It keeps data forever without power",
+"It is optical media",
+"It is a network drive"
+],
+[
+"What does 'non-volatile' storage mean?",
+"It retains data even without power",
+"It loses data at power off",
+"It only works while plugged in",
+"It is a type of RAM"
+],
+[
+"Which is an example of volatile memory?",
+"RAM",
+"SSD",
+"HDD",
+"USB flash drive"
+],
+[
+"Which is an example of non-volatile storage?",
+"An SSD",
+"RAM",
+"CPU cache",
+"GPU VRAM"
+],
+[
+"What happens to data in volatile memory at shutdown?",
+"It is lost",
+"It is permanently saved",
+"It moves to the GPU",
+"It prints"
+],
+[
+"What happens to data on non-volatile storage at shutdown?",
+"It remains stored",
+"It is erased",
+"It moves to RAM",
+"It prints"
+],
+[
+"Which best describes why we save files to storage?",
+"RAM is volatile, so data must be written to non-volatile storage to keep it",
+"Storage is volatile",
+"RAM is non-volatile",
+"Saving has no effect"
+],
+[
+"Which memory type is volatile and used as working memory?",
+"RAM",
+"ROM",
+"HDD",
+"SSD"
+],
+[
+"Which is true about ROM?",
+"It is non-volatile and retains data without power",
+"It is volatile",
+"It loses data at power off",
+"It is the same as RAM"
+],
+[
+"Which category does a USB flash drive fall into?",
+"Non-volatile storage",
+"Volatile memory",
+"CPU cache",
+"System RAM"
+],
+[
+"Which statement correctly contrasts the two?",
+"Volatile memory is fast but temporary; non-volatile storage is persistent",
+"Volatile is persistent; non-volatile is temporary",
+"Both are temporary",
+"Both are optical"
+],
+[
+"Which is a reason RAM is volatile by design?",
+"It trades persistence for very high speed as working memory",
+"To permanently store files",
+"To render graphics",
+"To connect to networks"
+],
+[
+"Which device keeps its data when you unplug it?",
+"An external SSD (non-volatile)",
+"System RAM",
+"CPU cache",
+"GPU VRAM"
+],
+[
+"Which is true about CPU cache?",
+"It is volatile memory close to the CPU",
+"It is non-volatile storage",
+"It is a hard drive",
+"It is optical media"
+],
+[
+"Which best explains data loss on a power outage?",
+"Unsaved data in volatile RAM disappears",
+"Saved files on the SSD vanish",
+"ROM is erased",
+"The HDD is wiped"
+],
+[
+"Which memory holds the firmware and is non-volatile?",
+"ROM/flash firmware chip",
+"System RAM",
+"CPU cache",
+"GPU VRAM"
+],
+[
+"Which is true about non-volatile memory's trade-off?",
+"It is persistent but generally slower than volatile RAM",
+"It is faster than RAM",
+"It is temporary",
+"It cannot store data"
+],
+[
+"Which pairing is correct?",
+"RAM = volatile; SSD = non-volatile",
+"RAM = non-volatile; SSD = volatile",
+"Both volatile",
+"Both non-volatile"
+],
+[
+"Which is the main advantage of volatile memory?",
+"Very fast access for active data",
+"Permanent storage",
+"Low cost per TB",
+"Offline archiving"
+],
+[
+"Which is the main advantage of non-volatile storage?",
+"Retaining data long-term without power",
+"Fastest possible access",
+"Being erased at shutdown",
+"Rendering graphics"
+],
+[
+"Which describes SSDs and flash in terms of volatility?",
+"Non-volatile flash memory retains data without power",
+"Volatile and erased at power off",
+"Optical and non-electronic",
+"The same as RAM"
+],
+[
+"Which action converts volatile data into persistent data?",
+"Saving it to non-volatile storage",
+"Leaving it in RAM",
+"Rendering it on the GPU",
+"Printing a blank page"
+],
+[
+"Which is true when you reboot a computer?",
+"Volatile RAM is cleared; non-volatile storage persists",
+"Storage is cleared; RAM persists",
+"Both are cleared",
+"Both persist equally"
+],
+[
+"Which best categorizes an SD card?",
+"Non-volatile flash storage",
+"Volatile RAM",
+"CPU cache",
+"Optical media"
+],
+[
+"Which is a defining question to classify memory/storage?",
+"Does it keep data without power? (non-volatile) or not? (volatile)",
+"Is it inside the case?",
+"Is it fast?",
+"Is it colorful?"
+],
+[
+"Which is volatile?",
+"GPU VRAM",
+"SSD",
+"HDD",
+"USB flash"
+],
+[
+"Which is non-volatile?",
+"NVMe SSD",
+"RAM",
+"Cache",
+"VRAM"
+],
+[
+"Which statement is accurate about volatility and speed?",
+"Volatile memory is typically faster than non-volatile storage",
+"Non-volatile is faster than RAM",
+"They are equal",
+"Volatile is the slowest"
+],
+[
+"Which is a reason systems use both volatile and non-volatile?",
+"Fast temporary work in RAM, permanent keeping in storage",
+"They are identical",
+"Only volatile is needed",
+"Only non-volatile is needed"
+],
+[
+"Which describes the data in RAM while editing a document?",
+"It is volatile and lost if not saved before power loss",
+"It is non-volatile and always safe",
+"It is on the SSD already",
+"It is in ROM"
+],
+[
+"Which is true about ROM vs RAM?",
+"ROM is non-volatile; RAM is volatile",
+"ROM is volatile; RAM is non-volatile",
+"Both are volatile",
+"Both are non-volatile"
+],
+[
+"Which is the key risk of volatile memory?",
+"Data loss on power interruption",
+"Permanent storage of errors",
+"Slow access",
+"No access"
+],
+[
+"Which is the key benefit of non-volatile memory for an OS drive?",
+"The OS stays stored across reboots and power cycles",
+"It is erased each boot",
+"It is faster than cache",
+"It is volatile"
+],
+[
+"Which correctly completes: 'Non-volatile storage is ideal for ___'?",
+"long-term data retention",
+"temporary scratch work only",
+"CPU cache",
+"volatile buffering"
+],
+[
+"Which correctly completes: 'Volatile memory is ideal for ___'?",
+"fast, temporary working data",
+"permanent archiving",
+"offline backups",
+"long-term storage"
+],
+[
+"A user's unsaved spreadsheet is lost during a power outage, but saved files on the SSD are intact. Which concept explains this?",
+"RAM is volatile; the SSD is non-volatile",
+"RAM is non-volatile; the SSD is volatile",
+"Both are volatile",
+"Both are non-volatile"
+],
+[
+"A technician needs memory that keeps firmware even when the PC is unplugged for weeks. Which type fits?",
+"Non-volatile ROM/flash",
+"Volatile RAM",
+"CPU cache",
+"GPU VRAM"
+],
+[
+"A user wants the fastest temporary workspace for active programs. Which memory provides it?",
+"Volatile RAM",
+"A hard drive",
+"An optical disc",
+"A tape"
+],
+[
+"A photographer wants photos to survive turning the computer off. Where must they be stored?",
+"Non-volatile storage (SSD/HDD)",
+"Volatile RAM",
+"CPU cache",
+"GPU VRAM"
+],
+[
+"After a reboot, a program's in-progress calculations are gone but the saved results remain. Which explains it?",
+"Working data was in volatile RAM; results were saved to non-volatile storage",
+"Results were in RAM; working data was on the SSD",
+"Both were volatile",
+"Both were non-volatile"
+],
+{
+"q": "Which TWO are volatile? (Select TWO.)",
+"correct": [
+"RAM",
+"CPU cache"
+],
+"wrong": [
+"SSD",
+"HDD"
+]
+},
+{
+"q": "Which TWO are non-volatile? (Select TWO.)",
+"correct": [
+"SSD",
+"ROM"
+],
+"wrong": [
+"RAM",
+"CPU cache"
+]
+},
+{
+"q": "Which TWO describe volatile memory? (Select TWO.)",
+"correct": [
+"Loses data without power",
+"Very fast access"
+],
+"wrong": [
+"Retains data without power",
+"Used for long-term archiving"
+]
+},
+{
+"q": "Which TWO describe non-volatile storage? (Select TWO.)",
+"correct": [
+"Retains data without power",
+"Good for long-term retention"
+],
+"wrong": [
+"Loses data at shutdown",
+"Is the CPU cache"
+]
+},
+{
+"q": "Which TWO are reasons to save work to storage? (Select TWO.)",
+"correct": [
+"RAM is volatile",
+"Power loss erases unsaved RAM data"
+],
+"wrong": [
+"Storage is volatile",
+"Saving enlarges the monitor"
+]
+},
+{
+"q": "Which TWO are examples of non-volatile storage? (Select TWO.)",
+"correct": [
+"USB flash drive",
+"SD card"
+],
+"wrong": [
+"System RAM",
+"CPU cache"
+]
+},
+{
+"q": "Which TWO contrast volatile vs non-volatile correctly? (Select TWO.)",
+"correct": [
+"Volatile = temporary",
+"Non-volatile = persistent"
+],
+"wrong": [
+"Volatile = persistent",
+"Non-volatile = temporary"
+]
+},
+{
+"q": "Which TWO are volatile memories inside a PC? (Select TWO.)",
+"correct": [
+"System RAM",
+"GPU VRAM"
+],
+"wrong": [
+"SSD",
+"ROM"
+]
+},
+{
+"q": "Which TWO retain data across a reboot? (Select TWO.)",
+"correct": [
+"SSD",
+"HDD"
+],
+"wrong": [
+"RAM",
+"Cache"
+]
+},
+{
+"q": "Which TWO are correct volatility pairings? (Select TWO.)",
+"correct": [
+"RAM = volatile",
+"ROM = non-volatile"
+],
+"wrong": [
+"SSD = volatile",
+"Cache = non-volatile"
+]
+}
+]

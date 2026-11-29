@@ -1,0 +1,392 @@
+[
+[
+"What is a filesystem?",
+"The method an OS uses to organize and store files on storage",
+"A type of RAM",
+"A network protocol",
+"A display setting"
+],
+[
+"What does file compression do?",
+"Reduces a file's size to save space",
+"Increases file size",
+"Deletes the file",
+"Encrypts the file only"
+],
+[
+"What does file encryption do?",
+"Scrambles data so only authorized users can read it",
+"Compresses the file",
+"Deletes the file",
+"Renames the file"
+],
+[
+"What does a file extension indicate?",
+"The file type/format (e.g., .docx, .jpg)",
+"The file's size",
+"The file's owner",
+"The storage device"
+],
+[
+"Which is a common Windows filesystem?",
+"NTFS",
+"HTTP",
+"RJ45",
+"VGA"
+],
+[
+"Which filesystem is common on USB flash drives for broad compatibility?",
+"FAT32 or exFAT",
+"NTFS only",
+"HTTP",
+"VGA"
+],
+[
+"Which is a benefit of compression for transfers?",
+"Smaller files transfer faster",
+"Larger files transfer faster",
+"It corrupts data",
+"It deletes data"
+],
+[
+"Which extension typically indicates a compressed archive?",
+".zip",
+".txt",
+".exe",
+".bmp"
+],
+[
+"Which is a benefit of filesystem-level encryption?",
+"Protects files if the device is lost or stolen",
+"Speeds up the CPU",
+"Adds RAM",
+"Changes wallpaper"
+],
+[
+"Which extension indicates an image file?",
+".jpg",
+".docx",
+".mp3",
+".exe"
+],
+[
+"Which is true about lossless vs lossy compression?",
+"Lossless preserves all data; lossy discards some for smaller size",
+"Lossy preserves all data",
+"They are identical",
+"Lossless discards data"
+],
+[
+"Which extension indicates an executable program on Windows?",
+".exe",
+".jpg",
+".txt",
+".mp3"
+],
+[
+"Which is a reason filesystems use directories/folders?",
+"To organize files hierarchically",
+"To delete files",
+"To encrypt files only",
+"To compress files only"
+],
+[
+"Which is true about changing a file's extension?",
+"It may make the OS open it with the wrong program",
+"It always converts the format",
+"It compresses the file",
+"It encrypts the file"
+],
+[
+"Which extension indicates a plain text file?",
+".txt",
+".exe",
+".jpg",
+".mp4"
+],
+[
+"Which is a reason to encrypt sensitive files?",
+"To keep data confidential from unauthorized access",
+"To make them larger",
+"To speed the CPU",
+"To change wallpaper"
+],
+[
+"Which filesystem feature supports large files and permissions on Windows?",
+"NTFS",
+"FAT16",
+"HTTP",
+"VGA"
+],
+[
+"Which extension indicates an audio file?",
+".mp3",
+".docx",
+".exe",
+".zip"
+],
+[
+"Which is true about compressing already-compressed files (e.g., JPEG)?",
+"Little additional size reduction is gained",
+"They shrink dramatically",
+"They grow larger always",
+"They are deleted"
+],
+[
+"Which extension indicates a PDF document?",
+".pdf",
+".mp3",
+".exe",
+".bmp"
+],
+[
+"Which is a reason filesystems track file metadata?",
+"To store info like size, dates, and type",
+"To delete files",
+"To encrypt everything",
+"To compress everything"
+],
+[
+"Which extension indicates a video file?",
+".mp4",
+".txt",
+".exe",
+".docx"
+],
+[
+"Which is true about exFAT vs FAT32?",
+"exFAT supports larger files than FAT32's 4 GB limit",
+"FAT32 supports larger files",
+"They are identical",
+"exFAT is older"
+],
+[
+"Which is a reason to compress files into an archive?",
+"To bundle and shrink multiple files together",
+"To delete them",
+"To encrypt them only",
+"To rename them"
+],
+[
+"Which extension indicates a spreadsheet?",
+".xlsx",
+".mp3",
+".exe",
+".jpg"
+],
+[
+"Which is true about encrypted files and the right key/password?",
+"Only those with the key can decrypt and read them",
+"Anyone can read them",
+"They cannot be read ever",
+"They auto-delete"
+],
+[
+"Which is a reason extensions matter to users?",
+"They help identify and open files with the right app",
+"They store the file",
+"They encrypt the file",
+"They compress the file"
+],
+[
+"Which filesystem is common on macOS?",
+"APFS",
+"NTFS only",
+"HTTP",
+"VGA"
+],
+[
+"Which is a reason to know the filesystem when formatting a drive?",
+"Compatibility with devices/OSes and features differ",
+"It changes the CPU",
+"It adds RAM",
+"It changes wallpaper"
+],
+[
+"Which extension indicates a compressed archive besides .zip?",
+".7z or .rar",
+".txt",
+".jpg",
+".mp3"
+],
+[
+"Which is true about hidden files?",
+"The filesystem can mark files hidden from normal view",
+"They are deleted",
+"They are always encrypted",
+"They cannot exist"
+],
+[
+"Which is a reason to use encryption and compression together carefully?",
+"Encrypting first makes data hard to compress; order matters",
+"They cannot be combined",
+"They are identical",
+"They delete data"
+],
+[
+"Which extension indicates a Word document?",
+".docx",
+".mp4",
+".exe",
+".zip"
+],
+[
+"Which is true about filesystem permissions (on NTFS)?",
+"They control who can read/write/execute files",
+"They compress files",
+"They encrypt all files",
+"They delete files"
+],
+[
+"Which best captures filesystem characteristics?",
+"How files are stored, named, compressed, encrypted, and typed",
+"Only how RAM works",
+"Only network routing",
+"Only display settings"
+],
+[
+"A user wants to email several files as one smaller attachment. What should they do?",
+"Compress them into a .zip archive",
+"Encrypt each separately",
+"Rename the extensions",
+"Delete some files"
+],
+[
+"A laptop with sensitive files could be stolen. Which filesystem feature protects the data?",
+"Encryption",
+"Compression",
+"Renaming files",
+"Hiding the taskbar"
+],
+[
+"A file won't open in the expected program after a user changed '.jpg' to '.txt'. Why?",
+"The extension misled the OS about the file type",
+"The file was compressed",
+"The file was encrypted",
+"The CPU is slow"
+],
+[
+"A user needs a USB drive readable on both Windows and Mac for large files. Which filesystem fits?",
+"exFAT",
+"NTFS-only",
+"A proprietary format",
+"HTTP"
+],
+[
+"A user wants to know what kind of file 'report.pdf' is. What tells them?",
+"The .pdf extension indicates a PDF document",
+"The file size",
+"The storage device",
+"The CPU"
+],
+{
+"q": "Which TWO are filesystem characteristics? (Select TWO.)",
+"correct": [
+"Compression",
+"Encryption"
+],
+"wrong": [
+"CPU clock speed",
+"Monitor size"
+]
+},
+{
+"q": "Which TWO are common Windows/flash filesystems? (Select TWO.)",
+"correct": [
+"NTFS",
+"exFAT"
+],
+"wrong": [
+"HTTP",
+"VGA"
+]
+},
+{
+"q": "Which TWO are image/audio extensions? (Select TWO.)",
+"correct": [
+".jpg (image)",
+".mp3 (audio)"
+],
+"wrong": [
+".exe (program)",
+".docx (document)"
+]
+},
+{
+"q": "Which TWO benefits does compression provide? (Select TWO.)",
+"correct": [
+"Saves storage space",
+"Faster transfers"
+],
+"wrong": [
+"Encrypts data",
+"Deletes data"
+]
+},
+{
+"q": "Which TWO are true about encryption? (Select TWO.)",
+"correct": [
+"Protects confidentiality",
+"Needs a key/password to read"
+],
+"wrong": [
+"Increases file type count",
+"Speeds the CPU"
+]
+},
+{
+"q": "Which TWO are archive extensions? (Select TWO.)",
+"correct": [
+".zip",
+".7z"
+],
+"wrong": [
+".txt",
+".jpg"
+]
+},
+{
+"q": "Which TWO are true about file extensions? (Select TWO.)",
+"correct": [
+"Indicate file type",
+"Help open files with the right app"
+],
+"wrong": [
+"Store the file's data",
+"Encrypt the file"
+]
+},
+{
+"q": "Which TWO are compression types? (Select TWO.)",
+"correct": [
+"Lossless",
+"Lossy"
+],
+"wrong": [
+"Encrypted-only",
+"Hidden-only"
+]
+},
+{
+"q": "Which TWO are document extensions? (Select TWO.)",
+"correct": [
+".docx",
+".pdf"
+],
+"wrong": [
+".mp3",
+".exe"
+]
+},
+{
+"q": "Which TWO filesystem features relate to security/space? (Select TWO.)",
+"correct": [
+"Encryption (security)",
+"Compression (space)"
+],
+"wrong": [
+"CPU overclocking",
+"Monitor brightness"
+]
+}
+]

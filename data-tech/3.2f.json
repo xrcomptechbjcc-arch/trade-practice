@@ -1,0 +1,392 @@
+[
+[
+"What is access control in an OS?",
+"Controlling who can access resources and what they can do",
+"Managing only disks",
+"Managing only cables",
+"Managing only wallpaper"
+],
+[
+"Which is a reason for user accounts?",
+"To identify users and control their access",
+"To slow the PC",
+"To add malware",
+"To crimp cables"
+],
+[
+"What is authentication?",
+"Verifying a user's identity (e.g., password)",
+"Granting all access",
+"Deleting users",
+"A cable"
+],
+[
+"What is authorization?",
+"Determining what an authenticated user is allowed to do",
+"Verifying identity only",
+"Deleting files",
+"A cable"
+],
+[
+"Which is the principle of least privilege?",
+"Give users only the access they need",
+"Give everyone full access",
+"Remove all access",
+"Share one admin account"
+],
+[
+"Which is a reason to use standard (non-admin) accounts daily?",
+"To limit damage from mistakes or malware",
+"To do everything as admin",
+"To slow the PC",
+"To crimp cables"
+],
+[
+"Which is true about administrator accounts?",
+"They have elevated rights to change the system",
+"They have no rights",
+"They are cables",
+"They can't change anything"
+],
+[
+"Which is a reason to require passwords?",
+"To authenticate users and protect resources",
+"To slow logins",
+"To add malware",
+"To crimp cables"
+],
+[
+"Which is a reason to use permissions on files?",
+"To control who can read, write, or execute them",
+"To slow files",
+"To delete files",
+"To crimp cables"
+],
+[
+"Which is true about multifactor authentication (MFA)?",
+"It requires more than one proof of identity",
+"It uses no proof",
+"It is a cable",
+"It deletes accounts"
+],
+[
+"Which is a reason to lock the screen when away?",
+"To prevent unauthorized access to the session",
+"To slow the PC",
+"To add malware",
+"To crimp cables"
+],
+[
+"Which is true about groups and access control?",
+"Permissions can be assigned to groups for easier management",
+"Only individuals can have access",
+"Groups can't have access",
+"Groups are cables"
+],
+[
+"Which is a reason to disable unused accounts?",
+"To reduce attack surface",
+"To slow the PC",
+"To add malware",
+"To crimp cables"
+],
+[
+"Which is true about access control and auditing?",
+"Logs can record who accessed what and when",
+"Access can't be logged",
+"Logs are cables",
+"Logs delete access"
+],
+[
+"Which is a reason to use strong, unique passwords?",
+"To resist guessing and credential reuse attacks",
+"To slow logins",
+"To add malware",
+"To crimp cables"
+],
+[
+"Which is true about role-based access control (RBAC)?",
+"Access is granted based on a user's role",
+"Everyone gets the same access",
+"No access is granted",
+"Roles are cables"
+],
+[
+"Which is a reason the OS separates user data?",
+"So users can't access each other's private files by default",
+"So all files are shared",
+"To slow the PC",
+"To crimp cables"
+],
+[
+"Which is true about elevating privileges (e.g., UAC prompt)?",
+"It confirms the user intends an admin-level action",
+"It grants access silently",
+"It is a cable",
+"It deletes files"
+],
+[
+"Which is a reason to review permissions periodically?",
+"To remove access no longer needed",
+"To grant more always",
+"To slow the PC",
+"To crimp cables"
+],
+[
+"Which is true about access control lists (ACLs)?",
+"They specify which users/groups can access a resource",
+"They store the file's data",
+"They are cables",
+"They delete resources"
+],
+[
+"Which is a reason default-deny is a secure stance?",
+"Access is denied unless explicitly allowed",
+"Access is allowed by default",
+"It slows the PC",
+"It is a cable"
+],
+[
+"Which is true about shared vs individual accounts?",
+"Individual accounts allow accountability; shared ones reduce it",
+"Shared accounts improve accountability",
+"They are identical",
+"Accounts are cables"
+],
+[
+"Which is a reason to log off or lock shared computers?",
+"To protect your account and data from the next user",
+"To slow the PC",
+"To add malware",
+"To crimp cables"
+],
+[
+"Which is true about password policies?",
+"They enforce complexity, length, and expiration rules",
+"They allow any password",
+"They are cables",
+"They delete passwords"
+],
+[
+"Which is a reason to grant write access carefully?",
+"To prevent unwanted or malicious changes",
+"To allow all changes",
+"To slow the PC",
+"To crimp cables"
+],
+[
+"Which is true about access control and encryption together?",
+"They complement each other to protect data",
+"They conflict",
+"They are the same",
+"They are cables"
+],
+[
+"Which is a reason to use MFA on important accounts?",
+"Even if a password leaks, a second factor blocks access",
+"It removes passwords",
+"It slows all logins pointlessly",
+"It is a cable"
+],
+[
+"Which is true about guest accounts?",
+"They provide limited, temporary access",
+"They have full admin rights",
+"They are cables",
+"They delete the OS"
+],
+[
+"Which is a reason to restrict admin rights?",
+"To limit changes/malware impact to the system",
+"To let anyone change anything",
+"To slow the PC",
+"To crimp cables"
+],
+[
+"Which is true about single sign-on (SSO)?",
+"One login grants access to multiple systems",
+"It requires separate logins each time",
+"It is a cable",
+"It deletes accounts"
+],
+[
+"Which is a reason to remove access when an employee leaves?",
+"To prevent former staff from accessing systems",
+"To keep their access forever",
+"To slow the PC",
+"To crimp cables"
+],
+[
+"Which is true about access control in multi-user OSes?",
+"The OS enforces permissions per user/group",
+"All users share everything",
+"No permissions exist",
+"It is a cable"
+],
+[
+"Which is a reason to use the least privilege for services too?",
+"To limit damage if a service is compromised",
+"To give services full rights",
+"To slow services",
+"To crimp cables"
+],
+[
+"Which is true about password managers and access?",
+"They help use strong, unique passwords safely",
+"They weaken passwords",
+"They are cables",
+"They delete accounts"
+],
+[
+"Which best captures access control?",
+"Authenticating users and authorizing what they can do",
+"Managing only disks",
+"Managing only cables",
+"Managing only wallpaper"
+],
+[
+"A company wants each employee to access only what their job needs. Which principle applies?",
+"Least privilege",
+"Full access for all",
+"No access for anyone",
+"Shared admin accounts"
+],
+[
+"A user worries a leaked password could expose their account. What adds protection?",
+"Multifactor authentication",
+"A weaker password",
+"Sharing the account",
+"Disabling the password"
+],
+[
+"An employee leaves the company. What should IT do with their account?",
+"Disable/remove their access",
+"Keep it active forever",
+"Share it with others",
+"Crimp a cable"
+],
+[
+"A shared report should be readable by all but editable only by managers. Which control fits?",
+"Permissions: read for all, write for managers",
+"Full control for everyone",
+"No access for anyone",
+"A cable"
+],
+[
+"To reduce malware impact, how should a user run their daily tasks?",
+"As a standard (non-admin) account",
+"Always as administrator",
+"With no account",
+"On a cable"
+],
+{
+"q": "Which TWO are parts of access control? (Select TWO.)",
+"correct": [
+"Authentication",
+"Authorization"
+],
+"wrong": [
+"Cabling",
+"Wallpaper"
+]
+},
+{
+"q": "Which TWO support least privilege? (Select TWO.)",
+"correct": [
+"Using standard accounts daily",
+"Granting only needed permissions"
+],
+"wrong": [
+"Giving everyone admin",
+"Sharing one account"
+]
+},
+{
+"q": "Which TWO strengthen authentication? (Select TWO.)",
+"correct": [
+"Strong, unique passwords",
+"Multifactor authentication"
+],
+"wrong": [
+"Shared passwords",
+"No passwords"
+]
+},
+{
+"q": "Which TWO are reasons to use individual accounts? (Select TWO.)",
+"correct": [
+"Accountability",
+"Per-user access control"
+],
+"wrong": [
+"Shared blame",
+"No tracking"
+]
+},
+{
+"q": "Which TWO are access control mechanisms? (Select TWO.)",
+"correct": [
+"Permissions/ACLs",
+"Role-based access (RBAC)"
+],
+"wrong": [
+"Wallpaper settings",
+"Font colors"
+]
+},
+{
+"q": "Which TWO are good account practices? (Select TWO.)",
+"correct": [
+"Disable unused accounts",
+"Remove access when staff leave"
+],
+"wrong": [
+"Share admin accounts",
+"Keep ex-staff access"
+]
+},
+{
+"q": "Which TWO are reasons to restrict admin rights? (Select TWO.)",
+"correct": [
+"Limit malware impact",
+"Limit unauthorized changes"
+],
+"wrong": [
+"Let anyone change anything",
+"Slow the PC"
+]
+},
+{
+"q": "Which TWO protect a session/account? (Select TWO.)",
+"correct": [
+"Lock the screen when away",
+"Log off shared computers"
+],
+"wrong": [
+"Share your password",
+"Disable the lock"
+]
+},
+{
+"q": "Which TWO are true about MFA? (Select TWO.)",
+"correct": [
+"Requires multiple identity proofs",
+"Protects even if a password leaks"
+],
+"wrong": [
+"Removes passwords",
+"Is a cable"
+]
+},
+{
+"q": "Which TWO work together to protect data? (Select TWO.)",
+"correct": [
+"Access control",
+"Encryption"
+],
+"wrong": [
+"Wallpaper",
+"Font color"
+]
+}
+]

@@ -1,0 +1,392 @@
+[
+[
+"What is an on-premises deployment?",
+"Hosting systems on hardware the organization owns and runs locally",
+"Renting everything from a cloud provider",
+"A type of cable",
+"A display technology"
+],
+[
+"What is a cloud deployment model?",
+"Hosting systems on a provider's internet-accessed infrastructure",
+"Only local servers",
+"A crimper",
+"A monitor"
+],
+[
+"What is a hybrid deployment?",
+"A mix of on-premises and cloud resources working together",
+"Only on-premises",
+"Only cloud",
+"A network cable"
+],
+[
+"Which is an advantage of on-premises?",
+"Full local control over hardware and data",
+"No maintenance needed",
+"Infinite scalability",
+"No upfront cost"
+],
+[
+"Which is an advantage of cloud deployment?",
+"Scalability and reduced hardware management",
+"Full physical control",
+"No internet needed",
+"No ongoing costs"
+],
+[
+"Which is an advantage of hybrid deployment?",
+"Flexibility to keep sensitive data local while using cloud for scale",
+"No internet ever needed",
+"Only local control",
+"Only cloud scale"
+],
+[
+"Which is a drawback of on-premises?",
+"Upfront cost and ongoing maintenance of hardware",
+"No control over data",
+"Always cheaper than cloud",
+"Infinite scalability"
+],
+[
+"Which is a drawback of cloud deployment?",
+"Ongoing costs and reliance on the provider/internet",
+"No scalability",
+"Full local control",
+"No remote access"
+],
+[
+"Which deployment keeps all data within the organization's own facility?",
+"On-premises",
+"Public cloud",
+"Hybrid (partly cloud)",
+"SaaS"
+],
+[
+"Which deployment is best for rapidly scaling a web service worldwide?",
+"Cloud",
+"On-premises only",
+"A single local server",
+"A crimper"
+],
+[
+"Which deployment suits a company that must keep some data local for compliance but wants cloud scale for the rest?",
+"Hybrid",
+"Pure cloud",
+"Pure on-premises",
+"A cable tester"
+],
+[
+"Which is a reason to choose on-premises for sensitive data?",
+"Direct physical control and local security",
+"No control",
+"Always cheaper",
+"No maintenance"
+],
+[
+"Which is a reason to choose cloud for a startup?",
+"Avoid large upfront hardware investment",
+"To buy many servers",
+"To avoid the internet",
+"To reduce scalability"
+],
+[
+"Which deployment requires managing your own power, cooling, and hardware?",
+"On-premises",
+"Public cloud",
+"SaaS",
+"PaaS"
+],
+[
+"Which is true about hybrid's complexity?",
+"It can be more complex to integrate and manage two environments",
+"It is always simplest",
+"It uses no cloud",
+"It uses no local systems"
+],
+[
+"Which deployment offloads hardware maintenance to a provider?",
+"Cloud",
+"On-premises",
+"A local server room",
+"A crimper"
+],
+[
+"Which is a reason enterprises use hybrid?",
+"Balance control, compliance, and scalability",
+"To avoid all cloud",
+"To avoid all local systems",
+"To reduce flexibility"
+],
+[
+"Which is a cost consideration for on-premises?",
+"Capital expense for hardware plus operational upkeep",
+"No costs",
+"Only subscription fees",
+"No maintenance"
+],
+[
+"Which is a cost consideration for cloud?",
+"Operational, usage-based ongoing costs",
+"No ongoing costs",
+"Only one-time hardware cost",
+"Free forever"
+],
+[
+"Which deployment lets you burst to the cloud during peak demand while running normally on-premises?",
+"Hybrid (cloud bursting)",
+"Pure on-premises",
+"Pure cloud",
+"A cable tester"
+],
+[
+"Which is true about data sovereignty and deployment?",
+"Regulations may require data to stay in certain locations, affecting the choice",
+"Location never matters",
+"Only cloud is compliant",
+"Only on-premises is compliant"
+],
+[
+"Which deployment generally offers the fastest provisioning of new resources?",
+"Cloud",
+"On-premises",
+"A local closet server",
+"A crimper"
+],
+[
+"Which is a reason to keep certain workloads on-premises?",
+"Low latency to local users or strict control needs",
+"To avoid all control",
+"To maximize internet dependence",
+"To reduce security"
+],
+[
+"Which deployment reduces the need for an in-house data center?",
+"Cloud",
+"On-premises",
+"A hybrid's local half",
+"A crimper"
+],
+[
+"Which is true about hybrid connectivity?",
+"Secure links connect on-premises and cloud environments",
+"No connection is needed",
+"It uses VGA",
+"It uses a crimper"
+],
+[
+"Which is a reason compliance might favor on-premises or private hosting?",
+"Tighter control over sensitive/regulated data",
+"No control",
+"Public exposure",
+"No security"
+],
+[
+"Which deployment best fits a company wanting minimal hardware management and global reach?",
+"Cloud",
+"On-premises",
+"A single local server",
+"A cable tester"
+],
+[
+"Which is true about migrating from on-premises to cloud?",
+"It can reduce hardware upkeep but requires planning and cost analysis",
+"It is always free",
+"It needs no planning",
+"It removes all costs"
+],
+[
+"Which deployment gives an organization the most direct physical security control?",
+"On-premises",
+"Public cloud",
+"SaaS",
+"PaaS"
+],
+[
+"Which is a reason hybrid is popular in large enterprises?",
+"Gradual cloud adoption while keeping critical systems local",
+"To avoid cloud entirely",
+"To avoid local systems entirely",
+"To reduce options"
+],
+[
+"Which deployment typically shifts costs from capital to operational expenses?",
+"Cloud",
+"On-premises",
+"A local server room",
+"A crimper"
+],
+[
+"Which is true about scalability across deployments?",
+"Cloud scales most easily; on-premises is limited by owned hardware",
+"On-premises scales most easily",
+"Neither can scale",
+"They scale identically"
+],
+[
+"Which is a reason an organization might avoid full cloud?",
+"Regulatory, latency, or control requirements",
+"Cloud is never used",
+"On-premises is always cheaper",
+"Cloud cannot scale"
+],
+[
+"Which deployment combines the strengths of local control and cloud flexibility?",
+"Hybrid",
+"Pure cloud",
+"Pure on-premises",
+"A crimper"
+],
+[
+"Which is a factor in choosing a deployment model?",
+"Cost, control, compliance, and scalability needs",
+"The case color",
+"The keyboard layout",
+"The monitor brand"
+],
+[
+"A hospital must keep patient records in its own facility for compliance but wants cloud for analytics. Which model fits?",
+"Hybrid",
+"Pure public cloud",
+"Pure on-premises with no cloud",
+"A crimper"
+],
+[
+"A startup wants to launch fast without buying servers. Which deployment fits best?",
+"Cloud",
+"On-premises",
+"A local data center",
+"A cable tester"
+],
+[
+"A defense contractor requires full physical control of its servers and data. Which deployment fits?",
+"On-premises",
+"Public cloud",
+"SaaS",
+"A crimper"
+],
+[
+"A retailer runs normally in-house but needs extra capacity during holiday spikes. Which approach fits?",
+"Hybrid with cloud bursting",
+"Pure on-premises with no scaling",
+"A cable tester",
+"A crimper"
+],
+[
+"A company wants to stop maintaining its aging data center and shift to usage-based costs. Which deployment helps?",
+"Cloud",
+"On-premises",
+"A bigger local server room",
+"A crimper"
+],
+{
+"q": "Which TWO are deployment models? (Select TWO.)",
+"correct": [
+"On-premises",
+"Cloud"
+],
+"wrong": [
+"VGA",
+"RJ45"
+]
+},
+{
+"q": "Which TWO are advantages of on-premises? (Select TWO.)",
+"correct": [
+"Full local control",
+"Direct physical security"
+],
+"wrong": [
+"No upfront cost",
+"Infinite scalability"
+]
+},
+{
+"q": "Which TWO are advantages of cloud? (Select TWO.)",
+"correct": [
+"Scalability",
+"Less hardware management"
+],
+"wrong": [
+"Full physical control",
+"No internet needed"
+]
+},
+{
+"q": "Which TWO describe hybrid deployment? (Select TWO.)",
+"correct": [
+"Mixes on-premises and cloud",
+"Balances control and scalability"
+],
+"wrong": [
+"Uses only local systems",
+"Uses only cloud"
+]
+},
+{
+"q": "Which TWO are drawbacks of on-premises? (Select TWO.)",
+"correct": [
+"Upfront hardware cost",
+"Ongoing maintenance"
+],
+"wrong": [
+"No control over data",
+"Infinite scalability"
+]
+},
+{
+"q": "Which TWO are drawbacks of cloud? (Select TWO.)",
+"correct": [
+"Ongoing costs",
+"Internet/provider reliance"
+],
+"wrong": [
+"No scalability",
+"No remote access"
+]
+},
+{
+"q": "Which TWO factors guide deployment choice? (Select TWO.)",
+"correct": [
+"Compliance requirements",
+"Scalability needs"
+],
+"wrong": [
+"Case color",
+"Keyboard layout"
+]
+},
+{
+"q": "Which TWO suit on-premises workloads? (Select TWO.)",
+"correct": [
+"Strict data control needs",
+"Low-latency local access"
+],
+"wrong": [
+"Rapid global scaling",
+"Avoiding all hardware"
+]
+},
+{
+"q": "Which TWO are reasons enterprises use hybrid? (Select TWO.)",
+"correct": [
+"Gradual cloud adoption",
+"Keep critical systems local"
+],
+"wrong": [
+"Avoid all cloud",
+"Avoid all local systems"
+]
+},
+{
+"q": "Which TWO cost traits differ between models? (Select TWO.)",
+"correct": [
+"On-premises = capital expense",
+"Cloud = operational/usage cost"
+],
+"wrong": [
+"Cloud = one-time hardware only",
+"On-premises = no cost"
+]
+}
+]

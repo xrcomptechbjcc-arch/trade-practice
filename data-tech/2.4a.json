@@ -1,0 +1,392 @@
+[
+[
+"What is a peripheral device?",
+"A device connected to a computer to add input, output, or storage",
+"The CPU",
+"The motherboard",
+"System RAM"
+],
+[
+"Which is an input peripheral?",
+"A keyboard",
+"A monitor",
+"A speaker",
+"A printer"
+],
+[
+"Which is an output peripheral?",
+"A printer",
+"A keyboard",
+"A mouse",
+"A scanner"
+],
+[
+"Which peripheral captures a physical document into a digital image?",
+"A scanner",
+"A speaker",
+"A keyboard",
+"A UPS"
+],
+[
+"Which peripheral is used to point and click in a GUI?",
+"A mouse",
+"A printer",
+"A scanner",
+"A UPS"
+],
+[
+"What does a UPS provide?",
+"Backup battery power during outages and surge protection",
+"Faster internet",
+"More storage",
+"A larger display"
+],
+[
+"Which peripheral enables video calls?",
+"A web camera",
+"A printer",
+"A scanner",
+"A UPS"
+],
+[
+"Which peripheral outputs sound?",
+"Speakers or a headset",
+"A scanner",
+"A keyboard",
+"A mouse"
+],
+[
+"Which peripheral displays the computer's visual output?",
+"A monitor/display",
+"A keyboard",
+"A scanner",
+"A UPS"
+],
+[
+"Which peripheral adds portable extra storage?",
+"An external drive",
+"A speaker",
+"A mouse",
+"A monitor"
+],
+[
+"Which connection is most common for modern peripherals?",
+"USB",
+"PS/2 only",
+"Parallel only",
+"Serial only"
+],
+[
+"Which peripheral is both input (touch) when it is a touchscreen display?",
+"A touchscreen monitor",
+"A standard speaker",
+"A UPS",
+"An external HDD"
+],
+[
+"Which device protects a computer from losing work during a brief power outage?",
+"A UPS",
+"A scanner",
+"A webcam",
+"A mouse"
+],
+[
+"Which peripheral would a user add to print documents?",
+"A printer",
+"A microphone",
+"A UPS",
+"A webcam"
+],
+[
+"Which peripheral combines audio output and a microphone for calls?",
+"A headset",
+"A monitor",
+"A scanner",
+"An external drive"
+],
+[
+"Which is an example of a wireless peripheral connection?",
+"Bluetooth mouse/keyboard",
+"A wired PS/2 keyboard",
+"A parallel printer cable",
+"A VGA cable"
+],
+[
+"Which peripheral would you use to digitize old paper photos?",
+"A scanner",
+"A speaker",
+"A UPS",
+"A keyboard"
+],
+[
+"Which is a reason to use a UPS with a desktop?",
+"To allow a safe shutdown or keep working during power loss",
+"To increase monitor size",
+"To add RAM",
+"To speed the internet"
+],
+[
+"Which peripheral type is a barcode scanner?",
+"An input device",
+"An output device",
+"A power device",
+"A storage device"
+],
+[
+"Which peripheral is best for presenting to a large audience?",
+"A projector (display output)",
+"A keyboard",
+"A mouse",
+"A UPS"
+],
+[
+"Which connector/interface might an external drive use?",
+"USB (or USB-C/Thunderbolt)",
+"VGA",
+"PS/2",
+"RJ11"
+],
+[
+"Which peripheral converts voice to input for the computer?",
+"A microphone",
+"A printer",
+"A monitor",
+"A UPS"
+],
+[
+"Which is true about installing most USB peripherals?",
+"Many are plug-and-play and work once connected",
+"All require manual driver CDs",
+"None work without the internet",
+"They need a serial port"
+],
+[
+"Which peripheral would improve ergonomics for lots of typing?",
+"An ergonomic keyboard",
+"A UPS",
+"A scanner",
+"A webcam"
+],
+[
+"Which describes a multifunction printer (MFP)?",
+"A device that prints, scans, and copies",
+"A device that only displays video",
+"A backup battery",
+"A pointing device"
+],
+[
+"Which peripheral is used to hear audio privately?",
+"Headphones/headset",
+"Loud speakers",
+"A printer",
+"A scanner"
+],
+[
+"Which is a reason to connect a second monitor?",
+"More screen space for multitasking",
+"More storage",
+"More RAM",
+"Faster internet"
+],
+[
+"Which peripheral would protect sensitive equipment from power surges?",
+"A UPS or surge protector",
+"A webcam",
+"A mouse",
+"A scanner"
+],
+[
+"Which peripheral is typically hot-swappable via USB?",
+"A flash drive or external drive",
+"The CPU",
+"The motherboard",
+"System RAM"
+],
+[
+"Which describes a KVM switch's purpose?",
+"Sharing one keyboard, video, and mouse among multiple computers",
+"Adding storage",
+"Providing battery backup",
+"Scanning documents"
+],
+[
+"Which is a reason a webcam may need positioning adjustment?",
+"To frame the user properly for video calls",
+"To increase storage",
+"To add RAM",
+"To speed the CPU"
+],
+[
+"Which peripheral is an output device that creates physical copies?",
+"A printer",
+"A scanner",
+"A keyboard",
+"A microphone"
+],
+[
+"Which peripheral would a gamer add for precise aiming?",
+"A high-DPI gaming mouse",
+"A UPS",
+"A scanner",
+"A printer"
+],
+[
+"Which is true about speakers vs a headset for a shared office?",
+"A headset avoids disturbing others; speakers are heard by all",
+"Speakers are private",
+"Headsets are louder for the room",
+"They are identical"
+],
+[
+"Which peripheral provides both charging and data through one cable on modern laptops?",
+"A USB-C dock or device",
+"A VGA cable",
+"A PS/2 cable",
+"An RJ11 cable"
+],
+[
+"A user wants to digitize a stack of printed contracts into PDFs. Which peripheral do they need?",
+"A scanner (or MFP)",
+"A speaker",
+"A UPS",
+"A webcam"
+],
+[
+"A business wants desktops to survive brief outages without losing work. Which device helps?",
+"A UPS",
+"A webcam",
+"A mouse",
+"A printer"
+],
+[
+"A remote worker needs to join video meetings. Which peripheral set is essential?",
+"A webcam and headset/microphone",
+"A scanner and printer",
+"A UPS and external drive",
+"A KVM switch"
+],
+[
+"A user needs more workspace to view spreadsheets and email side by side. Which helps most?",
+"Adding a second monitor",
+"A louder speaker",
+"A faster mouse",
+"A UPS"
+],
+[
+"A user wants to back up files to a portable device they can take home. Which fits?",
+"An external drive",
+"A webcam",
+"A UPS",
+"A scanner"
+],
+{
+"q": "Which TWO are input peripherals? (Select TWO.)",
+"correct": [
+"Keyboard",
+"Scanner"
+],
+"wrong": [
+"Monitor",
+"Speaker"
+]
+},
+{
+"q": "Which TWO are output peripherals? (Select TWO.)",
+"correct": [
+"Printer",
+"Speakers"
+],
+"wrong": [
+"Mouse",
+"Scanner"
+]
+},
+{
+"q": "Which TWO describe a UPS? (Select TWO.)",
+"correct": [
+"Battery backup during outages",
+"Surge protection"
+],
+"wrong": [
+"Adds storage",
+"Speeds the internet"
+]
+},
+{
+"q": "Which TWO are needed for video calls? (Select TWO.)",
+"correct": [
+"A web camera",
+"A microphone/headset"
+],
+"wrong": [
+"A UPS",
+"A scanner"
+]
+},
+{
+"q": "Which TWO are common peripheral connections? (Select TWO.)",
+"correct": [
+"USB",
+"Bluetooth"
+],
+"wrong": [
+"SATA (internal)",
+"DIMM (internal)"
+]
+},
+{
+"q": "Which TWO functions does a multifunction printer combine? (Select TWO.)",
+"correct": [
+"Printing",
+"Scanning"
+],
+"wrong": [
+"Battery backup",
+"Video display"
+]
+},
+{
+"q": "Which TWO are reasons to add a second monitor? (Select TWO.)",
+"correct": [
+"More screen space",
+"Easier multitasking"
+],
+"wrong": [
+"More RAM",
+"Faster internet"
+]
+},
+{
+"q": "Which TWO are storage-related peripherals? (Select TWO.)",
+"correct": [
+"External hard drive",
+"USB flash drive"
+],
+"wrong": [
+"Webcam",
+"UPS"
+]
+},
+{
+"q": "Which TWO are audio peripherals? (Select TWO.)",
+"correct": [
+"Speakers",
+"Headset"
+],
+"wrong": [
+"Scanner",
+"UPS"
+]
+},
+{
+"q": "Which TWO are reasons a headset suits a shared office? (Select TWO.)",
+"correct": [
+"Keeps audio private",
+"Avoids disturbing others"
+],
+"wrong": [
+"Plays audio to the whole room",
+"Adds storage"
+]
+}
+]

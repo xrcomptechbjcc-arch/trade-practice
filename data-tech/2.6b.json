@@ -1,0 +1,392 @@
+[
+[
+"What does SaaS (Software as a Service) provide?",
+"Ready-to-use software accessed over the internet",
+"Raw servers and storage only",
+"A development platform only",
+"Physical cables"
+],
+[
+"What does IaaS (Infrastructure as a Service) provide?",
+"Virtual compute, storage, and networking infrastructure",
+"Finished applications only",
+"A cable tester",
+"A monitor"
+],
+[
+"What does PaaS (Platform as a Service) provide?",
+"A platform/tools for developers to build and deploy apps",
+"Finished end-user apps only",
+"Physical servers you rack yourself",
+"A crimper"
+],
+[
+"Which is an example of SaaS?",
+"A web-based email or office suite",
+"A bare virtual server you manage",
+"A development runtime only",
+"A network cable"
+],
+[
+"Which is an example of IaaS?",
+"Renting virtual machines and storage from a provider",
+"Using a finished web app",
+"A development platform only",
+"A crimper"
+],
+[
+"Which is an example of PaaS?",
+"A managed platform to deploy your app code without managing servers",
+"A finished email app",
+"Physical servers you own",
+"A cable tester"
+],
+[
+"Which cloud model gives the most control over the OS and infrastructure?",
+"IaaS",
+"SaaS",
+"PaaS (less than IaaS)",
+"None give control"
+],
+[
+"Which cloud model requires the least management by the customer?",
+"SaaS",
+"IaaS",
+"PaaS",
+"On-premises"
+],
+[
+"Which is a benefit of cloud services generally?",
+"On-demand scalability and pay-as-you-go pricing",
+"Fixed capacity only",
+"No internet needed",
+"More hardware to buy"
+],
+[
+"Who manages the application in SaaS?",
+"The cloud provider",
+"The customer entirely",
+"No one",
+"The ISP"
+],
+[
+"In IaaS, who typically manages the operating system and applications?",
+"The customer",
+"The provider entirely",
+"No one",
+"The ISP"
+],
+[
+"Which cloud model is best for developers who want to deploy code without managing servers?",
+"PaaS",
+"IaaS (more management)",
+"SaaS (no coding)",
+"On-premises"
+],
+[
+"Which is a benefit of cloud elasticity?",
+"Resources scale up or down with demand",
+"Fixed resources only",
+"No scaling",
+"Manual hardware swaps each time"
+],
+[
+"Which is a cost model common to cloud services?",
+"Pay for what you use (subscription/usage-based)",
+"One-time hardware purchase only",
+"Free with no limits",
+"No cost model"
+],
+[
+"Which is true about SaaS updates?",
+"The provider handles updates and maintenance",
+"The customer patches the servers",
+"No updates occur",
+"Updates require new hardware"
+],
+[
+"Which model would a company choose to rent raw virtual servers and build everything itself?",
+"IaaS",
+"SaaS",
+"PaaS",
+"None"
+],
+[
+"Which is a benefit of SaaS for end users?",
+"Access apps from anywhere with a browser, no install/maintenance",
+"Must install on each PC",
+"Must manage servers",
+"Must patch the OS"
+],
+[
+"Which model sits 'between' IaaS and SaaS in management responsibility?",
+"PaaS",
+"On-premises",
+"Bare metal",
+"None"
+],
+[
+"Which is a reason businesses adopt cloud services?",
+"Reduced upfront hardware costs and faster provisioning",
+"More hardware to buy",
+"Slower provisioning",
+"No scalability"
+],
+[
+"Which is true about data in cloud services?",
+"Security, privacy, and compliance must be considered",
+"Security is never a concern",
+"Compliance doesn't apply",
+"Data is always local"
+],
+[
+"Which model would host a company's custom web app on a managed runtime?",
+"PaaS",
+"SaaS",
+"IaaS (more setup)",
+"On-premises"
+],
+[
+"Which is a downside of cloud services?",
+"Dependence on internet connectivity and ongoing costs",
+"No remote access",
+"No scalability",
+"Fixed capacity"
+],
+[
+"Which model gives an end user a finished tool like an online CRM?",
+"SaaS",
+"IaaS",
+"PaaS",
+"On-premises"
+],
+[
+"Which cloud benefit supports sudden traffic spikes?",
+"Rapid, on-demand scaling",
+"Fixed capacity",
+"Manual hardware installs",
+"No scaling"
+],
+[
+"Which is true about responsibility in cloud models?",
+"More abstraction (SaaS) means less customer management",
+"SaaS requires the most customer management",
+"IaaS requires the least management",
+"Responsibility is identical across models"
+],
+[
+"Which model would a startup use to avoid buying any servers but still manage the OS?",
+"IaaS",
+"SaaS",
+"PaaS (less OS control)",
+"On-premises"
+],
+[
+"Which is a reason SaaS is popular for collaboration tools?",
+"Instant access and shared, always-updated apps",
+"Local-only installs",
+"Manual server patching",
+"No updates"
+],
+[
+"Which is true about PaaS and infrastructure?",
+"The provider manages the underlying servers/OS for you",
+"You manage all hardware",
+"There is no platform",
+"It is a finished app only"
+],
+[
+"Which is a consideration when choosing a cloud model?",
+"How much control vs management you want",
+"The case color",
+"The keyboard layout",
+"The monitor size"
+],
+[
+"Which model is 'use the software, manage nothing underneath'?",
+"SaaS",
+"IaaS",
+"PaaS",
+"On-premises"
+],
+[
+"Which is a benefit of cloud for global access?",
+"Access services from anywhere with internet",
+"Local-only access",
+"No remote use",
+"Fixed location only"
+],
+[
+"Which model would you use to rent storage and compute to run your own database server?",
+"IaaS",
+"SaaS",
+"PaaS",
+"None"
+],
+[
+"Which is true about the shared responsibility model in cloud?",
+"Provider and customer each secure different layers",
+"The provider secures everything",
+"The customer secures everything",
+"No one is responsible"
+],
+[
+"Which best orders the models by customer management (most to least)?",
+"IaaS > PaaS > SaaS",
+"SaaS > PaaS > IaaS",
+"PaaS > IaaS > SaaS",
+"They are equal"
+],
+[
+"Which best captures the purpose of cloud service models?",
+"Delivering infrastructure, platforms, or software as on-demand services",
+"Selling physical cables",
+"Crimping connectors",
+"Casting to TVs"
+],
+[
+"A small business wants to use online email and documents without managing any servers. Which model fits?",
+"SaaS",
+"IaaS",
+"PaaS",
+"On-premises"
+],
+[
+"A developer wants to deploy their web app without configuring operating systems or servers. Which model fits?",
+"PaaS",
+"IaaS",
+"SaaS",
+"On-premises"
+],
+[
+"A company needs full control to install custom OS images and software on rented virtual servers. Which model fits?",
+"IaaS",
+"SaaS",
+"PaaS",
+"None"
+],
+[
+"A business expects large seasonal traffic spikes and wants to pay only for what it uses. Which cloud benefit helps?",
+"Elastic, pay-as-you-go scaling",
+"Fixed capacity",
+"Manual hardware installs",
+"No scaling"
+],
+[
+"A team worries about who secures what in the cloud. Which concept addresses this?",
+"The shared responsibility model",
+"A cable tester",
+"A crimper",
+"A VGA adapter"
+],
+{
+"q": "Which TWO are cloud service models? (Select TWO.)",
+"correct": [
+"SaaS",
+"IaaS"
+],
+"wrong": [
+"Ethernet",
+"VGA"
+]
+},
+{
+"q": "Which TWO describe SaaS? (Select TWO.)",
+"correct": [
+"Ready-to-use software over the internet",
+"Provider manages the app"
+],
+"wrong": [
+"You manage the servers",
+"Raw infrastructure only"
+]
+},
+{
+"q": "Which TWO describe IaaS? (Select TWO.)",
+"correct": [
+"Virtual compute/storage/network",
+"Customer manages the OS/apps"
+],
+"wrong": [
+"Finished end-user app",
+"No customer management"
+]
+},
+{
+"q": "Which TWO describe PaaS? (Select TWO.)",
+"correct": [
+"A platform to build/deploy apps",
+"Provider manages the underlying servers"
+],
+"wrong": [
+"A finished email app",
+"Physical servers you rack"
+]
+},
+{
+"q": "Which TWO are general cloud benefits? (Select TWO.)",
+"correct": [
+"On-demand scalability",
+"Pay-as-you-go pricing"
+],
+"wrong": [
+"More hardware to buy",
+"No internet needed"
+]
+},
+{
+"q": "Which TWO are cloud considerations/drawbacks? (Select TWO.)",
+"correct": [
+"Internet dependence",
+"Ongoing costs"
+],
+"wrong": [
+"No scalability",
+"No remote access"
+]
+},
+{
+"q": "Which TWO are examples of SaaS? (Select TWO.)",
+"correct": [
+"Web-based email",
+"Online office suite"
+],
+"wrong": [
+"A rented bare VM",
+"A dev runtime platform"
+]
+},
+{
+"q": "Which TWO order management responsibility correctly? (Select TWO.)",
+"correct": [
+"IaaS needs the most management",
+"SaaS needs the least"
+],
+"wrong": [
+"SaaS needs the most",
+"IaaS needs the least"
+]
+},
+{
+"q": "Which TWO are reasons to adopt cloud? (Select TWO.)",
+"correct": [
+"Lower upfront hardware cost",
+"Faster provisioning"
+],
+"wrong": [
+"More hardware to manage",
+"Slower scaling"
+]
+},
+{
+"q": "Which TWO are true about cloud security? (Select TWO.)",
+"correct": [
+"Shared responsibility between provider and customer",
+"Compliance must be considered"
+],
+"wrong": [
+"Security is never a concern",
+"The customer secures nothing"
+]
+}
+]

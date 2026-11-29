@@ -1,0 +1,392 @@
+[
+[
+"What is the primary purpose of storage in a computer?",
+"To hold data and programs persistently (even when powered off)",
+"To temporarily hold active data only",
+"To render graphics",
+"To supply power"
+],
+[
+"Which is a key difference between storage and RAM?",
+"Storage is non-volatile; RAM is volatile",
+"Storage is volatile; RAM is non-volatile",
+"They are identical",
+"Storage renders graphics"
+],
+[
+"Which storage type has no moving parts and is faster?",
+"SSD (solid-state drive)",
+"HDD (hard disk drive)",
+"Floppy disk",
+"Magnetic tape"
+],
+[
+"Which storage type uses spinning magnetic platters?",
+"HDD",
+"SSD",
+"NVMe SSD",
+"RAM"
+],
+[
+"Which interface allows very fast SSDs over PCIe?",
+"NVMe",
+"VGA",
+"RJ45",
+"PS/2"
+],
+[
+"Which is a benefit of an SSD over an HDD?",
+"Faster read/write speeds and better durability",
+"More moving parts",
+"Slower performance",
+"Requires spinning platters"
+],
+[
+"Which is a benefit of an HDD over an SSD?",
+"Lower cost per gigabyte for large capacities",
+"Faster than NVMe",
+"No capacity limit",
+"No power needed"
+],
+[
+"Which unit measures storage capacity?",
+"Gigabytes/terabytes (GB/TB)",
+"GHz",
+"Volts",
+"Pixels"
+],
+[
+"Which is true about data on storage when the computer is off?",
+"It remains stored (non-volatile)",
+"It is erased",
+"It moves to RAM",
+"It prints"
+],
+[
+"Which connects a traditional SATA SSD/HDD to the motherboard?",
+"A SATA data cable",
+"An HDMI cable",
+"A DIMM slot",
+"An RJ45 jack"
+],
+[
+"Which form factor is common for NVMe SSDs?",
+"M.2",
+"ATX",
+"RJ45",
+"VGA"
+],
+[
+"Which describes the OS's use of storage?",
+"The OS and programs are stored there and loaded into RAM to run",
+"The OS runs directly from the monitor",
+"The OS is stored in the GPU",
+"The OS is in the power supply"
+],
+[
+"Which is a reason to upgrade from HDD to SSD?",
+"Faster boot and application load times",
+"To add moving parts",
+"To slow the computer",
+"To add network ports"
+],
+[
+"Which is true about SSD durability vs HDD?",
+"SSDs resist shock better since they have no moving parts",
+"HDDs resist shock better",
+"They are identical",
+"SSDs have more moving parts"
+],
+[
+"Which describes external storage?",
+"Drives connected via USB or other ports for portable/extra storage",
+"Internal RAM",
+"The CPU cache",
+"The GPU VRAM"
+],
+[
+"Which is true about NVMe vs SATA SSDs?",
+"NVMe is generally much faster than SATA SSDs",
+"SATA is faster than NVMe",
+"They are identical",
+"NVMe is a hard drive"
+],
+[
+"Which storage concept protects data across multiple drives?",
+"RAID",
+"VGA",
+"DDR",
+"NFC"
+],
+[
+"Which is a common reason data is stored, not kept only in RAM?",
+"RAM loses data on power off, so storage keeps it permanently",
+"Storage is faster than RAM",
+"RAM is non-volatile",
+"Storage is volatile"
+],
+[
+"Which describes capacity planning for storage?",
+"Choosing enough space for the OS, apps, and user data",
+"Choosing a monitor size",
+"Choosing a keyboard",
+"Choosing a mouse"
+],
+[
+"Which is true about a drive nearly full?",
+"Performance can suffer and there's little room for new data",
+"It speeds up",
+"It adds RAM",
+"It improves graphics"
+],
+[
+"Which storage is best for a fast OS/boot drive?",
+"An SSD (especially NVMe)",
+"A slow HDD",
+"A floppy disk",
+"Magnetic tape"
+],
+[
+"Which is a reason to keep backups on separate storage?",
+"To protect data if the primary drive fails",
+"To slow the computer",
+"To add network ports",
+"To change wallpaper"
+],
+[
+"Which describes a hybrid drive (SSHD)?",
+"A drive combining HDD capacity with a small SSD cache",
+"A pure SSD",
+"A pure HDD",
+"A network card"
+],
+[
+"Which is true about storage and virtual memory?",
+"The OS can use storage space as slower virtual memory when RAM is full",
+"Storage replaces the CPU",
+"Storage is faster than RAM",
+"Storage is volatile"
+],
+[
+"Which is a benefit of larger storage capacity?",
+"Room for more files, apps, and media",
+"Faster CPU",
+"More RAM",
+"A bigger monitor"
+],
+[
+"Which describes how programs run from storage?",
+"They are loaded from storage into RAM for the CPU to execute",
+"They run directly from storage without RAM",
+"They run from the GPU",
+"They run from the NIC"
+],
+[
+"Which is true about SSD lifespan?",
+"SSDs have finite write cycles but last for typical use for years",
+"SSDs never wear out",
+"SSDs wear out in days",
+"SSDs cannot store data"
+],
+[
+"Which storage option is most portable for moving files between PCs?",
+"A USB flash drive or external SSD",
+"An internal NVMe soldered to the board",
+"System RAM",
+"CPU cache"
+],
+[
+"Which is a reason enterprises use fast storage (NVMe/SSD arrays)?",
+"To handle heavy read/write workloads quickly",
+"To slow down servers",
+"To add monitors",
+"To change wallpaper"
+],
+[
+"Which statement about storage and data persistence is accurate?",
+"Data written to storage persists until deleted or overwritten",
+"Data vanishes at power off",
+"Data moves to RAM permanently",
+"Data prints automatically"
+],
+[
+"Which is true when comparing cost and speed?",
+"SSDs cost more per GB but are faster than HDDs",
+"HDDs are faster and cheaper",
+"They are identical",
+"SSDs are slower and cheaper"
+],
+[
+"Which best captures storage's role versus RAM's role?",
+"Storage keeps data long-term; RAM holds active data temporarily",
+"Storage is temporary; RAM is permanent",
+"They are the same",
+"Storage renders graphics"
+],
+[
+"Which is a reason to use cloud storage in addition to local drives?",
+"Off-site access and backup/redundancy",
+"To slow the PC",
+"To add a GPU",
+"To change wallpaper"
+],
+[
+"Which describes defragmentation (for HDDs)?",
+"Reorganizing data to improve access speed on spinning drives",
+"A task needed on SSDs for speed",
+"Deleting all data",
+"Updating the browser"
+],
+[
+"Which is the effect of a failed storage drive?",
+"Data loss and inability to boot if it held the OS",
+"Faster performance",
+"More RAM",
+"A brighter monitor"
+],
+[
+"A user complains their PC boots very slowly from an old hard drive. Which upgrade helps most?",
+"Replace the HDD with an SSD (ideally NVMe)",
+"A larger monitor",
+"A new mouse",
+"More USB ports"
+],
+[
+"A photographer needs cheap space to archive terabytes of photos where speed is less critical. Which fits?",
+"A high-capacity HDD",
+"A tiny fast NVMe only",
+"System RAM",
+"CPU cache"
+],
+[
+"A user wants to carry large files between two computers easily. Which is most practical?",
+"A USB flash drive or external SSD",
+"An internal soldered NVMe",
+"The CPU cache",
+"System RAM"
+],
+[
+"A drive holding the OS fails and the PC won't boot. What is the likely consequence without a backup?",
+"Data loss and no operating system to start",
+"Faster performance",
+"More RAM",
+"A brighter screen"
+],
+[
+"A video editor needs the fastest possible scratch disk for 4K footage. Which storage fits best?",
+"An NVMe SSD",
+"A slow HDD",
+"A floppy disk",
+"Magnetic tape"
+],
+{
+"q": "Which TWO describe storage? (Select TWO.)",
+"correct": [
+"Non-volatile",
+"Holds data even when powered off"
+],
+"wrong": [
+"Loses data at power off",
+"Is the CPU's cache"
+]
+},
+{
+"q": "Which TWO are storage drive types? (Select TWO.)",
+"correct": [
+"SSD",
+"HDD"
+],
+"wrong": [
+"DIMM",
+"NIC"
+]
+},
+{
+"q": "Which TWO are SSD advantages over HDDs? (Select TWO.)",
+"correct": [
+"Faster read/write",
+"Better shock durability"
+],
+"wrong": [
+"More moving parts",
+"Cheaper per GB"
+]
+},
+{
+"q": "Which TWO are HDD advantages over SSDs? (Select TWO.)",
+"correct": [
+"Lower cost per GB",
+"Cheaper large capacities"
+],
+"wrong": [
+"Faster than NVMe",
+"No power needed"
+]
+},
+{
+"q": "Which TWO are storage interfaces/form factors? (Select TWO.)",
+"correct": [
+"SATA",
+"NVMe (M.2)"
+],
+"wrong": [
+"HDMI",
+"RJ45"
+]
+},
+{
+"q": "Which TWO distinguish storage from RAM? (Select TWO.)",
+"correct": [
+"Storage is non-volatile",
+"Storage holds data long-term"
+],
+"wrong": [
+"Storage is faster than RAM",
+"Storage is volatile"
+]
+},
+{
+"q": "Which TWO are reasons to keep backups on separate storage? (Select TWO.)",
+"correct": [
+"Protect data if the primary drive fails",
+"Enable recovery of lost files"
+],
+"wrong": [
+"Slow the computer",
+"Change wallpaper"
+]
+},
+{
+"q": "Which TWO are portable storage options? (Select TWO.)",
+"correct": [
+"USB flash drive",
+"External SSD"
+],
+"wrong": [
+"CPU cache",
+"System RAM"
+]
+},
+{
+"q": "Which TWO are true about NVMe SSDs? (Select TWO.)",
+"correct": [
+"Use the PCIe interface",
+"Faster than SATA SSDs"
+],
+"wrong": [
+"Are spinning drives",
+"Are the same as RAM"
+]
+},
+{
+"q": "Which TWO relate to a nearly full drive? (Select TWO.)",
+"correct": [
+"Performance can suffer",
+"Little room for new data"
+],
+"wrong": [
+"It adds RAM",
+"It speeds up the CPU"
+]
+}
+]

@@ -1,0 +1,392 @@
+[
+[
+"What is a service (in an OS)?",
+"A background program that runs without a user interface",
+"A visible game window",
+"A network cable",
+"A file extension"
+],
+[
+"Which is a characteristic of a service?",
+"It often starts automatically and runs continuously",
+"It only runs when a user clicks it once",
+"It is a web page",
+"It is a cable"
+],
+[
+"Which is an example of a service?",
+"A print spooler service",
+"A calculator window",
+"A game",
+"A web page"
+],
+[
+"Which is a reason services run in the background?",
+"To provide ongoing functionality without user interaction",
+"To show a game",
+"To display a web page",
+"To crimp cables"
+],
+[
+"Which tool manages services on Windows?",
+"the Services console (services.msc)",
+"A calculator",
+"A browser",
+"A game"
+],
+[
+"Which is true about a service's startup type?",
+"It can be automatic, manual, or disabled",
+"It is always automatic only",
+"It cannot be changed",
+"It is a file extension"
+],
+[
+"Which is a reason to disable an unneeded service?",
+"To reduce resource use and attack surface",
+"To slow the system",
+"To add malware",
+"To crimp cables"
+],
+[
+"Which service enables printing to work?",
+"The print spooler",
+"A web browser",
+"A calculator",
+"A game"
+],
+[
+"Which is true about services and users?",
+"They can run even when no user is logged in",
+"They only run with a user clicking",
+"They require a game to run",
+"They are web pages"
+],
+[
+"Which is a reason some services start at boot?",
+"Core functions need to be available immediately",
+"To slow boot",
+"To show a game",
+"To crimp cables"
+],
+[
+"Which is a risk of unnecessary running services?",
+"Wasted resources and potential security exposure",
+"Faster performance",
+"Less risk",
+"More RAM"
+],
+[
+"Which is true about restarting a stuck service?",
+"Restarting it can restore the functionality it provides",
+"It deletes files",
+"It encrypts data",
+"It crimps cables"
+],
+[
+"Which service often handles automatic updates?",
+"The update service",
+"A calculator",
+"A game",
+"A web page"
+],
+[
+"Which is a reason to check services when a feature stops working?",
+"The related service may have stopped",
+"Services never affect features",
+"Services are games",
+"Services are cables"
+],
+[
+"Which is true about services vs applications?",
+"Services run in the background; apps usually have a UI",
+"Services always have a UI",
+"Apps never have a UI",
+"They are identical"
+],
+[
+"Which is a reason antivirus often runs as a service?",
+"To protect continuously in the background",
+"To show a game",
+"To browse the web",
+"To crimp cables"
+],
+[
+"Which is true about manual-start services?",
+"They start only when needed or triggered",
+"They always run",
+"They never run",
+"They are files"
+],
+[
+"Which is a reason enterprises monitor services?",
+"To ensure critical background functions stay running",
+"To slow systems",
+"To add malware",
+"To crimp cables"
+],
+[
+"Which is true about a disabled service?",
+"It will not start even if something requests it",
+"It always runs",
+"It is a web page",
+"It is a cable"
+],
+[
+"Which service enables network features like DHCP client?",
+"A networking service",
+"A calculator",
+"A game",
+"A web page"
+],
+[
+"Which is a reason to be cautious disabling unknown services?",
+"Some are essential and disabling them breaks features",
+"All are safe to disable",
+"They are games",
+"They are cables"
+],
+[
+"Which is true about services consuming resources?",
+"Even background services use CPU/memory",
+"They use no resources",
+"They use only the monitor",
+"They use only cables"
+],
+[
+"Which is a reason a service might be set to automatic?",
+"So the feature is ready whenever the system runs",
+"To never run it",
+"To show a game",
+"To crimp cables"
+],
+[
+"Which is true about dependencies between services?",
+"Some services require others to run first",
+"Services never depend on each other",
+"They are files",
+"They are cables"
+],
+[
+"Which is a reason to restart a service after changing its settings?",
+"To apply the new configuration",
+"To delete the service",
+"To encrypt it",
+"To crimp a cable"
+],
+[
+"Which is true about services and system stability?",
+"Properly running services support stable operation",
+"Services never affect stability",
+"They are games",
+"They are cables"
+],
+[
+"Which is a reason malware may hide as a service?",
+"Background services run quietly and can persist",
+"Services are always visible",
+"Services can't run malware",
+"Services are cables"
+],
+[
+"Which is true about viewing service status?",
+"Tools show whether each service is running or stopped",
+"Status can't be viewed",
+"Services are web pages",
+"Services are cables"
+],
+[
+"Which is a reason to document service changes?",
+"To track configuration for troubleshooting",
+"To slow systems",
+"To add malware",
+"To crimp cables"
+],
+[
+"Which is true about essential OS services?",
+"They enable core features like networking and printing",
+"They are optional games",
+"They are web pages",
+"They are cables"
+],
+[
+"Which is a reason a stopped print spooler causes issues?",
+"Printing won't work without it",
+"Printing works better",
+"It speeds the CPU",
+"It adds RAM"
+],
+[
+"Which is true about services starting on demand?",
+"Triggered services start when their function is requested",
+"They always run",
+"They never run",
+"They are files"
+],
+[
+"Which is a reason to keep services updated via OS updates?",
+"Security and bug fixes for background components",
+"To slow the system",
+"To remove features",
+"To crimp cables"
+],
+[
+"Which is true about identifying a problem service?",
+"Checking which service a feature depends on helps troubleshoot",
+"Services never relate to features",
+"Services are games",
+"Services are cables"
+],
+[
+"Which best captures services?",
+"Background programs providing ongoing OS/app functionality",
+"Visible games only",
+"Web pages only",
+"Cables only"
+],
+[
+"Users can't print and the print spooler shows stopped. What should the technician do?",
+"Start/restart the print spooler service",
+"Replace the CPU",
+"Add RAM",
+"Change wallpaper"
+],
+[
+"A PC is slow with many unneeded background services. What can help?",
+"Disable truly unnecessary services carefully",
+"Enable every service",
+"Install more games",
+"Fill the disk"
+],
+[
+"A feature stops after an update. The technician suspects a background component. Where to check?",
+"The related service's status in the Services console",
+"The calculator",
+"The browser history",
+"The wallpaper"
+],
+[
+"Antivirus must protect the PC even when no one is logged in. How does it do this?",
+"It runs as a background service",
+"It runs only when clicked",
+"It is a web page",
+"It is a cable"
+],
+[
+"A technician changed a service's startup type and wants it to take effect now. What should they do?",
+"Restart the service (or the system)",
+"Delete the service",
+"Encrypt the disk",
+"Crimp a cable"
+],
+{
+"q": "Which TWO describe services? (Select TWO.)",
+"correct": [
+"Run in the background",
+"Often start automatically"
+],
+"wrong": [
+"Always have a UI",
+"Are web pages"
+]
+},
+{
+"q": "Which TWO are examples of services? (Select TWO.)",
+"correct": [
+"Print spooler",
+"Update service"
+],
+"wrong": [
+"A calculator window",
+"A game"
+]
+},
+{
+"q": "Which TWO are service startup types? (Select TWO.)",
+"correct": [
+"Automatic",
+"Manual/Disabled"
+],
+"wrong": [
+"Encrypted",
+"Compressed"
+]
+},
+{
+"q": "Which TWO are reasons to disable unneeded services? (Select TWO.)",
+"correct": [
+"Save resources",
+"Reduce attack surface"
+],
+"wrong": [
+"Add malware",
+"Slow the system"
+]
+},
+{
+"q": "Which TWO are true about services and features? (Select TWO.)",
+"correct": [
+"A stopped service can break its feature",
+"Restarting can restore the feature"
+],
+"wrong": [
+"Services never affect features",
+"Services are cables"
+]
+},
+{
+"q": "Which TWO contrast services and applications? (Select TWO.)",
+"correct": [
+"Services run in the background",
+"Apps usually have a UI"
+],
+"wrong": [
+"Services always have a UI",
+"Apps never have a UI"
+]
+},
+{
+"q": "Which TWO are reasons to monitor services? (Select TWO.)",
+"correct": [
+"Keep critical functions running",
+"Detect stopped/problem services"
+],
+"wrong": [
+"Slow the system",
+"Add malware"
+]
+},
+{
+"q": "Which TWO are true about disabled services? (Select TWO.)",
+"correct": [
+"They won't start when requested",
+"Their feature won't work"
+],
+"wrong": [
+"They always run",
+"They are web pages"
+]
+},
+{
+"q": "Which TWO relate to service management? (Select TWO.)",
+"correct": [
+"services.msc console",
+"Setting startup type"
+],
+"wrong": [
+"A calculator",
+"A game"
+]
+},
+{
+"q": "Which TWO are security-related service facts? (Select TWO.)",
+"correct": [
+"Antivirus often runs as a service",
+"Malware may hide as a service"
+],
+"wrong": [
+"Services can't relate to security",
+"Services are cables"
+]
+}
+]

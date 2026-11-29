@@ -1,0 +1,392 @@
+[
+[
+"What is a LAN?",
+"A local area network covering a small area like a home or office",
+"A global network spanning countries",
+"A single computer",
+"A display cable"
+],
+[
+"Which is a typical LAN size?",
+"A home, office, or building",
+"A whole country",
+"The entire internet",
+"A single chip"
+],
+[
+"Which technology commonly connects a wired LAN?",
+"Ethernet",
+"Satellite",
+"Cellular",
+"DSL only"
+],
+[
+"Which device typically connects devices within a LAN?",
+"A switch",
+"The ISP's core router",
+"A satellite",
+"A monitor"
+],
+[
+"Which is a benefit of a LAN?",
+"Fast local sharing of files, printers, and internet",
+"Global reach only",
+"No sharing",
+"Slow local speeds"
+],
+[
+"Which wireless technology extends a LAN wirelessly?",
+"Wi-Fi",
+"Satellite",
+"Cellular",
+"DSL"
+],
+[
+"Which is true about LAN speeds?",
+"They are typically high (e.g., gigabit) within the local area",
+"They are always slower than WAN",
+"They have no speed",
+"They equal dial-up"
+],
+[
+"Which is a common LAN use in an office?",
+"Sharing a printer and files among employees",
+"Connecting countries",
+"Satellite TV",
+"Cellular calls"
+],
+[
+"Which is true about LAN ownership?",
+"Usually owned and managed by one organization/home",
+"Owned by the ISP only",
+"Owned by the government",
+"Has no owner"
+],
+[
+"Which device gives a LAN access to the internet?",
+"A router/modem (gateway)",
+"A switch only",
+"A monitor",
+"A UPS"
+],
+[
+"Which is a reason LANs are fast?",
+"Short distances and high-bandwidth local links",
+"Long distances",
+"Satellite delays",
+"Cellular congestion"
+],
+[
+"Which is true about a wireless LAN (WLAN)?",
+"It uses Wi-Fi access points for local wireless networking",
+"It uses satellites",
+"It is a WAN",
+"It uses DSL"
+],
+[
+"Which is a reason to segment a LAN with VLANs?",
+"To separate traffic for security or organization",
+"To slow the LAN",
+"To add storage",
+"To change wallpaper"
+],
+[
+"Which is true about LAN addressing?",
+"Devices often use private IP addresses within the LAN",
+"Devices use only public IPs",
+"Devices use MACs only for IP",
+"Devices need no addresses"
+],
+[
+"Which is a reason a LAN improves collaboration?",
+"Local shared folders and resources are quickly accessible",
+"It slows access",
+"It blocks sharing",
+"It is global only"
+],
+[
+"Which is true about LAN vs internet access?",
+"A LAN is local; the internet connects LANs globally",
+"A LAN is global",
+"The internet is local only",
+"They are identical"
+],
+[
+"Which is a reason to secure a LAN?",
+"To prevent unauthorized local access to resources",
+"To slow the LAN",
+"To add storage",
+"To change wallpaper"
+],
+[
+"Which describes a home LAN?",
+"The devices connected via the home router/Wi-Fi",
+"The entire internet",
+"A single device",
+"A display cable"
+],
+[
+"Which is true about LAN cabling distance limits?",
+"Ethernet copper runs are limited to about 100 m",
+"They are unlimited",
+"They span countries",
+"They need satellites"
+],
+[
+"Which is a benefit of a wired LAN over Wi-Fi within the LAN?",
+"More reliable, consistent speeds",
+"More mobility",
+"No cables",
+"Global reach"
+],
+[
+"Which device assigns LAN IP addresses automatically?",
+"A DHCP server (often the router)",
+"A monitor",
+"A UPS",
+"A crimper"
+],
+[
+"Which is a reason businesses rely on LANs?",
+"Fast, secure internal resource sharing",
+"Slow sharing",
+"No security",
+"Global-only access"
+],
+[
+"Which is true about LAN management?",
+"Administrators control devices, access, and security locally",
+"The ISP manages it",
+"No one manages it",
+"The government manages it"
+],
+[
+"Which is a reason to use a switch in a LAN?",
+"To connect many wired devices efficiently",
+"To connect to the ISP",
+"To display video",
+"To supply power"
+],
+[
+"Which is true about LAN coverage?",
+"It covers a limited local area, not long distances",
+"It spans continents",
+"It covers the whole internet",
+"It is a single cable"
+],
+[
+"Which is a reason LAN speeds exceed typical internet speeds?",
+"Local links can be gigabit while the internet link may be slower",
+"The internet is always faster locally",
+"LANs have no speed",
+"They are identical"
+],
+[
+"Which is true about devices on the same LAN?",
+"They can communicate directly without going to the internet",
+"They must use the internet to talk",
+"They cannot communicate",
+"They need a satellite"
+],
+[
+"Which is a reason to use access points in a large LAN?",
+"To provide Wi-Fi coverage across the area",
+"To connect to the ISP",
+"To display video",
+"To supply power"
+],
+[
+"Which is true about LAN and shared printers?",
+"A networked printer can serve all LAN users",
+"Printers can't be shared on a LAN",
+"Each user needs their own printer",
+"Printers need the internet to share locally"
+],
+[
+"Which is a reason to monitor LAN traffic?",
+"To detect issues and secure the network",
+"To slow the LAN",
+"To add storage",
+"To change wallpaper"
+],
+[
+"Which is true about a LAN's relationship to a WAN?",
+"LANs can connect to a WAN to reach other locations",
+"LANs cannot connect to WANs",
+"A LAN is a bigger WAN",
+"They are unrelated"
+],
+[
+"Which is a reason home users have a LAN?",
+"To connect and share among home devices and the internet",
+"To connect countries",
+"To host the internet",
+"To avoid networking"
+],
+[
+"Which is a reason LANs use private IP ranges?",
+"To address internal devices without using public IPs",
+"To use only public IPs",
+"To avoid addressing",
+"To use MACs as IPs"
+],
+[
+"Which best captures a LAN?",
+"A fast, local, privately managed network for a small area",
+"A global public network",
+"A single device",
+"A display cable"
+],
+[
+"Which is a reason wired and wireless coexist in a LAN?",
+"Wired for reliability, Wi-Fi for mobility",
+"Only wired is allowed",
+"Only wireless is allowed",
+"Neither is used"
+],
+[
+"An office wants fast local file sharing and a shared printer for 30 PCs in one building. Which network type is this?",
+"A LAN",
+"A WAN",
+"The internet backbone",
+"A satellite link"
+],
+[
+"A home user connects phones, laptops, and a smart TV through one router. What have they created?",
+"A home LAN",
+"A WAN",
+"A satellite network",
+"A mainframe"
+],
+[
+"An admin wants to separate guest and staff traffic on the same office network. Which LAN feature helps?",
+"VLAN segmentation",
+"A longer Ethernet cable",
+"A brighter monitor",
+"More RAM"
+],
+[
+"Two PCs on the same office LAN transfer a file. Does the data need to leave for the internet?",
+"No, they communicate directly on the LAN",
+"Yes, it must go to the internet",
+"Only via satellite",
+"Only via cellular"
+],
+[
+"A building needs reliable high-speed wired links plus Wi-Fi for mobile users. Which approach fits?",
+"A LAN with switches (wired) and access points (Wi-Fi)",
+"Satellite only",
+"Cellular only",
+"DSL only"
+],
+{
+"q": "Which TWO describe a LAN? (Select TWO.)",
+"correct": [
+"Covers a small local area",
+"Often privately managed"
+],
+"wrong": [
+"Spans countries",
+"Is the whole internet"
+]
+},
+{
+"q": "Which TWO connect a LAN? (Select TWO.)",
+"correct": [
+"Ethernet (wired)",
+"Wi-Fi (wireless)"
+],
+"wrong": [
+"Satellite",
+"Cellular"
+]
+},
+{
+"q": "Which TWO are LAN benefits? (Select TWO.)",
+"correct": [
+"Fast local sharing",
+"High local speeds"
+],
+"wrong": [
+"Global reach only",
+"No sharing"
+]
+},
+{
+"q": "Which TWO devices are used in a LAN? (Select TWO.)",
+"correct": [
+"Switch",
+"Access point"
+],
+"wrong": [
+"Satellite dish",
+"Cellular tower"
+]
+},
+{
+"q": "Which TWO are true about LAN addressing? (Select TWO.)",
+"correct": [
+"Often uses private IPs",
+"DHCP assigns addresses"
+],
+"wrong": [
+"Uses only public IPs",
+"Needs no addresses"
+]
+},
+{
+"q": "Which TWO are reasons to secure/segment a LAN? (Select TWO.)",
+"correct": [
+"Prevent unauthorized access",
+"Separate traffic with VLANs"
+],
+"wrong": [
+"Slow the LAN",
+"Add storage"
+]
+},
+{
+"q": "Which TWO contrast LAN and the internet? (Select TWO.)",
+"correct": [
+"LAN is local",
+"The internet connects LANs globally"
+],
+"wrong": [
+"LAN is global",
+"The internet is local only"
+]
+},
+{
+"q": "Which TWO are LAN speed facts? (Select TWO.)",
+"correct": [
+"Often gigabit locally",
+"Can exceed the internet link speed"
+],
+"wrong": [
+"Always slower than WAN",
+"Have no speed"
+]
+},
+{
+"q": "Which TWO are reasons wired and Wi-Fi coexist in a LAN? (Select TWO.)",
+"correct": [
+"Wired reliability",
+"Wi-Fi mobility"
+],
+"wrong": [
+"Only wired allowed",
+"Only wireless allowed"
+]
+},
+{
+"q": "Which TWO are typical LAN uses? (Select TWO.)",
+"correct": [
+"Sharing files locally",
+"Sharing a networked printer"
+],
+"wrong": [
+"Connecting countries",
+"Satellite TV"
+]
+}
+]

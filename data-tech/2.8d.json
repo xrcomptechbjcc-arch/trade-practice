@@ -1,0 +1,392 @@
+[
+[
+"What does a modem do?",
+"Connects a home network to the internet service provider",
+"Forwards frames within a LAN",
+"Displays video",
+"Stores files"
+],
+[
+"What does a router do?",
+"Routes traffic between networks and shares internet to devices",
+"Only displays video",
+"Only stores files",
+"Only charges devices"
+],
+[
+"What does a switch do?",
+"Connects devices within a LAN and forwards frames by MAC",
+"Connects the home to the ISP",
+"Displays video",
+"Supplies power"
+],
+[
+"What does an access point (AP) do?",
+"Provides wireless (Wi-Fi) access to the network",
+"Connects to the ISP",
+"Displays video",
+"Stores files"
+],
+[
+"What does a firewall do?",
+"Filters network traffic to allow or block based on rules",
+"Displays video",
+"Stores files",
+"Charges devices"
+],
+[
+"Which device typically assigns IP addresses on a home network?",
+"The router (via DHCP)",
+"The monitor",
+"The switch only",
+"The UPS"
+],
+[
+"Which device is the boundary between a home network and the internet?",
+"The modem/router",
+"The switch",
+"The monitor",
+"The UPS"
+],
+[
+"Which device expands wired connections in a LAN?",
+"A switch",
+"A modem",
+"A monitor",
+"A UPS"
+],
+[
+"Which device provides security by blocking unwanted traffic?",
+"A firewall",
+"A switch",
+"A monitor",
+"A UPS"
+],
+[
+"Which device is needed to get Wi-Fi in a large area?",
+"One or more access points",
+"A modem only",
+"A monitor",
+"A UPS"
+],
+[
+"Which describes a combo home gateway device?",
+"A single unit combining modem, router, switch, and Wi-Fi",
+"A monitor",
+"A UPS",
+"A crimper"
+],
+[
+"Which device uses MAC addresses to forward data within a LAN?",
+"A switch",
+"A modem",
+"A monitor",
+"A UPS"
+],
+[
+"Which device uses IP addresses to move data between networks?",
+"A router",
+"A switch only",
+"A monitor",
+"A UPS"
+],
+[
+"Which device translates the ISP's signal into Ethernet for the home?",
+"A modem",
+"A switch",
+"A monitor",
+"A UPS"
+],
+[
+"Which device can be hardware or software to protect a network?",
+"A firewall",
+"A switch",
+"A monitor",
+"A UPS"
+],
+[
+"Which device allows wireless devices to join a wired network?",
+"An access point",
+"A modem only",
+"A monitor",
+"A UPS"
+],
+[
+"Which is a reason a router includes NAT?",
+"To let many devices share one public IP",
+"To display video",
+"To store files",
+"To supply power"
+],
+[
+"Which device's failure would disconnect the whole home from the internet?",
+"The modem (or gateway)",
+"A single switch port",
+"The monitor",
+"The UPS"
+],
+[
+"Which is a reason to place access points strategically?",
+"To provide good Wi-Fi coverage without dead zones",
+"To slow the network",
+"To add storage",
+"To change wallpaper"
+],
+[
+"Which device connects multiple network segments and directs traffic between them?",
+"A router",
+"A monitor",
+"A UPS",
+"A crimper"
+],
+[
+"Which is a reason firewalls are essential?",
+"They help block unauthorized access and threats",
+"They slow all traffic",
+"They store files",
+"They render graphics"
+],
+[
+"Which device typically broadcasts the home SSID?",
+"The router/access point",
+"The modem only",
+"The monitor",
+"The UPS"
+],
+[
+"Which device would you add to connect more wired devices than the router supports?",
+"A switch",
+"A modem",
+"A monitor",
+"A UPS"
+],
+[
+"Which is true about a router vs a switch?",
+"A router connects different networks; a switch connects devices in one network",
+"They are identical",
+"A switch connects to the ISP",
+"A router forwards by MAC only"
+],
+[
+"Which device inspects traffic and enforces security policy?",
+"A firewall",
+"A switch",
+"A monitor",
+"A UPS"
+],
+[
+"Which is a reason modern homes use a single gateway device?",
+"Convenience of combined modem/router/Wi-Fi in one box",
+"To add monitors",
+"To store files",
+"To supply power"
+],
+[
+"Which device provides the wireless signal your phone connects to at home?",
+"The access point/router",
+"The modem only",
+"The monitor",
+"The UPS"
+],
+[
+"Which is a reason to secure the router with a strong admin password?",
+"To prevent attackers from changing network settings",
+"To slow the network",
+"To add storage",
+"To change wallpaper"
+],
+[
+"Which device would separate a guest network from the main network?",
+"A router/firewall with VLAN or guest features",
+"A monitor",
+"A UPS",
+"A crimper"
+],
+[
+"Which is true about a switch and collisions?",
+"Switches reduce collisions by sending frames only to the target port",
+"Switches increase collisions",
+"Switches broadcast to all like a hub",
+"Switches connect to the ISP"
+],
+[
+"Which device connects a wireless laptop to the wired internet path?",
+"An access point (then router/modem)",
+"A monitor",
+"A UPS",
+"A crimper"
+],
+[
+"Which is a reason firewalls have rules?",
+"To define which traffic is allowed or blocked",
+"To display video",
+"To store files",
+"To supply power"
+],
+[
+"Which device is first in line from the ISP into the home?",
+"The modem",
+"The switch",
+"The monitor",
+"The UPS"
+],
+[
+"Which best captures these networking devices?",
+"Modem (ISP link), router (routing), switch (LAN ports), AP (Wi-Fi), firewall (security)",
+"They all display video",
+"They all store files",
+"They all supply power"
+],
+[
+"Which is a reason to keep networking device firmware updated?",
+"Security patches and improved stability",
+"To slow the network",
+"To add monitors",
+"To change wallpaper"
+],
+[
+"A home needs internet from the ISP, local wired connections, and Wi-Fi. Which combination of devices is typical?",
+"Modem, router, switch, and access point (often combined)",
+"Only a monitor",
+"Only a UPS",
+"Only a crimper"
+],
+[
+"A small office wants to block malicious inbound traffic. Which device is key?",
+"A firewall",
+"A switch",
+"A monitor",
+"A UPS"
+],
+[
+"A user needs to connect 10 wired PCs but the router has only 4 ports. What should they add?",
+"A switch",
+"A modem",
+"A monitor",
+"A UPS"
+],
+[
+"A large home has Wi-Fi dead zones upstairs. What device helps extend coverage?",
+"An additional access point",
+"A modem",
+"A monitor",
+"A UPS"
+],
+[
+"The whole house lost internet, but local devices still see each other. Which device likely failed?",
+"The modem (ISP link)",
+"A single switch port",
+"The monitor",
+"The UPS"
+],
+{
+"q": "Which TWO are networking devices? (Select TWO.)",
+"correct": [
+"Router",
+"Switch"
+],
+"wrong": [
+"Monitor",
+"UPS"
+]
+},
+{
+"q": "Which TWO describe a router? (Select TWO.)",
+"correct": [
+"Routes between networks",
+"Often shares internet via NAT/DHCP"
+],
+"wrong": [
+"Forwards only by MAC",
+"Connects to the ISP as a modem"
+]
+},
+{
+"q": "Which TWO describe a switch? (Select TWO.)",
+"correct": [
+"Connects LAN devices",
+"Forwards frames by MAC"
+],
+"wrong": [
+"Connects to the ISP",
+"Provides Wi-Fi"
+]
+},
+{
+"q": "Which TWO describe a firewall? (Select TWO.)",
+"correct": [
+"Filters traffic by rules",
+"Blocks unauthorized access"
+],
+"wrong": [
+"Displays video",
+"Stores files"
+]
+},
+{
+"q": "Which TWO relate to an access point? (Select TWO.)",
+"correct": [
+"Provides Wi-Fi access",
+"Bridges wireless to the wired network"
+],
+"wrong": [
+"Connects to the ISP",
+"Stores files"
+]
+},
+{
+"q": "Which TWO are roles of a modem? (Select TWO.)",
+"correct": [
+"Connects the home to the ISP",
+"Translates the ISP signal to Ethernet"
+],
+"wrong": [
+"Forwards LAN frames by MAC",
+"Provides Wi-Fi"
+]
+},
+{
+"q": "Which TWO distinguish routers from switches? (Select TWO.)",
+"correct": [
+"Routers connect different networks",
+"Switches connect devices in one network"
+],
+"wrong": [
+"Switches connect to the ISP",
+"Routers forward only by MAC"
+]
+},
+{
+"q": "Which TWO improve home network security? (Select TWO.)",
+"correct": [
+"A firewall",
+"A strong router admin password"
+],
+"wrong": [
+"Disabling all security",
+"Sharing admin access"
+]
+},
+{
+"q": "Which TWO are reasons to update device firmware? (Select TWO.)",
+"correct": [
+"Security patches",
+"Improved stability"
+],
+"wrong": [
+"Slower network",
+"More monitors"
+]
+},
+{
+"q": "Which TWO help extend/expand a network? (Select TWO.)",
+"correct": [
+"Add a switch for more wired ports",
+"Add an access point for Wi-Fi coverage"
+],
+"wrong": [
+"Add a monitor",
+"Add a UPS"
+]
+}
+]

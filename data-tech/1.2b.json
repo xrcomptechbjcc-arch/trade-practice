@@ -1,0 +1,392 @@
+[
+[
+"Hexadecimal is a number system with which base?",
+"Base 16",
+"Base 8",
+"Base 10",
+"Base 2"
+],
+[
+"How many unique symbols does hexadecimal use?",
+"16",
+"8",
+"10",
+"2"
+],
+[
+"In hexadecimal, the letter A represents which decimal value?",
+"10",
+"11",
+"15",
+"1"
+],
+[
+"In hexadecimal, the letter F represents which decimal value?",
+"15",
+"16",
+"14",
+"13"
+],
+[
+"One hexadecimal digit represents how many bits?",
+"4",
+"8",
+"2",
+"3"
+],
+[
+"Two hexadecimal digits represent how many bits?",
+"8 (one byte)",
+"4",
+"16",
+"2"
+],
+[
+"What is the decimal value of hex FF?",
+"255",
+"256",
+"250",
+"128"
+],
+[
+"What is decimal 16 in hexadecimal?",
+"10",
+"16",
+"1A",
+"0F"
+],
+[
+"What is the decimal value of hex 1A?",
+"26",
+"20",
+"1A",
+"32"
+],
+[
+"Why is hexadecimal widely used in computing?",
+"It is a compact way to represent binary, with each digit equal to 4 bits",
+"It is the base humans count in",
+"It uses fewer symbols than binary",
+"It cannot represent letters"
+],
+[
+"A web color code such as #FF0000 is written in which number system?",
+"Hexadecimal",
+"Octal",
+"Binary",
+"Decimal"
+],
+[
+"A MAC address is typically written in which number system?",
+"Hexadecimal",
+"Decimal",
+"Octal",
+"Binary"
+],
+[
+"The hex digit C equals which decimal value?",
+"12",
+"11",
+"13",
+"10"
+],
+[
+"What is decimal 255 in hexadecimal?",
+"FF",
+"100",
+"F0",
+"256"
+],
+[
+"What is the decimal value of hex 10?",
+"16",
+"10",
+"8",
+"100"
+],
+[
+"Which of the following is a valid hexadecimal digit?",
+"E",
+"G",
+"K",
+"Z"
+],
+[
+"Which of the following is NOT a valid hexadecimal digit?",
+"G",
+"A",
+"9",
+"F"
+],
+[
+"What is the decimal value of hex 20?",
+"32",
+"20",
+"16",
+"40"
+],
+[
+"What is decimal 10 in hexadecimal?",
+"A",
+"10",
+"0A0",
+"F"
+],
+[
+"Binary 1111 equals which single hexadecimal digit?",
+"F",
+"E",
+"A",
+"8"
+],
+[
+"What is hex A written as a 4-bit binary value?",
+"1010",
+"1110",
+"1000",
+"0101"
+],
+[
+"What is decimal 12 in hexadecimal?",
+"C",
+"B",
+"D",
+"12"
+],
+[
+"What is the decimal value of hex 1F?",
+"31",
+"15",
+"1F",
+"32"
+],
+[
+"How many hexadecimal digits represent one byte?",
+"2",
+"1",
+"4",
+"8"
+],
+[
+"What is the decimal value of hex 80?",
+"128",
+"80",
+"64",
+"100"
+],
+[
+"Memory addresses are frequently displayed in which number base?",
+"Hexadecimal (16)",
+"Octal (8)",
+"Decimal (10)",
+"Binary (2)"
+],
+[
+"The prefix 0x in front of a number indicates which system?",
+"Hexadecimal",
+"Octal",
+"Binary",
+"Decimal"
+],
+[
+"What is decimal 26 in hexadecimal?",
+"1A",
+"26",
+"A1",
+"1B"
+],
+[
+"What is the decimal value of hex 100?",
+"256",
+"100",
+"160",
+"255"
+],
+[
+"The hex digit D equals which decimal value?",
+"13",
+"12",
+"14",
+"15"
+],
+[
+"Binary 1100 equals which single hexadecimal digit?",
+"C",
+"B",
+"D",
+"8"
+],
+[
+"What is decimal 31 in hexadecimal?",
+"1F",
+"F1",
+"31",
+"1E"
+],
+[
+"What is the decimal value of hex 2A?",
+"42",
+"40",
+"2A",
+"26"
+],
+[
+"IPv6 addresses are commonly written using which number system?",
+"Hexadecimal",
+"Decimal",
+"Octal",
+"Binary"
+],
+[
+"What is hex 0 written as a 4-bit binary value?",
+"0000",
+"1111",
+"1000",
+"0001"
+],
+[
+"A web designer sees the color value #00FF00. Which number system is used, and what is FF in decimal?",
+"Hexadecimal; FF = 255",
+"Octal; FF = 64",
+"Decimal; FF = 99",
+"Binary; FF = 11"
+],
+[
+"A technician reads the MAC address 00:1A:2B:3C:4D:5E. Which number system are the pairs written in?",
+"Hexadecimal",
+"Decimal",
+"Octal",
+"Binary"
+],
+[
+"A developer wants the most compact way to display a single byte's value using hex. How many digits are needed?",
+"2",
+"1",
+"4",
+"8"
+],
+[
+"A memory dump shows the value 0x7F. What is its decimal value?",
+"127",
+"79",
+"77",
+"255"
+],
+[
+"A single 8-bit color channel is shown in hex as FF. What is the maximum decimal value that channel can hold?",
+"255",
+"256",
+"128",
+"99"
+],
+{
+"q": "Which TWO symbols are valid in hexadecimal but NOT in decimal? (Select TWO.)",
+"correct": [
+"A",
+"F"
+],
+"wrong": [
+"8",
+"9"
+]
+},
+{
+"q": "Which TWO are common uses of hexadecimal? (Select TWO.)",
+"correct": [
+"Web color codes",
+"MAC addresses"
+],
+"wrong": [
+"Measuring time",
+"Counting on fingers"
+]
+},
+{
+"q": "Which TWO statements about hexadecimal are true? (Select TWO.)",
+"correct": [
+"It is base 16",
+"One hex digit equals 4 bits"
+],
+"wrong": [
+"It is base 8",
+"It uses only digits 0-7"
+]
+},
+{
+"q": "Which TWO hex-to-decimal conversions are correct? (Select TWO.)",
+"correct": [
+"Hex A = 10",
+"Hex F = 15"
+],
+"wrong": [
+"Hex B = 12",
+"Hex C = 10"
+]
+},
+{
+"q": "Which TWO conversions are correct? (Select TWO.)",
+"correct": [
+"Hex FF = 255",
+"Hex 10 = 16"
+],
+"wrong": [
+"Hex 10 = 10",
+"Hex FF = 256"
+]
+},
+{
+"q": "Which TWO describe one byte written in hexadecimal? (Select TWO.)",
+"correct": [
+"Two hex digits",
+"8 bits"
+],
+"wrong": [
+"One hex digit",
+"Four hex digits"
+]
+},
+{
+"q": "Which TWO hex letters represent decimal 10 and 15? (Select TWO.)",
+"correct": [
+"A",
+"F"
+],
+"wrong": [
+"C",
+"D"
+]
+},
+{
+"q": "Which TWO are reasons to use hex instead of long binary strings? (Select TWO.)",
+"correct": [
+"It is more compact",
+"It converts easily to and from binary"
+],
+"wrong": [
+"It is base 10",
+"Humans naturally count in base 16"
+]
+},
+{
+"q": "Which TWO prefix-to-base matches are correct? (Select TWO.)",
+"correct": [
+"0x indicates hexadecimal",
+"0b indicates binary"
+],
+"wrong": [
+"0x indicates octal",
+"0b indicates decimal"
+]
+},
+{
+"q": "Which TWO hex-to-binary nibble conversions are correct? (Select TWO.)",
+"correct": [
+"F = 1111",
+"A = 1010"
+],
+"wrong": [
+"C = 1000",
+"5 = 0110"
+]
+}
+]

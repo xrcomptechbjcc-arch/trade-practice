@@ -1,0 +1,392 @@
+[
+[
+"Octal is a number system with which base?",
+"Base 8",
+"Base 2",
+"Base 10",
+"Base 16"
+],
+[
+"Which digits are used in the octal system?",
+"0 through 7",
+"0 and 1",
+"0 through 9",
+"0-9 and A-F"
+],
+[
+"Which digit is NOT valid in octal?",
+"8",
+"7",
+"0",
+"5"
+],
+[
+"One octal digit represents how many bits?",
+"3",
+"4",
+"8",
+"2"
+],
+[
+"What is the decimal value of octal 10?",
+"8",
+"10",
+"2",
+"16"
+],
+[
+"What is the decimal value of octal 7?",
+"7",
+"8",
+"15",
+"1"
+],
+[
+"What is decimal 8 in octal?",
+"10",
+"8",
+"11",
+"100"
+],
+[
+"What is the decimal value of octal 17?",
+"15",
+"17",
+"13",
+"23"
+],
+[
+"What is decimal 16 in octal?",
+"20",
+"16",
+"10",
+"22"
+],
+[
+"Octal is most commonly used in Linux/Unix for what?",
+"File permissions",
+"Web colors",
+"MAC addresses",
+"IP addresses"
+],
+[
+"In Unix file permissions, the octal digit 7 grants which permissions?",
+"Read, write, and execute",
+"Read only",
+"Write only",
+"Execute only"
+],
+[
+"What is octal digit 5 as a 3-bit binary value?",
+"101",
+"110",
+"011",
+"111"
+],
+[
+"What is the decimal value of octal 100?",
+"64",
+"100",
+"72",
+"8"
+],
+[
+"What is the decimal value of octal 77?",
+"63",
+"77",
+"64",
+"49"
+],
+[
+"Which of the following is a valid octal number?",
+"17",
+"18",
+"89",
+"1A"
+],
+[
+"What is decimal 9 in octal?",
+"11",
+"9",
+"10",
+"21"
+],
+[
+"Binary 111 equals which single octal digit?",
+"7",
+"6",
+"8",
+"5"
+],
+[
+"What is the decimal value of octal 20?",
+"16",
+"20",
+"8",
+"32"
+],
+[
+"In chmod, the octal digit 6 grants which permissions?",
+"Read and write",
+"Read and execute",
+"Write and execute",
+"Execute only"
+],
+[
+"What is octal digit 4 as a 3-bit binary value?",
+"100",
+"010",
+"001",
+"110"
+],
+[
+"What is decimal 63 in octal?",
+"77",
+"63",
+"70",
+"111"
+],
+[
+"Each group of how many binary bits maps to a single octal digit?",
+"3",
+"4",
+"8",
+"2"
+],
+[
+"What is the decimal value of octal 12?",
+"10",
+"12",
+"14",
+"8"
+],
+[
+"Which of the following is NOT a valid octal digit?",
+"9",
+"0",
+"7",
+"3"
+],
+[
+"What is the decimal value of octal 777?",
+"511",
+"777",
+"521",
+"504"
+],
+[
+"In Unix permission 755, the owner (first digit, 7) has which permissions?",
+"Read, write, and execute",
+"Read only",
+"Write and execute only",
+"No access"
+],
+[
+"What is octal digit 3 as a 3-bit binary value?",
+"011",
+"100",
+"110",
+"001"
+],
+[
+"What is decimal 10 in octal?",
+"12",
+"10",
+"8",
+"14"
+],
+[
+"What is the decimal value of octal 11?",
+"9",
+"11",
+"3",
+"17"
+],
+[
+"The octal system uses powers of which number?",
+"8",
+"2",
+"10",
+"16"
+],
+[
+"The prefix 0o in front of a number indicates which system?",
+"Octal",
+"Hexadecimal",
+"Binary",
+"Decimal"
+],
+[
+"What is octal digit 6 as a 3-bit binary value?",
+"110",
+"011",
+"101",
+"100"
+],
+[
+"What is the decimal value of octal 40?",
+"32",
+"40",
+"24",
+"64"
+],
+[
+"In permission 644, the owner permission digit 6 means what?",
+"Read and write",
+"Read and execute",
+"Execute only",
+"Full access"
+],
+[
+"Which number system is historically associated with grouping binary into sets of 3 bits?",
+"Octal",
+"Hexadecimal",
+"Decimal",
+"Binary-coded decimal"
+],
+[
+"A Linux admin runs chmod 755 on a script. What permissions does the owner (first digit) have?",
+"Read, write, and execute",
+"Read and write only",
+"Read only",
+"Execute only"
+],
+[
+"A technician must give a file's owner read and write but NOT execute. Which octal digit represents that?",
+"6",
+"7",
+"5",
+"4"
+],
+[
+"A developer sees the literal 0o17 in code. Which number system is it, and what is its decimal value?",
+"Octal; 15",
+"Hex; 23",
+"Decimal; 17",
+"Binary; 9"
+],
+[
+"An admin wants to set read-only (r--) permission for a group. Which octal digit does that?",
+"4",
+"6",
+"5",
+"7"
+],
+[
+"A permission string reads rwxr-xr-x. Which octal number represents it?",
+"755",
+"777",
+"644",
+"750"
+],
+{
+"q": "Which TWO digits are valid in octal? (Select TWO.)",
+"correct": [
+"5",
+"7"
+],
+"wrong": [
+"8",
+"9"
+]
+},
+{
+"q": "Which TWO are NOT valid octal digits? (Select TWO.)",
+"correct": [
+"8",
+"9"
+],
+"wrong": [
+"0",
+"7"
+]
+},
+{
+"q": "Which TWO statements about octal are true? (Select TWO.)",
+"correct": [
+"It is base 8",
+"One octal digit equals 3 bits"
+],
+"wrong": [
+"It is base 16",
+"It uses digits 0-9 and A-F"
+]
+},
+{
+"q": "Which TWO octal-to-decimal conversions are correct? (Select TWO.)",
+"correct": [
+"Octal 10 = decimal 8",
+"Octal 7 = decimal 7"
+],
+"wrong": [
+"Octal 10 = decimal 10",
+"Octal 20 = decimal 8"
+]
+},
+{
+"q": "Which TWO Unix permission digits include write access? (Select TWO.)",
+"correct": [
+"7 (rwx)",
+"6 (rw-)"
+],
+"wrong": [
+"5 (r-x)",
+"4 (r--)"
+]
+},
+{
+"q": "Which TWO octal-to-binary conversions are correct? (Select TWO.)",
+"correct": [
+"7 = 111",
+"5 = 101"
+],
+"wrong": [
+"4 = 010",
+"3 = 100"
+]
+},
+{
+"q": "Which TWO are common associations with octal? (Select TWO.)",
+"correct": [
+"Unix/Linux file permissions",
+"Grouping binary into 3-bit sets"
+],
+"wrong": [
+"Web color codes",
+"MAC addresses"
+]
+},
+{
+"q": "For the permission value 644, which TWO statements are correct? (Select TWO.)",
+"correct": [
+"The owner has read and write (6)",
+"Others have read-only (4)"
+],
+"wrong": [
+"The owner has execute permission",
+"The group has write permission"
+]
+},
+{
+"q": "Which TWO values equal decimal 8? (Select TWO.)",
+"correct": [
+"Octal 10",
+"Binary 1000"
+],
+"wrong": [
+"Octal 8",
+"Octal 11"
+]
+},
+{
+"q": "Which TWO prefix-to-base matches are correct? (Select TWO.)",
+"correct": [
+"0o indicates octal",
+"0x indicates hexadecimal"
+],
+"wrong": [
+"0o indicates hexadecimal",
+"0b indicates decimal"
+]
+}
+]
