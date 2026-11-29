@@ -130,6 +130,8 @@ body.practice-mode::before{background:#1e90ff}
 .ds-bar{height:9px;background:var(--surface-2);border-radius:6px;overflow:hidden}.ds-bar i{display:block;height:100%;background:var(--accent)}
 .ds-att{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}
 .ds-att:last-child{border-bottom:none}
+.pw-grp{font-weight:800;color:var(--ink);font-size:13px;margin:16px 0 8px}
+.pw-grp:first-child{margin-top:0}
 .pw-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
 .pw-row label{width:92px;font-weight:600;flex:none;color:var(--ink)}
 .pw-input{font-family:'Courier New',monospace;font-weight:700;flex:1}
@@ -173,8 +175,10 @@ body.practice-mode::before{background:#1e90ff}
 .modes.single{grid-template-columns:1fr;max-width:460px}
 .gnote{margin-top:16px;color:var(--muted)}
 /* Printable marked-test report */
+/* On screen the report is spacious and in color; @media print makes it the compact 2-column B&W version */
 .report-wrap{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
 .rp-head{border-bottom:3px solid var(--accent);padding-bottom:10px;margin-bottom:14px}
+.rp-head h1{font-size:24px}
 .rp-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;font-size:14px;margin-bottom:16px}
 .rp-grid .k{color:var(--muted)}
 .rp-q{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
@@ -188,6 +192,22 @@ body.practice-mode::before{background:#1e90ff}
 .rp-tag{font-size:12px;font-weight:700;margin-top:6px}
 .rp-tag.right{color:var(--good)}.rp-tag.wrong{color:var(--bad)}
 .rp-mark{display:none}/* print-only label; on screen the colors carry this meaning */
+.rp-comment{margin-top:16px;border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:14px;line-height:1.5}
+.rp-ctitle{font-weight:700;margin-bottom:6px}
+.rp-sign{display:flex;gap:28px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.rp-sign .k{color:var(--muted)}
+.rp-initial{font-weight:800;letter-spacing:.08em}
+/* Student result: areas to review (shown on a failed graded test) */
+.review-areas{background:var(--warn-soft);border:1px solid var(--warn);border-radius:14px;padding:16px 18px;margin:18px 0}
+.review-areas h2{margin:0 0 6px;font-size:18px}
+.review-areas > p{margin:0 0 10px}
+.review-areas ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.review-areas li{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+.rv-a{font-size:14px}
+.rv-n{color:var(--bad);font-weight:700;font-size:12px;margin-left:6px;white-space:nowrap}
+.rv-link{font-weight:600;color:var(--accent);white-space:nowrap;text-decoration:none}
+.rv-link:hover{text-decoration:underline}
+.multi-hint{font-size:13px;font-weight:700;color:var(--accent);margin:-2px 0 10px}
 #reportOverlay{position:fixed;inset:0;background:rgba(13,23,38,.55);z-index:10000;overflow:auto;padding:28px 16px}
 .ro-inner{max-width:820px;margin:0 auto;background:var(--bg);border-radius:14px;padding:20px}
 /* Print rules come AFTER the overlay rules above so they win in print (media queries add no specificity) */
@@ -201,9 +221,21 @@ body.practice-mode::before{background:#1e90ff}
   #reportPrint{position:static;left:auto;top:auto;width:100%;padding:0;overflow:visible}
   .rp-noprint{display:none !important}
   .report-wrap{border:none;border-radius:0;padding:0}
-  .rp-q{break-inside:avoid}
   .ds-table thead{display:table-header-group}
   .ds-table tr{break-inside:avoid}
+  /* ---- print layout only: compact, two-column, ~11px single-spaced (2-page target) ---- */
+  .rp-doc{font-size:11px;line-height:1.2}
+  .rp-head{padding-bottom:8px;margin-bottom:10px}
+  .rp-head h1{font-size:19px}
+  .rp-grid{grid-template-columns:1fr 1fr 1fr;gap:3px 16px;font-size:11px;margin-bottom:12px}
+  .rp-qs{column-count:2;column-gap:16px}
+  .rp-q{padding:7px 9px;margin:0 0 7px;border-radius:8px;break-inside:avoid;-webkit-column-break-inside:avoid}
+  .rp-qt{font-size:11px;margin-bottom:5px;line-height:1.25}
+  .rp-opt{font-size:11px;padding:2px 7px;line-height:1.2;margin-bottom:2px}
+  .rp-opt .k{width:15px}
+  .rp-tag{font-size:10.5px;margin-top:4px}
+  .rp-comment{font-size:11px;line-height:1.35;margin-top:12px;padding:10px 12px}
+  .rp-sign{margin-top:10px;padding-top:8px}
   /* ---- black & white: strip all color from the printout ---- */
   #reportPrint, #reportPrint h1, .rp-head, .rp-grid, .rp-grid .k, .rp-qt, .rp-opt, .rp-tag,
   .rp-tag.right, .rp-tag.wrong, .ds-table th, .ds-table td, .ds-mini{color:#000 !important}
@@ -213,7 +245,10 @@ body.practice-mode::before{background:#1e90ff}
   .rp-opt{background:#fff !important}
   .rp-opt.correct, .rp-opt.chosen.correct{outline:2px solid #000 !important}  /* correct answer: solid box */
   .rp-opt.chosen{outline:2px dashed #000 !important}                           /* student's wrong pick: dashed box */
-  .rp-mark{display:inline !important;margin-left:auto;padding-left:10px;font-size:12px;font-weight:700;color:#000 !important;white-space:nowrap}
+  .rp-mark{display:inline !important;margin-left:auto;padding-left:10px;font-size:10.5px;font-weight:700;color:#000 !important;white-space:nowrap}
+  .rp-comment, .rp-ctitle, .rp-ctext, .rp-sign, .rp-sign .k, .rp-initial{color:#000 !important}
+  .rp-comment{border:1px solid #000 !important}
+  .rp-sign{border-top:1px solid #000 !important}
   .ds-table thead th{background:#fff !important;border-bottom:2px solid #000 !important}
   .ds-pill, .ds-flag, .ds-flag.ns{background:#fff !important;color:#000 !important;border:1px solid #000 !important}
   .ds-alert, .ds-alert.warn, .ds-alert.ok{background:#fff !important;border:1px solid #000 !important;color:#000 !important}
@@ -260,6 +295,15 @@ body.practice-mode::before{background:#1e90ff}
 .tile h3{font-size:20px}
 .tile p{color:var(--muted);font-size:15px}
 .tile .go{margin-top:auto;font-family:var(--display);font-weight:600;color:var(--accent)}
+.vid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:8px}
+.vid-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.vid-embed{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+.vid-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid-meta{padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.vid-meta h3{font-size:17px}
+.vid-row{flex-wrap:wrap}
+.vid-row .vid-title{flex:1 1 180px}
+.vid-row .vid-url{flex:2 1 260px}
 
 /* unit list */
 .units{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);overflow:hidden}
@@ -410,6 +454,8 @@ body.exam-mode footer{display:none}
     <nav class="nav" aria-label="Main">
       <a href="#home" data-nav="home">Home</a>
       <a href="#netplus" data-nav="netplus">Network+</a>
+      <a href="#techplus" data-nav="techplus">Tech+</a>
+      <a href="#videos" data-nav="videos">Video Lessons</a>
       <a href="#other" data-nav="other">Other Certifications</a>
       <a href="#resources" data-nav="resources">Resources</a>
       <span id="navAuth"></span>
@@ -420,7 +466,7 @@ body.exam-mode footer{display:none}
 <main id="app"><div class="wrap loading">Loading…</div></main>
 
 <footer>
-  <div class="wrap">Computer Technology Trade. Practice questions on this site are original and written to the CompTIA Network+ N10-009 objectives. They are not actual CompTIA exam questions. · <a href="#dashboard">Instructor</a></div>
+  <div class="wrap">Computer Technology Trade. Practice questions on this site are original and written to the CompTIA Network+ (N10-009) and Tech+ (FC0-U71) objectives. They are not actual CompTIA exam questions. · <a href="#dashboard">Instructor</a></div>
 </footer>
 
 <script>
@@ -432,6 +478,11 @@ const CONFIG = {
   endpoint: "",      // (legacy) Apps Script EMAIL url — used only until the accounts backend is set
   apiEndpoint: "https://script.google.com/macros/s/AKfycbyVyH3yl1ZVEFb4nuR1rVOs2bbJA8gYb3cKeSwqzLY8IBvpOVz0u-D9gBVtyKSBO0KrJQ/exec"    // Apps Script DATA backend Web app url (/exec) — enables student accounts, progress, dashboard
 };
+/* Built-in fallback video list — shown only if the backend isn't connected yet.
+   Once connected, the instructor manages the live list from the dashboard (Videos tab). */
+const DEFAULT_VIDEOS = [
+  {title:"Unit 0.0 | Safety", url:"https://youtu.be/dWqLlxn7LiQ"}
+];
 const PASS_MARK = 80;              // unit and full practice exams
 const PASS_MARK_SUBUNIT = 75;      // sub-unit tests: 15 of 20 correct
 function passMarkFor(kind){ return (kind === "unit" || kind === "full") ? PASS_MARK : PASS_MARK_SUBUNIT; }
@@ -564,6 +615,160 @@ const unitIds = u => u.objs.flatMap(([oid,,subs]) => [oid, ...subs.map(s=>s[0])]
 const toHash = id => "su-" + id.replace(/\./g,"-");
 const fromHash = h => h.slice(3).replace(/-/, ".");
 
+/* ---------- CompTIA Tech+ (FC0-U71) ---------- */
+const TECH_UNITS = [
+ {n:1,title:"IT Concepts and Terminology",weight:13,objs:[
+  ["1.1","Explain the basics of computing.",[
+   ["1.1a","Input"],["1.1b","Processing"],["1.1c","Output"],["1.1d","Storage"]]],
+  ["1.2","Identify notational systems.",[
+   ["1.2a","Binary"],["1.2b","Hexadecimal"],["1.2c","Decimal"],["1.2d","Octal"]]],
+  ["1.3","Compare and contrast common units of measure.",[
+   ["1.3a","Storage unit: bit, byte, KB, MB, GB, TB, PB"],
+   ["1.3b","Throughput unit: bps, Kbps, Mbps, Gbps, Tbps"],
+   ["1.3c","Processing speed: MHz, GHz"]]],
+  ["1.4","Explain the troubleshooting methodology.",[
+   ["1.4a","Identify the problem"],
+   ["1.4b","Establish a theory of probable cause (question the obvious)"],
+   ["1.4c","Test the theory to determine the cause"],
+   ["1.4d","Establish a plan of action and implement the solution"],
+   ["1.4e","Verify full system functionality and implement preventive measures"],
+   ["1.4f","Document findings, actions, outcomes, and lessons learned"]]]
+ ]},
+ {n:2,title:"Infrastructure",weight:24,objs:[
+  ["2.1","Explain common computing devices and their purposes.",[
+   ["2.1a","Smartphones"],["2.1b","Tablets"],["2.1c","E-readers"],["2.1d","Laptops"],["2.1e","Workstations"],
+   ["2.1f","Servers"],["2.1g","Gaming consoles"],["2.1h","Virtual reality systems"],["2.1i","Augmented reality systems"],
+   ["2.1j","Internet of Things (IoT): appliances, home automation, vehicles, IP cameras, streaming media, medical, exercise, wearables"]]],
+  ["2.2","Explain the purpose of common internal computing components.",[
+   ["2.2a","Motherboard/system board"],["2.2b","Firmware/BIOS"],["2.2c","Random-access memory (RAM)"],
+   ["2.2d","Central processing unit (CPU)"],["2.2e","Graphics processing unit (GPU)"],["2.2f","Storage"],
+   ["2.2g","Network interface card (NIC): wired vs. wireless, onboard vs. expansion"]]],
+  ["2.3","Compare and contrast storage types.",[
+   ["2.3a","Volatile vs. non-volatile"],
+   ["2.3b","Local storage: RAM, ROM, storage drive (HDD, SSD, NVMe)"],
+   ["2.3c","Optical"],["2.3d","External flash drives"],
+   ["2.3e","Local network storage: NAS, file server, cloud storage service"]]],
+  ["2.4","Install and configure common peripheral devices.",[
+   ["2.4a","Devices: printer, scanner, keyboard, mouse, web camera, external drive, speakers/headset, display, UPS"],
+   ["2.4b","Installation types: plug-n-play vs. driver installation, IP-based peripherals, web-based configuration"]]],
+  ["2.5","Compare and contrast common types of input/output device interfaces.",[
+   ["2.5a","Networking — wired: Ethernet (RJ45), fiber SFP"],
+   ["2.5b","Networking — wireless: Bluetooth, NFC, 802.11X"],
+   ["2.5c","Networking devices and tools: crimpers, cable testers"],
+   ["2.5d","Peripheral devices: USB (A/B/C), Thunderbolt"],
+   ["2.5e","Display ports: VGA, DVI, HDMI, DisplayPort, USB-C"],
+   ["2.5f","Display technology: mirroring, casting"]]],
+  ["2.6","Compare and contrast virtualization and cloud technologies.",[
+   ["2.6a","Virtualization: hypervisor, guest operating system"],
+   ["2.6b","Cloud concepts: PaaS, IaaS, SaaS"],
+   ["2.6c","Deployment models: on premises, cloud, hybrid"]]],
+  ["2.7","Compare and contrast common internet service types.",[
+   ["2.7a","Fiber optic"],["2.7b","Cable"],["2.7c","Digital subscriber line (DSL)"],
+   ["2.7d","Wireless: RF, satellite, cellular"]]],
+  ["2.8","Identify basic networking concepts.",[
+   ["2.8a","Basics of network communication: file transfer, email"],
+   ["2.8b","Network identifiers: IP address, MAC address, ports"],
+   ["2.8c","Basic network services: secure web browsing"],
+   ["2.8d","Networking devices: modem, router, switch, access point, firewall"],
+   ["2.8e","Networking models: client/server, peer-to-peer"],
+   ["2.8f","Local area network (LAN)"],["2.8g","Wide area network (WAN)"]]],
+  ["2.9","Explain the basic capabilities of a small wireless network.",[
+   ["2.9a","802.11n/ac/ax: speed considerations, interference and attenuation factors"],
+   ["2.9b","Older vs. newer standards"],
+   ["2.9c","Band options: 2.4GHz, 5GHz, 6GHz"]]]
+ ]},
+ {n:3,title:"Applications and Software",weight:18,objs:[
+  ["3.1","Identify components of an OS.",[
+   ["3.1a","Filesystem characteristics: compression, encryption, types and extensions"],
+   ["3.1b","File management: folders/directories, permissions, naming restrictions"],
+   ["3.1c","System applications and utilities"],["3.1d","Services"],["3.1e","Processes"],["3.1f","Drivers"],
+   ["3.1g","Interfaces: console/command line, GUI, file attributes and properties"]]],
+  ["3.2","Explain the purpose of operating systems.",[
+   ["3.2a","Interface between applications and hardware"],["3.2b","Disk management"],
+   ["3.2c","Task and process management"],["3.2d","Application management"],["3.2e","Device management"],
+   ["3.2f","Access control"],["3.2g","OS types: mobile, desktop/workstation, server, embedded"]]],
+  ["3.3","Explain the purpose and proper use of software.",[
+   ["3.3a","Productivity software: word processing, spreadsheet, presentation, visual diagramming"],
+   ["3.3b","Collaboration software: email client, conferencing, online workspace, document sharing"],
+   ["3.3c","Instant messaging software"],["3.3d","Web-browsing software"],["3.3e","Remote support software"]]],
+  ["3.4","Configure and use web browser features.",[
+   ["3.4a","Private browsing"],["3.4b","Browser add-ons/extensions: add, remove, enable/disable"],
+   ["3.4c","Caching/clearing cache"],["3.4d","Pop-up blockers"],["3.4e","Compatible browser for applications"],
+   ["3.4f","Profile synchronization"],["3.4g","Organizing features: bookmarks"],["3.4h","Default search engine"],
+   ["3.4i","Password management"],["3.4j","Accessibility"],["3.4k","Appearance"]]],
+  ["3.5","Identify common uses of artificial intelligence (AI).",[
+   ["3.5a","AI chatbots"],["3.5b","AI assistants"],
+   ["3.5c","Generative AI: AI-generated code, AI-generated content"],["3.5d","AI predictions and suggestions"]]]
+ ]},
+ {n:4,title:"Software Development Concepts",weight:13,objs:[
+  ["4.1","Compare and contrast programming language categories.",[
+   ["4.1a","Interpreted: scripting languages, markup languages"],
+   ["4.1b","Compiled programming languages"],["4.1c","Query languages"],["4.1d","Assembly languages"]]],
+  ["4.2","Identify fundamental data types and their characteristics.",[
+   ["4.2a","Char"],["4.2b","Strings"],["4.2c","Numbers: integers, floats"],["4.2d","Boolean"]]],
+  ["4.3","Explain the purpose and use of programming concepts.",[
+   ["4.3a","Identifiers: variables, constants"],["4.3b","Arrays"],["4.3c","Functions"],
+   ["4.3d","Objects: properties, attributes, methods"]]],
+  ["4.4","Identify programming organizational techniques and logic concepts.",[
+   ["4.4a","Organizational techniques: pseudocode, object-oriented methods, comments/documentation, flowcharts"],
+   ["4.4b","Logic concepts: branching, looping"]]]
+ ]},
+ {n:5,title:"Data and Database Fundamentals",weight:13,objs:[
+  ["5.1","Explain the value of data and information.",[
+   ["5.1a","Data and information as an asset: critical vs. non-critical data"],
+   ["5.1b","Data-driven business decisions: capture and collection, correlation, meaningful reporting"],
+   ["5.1c","Data monetization"],["5.1d","Data analytics"],["5.1e","Big Data"]]],
+  ["5.2","Explain database concepts and the purpose of a database.",[
+   ["5.2a","Database uses: create, import/input, query, reports"],
+   ["5.2b","Flat file vs. database: concurrent users, scalability, speed, variety of data"],
+   ["5.2c","Database records"],["5.2d","Storage: data persistence"],
+   ["5.2e","Data availability: cloud vs. local, online vs. offline"]]],
+  ["5.3","Compare and contrast various database structures.",[
+   ["5.3a","Structured vs. semistructured vs. non-structured"],
+   ["5.3b","Relational databases: schema, tables, rows/records, fields/columns, primary/foreign key, constraints"],
+   ["5.3c","Non-relational databases: key/value, document databases"]]],
+  ["5.4","Explain basic data backup concepts.",[
+   ["5.4a","Data: file backups, system backups, restoring data"],
+   ["5.4b","Location: stored locally (flash drive, external hard drive, SD card), cloud storage"]]]
+ ]},
+ {n:6,title:"Security",weight:19,objs:[
+  ["6.1","Explain fundamental security concepts and frameworks.",[
+   ["6.1a","Confidentiality, integrity, and availability (CIA)"],
+   ["6.1b","Privacy: social networking, email, file sharing, instant messaging, PII, GDPR, cookie consent"],
+   ["6.1c","Authentication, authorization, accounting, and non-repudiation"],
+   ["6.1d","Authentication: single factor, multifactor, single sign-on"],
+   ["6.1e","Authorization: permissions, least privilege model"],
+   ["6.1f","Accounting: logs, location tracking, web browser history"]]],
+  ["6.2","Explain methods to secure devices and security best practices.",[
+   ["6.2a","Security awareness: social engineering (phishing), malicious or compromised content"],
+   ["6.2b","Securing devices: authentication, anti-malware, firewall, patching/updating, physical locks"],
+   ["6.2c","Software sources: licensing, OEM vs. third-party, app stores, removing unwanted software, piracy"],
+   ["6.2d","Safe browsing practices: certificates (valid/invalid)"],
+   ["6.2e","Privacy considerations: social networking, email, file sharing, instant messaging, AI"]]],
+  ["6.3","Explain password best practices.",[
+   ["6.3a","Password length"],["6.3b","Password complexity"],["6.3c","Password history"],
+   ["6.3d","Password expiration"],["6.3e","Password reuse across sites"],["6.3f","Password managers"],
+   ["6.3g","Password privacy"],["6.3h","Password reset process"],
+   ["6.3i","Changing default usernames and passwords"],["6.3j","Enabling passwords"]]],
+  ["6.4","Identify common use cases for encryption.",[
+   ["6.4a","Plain text vs. ciphertext"],
+   ["6.4b","Data at rest: file level, disk level, mobile device"],
+   ["6.4c","Data in transit: email, HTTPS, VPN, mobile application"]]],
+  ["6.5","Configure security settings for a small wireless network.",[
+   ["6.5a","Changing the service set identifier (SSID)"],
+   ["6.5b","Changing the default password"],
+   ["6.5c","Encrypted vs. unencrypted: open, pre-shared key, WPA, WPA2, WPA3"]]]
+ ]}
+];
+const TECH_NODE = {};
+TECH_UNITS.forEach(u => u.objs.forEach(([oid, ot, subs]) => {
+  TECH_NODE[oid] = {id:oid, title:ot, unit:u, isObj:true, subs:subs.map(s=>s[0])};
+  subs.forEach(([sid, st]) => { TECH_NODE[sid] = {id:sid, title:st, unit:u, obj:oid, isObj:false}; });
+}));
+const techUnitIds = u => u.objs.flatMap(([oid,,subs]) => [oid, ...subs.map(s=>s[0])]);
+const toHashT = id => "tps-" + id.replace(/\./g,"-");
+const fromHashT = h => h.slice(4).replace(/-/, ".");
+
 /* ---------- helpers ---------- */
 const $app = document.getElementById("app");
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -571,48 +776,66 @@ const shuffle = a => { for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.r
 const LETTERS = "ABCD";
 const fmtTime = s => { s=Math.max(0,Math.round(s)); const h=Math.floor(s/3600), m=Math.floor(s%3600/60), x=s%60; return (h? h+":"+String(m).padStart(2,"0") : String(m)) + ":" + String(x).padStart(2,"0"); };
 
-let INDEX = null;
+let INDEX = null, TECH_INDEX = null;
 const bankCache = {};
-async function loadIndex(){
+const DSDIR = { net:"data", tech:"data-tech" };
+async function loadIndexFor(ds){
+  if (ds === "tech"){ if (TECH_INDEX) return TECH_INDEX;
+    try { const r = await fetch("data-tech/index.json", {cache:"no-cache"}); TECH_INDEX = r.ok ? await r.json() : {}; } catch(e){ TECH_INDEX = {}; }
+    return TECH_INDEX; }
   if (INDEX) return INDEX;
-  try { const r = await fetch("data/index.json", {cache:"no-cache"}); INDEX = r.ok ? await r.json() : {}; }
-  catch(e){ INDEX = {}; }
+  try { const r = await fetch("data/index.json", {cache:"no-cache"}); INDEX = r.ok ? await r.json() : {}; } catch(e){ INDEX = {}; }
   return INDEX;
 }
-async function loadBank(id){
-  if (bankCache[id]) return bankCache[id];
-  const r = await fetch("data/" + id + ".json");
+async function loadIndex(){ return loadIndexFor("net"); }
+async function loadBank(id, ds){
+  ds = ds || "net"; const key = ds + ":" + id;
+  if (bankCache[key]) return bankCache[key];
+  const r = await fetch(DSDIR[ds] + "/" + id + ".json");
   if (!r.ok) throw new Error("bank " + id);
   const rows = await r.json();
-  bankCache[id] = rows.map(row => ({raw:row, src:id}));
-  return bankCache[id];
+  bankCache[key] = rows.map(row => ({raw:row, src:id}));
+  return bankCache[key];
 }
 function makeQuestion(item){
-  const opts = item.raw.slice(1).map((t,i) => ({t, ok:i===0}));
+  const raw = item.raw;
+  // Multiple-response question: object {q, correct:[...], wrong:[...]}
+  if (raw && !Array.isArray(raw) && typeof raw === "object"){
+    const opts = (raw.correct||[]).map(t=>({t,ok:true})).concat((raw.wrong||[]).map(t=>({t,ok:false})));
+    shuffle(opts);
+    return {q:raw.q, opts:opts.map(o=>o.t), ansSet:opts.map((o,i)=>o.ok?i:-1).filter(i=>i>=0), multi:true, src:item.src};
+  }
+  // Single-answer question: [question, correct, wrong, wrong, wrong]
+  const opts = raw.slice(1).map((t,i) => ({t, ok:i===0}));
   shuffle(opts);
-  return {q:item.raw[0], opts:opts.map(o=>o.t), ans:opts.findIndex(o=>o.ok), src:item.src};
+  return {q:raw[0], opts:opts.map(o=>o.t), ans:opts.findIndex(o=>o.ok), multi:false, src:item.src};
 }
-async function pickQuestions(ids, n){
-  const idx = await loadIndex();
+const isAnswered = a => a !== null && (!Array.isArray(a) || a.length > 0);
+async function pickQuestions(ids, n, ds){
+  ds = ds || "net";
+  const idx = await loadIndexFor(ds);
   const avail = ids.filter(id => idx[id]);
-  const banks = await Promise.all(avail.map(loadBank));
+  const banks = await Promise.all(avail.map(id => loadBank(id, ds)));
+  const qkey = it => Array.isArray(it.raw) ? it.raw[0] : it.raw.q;
   const seen = new Set(), pool = [];
-  banks.flat().forEach(it => { if (!seen.has(it.raw[0])) { seen.add(it.raw[0]); pool.push(it); } });
+  banks.flat().forEach(it => { const k = qkey(it); if (!seen.has(k)) { seen.add(k); pool.push(it); } });
   return shuffle(pool).slice(0, n).map(makeQuestion);
 }
 /* Draw n questions spread as evenly as possible across several banks (for combined graded tests) */
-async function pickBalanced(ids, n){
-  const idx = await loadIndex();
+async function pickBalanced(ids, n, ds){
+  ds = ds || "net";
+  const idx = await loadIndexFor(ds);
   const avail = ids.filter(id => idx[id]);
-  if (avail.length <= 1) return pickQuestions(ids, n);
-  const banks = await Promise.all(avail.map(loadBank));
+  if (avail.length <= 1) return pickQuestions(ids, n, ds);
+  const banks = await Promise.all(avail.map(id => loadBank(id, ds)));
+  const qkey = it => Array.isArray(it.raw) ? it.raw[0] : it.raw.q;
   const per = Math.floor(n / avail.length);
   const seen = new Set(), chosen = [], leftover = [];
   banks.forEach(bank => {
     let takenFromBank = 0;
     shuffle(bank).forEach(it => {
-      if (seen.has(it.raw[0])) return;
-      seen.add(it.raw[0]);
+      const k = qkey(it); if (seen.has(k)) return;
+      seen.add(k);
       if (takenFromBank < per) { chosen.push(it); takenFromBank++; } else { leftover.push(it); }
     });
   });
@@ -638,8 +861,12 @@ async function route(){
   if (h === "progress") return viewProgress();
   if (h === "dashboard") return viewInstructor();
   if (h === "netplus") return viewNetplus();
+  if (h === "techplus") return viewTechplus();
   if (h === "other") return viewOther();
+  { const tm = h.match(/^tech-([1-6])$/); if (tm) return viewTechUnit(+tm[1]); }
+  if (h.startsWith("tps-") && TECH_NODE[fromHashT(h)]) return viewTechSub(fromHashT(h));
   if (h === "resources") return viewResources();
+  if (h === "videos") return viewVideos();
   const um = h.match(/^unit-([1-5])$/); if (um) return viewUnit(+um[1]);
   if (h.startsWith("su-") && NODE[fromHash(h)]) return viewSub(fromHash(h));
   viewHome();
@@ -914,6 +1141,7 @@ async function renderDashboard(){
       <button class="ds-tab" data-dtab="leader" aria-selected="false">Leaderboard</button>
       <button class="ds-tab" data-dtab="student" aria-selected="false">Student view</button>
       <button class="ds-tab" data-dtab="passwords" aria-selected="false">Passwords</button>
+      <button class="ds-tab" data-dtab="videos" aria-selected="false">Videos</button>
     </div>
     <div id="ds-overview">
       ${dsAlert}
@@ -941,30 +1169,42 @@ async function renderDashboard(){
     <div id="ds-passwords" class="hide">
       <div class="ds-card" style="padding:16px 18px;max-width:640px">
         <h3 style="margin:2px 0 4px">Test passwords</h3>
-        <p class="ds-mini" style="margin-bottom:12px">One password per unit unlocks its graded sub-unit tests and its unit exam; the full exam has its own. Changes save to the backend and take effect for students right away — nothing to re-upload. Recommended format: 3 letters + 3 numbers + 1 symbol.</p>
+        <p class="ds-mini" style="margin-bottom:12px">Network+: one password per unit unlocks its graded sub-unit tests and its unit exam; the full exam has its own. Tech+: each unit exam and the full exam has its own password. Changes save to the backend and take effect for students right away — nothing to re-upload. Recommended format: 3 letters + 3 numbers + 1 symbol.</p>
         <div id="pwRows" class="ds-mini">Loading…</div>
         <div style="display:flex;gap:10px;align-items:center;margin-top:12px"><span id="pwMsg" class="ds-mini" style="margin-right:auto"></span><button class="btn btn-primary" id="pwSave">Save passwords</button></div>
       </div>
     </div>
+    <div id="ds-videos" class="hide">
+      <div class="ds-card" style="padding:16px 18px;max-width:760px">
+        <h3 style="margin:2px 0 4px">Video lessons</h3>
+        <p class="ds-mini" style="margin-bottom:12px">Add or remove the YouTube links students see on the Video Lessons page. Changes save to the backend and show for students right away — nothing to re-upload. Paste the full YouTube link (youtu.be/… or youtube.com/watch?v=…). Give each a clear title, e.g. "Unit 0.0 | Safety".</p>
+        <div id="vidRows" class="ds-mini">Loading…</div>
+        <div style="display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap"><button class="btn btn-ghost btn-sm" id="vidAdd" type="button">+ Add video</button><span id="vidMsg" class="ds-mini" style="margin-right:auto"></span><button class="btn btn-primary" id="vidSave">Save videos</button></div>
+      </div>
+    </div>
   </section>`;
   document.getElementById("instrOut").onclick = (e) => { e.preventDefault(); Instr.clear(); location.hash = "#home"; };
-  let pwLoaded = false;
+  let pwLoaded = false, vidLoaded = false;
   $app.querySelectorAll(".ds-tab").forEach(t => t.onclick = () => {
     $app.querySelectorAll(".ds-tab").forEach(x => x.setAttribute("aria-selected", x === t));
-    ["overview","leader","student","passwords"].forEach(nm => document.getElementById("ds-"+nm).classList.toggle("hide", nm !== t.dataset.dtab));
+    ["overview","leader","student","passwords","videos"].forEach(nm => document.getElementById("ds-"+nm).classList.toggle("hide", nm !== t.dataset.dtab));
     if (t.dataset.dtab === "passwords" && !pwLoaded){ pwLoaded = true; loadPasswords(); }
+    if (t.dataset.dtab === "videos" && !vidLoaded){ vidLoaded = true; loadVideos(); }
   });
   const dsCsvBtn = document.getElementById("dsCsv"); if (dsCsvBtn) dsCsvBtn.onclick = () => dsExportCsv(studs);
   const dsPrintBtn = document.getElementById("dsPrint"); if (dsPrintBtn) dsPrintBtn.onclick = () => printClassReport(studs, {n:n, avg:avg, below:belowList.length, ns:nsList.length});
   const dsOnly = document.getElementById("dsOnlyFlag"); if (dsOnly) dsOnly.onclick = () => { const only = dsOnly.checked;
     $app.querySelectorAll('#ds-overview tbody tr[data-st]').forEach(tr => { tr.style.display = (only && tr.dataset.st === 'ontrack') ? 'none' : ''; }); };
-  const PW_LABELS = {"unit-1":"Unit 1","unit-2":"Unit 2","unit-3":"Unit 3","unit-4":"Unit 4","unit-5":"Unit 5","full":"Full exam"};
-  function genPw(){ const w=["lan","dns","arp","tcp","osi","acl","poe","vpn","nat","mac"], sy="!@#$%&*?"; const r=a=>a[Math.floor(Math.random()*a.length)]; let p=r(w); for(let i=0;i<3;i++) p+=Math.floor(Math.random()*10); return p+r(sy); }
+  const PW_GROUPS = [
+    {title:"Network+ · N10-009", keys:[["unit-1","Unit 1"],["unit-2","Unit 2"],["unit-3","Unit 3"],["unit-4","Unit 4"],["unit-5","Unit 5"],["full","Full exam"]]},
+    {title:"Tech+ · FC0-U71", keys:[["tech-unit-1","Unit 1"],["tech-unit-2","Unit 2"],["tech-unit-3","Unit 3"],["tech-unit-4","Unit 4"],["tech-unit-5","Unit 5"],["tech-unit-6","Unit 6"],["tech-full","Full exam"]]}
+  ];
+  function genPw(){ const w=["lan","dns","arp","tcp","osi","acl","poe","vpn","nat","mac","cpu","ram","bit","sql","dev","app","usb","ssd","key","sys"], sy="!@#$%&*?"; const r=a=>a[Math.floor(Math.random()*a.length)]; let p=r(w); for(let i=0;i<3;i++) p+=Math.floor(Math.random()*10); return p+r(sy); }
   async function loadPasswords(){
     const host = document.getElementById("pwRows");
     const r = await api("passwords", {token: it.token});
     if (!r.ok){ host.textContent = r.error === "notset" ? "Not connected to the backend yet." : "Could not load passwords."; return; }
-    host.innerHTML = Object.keys(PW_LABELS).map(k => `<div class="pw-row"><label>${PW_LABELS[k]}</label><input class="ds-sel pw-input" data-k="${k}" value="${esc(r.passwords[k]||"")}" maxlength="40" autocomplete="off" spellcheck="false"><button class="btn btn-ghost btn-sm pw-gen" data-k="${k}" type="button">Generate</button></div>`).join("");
+    host.innerHTML = PW_GROUPS.map(g => `<div class="pw-grp">${g.title}</div>` + g.keys.map(([k,lab]) => `<div class="pw-row"><label>${lab}</label><input class="ds-sel pw-input" data-k="${k}" value="${esc(r.passwords[k]||"")}" maxlength="40" autocomplete="off" spellcheck="false"><button class="btn btn-ghost btn-sm pw-gen" data-k="${k}" type="button">Generate</button></div>`).join("")).join("");
     host.querySelectorAll(".pw-gen").forEach(b => b.onclick = () => { host.querySelector(`.pw-input[data-k="${b.dataset.k}"]`).value = genPw(); });
   }
   document.getElementById("pwSave").onclick = async () => {
@@ -974,6 +1214,32 @@ async function renderDashboard(){
     msg.textContent = "Saving…";
     const r = await api("setPasswords", {token: it.token, data: JSON.stringify(data)});
     msg.textContent = r.ok ? "Saved — new passwords are live for students." : (r.error || "Could not save.");
+  };
+  let VIDROWS = [];
+  function renderVidRows(){
+    const host = document.getElementById("vidRows");
+    if (!VIDROWS.length){ host.innerHTML = `<p class="ds-mini">No videos yet. Click “+ Add video” to add one.</p>`; return; }
+    host.innerHTML = VIDROWS.map((v,i) => `<div class="pw-row vid-row"><input class="ds-sel vid-title" data-i="${i}" placeholder="Title (e.g. Unit 0.0 | Safety)" value="${esc(v.title||"")}" maxlength="160"><input class="ds-sel vid-url" data-i="${i}" placeholder="https://youtu.be/…" value="${esc(v.url||"")}" maxlength="500" autocomplete="off" spellcheck="false"><button class="btn btn-ghost btn-sm vid-del" data-i="${i}" type="button">Remove</button></div>`).join("");
+    host.querySelectorAll(".vid-title").forEach(inp => inp.oninput = () => { VIDROWS[+inp.dataset.i].title = inp.value; });
+    host.querySelectorAll(".vid-url").forEach(inp => inp.oninput = () => { VIDROWS[+inp.dataset.i].url = inp.value; });
+    host.querySelectorAll(".vid-del").forEach(b => b.onclick = () => { VIDROWS.splice(+b.dataset.i,1); renderVidRows(); });
+  }
+  async function loadVideos(){
+    const host = document.getElementById("vidRows");
+    const r = await api("videos");
+    if (!r.ok){ host.textContent = r.error === "notset" ? "Not connected to the backend yet." : "Could not load videos."; return; }
+    VIDROWS = (r.videos && r.videos.length !== undefined) ? r.videos.map(v => ({title:v.title||"", url:v.url||""})) : [];
+    renderVidRows();
+  }
+  document.getElementById("vidAdd").onclick = () => { VIDROWS.push({title:"", url:""}); renderVidRows();
+    const inputs = document.querySelectorAll("#vidRows .vid-title"); if (inputs.length) inputs[inputs.length-1].focus(); };
+  document.getElementById("vidSave").onclick = async () => {
+    const msg = document.getElementById("vidMsg");
+    const clean = VIDROWS.map(v => ({title:(v.title||"").trim(), url:(v.url||"").trim()})).filter(v => v.title && v.url);
+    msg.textContent = "Saving…";
+    const r = await api("setVideos", {token: it.token, data: JSON.stringify(clean)});
+    if (r.ok){ VIDROWS = (r.videos||clean).map(v => ({title:v.title||"", url:v.url||""})); renderVidRows(); msg.textContent = "Saved — videos are live for students."; }
+    else msg.textContent = r.error || "Could not save.";
   };
   const pick = document.getElementById("dsPick");
   async function loadDetail(){
@@ -997,6 +1263,13 @@ async function renderDashboard(){
   pick.onchange = loadDetail; if (studs.length) loadDetail();
 }
 
+function instrComment(s){
+  const n = `${s.correct} of ${s.total} correct (${s.percent}%)`, pm = s.passMark;
+  if (s.percent >= 90) return `Excellent result — ${n}, well above the ${pm}% standard. Strong command of these objectives. Keep up the consistent effort, review the few missed items, and bring the same focus to the remaining sub-units toward Network+ readiness.`;
+  if (s.passed)        return `Solid pass — ${n}, meeting the ${pm}% standard. A good grasp of most concepts with a few gaps to tighten. Review the missed questions and revisit those objectives; this will translate well to the Network+ exam.`;
+  if (s.percent >= 60) return `Near miss — ${n}, just below the ${pm}% mark. The foundation is there but needs reinforcement. Focus on the incorrect items, re-study those sub-units, and retake when ready; a short, targeted review should close this gap.`;
+  return `Needs more preparation — ${n}, below the ${pm}% standard. Several core concepts need another pass. Review the marked questions with me, re-study these objectives carefully, and schedule a retake once the material feels more secure.`;
+}
 async function openAttemptReport(attemptId){
   const it = Instr.get(); if (!it) return;
   let ov = document.getElementById("reportOverlay"); if (ov) ov.remove();
@@ -1009,6 +1282,7 @@ async function openAttemptReport(attemptId){
   if (!r.ok || !r.summary){ host.innerHTML = `<div class="report-wrap"><p>Could not load this report.</p></div><div class="rp-noprint" style="text-align:right;margin-top:12px"><button class="btn btn-ghost" id="roClose">Close</button></div>`;
     document.getElementById("roClose").onclick = () => ov.remove(); return; }
   const s = r.summary, when = s.ts ? new Date(s.ts).toLocaleString() : "";
+  const dateDone = s.ts ? new Date(s.ts).toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"}) : "";
   const qhtml = (r.items||[]).map(q => {
     const opts = (q.options||[]).map((o,i) => {
       const isC = q.correct===i, isX = q.chosen===i;
@@ -1021,9 +1295,9 @@ async function openAttemptReport(attemptId){
     return `<div class="rp-q ${q.ok?'ok':'no'}"><div class="rp-qt">${q.n}. ${esc(q.q)}</div>${opts}${tag}</div>`;
   }).join("");
   host.innerHTML = `
-    <div class="report-wrap">
+    <div class="report-wrap rp-doc">
       <div class="rp-head"><div class="ds-mini">CTT · Computer Technology Trade — Graded Test Report</div>
-        <h1 style="margin:4px 0 2px;font-size:24px">${esc(r.name || s.studentId)}</h1>
+        <h1 style="margin:4px 0 2px">${esc(r.name || s.studentId)}</h1>
         <div class="ds-mini">${esc(s.title || '')}</div></div>
       <div class="rp-grid">
         <div><span class="k">Student ID:</span> ${esc(s.studentId)}</div>
@@ -1033,7 +1307,12 @@ async function openAttemptReport(attemptId){
         <div><span class="k">Completed:</span> ${esc(when)}</div>
         <div><span class="k">Sub-unit(s):</span> ${esc(String(s.subunit||'').replace(/\+/g,' + '))}</div>
       </div>
-      ${qhtml || '<p class="ds-mini">Question-by-question detail was not stored for this attempt.</p>'}
+      ${qhtml ? `<div class="rp-qs">${qhtml}</div>` : '<p class="ds-mini">Question-by-question detail was not stored for this attempt.</p>'}
+      <div class="rp-comment">
+        <div class="rp-ctitle">Instructor comment</div>
+        <div class="rp-ctext">${esc(instrComment(s))}</div>
+        <div class="rp-sign"><span><span class="k">Instructor:</span> <span class="rp-initial">X.R.</span></span><span><span class="k">Date completed:</span> ${esc(dateDone)}</span></div>
+      </div>
     </div>
     <div class="rp-noprint" style="display:flex;gap:10px;margin-top:14px;justify-content:flex-end">
       <button class="btn btn-ghost" id="roClose">Close</button>
@@ -1104,13 +1383,14 @@ function viewHome(){
       <div class="status"><span><i class="led"></i>LINK UP · 1000 Mbps · FULL DUPLEX</span><span><i class="led amber"></i>ACT</span><span>BAMBERG JOB CORPS CENTER</span></div>
       <h1 id="hero-title">Computer Technology <span>Trade Program</span></h1>
       <p class="sub">Practice for your CompTIA certification exams, one objective at a time.</p>
-      <div class="cta"><a class="btn btn-primary" href="#netplus">Start Network+ practice</a><a class="btn btn-ghost" href="#resources">Study resources</a></div>
+      <div class="cta"><a class="btn btn-primary" href="#netplus">Start Network+</a><a class="btn btn-primary" href="#techplus">Start Tech+</a><a class="btn btn-ghost" href="#resources">Study resources</a></div>
     </div>
   </section>
   <section class="wrap page">
     <div class="home-grid">
       <a class="tile" href="#netplus"><span class="eyebrow">N10-009</span><h3>Network+ Certification</h3><p>Practice by unit and sub-unit, take graded tests, and sit timed unit and full practice exams.</p><span class="go">Open Network+ →</span></a>
-      <a class="tile" href="#other"><span class="eyebrow">A+ · Security+</span><h3>Other Certifications</h3><p>What comes before and after Network+, and where to start preparing.</p><span class="go">See certifications →</span></a>
+      <a class="tile" href="#techplus"><span class="eyebrow">FC0-U71</span><h3>Tech+ Certification</h3><p>Practice by unit and sub-unit, take graded tests, and sit timed unit and full practice exams.</p><span class="go">Open Tech+ →</span></a>
+      <a class="tile" href="#other"><span class="eyebrow">A+ · Security+</span><h3>Other Certifications</h3><p>Where A+, Security+, and others fit around Network+ and Tech+, and where to start preparing.</p><span class="go">See certifications →</span></a>
       <a class="tile" href="#resources"><span class="eyebrow">Reference</span><h3>Resources</h3><p>Port and protocol table, OSI model reference, and trusted free study sites.</p><span class="go">Open resources →</span></a>
     </div>
   </section>`;
@@ -1235,15 +1515,98 @@ function viewSub(id){
   };
 }
 
+/* ---------- Tech+ views ---------- */
+async function viewTechplus(){
+  setNav("techplus");
+  await loadIndexFor("tech");
+  const idx = TECH_INDEX || {};
+  const total = Object.values(idx).reduce((a,b)=>a+b,0);
+  const allIds = TECH_UNITS.flatMap(techUnitIds);
+  const ready = allIds.filter(id => idx[id]).length;
+  $app.innerHTML = `
+  <section class="wrap page">
+    <div class="pagehead"><span class="eyebrow">CompTIA Tech+ · FC0-U71</span><h1>Tech+ Certification</h1>
+      <p>Practice each objective freely, or take a password-protected practice unit exam or the full practice exam. Passing score is ${PASS_MARK}% on unit and full exams.</p></div>
+    <div class="exam-card">
+      <div class="txt"><h2>Full Practice Tech+ Exam</h2><p>${SIZES.full} questions drawn at random from every objective bank across all six units. Password required.</p>
+        <div class="specs"><span>${SIZES.full} questions</span><span>${SIZES.fullMinutes} minutes</span><span>Pass ${PASS_MARK}%</span><span>${total.toLocaleString()} questions in the banks</span></div></div>
+      <button class="btn btn-primary" id="techFullBtn" ${ready? "":"disabled"}>Start practice exam</button>
+    </div>
+    <h2 class="section-title">Units</h2>
+    <div class="units">
+      ${TECH_UNITS.map(u => { const ids = techUnitIds(u); const rdy = ids.filter(id=>idx[id]).length; const nsub = u.objs.reduce((a,o)=>a+o[2].length,0); return `
+      <a class="unit-row" href="#tech-${u.n}">
+        <span class="unit-num">${u.n}.0</span>
+        <span><h3>${esc(u.title)}</h3><span class="unit-meta">${u.objs.length} objectives · ${nsub} sub-units · ${rdy} banks ready</span></span>
+        <span class="weight">${u.weight}% of exam<span class="bar"><i style="width:${u.weight*3}%"></i></span></span>
+      </a>`; }).join("")}
+    </div>
+  </section>`;
+  const fb = document.getElementById("techFullBtn");
+  if (fb) fb.onclick = () => startExamForm({kind:"full", lock:"tech-full", dataset:"tech", title:"Full Practice Tech+ Exam", ids:allIds, n:SIZES.full, minutes:SIZES.fullMinutes, back:"#techplus"});
+}
+async function viewTechUnit(n){
+  setNav("techplus");
+  await loadIndexFor("tech");
+  const idx = TECH_INDEX || {};
+  const u = TECH_UNITS[n-1], ids = techUnitIds(u), ready = ids.filter(id=>idx[id]).length;
+  const nsub = u.objs.reduce((a,o)=>a+o[2].length,0);
+  const pill = id => idx[id] ? `<span class="pill ready">${idx[id]} Qs</span>` : `<span class="pill">Coming soon</span>`;
+  $app.innerHTML = `
+  <section class="wrap page">
+    <div class="pagehead"><nav class="crumbs" aria-label="Breadcrumb"><a href="#techplus">Tech+</a><span>/</span><span>Unit ${n}</span></nav>
+      <h1>Unit ${n}: ${esc(u.title)}</h1><p>${u.objs.length} objectives · ${nsub} sub-units. Open any sub-unit to practice, or take the password-protected unit exam.</p></div>
+    <div class="exam-card">
+      <div class="txt"><h2>Practice Unit ${n} Exam</h2><p>${SIZES.unit} questions drawn at random from every bank in this unit. Timed, and password required.</p>
+        <div class="specs"><span>${SIZES.unit} questions</span><span>${SIZES.unitMinutes} minutes</span><span>Pass ${PASS_MARK}%</span><span>${ready} of ${ids.length} banks ready</span></div></div>
+      <button class="btn btn-primary" id="techUnitBtn" ${ready? "":"disabled"}>Start unit exam</button>
+    </div>
+    <h3 class="units-h">Sub-units — open to practice</h3>
+    ${u.objs.map(([oid, ot, subs]) => `
+    <div class="obj">
+      <a class="obj-head" href="#${toHashT(oid)}"><span class="code">${oid}</span><span class="t">${esc(ot)}<small>Objective review: mixed questions on all of ${oid}</small></span>${pill(oid)}</a>
+      <ul class="subs">${subs.map(([sid, st]) => `<li><a href="#${toHashT(sid)}"><span class="code">${sid}</span><span class="t">${esc(st)}</span>${pill(sid)}</a></li>`).join("")}</ul>
+    </div>`).join("")}
+  </section>`;
+  const ub = document.getElementById("techUnitBtn");
+  if (ub) ub.onclick = () => startExamForm({kind:"unit", lock:"tech-unit-"+n, dataset:"tech", title:`Practice Unit ${n} Exam: ${u.title}`, ids, n:SIZES.unit, minutes:SIZES.unitMinutes, back:"#tech-"+n});
+}
+async function viewTechSub(id){
+  setNav("techplus");
+  await loadIndexFor("tech");
+  const node = TECH_NODE[id], u = node.unit, count = (TECH_INDEX || {})[id] || 0;
+  const label = `${id} ${node.title}`;
+  $app.innerHTML = `
+  <section class="wrap page">
+    <div class="pagehead"><nav class="crumbs" aria-label="Breadcrumb"><a href="#techplus">Tech+</a><span>/</span><a href="#tech-${u.n}">Unit ${u.n}</a><span>/</span><span>${id}</span></nav>
+      <span class="code">${id}</span><h1>${esc(node.title)}</h1>
+      <p>${count ? `${count} questions in this bank. Each attempt serves ${SIZES.subunit} at random, with answer order shuffled.` : ""}</p></div>
+    ${count ? `
+    <div class="modes single">
+      <div class="mode"><span class="eyebrow">Practice</span><h2>Practice set</h2>
+        <ul><li>${SIZES.subunit} random questions</li><li>Not graded — nothing is sent to your instructor</li><li>Full review of right and wrong answers at the end</li></ul>
+        <button class="btn btn-primary" id="practiceBtn">Start practice</button></div>
+    </div>
+    <p class="gnote">Ready for the <b>unit exam</b>? Go to the <a href="#tech-${u.n}">Unit ${u.n}</a> page (password required).</p>` : `<div class="notice">This question bank is still being built. Check back soon, or practice another objective in Unit ${u.n}.</div>`}
+    <p style="margin-top:28px"><a href="#tech-${u.n}">← Back to Unit ${u.n}</a></p>
+  </section>`;
+  if (!count) return;
+  document.getElementById("practiceBtn").onclick = async () => {
+    const qs = await pickQuestions([id], SIZES.subunit, "tech");
+    beginQuiz({kind:"practice", title:label, qs, back:"#"+toHashT(id)});
+  };
+}
+
 function viewOther(){
   setNav("other");
   $app.innerHTML = `
   <section class="wrap page">
     <div class="pagehead"><span class="eyebrow">Certification pathway</span><h1>Other Certifications</h1>
-      <p>Network+ sits in the middle of the CompTIA core pathway. These are the certifications most often paired with it in the Computer Technology trade.</p></div>
+      <p>This site has full practice banks for CompTIA Tech+ and Network+. These are the certifications most often paired with them along the CompTIA core pathway in the Computer Technology trade.</p></div>
     <div class="cards">
-      <div class="card"><span class="eyebrow">Before Network+</span><h3>CompTIA A+</h3><p>Two exams, Core 1 and Core 2. Covers hardware, mobile devices, operating systems, troubleshooting, and security basics. Most technicians earn A+ first.</p><span class="pill">Practice banks planned</span></div>
-      <div class="card"><span class="eyebrow">You are here</span><h3>CompTIA Network+</h3><p>Networking concepts, implementation, operations, security, and troubleshooting. Practice it on this site.</p><a class="more" href="#netplus">Go to Network+ practice →</a></div>
+      <div class="card"><span class="eyebrow">Practiced here · foundational</span><h3>CompTIA Tech+</h3><p>IT concepts, infrastructure, software development, databases, and security fundamentals. The entry point into IT. Practice it on this site.</p><a class="more" href="#techplus">Go to Tech+ practice →</a></div>
+      <div class="card"><span class="eyebrow">Next · core</span><h3>CompTIA A+</h3><p>Two exams, Core 1 and Core 2. Covers hardware, mobile devices, operating systems, troubleshooting, and security basics. Most technicians earn A+ next.</p><span class="pill">Practice banks planned</span></div>
+      <div class="card"><span class="eyebrow">Practiced here · core</span><h3>CompTIA Network+</h3><p>Networking concepts, implementation, operations, security, and troubleshooting. Practice it on this site.</p><a class="more" href="#netplus">Go to Network+ practice →</a></div>
       <div class="card"><span class="eyebrow">After Network+</span><h3>CompTIA Security+</h3><p>Threats and vulnerabilities, security architecture, operations, and governance. The common next step toward cybersecurity roles.</p><span class="pill">Practice banks planned</span></div>
     </div>
     <p class="note">Official exam objectives, pricing, and current exam versions are on <a href="https://www.comptia.org/" target="_blank" rel="noopener">comptia.org</a>. Always check the exam code you are scheduled for.</p>
@@ -1263,7 +1626,7 @@ function viewResources(){
     <div class="pagehead"><span class="eyebrow">Study tools</span><h1>Resources</h1><p>Quick references for the exam and free, trusted places to keep studying.</p></div>
     <h2 class="section-title">Study sites</h2>
     <div class="cards">
-      <div class="card"><h3>Professor Messer</h3><p>Free video course that follows the Network+ objectives, plus monthly study group sessions.</p><a class="more" href="https://www.professormesser.com/" target="_blank" rel="noopener">professormesser.com →</a></div>
+      <div class="card"><h3>Professor Messer</h3><p>Free video courses that follow the CompTIA objectives — including Tech+ and Network+ — plus monthly study group sessions.</p><a class="more" href="https://www.professormesser.com/" target="_blank" rel="noopener">professormesser.com →</a></div>
       <div class="card"><h3>CompTIA exam objectives</h3><p>The official list of everything the exam can cover. This site's units follow it exactly.</p><a class="more" href="https://www.comptia.org/" target="_blank" rel="noopener">comptia.org →</a></div>
       <div class="card"><h3>Cisco Packet Tracer</h3><p>Free network simulator. Build topologies, configure VLANs and routing, and test them.</p><a class="more" href="https://www.netacad.com/" target="_blank" rel="noopener">netacad.com →</a></div>
       <div class="card"><h3>Subnetting practice</h3><p>Unlimited subnetting drills with instant answers, good for objective 1.8.</p><a class="more" href="https://subnettingpractice.com/" target="_blank" rel="noopener">subnettingpractice.com →</a></div>
@@ -1285,6 +1648,37 @@ function viewResources(){
   </section>`;
 }
 
+/* ---------- Video Lessons (list managed by the instructor from the dashboard) ---------- */
+function ytId(url){
+  const s = String(url || "");
+  let m = s.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/|live\/))([A-Za-z0-9_-]{11})/);
+  if (m) return m[1];
+  m = s.match(/[?&]v=([A-Za-z0-9_-]{11})/);
+  return m ? m[1] : "";
+}
+async function viewVideos(){
+  setNav("videos");
+  $app.innerHTML = `
+  <section class="wrap page">
+    <div class="pagehead"><span class="eyebrow">Course videos</span><h1>Video Lessons</h1>
+      <p>Watch the lesson videos for your program units.</p></div>
+    <div id="vidWrap" class="vid-grid"><p class="ds-mini">Loading videos…</p></div>
+  </section>`;
+  let vids;
+  const r = await api("videos");
+  vids = (r && r.ok && r.videos && r.videos.length !== undefined) ? r.videos : DEFAULT_VIDEOS;
+  const wrap = document.getElementById("vidWrap");
+  if (!wrap) return;
+  if (!vids.length){ wrap.innerHTML = `<p class="ds-mini">No video lessons have been posted yet — check back soon.</p>`; return; }
+  wrap.innerHTML = vids.map(v => {
+    const id = ytId(v.url);
+    const player = id
+      ? `<div class="vid-embed"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}" title="${esc(v.title)}" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>`
+      : "";
+    return `<div class="vid-card">${player}<div class="vid-meta"><h3>${esc(v.title)}</h3><a class="more" href="${esc(v.url)}" target="_blank" rel="noopener">Watch on YouTube →</a></div></div>`;
+  }).join("");
+}
+
 /* ---------- test entry ---------- */
 function examRulesHtml(){
   return `
@@ -1303,7 +1697,7 @@ function examRulesHtml(){
   </div>`;
 }
 function startExamForm(cfg){
-  stopQuiz(); setNav("netplus");
+  stopQuiz(); setNav(cfg.dataset === "tech" ? "techplus" : "netplus");
   return CONFIG.apiEndpoint ? examFormSignedIn_(cfg) : examFormLegacy_(cfg);
 }
 function examFormSignedIn_(cfg){
@@ -1345,7 +1739,7 @@ function examFormSignedIn_(cfg){
     document.getElementById("fpass").value = "";
     btn.textContent = "Loading questions…";
     try {
-      const qs = await (cfg.balanced ? pickBalanced : pickQuestions)(cfg.ids, cfg.n);
+      const qs = await (cfg.balanced ? pickBalanced : pickQuestions)(cfg.ids, cfg.n, cfg.dataset);
       beginQuiz({...cfg, qs, name: s.name, email: "ID " + s.id, studentId: s.id});
     } catch(err2) {
       btn.disabled = false; btn.textContent = "Begin";
@@ -1356,7 +1750,7 @@ function examFormSignedIn_(cfg){
 /* legacy name/email form (used until CONFIG.apiEndpoint is set) */
 function examFormLegacy_(cfg){
   stopQuiz();
-  setNav("netplus");
+  setNav(cfg.dataset === "tech" ? "techplus" : "netplus");
   const pm = passMarkFor(cfg.kind);
   const timed = cfg.minutes ? `${cfg.n} questions · ${cfg.minutes} minutes · pass ${pm}%` : `${cfg.n} questions · pass ${pm}%`;
   $app.innerHTML = `
@@ -1386,7 +1780,7 @@ function examFormLegacy_(cfg){
     document.getElementById("fpass").value = "";   // never retain the password
     const btn = e.submitter || e.target.querySelector("button[type=submit]"); btn.disabled = true; btn.textContent = "Loading questions…";
     try {
-      const qs = await (cfg.balanced ? pickBalanced : pickQuestions)(cfg.ids, cfg.n);
+      const qs = await (cfg.balanced ? pickBalanced : pickQuestions)(cfg.ids, cfg.n, cfg.dataset);
       beginQuiz({...cfg, qs, name, email});
     } catch(err) {
       btn.disabled = false; btn.textContent = "Begin";
@@ -1423,8 +1817,9 @@ function tick(){
 }
 function renderQuiz(){
   const z = quiz, q = z.qs[z.cur], total = z.qs.length;
-  const answered = z.answers.filter(a=>a!==null).length;
+  const answered = z.answers.filter(isAnswered).length;
   const isExam = z.kind !== "practice";
+  const selOf = i => q.multi ? (Array.isArray(z.answers[z.cur]) && z.answers[z.cur].includes(i)) : (z.answers[z.cur] === i);
   $app.innerHTML = `
   <section class="wrap page" style="padding-top:8px">
     <div class="qbar"><span class="title">${esc(z.title)}</span><span class="count">${answered}/${total} answered</span>
@@ -1434,8 +1829,9 @@ function renderQuiz(){
         <div class="qcard">
           <div class="qnum"><span>Question ${z.cur+1} of ${total}</span>${z.flags.has(z.cur) ? `<span class="pill" style="color:var(--warn);border-color:var(--warn)">Flagged</span>`:""}</div>
           <p class="qtext" id="qtext">${esc(q.q)}</p>
-          <div class="opts" role="radiogroup" aria-labelledby="qtext">
-            ${q.opts.map((o,i)=>`<button class="opt" role="radio" aria-checked="${z.answers[z.cur]===i}" data-i="${i}"><span class="k">${LETTERS[i]}</span><span>${esc(o)}</span></button>`).join("")}
+          ${q.multi ? `<div class="multi-hint">Select all that apply.</div>` : ""}
+          <div class="opts" role="${q.multi?"group":"radiogroup"}" aria-labelledby="qtext">
+            ${q.opts.map((o,i)=>`<button class="opt${q.multi?" multi":""}" role="${q.multi?"checkbox":"radio"}" aria-checked="${selOf(i)}" data-i="${i}"><span class="k">${LETTERS[i]}</span><span>${esc(o)}</span></button>`).join("")}
           </div>
           <div class="qnav">
             <button class="btn btn-ghost btn-sm" id="prev" ${z.cur===0?"disabled":""}>← Previous</button>
@@ -1451,14 +1847,22 @@ function renderQuiz(){
       </div>
       <aside class="side" aria-label="Question navigator">
         <h3>Questions</h3>
-        <div class="grid">${z.qs.map((_,i)=>`<button data-go="${i}" class="${z.answers[i]!==null?"ans":""} ${i===z.cur?"cur":""} ${z.flags.has(i)?"flg":""}" aria-label="Question ${i+1}${z.answers[i]!==null?", answered":""}${z.flags.has(i)?", flagged":""}">${i+1}</button>`).join("")}</div>
+        <div class="grid">${z.qs.map((_,i)=>`<button data-go="${i}" class="${isAnswered(z.answers[i])?"ans":""} ${i===z.cur?"cur":""} ${z.flags.has(i)?"flg":""}" aria-label="Question ${i+1}${isAnswered(z.answers[i])?", answered":""}${z.flags.has(i)?", flagged":""}">${i+1}</button>`).join("")}</div>
         <div class="legend"><span>■ answered</span><span style="color:var(--warn)">● flagged</span></div>
         <button class="btn btn-primary btn-sm" id="submit">${isExam ? "Submit and grade" : "Finish and grade"}</button>
         <button class="btn btn-ghost btn-sm" id="cancel">${isExam ? "Cancel exam" : "Quit practice"}</button>
       </aside>
     </div>
   </section>`;
-  $app.querySelectorAll(".opt").forEach(b => b.onclick = () => { z.answers[z.cur] = +b.dataset.i; renderQuiz(); });
+  $app.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+    const i = +b.dataset.i;
+    if (q.multi){
+      let arr = Array.isArray(z.answers[z.cur]) ? z.answers[z.cur].slice() : [];
+      arr = arr.includes(i) ? arr.filter(x=>x!==i) : arr.concat(i);
+      z.answers[z.cur] = arr.length ? arr : null;
+    } else { z.answers[z.cur] = i; }
+    renderQuiz();
+  });
   $app.querySelectorAll("[data-go]").forEach(b => b.onclick = () => { z.cur = +b.dataset.go; z.confirm=null; renderQuiz(); });
   const on = (id, fn) => { const el = document.getElementById(id); if (el) el.onclick = fn; };
   on("prev", () => { z.cur--; z.confirm=null; renderQuiz(); });
@@ -1473,8 +1877,15 @@ function renderQuiz(){
 }
 document.addEventListener("keydown", e => {
   if (!quiz || quiz.state !== "running" || e.target.matches("input,textarea") || e.ctrlKey || e.metaKey || e.altKey) return;
-  const k = e.key.toUpperCase(), i = LETTERS.indexOf(k);
-  if (i >= 0 && i < quiz.qs[quiz.cur].opts.length) { quiz.answers[quiz.cur] = i; renderQuiz(); }
+  const k = e.key.toUpperCase(), i = LETTERS.indexOf(k), q = quiz.qs[quiz.cur];
+  if (i >= 0 && i < q.opts.length) {
+    if (q.multi){
+      let arr = Array.isArray(quiz.answers[quiz.cur]) ? quiz.answers[quiz.cur].slice() : [];
+      arr = arr.includes(i) ? arr.filter(x=>x!==i) : arr.concat(i);
+      quiz.answers[quiz.cur] = arr.length ? arr : null;
+    } else { quiz.answers[quiz.cur] = i; }
+    renderQuiz();
+  }
   else if (e.key === "ArrowRight" && quiz.cur < quiz.qs.length-1) { quiz.cur++; quiz.confirm=null; renderQuiz(); }
   else if (e.key === "ArrowLeft" && quiz.cur > 0) { quiz.cur--; quiz.confirm=null; renderQuiz(); }
 });
@@ -1485,7 +1896,16 @@ function finishQuiz(){
   window.onbeforeunload = null;
   z.state = "results";
   z.finishedAt = Date.now();
-  z.items = z.qs.map((q,i) => ({n:i+1, q:q.q, chosen: z.answers[i]===null ? "" : q.opts[z.answers[i]], correct:q.opts[q.ans], ok: z.answers[i]===q.ans, src:q.src}));
+  z.items = z.qs.map((q,i) => {
+    const a = z.answers[i];
+    if (q.multi){
+      const chosenIdx = Array.isArray(a) ? a.slice().sort((x,y)=>x-y) : [];
+      const correctIdx = q.ansSet.slice().sort((x,y)=>x-y);
+      const ok = chosenIdx.length === correctIdx.length && chosenIdx.every((v,k)=>v===correctIdx[k]);
+      return {n:i+1, q:q.q, chosen: chosenIdx.map(ix=>q.opts[ix]).join("; "), correct: correctIdx.map(ix=>q.opts[ix]).join("; "), ok, src:q.src, multi:true};
+    }
+    return {n:i+1, q:q.q, chosen: a===null ? "" : q.opts[a], correct:q.opts[q.ans], ok: a===q.ans, src:q.src};
+  });
   z.correct = z.items.filter(x=>x.ok).length;
   z.total = z.items.length;
   z.percent = Math.round(z.correct / z.total * 1000) / 10;
@@ -1529,6 +1949,20 @@ function renderResults(){
   const z = quiz, C = 2*Math.PI*58, dash = C * z.correct / z.total;
   const showItems = z.items.filter(x => z.filter==="all" || (z.filter==="wrong" ? !x.ok : x.ok));
   const wrongCount = z.total - z.correct;
+  let reviewHtml = "";
+  if (z.kind !== "practice" && !z.passed){
+    const byArea = {};
+    z.items.forEach(x => { if (!x.ok){ const k = x.src || "?"; byArea[k] = (byArea[k]||0) + 1; } });
+    const areas = Object.keys(byArea).sort().map(k => {
+      const node = NODE[k], title = node ? node.title : k, miss = byArea[k];
+      const link = node ? `<a class="rv-link" href="#${toHash(k)}">Practice ${esc(k)} →</a>` : "";
+      return `<li><span class="rv-a"><b>${esc(k)}</b> ${esc(title)}<span class="rv-n">${miss} to review</span></span>${link}</li>`;
+    });
+    if (areas.length) reviewHtml = `<div class="review-areas">
+      <h2>Areas to review before your next test</h2>
+      <p>You didn't pass this time. Focus your practice on these sub-units, then retake the graded test when you're ready:</p>
+      <ul>${areas.join("")}</ul></div>`;
+  }
   $app.innerHTML = `
   <section class="wrap page">
     <div class="pagehead"><span class="eyebrow">Results</span><h1>${esc(z.title)}</h1>${z.name ? `<p>${esc(z.name)} · ${esc(z.email)}</p>`:""}</div>
@@ -1542,6 +1976,7 @@ function renderResults(){
         <div class="row" style="margin-top:16px"><a class="btn btn-primary" href="${z.back}" id="backBtn">Back</a>${z.kind==="practice" ? `<button class="btn btn-ghost" id="again">New practice set</button>`:""}</div>
       </div>
     </div>
+    ${reviewHtml}
     <div class="filters" role="group" aria-label="Filter review">
       <button class="btn btn-ghost btn-sm" data-f="all" aria-pressed="${z.filter==="all"}">All (${z.total})</button>
       <button class="btn btn-ghost btn-sm" data-f="wrong" aria-pressed="${z.filter==="wrong"}">Incorrect (${wrongCount})</button>
