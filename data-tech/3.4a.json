@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes private browsing mode?",
+  "correct": [
+   "A window that doesn't keep local history"
+  ],
+  "wrong": [
+   "A window that hides all traffic from the ISP",
+   "A window that blocks every website ad",
+   "A window that makes downloads run faster"
+  ],
+  "ex": "Private mode doesn't save history, cookies, or form data after the window closes."
+ },
+ {
+  "q": "Which name does Google Chrome use for private browsing?",
+  "correct": [
+   "Incognito"
+  ],
+  "wrong": [
+   "InPrivate window mode",
+   "Private Window mode",
+   "Reader View mode"
+  ],
+  "ex": "Chrome calls it Incognito. Edge uses InPrivate, and Firefox and Safari use Private Window."
+ },
+ {
+  "q": "Which name does Microsoft Edge use for private browsing?",
+  "correct": [
+   "InPrivate"
+  ],
+  "wrong": [
+   "Incognito mode in Chrome",
+   "Reading list mode",
+   "Immersive Reader mode"
+  ],
+  "ex": "Edge calls private browsing InPrivate."
+ },
+ {
+  "q": "A student uses a library computer to check her school email and wants no saved login or history after she leaves.\nWhich option is BEST?",
+  "correct": [
+   "Use a private window, then log out when finished"
+  ],
+  "wrong": [
+   "Use a normal window with saved passwords",
+   "Add a bookmark for her email login page",
+   "Turn on autofill for her email address"
+  ],
+  "ex": "Private mode doesn't keep cookies or history, and logging out ends the session."
+ },
+ {
+  "q": "A technician explains what private browsing does.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "History isn't kept",
+   "Cookies are cleared"
+  ],
+  "wrong": [
+   "The ISP can't see visited sites",
+   "An employer can't see the traffic",
+   "It blocks all malware downloads"
+  ],
+  "ex": "Private mode only limits data stored on the device."
+ },
+ {
+  "q": "An employee thinks private browsing hides her web activity from her company's network.\nWhich is the BEST response?",
+  "correct": [
+   "The network and IT can still see her activity"
+  ],
+  "wrong": [
+   "Private mode hides all activity from everyone",
+   "Private mode encrypts all of her traffic",
+   "Private mode always routes through a VPN"
+  ],
+  "ex": "Private browsing doesn't hide traffic from networks or websites."
+ },
+ {
+  "q": "Which of the following does private browsing NOT protect against?",
+  "correct": [
+   "Network monitoring"
+  ],
+  "wrong": [
+   "Saved local history",
+   "Saved cookies",
+   "Saved form data"
+  ],
+  "ex": "The network, ISP, and websites can still see activity."
+ },
+ {
+  "q": "A user wants to log in to a second account on the same site without signing out of the first.\nWhich approach is BEST?",
+  "correct": [
+   "Use a private window"
+  ],
+  "wrong": [
+   "Clear the browser cache",
+   "Disable all extensions",
+   "Change the home page"
+  ],
+  "ex": "Private windows use separate cookies, allowing a second login."
+ },
+ {
+  "q": "Which keyboard shortcut opens a private window in Chrome and Edge?",
+  "correct": [
+   "Ctrl+Shift+N"
+  ],
+  "wrong": [
+   "Ctrl+Shift+T",
+   "Ctrl+Alt+Del",
+   "Ctrl+P"
+  ],
+  "ex": "Ctrl+Shift+N opens Incognito/InPrivate. Firefox uses Ctrl+Shift+P."
+ },
+ {
+  "q": "Which keyboard shortcut opens a private window in Firefox?",
+  "correct": [
+   "Ctrl+Shift+P"
+  ],
+  "wrong": [
+   "Ctrl+Shift+N",
+   "Ctrl+Shift+Del",
+   "Ctrl+Alt+T"
+  ],
+  "ex": "Firefox uses Ctrl+Shift+P."
+ },
+ {
+  "q": "A web developer wants to test a site as a first-time visitor without existing cookies.\nWhich option is quickest?",
+  "correct": [
+   "Open a private window"
+  ],
+  "wrong": [
+   "Reinstall the browser",
+   "Restart the router",
+   "Format the drive"
+  ],
+  "ex": "Private windows start without existing cookies."
+ },
+ {
+  "q": "A user wonders what still happens in private mode.\nWhich remain true? (Choose two.)",
+  "correct": [
+   "Downloads stay on the device",
+   "Bookmarks made are kept"
+  ],
+  "wrong": [
+   "History is permanently saved",
+   "Cookies persist after closing",
+   "Passwords are auto-saved by default"
+  ],
+  "ex": "Downloads and bookmarks remain after closing private windows."
+ },
+ {
+  "q": "A user downloaded a file in a private window and closed it. She wonders if the file is gone.\nWhich BEST describes the outcome?",
+  "correct": [
+   "The downloaded file is still saved on the PC"
+  ],
+  "wrong": [
+   "The file was deleted automatically at close",
+   "The file was encrypted by the browser",
+   "The file was uploaded to the cloud"
+  ],
+  "ex": "Downloaded files stay on the device."
+ },
+ {
+  "q": "Which of the following BEST describes private mode's main purpose?",
+  "correct": [
+   "Local privacy on shared PCs"
+  ],
+  "wrong": [
+   "Full anonymity on the internet",
+   "Faster page loading times",
+   "Blocking all malware"
+  ],
+  "ex": "It keeps browsing data off the device."
+ },
+ {
+  "q": "A shopper wants to compare flight prices without the site using her previous visit cookies.\nWhich option is BEST?",
+  "correct": [
+   "A private window"
+  ],
+  "wrong": [
+   "A new browser profile",
+   "A cleared cache",
+   "A VPN connection"
+  ],
+  "ex": "Private windows don't use existing cookies."
+ },
+ {
+  "q": "Which of the following is MOST likely to give stronger privacy than private mode alone?",
+  "correct": [
+   "A trusted VPN"
+  ],
+  "wrong": [
+   "Clearing history",
+   "Disabling cookies",
+   "Incognito mode"
+  ],
+  "ex": "A VPN encrypts traffic and hides it from the local network."
+ },
+ {
+  "q": "A teacher explains privacy options to students.\nWhich tools help privacy in different ways? (Choose two.)",
+  "correct": [
+   "Private mode: local data",
+   "VPN: network privacy"
+  ],
+  "wrong": [
+   "Incognito: hides your IP",
+   "VPN: blocks malware",
+   "Cache: anonymity"
+  ],
+  "ex": "Each tool addresses a different kind of privacy."
+ },
+ {
+  "q": "An admin wants to stop students from using private windows on school Chromebooks.\nWhich approach fits BEST?",
+  "correct": [
+   "A browser policy"
+  ],
+  "wrong": [
+   "A user reminder email",
+   "A pop-up blocker",
+   "A new homepage"
+  ],
+  "ex": "Managed browsers can disable private mode."
+ },
+ {
+  "q": "Which of the following is saved in private mode until the window closes?",
+  "correct": [
+   "Cookies for that session"
+  ],
+  "wrong": [
+   "Nothing at all, ever",
+   "All passwords permanently",
+   "All history permanently"
+  ],
+  "ex": "Session cookies work during the session and are deleted at close."
+ },
+ {
+  "q": "A user logs in to a site in a private window, opens a new private tab, and is still logged in.\nWhich BEST explains this?",
+  "correct": [
+   "Private tabs share cookies"
+  ],
+  "wrong": [
+   "Private mode saves logins forever",
+   "The site has no login",
+   "The browser is broken"
+  ],
+  "ex": "Private tabs in the same session share cookies until all close."
+ },
+ {
+  "q": "Which of the following describes extensions in private mode?",
+  "correct": [
+   "Often disabled unless allowed"
+  ],
+  "wrong": [
+   "Always enabled with full access",
+   "Deleted when private mode opens",
+   "Required for private mode"
+  ],
+  "ex": "Browsers usually disable extensions in private mode by default."
+ },
+ {
+  "q": "A user's ad blocker doesn't work in Incognito.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Extensions are turned off in Incognito by default"
+  ],
+  "wrong": [
+   "Incognito blocks all of the ads already",
+   "The ad blocker was removed by Chrome",
+   "The browser doesn't have an Incognito mode"
+  ],
+  "ex": "Extensions must be allowed in Incognito."
+ },
+ {
+  "q": "A student lists myths about private browsing.\nWhich are myths? (Choose two.)",
+  "correct": [
+   "It hides activity from your ISP",
+   "It protects against all malware"
+  ],
+  "wrong": [
+   "It doesn't keep local history",
+   "It clears session cookies at close",
+   "It doesn't save form data"
+  ],
+  "ex": "Private mode only limits what's stored locally."
+ },
+ {
+  "q": "Which of the following BEST describes how to end a private session?",
+  "correct": [
+   "Close every private window"
+  ],
+  "wrong": [
+   "Close one private tab only",
+   "Restart the home router",
+   "Clear the normal history"
+  ],
+  "ex": "Session data is cleared when all private windows close."
+ },
+ {
+  "q": "A user closes one private tab but leaves another private window open on a shared PC.\nWhich risk remains?",
+  "correct": [
+   "The session stays active"
+  ],
+  "wrong": [
+   "All data is fully cleared",
+   "The PC is now encrypted",
+   "The site is blocked"
+  ],
+  "ex": "Data persists until all private windows close."
+ },
+ {
+  "q": "Which of the following is NOT stored after private browsing ends?",
+  "correct": [
+   "Browsing history"
+  ],
+  "wrong": [
+   "Downloaded files",
+   "New bookmarks",
+   "Files saved to Documents"
+  ],
+  "ex": "History isn't kept after private sessions."
+ },
+ {
+  "q": "A parent sees no history on a child's browser and suspects private mode.\nWhich control helps a parent MOST?",
+  "correct": [
+   "Parental controls"
+  ],
+  "wrong": [
+   "Clearing cookies daily",
+   "Changing the home page",
+   "Turning on dark mode"
+  ],
+  "ex": "Parental controls can disable private browsing."
+ },
+ {
+  "q": "Which of the following describes a guest profile in a browser?",
+  "correct": [
+   "A temporary, no-save profile"
+  ],
+  "wrong": [
+   "An admin profile with full rights",
+   "A profile synced to all devices",
+   "A profile for printer settings"
+  ],
+  "ex": "Guest profiles keep no data after closing."
+ },
+ {
+  "q": "A user lends her laptop to a friend for an hour.\nWhich options protect her browser data? (Choose two.)",
+  "correct": [
+   "A guest browser profile",
+   "A separate OS user account"
+  ],
+  "wrong": [
+   "Sharing her logged-in profile",
+   "Turning off the screen lock",
+   "Saving the friend's passwords"
+  ],
+  "ex": "Guest profiles and separate accounts keep data apart."
+ },
+ {
+  "q": "A user wants to research a medical topic on a family computer without it appearing in shared history.\nWhich option is BEST?",
+  "correct": [
+   "A private window"
+  ],
+  "wrong": [
+   "A pinned tab",
+   "A bookmark folder",
+   "A shared profile"
+  ],
+  "ex": "Private mode keeps it out of local history."
+ },
+ {
+  "q": "Which of the following describes private browsing in Safari?",
+  "correct": [
+   "A Private Window"
+  ],
+  "wrong": [
+   "An Incognito window",
+   "An InPrivate window",
+   "A Reader window"
+  ],
+  "ex": "Safari uses Private Window."
+ },
+ {
+  "q": "A user in private mode is still shown ads based on her location.\nWhich BEST explains this?",
+  "correct": [
+   "Websites can still see her IP address and location"
+  ],
+  "wrong": [
+   "Private mode reveals her real name to sites",
+   "Private mode still saves all of her history",
+   "Private mode turns off encryption for sites"
+  ],
+  "ex": "Websites can still see IP addresses and approximate location."
+ },
+ {
+  "q": "Which of the following does private browsing MOST directly help with?",
+  "correct": [
+   "Hiding it on the device"
+  ],
+  "wrong": [
+   "Hiding activity from websites visited",
+   "Hiding activity from an employer",
+   "Hiding activity from an ISP"
+  ],
+  "ex": "It only affects local storage."
+ },
+ {
+  "q": "A technician lists what private mode doesn't block.\nWhich still apply? (Choose two.)",
+  "correct": [
+   "IP-based tracking",
+   "Network monitoring"
+  ],
+  "wrong": [
+   "Local history saving",
+   "Saved session cookies",
+   "Saved form data"
+  ],
+  "ex": "Private mode doesn't hide IP addresses or network traffic."
+ },
+ {
+  "q": "A teacher uses a shared classroom PC to check personal email between classes.\nWhich habit is BEST?",
+  "correct": [
+   "Private window and log out"
+  ],
+  "wrong": [
+   "Save her password in the browser",
+   "Leave the email tab open",
+   "Bookmark her inbox"
+  ],
+  "ex": "Private mode plus logging out protects her account."
+ },
+ {
+  "q": "Which of the following describes form data in browsers?",
+  "correct": [
+   "Saved form entries"
+  ],
+  "wrong": [
+   "Files downloaded from websites",
+   "Bookmarks saved in folders",
+   "Drivers installed on the PC"
+  ],
+  "ex": "Normal mode may save form entries for autofill. Private mode doesn't keep them."
+ },
+ {
+  "q": "A user typed her address into a form in a private window. Later, in a normal window, autofill doesn't suggest it.\nWhich BEST explains this?",
+  "correct": [
+   "It wasn't saved"
+  ],
+  "wrong": [
+   "Autofill is broken permanently",
+   "The address was encrypted",
+   "The form was deleted"
+  ],
+  "ex": "Private mode doesn't store form data."
+ },
+ {
+  "q": "Which of the following is MOST likely true about private browsing and malware?",
+  "correct": [
+   "It offers no protection against malware at all"
+  ],
+  "wrong": [
+   "It blocks all malware downloads from sites",
+   "It removes any malware that already exists",
+   "It scans each file that is downloaded"
+  ],
+  "ex": "Malware protection comes from security software and safe habits."
+ },
+ {
+  "q": "A user downloads a suspicious file in a private window.\nWhich is TRUE?",
+  "correct": [
+   "It can still harm the PC"
+  ],
+  "wrong": [
+   "Private mode makes it safe",
+   "The file deletes itself",
+   "The file is sandboxed forever"
+  ],
+  "ex": "Private mode doesn't protect against malicious downloads."
+ },
+ {
+  "q": "A student wants better privacy online.\nWhich steps help beyond private mode? (Choose two.)",
+  "correct": [
+   "Block third-party cookies",
+   "Use a reputable VPN"
+  ],
+  "wrong": [
+   "Share passwords with friends",
+   "Disable browser updates",
+   "Accept all cookie prompts"
+  ],
+  "ex": "Cookie controls and VPNs add privacy."
+ },
+ {
+  "q": "Which of the following describes \"Tracking protection\" compared to private mode?",
+  "correct": [
+   "It blocks trackers"
+  ],
+  "wrong": [
+   "It's the same as private mode",
+   "It deletes all bookmarks",
+   "It disables the browser"
+  ],
+  "ex": "Tracking protection limits trackers whether or not private mode is used."
+ },
+ {
+  "q": "An office manager asks whether staff can use private mode to avoid company web filters.\nWhich is the BEST answer?",
+  "correct": [
+   "No; filters still apply"
+  ],
+  "wrong": [
+   "Yes; it bypasses all filters",
+   "Yes; it hides from IT",
+   "No; private mode is illegal"
+  ],
+  "ex": "Network filters still see and block traffic."
+ },
+ {
+  "q": "Which of the following is MOST likely saved after a private session ends?",
+  "correct": [
+   "A saved file"
+  ],
+  "wrong": [
+   "The visited site list",
+   "Session cookies",
+   "Typed form entries"
+  ],
+  "ex": "Files saved to disk remain."
+ },
+ {
+  "q": "A user opens a private window but signs in to her browser sync account.\nWhich is MOST likely?",
+  "correct": [
+   "Some data may sync"
+  ],
+  "wrong": [
+   "Nothing can ever sync",
+   "The window closes itself",
+   "The PC is encrypted"
+  ],
+  "ex": "Signing in to accounts can store data in the cloud."
+ },
+ {
+  "q": "Which of the following describes the browser's indication that a window is private?",
+  "correct": [
+   "A special icon"
+  ],
+  "wrong": [
+   "A flashing red border",
+   "A padlock in the address bar",
+   "A blank home page"
+  ],
+  "ex": "Browsers show an icon or dark color for private windows."
+ },
+ {
+  "q": "A user checks whether she's in private mode.\nWhich signs suggest it? (Choose two.)",
+  "correct": [
+   "A private mode icon",
+   "A dark-themed window"
+  ],
+  "wrong": [
+   "A bright yellow toolbar",
+   "A blinking cursor",
+   "A loading spinner"
+  ],
+  "ex": "Browsers mark private windows visually."
+ },
+ {
+  "q": "A library wants public computers to clear browsing data after each patron.\nWhich approach is BEST?",
+  "correct": [
+   "Auto-clear data at sign-out"
+  ],
+  "wrong": [
+   "Ask patrons to share accounts",
+   "Save all passwords",
+   "Disable screen locks"
+  ],
+  "ex": "Auto-clearing data protects each patron."
+ },
+ {
+  "q": "Which of the following BEST summarizes private browsing?",
+  "correct": [
+   "Local privacy only"
+  ],
+  "wrong": [
+   "Total anonymity online",
+   "Full antivirus protection",
+   "Hides traffic from ISPs"
+  ],
+  "ex": "It limits local storage only."
+ },
+ {
+  "q": "A user wants to check a gift idea on the family laptop without the purchase showing up in shared history.\nWhich option is BEST?",
+  "correct": [
+   "A private window"
+  ],
+  "wrong": [
+   "A pinned tab",
+   "A shared bookmark",
+   "A full-screen window"
+  ],
+  "ex": "Private browsing doesn't save local history."
+ },
+ {
+  "q": "Which of the following describes Firefox's private browsing name?",
+  "correct": [
+   "Private Window"
+  ],
+  "wrong": [
+   "Incognito",
+   "InPrivate",
+   "Guest mode only"
+  ],
+  "ex": "Firefox uses Private Window."
+ }
+]

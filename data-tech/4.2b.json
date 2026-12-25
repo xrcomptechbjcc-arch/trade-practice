@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a string?",
+  "correct": [
+   "A sequence of characters"
+  ],
+  "wrong": [
+   "A single true or false value",
+   "A whole number with no decimals",
+   "A number with a decimal point"
+  ],
+  "ex": "Strings store text like names, addresses, and messages."
+ },
+ {
+  "q": "A form collects each student's full name.\nWhich data type fits BEST?",
+  "correct": [
+   "String"
+  ],
+  "wrong": [
+   "Boolean (true/false)",
+   "Integer (whole number)",
+   "Float (decimal number)"
+  ],
+  "ex": "Names are text, so they're stored as strings."
+ },
+ {
+  "q": "A student lists values that are strings.\nWhich are strings? (Choose two.)",
+  "correct": [
+   "\"Hello, world\"",
+   "\"555-1234\""
+  ],
+  "wrong": [
+   "42 as a whole number",
+   "3.5 as a decimal",
+   "true as a Boolean"
+  ],
+  "ex": "Text in quotes is a string, even if it contains digits."
+ },
+ {
+  "q": "Which of the following describes string concatenation?",
+  "correct": [
+   "Joining strings together"
+  ],
+  "wrong": [
+   "Splitting numbers into digits",
+   "Rounding decimals to integers",
+   "Comparing true and false"
+  ],
+  "ex": "Concatenating \"Hello \" and \"Ana\" gives \"Hello Ana\"."
+ },
+ {
+  "q": "A program joins \"Good \" and \"morning\" and prints the result.\nWhich output is MOST likely?",
+  "correct": [
+   "Good morning"
+  ],
+  "wrong": [
+   "Goodmorning!!",
+   "0",
+   "true"
+  ],
+  "ex": "Concatenation combines the two strings."
+ },
+ {
+  "q": "Which of the following BEST describes why a phone number is often stored as a string?",
+  "correct": [
+   "It is an identifier and isn't used for math"
+  ],
+  "wrong": [
+   "It needs several decimal places to store",
+   "It is always either true or false",
+   "It is only a single character long"
+  ],
+  "ex": "Phone numbers may have dashes and leading zeros and aren't calculated."
+ },
+ {
+  "q": "A ZIP code \"02134\" loses its leading zero when stored as a number.\nWhich data type should be used?",
+  "correct": [
+   "String"
+  ],
+  "wrong": [
+   "Integer",
+   "Float",
+   "Boolean"
+  ],
+  "ex": "Strings preserve leading zeros."
+ },
+ {
+  "q": "Which of the following describes string length?",
+  "correct": [
+   "The number of characters that the string contains"
+  ],
+  "wrong": [
+   "The number of words in a book",
+   "The size of the computer's screen display",
+   "The number of files in a folder"
+  ],
+  "ex": "\"Hello\" has a length of 5."
+ },
+ {
+  "q": "A program checks that passwords have at least 12 characters.\nWhich string property does it use?",
+  "correct": [
+   "Length"
+  ],
+  "wrong": [
+   "Index",
+   "Casing",
+   "Type"
+  ],
+  "ex": "Length counts characters."
+ },
+ {
+  "q": "A developer validates usernames.\nWhich string operations help? (Choose two.)",
+  "correct": [
+   "Checking length",
+   "Trimming spaces"
+  ],
+  "wrong": [
+   "Adding decimals",
+   "Rounding to integers",
+   "Converting to Boolean"
+  ],
+  "ex": "Length and trimming are common validations."
+ },
+ {
+  "q": "Which of the following describes a substring?",
+  "correct": [
+   "A smaller part taken from a longer string"
+  ],
+  "wrong": [
+   "A string that runs under the floor",
+   "A string of lights for the holidays",
+   "A cable that runs inside a computer"
+  ],
+  "ex": "\"cat\" is a substring of \"concatenate.\""
+ },
+ {
+  "q": "A program extracts the first three letters of a product code like \"ABC123.\"\nWhich operation is this?",
+  "correct": [
+   "Taking a substring"
+  ],
+  "wrong": [
+   "Adding two numbers",
+   "Rounding a float",
+   "Toggling a Boolean"
+  ],
+  "ex": "Substrings take part of a string."
+ },
+ {
+  "q": "Which of the following describes converting \"42\" to the number 42?",
+  "correct": [
+   "Parsing it"
+  ],
+  "wrong": [
+   "Concatenating two strings",
+   "Trimming whitespace",
+   "Uppercasing text"
+  ],
+  "ex": "Converting text to a number is parsing or casting."
+ },
+ {
+  "q": "A form returns the age as \"17,\" and the program must add 1 to it.\nWhich step is needed FIRST?",
+  "correct": [
+   "Convert the text value \"17\" into a number"
+  ],
+  "wrong": [
+   "Join it together with another text string",
+   "Change all of its letters to uppercase",
+   "Store the value as a Boolean instead"
+  ],
+  "ex": "Math needs numeric types."
+ },
+ {
+  "q": "Which of the following describes what \"5\" + \"5\" produces in many languages?",
+  "correct": [
+   "\"55\""
+  ],
+  "wrong": [
+   "10",
+   "true",
+   "0"
+  ],
+  "ex": "Adding strings concatenates them."
+ },
+ {
+  "q": "A student compares strings and numbers.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "\"10\" is text",
+   "10 is a number"
+  ],
+  "wrong": [
+   "\"10\" + \"5\" is always 15",
+   "Strings can't hold digits",
+   "Numbers need quotes"
+  ],
+  "ex": "Quotes make text; strings join instead of add."
+ },
+ {
+  "q": "Which of the following describes uppercase conversion?",
+  "correct": [
+   "Changing letters to capitals"
+  ],
+  "wrong": [
+   "Changing numbers to decimals",
+   "Changing text to Boolean",
+   "Changing files to folders"
+  ],
+  "ex": "\"hello\" becomes \"HELLO.\""
+ },
+ {
+  "q": "A search should find \"Texas\" whether users type \"texas\" or \"TEXAS.\"\nWhich approach is BEST?",
+  "correct": [
+   "Compare in one case"
+  ],
+  "wrong": [
+   "Store states as numbers",
+   "Use a float type",
+   "Use a Boolean type"
+  ],
+  "ex": "Case-insensitive comparisons convert both strings to one case."
+ },
+ {
+  "q": "Which of the following describes an empty string?",
+  "correct": [
+   "A string that contains no characters at all"
+  ],
+  "wrong": [
+   "A string made up only of spaces",
+   "A number that is equal to zero",
+   "A Boolean that is set to false"
+  ],
+  "ex": "\"\" has a length of 0."
+ },
+ {
+  "q": "A form allows submission even when the email box is left blank.\nWhich check is missing?",
+  "correct": [
+   "An empty-string check"
+  ],
+  "wrong": [
+   "A float range check",
+   "An integer overflow check",
+   "A Boolean type check"
+  ],
+  "ex": "Required fields should reject empty strings."
+ },
+ {
+  "q": "Which of the following describes string immutability in some languages?",
+  "correct": [
+   "Changes make new strings"
+  ],
+  "wrong": [
+   "Strings can't be read at all",
+   "Strings can't be printed",
+   "Strings can't be stored"
+  ],
+  "ex": "In Python and Java, changing a string creates a new one."
+ },
+ {
+  "q": "A student lists common string functions.\nWhich are common string functions? (Choose two.)",
+  "correct": [
+   "Replace text",
+   "Split text"
+  ],
+  "wrong": [
+   "Round decimals",
+   "Toggle true/false",
+   "Divide numbers"
+  ],
+  "ex": "Replace and split work on text."
+ },
+ {
+  "q": "A program splits \"red,green,blue\" into separate color names.\nWhich operation is used?",
+  "correct": [
+   "Split"
+  ],
+  "wrong": [
+   "Round off",
+   "Multiply",
+   "Negate it"
+  ],
+  "ex": "Split breaks a string on a separator."
+ },
+ {
+  "q": "Which of the following describes string comparison?",
+  "correct": [
+   "Checking whether strings match or which one sorts first"
+  ],
+  "wrong": [
+   "Checking whether numbers are even or odd",
+   "Checking whether a drive is full yet",
+   "Checking if a cable is plugged in"
+  ],
+  "ex": "Strings can be compared for equality or order."
+ },
+ {
+  "q": "A program sorts names, and \"apple\" appears after \"Zebra.\"\nWhich is the MOST likely reason?",
+  "correct": [
+   "Capitals sort first"
+  ],
+  "wrong": [
+   "Names are integers",
+   "Sorting is random",
+   "The list is too long"
+  ],
+  "ex": "Character codes for capitals come first."
+ },
+ {
+  "q": "Which of the following describes quotes in string literals?",
+  "correct": [
+   "They mark text limits"
+  ],
+  "wrong": [
+   "They make text bold",
+   "They delete text",
+   "They convert text to numbers"
+  ],
+  "ex": "Quotes define string literals."
+ },
+ {
+  "q": "A program must store the text: She said \"hi\".\nWhich technique handles the inner quotes?",
+  "correct": [
+   "Escape the quotes"
+  ],
+  "wrong": [
+   "Remove all letters",
+   "Convert to a float",
+   "Store it as Boolean"
+  ],
+  "ex": "Escape characters like \\\" include quotes in strings."
+ },
+ {
+  "q": "Which of the following is NOT a string?",
+  "correct": [
+   "3.14"
+  ],
+  "wrong": [
+   "\"3.14\" (in quotes)",
+   "\"Pi\" (in quotes)",
+   "\"π\" (in quotes)"
+  ],
+  "ex": "3.14 without quotes is a number."
+ },
+ {
+  "q": "A developer stores data in a customer record.\nWhich fields fit string? (Choose two.)",
+  "correct": [
+   "Email address",
+   "Street address"
+  ],
+  "wrong": [
+   "Age in years",
+   "Account balance",
+   "Is active (true/false)"
+  ],
+  "ex": "Text fields fit strings."
+ },
+ {
+  "q": "Which of the following describes string interpolation?",
+  "correct": [
+   "Inserting variable values directly inside a text string"
+  ],
+  "wrong": [
+   "Removing all of the text from files",
+   "Encrypting the text that is in memory",
+   "Printing all of the text on paper"
+  ],
+  "ex": "Interpolation builds text like f\"Hello {name}\"."
+ },
+ {
+  "q": "A program shows \"Welcome, Ana!\" using a stored name variable.\nWhich technique is used?",
+  "correct": [
+   "String formatting"
+  ],
+  "wrong": [
+   "Disk partitioning",
+   "Float rounding",
+   "Boolean logic"
+  ],
+  "ex": "Formatting inserts variables into text."
+ },
+ {
+  "q": "Which of the following describes a string's index?",
+  "correct": [
+   "The position of a character"
+  ],
+  "wrong": [
+   "The table of contents in a book",
+   "The list of files in a folder",
+   "The number of users in a system"
+  ],
+  "ex": "Indexes usually start at 0."
+ },
+ {
+  "q": "In \"CODE,\" a program reads the character at index 0.\nWhich character does it get?",
+  "correct": [
+   "C"
+  ],
+  "wrong": [
+   "O",
+   "D",
+   "E"
+  ],
+  "ex": "Index 0 is the first character in most languages."
+ },
+ {
+  "q": "Which of the following describes trimming a string?",
+  "correct": [
+   "Removing end spaces"
+  ],
+  "wrong": [
+   "Splitting a string",
+   "Converting to uppercase",
+   "Joining two strings"
+  ],
+  "ex": "Trim removes leading and trailing whitespace."
+ },
+ {
+  "q": "A student lists string-related problems.\nWhich are common issues? (Choose two.)",
+  "correct": [
+   "Extra spaces",
+   "Case mismatches"
+  ],
+  "wrong": [
+   "Rounding errors in text",
+   "True/false toggling",
+   "CPU overheating"
+  ],
+  "ex": "Spaces and case often cause mismatches."
+ },
+ {
+  "q": "A program counts how many times \"the\" appears in an essay.\nWhich operation helps?",
+  "correct": [
+   "String search"
+  ],
+  "wrong": [
+   "Rounding numbers",
+   "Adding floats together",
+   "Toggling Booleans"
+  ],
+  "ex": "String search finds occurrences."
+ },
+ {
+  "q": "Which of the following describes a string in SQL databases?",
+  "correct": [
+   "VARCHAR columns"
+  ],
+  "wrong": [
+   "BOOLEAN columns only",
+   "INTEGER columns only",
+   "FLOAT columns only"
+  ],
+  "ex": "Text data uses VARCHAR, CHAR, or TEXT."
+ },
+ {
+  "q": "A database column stores product descriptions of varying lengths.\nWhich SQL type fits BEST?",
+  "correct": [
+   "VARCHAR"
+  ],
+  "wrong": [
+   "BOOLEAN",
+   "INTEGER",
+   "FLOAT"
+  ],
+  "ex": "VARCHAR stores variable-length text."
+ },
+ {
+  "q": "Which of the following describes reversing a string?",
+  "correct": [
+   "Flipping char order"
+  ],
+  "wrong": [
+   "Converting text to numbers",
+   "Removing all vowels",
+   "Encrypting with a key"
+  ],
+  "ex": "\"abc\" reversed is \"cba.\""
+ },
+ {
+  "q": "A program replaces every \"colour\" with \"color\" in a document.\nWhich operation is used?",
+  "correct": [
+   "Replace"
+  ],
+  "wrong": [
+   "Round off",
+   "Divide",
+   "Negate it"
+  ],
+  "ex": "Replace swaps text."
+ },
+ {
+  "q": "A student compares char and string.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Strings hold many chars",
+   "Strings can be empty"
+  ],
+  "wrong": [
+   "A char holds many words",
+   "A string can't hold digits",
+   "A char is always a number"
+  ],
+  "ex": "Strings are sequences that can be empty."
+ },
+ {
+  "q": "Which of the following BEST summarizes strings?",
+  "correct": [
+   "Text data"
+  ],
+  "wrong": [
+   "Only whole numbers",
+   "Only decimal numbers",
+   "Only true or false"
+  ],
+  "ex": "Strings hold text."
+ },
+ {
+  "q": "A teacher's gradebook stores comments like \"Great improvement!\"\nWhich data type fits BEST?",
+  "correct": [
+   "String"
+  ],
+  "wrong": [
+   "Integer",
+   "Float",
+   "Boolean"
+  ],
+  "ex": "Comments are text."
+ },
+ {
+  "q": "Which of the following is MOST likely stored as a string?",
+  "correct": [
+   "A SKU like AB-1029"
+  ],
+  "wrong": [
+   "A count of items in stock",
+   "A price with cents",
+   "Whether an item is on sale"
+  ],
+  "ex": "Codes with letters and dashes are strings."
+ },
+ {
+  "q": "A developer stores a credit card's last four digits only for display, like \"4417.\"\nWhich data type is BEST?",
+  "correct": [
+   "String"
+  ],
+  "wrong": [
+   "Float",
+   "Boolean",
+   "Double"
+  ],
+  "ex": "Display-only digit codes are stored as strings."
+ },
+ {
+  "q": "Which of the following describes string validation with patterns?",
+  "correct": [
+   "Checking text format"
+  ],
+  "wrong": [
+   "Checking numbers for decimals",
+   "Checking files for viruses",
+   "Checking cables for faults"
+  ],
+  "ex": "Patterns (regular expressions) check formats like emails."
+ },
+ {
+  "q": "A sign-up form must make sure email addresses contain \"@\" and a domain.\nWhich approach is BEST?",
+  "correct": [
+   "Patterns"
+  ],
+  "wrong": [
+   "Float rounding",
+   "Boolean toggling",
+   "Integer division"
+  ],
+  "ex": "Patterns check email formats."
+ },
+ {
+  "q": "A developer builds a full name from first and last names.\nWhich steps are typical? (Choose two.)",
+  "correct": [
+   "Join with a space",
+   "Trim spaces"
+  ],
+  "wrong": [
+   "Convert to float",
+   "Divide by two",
+   "Toggle true/false"
+  ],
+  "ex": "Joining and trimming create clean names."
+ },
+ {
+  "q": "Which of the following describes \"Hello\".length or len(\"Hello\")?",
+  "correct": [
+   "5"
+  ],
+  "wrong": [
+   "4",
+   "6",
+   "0"
+  ],
+  "ex": "\"Hello\" has five characters."
+ },
+ {
+  "q": "A library app stores book titles like \"The Hobbit\" and \"1984.\"\nWhich data type fits BEST for titles?",
+  "correct": [
+   "String"
+  ],
+  "wrong": [
+   "Integer",
+   "Float",
+   "Boolean"
+  ],
+  "ex": "Titles are text, even when they look like numbers."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes password expiration?",
+  "correct": [
+   "Forced change after time"
+  ],
+  "wrong": [
+   "Lockout after failed logins",
+   "Blocking reused passwords",
+   "Minimum characters required"
+  ],
+  "ex": "Maximum password age forces periodic changes."
+ },
+ {
+  "q": "Which Windows policy setting controls password expiration?",
+  "correct": [
+   "Maximum password age"
+  ],
+  "wrong": [
+   "Minimum password length rule",
+   "Account lockout threshold",
+   "Enforce password history rule"
+  ],
+  "ex": "Maximum age sets days until expiry."
+ },
+ {
+  "q": "Users are prompted to change passwords every 90 days.\nWhich setting is configured?",
+  "correct": [
+   "The maximum password age is set to 90 days"
+  ],
+  "wrong": [
+   "The minimum password length is 90 characters",
+   "Accounts lock out after 90 failed tries",
+   "The history setting remembers the last 90 passwords"
+  ],
+  "ex": "Maximum password age = 90 days."
+ },
+ {
+  "q": "Current NIST guidance discourages forced periodic changes without evidence of compromise.\nWhich reason is MOST cited?",
+  "correct": [
+   "Forced changes lead users to pick weaker, predictable passwords"
+  ],
+  "wrong": [
+   "Passwords become too random for users to recall",
+   "Servers run out of storage for old passwords",
+   "Users start typing their passwords too quickly"
+  ],
+  "ex": "Frequent forced changes lead to predictable patterns."
+ },
+ {
+  "q": "A trainer discusses expiration trade-offs.\nWhich are drawbacks of frequent expiration? (Choose two.)",
+  "correct": [
+   "Predictable increments",
+   "Written-down passwords"
+  ],
+  "wrong": [
+   "Stronger random choices",
+   "Fewer helpdesk calls",
+   "Better user memory"
+  ],
+  "ex": "Users cope by weakening passwords."
+ },
+ {
+  "q": "Which of the following is the BEST trigger for a password change under modern guidance?",
+  "correct": [
+   "When there's evidence the password may have been compromised"
+  ],
+  "wrong": [
+   "Every Monday morning at the start of work",
+   "Each time the computer restarts for updates",
+   "Whenever the screen locks after a short inactivity"
+  ],
+  "ex": "Change when there's evidence of exposure."
+ },
+ {
+  "q": "A breach notification says a user's email and password were leaked.\nWhich action is BEST?",
+  "correct": [
+   "Change it now"
+  ],
+  "wrong": [
+   "Wait for the 90-day expiry",
+   "Ignore the notification",
+   "Reuse it on other sites"
+  ],
+  "ex": "Don't wait for scheduled expiry."
+ },
+ {
+  "q": "Which of the following describes a password expiration warning?",
+  "correct": [
+   "A notice that the password must be changed soon"
+  ],
+  "wrong": [
+   "An immediate lockout of the user's account",
+   "A permanent deletion of the user's account",
+   "A random reset of the password by IT"
+  ],
+  "ex": "Systems remind users before expiry."
+ },
+ {
+  "q": "A user ignores \"Your password expires in 3 days\" and can't log in on day 4.\nWhich BEST explains this?",
+  "correct": [
+   "It expired"
+  ],
+  "wrong": [
+   "Account lockout",
+   "Expired license",
+   "Wrong username"
+  ],
+  "ex": "Expired passwords must be changed."
+ },
+ {
+  "q": "Which of the following describes \"password never expires\" setting risk?",
+  "correct": [
+   "Long exposure if leaked"
+  ],
+  "wrong": [
+   "Faster login every time",
+   "Weaker hashing always",
+   "More account lockouts"
+  ],
+  "ex": "A leaked password stays valid indefinitely."
+ },
+ {
+  "q": "A service account is set to \"password never expires\" and its password leaked years ago.\nWhich risk is MOST likely?",
+  "correct": [
+   "Ongoing misuse"
+  ],
+  "wrong": [
+   "Account lockouts",
+   "Expired certificates",
+   "License violations"
+  ],
+  "ex": "Compromised credentials remain usable."
+ },
+ {
+  "q": "An admin manages service accounts.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Long random ones",
+   "Rotate if leaked"
+  ],
+  "wrong": [
+   "Share them by email",
+   "Use \"password1\"",
+   "Never review them"
+  ],
+  "ex": "Strong, monitored credentials."
+ },
+ {
+  "q": "Which of the following describes the relationship between expiration and history?",
+  "correct": [
+   "History stops reuse"
+  ],
+  "wrong": [
+   "History sets the expiry date",
+   "Expiry disables history",
+   "They are the same setting"
+  ],
+  "ex": "Without history, users reuse at each expiry."
+ },
+ {
+  "q": "A company expires passwords every 30 days with history set to 0.\nWhich problem is MOST likely?",
+  "correct": [
+   "Same password reused"
+  ],
+  "wrong": [
+   "Accounts never expire",
+   "Passwords become random",
+   "MFA turns off"
+  ],
+  "ex": "Users can reuse the same password."
+ },
+ {
+  "q": "Which of the following BEST describes NIST SP 800-63B's view on expiration?",
+  "correct": [
+   "Only when compromised"
+  ],
+  "wrong": [
+   "Every 7 days required",
+   "Every 30 days required",
+   "Never change passwords"
+  ],
+  "ex": "Avoid arbitrary periodic changes."
+ },
+ {
+  "q": "A school removes 60-day expiration but adds breach checks and MFA.\nWhich BEST describes this change?",
+  "correct": [
+   "Modern best practice"
+  ],
+  "wrong": [
+   "A dangerous downgrade",
+   "A violation of NIST",
+   "A lockout policy change"
+  ],
+  "ex": "Aligns with current guidance."
+ },
+ {
+  "q": "Which of the following describes a temporary password?",
+  "correct": [
+   "Must change at login"
+  ],
+  "wrong": [
+   "Never needs changing",
+   "Shared with all users",
+   "Printed on badges"
+  ],
+  "ex": "Temporary passwords expire on first use."
+ },
+ {
+  "q": "IT creates a new account with \"Change password at next logon\" checked.\nWhich result is expected?",
+  "correct": [
+   "User sets a new one"
+  ],
+  "wrong": [
+   "The account is deleted",
+   "The account is locked",
+   "MFA is removed"
+  ],
+  "ex": "Users choose their own password at first login."
+ },
+ {
+  "q": "A user sees an expiry prompt.\nWhich responses are BEST? (Choose two.)",
+  "correct": [
+   "Make a new unique one",
+   "Save in a manager"
+  ],
+  "wrong": [
+   "Add 1 to the old one",
+   "Write it on a sticky note",
+   "Share it with a coworker"
+  ],
+  "ex": "New, unique, securely stored."
+ },
+ {
+  "q": "Which of the following describes the \"maximum password age = 0\" setting in Windows?",
+  "correct": [
+   "Passwords never expire"
+  ],
+  "wrong": [
+   "Passwords expire instantly",
+   "Accounts lock instantly",
+   "History is cleared"
+  ],
+  "ex": "Zero means no expiration."
+ },
+ {
+  "q": "An admin wants passwords to never expire for regular users.\nWhich value can achieve this?",
+  "correct": [
+   "Maximum age of 0"
+  ],
+  "wrong": [
+   "Minimum length of 0",
+   "History of 24",
+   "Lockout of 3"
+  ],
+  "ex": "0 disables expiration."
+ },
+ {
+  "q": "Which of the following describes an expired password's effect on login?",
+  "correct": [
+   "Change required first"
+  ],
+  "wrong": [
+   "Login works normally forever",
+   "Data is deleted",
+   "The PC is reset"
+  ],
+  "ex": "Users must change it to continue."
+ },
+ {
+  "q": "A remote employee's password expired while on vacation, and the VPN won't accept it.\nWhich step is BEST?",
+  "correct": [
+   "Contact the help desk"
+  ],
+  "wrong": [
+   "Share a coworker's login",
+   "Disable the VPN",
+   "Use a guest account"
+  ],
+  "ex": "Help desk can reset securely."
+ },
+ {
+  "q": "Which of the following describes password aging?",
+  "correct": [
+   "Time rules"
+  ],
+  "wrong": [
+   "Complexity rules",
+   "Length rules",
+   "Lockout rules"
+  ],
+  "ex": "Min and max age define timing."
+ },
+ {
+  "q": "A student lists password aging settings.\nWhich are aging settings? (Choose two.)",
+  "correct": [
+   "Maximum age",
+   "Minimum age"
+  ],
+  "wrong": [
+   "Lockout threshold",
+   "Password history",
+   "Minimum length"
+  ],
+  "ex": "Both control timing of changes."
+ },
+ {
+  "q": "A policy has max age 90 days and min age 1 day.\nWhich BEST describes the min age?",
+  "correct": [
+   "Users must wait one day before changing it again"
+  ],
+  "wrong": [
+   "Passwords will expire after only one single day",
+   "The account locks for one full day afterward",
+   "Old passwords are deleted after one day passes"
+  ],
+  "ex": "Min age prevents immediate changes."
+ },
+ {
+  "q": "Which of the following is a reason some industries still require expiration?",
+  "correct": [
+   "Compliance"
+  ],
+  "wrong": [
+   "Fewer helpdesk calls",
+   "Stronger passwords",
+   "Better user recall"
+  ],
+  "ex": "Some regulations or contracts require it."
+ },
+ {
+  "q": "A bank must follow a regulation requiring 90-day password changes.\nWhich approach is BEST?",
+  "correct": [
+   "Comply, add MFA"
+  ],
+  "wrong": [
+   "Ignore the regulation",
+   "Remove passwords",
+   "Share accounts"
+  ],
+  "ex": "Meet requirements and add protections."
+ },
+ {
+  "q": "Which of the following describes \"password expired\" scams?",
+  "correct": [
+   "Fake notices"
+  ],
+  "wrong": [
+   "Real IT updates",
+   "Printer notices",
+   "Backup reports"
+  ],
+  "ex": "Phishers mimic expiry notices."
+ },
+ {
+  "q": "A user gets an email: \"Your password expires today. Click here to keep it.\"\nWhich action is BEST?",
+  "correct": [
+   "Report it as phishing and don't click the link"
+  ],
+  "wrong": [
+   "Click the link and enter your current password",
+   "Reply to the email with your password",
+   "Forward the email to friends and coworkers"
+  ],
+  "ex": "Keep-your-password emails are phishing."
+ },
+ {
+  "q": "A company updates its expiry policy.\nWhich modern practices apply? (Choose two.)",
+  "correct": [
+   "Change if leaked",
+   "Breach checks"
+  ],
+  "wrong": [
+   "Force weekly changes",
+   "Allow password reuse",
+   "Ban long passwords"
+  ],
+  "ex": "Event-driven changes and blocklists."
+ },
+ {
+  "q": "Which of the following describes forced changes' effect on memory?",
+  "correct": [
+   "Harder to remember"
+  ],
+  "wrong": [
+   "Easier to remember",
+   "No effect",
+   "Perfect recall"
+  ],
+  "ex": "Users struggle and write them down."
+ },
+ {
+  "q": "After monthly expiration starts, sticky notes with passwords appear on monitors.\nWhich BEST explains this?",
+  "correct": [
+   "Change fatigue"
+  ],
+  "wrong": [
+   "Better security",
+   "Phishing attacks",
+   "Stronger passwords"
+  ],
+  "ex": "Frequent changes push unsafe habits."
+ },
+ {
+  "q": "Which of the following describes when admins should force a reset for everyone?",
+  "correct": [
+   "After a breach"
+  ],
+  "wrong": [
+   "Every Monday",
+   "On each reboot",
+   "After each logon"
+  ],
+  "ex": "Breaches justify mass resets."
+ },
+ {
+  "q": "A company's password database was stolen.\nWhich action is BEST?",
+  "correct": [
+   "Reset all"
+  ],
+  "wrong": [
+   "Wait for scheduled expiry",
+   "Ignore it completely",
+   "Post the database"
+  ],
+  "ex": "Assume all passwords are exposed."
+ },
+ {
+  "q": "Which of the following BEST summarizes password expiration today?",
+  "correct": [
+   "Change when needed"
+  ],
+  "wrong": [
+   "Change daily always",
+   "Never change ever",
+   "Change hourly"
+  ],
+  "ex": "Event-based changes are preferred."
+ },
+ {
+  "q": "An auditor reviews accounts.\nWhich settings are risky? (Choose two.)",
+  "correct": [
+   "Stale admin, no MFA",
+   "Leaked pw active"
+  ],
+  "wrong": [
+   "MFA on all admins",
+   "Breach checks enabled",
+   "Unique passwords used"
+  ],
+  "ex": "Stale or leaked credentials are dangerous."
+ },
+ {
+  "q": "A user's password expired and she sets the new one to \"OldPassword1.\"\nWhich policy should prevent this?",
+  "correct": [
+   "Password history"
+  ],
+  "wrong": [
+   "Complexity rules",
+   "Lockout threshold",
+   "Minimum length"
+  ],
+  "ex": "History blocks reuse."
+ },
+ {
+  "q": "Which of the following describes expiration's purpose historically?",
+  "correct": [
+   "Shorten misuse"
+  ],
+  "wrong": [
+   "Prevent reuse",
+   "Increase entropy",
+   "Stop phishing"
+  ],
+  "ex": "It limited how long stolen passwords worked."
+ },
+ {
+  "q": "An attacker steals a password on day 1, and it expires on day 90.\nWhich BEST describes expiration's effect?",
+  "correct": [
+   "Limits the window"
+  ],
+  "wrong": [
+   "Stops the theft",
+   "Encrypts the data",
+   "Removes the attacker"
+  ],
+  "ex": "The attacker has up to 90 days."
+ },
+ {
+  "q": "Which of the following is MORE effective than expiration at stopping stolen passwords?",
+  "correct": [
+   "MFA"
+  ],
+  "wrong": [
+   "Shorter expiry",
+   "Password hints",
+   "Longer history"
+  ],
+  "ex": "MFA blocks use of stolen passwords."
+ },
+ {
+  "q": "A school compares controls.\nWhich reduce stolen-password risk MORE than expiry? (Choose two.)",
+  "correct": [
+   "MFA",
+   "Breach monitoring"
+  ],
+  "wrong": [
+   "Weekly expiry",
+   "Shorter passwords",
+   "Shared accounts"
+  ],
+  "ex": "Immediate detection and second factors."
+ },
+ {
+  "q": "A teacher asks why her password no longer expires every 60 days.\nWhich explanation is BEST?",
+  "correct": [
+   "Guidance changed"
+  ],
+  "wrong": [
+   "IT forgot",
+   "Passwords banned",
+   "MFA removed"
+  ],
+  "ex": "Policies follow updated NIST guidance."
+ },
+ {
+  "q": "Which of the following describes a grace login?",
+  "correct": [
+   "A few late logins"
+  ],
+  "wrong": [
+   "Unlimited logins forever",
+   "A login with no password",
+   "A shared guest login"
+  ],
+  "ex": "Some systems allow a few logins to change it."
+ },
+ {
+  "q": "A system allows two logins after expiry to change the password.\nWhich feature is this?",
+  "correct": [
+   "Grace logins"
+  ],
+  "wrong": [
+   "Lockout policy",
+   "Password history",
+   "Complexity rule"
+  ],
+  "ex": "Grace logins prevent lockout."
+ },
+ {
+  "q": "Which of the following describes password expiry for privileged accounts?",
+  "correct": [
+   "They're rotated carefully and often managed by a vault"
+  ],
+  "wrong": [
+   "They're never reviewed by anyone at all",
+   "They're shared widely among all of the staff",
+   "They're printed out and left on desks"
+  ],
+  "ex": "High-value accounts get extra care."
+ },
+ {
+  "q": "A privileged access tool rotates admin passwords after each use.\nWhich benefit is MOST likely?",
+  "correct": [
+   "Short-lived creds"
+  ],
+  "wrong": [
+   "Longer passwords",
+   "Fewer admins",
+   "No MFA"
+  ],
+  "ex": "Each password is valid briefly."
+ },
+ {
+  "q": "A student matches settings to meanings.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Max age – expiry",
+   "Min age – wait"
+  ],
+  "wrong": [
+   "History – minimum length",
+   "Lockout – password expiry",
+   "Length – password history"
+  ],
+  "ex": "Max age expires; min age delays changes."
+ },
+ {
+  "q": "Which of the following describes an expiration policy without user training?",
+  "correct": [
+   "Weak workarounds"
+  ],
+  "wrong": [
+   "Perfect compliance",
+   "Stronger passwords",
+   "Fewer calls"
+  ],
+  "ex": "Users need guidance on good choices."
+ },
+ {
+  "q": "Help desk calls spike each quarter when passwords expire.\nWhich approach reduces this BEST?",
+  "correct": [
+   "Self-service reset"
+  ],
+  "wrong": [
+   "Shorter expiry",
+   "More symbols",
+   "Shared accounts"
+  ],
+  "ex": "Self-service with MFA reduces calls."
+ }
+]

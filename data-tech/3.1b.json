@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a folder (directory)?",
+  "correct": [
+   "A container that organizes files"
+  ],
+  "wrong": [
+   "A program that compresses large files",
+   "A setting that encrypts the whole drive",
+   "A cable that connects storage devices"
+  ],
+  "ex": "Folders group related files and other folders in a hierarchy."
+ },
+ {
+  "q": "Which of the following describes a file path?",
+  "correct": [
+   "The location of a file in folders"
+  ],
+  "wrong": [
+   "The size of a file on the disk drive",
+   "The app used to open a certain file",
+   "The date a file was last modified"
+  ],
+  "ex": "A path like C:\\Users\\Ana\\Documents\\report.docx shows where a file is stored."
+ },
+ {
+  "q": "A user saved a file but can't remember where. She knows its name contains \"budget.\"\nWhich is the BEST way to find it?",
+  "correct": [
+   "Search for \"budget\""
+  ],
+  "wrong": [
+   "Reinstall the operating system",
+   "Format the hard drive and start over",
+   "Change the file system to exFAT"
+  ],
+  "ex": "File search tools find files by name or content."
+ },
+ {
+  "q": "Which character is NOT allowed in Windows file names?",
+  "correct": [
+   "?"
+  ],
+  "wrong": [
+   "-",
+   "_",
+   "."
+  ],
+  "ex": "Windows doesn't allow \\ / : * ? \" < > | in file names."
+ },
+ {
+  "q": "A student is naming files on a Windows PC.\nWhich characters are NOT allowed in Windows file names? (Choose two.)",
+  "correct": [
+   "*",
+   ":"
+  ],
+  "wrong": [
+   "_",
+   "-",
+   "("
+  ],
+  "ex": "Windows reserves characters including * and : for system use."
+ },
+ {
+  "q": "A user tries to save a file as \"Q3:Report\" and Windows shows an error.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Colons aren't allowed"
+  ],
+  "wrong": [
+   "The name is too short",
+   "The file is too large",
+   "The drive is encrypted"
+  ],
+  "ex": "The colon is a reserved character in Windows file names."
+ },
+ {
+  "q": "Which of the following BEST describes file permissions?",
+  "correct": [
+   "Rules that control who can access each file"
+  ],
+  "wrong": [
+   "Settings that make the files smaller on disk",
+   "Labels that show what type a file is",
+   "Copies that are saved to the cloud nightly"
+  ],
+  "ex": "Permissions control who can read, change, or run files and folders."
+ },
+ {
+  "q": "A technician is listing common NTFS permissions.\nWhich are standard permissions? (Choose two.)",
+  "correct": [
+   "Read",
+   "Modify"
+  ],
+  "wrong": [
+   "Compress",
+   "Defragment",
+   "Print"
+  ],
+  "ex": "NTFS permissions include Full control, Modify, Read & execute, Read, and Write."
+ },
+ {
+  "q": "An HR manager wants staff to open a policy folder but not change or delete its files.\nWhich permission should staff receive?",
+  "correct": [
+   "Read"
+  ],
+  "wrong": [
+   "Full control",
+   "Modify",
+   "Write"
+  ],
+  "ex": "Read lets users view files without changing them."
+ },
+ {
+  "q": "A team lead needs to edit and delete files in a shared project folder but shouldn't change who has access.\nWhich permission is BEST?",
+  "correct": [
+   "Modify"
+  ],
+  "wrong": [
+   "Read only",
+   "Full control",
+   "No access"
+  ],
+  "ex": "Modify allows changing and deleting files. Full control also allows changing permissions."
+ },
+ {
+  "q": "Which permission allows users to change who else can access a folder?",
+  "correct": [
+   "Full control"
+  ],
+  "wrong": [
+   "Read only",
+   "Read & execute",
+   "List folder contents"
+  ],
+  "ex": "Full control includes managing permissions and ownership."
+ },
+ {
+  "q": "Which of the following describes the principle of least privilege?",
+  "correct": [
+   "Users get only the access they need"
+  ],
+  "wrong": [
+   "Users get full control of all folders",
+   "Users share one account for all tasks",
+   "Users can change all their own permissions"
+  ],
+  "ex": "Least privilege limits access to what's needed for the job."
+ },
+ {
+  "q": "An intern was given Full control on the company's shared drive \"to save time.\"\nWhich principle does this break?",
+  "correct": [
+   "Least privilege"
+  ],
+  "wrong": [
+   "File compression",
+   "File association",
+   "Journaling"
+  ],
+  "ex": "Interns should get only the access they need."
+ },
+ {
+  "q": "Which of the following describes a hidden file?",
+  "correct": [
+   "A file that isn't shown by default in folders"
+  ],
+  "wrong": [
+   "A file that is always encrypted on disk",
+   "A file that can't ever be deleted",
+   "A file stored only in the cloud"
+  ],
+  "ex": "Hidden files don't appear in normal folder views unless shown."
+ },
+ {
+  "q": "A technician needs to open a hidden AppData folder to fix an app's settings.\nWhich is the BEST first step?",
+  "correct": [
+   "Show hidden items in the File Explorer view"
+  ],
+  "wrong": [
+   "Format the drive to show hidden files",
+   "Change the drive's file system to FAT32",
+   "Compress the user's entire profile folder first"
+  ],
+  "ex": "Enabling \"Hidden items\" in File Explorer reveals hidden folders."
+ },
+ {
+  "q": "A user wants to organize class files.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Use clear folder names",
+   "Group files by subject"
+  ],
+  "wrong": [
+   "Save everything on the desktop",
+   "Use random file names",
+   "Store all files in one folder"
+  ],
+  "ex": "Clear names and logical groups make files easy to find."
+ },
+ {
+  "q": "Which of the following describes the root directory?",
+  "correct": [
+   "The top-level folder of a drive"
+  ],
+  "wrong": [
+   "The folder holding deleted files",
+   "The folder with hidden settings",
+   "The folder for downloads only"
+  ],
+  "ex": "The root, like C:\\ or /, is the top of the folder hierarchy."
+ },
+ {
+  "q": "Which of the following is the root directory on Linux and macOS?",
+  "correct": [
+   "/"
+  ],
+  "wrong": [
+   "C:\\",
+   "D:\\",
+   "\\\\server"
+  ],
+  "ex": "Linux and macOS use / as the root."
+ },
+ {
+  "q": "A user deletes a file from her desktop on Windows and needs it back.\nWhere should she check FIRST?",
+  "correct": [
+   "The Recycle Bin"
+  ],
+  "wrong": [
+   "The BIOS settings",
+   "The Task Manager",
+   "The Control Panel's Display settings"
+  ],
+  "ex": "Deleted files usually go to the Recycle Bin first."
+ },
+ {
+  "q": "Which of the following describes moving a file versus copying it?",
+  "correct": [
+   "Moving leaves no copy behind in the original place"
+  ],
+  "wrong": [
+   "Moving makes two identical copies of the file",
+   "Copying deletes the original file every time",
+   "Copying encrypts the new copy of the file"
+  ],
+  "ex": "Moving relocates the file. Copying creates a duplicate."
+ },
+ {
+  "q": "A technician is explaining file paths.\nWhich are valid example paths? (Choose two.)",
+  "correct": [
+   "C:\\Users\\Sam\\Documents",
+   "/home/sam/Documents"
+  ],
+  "wrong": [
+   "C:/Users?Sam*Documents",
+   "Users:Sam:Documents|",
+   "<Sam>/Documents?/files"
+  ],
+  "ex": "Windows uses backslashes and drive letters. Linux uses forward slashes from root."
+ },
+ {
+  "q": "A user wants the same document available in two folders without making a second copy.\nWhich is the BEST option?",
+  "correct": [
+   "Create a shortcut"
+  ],
+  "wrong": [
+   "Compress the document",
+   "Encrypt the document",
+   "Rename the extension"
+  ],
+  "ex": "A shortcut points to the original file."
+ },
+ {
+  "q": "Which of the following describes a shortcut?",
+  "correct": [
+   "A link to a file in another place"
+  ],
+  "wrong": [
+   "A full duplicate of the file's data",
+   "A compressed copy of a large file",
+   "A backup stored in the cloud"
+  ],
+  "ex": "Shortcuts are pointers. Deleting one doesn't delete the original."
+ },
+ {
+  "q": "A user deleted a desktop shortcut and worries the actual file is gone.\nWhich BEST describes what happened?",
+  "correct": [
+   "Only the link was removed"
+  ],
+  "wrong": [
+   "The original file was deleted",
+   "The drive was formatted",
+   "The file was encrypted"
+  ],
+  "ex": "Deleting a shortcut doesn't delete the file it points to."
+ },
+ {
+  "q": "Which of the following describes inherited permissions?",
+  "correct": [
+   "Rights passed from a parent"
+  ],
+  "wrong": [
+   "Permissions copied from the internet",
+   "Permissions set only by the BIOS",
+   "Permissions that expire after a day"
+  ],
+  "ex": "Subfolders and files inherit permissions from their parent folder by default."
+ },
+ {
+  "q": "A technician sets Read permission on a \"Policies\" folder, and all subfolders also become read-only for staff.\nWhich BEST explains this?",
+  "correct": [
+   "Inheritance"
+  ],
+  "wrong": [
+   "Compression",
+   "Encryption",
+   "Journaling"
+  ],
+  "ex": "Subfolders inherit the parent folder's permissions."
+ },
+ {
+  "q": "A user is naming a project file.\nWhich names follow good practice? (Choose two.)",
+  "correct": [
+   "2026-05_Budget_v2.xlsx",
+   "Science_Lab_Report.docx"
+  ],
+  "wrong": [
+   "final final NEW (3).docx",
+   "asdfgh.docx",
+   "report?.docx"
+  ],
+  "ex": "Clear, dated, consistent names make files easy to sort and find."
+ },
+ {
+  "q": "Which of the following describes a file's read-only attribute?",
+  "correct": [
+   "It opens but can't be changed"
+  ],
+  "wrong": [
+   "The file is hidden from all users",
+   "The file is compressed to save space",
+   "The file is encrypted with a key"
+  ],
+  "ex": "Read-only prevents changes unless the attribute is removed."
+ },
+ {
+  "q": "A user can open a template but gets a \"file is read-only\" message when saving changes.\nWhich is the BEST fix?",
+  "correct": [
+   "Save it with a new name"
+  ],
+  "wrong": [
+   "Format the drive",
+   "Restart the computer",
+   "Uninstall and reinstall the app"
+  ],
+  "ex": "Saving a copy keeps the original template unchanged."
+ },
+ {
+  "q": "Which of the following BEST describes the maximum path length issue in older Windows apps?",
+  "correct": [
+   "Long paths can cause errors"
+  ],
+  "wrong": [
+   "Short names always cause errors",
+   "Paths can't contain any letters",
+   "Paths can't have any subfolders"
+  ],
+  "ex": "Older Windows apps often fail with paths over 260 characters."
+ },
+ {
+  "q": "A user can't copy a deeply nested folder because Windows says the path is too long.\nWhich is the BEST fix?",
+  "correct": [
+   "Shorten names or nesting"
+  ],
+  "wrong": [
+   "Add more RAM to the PC",
+   "Defragment the drive",
+   "Turn off the antivirus scanner"
+  ],
+  "ex": "Shorter names and fewer levels reduce path length."
+ },
+ {
+  "q": "Which Windows tool is used to browse and manage files and folders?",
+  "correct": [
+   "File Explorer"
+  ],
+  "wrong": [
+   "Task Manager",
+   "Device Manager",
+   "Event Viewer"
+  ],
+  "ex": "File Explorer is the Windows file manager."
+ },
+ {
+  "q": "Which macOS app is used to browse files and folders?",
+  "correct": [
+   "Finder"
+  ],
+  "wrong": [
+   "Spotlight",
+   "Activity Monitor",
+   "Time Machine"
+  ],
+  "ex": "Finder is the macOS file manager."
+ },
+ {
+  "q": "A technician is setting folder permissions for a shared drive.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Assign to groups",
+   "Give only needed access"
+  ],
+  "wrong": [
+   "Give everyone Full control",
+   "Share one admin password",
+   "Remove all permissions"
+  ],
+  "ex": "Group-based, least-privilege permissions are easier and safer."
+ },
+ {
+  "q": "A new teacher joins the science department and needs access to its shared folder.\nWhich approach is MOST efficient?",
+  "correct": [
+   "Add her to the science group"
+  ],
+  "wrong": [
+   "Edit permissions on every file",
+   "Give her Full control on the drive",
+   "Share another teacher's password"
+  ],
+  "ex": "Group permissions give access to new members automatically."
+ },
+ {
+  "q": "Which of the following describes file ownership?",
+  "correct": [
+   "The account in charge"
+  ],
+  "wrong": [
+   "The app that opens the file",
+   "The drive that stores the file",
+   "The date the file was made"
+  ],
+  "ex": "Owners can usually manage permissions on their files."
+ },
+ {
+  "q": "A user saves a file named \"Report.docx\" in a folder that already has \"report.docx\" on Windows.\nWhat will MOST likely happen?",
+  "correct": [
+   "Windows treats them as the same name"
+  ],
+  "wrong": [
+   "Both files are kept side by side",
+   "The new file is renamed automatically by Windows",
+   "The drive is reformatted to make room"
+  ],
+  "ex": "Windows file names aren't case-sensitive, so it will ask to replace or rename."
+ },
+ {
+  "q": "Which operating system treats file names as case-sensitive by default?",
+  "correct": [
+   "Linux"
+  ],
+  "wrong": [
+   "Windows",
+   "macOS default APFS",
+   "Windows Server"
+  ],
+  "ex": "Linux treats \"Report.txt\" and \"report.txt\" as different files."
+ },
+ {
+  "q": "A student is comparing Windows and Linux file systems.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Linux names are case-sensitive",
+   "Windows uses drive letters"
+  ],
+  "wrong": [
+   "Linux uses drive letters like C:",
+   "Windows names are case-sensitive",
+   "Linux has no root folder at all"
+  ],
+  "ex": "Linux is case-sensitive and uses /. Windows uses letters like C:."
+ },
+ {
+  "q": "A teacher wants students to find files quickly in a shared folder used by 20 classes.\nWhich structure is BEST?",
+  "correct": [
+   "Folders by class and task"
+  ],
+  "wrong": [
+   "All files in one folder",
+   "Random folder names",
+   "Files saved on each desktop"
+  ],
+  "ex": "A clear hierarchy makes files easy to locate."
+ },
+ {
+  "q": "Which of the following describes a subfolder?",
+  "correct": [
+   "A folder inside a folder"
+  ],
+  "wrong": [
+   "A file with no extension",
+   "A hidden system file",
+   "A compressed .zip archive"
+  ],
+  "ex": "Subfolders organize content within a parent folder."
+ },
+ {
+  "q": "A user wants to see when a file was last modified and its size.\nWhere should she look?",
+  "correct": [
+   "The file's Properties"
+  ],
+  "wrong": [
+   "The Recycle Bin settings",
+   "The BIOS setup screen",
+   "The Task Manager"
+  ],
+  "ex": "Properties show size, dates, and attributes."
+ },
+ {
+  "q": "Which of the following BEST describes the Downloads folder?",
+  "correct": [
+   "Default spot for downloads"
+  ],
+  "wrong": [
+   "Folder for system drivers only",
+   "Folder that encrypts all files",
+   "Folder for deleted files only"
+  ],
+  "ex": "Browsers usually save downloads there by default."
+ },
+ {
+  "q": "A user's Downloads folder is full of old installers.\nWhich actions are appropriate? (Choose two.)",
+  "correct": [
+   "Delete unneeded installers",
+   "Organize files to keep"
+  ],
+  "wrong": [
+   "Rename all files to .exe",
+   "Hide the Downloads folder",
+   "Move all of them to System32"
+  ],
+  "ex": "Cleaning and organizing frees space and keeps files findable."
+ },
+ {
+  "q": "Which of the following describes the Recycle Bin?",
+  "correct": [
+   "Holding area for deleted files"
+  ],
+  "wrong": [
+   "Permanent backup of all files",
+   "A folder that compresses files",
+   "A tool that encrypts drives"
+  ],
+  "ex": "Files stay in the Recycle Bin until it's emptied."
+ },
+ {
+  "q": "A user emptied the Recycle Bin and then realized she needed a file.\nWhich is the BEST option?",
+  "correct": [
+   "Restore from a backup"
+  ],
+  "wrong": [
+   "Look in the Downloads folder",
+   "Restart the computer",
+   "Change the file system"
+  ],
+  "ex": "Once emptied, a backup is the reliable way to recover."
+ },
+ {
+  "q": "Which of the following file names is valid on Windows?",
+  "correct": [
+   "Lab_Report-2026.docx"
+  ],
+  "wrong": [
+   "Lab:Report-2026.docx",
+   "Lab*Report-2026.docx",
+   "Lab|Report-2026.docx"
+  ],
+  "ex": "Underscores and hyphens are allowed. :, *, and | aren't."
+ },
+ {
+  "q": "A shared folder shows \"Access denied\" for one user, while coworkers can open it.\nWhich should be checked FIRST?",
+  "correct": [
+   "Her folder permissions"
+  ],
+  "wrong": [
+   "Her disk quota limit",
+   "The file's extension",
+   "Her antivirus scan logs"
+  ],
+  "ex": "Missing permissions cause access denied errors."
+ },
+ {
+  "q": "Which of the following describes a file extension being changed manually?",
+  "correct": [
+   "It may not convert the file's format"
+  ],
+  "wrong": [
+   "It always converts the file properly",
+   "It compresses the file automatically",
+   "It encrypts the file automatically"
+  ],
+  "ex": "Renaming .docx to .pdf doesn't convert it. Use Save As or Export instead."
+ },
+ {
+  "q": "A student renames \"essay.docx\" to \"essay.pdf,\" but the file won't open.\nWhich is the BEST fix?",
+  "correct": [
+   "Export it as PDF"
+  ],
+  "wrong": [
+   "Rename it to essay.exe",
+   "Compress it into a .zip",
+   "Hide the file in Explorer"
+  ],
+  "ex": "Converting requires the app's Save As or Export feature."
+ }
+]

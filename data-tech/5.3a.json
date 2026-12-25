@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following BEST describes structured data?",
+  "correct": [
+   "Data organized in a fixed format, such as tables"
+  ],
+  "wrong": [
+   "Free-form videos that have no labels at all",
+   "Handwritten notes kept on sheets of paper",
+   "Random audio clips with no metadata attached"
+  ],
+  "ex": "Structured data fits predefined rows and columns."
+ },
+ {
+  "q": "Which of the following BEST describes unstructured (non-structured) data?",
+  "correct": [
+   "Data that has no predefined format or schema"
+  ],
+  "wrong": [
+   "Data stored in neat, relational database tables",
+   "Data with strict types for each column",
+   "Data kept in a fixed-width text file"
+  ],
+  "ex": "Images, videos, and free text are unstructured."
+ },
+ {
+  "q": "Which of the following BEST describes semistructured data?",
+  "correct": [
+   "Data with tags or keys but no fixed schema"
+  ],
+  "wrong": [
+   "Data kept in strict relational tables only",
+   "Data that has no organization at all",
+   "Data that is stored only on paper"
+  ],
+  "ex": "JSON and XML have structure through tags or keys."
+ },
+ {
+  "q": "A student lists structured data examples.\nWhich are structured? (Choose two.)",
+  "correct": [
+   "A SQL orders table",
+   "A fixed-column sheet"
+  ],
+  "wrong": [
+   "A folder of photos",
+   "A recorded phone call",
+   "A social media video"
+  ],
+  "ex": "Tables with fixed columns are structured."
+ },
+ {
+  "q": "A database class sorts sample files into categories.\nWhich are unstructured? (Choose two.)",
+  "correct": [
+   "Video recordings",
+   "Scanned handwritten letters"
+  ],
+  "wrong": [
+   "A relational employee table",
+   "A CSV with fixed columns",
+   "A SQL view"
+  ],
+  "ex": "Media and free-form content are unstructured."
+ },
+ {
+  "q": "A student lists semistructured data examples.\nWhich are semistructured? (Choose two.)",
+  "correct": [
+   "JSON files",
+   "XML documents"
+  ],
+  "wrong": [
+   "MP4 video files",
+   "JPG photo files",
+   "A SQL table"
+  ],
+  "ex": "JSON and XML use keys or tags."
+ },
+ {
+  "q": "A web API returns {\"name\":\"Ana\",\"courses\":[\"Math\",\"Art\"]}.\nWhich type of data is this?",
+  "correct": [
+   "Semistructured"
+  ],
+  "wrong": [
+   "Structured",
+   "Unstructured",
+   "Encrypted binary"
+  ],
+  "ex": "JSON has keys but a flexible structure."
+ },
+ {
+  "q": "A bank stores account numbers, balances, and dates in a SQL table.\nWhich type of data is this?",
+  "correct": [
+   "Structured"
+  ],
+  "wrong": [
+   "Semistructured",
+   "Unstructured",
+   "Volatile"
+  ],
+  "ex": "Fixed columns make it structured."
+ },
+ {
+  "q": "A company archives thousands of customer support call recordings.\nWhich type of data is this?",
+  "correct": [
+   "Unstructured"
+  ],
+  "wrong": [
+   "Structured",
+   "Semistructured",
+   "Relational"
+  ],
+  "ex": "Audio files lack a fixed data format."
+ },
+ {
+  "q": "Which data type is easiest to query with SQL?",
+  "correct": [
+   "Structured data"
+  ],
+  "wrong": [
+   "Video files",
+   "Audio recordings",
+   "Scanned images"
+  ],
+  "ex": "SQL works well with tables."
+ },
+ {
+  "q": "Which of the following describes metadata?",
+  "correct": [
+   "Data about data"
+  ],
+  "wrong": [
+   "Data stored in a table",
+   "Data that is deleted",
+   "Data in a raw log"
+  ],
+  "ex": "A photo's date and location are metadata."
+ },
+ {
+  "q": "A photo file includes the date taken, camera model, and GPS location.\nWhich BEST describes this information?",
+  "correct": [
+   "Metadata"
+  ],
+  "wrong": [
+   "Unstructured pixels",
+   "A SQL table",
+   "A primary key"
+  ],
+  "ex": "It describes the photo."
+ },
+ {
+  "q": "A company analyzes customer emails.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Email bodies are unstructured",
+   "Email headers are semistructured"
+  ],
+  "wrong": [
+   "Emails are always fully structured tables",
+   "Emails have no metadata",
+   "Emails are binary images only"
+  ],
+  "ex": "Headers have fields; bodies are free text."
+ },
+ {
+  "q": "Which of the following describes a schema?",
+  "correct": [
+   "A defined structure that describes how data is organized"
+  ],
+  "wrong": [
+   "A random collection of files on a drive",
+   "A type of virus that infects computers",
+   "A brand name for a hard drive"
+  ],
+  "ex": "Schemas define tables, fields, and types."
+ },
+ {
+  "q": "Each JSON record from an app can have different fields, and there's no fixed table design.\nWhich BEST describes this?",
+  "correct": [
+   "Semistructured"
+  ],
+  "wrong": [
+   "Strict relational data",
+   "Unstructured audio",
+   "Encrypted binary data"
+  ],
+  "ex": "Semistructured data allows varied fields."
+ },
+ {
+  "q": "Which of the following is MOST likely unstructured?",
+  "correct": [
+   "A PDF scan of a handwritten letter"
+  ],
+  "wrong": [
+   "A table that lists all product prices",
+   "A list of IDs in fixed columns",
+   "A SQL table that stores all invoices"
+  ],
+  "ex": "Scanned handwriting has no data structure."
+ },
+ {
+  "q": "A hospital wants to search thousands of doctors' free-text notes for symptoms.\nWhich challenge is MOST likely?",
+  "correct": [
+   "Unstructured text"
+  ],
+  "wrong": [
+   "Sorting a structured table",
+   "Querying a fixed schema",
+   "Counting rows"
+  ],
+  "ex": "Free text needs special tools like NLP."
+ },
+ {
+  "q": "Which of the following describes most of the world's data volume?",
+  "correct": [
+   "Mostly unstructured"
+  ],
+  "wrong": [
+   "Entirely structured tables",
+   "Entirely semistructured files",
+   "Entirely printed on paper"
+  ],
+  "ex": "Media and text make up most data."
+ },
+ {
+  "q": "A data team chooses storage.\nWhich pairings fit? (Choose two.)",
+  "correct": [
+   "Structured: relational DB",
+   "Unstructured: data lake"
+  ],
+  "wrong": [
+   "Structured: video player",
+   "Unstructured: fixed SQL columns",
+   "Semistructured: printer queue"
+  ],
+  "ex": "Storage choices match data types."
+ },
+ {
+  "q": "A social network stores posts with text, photos, and varying tags.\nWhich storage approach is MOST flexible?",
+  "correct": [
+   "A document DB"
+  ],
+  "wrong": [
+   "A strict single table",
+   "A printed binder",
+   "A flat CSV file"
+  ],
+  "ex": "Document stores handle varied data."
+ },
+ {
+  "q": "Which of the following describes a key/value pair in JSON?",
+  "correct": [
+   "A name or key linked to a value"
+  ],
+  "wrong": [
+   "A table row and its matching column",
+   "A password for logging in to servers",
+   "An array of values and nothing else"
+  ],
+  "ex": "\"name\":\"Ana\" is a key/value pair."
+ },
+ {
+  "q": "In {\"city\":\"Austin\"}, which part is the key?\nIdentify the key.",
+  "correct": [
+   "city"
+  ],
+  "wrong": [
+   "Austin",
+   "{}",
+   ":"
+  ],
+  "ex": "The key is \"city\"; the value is \"Austin.\""
+ },
+ {
+  "q": "Which of the following describes tags in XML?",
+  "correct": [
+   "Labels that surround and describe pieces of data"
+  ],
+  "wrong": [
+   "Price stickers that are placed on servers",
+   "Name badges that are worn by staff",
+   "Labels that are attached to network cables"
+  ],
+  "ex": "<name>Ana</name> uses tags."
+ },
+ {
+  "q": "A student compares data types.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Structured data fits rows and columns",
+   "Semistructured data uses tags or keys"
+  ],
+  "wrong": [
+   "Unstructured data always has a schema",
+   "Structured data is only video",
+   "Semistructured data has no organization"
+  ],
+  "ex": "Each type has a different level of organization."
+ },
+ {
+  "q": "A company converts scanned invoices into a table of vendor, date, and amount.\nWhich change is happening?",
+  "correct": [
+   "Unstructured to structured"
+  ],
+  "wrong": [
+   "Structured to unstructured",
+   "Semistructured to video",
+   "Structured to audio"
+  ],
+  "ex": "Extracting fields structures the data."
+ },
+ {
+  "q": "Which of the following describes OCR?",
+  "correct": [
+   "Image-to-text"
+  ],
+  "wrong": [
+   "Turning text into audio",
+   "Turning video into images",
+   "Turning tables into photos"
+  ],
+  "ex": "Optical character recognition extracts text from images."
+ },
+ {
+  "q": "An office scans paper forms and wants the text searchable.\nWhich technology helps?",
+  "correct": [
+   "OCR"
+  ],
+  "wrong": [
+   "RAID",
+   "DHCP",
+   "VPN"
+  ],
+  "ex": "OCR converts scans to text."
+ },
+ {
+  "q": "Which of the following is NOT typically structured data?",
+  "correct": [
+   "A podcast episode"
+  ],
+  "wrong": [
+   "An employee table",
+   "A sales spreadsheet",
+   "An inventory table"
+  ],
+  "ex": "Audio is unstructured."
+ },
+ {
+  "q": "A data analyst gets a log file where each line has timestamp=..., user=..., action=....\nWhich type BEST describes it?",
+  "correct": [
+   "Semistructured"
+  ],
+  "wrong": [
+   "Structured relational table",
+   "Unstructured video",
+   "Encrypted image"
+  ],
+  "ex": "Labeled fields without a strict schema are semistructured."
+ },
+ {
+  "q": "A school stores different data.\nWhich are structured? (Choose two.)",
+  "correct": [
+   "Grade tables",
+   "Attendance records"
+  ],
+  "wrong": [
+   "Recorded lectures",
+   "Student art photos",
+   "Free-form essays"
+  ],
+  "ex": "Tables of grades and attendance are structured."
+ },
+ {
+  "q": "Which of the following describes tagging unstructured files?",
+  "correct": [
+   "Adding search metadata"
+  ],
+  "wrong": [
+   "Deleting files to save space",
+   "Printing files with labels",
+   "Encrypting files twice"
+  ],
+  "ex": "Tags make media easier to find."
+ },
+ {
+  "q": "A media team labels videos with topics and dates so staff can search them.\nWhich approach is this?",
+  "correct": [
+   "Adding metadata"
+  ],
+  "wrong": [
+   "Removing structure",
+   "Compressing videos",
+   "Defragmenting disks"
+  ],
+  "ex": "Metadata improves searchability."
+ },
+ {
+  "q": "Which of the following describes the challenge of unstructured data?",
+  "correct": [
+   "Hard to analyze"
+  ],
+  "wrong": [
+   "It's always tiny in size",
+   "It's always in tables",
+   "It never needs storage"
+  ],
+  "ex": "Unstructured data needs special tools."
+ },
+ {
+  "q": "A company wants insights from customer review text.\nWhich tool category helps MOST?",
+  "correct": [
+   "Text analytics"
+  ],
+  "wrong": [
+   "Printer drivers",
+   "Disk partitioning",
+   "Cable testing tools"
+  ],
+  "ex": "NLP analyzes unstructured text."
+ },
+ {
+  "q": "Which of the following describes CSV data?",
+  "correct": [
+   "Comma-separated rows"
+  ],
+  "wrong": [
+   "Unstructured video data",
+   "Semistructured audio data",
+   "Encrypted image data"
+  ],
+  "ex": "CSV has rows and columns."
+ },
+ {
+  "q": "A student classifies files.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "JSON: semistructured",
+   "JPG: unstructured"
+  ],
+  "wrong": [
+   "CSV: unstructured",
+   "MP3: structured data",
+   "XML: unstructured"
+  ],
+  "ex": "JSON uses keys; images lack structure."
+ },
+ {
+  "q": "A developer stores product reviews (free text) next to product IDs and ratings in a table.\nWhich types are combined?",
+  "correct": [
+   "Structured + free text"
+  ],
+  "wrong": [
+   "Only unstructured video",
+   "Only semistructured XML",
+   "Only encrypted data"
+  ],
+  "ex": "IDs and ratings are structured; review text isn't."
+ },
+ {
+  "q": "Which of the following BEST summarizes the three data structures?",
+  "correct": [
+   "Tables, tags, free-form"
+  ],
+  "wrong": [
+   "Paper, plastic, and metal",
+   "Wired, wireless, and fiber",
+   "Red, green, and blue"
+  ],
+  "ex": "Structured, semistructured, unstructured."
+ },
+ {
+  "q": "A sensor sends readings as XML with tags for device, time, and temperature.\nWhich type is this?",
+  "correct": [
+   "Semistructured"
+  ],
+  "wrong": [
+   "Unstructured",
+   "Volatile",
+   "Relational only"
+  ],
+  "ex": "XML tags provide structure."
+ },
+ {
+  "q": "Which of the following describes a data lake's typical contents?",
+  "correct": [
+   "Raw mixed data"
+  ],
+  "wrong": [
+   "Only structured tables",
+   "Only printed reports",
+   "Only encrypted passwords"
+  ],
+  "ex": "Lakes store varied raw data."
+ },
+ {
+  "q": "An analyst needs to join customer tables by ID and total their orders.\nWhich data type makes this easiest?",
+  "correct": [
+   "Structured data"
+  ],
+  "wrong": [
+   "Unstructured video",
+   "Unstructured audio",
+   "Scanned images"
+  ],
+  "ex": "Relational joins need structure."
+ },
+ {
+  "q": "A student lists sources of semistructured data.\nWhich are common? (Choose two.)",
+  "correct": [
+   "Web APIs",
+   "JSON/YAML configs"
+  ],
+  "wrong": [
+   "Paper notebooks",
+   "Vinyl records",
+   "Printed photographs"
+  ],
+  "ex": "APIs and config files use structured formats."
+ },
+ {
+  "q": "Which of the following describes YAML?",
+  "correct": [
+   "A data format"
+  ],
+  "wrong": [
+   "A video compression format",
+   "A wireless standard",
+   "A file system type"
+  ],
+  "ex": "YAML uses indentation for keys and values."
+ },
+ {
+  "q": "A config file uses \"port: 8080\" and \"debug: true\" on separate lines with indentation.\nWhich format is MOST likely?",
+  "correct": [
+   "YAML"
+  ],
+  "wrong": [
+   "MP4",
+   "PNG",
+   "WAVE"
+  ],
+  "ex": "YAML uses key: value lines."
+ },
+ {
+  "q": "Which of the following describes images as data?",
+  "correct": [
+   "Unstructured pixel data"
+  ],
+  "wrong": [
+   "Structured SQL rows",
+   "Semistructured JSON keys",
+   "Boolean values"
+  ],
+  "ex": "Images are unstructured."
+ },
+ {
+  "q": "A company stores scanned contracts and wants to search by client name.\nWhich steps help?",
+  "correct": [
+   "OCR plus metadata tags"
+  ],
+  "wrong": [
+   "Deleting the scans",
+   "Printing the scans",
+   "Compressing to .zip only"
+  ],
+  "ex": "Extract text and tag files."
+ },
+ {
+  "q": "A marketing team stores thousands of product photos with no labels.\nWhich type of data is this?",
+  "correct": [
+   "Unstructured"
+  ],
+  "wrong": [
+   "Structured",
+   "Semistructured",
+   "Relational"
+  ],
+  "ex": "Unlabeled images are unstructured."
+ },
+ {
+  "q": "Which of the following describes a relational table's data type?",
+  "correct": [
+   "Structured"
+  ],
+  "wrong": [
+   "Unstructured",
+   "Semistructured",
+   "Volatile"
+  ],
+  "ex": "Tables are structured."
+ },
+ {
+  "q": "An app exports settings as XML for another program to read.\nWhich type is the export?",
+  "correct": [
+   "Semistructured"
+  ],
+  "wrong": [
+   "Unstructured",
+   "Structured video",
+   "Random audio"
+  ],
+  "ex": "XML is semistructured."
+ },
+ {
+  "q": "A company analyzes social media.\nWhich data is unstructured? (Choose two.)",
+  "correct": [
+   "Post text",
+   "Uploaded videos"
+  ],
+  "wrong": [
+   "A table of follower counts",
+   "A SQL list of user IDs",
+   "A fixed-column report"
+  ],
+  "ex": "Free text and media are unstructured."
+ }
+]

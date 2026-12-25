@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which part of the CIA triad keeps data from being read by unauthorized people?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Accounting",
+   "Non-repudiation",
+   "Availability"
+  ],
+  "ex": "Confidentiality limits who can view data."
+ },
+ {
+  "q": "Which part of the CIA triad ensures data is not changed without authorization?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Availability",
+   "Authorization"
+  ],
+  "ex": "Integrity protects accuracy and trustworthiness."
+ },
+ {
+  "q": "Which part of the CIA triad ensures systems are usable when needed?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Non-repudiation"
+  ],
+  "ex": "Availability keeps services up for authorized users."
+ },
+ {
+  "q": "An attacker floods a school's web server with traffic so students can't reach it.\nWhich part of the CIA triad is MOST affected?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Non-repudiation"
+  ],
+  "ex": "Denial-of-service attacks target availability."
+ },
+ {
+  "q": "A hacker reads employees' salary spreadsheets but changes nothing.\nWhich part of the CIA triad was violated?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Availability",
+   "Integrity",
+   "Accounting"
+  ],
+  "ex": "Unauthorized viewing breaks confidentiality."
+ },
+ {
+  "q": "A student secretly changes his recorded grade from a C to an A in the school database.\nWhich part of the CIA triad was violated?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Availability",
+   "Confidentiality",
+   "Accounting"
+  ],
+  "ex": "Unauthorized changes break integrity."
+ },
+ {
+  "q": "A security trainer lists CIA triad components.\nWhich are part of the triad? (Choose two.)",
+  "correct": [
+   "Integrity",
+   "Availability"
+  ],
+  "wrong": [
+   "Authorization",
+   "Non-repudiation",
+   "Accountability"
+  ],
+  "ex": "CIA = confidentiality, integrity, availability."
+ },
+ {
+  "q": "Which of the following controls BEST supports confidentiality?",
+  "correct": [
+   "Encryption"
+  ],
+  "wrong": [
+   "Redundancy",
+   "Hashing",
+   "Load balancing"
+  ],
+  "ex": "Encryption hides data from unauthorized readers."
+ },
+ {
+  "q": "Which of the following controls BEST supports integrity?",
+  "correct": [
+   "Hashing"
+  ],
+  "wrong": [
+   "Redundancy",
+   "Privacy filters",
+   "Generators"
+  ],
+  "ex": "Hashes detect changes to data."
+ },
+ {
+  "q": "Which of the following controls BEST supports availability?",
+  "correct": [
+   "Redundancy"
+  ],
+  "wrong": [
+   "Encryption",
+   "Hashing",
+   "Hidden SSIDs"
+  ],
+  "ex": "Redundant systems keep services running."
+ },
+ {
+  "q": "A company adds a second internet connection and a backup generator.\nWhich CIA goal does this MOST support?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Non-repudiation"
+  ],
+  "ex": "Redundancy and backup power support uptime."
+ },
+ {
+  "q": "A download page lists a SHA-256 value so users can check the file wasn't altered.\nWhich CIA goal does this support?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Availability",
+   "Confidentiality",
+   "Authorization"
+  ],
+  "ex": "Hash checks verify the file is unchanged."
+ },
+ {
+  "q": "A hospital encrypts its patient database so stolen copies are unreadable.\nWhich CIA goal does this support?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Availability",
+   "Integrity",
+   "Accounting"
+  ],
+  "ex": "Encryption protects against unauthorized disclosure."
+ },
+ {
+  "q": "A technician lists controls that support availability.\nWhich support availability? (Choose two.)",
+  "correct": [
+   "Backups",
+   "UPS units"
+  ],
+  "wrong": [
+   "Privacy screens",
+   "File encryption",
+   "Password hashing"
+  ],
+  "ex": "Backups and UPS units keep systems usable."
+ },
+ {
+  "q": "Which of the following BEST describes the CIA triad?",
+  "correct": [
+   "The core security goals of confidentiality, integrity, and availability"
+  ],
+  "wrong": [
+   "A brand name for a type of firewall",
+   "A list of government agencies that handle security",
+   "A wireless encryption standard used by routers"
+  ],
+  "ex": "CIA is the foundational model of information security."
+ },
+ {
+  "q": "Ransomware encrypts a firm's files and demands payment, leaving staff unable to work.\nWhich CIA goal is MOST directly impacted?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Accounting",
+   "Non-repudiation"
+  ],
+  "ex": "Data that can't be used is unavailable."
+ },
+ {
+  "q": "A shoulder surfer watches a bank teller's screen and notes customer account details.\nWhich CIA goal is violated?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Availability",
+   "Integrity",
+   "Authorization"
+  ],
+  "ex": "Viewing data without permission breaks confidentiality."
+ },
+ {
+  "q": "Which of the following is an example of an integrity attack?",
+  "correct": [
+   "Altering a payment"
+  ],
+  "wrong": [
+   "Reading a private email",
+   "Crashing a web server",
+   "Unplugging a router"
+  ],
+  "ex": "Tampering changes data."
+ },
+ {
+  "q": "Which of the following is an example of a confidentiality breach?",
+  "correct": [
+   "Customer records leaked to people who shouldn't see them"
+  ],
+  "wrong": [
+   "A power outage at one of the sites",
+   "A corrupted index inside the main database",
+   "A slow internet connection at the office"
+  ],
+  "ex": "Exposure of data breaks confidentiality."
+ },
+ {
+  "q": "A server room floods, and the company website is offline for two days.\nWhich CIA goal was affected?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Authorization"
+  ],
+  "ex": "Downtime affects availability."
+ },
+ {
+  "q": "A student lists controls that support confidentiality.\nWhich support confidentiality? (Choose two.)",
+  "correct": [
+   "Encryption",
+   "Access controls"
+  ],
+  "wrong": [
+   "Redundant disks",
+   "Spare generators",
+   "Load balancers"
+  ],
+  "ex": "Encryption and access controls limit viewing."
+ },
+ {
+  "q": "Which of the following describes a privacy screen filter's main purpose?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Integrity",
+   "Availability",
+   "Non-repudiation"
+  ],
+  "ex": "Filters stop others from viewing the screen."
+ },
+ {
+  "q": "A bank uses digital signatures on transfers so any change to the amount is detected.\nWhich CIA goal is MOST supported?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Availability",
+   "Confidentiality",
+   "Speed"
+  ],
+  "ex": "Signatures and hashes detect tampering."
+ },
+ {
+  "q": "Which of the following describes a DoS attack's main goal?",
+  "correct": [
+   "To disrupt availability so users can't reach a service"
+  ],
+  "wrong": [
+   "To steal encryption keys without being noticed",
+   "To change records stored in a database",
+   "To read private messages sent by users"
+  ],
+  "ex": "DoS attacks overwhelm services."
+ },
+ {
+  "q": "A company keeps RAID 1 mirrored drives in its file server.\nWhich CIA goal does this support?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Non-repudiation",
+   "Authorization"
+  ],
+  "ex": "Mirroring keeps data accessible if a drive fails."
+ },
+ {
+  "q": "Which of the following BEST describes integrity in simple terms?",
+  "correct": [
+   "Data stays accurate"
+  ],
+  "wrong": [
+   "Data stays secret always",
+   "Data stays online always",
+   "Data stays compressed"
+  ],
+  "ex": "Integrity means data is trustworthy and unchanged."
+ },
+ {
+  "q": "A security analyst reviews incidents.\nWhich incidents affect integrity? (Choose two.)",
+  "correct": [
+   "A changed invoice total",
+   "A defaced website"
+  ],
+  "wrong": [
+   "A stolen laptop password",
+   "A power outage at night",
+   "A leaked email list"
+  ],
+  "ex": "Changes to data or pages affect integrity."
+ },
+ {
+  "q": "An employee emails a customer list to a personal account without permission.\nWhich CIA goal is MOST at risk?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Availability",
+   "Integrity",
+   "Redundancy"
+  ],
+  "ex": "Unauthorized sharing exposes data."
+ },
+ {
+  "q": "Which of the following describes availability in simple terms?",
+  "correct": [
+   "Systems and data are accessible whenever users need them"
+  ],
+  "wrong": [
+   "Data is hidden from every single user",
+   "Data is locked so it can't be changed",
+   "Data is stored only on paper copies"
+  ],
+  "ex": "Availability means systems and data can be used."
+ },
+ {
+  "q": "A school wants grades kept private, accurate, and accessible to teachers anytime.\nWhich model covers all three goals?",
+  "correct": [
+   "The CIA triad"
+  ],
+  "wrong": [
+   "The OSI model only",
+   "The 3-2-1 backup rule",
+   "The AAA logging model"
+  ],
+  "ex": "CIA covers confidentiality, integrity, availability."
+ },
+ {
+  "q": "Which of the following is NOT part of the CIA triad?",
+  "correct": [
+   "Authentication"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Availability"
+  ],
+  "ex": "Authentication is part of AAA, not CIA."
+ },
+ {
+  "q": "A file's checksum before download differs from its checksum after download.\nWhich BEST explains this?",
+  "correct": [
+   "The file was changed or corrupted during the download"
+  ],
+  "wrong": [
+   "The hash algorithm used is a weaker one",
+   "The download was compressed while in transit",
+   "The file was digitally signed by the vendor"
+  ],
+  "ex": "Mismatched hashes signal altered or corrupted data."
+ },
+ {
+  "q": "A manager lists threats to availability.\nWhich threaten availability? (Choose two.)",
+  "correct": [
+   "A DDoS attack",
+   "A hardware failure"
+  ],
+  "wrong": [
+   "A shoulder surfer",
+   "A leaked password list",
+   "An eavesdropped call"
+  ],
+  "ex": "Attacks and failures cause downtime."
+ },
+ {
+  "q": "Which of the following BEST supports confidentiality for a lost laptop?",
+  "correct": [
+   "Full-disk encryption so the data can't be read"
+  ],
+  "wrong": [
+   "Automatic cloud backups of the whole laptop",
+   "A RAID 1 mirror of the laptop's drive",
+   "A strong Wi-Fi passphrase at the office"
+  ],
+  "ex": "Encryption protects data on stolen devices."
+ },
+ {
+  "q": "An admin restricts the payroll folder so only HR can open it.\nWhich CIA goal does this support?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Availability",
+   "Integrity",
+   "Redundancy"
+  ],
+  "ex": "Restricting access protects confidentiality."
+ },
+ {
+  "q": "Which of the following describes version control's security benefit?",
+  "correct": [
+   "It tracks every change so edits can be reviewed"
+  ],
+  "wrong": [
+   "It makes all of the files invisible",
+   "It makes the computer's CPU run faster",
+   "It removes all of the old backups"
+  ],
+  "ex": "Tracking changes supports integrity."
+ },
+ {
+  "q": "A web server is configured with load balancing across three servers.\nWhich CIA goal does this MOST support?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Authorization"
+  ],
+  "ex": "Spreading traffic keeps service up."
+ },
+ {
+  "q": "Which of the following is an integrity control for messages?",
+  "correct": [
+   "Digital signatures"
+  ],
+  "wrong": [
+   "Redundant mail servers",
+   "Full-disk encryption",
+   "Load-balanced gateways"
+  ],
+  "ex": "Signatures detect altered messages."
+ },
+ {
+  "q": "A cloud provider guarantees 99.99% uptime in its contract.\nWhich CIA goal does this address?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Non-repudiation"
+  ],
+  "ex": "Uptime guarantees concern availability."
+ },
+ {
+  "q": "A student matches controls to integrity.\nWhich support integrity? (Choose two.)",
+  "correct": [
+   "Hashing",
+   "Change logs"
+  ],
+  "wrong": [
+   "Backup generators",
+   "Privacy screens",
+   "Load balancers"
+  ],
+  "ex": "Hashes and logs help detect and trace changes."
+ },
+ {
+  "q": "Which of the following describes the risk of weak confidentiality?",
+  "correct": [
+   "Data exposure"
+  ],
+  "wrong": [
+   "Service downtime",
+   "Altered records",
+   "Repudiated actions"
+  ],
+  "ex": "Weak confidentiality leads to leaks."
+ },
+ {
+  "q": "A virus silently changes numbers in accounting spreadsheets.\nWhich CIA goal is MOST affected?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Availability",
+   "Confidentiality",
+   "Redundancy"
+  ],
+  "ex": "Silent changes damage integrity."
+ },
+ {
+  "q": "Which of the following BEST balances all CIA goals?",
+  "correct": [
+   "Layered security"
+  ],
+  "wrong": [
+   "Encrypting nothing at all",
+   "Removing all backups",
+   "Sharing every password"
+  ],
+  "ex": "Defense in depth supports all three goals."
+ },
+ {
+  "q": "A clinic encrypts records so strongly that staff often can't open them during emergencies.\nWhich CIA goal suffers?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Hashing"
+  ],
+  "ex": "Overly strict controls can hurt availability."
+ },
+ {
+  "q": "Which of the following is an availability control for a website?",
+  "correct": [
+   "A CDN"
+  ],
+  "wrong": [
+   "A privacy filter",
+   "A file hash",
+   "A strong password"
+  ],
+  "ex": "CDNs spread content to keep it reachable."
+ },
+ {
+  "q": "An intern accidentally deletes several customer records.\nWhich CIA goal is MOST affected?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Speed",
+   "Authorization"
+  ],
+  "ex": "Unauthorized or accidental changes affect integrity."
+ },
+ {
+  "q": "A trainer lists confidentiality threats.\nWhich threaten confidentiality? (Choose two.)",
+  "correct": [
+   "Shoulder surfing",
+   "Eavesdropping"
+  ],
+  "wrong": [
+   "Power outages",
+   "Disk failures",
+   "Floods in the server room"
+  ],
+  "ex": "Both expose information to unauthorized people."
+ },
+ {
+  "q": "Which of the following describes a backup's main CIA role?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Authentication"
+  ],
+  "ex": "Backups restore access to data."
+ },
+ {
+  "q": "A school locks its server room and requires badges to enter.\nWhich CIA goal is MOST directly supported?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Availability",
+   "Integrity",
+   "Speed"
+  ],
+  "ex": "Physical access control protects data from exposure."
+ },
+ {
+  "q": "Which of the following describes integrity checking with hashes?",
+  "correct": [
+   "Comparing digests"
+  ],
+  "wrong": [
+   "Encrypting the whole disk",
+   "Adding more RAM",
+   "Renaming the files"
+  ],
+  "ex": "Matching hashes show data is unchanged."
+ }
+]

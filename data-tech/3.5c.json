@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following BEST describes generative AI?",
+  "correct": [
+   "AI that creates new text, images, or other content"
+  ],
+  "wrong": [
+   "AI that only sorts the existing files",
+   "AI that only controls the cooling fans",
+   "AI that only blocks the pop-up windows"
+  ],
+  "ex": "Generative AI creates text, images, audio, video, and code from prompts."
+ },
+ {
+  "q": "A student lists types of AI-generated content.\nWhich can generative AI create? (Choose two.)",
+  "correct": [
+   "Images",
+   "Written text"
+  ],
+  "wrong": [
+   "Physical hardware",
+   "Electrical power",
+   "Network cables"
+  ],
+  "ex": "Generative AI produces digital content like text and images."
+ },
+ {
+  "q": "A marketing intern types \"a sunset over a city skyline in watercolor style\" and gets a new image.\nWhich technology is she using?",
+  "correct": [
+   "Generative AI"
+  ],
+  "wrong": [
+   "Disk utility",
+   "Screen reader",
+   "Pop-up blocker"
+  ],
+  "ex": "Image generators create pictures from text prompts."
+ },
+ {
+  "q": "Which of the following describes AI-generated code?",
+  "correct": [
+   "Code that an AI tool wrote from a prompt"
+  ],
+  "wrong": [
+   "Code printed out by a laser printer",
+   "Code that is stored in the BIOS",
+   "Code burned onto a DVD for later"
+  ],
+  "ex": "AI coding tools suggest or write code."
+ },
+ {
+  "q": "A developer asks an AI tool to write a script that renames files, and it produces working code.\nWhich is the BEST next step?",
+  "correct": [
+   "Review and test the code"
+  ],
+  "wrong": [
+   "Run it on servers right away",
+   "Share it without reading",
+   "Delete all backups first"
+  ],
+  "ex": "AI-generated code can contain bugs or security flaws."
+ },
+ {
+  "q": "A team uses AI-generated code.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Security review",
+   "Test it first"
+  ],
+  "wrong": [
+   "Deploy it untested",
+   "Assume it's always correct",
+   "Skip version control"
+  ],
+  "ex": "Review and testing catch errors."
+ },
+ {
+  "q": "Which of the following is a risk of AI-generated code?",
+  "correct": [
+   "Hidden flaws"
+  ],
+  "wrong": [
+   "Slower compile times",
+   "Larger file sizes",
+   "Fewer comments"
+  ],
+  "ex": "Generated code may be insecure or incorrect."
+ },
+ {
+  "q": "AI-generated code includes a hard-coded password.\nWhich is the BEST action?",
+  "correct": [
+   "Remove and secure it"
+  ],
+  "wrong": [
+   "Leave it in the code",
+   "Share it publicly",
+   "Add more passwords"
+  ],
+  "ex": "Credentials shouldn't be hard-coded."
+ },
+ {
+  "q": "Which of the following describes a deepfake?",
+  "correct": [
+   "Fake video or audio made by AI to look real"
+  ],
+  "wrong": [
+   "A broken video cable on a monitor",
+   "A blurry image from a cheap webcam",
+   "A low-quality scan from an office printer"
+  ],
+  "ex": "Deepfakes are realistic but fake images, audio, or video."
+ },
+ {
+  "q": "An employee gets a voice message that sounds like her CEO asking for an urgent wire transfer.\nWhich is the BEST response?",
+  "correct": [
+   "Verify the request through a known phone number first"
+  ],
+  "wrong": [
+   "Send the money right away as asked",
+   "Reply to it with the bank account details",
+   "Forward the message to everyone she knows"
+  ],
+  "ex": "AI voice cloning is used in scams. Verify before acting."
+ },
+ {
+  "q": "A teacher explains how to spot AI-generated media.\nWhich signs may help? (Choose two.)",
+  "correct": [
+   "Warped details",
+   "Unknown sources"
+  ],
+  "wrong": [
+   "A known news outlet's report",
+   "An official verified account",
+   "Consistent, sourced evidence"
+  ],
+  "ex": "Strange details and unknown sources are warning signs."
+ },
+ {
+  "q": "Which of the following describes AI content labeling?",
+  "correct": [
+   "Marking AI content"
+  ],
+  "wrong": [
+   "Labeling disk partitions",
+   "Tagging photos by date",
+   "Adding file extensions"
+  ],
+  "ex": "Labels or watermarks show content was AI-generated."
+ },
+ {
+  "q": "A student uses AI to write parts of an essay.\nWhich is the BEST practice?",
+  "correct": [
+   "Disclose where AI was used and check the facts"
+  ],
+  "wrong": [
+   "Claim the whole essay is her own work",
+   "Hide the use of AI from the teacher",
+   "Copy other students' work into it too"
+  ],
+  "ex": "Academic honesty requires following policies and disclosure."
+ },
+ {
+  "q": "Which of the following is an intellectual property concern with generative AI?",
+  "correct": [
+   "Copyright"
+  ],
+  "wrong": [
+   "Data retention",
+   "Warranty rules",
+   "Accessibility"
+  ],
+  "ex": "Ownership and copyright of AI content are evolving issues."
+ },
+ {
+  "q": "A company wants to use an AI-generated logo commercially.\nWhich step is BEST?",
+  "correct": [
+   "Check usage terms"
+  ],
+  "wrong": [
+   "Assume no rules apply",
+   "Copy another logo",
+   "Skip all legal review"
+  ],
+  "ex": "Terms of service may limit commercial use."
+ },
+ {
+  "q": "A student lists benefits of generative AI.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Fast drafts",
+   "Quick ideas"
+  ],
+  "wrong": [
+   "Guaranteed accuracy",
+   "No need for review",
+   "Free hardware"
+  ],
+  "ex": "Generative AI speeds drafting and brainstorming."
+ },
+ {
+  "q": "Which of the following describes a prompt for image generation?",
+  "correct": [
+   "A text description"
+  ],
+  "wrong": [
+   "A printer setting for photos",
+   "An image file format",
+   "A color profile"
+  ],
+  "ex": "Prompts describe what to create."
+ },
+ {
+  "q": "An image generator creates a picture with the wrong number of fingers on a hand.\nWhich BEST explains this?",
+  "correct": [
+   "AI errors"
+  ],
+  "wrong": [
+   "Slow internet",
+   "A corrupt file",
+   "An old browser"
+  ],
+  "ex": "Generated media often contain mistakes."
+ },
+ {
+  "q": "Which of the following describes text generation?",
+  "correct": [
+   "AI writing text"
+  ],
+  "wrong": [
+   "AI printing text on paper",
+   "AI scanning text from books",
+   "AI deleting text files"
+  ],
+  "ex": "Text generators draft emails, essays, and summaries."
+ },
+ {
+  "q": "A manager asks AI to draft a job posting.\nWhich is the BEST practice?",
+  "correct": [
+   "Edit it first"
+  ],
+  "wrong": [
+   "Post it without reading",
+   "Add false benefits",
+   "Remove all details"
+  ],
+  "ex": "Human editing ensures accuracy."
+ },
+ {
+  "q": "A company writes rules for generative AI.\nWhich rules are BEST? (Choose two.)",
+  "correct": [
+   "Don't enter confidential data",
+   "Review outputs before use"
+  ],
+  "wrong": [
+   "Publish all outputs unedited",
+   "Use any tool regardless of terms",
+   "Hide AI use from customers always"
+  ],
+  "ex": "Data protection and review are key."
+ },
+ {
+  "q": "Which of the following describes AI-generated audio?",
+  "correct": [
+   "Synthetic sound"
+  ],
+  "wrong": [
+   "Recorded speech",
+   "A compressed MP3",
+   "A text summary"
+  ],
+  "ex": "AI can generate voices and music."
+ },
+ {
+  "q": "A podcaster uses AI to create a narrator voice from text.\nWhich technology is used?",
+  "correct": [
+   "AI speech"
+  ],
+  "wrong": [
+   "Disk cleanup",
+   "RAID mirroring",
+   "Driver signing"
+  ],
+  "ex": "AI voice generation turns text into speech."
+ },
+ {
+  "q": "Which of the following BEST describes \"human in the loop\"?",
+  "correct": [
+   "People review AI outputs"
+  ],
+  "wrong": [
+   "Robots replace people",
+   "AI runs with no oversight",
+   "Printers review AI output"
+  ],
+  "ex": "Human oversight catches errors."
+ },
+ {
+  "q": "A hospital uses AI to draft patient summaries.\nWhich practice is MOST important?",
+  "correct": [
+   "Clinician review"
+  ],
+  "wrong": [
+   "No review",
+   "Public sharing",
+   "Skipping consent"
+  ],
+  "ex": "Sensitive outputs need expert review."
+ },
+ {
+  "q": "A student checks AI-generated facts.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Compare with trusted sources",
+   "Check dates and authors"
+  ],
+  "wrong": [
+   "Trust the most confident answer",
+   "Assume citations are real",
+   "Skip verification"
+  ],
+  "ex": "Verification prevents errors."
+ },
+ {
+  "q": "Which of the following describes an AI code assistant?",
+  "correct": [
+   "A tool that suggests code as you type"
+  ],
+  "wrong": [
+   "A tool that prints out the source code",
+   "A tool that is used to cool servers",
+   "A tool that formats the hard disks"
+  ],
+  "ex": "Code assistants autocomplete and generate code."
+ },
+ {
+  "q": "A programmer accepts an AI code suggestion that uses an outdated, insecure function.\nWhich practice would have caught this?",
+  "correct": [
+   "Code review"
+  ],
+  "wrong": [
+   "Faster compiling",
+   "More comments",
+   "A new IDE"
+  ],
+  "ex": "Reviews catch insecure code."
+ },
+ {
+  "q": "Which of the following describes generative AI's limitations?",
+  "correct": [
+   "It can be inaccurate or biased"
+  ],
+  "wrong": [
+   "It always creates perfect content",
+   "It never needs prompts",
+   "It works without any data"
+  ],
+  "ex": "Outputs may contain errors or bias."
+ },
+ {
+  "q": "A student's AI-written report includes statistics with no sources.\nWhich is the BEST action?",
+  "correct": [
+   "Source or remove them"
+  ],
+  "wrong": [
+   "Keep them as written",
+   "Invent sources",
+   "Ask a friend to approve"
+  ],
+  "ex": "Unverified statistics may be false."
+ },
+ {
+  "q": "An IT team evaluates a generative AI tool.\nWhich factors matter? (Choose two.)",
+  "correct": [
+   "Privacy terms",
+   "Quality tests"
+  ],
+  "wrong": [
+   "Logo design",
+   "Office decor",
+   "Menu font choices"
+  ],
+  "ex": "Privacy and quality are essential."
+ },
+ {
+  "q": "Which of the following describes AI-generated video?",
+  "correct": [
+   "Video made by AI"
+  ],
+  "wrong": [
+   "Video recorded on a webcam",
+   "Video played on a TV",
+   "Video stored on a DVD"
+  ],
+  "ex": "Some tools generate video from text or images."
+ },
+ {
+  "q": "A viral video shows a public figure saying something shocking, but no news outlet reports it.\nWhich is the BEST response?",
+  "correct": [
+   "Verify it"
+  ],
+  "wrong": [
+   "Share it immediately",
+   "Comment angrily",
+   "Assume it's real"
+  ],
+  "ex": "Unverified shocking media may be fake."
+ },
+ {
+  "q": "Which of the following is NOT generative AI output?",
+  "correct": [
+   "A camera photo"
+  ],
+  "wrong": [
+   "An AI-written email draft",
+   "An AI-created image",
+   "AI-generated code"
+  ],
+  "ex": "Camera photos aren't generated by AI."
+ },
+ {
+  "q": "A teacher wants AI to create practice quiz questions for her class.\nWhich is the BEST practice?",
+  "correct": [
+   "Review them"
+  ],
+  "wrong": [
+   "Skip reviewing",
+   "Share answers",
+   "Ban quizzes"
+  ],
+  "ex": "Review ensures quality."
+ },
+ {
+  "q": "A business uses AI to generate product descriptions.\nWhich steps help quality? (Choose two.)",
+  "correct": [
+   "Check product details",
+   "Edit for brand voice"
+  ],
+  "wrong": [
+   "Publish without reading",
+   "Add false claims",
+   "Remove all specs"
+  ],
+  "ex": "Accuracy and brand voice need human review."
+ },
+ {
+  "q": "Which of the following describes \"temperature\" in some AI tools?",
+  "correct": [
+   "Output randomness"
+  ],
+  "wrong": [
+   "CPU heat",
+   "Room temperature",
+   "Fuser heat"
+  ],
+  "ex": "Higher settings make output more varied."
+ },
+ {
+  "q": "A user wants AI answers that are more consistent and less creative.\nWhich setting change helps?",
+  "correct": [
+   "Lower randomness"
+  ],
+  "wrong": [
+   "Longer prompts",
+   "Higher volume",
+   "Cleared cache"
+  ],
+  "ex": "Lower randomness gives more predictable output."
+ },
+ {
+  "q": "Which of the following describes AI watermarking?",
+  "correct": [
+   "Hidden AI marks"
+  ],
+  "wrong": [
+   "Visible logos on images",
+   "File name tags",
+   "Image compression"
+  ],
+  "ex": "Watermarks help identify AI-generated content."
+ },
+ {
+  "q": "A journalist wants to check whether an image was AI-generated.\nWhich approach helps?",
+  "correct": [
+   "Check provenance"
+  ],
+  "wrong": [
+   "Print it",
+   "Zoom out",
+   "File size"
+  ],
+  "ex": "Provenance tools and metadata can reveal origins."
+ },
+ {
+  "q": "A student lists ethical concerns with generative AI.\nWhich are concerns? (Choose two.)",
+  "correct": [
+   "Misinformation",
+   "Copyright issues"
+  ],
+  "wrong": [
+   "Faster drafting",
+   "Easier brainstorming",
+   "Quick summaries"
+  ],
+  "ex": "Misuse and ownership are concerns."
+ },
+ {
+  "q": "Which of the following BEST summarizes generative AI?",
+  "correct": [
+   "Content-creating AI"
+  ],
+  "wrong": [
+   "AI that only reads files",
+   "AI that only fixes hardware",
+   "AI that only blocks ads"
+  ],
+  "ex": "Generative AI produces new content."
+ },
+ {
+  "q": "An employee pastes customer credit card data into a public AI tool to format a report.\nWhich problem does this create?",
+  "correct": [
+   "A privacy breach"
+  ],
+  "wrong": [
+   "A faster report",
+   "A cleaner format",
+   "A licensing issue"
+  ],
+  "ex": "Sensitive data shouldn't go into unapproved AI tools."
+ },
+ {
+  "q": "Which of the following describes AI summarization?",
+  "correct": [
+   "Condensing long text into a shorter version"
+  ],
+  "wrong": [
+   "Making the text longer and much wordier",
+   "Turning plain text into a computer program",
+   "Printing the full text out on paper"
+  ],
+  "ex": "Summarization condenses content."
+ },
+ {
+  "q": "A student asks AI to summarize a 40-page article for study notes.\nWhich is the BEST practice?",
+  "correct": [
+   "Compare it to the source"
+  ],
+  "wrong": [
+   "Trust it without reading",
+   "Submit it as her own essay",
+   "Delete the article"
+  ],
+  "ex": "Summaries may miss or misstate points."
+ },
+ {
+  "q": "A designer uses AI to create several draft banner ideas before refining one by hand.\nWhich BEST describes this use?",
+  "correct": [
+   "AI-assisted drafting"
+  ],
+  "wrong": [
+   "Hardware repair work",
+   "Disk cleanup tasks",
+   "Driver update checks"
+  ],
+  "ex": "Generative AI speeds early creative work."
+ },
+ {
+  "q": "Which of the following describes AI-generated content?",
+  "correct": [
+   "Media created by AI models"
+  ],
+  "wrong": [
+   "Files copied from a USB drive",
+   "Photos taken on a phone",
+   "Scans from a printer"
+  ],
+  "ex": "AI-generated content is produced by models from prompts."
+ },
+ {
+  "q": "A developer asks AI to explain what an unfamiliar block of code does.\nWhich BEST describes this use?",
+  "correct": [
+   "Code explanation"
+  ],
+  "wrong": [
+   "Code deletion",
+   "Disk formatting",
+   "Printer setup steps"
+  ],
+  "ex": "AI tools can explain code to help learning."
+ },
+ {
+  "q": "A school sets rules for AI-generated images in projects.\nWhich rules are reasonable? (Choose two.)",
+  "correct": [
+   "Label AI images",
+   "No fake real people"
+  ],
+  "wrong": [
+   "Claim them as real photos",
+   "Use them to deceive",
+   "Hide their source"
+  ],
+  "ex": "Labeling and avoiding deception are responsible use."
+ },
+ {
+  "q": "A student uses AI to translate her essay into Spanish for a class assignment.\nWhich is the BEST practice?",
+  "correct": [
+   "Check the translation"
+  ],
+  "wrong": [
+   "Submit it without reading",
+   "Assume it's perfect",
+   "Delete the original"
+  ],
+  "ex": "AI translations can contain errors."
+ }
+]

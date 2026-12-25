@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following is the MOST important step in a secure password reset process?",
+  "correct": [
+   "Verify the user's identity before making any change"
+  ],
+  "wrong": [
+   "Email the new password in plain text",
+   "Reset to a default password like \"Welcome1\"",
+   "Read the new password over the speakerphone"
+  ],
+  "ex": "Resets must confirm the requester is the account owner."
+ },
+ {
+  "q": "A caller says she's a manager and demands an immediate reset for her \"locked\" account.\nWhich action is BEST?",
+  "correct": [
+   "Verify per policy"
+  ],
+  "wrong": [
+   "Reset it right away to be helpful",
+   "Give her the admin password",
+   "Skip verification due to urgency"
+  ],
+  "ex": "Urgency is a social engineering tactic."
+ },
+ {
+  "q": "Which of the following describes self-service password reset (SSPR)?",
+  "correct": [
+   "A system that lets users reset their own passwords securely"
+  ],
+  "wrong": [
+   "IT staff reset every password by hand",
+   "Passwords never change for any of the users",
+   "Admins post the reset codes publicly online"
+  ],
+  "ex": "SSPR uses verified methods like MFA."
+ },
+ {
+  "q": "A company wants fewer help desk calls for forgotten passwords.\nWhich solution fits BEST?",
+  "correct": [
+   "SSPR with MFA"
+  ],
+  "wrong": [
+   "A shared default password",
+   "Passwords on sticky notes",
+   "Disabling all lockouts"
+  ],
+  "ex": "Self-service with strong verification."
+ },
+ {
+  "q": "A trainer lists secure reset verification methods.\nWhich are secure? (Choose two.)",
+  "correct": [
+   "Code to a registered device",
+   "Authenticator app prompt"
+  ],
+  "wrong": [
+   "Guessing the user's birthday",
+   "Caller ID alone",
+   "Asking the user's name only"
+  ],
+  "ex": "Registered factors verify identity."
+ },
+ {
+  "q": "Which of the following describes a password reset link?",
+  "correct": [
+   "A unique link that expires after a short time"
+  ],
+  "wrong": [
+   "A permanent link that every user shares",
+   "A link that opens the admin control panel",
+   "A link that contains the user's old password"
+  ],
+  "ex": "Reset links should expire quickly."
+ },
+ {
+  "q": "A user receives a password reset email she didn't request.\nWhich action is BEST?",
+  "correct": [
+   "Ignore the link and check that her account is secure"
+  ],
+  "wrong": [
+   "Click the link just to see what happens",
+   "Forward the email to all of her friends",
+   "Reply to the email with her current password"
+  ],
+  "ex": "Unrequested resets may signal an attack or phishing."
+ },
+ {
+  "q": "Which of the following is a weakness of security questions for resets?",
+  "correct": [
+   "Answers can often be found by researching the user"
+  ],
+  "wrong": [
+   "Answers are always random and hard to guess",
+   "Answers are always encrypted by the browser",
+   "Answers can never be forgotten by the user"
+  ],
+  "ex": "Public info reveals many answers."
+ },
+ {
+  "q": "An attacker resets a celebrity's account by answering \"high school mascot\" from public info.\nWhich weakness was exploited?",
+  "correct": [
+   "Guessable questions"
+  ],
+  "wrong": [
+   "Strong encryption",
+   "MFA everywhere",
+   "Long passwords"
+  ],
+  "ex": "Knowledge questions are weak."
+ },
+ {
+  "q": "A help desk improves resets.\nWhich changes are BEST? (Choose two.)",
+  "correct": [
+   "MFA for resets",
+   "Change at logon"
+  ],
+  "wrong": [
+   "Use one default password",
+   "Read passwords aloud",
+   "Skip identity checks"
+  ],
+  "ex": "Verify and require users to set their own password."
+ },
+ {
+  "q": "Which of the following describes \"must change password at next logon\"?",
+  "correct": [
+   "User sets new password"
+  ],
+  "wrong": [
+   "Password never expires",
+   "Account is disabled",
+   "History is cleared"
+  ],
+  "ex": "Temporary passwords are replaced by the user."
+ },
+ {
+  "q": "A tech resets a password to a temporary value.\nWhich setting should be enabled?",
+  "correct": [
+   "Change at next logon"
+  ],
+  "wrong": [
+   "Password never expires",
+   "Disable account",
+   "Store in plain text"
+  ],
+  "ex": "Users should pick their own secret."
+ },
+ {
+  "q": "Which of the following describes resetting to a common default like \"Password1\"?",
+  "correct": [
+   "Insecure practice"
+  ],
+  "wrong": [
+   "Recommended practice",
+   "Required by NIST",
+   "Stronger than random"
+  ],
+  "ex": "Defaults are easy to guess."
+ },
+ {
+  "q": "Every reset at a school uses \"School2026!\" as the temporary password.\nWhich risk applies?",
+  "correct": [
+   "Predictable access"
+  ],
+  "wrong": [
+   "Account lockouts",
+   "Better security",
+   "Stronger encryption"
+  ],
+  "ex": "Others can guess temporary passwords."
+ },
+ {
+  "q": "Which of the following describes a recovery email/phone?",
+  "correct": [
+   "A backup contact used to verify and recover the account"
+  ],
+  "wrong": [
+   "A folder where spam mail is collected",
+   "The network address of an office printer",
+   "The broadcast name of a Wi-Fi network"
+  ],
+  "ex": "Recovery channels must be secured too."
+ },
+ {
+  "q": "A user's recovery email is an old account she no longer uses.\nWhich risk applies?",
+  "correct": [
+   "Hijacked recovery"
+  ],
+  "wrong": [
+   "Faster resets",
+   "Stronger password",
+   "Account lockout"
+  ],
+  "ex": "If that account is taken, so is hers."
+ },
+ {
+  "q": "A user secures account recovery.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Keep recovery info current",
+   "Secure the recovery email"
+  ],
+  "wrong": [
+   "Use a friend's phone",
+   "Use a public email",
+   "Remove all recovery options"
+  ],
+  "ex": "Recovery paths need protection."
+ },
+ {
+  "q": "Which of the following describes backup codes?",
+  "correct": [
+   "One-time recovery codes used if MFA isn't available"
+  ],
+  "wrong": [
+   "Daily passwords used for each new login",
+   "Codes that are shared by the team",
+   "Keys used to join a Wi-Fi network"
+  ],
+  "ex": "Use them when MFA devices are lost."
+ },
+ {
+  "q": "A user lost her phone with her authenticator app.\nWhich method helps her recover access?",
+  "correct": [
+   "Backup codes"
+  ],
+  "wrong": [
+   "Guessing passwords",
+   "Security questions",
+   "Disabling MFA online"
+  ],
+  "ex": "Stored backup codes restore access."
+ },
+ {
+  "q": "Which of the following describes SIM-swap risk for SMS resets?",
+  "correct": [
+   "Hijacked codes"
+  ],
+  "wrong": [
+   "Stronger codes",
+   "Encrypted files",
+   "Faster logins"
+  ],
+  "ex": "Attackers hijack phone numbers."
+ },
+ {
+  "q": "An attacker convinces a carrier to move a victim's number to a new SIM.\nWhich reset method is now at risk?",
+  "correct": [
+   "SMS codes"
+  ],
+  "wrong": [
+   "Hardware keys",
+   "Authenticator apps",
+   "Passkeys"
+  ],
+  "ex": "SMS depends on the phone number."
+ },
+ {
+  "q": "A student lists reset red flags.\nWhich are red flags? (Choose two.)",
+  "correct": [
+   "Unrequested reset emails",
+   "Pressure to skip checks"
+  ],
+  "wrong": [
+   "Reset after verified MFA",
+   "Link that expires quickly",
+   "User-initiated reset"
+  ],
+  "ex": "Unexpected or rushed resets are suspicious."
+ },
+ {
+  "q": "Which of the following describes reset notification emails?",
+  "correct": [
+   "Change alerts"
+  ],
+  "wrong": [
+   "Advertisements",
+   "Spam warnings",
+   "Expiry reminders"
+  ],
+  "ex": "Notifications warn of unauthorized changes."
+ },
+ {
+  "q": "A user gets \"Your password was changed\" but she didn't change it.\nWhich action is BEST?",
+  "correct": [
+   "Recover and report"
+  ],
+  "wrong": [
+   "Ignore it",
+   "Reply to the email",
+   "Delete the email"
+  ],
+  "ex": "Act quickly to regain control."
+ },
+ {
+  "q": "Which of the following describes help desk callback verification?",
+  "correct": [
+   "Calling a known number"
+  ],
+  "wrong": [
+   "Calling the caller back on any number",
+   "Skipping verification",
+   "Emailing a password"
+  ],
+  "ex": "Use numbers from the directory."
+ },
+ {
+  "q": "A caller asks for a reset and provides a callback number.\nWhich number should the tech use?",
+  "correct": [
+   "The directory's"
+  ],
+  "wrong": [
+   "The caller's",
+   "Any mobile",
+   "No callback"
+  ],
+  "ex": "Attackers control numbers they provide."
+ },
+ {
+  "q": "Which of the following describes delivering a temporary password securely?",
+  "correct": [
+   "Secure channel"
+  ],
+  "wrong": [
+   "Posted in public chat",
+   "Printed on a flyer",
+   "Read on speakerphone"
+  ],
+  "ex": "Use a separate, secure method."
+ },
+ {
+  "q": "A school resets a student account.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Verify identity",
+   "Force new password"
+  ],
+  "wrong": [
+   "Use the student's birthday",
+   "Post it on the board",
+   "Email it to the whole class"
+  ],
+  "ex": "Verify and force change."
+ },
+ {
+  "q": "A reset link in an email has no expiration.\nWhich risk applies?",
+  "correct": [
+   "Later misuse"
+  ],
+  "wrong": [
+   "Faster resets",
+   "Account lockout",
+   "Stronger encryption"
+  ],
+  "ex": "Old links could be used by others."
+ },
+ {
+  "q": "Which of the following describes account lockout's relation to resets?",
+  "correct": [
+   "Unlock or reset"
+  ],
+  "wrong": [
+   "Lockouts never need resets",
+   "Lockouts delete accounts",
+   "Lockouts disable MFA"
+  ],
+  "ex": "Help desks often unlock or reset."
+ },
+ {
+  "q": "A user is locked out after 5 wrong tries.\nWhich policy caused this?",
+  "correct": [
+   "Account lockout"
+  ],
+  "wrong": [
+   "Password history",
+   "Minimum age",
+   "Complexity"
+  ],
+  "ex": "Lockout protects against guessing."
+ },
+ {
+  "q": "Which of the following describes phishing that mimics reset pages?",
+  "correct": [
+   "Fake reset forms"
+  ],
+  "wrong": [
+   "Real reset forms",
+   "Printer forms",
+   "Survey forms"
+  ],
+  "ex": "Attackers clone reset pages."
+ },
+ {
+  "q": "A \"reset your password\" email links to \"micros0ft-login.com.\"\nWhich action is BEST?",
+  "correct": [
+   "Report it"
+  ],
+  "wrong": [
+   "Enter old password",
+   "Enter new password",
+   "Forward it"
+  ],
+  "ex": "Lookalike domains signal phishing."
+ },
+ {
+  "q": "A user resets a password.\nWhich choices are BEST? (Choose two.)",
+  "correct": [
+   "New unique password",
+   "Saved in a manager"
+  ],
+  "wrong": [
+   "Old password reused",
+   "Pet name + year",
+   "Written on desk"
+  ],
+  "ex": "Strong and stored safely."
+ },
+ {
+  "q": "Which of the following BEST describes identity proofing?",
+  "correct": [
+   "Confirming identity"
+  ],
+  "wrong": [
+   "Proofreading documents",
+   "Waterproofing devices",
+   "Testing printers"
+  ],
+  "ex": "Proofing verifies identity."
+ },
+ {
+  "q": "An employee resets her password at a kiosk using her badge and a PIN.\nWhich verification is used?",
+  "correct": [
+   "Two factors"
+  ],
+  "wrong": [
+   "No factors",
+   "One weak factor",
+   "Public info"
+  ],
+  "ex": "Badge (have) + PIN (know)."
+ },
+ {
+  "q": "Which of the following describes a password reset audit log?",
+  "correct": [
+   "Records resets"
+  ],
+  "wrong": [
+   "Records ink use",
+   "Records screen time",
+   "Records Wi-Fi speed"
+  ],
+  "ex": "Logs help detect abuse."
+ },
+ {
+  "q": "An auditor notices one tech reset 50 executive passwords overnight.\nWhich source revealed this?",
+  "correct": [
+   "Reset logs"
+  ],
+  "wrong": [
+   "Firewall logs",
+   "DNS logs",
+   "Proxy logs"
+  ],
+  "ex": "Audit logs show reset activity."
+ },
+ {
+  "q": "A company designs reset policy.\nWhich elements belong? (Choose two.)",
+  "correct": [
+   "Identity verification",
+   "Logging of resets"
+  ],
+  "wrong": [
+   "Shared default password",
+   "No expiration on links",
+   "Verbal passwords"
+  ],
+  "ex": "Verify and log."
+ },
+ {
+  "q": "Which of the following is NOT a secure reset practice?",
+  "correct": [
+   "One shared default"
+  ],
+  "wrong": [
+   "Verify identity",
+   "Expire reset links",
+   "Force user change"
+  ],
+  "ex": "Shared defaults are insecure."
+ },
+ {
+  "q": "A user's child keeps triggering reset emails by guessing the login.\nWhich control helps MOST?",
+  "correct": [
+   "Enable MFA"
+  ],
+  "wrong": [
+   "Shorter password",
+   "No recovery email",
+   "Public password"
+  ],
+  "ex": "MFA blocks takeover attempts."
+ },
+ {
+  "q": "Which of the following describes knowledge-based authentication (KBA)?",
+  "correct": [
+   "Personal facts"
+  ],
+  "wrong": [
+   "Hardware tokens",
+   "Fingerprint scans",
+   "Smart cards"
+  ],
+  "ex": "KBA uses facts like past addresses."
+ },
+ {
+  "q": "A bank asks for a previous street address during a reset.\nWhich method is this?",
+  "correct": [
+   "KBA"
+  ],
+  "wrong": [
+   "Biometrics",
+   "Hardware key",
+   "Passkey"
+  ],
+  "ex": "Knowledge-based verification."
+ },
+ {
+  "q": "Which of the following describes reset brute-force protection?",
+  "correct": [
+   "Limits reset attempts"
+  ],
+  "wrong": [
+   "Allows unlimited tries",
+   "Shares codes",
+   "Disables logs"
+  ],
+  "ex": "Rate limits protect reset codes."
+ },
+ {
+  "q": "A tech handles a walk-in reset request.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Check photo ID",
+   "User sets it privately"
+  ],
+  "wrong": [
+   "Ask for the old password",
+   "Say the new password aloud",
+   "Write it on a note"
+  ],
+  "ex": "Verify identity and keep it private."
+ },
+ {
+  "q": "A remote worker forgets her password while traveling.\nWhich option is BEST?",
+  "correct": [
+   "SSPR with MFA"
+  ],
+  "wrong": [
+   "Ask a coworker",
+   "Use a shared login",
+   "Wait a month"
+  ],
+  "ex": "Secure self-service works anywhere."
+ },
+ {
+  "q": "Which of the following BEST summarizes secure resets?",
+  "correct": [
+   "Verify, change, log"
+  ],
+  "wrong": [
+   "Rush, share, skip",
+   "Guess, post, forget",
+   "Print, email, reuse"
+  ],
+  "ex": "Verify identity, force new password, log it."
+ },
+ {
+  "q": "A help desk agent realizes she reset the wrong user's password.\nWhich step is BEST?",
+  "correct": [
+   "Report and fix"
+  ],
+  "wrong": [
+   "Hide it",
+   "Ignore it",
+   "Share the password"
+  ],
+  "ex": "Correct and document errors."
+ },
+ {
+  "q": "Which of the following describes \"magic link\" sign-in?",
+  "correct": [
+   "Email login link"
+  ],
+  "wrong": [
+   "A printed code",
+   "A shared password",
+   "A Wi-Fi key"
+  ],
+  "ex": "Security depends on the email account."
+ },
+ {
+  "q": "A help desk tech is asked to reset a CEO's password by an email from an unknown address.\nWhich action is BEST?",
+  "correct": [
+   "Verify by phone"
+  ],
+  "wrong": [
+   "Reset and reply with it",
+   "Reset it to \"CEO2026!\"",
+   "Forward the email to all staff"
+  ],
+  "ex": "Verify through a known contact method."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes the least privilege model?",
+  "correct": [
+   "Giving each user only the minimum access needed for their job"
+  ],
+  "wrong": [
+   "Giving every user full administrator rights on all systems",
+   "Giving no access to anyone at any time",
+   "Giving access based only on how senior someone is"
+  ],
+  "ex": "Users get only what their job requires."
+ },
+ {
+  "q": "Which of the following BEST describes a permission?",
+  "correct": [
+   "An action that a user or group is allowed to take"
+  ],
+  "wrong": [
+   "A password a user types to sign in",
+   "A record of each time a user logs in",
+   "A network patch cable plugged into a switch"
+  ],
+  "ex": "Permissions define what users can do with resources."
+ },
+ {
+  "q": "A receptionist needs to read the visitor log but not change it.\nWhich permission fits BEST?",
+  "correct": [
+   "Read"
+  ],
+  "wrong": [
+   "Full control",
+   "Modify",
+   "Write and delete"
+  ],
+  "ex": "Read-only follows least privilege."
+ },
+ {
+  "q": "A new hire in sales is given access to HR, finance, and IT admin folders.\nWhich principle is violated?",
+  "correct": [
+   "Least privilege"
+  ],
+  "wrong": [
+   "Availability goals",
+   "Data redundancy",
+   "Non-repudiation"
+  ],
+  "ex": "Access should match job needs."
+ },
+ {
+  "q": "A student lists common NTFS permissions.\nWhich are standard permissions? (Choose two.)",
+  "correct": [
+   "Read",
+   "Modify"
+  ],
+  "wrong": [
+   "Authenticate",
+   "Encrypt",
+   "Audit"
+  ],
+  "ex": "Read, write, modify, full control, etc."
+ },
+ {
+  "q": "Which of the following describes \"full control\" permission?",
+  "correct": [
+   "Every action"
+  ],
+  "wrong": [
+   "Read only",
+   "Open only",
+   "View only"
+  ],
+  "ex": "Full control includes changing permissions."
+ },
+ {
+  "q": "A teacher should edit files in a shared folder but not change who has access.\nWhich permission fits BEST?",
+  "correct": [
+   "Modify"
+  ],
+  "wrong": [
+   "Full control",
+   "Read",
+   "No access"
+  ],
+  "ex": "Modify allows edits without permission changes."
+ },
+ {
+  "q": "Which of the following describes privilege creep?",
+  "correct": [
+   "Access piling up"
+  ],
+  "wrong": [
+   "A slow computer",
+   "A failing hard drive",
+   "A weak Wi-Fi signal"
+  ],
+  "ex": "Users gather rights as they change roles."
+ },
+ {
+  "q": "An employee who moved from finance to marketing still has finance access.\nWhich problem is this?",
+  "correct": [
+   "Privilege creep"
+  ],
+  "wrong": [
+   "Data integrity",
+   "Load balancing",
+   "Data redundancy"
+  ],
+  "ex": "Old rights weren't removed."
+ },
+ {
+  "q": "A company wants to catch leftover permissions after job changes.\nWhich practice is BEST?",
+  "correct": [
+   "Access reviews"
+  ],
+  "wrong": [
+   "Password expiration",
+   "Disk encryption",
+   "Antivirus scans"
+  ],
+  "ex": "Regular reviews remove unneeded rights."
+ },
+ {
+  "q": "An admin applies least privilege.\nWhich actions follow it? (Choose two.)",
+  "correct": [
+   "Remove unused rights",
+   "Use standard accounts daily"
+  ],
+  "wrong": [
+   "Give everyone admin rights",
+   "Share one admin login",
+   "Grant all folders by default"
+  ],
+  "ex": "Limit and remove unnecessary access."
+ },
+ {
+  "q": "Which of the following describes why admins should use a standard account for daily work?",
+  "correct": [
+   "Limits malware damage"
+  ],
+  "wrong": [
+   "Enables auto-login",
+   "Bypasses UAC prompts",
+   "Increases admin rights"
+  ],
+  "ex": "Malware runs with the user's rights."
+ },
+ {
+  "q": "Malware opened by a user with admin rights installs itself system-wide.\nWhich practice would have reduced the damage?",
+  "correct": [
+   "A standard account"
+  ],
+  "wrong": [
+   "A longer password",
+   "A bigger firewall",
+   "More frequent backups"
+  ],
+  "ex": "Standard accounts can't change system files."
+ },
+ {
+  "q": "Which of the following describes an access control list (ACL)?",
+  "correct": [
+   "A list that controls who can do what"
+  ],
+  "wrong": [
+   "A list of IP addresses used on a network",
+   "A list of passwords for each of the users",
+   "A list of log entries for a single folder"
+  ],
+  "ex": "ACLs list users and their permissions."
+ },
+ {
+  "q": "An admin checks which groups can open a payroll folder.\nWhich should the admin review?",
+  "correct": [
+   "The folder's ACL"
+  ],
+  "wrong": [
+   "The event log size",
+   "The printer queue",
+   "The password policy"
+  ],
+  "ex": "ACLs show permissions on the object."
+ },
+ {
+  "q": "Which of the following describes group-based permissions?",
+  "correct": [
+   "Rights are assigned to groups instead of each user"
+  ],
+  "wrong": [
+   "Rights are assigned to each device on the network",
+   "Rights are assigned to each cable in the room",
+   "Rights are assigned to each login session separately"
+  ],
+  "ex": "Assigning to groups simplifies management."
+ },
+ {
+  "q": "An admin must give 40 nurses the same chart access.\nWhich approach is MOST efficient?",
+  "correct": [
+   "Use a group"
+  ],
+  "wrong": [
+   "Edit each user",
+   "Share one login",
+   "Give full control"
+  ],
+  "ex": "Group permissions scale well."
+ },
+ {
+  "q": "A manager reviews authorization models.\nWhich are authorization approaches? (Choose two.)",
+  "correct": [
+   "Role-based access",
+   "Least privilege"
+  ],
+  "wrong": [
+   "Fingerprint scans",
+   "SMS codes",
+   "Smart card PINs"
+  ],
+  "ex": "These control what users may do."
+ },
+ {
+  "q": "Which of the following describes \"deny\" permissions?",
+  "correct": [
+   "A setting that blocks specific access even if other rules allow it"
+  ],
+  "wrong": [
+   "A setting that allows every action on a folder",
+   "A setting that speeds up access to the folder",
+   "A setting that encrypts the whole shared folder"
+  ],
+  "ex": "Explicit denies usually override allows."
+ },
+ {
+  "q": "A user is in two groups; one allows access to a folder and one explicitly denies it.\nWhat usually happens?",
+  "correct": [
+   "Access is denied"
+  ],
+  "wrong": [
+   "Access is granted",
+   "The folder is deleted",
+   "The user is promoted"
+  ],
+  "ex": "Explicit deny typically wins."
+ },
+ {
+  "q": "Which of the following describes need-to-know?",
+  "correct": [
+   "Users get access only when their job requires it"
+  ],
+  "wrong": [
+   "Users get access just because they are curious about it",
+   "Every staff member gets access to everything there",
+   "Users get access based on how senior they are"
+  ],
+  "ex": "Even authorized users see only what they need."
+ },
+ {
+  "q": "A cleared analyst asks to read files from a project she isn't on.\nWhich principle should deny the request?",
+  "correct": [
+   "Need-to-know"
+  ],
+  "wrong": [
+   "Availability",
+   "Redundancy",
+   "Compression"
+  ],
+  "ex": "Clearance alone isn't enough."
+ },
+ {
+  "q": "Which of the following describes the risk of everyone having admin rights?",
+  "correct": [
+   "Larger attack impact"
+  ],
+  "wrong": [
+   "Fewer software installs",
+   "Fewer help desk calls",
+   "Better security"
+  ],
+  "ex": "Any compromise gains full control."
+ },
+ {
+  "q": "A temp worker's contract ends today.\nWhich action is BEST?",
+  "correct": [
+   "Disable the account"
+  ],
+  "wrong": [
+   "Keep it active",
+   "Raise its rights",
+   "Share its password"
+  ],
+  "ex": "Remove access when no longer needed."
+ },
+ {
+  "q": "An IT team handles employee departures.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Disable accounts",
+   "Collect badges"
+  ],
+  "wrong": [
+   "Keep logins active",
+   "Share their passwords",
+   "Raise their rights"
+  ],
+  "ex": "Offboarding removes access."
+ },
+ {
+  "q": "Which of the following describes \"write\" permission?",
+  "correct": [
+   "Can change data"
+  ],
+  "wrong": [
+   "Can only view data",
+   "Can only list names",
+   "Can't open files"
+  ],
+  "ex": "Write allows creating or changing content."
+ },
+ {
+  "q": "Students should submit work to a folder but not see others' work.\nWhich setup fits BEST?",
+  "correct": [
+   "Write, no read"
+  ],
+  "wrong": [
+   "Full control for all",
+   "Read for everyone",
+   "No access at all"
+  ],
+  "ex": "A drop box allows submission only."
+ },
+ {
+  "q": "Which of the following describes separation of duties?",
+  "correct": [
+   "Splitting key tasks"
+  ],
+  "wrong": [
+   "One person does all",
+   "Sharing every login",
+   "Removing all logs"
+  ],
+  "ex": "No single person controls a whole sensitive process."
+ },
+ {
+  "q": "The same employee both creates vendors and approves payments to them.\nWhich control is missing?",
+  "correct": [
+   "Separation of duties"
+  ],
+  "wrong": [
+   "Network load balancing",
+   "Data compression",
+   "File hashing checks"
+  ],
+  "ex": "Splitting tasks prevents fraud."
+ },
+ {
+  "q": "A school sets lab permissions.\nWhich follow least privilege? (Choose two.)",
+  "correct": [
+   "No student installs",
+   "Teachers not admins"
+  ],
+  "wrong": [
+   "Students get admin rights",
+   "Everyone shares one admin",
+   "All folders are public"
+  ],
+  "ex": "Limit rights by role."
+ },
+ {
+  "q": "Which of the following describes just-in-time access?",
+  "correct": [
+   "Temporary elevation"
+  ],
+  "wrong": [
+   "Permanent admin",
+   "Shared passwords",
+   "No rights"
+  ],
+  "ex": "Elevation is granted briefly when needed."
+ },
+ {
+  "q": "A tech gets admin rights for two hours to install software, then they expire.\nWhich approach is this?",
+  "correct": [
+   "Just-in-time access"
+  ],
+  "wrong": [
+   "Privilege creep",
+   "Shared credentials",
+   "Public access"
+  ],
+  "ex": "Time-limited elevation reduces risk."
+ },
+ {
+  "q": "Which of the following describes UAC prompts in Windows?",
+  "correct": [
+   "Elevation approval"
+  ],
+  "wrong": [
+   "Wi-Fi passwords",
+   "Firewall prompts",
+   "Antivirus alerts"
+  ],
+  "ex": "UAC asks before admin-level changes."
+ },
+ {
+  "q": "A UAC prompt appears when a user opens a game she downloaded.\nWhich response is BEST if she didn't expect it?",
+  "correct": [
+   "Click No"
+  ],
+  "wrong": [
+   "Click Yes quickly",
+   "Disable UAC",
+   "Restart repeatedly"
+  ],
+  "ex": "Unexpected elevation may be malware."
+ },
+ {
+  "q": "Which of the following is NOT an authorization control?",
+  "correct": [
+   "A face scan"
+  ],
+  "wrong": [
+   "File permissions",
+   "Group membership",
+   "An access list"
+  ],
+  "ex": "Fingerprints authenticate."
+ },
+ {
+  "q": "An auditor checks permissions.\nWhich findings are risks? (Choose two.)",
+  "correct": [
+   "Ex-staff active",
+   "Everyone: full"
+  ],
+  "wrong": [
+   "Read-only rights for clerks",
+   "Group rights for teachers",
+   "MFA required for admins"
+  ],
+  "ex": "Stale accounts and open rights are risks."
+ },
+ {
+  "q": "A shared drive gives the \"Everyone\" group full control.\nWhich change is BEST?",
+  "correct": [
+   "Restrict groups"
+  ],
+  "wrong": [
+   "Keep it unchanged",
+   "Add more users to it",
+   "Remove all backups"
+  ],
+  "ex": "Restrict to those who need it."
+ },
+ {
+  "q": "Which of the following describes inheritance in permissions?",
+  "correct": [
+   "Child gets parent's rights"
+  ],
+  "wrong": [
+   "Parent gets child's rights",
+   "Files lose all rights",
+   "Rights are random"
+  ],
+  "ex": "Subfolders inherit by default."
+ },
+ {
+  "q": "A new subfolder inside \"HR\" automatically has HR's permissions.\nWhich concept explains this?",
+  "correct": [
+   "Inheritance"
+  ],
+  "wrong": [
+   "Encryption",
+   "Redundancy",
+   "Compression"
+  ],
+  "ex": "Permissions flow down."
+ },
+ {
+  "q": "Which of the following describes a guest account risk?",
+  "correct": [
+   "Untracked access"
+  ],
+  "wrong": [
+   "Faster user logins",
+   "Better audit logs",
+   "Stronger MFA prompts"
+  ],
+  "ex": "Generic guests reduce accountability."
+ },
+ {
+  "q": "A lab PC has the Guest account enabled with no password.\nWhich action is BEST?",
+  "correct": [
+   "Disable Guest"
+  ],
+  "wrong": [
+   "Leave it on",
+   "Make it admin",
+   "Post its name"
+  ],
+  "ex": "Unneeded accounts add risk."
+ },
+ {
+  "q": "A trainer defines authorization terms.\nWhich describe authorization? (Choose two.)",
+  "correct": [
+   "Granting permissions",
+   "Restricting resources"
+  ],
+  "wrong": [
+   "Scanning user faces",
+   "Typing user passwords",
+   "Reviewing login logs"
+  ],
+  "ex": "Authorization controls access after login."
+ },
+ {
+  "q": "Which of the following describes \"modify\" vs. \"full control\"?",
+  "correct": [
+   "Only full control sets rights"
+  ],
+  "wrong": [
+   "Modify can change all permissions",
+   "Both are read-only rights",
+   "Neither allows any edits"
+  ],
+  "ex": "Only full control changes permissions."
+ },
+ {
+  "q": "A help desk tech needs to reset passwords but nothing else in the directory.\nWhich approach is BEST?",
+  "correct": [
+   "Delegate that task only"
+  ],
+  "wrong": [
+   "Make the tech domain admin",
+   "Share the admin password",
+   "Give read-only access"
+  ],
+  "ex": "Delegation limits rights to the task."
+ },
+ {
+  "q": "Which of the following describes default-deny?",
+  "correct": [
+   "Block unless allowed"
+  ],
+  "wrong": [
+   "Allow unless blocked",
+   "Allow everything",
+   "Block nothing"
+  ],
+  "ex": "Access must be explicitly granted."
+ },
+ {
+  "q": "A new app grants no access until an admin assigns it.\nWhich model is this?",
+  "correct": [
+   "Default-deny"
+  ],
+  "wrong": [
+   "Default-allow",
+   "Open access",
+   "Shared access"
+  ],
+  "ex": "Safer starting point."
+ },
+ {
+  "q": "Which of the following BEST describes the goal of least privilege?",
+  "correct": [
+   "Limit damage"
+  ],
+  "wrong": [
+   "Speed up logins",
+   "Increase storage",
+   "Brighten screens"
+  ],
+  "ex": "Fewer rights mean less harm if misused."
+ },
+ {
+  "q": "An admin reviews a user's rights.\nWhich questions apply least privilege? (Choose two.)",
+  "correct": [
+   "Does the job need it?",
+   "Can it be temporary?"
+  ],
+  "wrong": [
+   "Is the user senior?",
+   "Does the user want it?",
+   "Is the user friendly?"
+  ],
+  "ex": "Need and duration drive decisions."
+ },
+ {
+  "q": "A manager asks IT to give his assistant his own email password to manage his calendar.\nWhich option is BEST?",
+  "correct": [
+   "Delegate calendar access"
+  ],
+  "wrong": [
+   "Share his password",
+   "Make her admin",
+   "Disable his MFA"
+  ],
+  "ex": "Delegation avoids sharing credentials."
+ },
+ {
+  "q": "Which of the following describes a privileged account?",
+  "correct": [
+   "An account with admin rights that can change system settings"
+  ],
+  "wrong": [
+   "A temporary guest account given to a visitor",
+   "A shared account used only for office printers",
+   "A disabled account left over from an old employee"
+  ],
+  "ex": "Admin accounts need extra protection."
+ }
+]

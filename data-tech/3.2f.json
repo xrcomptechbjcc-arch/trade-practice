@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes access control in an operating system?",
+  "correct": [
+   "Limiting who can use resources"
+  ],
+  "wrong": [
+   "Speeding up the computer's processor",
+   "Choosing the default web browser",
+   "Managing device drivers"
+  ],
+  "ex": "Access control decides which users can log in and use files, apps, and settings."
+ },
+ {
+  "q": "Which of the following describes authentication?",
+  "correct": [
+   "Proving that you are who you claim to be"
+  ],
+  "wrong": [
+   "Deciding what you are allowed to access",
+   "Recording what you did for review later",
+   "Encrypting the data on a hard drive"
+  ],
+  "ex": "Authentication verifies identity, such as with a password or fingerprint."
+ },
+ {
+  "q": "Which of the following describes authorization?",
+  "correct": [
+   "Deciding what a user may access"
+  ],
+  "wrong": [
+   "Proving a user's identity first",
+   "Logging a user's actions",
+   "Backing up a user's files"
+  ],
+  "ex": "Authorization grants permissions after a user is authenticated."
+ },
+ {
+  "q": "A student logs in with her password and then can open her class folder but not the teachers' folder.\nWhich step limits her to her class folder?",
+  "correct": [
+   "Authorization"
+  ],
+  "wrong": [
+   "Authentication",
+   "Compression",
+   "Defragmentation"
+  ],
+  "ex": "Authorization decides what an authenticated user can access."
+ },
+ {
+  "q": "A technician lists authentication methods.\nWhich are authentication methods? (Choose two.)",
+  "correct": [
+   "Password",
+   "Fingerprint"
+  ],
+  "wrong": [
+   "Username",
+   "Group policy",
+   "File extension"
+  ],
+  "ex": "Passwords and biometrics prove identity."
+ },
+ {
+  "q": "Which of the following describes multifactor authentication (MFA)?",
+  "correct": [
+   "Using two or more different types of proof together"
+  ],
+  "wrong": [
+   "Using one very long and complex password",
+   "Entering the same password a second time",
+   "Writing the password on a sheet of paper"
+  ],
+  "ex": "MFA combines factors such as something you know, have, or are."
+ },
+ {
+  "q": "A company wants logins to require a password and a code from a phone app.\nWhich security feature is this?",
+  "correct": [
+   "MFA"
+  ],
+  "wrong": [
+   "Disk quotas",
+   "File compression",
+   "RAID 1"
+  ],
+  "ex": "Combining a password with a code is multifactor authentication."
+ },
+ {
+  "q": "A student matches authentication factors.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Know: a PIN",
+   "Are: a fingerprint"
+  ],
+  "wrong": [
+   "Something you have: a password",
+   "Something you are: a smart card",
+   "Something you know: a face scan"
+  ],
+  "ex": "PINs are knowledge factors, and fingerprints are inherence factors."
+ },
+ {
+  "q": "Which of the following describes a standard user account?",
+  "correct": [
+   "An account with limited rights for daily work"
+  ],
+  "wrong": [
+   "An account that has full admin rights",
+   "An account that never needs a password",
+   "An account for the OS kernel only"
+  ],
+  "ex": "Standard users can't make system-wide changes without approval."
+ },
+ {
+  "q": "Which of the following describes an administrator account?",
+  "correct": [
+   "Full system control"
+  ],
+  "wrong": [
+   "An account that can only browse",
+   "An account with no permissions",
+   "An account that can't log in"
+  ],
+  "ex": "Admins can install software and change system settings."
+ },
+ {
+  "q": "An office manager wants staff to use PCs daily but not install software.\nWhich account type should staff get?",
+  "correct": [
+   "Standard user"
+  ],
+  "wrong": [
+   "Administrator",
+   "Domain admin",
+   "Root"
+  ],
+  "ex": "Standard accounts limit system changes."
+ },
+ {
+  "q": "Which of the following BEST describes least privilege for OS accounts?",
+  "correct": [
+   "Giving only needed access"
+  ],
+  "wrong": [
+   "Giving everyone admin access",
+   "Giving no one any access",
+   "Giving access only on Fridays"
+  ],
+  "ex": "Least privilege reduces risk from mistakes and malware."
+ },
+ {
+  "q": "A technician logs in as administrator for all daily work, including email.\nWhich risk does this create?",
+  "correct": [
+   "Malware gets admin rights"
+  ],
+  "wrong": [
+   "Email messages send faster",
+   "Files become smaller",
+   "Updates install faster"
+  ],
+  "ex": "Using admin rights daily increases the damage malware can do."
+ },
+ {
+  "q": "A school sets up accounts for lab PCs.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Students get standard",
+   "Admins get separate logins"
+  ],
+  "wrong": [
+   "Everyone shares one admin login",
+   "Passwords are posted on walls",
+   "Guest accounts have admin rights"
+  ],
+  "ex": "Separate, least-privilege accounts improve security."
+ },
+ {
+  "q": "Which Windows feature prompts before changes that need admin rights?",
+  "correct": [
+   "UAC"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "Task Scheduler",
+   "File History"
+  ],
+  "ex": "UAC asks for approval or credentials for admin actions."
+ },
+ {
+  "q": "A standard user tries to install a printer driver and sees a prompt asking for an admin password.\nWhich feature caused this?",
+  "correct": [
+   "UAC"
+  ],
+  "wrong": [
+   "RAID",
+   "DHCP",
+   "NTFS compression"
+  ],
+  "ex": "UAC requires admin credentials for system changes."
+ },
+ {
+  "q": "Which of the following describes a guest account?",
+  "correct": [
+   "A limited, temporary login for occasional visitors"
+  ],
+  "wrong": [
+   "An account that has full admin rights",
+   "An account for the IT manager only",
+   "An account used to install device drivers"
+  ],
+  "ex": "Guest accounts give limited, temporary access."
+ },
+ {
+  "q": "Which Linux account has full system control?",
+  "correct": [
+   "root"
+  ],
+  "wrong": [
+   "guest",
+   "user",
+   "nobody"
+  ],
+  "ex": "The root account has unrestricted access."
+ },
+ {
+  "q": "A Linux admin needs to run one command with admin rights from her normal account.\nWhich command prefix is BEST?",
+  "correct": [
+   "sudo"
+  ],
+  "wrong": [
+   "cd",
+   "ls",
+   "chmod"
+  ],
+  "ex": "sudo runs a command with elevated privileges."
+ },
+ {
+  "q": "A technician is hardening user accounts.\nWhich steps improve security? (Choose two.)",
+  "correct": [
+   "Strong passwords",
+   "Account lockout"
+  ],
+  "wrong": [
+   "Disable all passwords",
+   "Share admin logins",
+   "Remove the lock screen"
+  ],
+  "ex": "Strong passwords and lockout policies protect accounts."
+ },
+ {
+  "q": "Which of the following describes account lockout?",
+  "correct": [
+   "Blocking sign-in after too many failed guesses"
+  ],
+  "wrong": [
+   "Locking the computer case shut",
+   "Locking a file for editing",
+   "Locking the printer tray"
+  ],
+  "ex": "Lockout stops repeated password guessing."
+ },
+ {
+  "q": "An attacker tries hundreds of passwords against a user account.\nWhich policy BEST stops this?",
+  "correct": [
+   "Account lockout"
+  ],
+  "wrong": [
+   "Disk quotas",
+   "File extensions",
+   "Password history"
+  ],
+  "ex": "Lockout blocks the account after several failed attempts."
+ },
+ {
+  "q": "Which of the following describes a screen lock?",
+  "correct": [
+   "Requiring the user to sign in again to resume"
+  ],
+  "wrong": [
+   "Turning off the power to the monitor",
+   "Encrypting the whole drive with a key",
+   "Deleting the user's open session and files"
+  ],
+  "ex": "Screen locks protect unattended devices."
+ },
+ {
+  "q": "A nurse walks away from a shared workstation with patient records open.\nWhich habit BEST protects the data?",
+  "correct": [
+   "Lock the screen"
+  ],
+  "wrong": [
+   "Turn off the monitor",
+   "Close the email app",
+   "Mute the speakers"
+  ],
+  "ex": "Locking (Windows+L) prevents others from viewing or using the session."
+ },
+ {
+  "q": "Which Windows shortcut locks the screen?",
+  "correct": [
+   "Windows+L"
+  ],
+  "wrong": [
+   "Windows+D",
+   "Alt+Tab",
+   "Ctrl+C"
+  ],
+  "ex": "Windows+L locks the session."
+ },
+ {
+  "q": "A student lists biometric authentication methods.\nWhich are biometric methods? (Choose two.)",
+  "correct": [
+   "Fingerprint",
+   "Face scan"
+  ],
+  "wrong": [
+   "Smart card",
+   "Four-digit PIN",
+   "Typed password"
+  ],
+  "ex": "Biometrics use physical traits."
+ },
+ {
+  "q": "Which of the following describes Windows Hello?",
+  "correct": [
+   "Face, fingerprint, or PIN"
+  ],
+  "wrong": [
+   "A greeting screen with no security",
+   "A chat app for Windows users",
+   "A tool to format drives"
+  ],
+  "ex": "Windows Hello provides biometric and PIN sign-in."
+ },
+ {
+  "q": "A user wants a faster way to sign in to her laptop than typing a long password.\nWhich option is BEST?",
+  "correct": [
+   "Windows Hello"
+  ],
+  "wrong": [
+   "Disable the password",
+   "Share the password",
+   "Write it on the screen"
+  ],
+  "ex": "Windows Hello is convenient and secure."
+ },
+ {
+  "q": "Which of the following describes file permissions as access control?",
+  "correct": [
+   "Rules that control who can use which files"
+  ],
+  "wrong": [
+   "Labels that show what type each file is",
+   "Settings that shrink files to save space",
+   "Copies of the files kept in the cloud"
+  ],
+  "ex": "Permissions grant or deny read, write, and execute access."
+ },
+ {
+  "q": "A shared folder should be readable by all staff but editable only by managers.\nWhich setup is BEST?",
+  "correct": [
+   "Staff Read, managers Modify"
+  ],
+  "wrong": [
+   "Full control for everyone",
+   "No access for anyone at all",
+   "Modify for everyone"
+  ],
+  "ex": "Assign permissions by role."
+ },
+ {
+  "q": "A technician audits access on a server.\nWhich items should be reviewed? (Choose two.)",
+  "correct": [
+   "Admin rights",
+   "Permissions"
+  ],
+  "wrong": [
+   "Drive letters",
+   "Installed fonts",
+   "Wallpaper choices"
+  ],
+  "ex": "Admin rights and permissions determine access."
+ },
+ {
+  "q": "Which of the following describes auditing in access control?",
+  "correct": [
+   "Recording who did what"
+  ],
+  "wrong": [
+   "Deleting old user accounts",
+   "Compressing log files",
+   "Changing passwords daily"
+  ],
+  "ex": "Audit logs track access and changes for review."
+ },
+ {
+  "q": "A school wants to know who deleted a file from a shared drive.\nWhich feature helps MOST?",
+  "correct": [
+   "Audit logging"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "Disk quotas",
+   "File compression"
+  ],
+  "ex": "Audit logs record file access and deletion."
+ },
+ {
+  "q": "Which of the following describes role-based access control?",
+  "correct": [
+   "Access is granted based on a person's job role"
+  ],
+  "wrong": [
+   "Access based on the type of device used",
+   "Access based on the time of the login",
+   "Access granted to anyone who requests it"
+  ],
+  "ex": "Users get permissions through their roles."
+ },
+ {
+  "q": "A new accountant joins and needs the same access as other accountants.\nWhich approach is MOST efficient?",
+  "correct": [
+   "Add her to the Accounting group"
+  ],
+  "wrong": [
+   "Copy the admin's password",
+   "Give her Full control everywhere",
+   "Create permissions file by file"
+  ],
+  "ex": "Group or role membership grants consistent access."
+ },
+ {
+  "q": "A student lists account types in Windows.\nWhich are Windows account types? (Choose two.)",
+  "correct": [
+   "Administrator",
+   "Standard user"
+  ],
+  "wrong": [
+   "Root kernel",
+   "Power user",
+   "Domain controller"
+  ],
+  "ex": "Windows uses Administrator and Standard accounts."
+ },
+ {
+  "q": "Which of the following BEST describes a password policy?",
+  "correct": [
+   "Password strength rules"
+  ],
+  "wrong": [
+   "A list of all users' passwords",
+   "A note with the admin password",
+   "A tool that deletes passwords"
+  ],
+  "ex": "Policies set length, complexity, and history rules."
+ },
+ {
+  "q": "Users keep choosing passwords like \"123456.\"\nWhich change is BEST?",
+  "correct": [
+   "Enforce a policy"
+  ],
+  "wrong": [
+   "Remove all passwords",
+   "Post passwords publicly",
+   "Use one shared password"
+  ],
+  "ex": "Policies require stronger passwords."
+ },
+ {
+  "q": "Which of the following is the STRONGEST password?",
+  "correct": [
+   "Blue!River7Lamp#Quiet"
+  ],
+  "wrong": [
+   "passwordpassword12345",
+   "JohnSmith19850412",
+   "qwertyuiopasdfghjkl"
+  ],
+  "ex": "Long passphrases with mixed characters are strongest."
+ },
+ {
+  "q": "An employee leaves the company.\nWhich action is BEST for her account?",
+  "correct": [
+   "Disable it right away"
+  ],
+  "wrong": [
+   "Leave it active forever",
+   "Share it with coworkers",
+   "Give it admin rights"
+  ],
+  "ex": "Disabling departed users' accounts prevents misuse."
+ },
+ {
+  "q": "A technician sets up a shared family PC.\nWhich choices improve access control? (Choose two.)",
+  "correct": [
+   "Separate accounts",
+   "Parental controls"
+  ],
+  "wrong": [
+   "One shared admin account",
+   "No passwords at all",
+   "Kids with admin rights"
+  ],
+  "ex": "Separate accounts and parental controls protect users and data."
+ },
+ {
+  "q": "Which of the following describes parental controls?",
+  "correct": [
+   "Limits for children"
+  ],
+  "wrong": [
+   "Tools to fix printers",
+   "Tools to format drives",
+   "Tools to update drivers"
+  ],
+  "ex": "Parental controls restrict content, apps, and screen time."
+ },
+ {
+  "q": "A parent wants to block certain websites and limit screen time on a child's account.\nWhich feature is BEST?",
+  "correct": [
+   "Parental controls"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "RAID 1 mirroring",
+   "Task Manager limits"
+  ],
+  "ex": "Parental controls manage content and time limits."
+ },
+ {
+  "q": "Which of the following is NOT an access control method?",
+  "correct": [
+   "Changing wallpaper"
+  ],
+  "wrong": [
+   "Requiring a password",
+   "Setting file permissions",
+   "Using MFA"
+  ],
+  "ex": "Wallpaper doesn't control access."
+ },
+ {
+  "q": "A technician wants admin actions on a server to require a second approval step.\nWhich approach fits BEST?",
+  "correct": [
+   "Require admin MFA"
+  ],
+  "wrong": [
+   "Remove admin passwords",
+   "Share the admin account",
+   "Disable logging"
+  ],
+  "ex": "MFA adds protection for powerful accounts."
+ },
+ {
+  "q": "Which of the following BEST describes single sign-on (SSO)?",
+  "correct": [
+   "One login for many services"
+  ],
+  "wrong": [
+   "One password for every user",
+   "One computer for many users",
+   "One printer for many offices"
+  ],
+  "ex": "SSO lets users authenticate once to access multiple apps."
+ },
+ {
+  "q": "Teachers complain about logging in separately to email, grades, and files.\nWhich solution helps MOST?",
+  "correct": [
+   "Single sign-on"
+  ],
+  "wrong": [
+   "Weaker passwords",
+   "Shared accounts",
+   "No passwords"
+  ],
+  "ex": "SSO reduces repeated logins securely."
+ },
+ {
+  "q": "Which of the following describes the purpose of the lock screen on a phone?",
+  "correct": [
+   "Preventing unauthorized use"
+  ],
+  "wrong": [
+   "Increasing battery capacity",
+   "Encrypting phone calls",
+   "Blocking spam texts"
+  ],
+  "ex": "A lock screen with a PIN or biometrics protects the device."
+ },
+ {
+  "q": "A user secures her phone.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "A strong passcode",
+   "Quick auto-lock"
+  ],
+  "wrong": [
+   "No lock screen",
+   "A passcode of 1111",
+   "Sharing the passcode"
+  ],
+  "ex": "Strong passcodes and auto-lock protect phones."
+ },
+ {
+  "q": "A help desk tech wants to confirm a caller's identity before resetting her password.\nWhich step is this?",
+  "correct": [
+   "Authentication"
+  ],
+  "wrong": [
+   "Authorization",
+   "File compression",
+   "Formatting"
+  ],
+  "ex": "Verifying identity before acting is authentication."
+ }
+]

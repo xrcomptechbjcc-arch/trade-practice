@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a non-relational (NoSQL) database?",
+  "correct": [
+   "A database that doesn't use fixed, related tables"
+  ],
+  "wrong": [
+   "A database made only of linked SQL tables",
+   "A database that is stored only on paper",
+   "A database that can't store any data"
+  ],
+  "ex": "NoSQL databases use flexible models like key/value or documents."
+ },
+ {
+  "q": "Which of the following BEST describes a key/value database?",
+  "correct": [
+   "Data stored as unique keys with values"
+  ],
+  "wrong": [
+   "Data stored as linked tables with joins",
+   "Data stored on printed paper index cards",
+   "Data that is stored as images only"
+  ],
+  "ex": "Each key maps to a value, like a dictionary."
+ },
+ {
+  "q": "Which of the following BEST describes a document database?",
+  "correct": [
+   "A database that stores flexible, JSON-like documents"
+  ],
+  "wrong": [
+   "Data stored only as scanned paper pages",
+   "Data that's stored only in fixed-column tables",
+   "Data that's stored as audio files only"
+  ],
+  "ex": "Document stores hold JSON-like records that can vary."
+ },
+ {
+  "q": "A student lists NoSQL types.\nWhich are NoSQL models? (Choose two.)",
+  "correct": [
+   "Key/value",
+   "Document"
+  ],
+  "wrong": [
+   "Spreadsheet tab",
+   "Printer queue",
+   "Disk partition"
+  ],
+  "ex": "Key/value and document are common NoSQL models."
+ },
+ {
+  "q": "An app stores user session data by session ID and retrieves it very quickly.\nWhich database type fits BEST?",
+  "correct": [
+   "Key/value"
+  ],
+  "wrong": [
+   "Relational",
+   "Ledger",
+   "CSV"
+  ],
+  "ex": "Fast lookups by key suit key/value stores."
+ },
+ {
+  "q": "A blog stores posts with varying fields such as tags, images, and comments in JSON.\nWhich database type fits BEST?",
+  "correct": [
+   "Document"
+  ],
+  "wrong": [
+   "Key/value",
+   "Flat file",
+   "Binder"
+  ],
+  "ex": "Document databases handle flexible JSON."
+ },
+ {
+  "q": "A student lists NoSQL products.\nWhich are NoSQL databases? (Choose two.)",
+  "correct": [
+   "MongoDB",
+   "Redis"
+  ],
+  "wrong": [
+   "Microsoft Excel",
+   "Windows Notepad",
+   "Adobe Reader"
+  ],
+  "ex": "MongoDB is a document store; Redis is key/value."
+ },
+ {
+  "q": "Which of the following is an advantage of NoSQL databases?",
+  "correct": [
+   "Flexible schema"
+  ],
+  "wrong": [
+   "Required fixed tables",
+   "No ability to scale",
+   "No way to store JSON"
+  ],
+  "ex": "NoSQL allows varied data shapes."
+ },
+ {
+  "q": "Which of the following is MOST likely a trade-off of NoSQL compared to relational?",
+  "correct": [
+   "Weaker relationships"
+  ],
+  "wrong": [
+   "No ability to store data",
+   "Requires printing data",
+   "Can only store numbers"
+  ],
+  "ex": "Joins and constraints are less central in NoSQL."
+ },
+ {
+  "q": "A startup's product data changes shape often as new features are added.\nWhich database model is MOST flexible?",
+  "correct": [
+   "A document database with a flexible schema"
+  ],
+  "wrong": [
+   "A strict relational schema",
+   "A flat paper file",
+   "A fixed-width text file"
+  ],
+  "ex": "Documents adapt to changing fields."
+ },
+ {
+  "q": "Which of the following describes horizontal scaling?",
+  "correct": [
+   "Adding more servers"
+  ],
+  "wrong": [
+   "Adding RAM to one server",
+   "Adding faster disks",
+   "Adding a bigger CPU"
+  ],
+  "ex": "Many NoSQL databases scale out across servers."
+ },
+ {
+  "q": "A gaming company handles millions of players by adding servers to its NoSQL cluster.\nWhich scaling approach is this?",
+  "correct": [
+   "Horizontal scaling"
+  ],
+  "wrong": [
+   "Vertical scaling only",
+   "Database normalization",
+   "Data replication only"
+  ],
+  "ex": "Scaling out adds machines."
+ },
+ {
+  "q": "Which of the following describes vertical scaling?",
+  "correct": [
+   "Adding power to one server"
+  ],
+  "wrong": [
+   "Adding more servers to a cluster",
+   "Splitting data across nodes",
+   "Adding more replicas"
+  ],
+  "ex": "Scaling up adds CPU or RAM to one machine."
+ },
+ {
+  "q": "A student compares relational and NoSQL.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Relational: fixed schemas",
+   "NoSQL: flexible"
+  ],
+  "wrong": [
+   "NoSQL always requires SQL joins",
+   "Relational can't use keys",
+   "Both are flat files"
+  ],
+  "ex": "Schemas differ between models."
+ },
+ {
+  "q": "Which of the following describes a document in a document database?",
+  "correct": [
+   "A JSON-like record that can hold nested fields"
+  ],
+  "wrong": [
+   "A Word file saved on a desktop",
+   "A row stored in a SQL table",
+   "A scanned PDF file and nothing more"
+  ],
+  "ex": "Documents hold all data for one item."
+ },
+ {
+  "q": "A document stores a customer's name plus an embedded list of addresses.\nWhich feature does this show?",
+  "correct": [
+   "Nested data"
+  ],
+  "wrong": [
+   "A relational join",
+   "A foreign key constraint",
+   "A flat CSV row"
+  ],
+  "ex": "Documents can embed related data."
+ },
+ {
+  "q": "Which of the following describes a key in a key/value store?",
+  "correct": [
+   "A value's ID"
+  ],
+  "wrong": [
+   "A physical server key",
+   "A password for the store",
+   "A column heading"
+  ],
+  "ex": "Keys locate values."
+ },
+ {
+  "q": "A cache stores \"user:1001\" → \"{\"name\":\"Ana\"}\".\nWhich part is the key?",
+  "correct": [
+   "user:1001"
+  ],
+  "wrong": [
+   "{\"name\":\"Ana\"}",
+   "name",
+   "Ana"
+  ],
+  "ex": "The key identifies the stored value."
+ },
+ {
+  "q": "Which of the following is a common use for key/value databases?",
+  "correct": [
+   "Caching"
+  ],
+  "wrong": [
+   "Joins",
+   "Printing",
+   "Drivers"
+  ],
+  "ex": "Key/value stores are fast caches."
+ },
+ {
+  "q": "A website caches product pages in memory for fast repeat visits.\nWhich database type is MOST likely used?",
+  "correct": [
+   "Key/value store"
+  ],
+  "wrong": [
+   "Relational with joins",
+   "Paper files",
+   "Flat CSV"
+  ],
+  "ex": "Key/value stores like Redis are common caches."
+ },
+ {
+  "q": "A team picks a database.\nWhen is NoSQL a good choice? (Choose two.)",
+  "correct": [
+   "Rapidly changing data shapes",
+   "Massive horizontal scale"
+  ],
+  "wrong": [
+   "Strict multi-table integrity needs",
+   "Complex joins everywhere",
+   "A tiny list of five items"
+  ],
+  "ex": "NoSQL fits flexible, large-scale needs."
+ },
+ {
+  "q": "Which of the following describes eventual consistency?",
+  "correct": [
+   "Copies of the data become consistent over time"
+  ],
+  "wrong": [
+   "Data is identical everywhere at every instant",
+   "The data never becomes consistent at all",
+   "Data is printed in a consistent format"
+  ],
+  "ex": "Some NoSQL systems allow brief differences between replicas."
+ },
+ {
+  "q": "A social media \"like\" count differs for a few seconds between users in different regions.\nWhich concept explains this?",
+  "correct": [
+   "Eventual"
+  ],
+  "wrong": [
+   "Strict atomicity",
+   "Strong consistency",
+   "Isolation"
+  ],
+  "ex": "Replicas catch up shortly."
+ },
+ {
+  "q": "Which of the following describes a collection in a document database?",
+  "correct": [
+   "Grouped documents"
+  ],
+  "wrong": [
+   "Related tables",
+   "Index lists",
+   "Schema groups"
+  ],
+  "ex": "Collections are like tables for documents."
+ },
+ {
+  "q": "A MongoDB database stores all user documents in a \"users\" group.\nWhich term describes that group?",
+  "correct": [
+   "A collection"
+  ],
+  "wrong": [
+   "A row",
+   "A column",
+   "A schema file only"
+  ],
+  "ex": "Collections group documents."
+ },
+ {
+  "q": "Which of the following is NOT a NoSQL model?",
+  "correct": [
+   "Relational"
+  ],
+  "wrong": [
+   "Key/value",
+   "Document",
+   "Graph model"
+  ],
+  "ex": "Relational is the SQL model."
+ },
+ {
+  "q": "A student lists examples of document data.\nWhich fit document databases? (Choose two.)",
+  "correct": [
+   "User profiles with varied fields",
+   "Product catalogs with flexible specs"
+  ],
+  "wrong": [
+   "Strict accounting ledgers needing joins",
+   "Paper invoices only",
+   "Printer queues"
+  ],
+  "ex": "Varied records suit documents."
+ },
+ {
+  "q": "A bank needs strict transactions across many related tables.\nWhich database type is typically preferred?",
+  "correct": [
+   "Relational"
+  ],
+  "wrong": [
+   "Key/value",
+   "Flat file",
+   "Ledger"
+  ],
+  "ex": "Relational databases excel at strict integrity."
+ },
+ {
+  "q": "Which of the following describes schema-less?",
+  "correct": [
+   "No fixed structure"
+  ],
+  "wrong": [
+   "No data at all",
+   "No way to read data",
+   "No storage needed"
+  ],
+  "ex": "Records can have different fields."
+ },
+ {
+  "q": "Two documents in the same collection have different fields.\nWhich BEST explains why this is allowed?",
+  "correct": [
+   "Flexible schema"
+  ],
+  "wrong": [
+   "The database is broken",
+   "The data is printed",
+   "The data is relational"
+  ],
+  "ex": "Document stores allow variation."
+ },
+ {
+  "q": "Which of the following describes a graph database?",
+  "correct": [
+   "Data stored as nodes connected by relationships"
+  ],
+  "wrong": [
+   "Data that is shown as bar charts",
+   "Data that is printed out as graphs",
+   "Data that is stored in tables only"
+  ],
+  "ex": "Graph databases model connections, like social networks."
+ },
+ {
+  "q": "A social app needs to find friends-of-friends quickly.\nWhich NoSQL type fits BEST?",
+  "correct": [
+   "A graph database"
+  ],
+  "wrong": [
+   "A key/value cache",
+   "A flat file",
+   "A printer queue"
+  ],
+  "ex": "Graph databases excel at relationships."
+ },
+ {
+  "q": "A student matches NoSQL types to uses.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "KV: session cache",
+   "Doc: user profiles"
+  ],
+  "wrong": [
+   "Key/value: complex joins",
+   "Document: CPU instructions",
+   "Graph: printer drivers"
+  ],
+  "ex": "Each model fits certain uses."
+ },
+ {
+  "q": "Which of the following describes querying a key/value store?",
+  "correct": [
+   "Lookup by key"
+  ],
+  "wrong": [
+   "Running complex SQL joins",
+   "Scanning every value",
+   "Graph traversal"
+  ],
+  "ex": "Lookups are by key."
+ },
+ {
+  "q": "A developer needs to find all users in Texas in a pure key/value store keyed by user ID.\nWhich challenge is MOST likely?",
+  "correct": [
+   "Searching by value is hard without a key"
+  ],
+  "wrong": [
+   "Keys can't be stored in the database",
+   "Values can't be stored as any text",
+   "The data store can't run at all"
+  ],
+  "ex": "Key/value stores are optimized for key lookups."
+ },
+ {
+  "q": "Which of the following describes JSON's role in document databases?",
+  "correct": [
+   "Document format"
+  ],
+  "wrong": [
+   "Wireless protocol",
+   "Printer language",
+   "File system"
+  ],
+  "ex": "Many document stores use JSON-like formats."
+ },
+ {
+  "q": "A mobile app syncs flexible JSON records to a cloud database.\nWhich database type is MOST likely?",
+  "correct": [
+   "Document database"
+  ],
+  "wrong": [
+   "Relational-only database",
+   "Paper archive",
+   "CSV file"
+  ],
+  "ex": "JSON fits document stores."
+ },
+ {
+  "q": "Which of the following BEST summarizes NoSQL?",
+  "correct": [
+   "Flexible, scalable models"
+  ],
+  "wrong": [
+   "Strict tables with joins only",
+   "Paper files and folders",
+   "Printed spreadsheets"
+  ],
+  "ex": "NoSQL covers key/value, document, and more."
+ },
+ {
+  "q": "A team evaluates NoSQL.\nWhich concerns should be reviewed? (Choose two.)",
+  "correct": [
+   "Consistency",
+   "Query patterns"
+  ],
+  "wrong": [
+   "Server hardware brand",
+   "Table naming style",
+   "Report fonts"
+  ],
+  "ex": "Query patterns and consistency matter."
+ },
+ {
+  "q": "An e-commerce site uses a relational database for orders and a key/value store for shopping cart sessions.\nWhich approach is this?",
+  "correct": [
+   "Mixed databases"
+  ],
+  "wrong": [
+   "Using only one flat file",
+   "Using only paper",
+   "Using no database"
+  ],
+  "ex": "Systems often combine models."
+ },
+ {
+  "q": "Which of the following describes a value in a key/value store?",
+  "correct": [
+   "Data under a key"
+  ],
+  "wrong": [
+   "The price of the database",
+   "The server's IP address",
+   "The column name"
+  ],
+  "ex": "Values can be strings, numbers, or objects."
+ },
+ {
+  "q": "A leaderboard stores \"player42\" → 9800 points.\nWhich part is the value?",
+  "correct": [
+   "9800"
+  ],
+  "wrong": [
+   "player42",
+   "leaderboard",
+   "points column"
+  ],
+  "ex": "The score is the stored value."
+ },
+ {
+  "q": "Which of the following describes denormalization in NoSQL?",
+  "correct": [
+   "Embedding related data"
+  ],
+  "wrong": [
+   "Splitting data into many linked tables",
+   "Printing data normally",
+   "Deleting duplicate servers"
+  ],
+  "ex": "NoSQL often embeds data to avoid joins."
+ },
+ {
+  "q": "A document embeds a customer's recent orders instead of using a separate Orders table.\nWhich design choice is this?",
+  "correct": [
+   "Denormalization"
+  ],
+  "wrong": [
+   "Normalization",
+   "Defragmentation",
+   "Encryption"
+  ],
+  "ex": "Embedding duplicates some data for speed."
+ },
+ {
+  "q": "Which of the following is MOST likely stored well in a key/value store?",
+  "correct": [
+   "User session tokens"
+  ],
+  "wrong": [
+   "Complex accounting joins",
+   "Printed reports",
+   "Paper receipts"
+  ],
+  "ex": "Simple key lookups fit sessions."
+ },
+ {
+  "q": "A student lists traits of document databases.\nWhich are traits? (Choose two.)",
+  "correct": [
+   "Flexible fields",
+   "Nested data"
+  ],
+  "wrong": [
+   "Mandatory fixed columns",
+   "No way to store text",
+   "Only numeric values"
+  ],
+  "ex": "Documents are flexible and nested."
+ },
+ {
+  "q": "A developer chooses MongoDB for a content app with varied article formats.\nWhich database model is she using?",
+  "correct": [
+   "Document"
+  ],
+  "wrong": [
+   "Relational",
+   "Key/value only",
+   "Flat file"
+  ],
+  "ex": "MongoDB is a document store."
+ },
+ {
+  "q": "Which of the following describes NoSQL's typical scaling advantage?",
+  "correct": [
+   "Scaling out"
+  ],
+  "wrong": [
+   "Using only one tiny server",
+   "Strict table schemas",
+   "Built-in SQL joins"
+  ],
+  "ex": "Horizontal scaling suits large workloads."
+ },
+ {
+  "q": "A ride-sharing app stores each driver's current location by driver ID and updates it every few seconds.\nWhich database type fits BEST?",
+  "correct": [
+   "Key/value"
+  ],
+  "wrong": [
+   "CSV",
+   "Paper log",
+   "Printed map"
+  ],
+  "ex": "Fast key-based updates fit key/value stores."
+ },
+ {
+  "q": "Which of the following describes \"NoSQL\"?",
+  "correct": [
+   "\"Not only SQL\" databases"
+  ],
+  "wrong": [
+   "Databases that ban data",
+   "Databases with no storage",
+   "Databases on paper"
+  ],
+  "ex": "NoSQL means non-relational models."
+ }
+]

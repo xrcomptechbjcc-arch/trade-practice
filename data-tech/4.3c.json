@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes a function?",
+  "correct": [
+   "A named, reusable block of code that does a task"
+  ],
+  "wrong": [
+   "A single value that never changes at all",
+   "A comment that explains how a program works",
+   "A list of values stored in order"
+  ],
+  "ex": "Functions group code that performs a task and can be called many times."
+ },
+ {
+  "q": "A program calculates sales tax in 15 different places using the same steps.\nWhich improvement is BEST?",
+  "correct": [
+   "Make one function"
+  ],
+  "wrong": [
+   "Copy the steps 15 more times",
+   "Delete the tax calculations",
+   "Turn the steps into comments"
+  ],
+  "ex": "Functions remove repeated code."
+ },
+ {
+  "q": "Which of the following describes a parameter?",
+  "correct": [
+   "An input value that a function accepts when it's called"
+  ],
+  "wrong": [
+   "An output that is printed on paper",
+   "A file in which a function is saved",
+   "A comment that is written above a function"
+  ],
+  "ex": "Parameters are variables listed in a function's definition."
+ },
+ {
+  "q": "Which of the following describes an argument?",
+  "correct": [
+   "A value passed in"
+  ],
+  "wrong": [
+   "A disagreement between programmers",
+   "A comment explaining a function",
+   "A constant stored in memory"
+  ],
+  "ex": "In add(2, 3), 2 and 3 are arguments."
+ },
+ {
+  "q": "Which of the following describes a return value?",
+  "correct": [
+   "The result sent back"
+  ],
+  "wrong": [
+   "The input a function receives",
+   "A file a function deletes",
+   "A comment a function prints"
+  ],
+  "ex": "return sends a value back to the caller."
+ },
+ {
+  "q": "A function area(width, height) returns width * height. A program calls area(4, 5).\nWhich value is returned?",
+  "correct": [
+   "20"
+  ],
+  "wrong": [
+   "9",
+   "45",
+   "1"
+  ],
+  "ex": "4 × 5 = 20."
+ },
+ {
+  "q": "A student lists benefits of functions.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Code reuse",
+   "Easier testing"
+  ],
+  "wrong": [
+   "Larger file sizes always",
+   "Slower programs always",
+   "No need for variables"
+  ],
+  "ex": "Functions organize and reuse code."
+ },
+ {
+  "q": "Which of the following describes calling a function?",
+  "correct": [
+   "Running it by name"
+  ],
+  "wrong": [
+   "Phoning the developer",
+   "Deleting it from code",
+   "Writing it in a comment"
+  ],
+  "ex": "Calling executes the function's code."
+ },
+ {
+  "q": "A program defines a function greet() but nothing happens when it runs.\nWhich is the MOST likely reason?",
+  "correct": [
+   "It was never called"
+  ],
+  "wrong": [
+   "It had no parameters",
+   "It returned a value",
+   "It used local variables"
+  ],
+  "ex": "Defining a function doesn't run it."
+ },
+ {
+  "q": "Which of the following describes a built-in function?",
+  "correct": [
+   "One the language provides"
+  ],
+  "wrong": [
+   "A function written on paper",
+   "A function inside a printer",
+   "A function stored in the BIOS"
+  ],
+  "ex": "Examples include print() and len()."
+ },
+ {
+  "q": "A student lists built-in functions in Python.\nWhich are built-in? (Choose two.)",
+  "correct": [
+   "print()",
+   "len()"
+  ],
+  "wrong": [
+   "calculateTax()",
+   "myGreeting()",
+   "schoolReport()"
+  ],
+  "ex": "print and len come with Python."
+ },
+ {
+  "q": "Which of the following describes a user-defined function?",
+  "correct": [
+   "One you write"
+  ],
+  "wrong": [
+   "A function only users can see",
+   "A function inside the OS kernel",
+   "A function that runs in BIOS"
+  ],
+  "ex": "Programmers create their own functions."
+ },
+ {
+  "q": "A developer writes a function named calculateGPA for a school app.\nWhich type of function is this?",
+  "correct": [
+   "User-defined"
+  ],
+  "wrong": [
+   "Built-in",
+   "Hardware-based",
+   "Firmware-level"
+  ],
+  "ex": "She created it herself."
+ },
+ {
+  "q": "Which of the following describes a void function or procedure?",
+  "correct": [
+   "A function that does its work but returns no value"
+  ],
+  "wrong": [
+   "A function that returns two separate values",
+   "A function with no name given to it",
+   "A function that can't run at all"
+  ],
+  "ex": "Void functions perform actions without returning results."
+ },
+ {
+  "q": "A function prints a welcome message and returns nothing.\nWhich BEST describes it?",
+  "correct": [
+   "A void function"
+  ],
+  "wrong": [
+   "A Boolean function",
+   "A recursive function",
+   "A constant"
+  ],
+  "ex": "It performs an action without a return value."
+ },
+ {
+  "q": "Which of the following describes recursion?",
+  "correct": [
+   "A function calling itself"
+  ],
+  "wrong": [
+   "A function deleting itself",
+   "A loop that never runs",
+   "A variable that never changes"
+  ],
+  "ex": "Recursive functions call themselves on smaller problems."
+ },
+ {
+  "q": "A recursive function never reaches a stopping condition and the program crashes.\nWhich is MISSING?",
+  "correct": [
+   "A base case"
+  ],
+  "wrong": [
+   "A code comment",
+   "A named constant",
+   "A printer driver"
+  ],
+  "ex": "Recursion needs a base case to stop."
+ },
+ {
+  "q": "A developer writes good functions.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "One clear task per function",
+   "Descriptive function names"
+  ],
+  "wrong": [
+   "Do everything in one huge function",
+   "Use names like f1 and f2",
+   "Avoid parameters entirely"
+  ],
+  "ex": "Focused, well-named functions are easier to maintain."
+ },
+ {
+  "q": "Which of the following describes modularity?",
+  "correct": [
+   "Splitting code up"
+  ],
+  "wrong": [
+   "Writing all code in one line",
+   "Storing code on paper",
+   "Deleting old code"
+  ],
+  "ex": "Functions support modular design."
+ },
+ {
+  "q": "A large program is split into functions for input, calculation, and output.\nWhich principle does this show?",
+  "correct": [
+   "Modularity"
+  ],
+  "wrong": [
+   "Overflow",
+   "Recursion only",
+   "Encryption"
+  ],
+  "ex": "Modular code is easier to test and maintain."
+ },
+ {
+  "q": "Which of the following describes a function signature?",
+  "correct": [
+   "Its name and parameters"
+  ],
+  "wrong": [
+   "The programmer's handwriting",
+   "A digital certificate",
+   "A password for the function"
+  ],
+  "ex": "Signatures define how to call a function."
+ },
+ {
+  "q": "A call to add(5) fails because add needs two numbers.\nWhich is the MOST likely issue?",
+  "correct": [
+   "Missing an argument"
+  ],
+  "wrong": [
+   "A missing return value",
+   "A global variable",
+   "An extra comment"
+  ],
+  "ex": "The call must match the function's parameters."
+ },
+ {
+  "q": "Which of the following describes a default parameter?",
+  "correct": [
+   "A value used if none is given"
+  ],
+  "wrong": [
+   "A parameter that's always ignored",
+   "A parameter stored in BIOS",
+   "A parameter that deletes data"
+  ],
+  "ex": "Defaults make arguments optional."
+ },
+ {
+  "q": "A function greet(name=\"Guest\") is called as greet().\nWhich name is used?",
+  "correct": [
+   "Guest"
+  ],
+  "wrong": [
+   "Nothing",
+   "Error",
+   "name"
+  ],
+  "ex": "The default value is used."
+ },
+ {
+  "q": "A student compares parameters and arguments.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Parameters appear in the definition",
+   "Arguments are passed in the call"
+  ],
+  "wrong": [
+   "Arguments appear in the definition only",
+   "Parameters are always constants",
+   "They are unrelated concepts"
+  ],
+  "ex": "Parameters receive the arguments' values."
+ },
+ {
+  "q": "Which of the following describes a method?",
+  "correct": [
+   "An object's function"
+  ],
+  "wrong": [
+   "A loop that runs once",
+   "A data type for decimals",
+   "A comment style"
+  ],
+  "ex": "Methods are functions attached to objects or classes."
+ },
+ {
+  "q": "A program calls name.upper() to capitalize a string.\nWhich BEST describes upper()?",
+  "correct": [
+   "A string method"
+  ],
+  "wrong": [
+   "A global constant",
+   "A Boolean value",
+   "An array index"
+  ],
+  "ex": "Methods are called on objects with dot notation."
+ },
+ {
+  "q": "Which of the following describes a library function?",
+  "correct": [
+   "A function that comes from shared, reusable code"
+  ],
+  "wrong": [
+   "A function written on a library card",
+   "A function that only librarians can use",
+   "A function that is stored on paper"
+  ],
+  "ex": "Libraries provide ready-made functions."
+ },
+ {
+  "q": "A developer imports a math library to use a square root function.\nWhich benefit does this give?",
+  "correct": [
+   "Tested code reuse"
+  ],
+  "wrong": [
+   "Faster compiling",
+   "Smaller files",
+   "No testing needed"
+  ],
+  "ex": "Libraries save time and reduce bugs."
+ },
+ {
+  "q": "Which of the following is NOT a typical part of a function?",
+  "correct": [
+   "A cable"
+  ],
+  "wrong": [
+   "A name",
+   "Parameters",
+   "A body of code"
+  ],
+  "ex": "Functions are code, not hardware."
+ },
+ {
+  "q": "A student lists function examples.\nWhich tasks fit functions? (Choose two.)",
+  "correct": [
+   "Averaging grades",
+   "Checking emails"
+  ],
+  "wrong": [
+   "Declaring a constant",
+   "Commenting a line",
+   "Naming a variable"
+  ],
+  "ex": "Functions perform reusable software tasks."
+ },
+ {
+  "q": "A team must fix a bug in a calculation that's used in 20 places.\nWhy does a function make this easier?",
+  "correct": [
+   "The fix is made once"
+  ],
+  "wrong": [
+   "The bug disappears on its own",
+   "Variables become global",
+   "Loops become faster"
+  ],
+  "ex": "One function means one place to fix."
+ },
+ {
+  "q": "Which of the following describes \"pure\" functions?",
+  "correct": [
+   "Same input, same output"
+  ],
+  "wrong": [
+   "Functions with no code inside",
+   "Functions written in pure English",
+   "Functions that delete files"
+  ],
+  "ex": "Pure functions have no side effects."
+ },
+ {
+  "q": "Which of the following describes a side effect?",
+  "correct": [
+   "An outside change"
+  ],
+  "wrong": [
+   "A pop-up ad on the screen",
+   "A virus in the code",
+   "A comment beside code"
+  ],
+  "ex": "Writing to a file or changing a global are side effects."
+ },
+ {
+  "q": "A function returns a total but also changes a global variable unexpectedly.\nWhich problem does this show?",
+  "correct": [
+   "A side effect"
+  ],
+  "wrong": [
+   "A syntax error",
+   "A network error",
+   "A hardware error"
+  ],
+  "ex": "Hidden changes can cause bugs."
+ },
+ {
+  "q": "Which of the following describes the call stack?",
+  "correct": [
+   "Active calls record"
+  ],
+  "wrong": [
+   "A stack of printer paper",
+   "A pile of computer cables",
+   "A list of phone calls"
+  ],
+  "ex": "The stack tracks which functions are running."
+ },
+ {
+  "q": "Deep recursion causes a \"stack overflow\" error.\nWhich BEST explains it?",
+  "correct": [
+   "Too many nested calls"
+  ],
+  "wrong": [
+   "Too many local variables",
+   "A syntax error",
+   "A missing comment"
+  ],
+  "ex": "Each call uses stack space."
+ },
+ {
+  "q": "A developer documents a function.\nWhich details are useful? (Choose two.)",
+  "correct": [
+   "Its purpose",
+   "Its inputs/outputs"
+  ],
+  "wrong": [
+   "The editor used",
+   "The file size",
+   "The compile time taken"
+  ],
+  "ex": "Good docs explain purpose and interface."
+ },
+ {
+  "q": "Which of the following BEST summarizes functions?",
+  "correct": [
+   "Reusable task code"
+  ],
+  "wrong": [
+   "Values that never change",
+   "Lists of items",
+   "Yes/no values"
+  ],
+  "ex": "Functions organize logic."
+ },
+ {
+  "q": "A program has a function isEven(n) that returns true or false.\nWhich data type does it return?",
+  "correct": [
+   "Boolean"
+  ],
+  "wrong": [
+   "String",
+   "Float",
+   "Integer"
+  ],
+  "ex": "It returns true or false."
+ },
+ {
+  "q": "Which of the following describes passing by value?",
+  "correct": [
+   "The function receives a copy of the value"
+  ],
+  "wrong": [
+   "The function gets the original memory location",
+   "The function gets no data at all",
+   "The function gets a file from disk"
+  ],
+  "ex": "Changes to the copy don't affect the original."
+ },
+ {
+  "q": "Which of the following describes passing by reference?",
+  "correct": [
+   "The function can edit the original variable directly"
+  ],
+  "wrong": [
+   "The function always gets only a copy",
+   "The function is unable to read data",
+   "The function can only print the data"
+  ],
+  "ex": "References allow changes to the caller's data."
+ },
+ {
+  "q": "A student lists parts of a function definition.\nWhich are parts? (Choose two.)",
+  "correct": [
+   "Function name",
+   "Parameter list"
+  ],
+  "wrong": [
+   "Loop counter",
+   "Array index",
+   "Class instance"
+  ],
+  "ex": "Definitions include a name, parameters, and body."
+ },
+ {
+  "q": "A teacher's grading function needs the score and the total points.\nHow many parameters does it need?",
+  "correct": [
+   "Two"
+  ],
+  "wrong": [
+   "One",
+   "Zero",
+   "Ten"
+  ],
+  "ex": "It needs both values."
+ },
+ {
+  "q": "Which of the following describes an anonymous or lambda function?",
+  "correct": [
+   "A small function that is defined without a name"
+  ],
+  "wrong": [
+   "A function that hides itself from users",
+   "A function that is stored in a vault",
+   "A function that deletes the log files"
+  ],
+  "ex": "Lambdas are short inline functions."
+ },
+ {
+  "q": "A developer sorts a list using a short unnamed function to pick the sort key.\nWhich feature is used?",
+  "correct": [
+   "A lambda function"
+  ],
+  "wrong": [
+   "A global constant",
+   "A Boolean flag",
+   "A comment"
+  ],
+  "ex": "Lambdas define quick inline functions."
+ },
+ {
+  "q": "Which of the following describes overloading a function?",
+  "correct": [
+   "Same name, new parameters"
+  ],
+  "wrong": [
+   "Calling a function too many times",
+   "Putting too much code in one line",
+   "Using too much memory"
+  ],
+  "ex": "Overloaded functions differ by parameter lists."
+ },
+ {
+  "q": "A function returns before reaching code below its return statement.\nWhich BEST describes that unreached code?",
+  "correct": [
+   "Unreachable code"
+  ],
+  "wrong": [
+   "A code comment",
+   "A named constant",
+   "An array literal"
+  ],
+  "ex": "Code after return in the same block won't run."
+ },
+ {
+  "q": "Which keyword commonly sends a result from a function?",
+  "correct": [
+   "return"
+  ],
+  "wrong": [
+   "print only",
+   "input",
+   "comment"
+  ],
+  "ex": "return passes a value back."
+ },
+ {
+  "q": "A school app needs to convert letter grades to GPA points in several screens.\nWhich approach is BEST?",
+  "correct": [
+   "Write one conversion function"
+  ],
+  "wrong": [
+   "Retype the logic on each screen",
+   "Store the logic in comments",
+   "Use a printer to convert"
+  ],
+  "ex": "A shared function keeps the logic consistent."
+ }
+]

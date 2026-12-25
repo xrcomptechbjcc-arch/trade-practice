@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes data analytics?",
+  "correct": [
+   "Examining data to find useful patterns and insights"
+  ],
+  "wrong": [
+   "Deleting old data to save storage space",
+   "Printing data in large paper reports only",
+   "Encrypting the data on a hard drive"
+  ],
+  "ex": "Analytics turns data into useful information."
+ },
+ {
+  "q": "Which type of analytics describes what happened?",
+  "correct": [
+   "Descriptive analytics"
+  ],
+  "wrong": [
+   "Predictive analytics only",
+   "Prescriptive analytics only",
+   "Diagnostic hardware testing"
+  ],
+  "ex": "Descriptive analytics summarizes past data."
+ },
+ {
+  "q": "Which type of analytics explains why something happened?",
+  "correct": [
+   "Diagnostic analytics"
+  ],
+  "wrong": [
+   "Descriptive analytics only",
+   "Prescriptive analytics only",
+   "Predictive maintenance only"
+  ],
+  "ex": "Diagnostic analytics finds causes."
+ },
+ {
+  "q": "Which type of analytics forecasts what will likely happen?",
+  "correct": [
+   "Predictive analytics"
+  ],
+  "wrong": [
+   "Descriptive analytics",
+   "Diagnostic analytics",
+   "Archival analytics"
+  ],
+  "ex": "Predictive analytics uses patterns to forecast."
+ },
+ {
+  "q": "Which type of analytics recommends what to do?",
+  "correct": [
+   "Prescriptive analytics"
+  ],
+  "wrong": [
+   "Descriptive analytics",
+   "Diagnostic analytics",
+   "Retrospective analytics"
+  ],
+  "ex": "Prescriptive analytics suggests actions."
+ },
+ {
+  "q": "A report shows last quarter's total sales by region.\nWhich analytics type is this?",
+  "correct": [
+   "Descriptive"
+  ],
+  "wrong": [
+   "Predictive",
+   "Prescriptive",
+   "Diagnostic"
+  ],
+  "ex": "It describes what happened."
+ },
+ {
+  "q": "An analyst investigates why sales dropped in one region last month.\nWhich analytics type is this?",
+  "correct": [
+   "Diagnostic"
+  ],
+  "wrong": [
+   "Descriptive",
+   "Predictive",
+   "Prescriptive"
+  ],
+  "ex": "It explains the cause."
+ },
+ {
+  "q": "A model forecasts next month's demand for winter coats.\nWhich analytics type is this?",
+  "correct": [
+   "Predictive"
+  ],
+  "wrong": [
+   "Descriptive",
+   "Diagnostic",
+   "Archival"
+  ],
+  "ex": "It forecasts the future."
+ },
+ {
+  "q": "Software recommends the best price for each product to maximize profit.\nWhich analytics type is this?",
+  "correct": [
+   "Prescriptive"
+  ],
+  "wrong": [
+   "Descriptive",
+   "Diagnostic",
+   "Retrospective"
+  ],
+  "ex": "It recommends an action."
+ },
+ {
+  "q": "A student orders analytics types by complexity.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Descriptive tells what happened",
+   "Prescriptive suggests actions"
+  ],
+  "wrong": [
+   "Predictive explains past causes only",
+   "Diagnostic forecasts the future",
+   "Descriptive recommends actions"
+  ],
+  "ex": "Each type answers a different question."
+ },
+ {
+  "q": "Which of the following describes data cleaning?",
+  "correct": [
+   "Fixing data errors"
+  ],
+  "wrong": [
+   "Wiping dust off hard drives",
+   "Deleting all old records",
+   "Printing data neatly"
+  ],
+  "ex": "Clean data produces reliable analysis."
+ },
+ {
+  "q": "An analyst finds misspelled city names and duplicate customers before running reports.\nWhich step should come FIRST?",
+  "correct": [
+   "Clean the data"
+  ],
+  "wrong": [
+   "Publish the report",
+   "Delete the database",
+   "Build the charts"
+  ],
+  "ex": "Clean data before analysis."
+ },
+ {
+  "q": "Which of the following describes an average (mean)?",
+  "correct": [
+   "The sum divided by the count"
+  ],
+  "wrong": [
+   "The middle value when sorted",
+   "The most frequent value",
+   "The highest value"
+  ],
+  "ex": "Mean = total ÷ number of values."
+ },
+ {
+  "q": "Five test scores are 70, 80, 90, 100, and 60.\nWhat is the mean?",
+  "correct": [
+   "80"
+  ],
+  "wrong": [
+   "90",
+   "70",
+   "100"
+  ],
+  "ex": "(70+80+90+100+60) ÷ 5 = 400 ÷ 5 = 80."
+ },
+ {
+  "q": "Which of the following describes the median?",
+  "correct": [
+   "The middle value when the numbers are sorted"
+  ],
+  "wrong": [
+   "The sum of all of the values",
+   "The value that shows up most often",
+   "The difference between the high and low"
+  ],
+  "ex": "The median is the middle of an ordered list."
+ },
+ {
+  "q": "Values are 3, 7, 9, 15, and 21.\nWhat is the median?",
+  "correct": [
+   "9"
+  ],
+  "wrong": [
+   "7",
+   "11",
+   "15"
+  ],
+  "ex": "9 is the middle of the sorted list."
+ },
+ {
+  "q": "Which of the following describes the mode?",
+  "correct": [
+   "The value that appears most often in a set"
+  ],
+  "wrong": [
+   "The middle value after the set is sorted",
+   "The average of all of the values",
+   "The lowest value found in a set"
+  ],
+  "ex": "The mode appears most often."
+ },
+ {
+  "q": "Shoe sizes sold today are 8, 9, 9, 10, 9, 7.\nWhat is the mode?",
+  "correct": [
+   "9"
+  ],
+  "wrong": [
+   "8",
+   "10",
+   "7"
+  ],
+  "ex": "9 appears three times."
+ },
+ {
+  "q": "Which of the following describes range in statistics?",
+  "correct": [
+   "Highest minus lowest"
+  ],
+  "wrong": [
+   "The middle value when sorted",
+   "The most frequent value",
+   "The average of all values"
+  ],
+  "ex": "Range shows spread."
+ },
+ {
+  "q": "Daily temperatures were 60, 65, 72, and 80.\nWhat is the range?",
+  "correct": [
+   "20"
+  ],
+  "wrong": [
+   "72",
+   "65",
+   "277"
+  ],
+  "ex": "80 − 60 = 20."
+ },
+ {
+  "q": "A student lists statistical measures.\nWhich are measures of central tendency? (Choose two.)",
+  "correct": [
+   "Mean",
+   "Median"
+  ],
+  "wrong": [
+   "Range",
+   "Firewall",
+   "Partition"
+  ],
+  "ex": "Mean, median, and mode describe the center."
+ },
+ {
+  "q": "Which of the following describes data mining?",
+  "correct": [
+   "Searching large data sets to find hidden patterns"
+  ],
+  "wrong": [
+   "Digging hard drives out of the ground",
+   "Deleting the old data from all servers",
+   "Printing all of the data on paper"
+  ],
+  "ex": "Data mining finds hidden patterns."
+ },
+ {
+  "q": "A retailer finds that customers who buy printers often buy paper within a week.\nWhich activity found this?",
+  "correct": [
+   "Data mining"
+  ],
+  "wrong": [
+   "Disk cleanup",
+   "Driver rollback",
+   "Cable testing"
+  ],
+  "ex": "Pattern discovery is data mining."
+ },
+ {
+  "q": "Which of the following describes a data analyst's main role?",
+  "correct": [
+   "Finding useful insights in the company's data"
+  ],
+  "wrong": [
+   "Repairing the server hardware in the racks",
+   "Installing new network cables in the building",
+   "Managing all user accounts for the staff"
+  ],
+  "ex": "Analysts interpret data for decisions."
+ },
+ {
+  "q": "A data analyst uses common tools.\nWhich are analytics tools? (Choose two.)",
+  "correct": [
+   "Spreadsheets",
+   "SQL queries"
+  ],
+  "wrong": [
+   "Disk Defragmenter",
+   "Task Manager",
+   "Device Manager"
+  ],
+  "ex": "Spreadsheets and SQL help analyze data."
+ },
+ {
+  "q": "Which of the following describes business intelligence (BI)?",
+  "correct": [
+   "Business data analysis"
+  ],
+  "wrong": [
+   "Spy software for competitors",
+   "A type of computer chip",
+   "A printer brand"
+  ],
+  "ex": "BI tools create reports and dashboards."
+ },
+ {
+  "q": "A company uses a tool that builds interactive sales dashboards from its database.\nWhich category of tool is this?",
+  "correct": [
+   "BI"
+  ],
+  "wrong": [
+   "Disk management",
+   "A device driver",
+   "A web browser"
+  ],
+  "ex": "BI tools visualize business data."
+ },
+ {
+  "q": "Which of the following describes a pivot table?",
+  "correct": [
+   "A data summarizer"
+  ],
+  "wrong": [
+   "A table that sorts alphabetically",
+   "A database for passwords",
+   "A table of raw records"
+  ],
+  "ex": "Pivot tables group and summarize data."
+ },
+ {
+  "q": "A manager wants total sales by product and month from a long spreadsheet list.\nWhich feature fits BEST?",
+  "correct": [
+   "A pivot table"
+  ],
+  "wrong": [
+   "A filter only",
+   "A data validation rule",
+   "A macro recorder"
+  ],
+  "ex": "Pivot tables summarize large lists."
+ },
+ {
+  "q": "Which of the following describes structured analysis versus intuition?",
+  "correct": [
+   "Using data and evidence instead of guessing"
+  ],
+  "wrong": [
+   "Using guesses instead of using real data",
+   "Using opinions instead of numbers or facts",
+   "Using a single anecdote as the only proof"
+  ],
+  "ex": "Analysis relies on evidence."
+ },
+ {
+  "q": "An analyst checks results.\nWhich practices improve reliability? (Choose two.)",
+  "correct": [
+   "Use a large enough sample",
+   "Check for outliers"
+  ],
+  "wrong": [
+   "Use only one data point",
+   "Ignore missing values",
+   "Pick data that fits a guess"
+  ],
+  "ex": "Good samples and outlier checks matter."
+ },
+ {
+  "q": "An analyst concludes all customers love a product after asking three friends.\nWhich problem is MOST likely?",
+  "correct": [
+   "The sample was tiny and biased toward fans"
+  ],
+  "wrong": [
+   "Far too much data was collected for it",
+   "There were too many columns in the table",
+   "The wrong type of chart was used"
+  ],
+  "ex": "Small, biased samples mislead."
+ },
+ {
+  "q": "Which of the following describes a sample?",
+  "correct": [
+   "A subset of a larger group"
+  ],
+  "wrong": [
+   "The entire population always",
+   "A printed report",
+   "A backup tape"
+  ],
+  "ex": "Samples represent larger populations."
+ },
+ {
+  "q": "A school surveys 200 of its 2,000 students to estimate cafeteria satisfaction.\nWhich BEST describes the 200 students?",
+  "correct": [
+   "A sample"
+  ],
+  "wrong": [
+   "The population",
+   "An outlier",
+   "A median"
+  ],
+  "ex": "They're a subset."
+ },
+ {
+  "q": "Which of the following describes machine learning in analytics?",
+  "correct": [
+   "Models learning patterns"
+  ],
+  "wrong": [
+   "Hard-coded business rules only",
+   "Manual data entry steps",
+   "Static monthly reports"
+  ],
+  "ex": "ML powers many predictive analytics."
+ },
+ {
+  "q": "A bank trains a model on past loan data to predict future defaults.\nWhich technique is used?",
+  "correct": [
+   "Machine learning"
+  ],
+  "wrong": [
+   "Disk partitioning",
+   "File compression",
+   "Cable crimping"
+  ],
+  "ex": "ML learns from past data."
+ },
+ {
+  "q": "Which of the following is NOT an analytics task?",
+  "correct": [
+   "Replacing a PSU"
+  ],
+  "wrong": [
+   "Calculating averages",
+   "Finding trends",
+   "Building reports"
+  ],
+  "ex": "Hardware repair isn't analytics."
+ },
+ {
+  "q": "A company starts an analytics project.\nWhich steps come early? (Choose two.)",
+  "correct": [
+   "Define the question",
+   "Gather relevant data"
+  ],
+  "wrong": [
+   "Publish conclusions first",
+   "Ignore the business goal",
+   "Delete source data"
+  ],
+  "ex": "Start with the question and data."
+ },
+ {
+  "q": "An analyst builds charts before knowing what the manager needs to decide.\nWhich step was skipped?",
+  "correct": [
+   "Defining the goal"
+  ],
+  "wrong": [
+   "Choosing a chart type",
+   "Formatting the data",
+   "Updating the software"
+  ],
+  "ex": "Analysis should start with a clear question."
+ },
+ {
+  "q": "Which of the following describes data storytelling?",
+  "correct": [
+   "Explaining insights"
+  ],
+  "wrong": [
+   "Writing fiction about computers",
+   "Reading books aloud",
+   "Printing stories on paper"
+  ],
+  "ex": "Stories help audiences understand data."
+ },
+ {
+  "q": "An analyst presents sales charts with a clear message about what changed and why.\nWhich skill is she using?",
+  "correct": [
+   "Storytelling"
+  ],
+  "wrong": [
+   "Disk cleanup",
+   "Cable testing",
+   "Driver signing"
+  ],
+  "ex": "Narrative plus visuals communicates insights."
+ },
+ {
+  "q": "Which of the following describes a percentage change calculation?",
+  "correct": [
+   "(New − Old) ÷ Old × 100"
+  ],
+  "wrong": [
+   "(New + Old) × 100 ÷ 2",
+   "(Old ÷ 100) − New value",
+   "New × Old ÷ 2 × 100"
+  ],
+  "ex": "This shows growth or decline."
+ },
+ {
+  "q": "Sales grew from 200 units to 250 units.\nWhat is the percentage increase?",
+  "correct": [
+   "25%"
+  ],
+  "wrong": [
+   "50%",
+   "20%",
+   "125%"
+  ],
+  "ex": "(250 − 200) ÷ 200 = 0.25 = 25%."
+ },
+ {
+  "q": "A student lists questions analytics can answer.\nWhich fit predictive analytics? (Choose two.)",
+  "correct": [
+   "How many visitors next week?",
+   "Which customers may cancel?"
+  ],
+  "wrong": [
+   "How many visitors last week?",
+   "What caused last month's dip?",
+   "Which page was most viewed?"
+  ],
+  "ex": "Predictive questions look ahead."
+ },
+ {
+  "q": "Which of the following BEST summarizes the four analytics types?",
+  "correct": [
+   "What, why, next, do"
+  ],
+  "wrong": [
+   "Print, save, delete, copy",
+   "Red, green, blue, black",
+   "Read, write, run, stop"
+  ],
+  "ex": "Descriptive, diagnostic, predictive, prescriptive."
+ },
+ {
+  "q": "A hospital uses data to predict which patients may be readmitted and suggests follow-up calls.\nWhich analytics types are combined?",
+  "correct": [
+   "Predictive + prescriptive"
+  ],
+  "wrong": [
+   "Descriptive analytics only",
+   "Diagnostic analytics only",
+   "Retrospective only"
+  ],
+  "ex": "It forecasts and recommends action."
+ },
+ {
+  "q": "Which of the following describes data accuracy's effect on analytics?",
+  "correct": [
+   "Bad data misleads"
+  ],
+  "wrong": [
+   "Accuracy doesn't matter",
+   "Inaccurate data improves results",
+   "Accuracy only affects printers"
+  ],
+  "ex": "Reliable insights need accurate data."
+ },
+ {
+  "q": "A dashboard shows impossible values like negative ages.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Check data quality"
+  ],
+  "wrong": [
+   "Publish it anyway",
+   "Delete the dashboard",
+   "Add more charts"
+  ],
+  "ex": "Bad values signal data problems."
+ },
+ {
+  "q": "A store manager reviews last month's sales report.\nWhich questions fit descriptive analytics? (Choose two.)",
+  "correct": [
+   "How many units sold?",
+   "Which store sold most?"
+  ],
+  "wrong": [
+   "What will sell next year?",
+   "What price should we set next?",
+   "Why did the server crash?"
+  ],
+  "ex": "Descriptive analytics summarizes what happened."
+ },
+ {
+  "q": "An analyst prepares a dataset.\nWhich cleaning steps are appropriate? (Choose two.)",
+  "correct": [
+   "Remove duplicate rows",
+   "Fix inconsistent formats"
+  ],
+  "wrong": [
+   "Invent missing values",
+   "Delete all outliers blindly",
+   "Change values to fit a theory"
+  ],
+  "ex": "Cleaning fixes errors without distorting the data."
+ }
+]

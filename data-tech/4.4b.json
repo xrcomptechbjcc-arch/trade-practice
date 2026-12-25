@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes branching?",
+  "correct": [
+   "Choosing a path based on a condition"
+  ],
+  "wrong": [
+   "Repeating code a set number of times",
+   "Storing many values in one variable",
+   "Adding notes that the computer ignores"
+  ],
+  "ex": "Branching uses if/else to run different code depending on conditions."
+ },
+ {
+  "q": "Which of the following BEST describes looping?",
+  "correct": [
+   "Repeating a block of code while a condition holds"
+  ],
+  "wrong": [
+   "Choosing one path out of two options",
+   "Naming a value that will never change",
+   "Splitting a large program into separate modules"
+  ],
+  "ex": "Loops repeat instructions."
+ },
+ {
+  "q": "A program prints \"Pass\" if a score is 60 or higher, otherwise \"Fail.\"\nWhich logic concept is this?",
+  "correct": [
+   "Branching"
+  ],
+  "wrong": [
+   "Looping",
+   "Recursion only",
+   "Concatenation"
+  ],
+  "ex": "An if/else chooses between two paths."
+ },
+ {
+  "q": "A program prints the numbers 1 through 100.\nWhich logic concept is BEST?",
+  "correct": [
+   "A loop"
+  ],
+  "wrong": [
+   "A single if statement",
+   "A constant",
+   "A comment"
+  ],
+  "ex": "Loops repeat the print step."
+ },
+ {
+  "q": "A student lists branching statements.\nWhich are branching statements? (Choose two.)",
+  "correct": [
+   "if/else",
+   "switch/case"
+  ],
+  "wrong": [
+   "for loop",
+   "while loop",
+   "do-while loop"
+  ],
+  "ex": "if/else and switch choose between paths."
+ },
+ {
+  "q": "A student lists loop types.\nWhich are loops? (Choose two.)",
+  "correct": [
+   "for",
+   "while"
+  ],
+  "wrong": [
+   "if",
+   "else",
+   "switch"
+  ],
+  "ex": "for and while repeat code."
+ },
+ {
+  "q": "Which loop is BEST when the number of repetitions is known in advance?",
+  "correct": [
+   "A for loop"
+  ],
+  "wrong": [
+   "A while loop with an unknown end",
+   "An if statement",
+   "A switch statement"
+  ],
+  "ex": "for loops count through a known range."
+ },
+ {
+  "q": "Which loop is BEST when repeating until a condition changes?",
+  "correct": [
+   "A while loop"
+  ],
+  "wrong": [
+   "A for loop over a fixed range",
+   "An else statement",
+   "A switch statement"
+  ],
+  "ex": "while loops run as long as a condition is true."
+ },
+ {
+  "q": "A program keeps asking for a password until the user enters the correct one.\nWhich structure fits BEST?",
+  "correct": [
+   "A while loop"
+  ],
+  "wrong": [
+   "A for loop of 10",
+   "A single if",
+   "A constant"
+  ],
+  "ex": "The number of tries isn't known, so use while."
+ },
+ {
+  "q": "Which of the following describes an infinite loop?",
+  "correct": [
+   "A loop whose exit condition is never met"
+  ],
+  "wrong": [
+   "A loop that runs only one time",
+   "A loop that never even starts running",
+   "A loop that runs exactly two times"
+  ],
+  "ex": "Infinite loops lack a reachable exit condition."
+ },
+ {
+  "q": "A program freezes because \"while (x < 10)\" never changes x.\nWhich problem is this?",
+  "correct": [
+   "An infinite loop"
+  ],
+  "wrong": [
+   "A syntax error",
+   "An integer overflow",
+   "A comment error"
+  ],
+  "ex": "The condition never becomes false."
+ },
+ {
+  "q": "Which of the following describes an else clause?",
+  "correct": [
+   "The path that runs when the if condition is false"
+  ],
+  "wrong": [
+   "Code that always runs first in a program",
+   "Code that keeps repeating forever without stopping",
+   "Code that never runs under any condition"
+  ],
+  "ex": "else handles the alternative path."
+ },
+ {
+  "q": "Which of the following describes else if (elif)?",
+  "correct": [
+   "An extra condition that is checked when the first fails"
+  ],
+  "wrong": [
+   "A loop that runs from the end backward",
+   "A variable that can't ever be changed",
+   "A comment that explains what a loop does"
+  ],
+  "ex": "else if tests additional conditions."
+ },
+ {
+  "q": "A grading program gives A for 90+, B for 80–89, C for 70–79, and so on.\nWhich structure fits BEST?",
+  "correct": [
+   "An if/elif/else chain"
+  ],
+  "wrong": [
+   "A single for loop",
+   "A constant only",
+   "A comment only"
+  ],
+  "ex": "Multiple conditions use else-if chains."
+ },
+ {
+  "q": "Which of the following describes a switch or case statement?",
+  "correct": [
+   "A structure that picks code to run based on a value"
+  ],
+  "wrong": [
+   "Repeating a block of code until it's done",
+   "Storing a group of values in a list",
+   "Converting text values into numbers for math"
+  ],
+  "ex": "switch compares a value to several cases."
+ },
+ {
+  "q": "A menu program runs different code for options 1, 2, 3, and 4.\nWhich structure fits BEST?",
+  "correct": [
+   "A switch"
+  ],
+  "wrong": [
+   "An infinite loop",
+   "A constant",
+   "A comment"
+  ],
+  "ex": "switch handles many discrete options."
+ },
+ {
+  "q": "A student evaluates loops.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Loops need an exit",
+   "for loops count well"
+  ],
+  "wrong": [
+   "while loops always run once",
+   "Loops can't use variables",
+   "Loops only run on servers"
+  ],
+  "ex": "Exit conditions and counting are key loop ideas."
+ },
+ {
+  "q": "Which of the following describes a do-while loop?",
+  "correct": [
+   "A loop that runs at least once"
+  ],
+  "wrong": [
+   "A loop that never runs",
+   "A loop that runs only on Fridays",
+   "A loop with no condition"
+  ],
+  "ex": "do-while checks its condition after the first run."
+ },
+ {
+  "q": "A program must show a menu at least once, then repeat if the user chooses \"again.\"\nWhich loop fits BEST?",
+  "correct": [
+   "do-while"
+  ],
+  "wrong": [
+   "for",
+   "if",
+   "switch"
+  ],
+  "ex": "do-while guarantees one run."
+ },
+ {
+  "q": "Which of the following describes a nested loop?",
+  "correct": [
+   "A loop placed inside the body of another loop"
+  ],
+  "wrong": [
+   "A loop placed inside a code comment",
+   "A loop stored in its own separate file",
+   "A loop that runs only one single time"
+  ],
+  "ex": "Nested loops handle grids and tables."
+ },
+ {
+  "q": "A program prints a multiplication table with rows and columns.\nWhich structure fits BEST?",
+  "correct": [
+   "Nested loops"
+  ],
+  "wrong": [
+   "A single if",
+   "A constant",
+   "A comment"
+  ],
+  "ex": "One loop for rows and one for columns."
+ },
+ {
+  "q": "Which of the following describes \"break\" in a loop?",
+  "correct": [
+   "Exits the loop"
+  ],
+  "wrong": [
+   "Restarts the computer",
+   "Skips the program's end",
+   "Deletes the loop"
+  ],
+  "ex": "break stops the loop early."
+ },
+ {
+  "q": "Which of the following describes \"continue\" in a loop?",
+  "correct": [
+   "Skips to the next pass"
+  ],
+  "wrong": [
+   "Ends the program completely",
+   "Starts a new program",
+   "Deletes a variable"
+  ],
+  "ex": "continue skips the rest of the current pass."
+ },
+ {
+  "q": "A search loop should stop as soon as it finds the matching name.\nWhich keyword helps?",
+  "correct": [
+   "break"
+  ],
+  "wrong": [
+   "continue",
+   "else",
+   "return type"
+  ],
+  "ex": "break exits once found."
+ },
+ {
+  "q": "A student matches loop keywords.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "break: exit",
+   "continue: skip ahead"
+  ],
+  "wrong": [
+   "break: repeat forever",
+   "continue: end the program",
+   "else: start a loop"
+  ],
+  "ex": "break exits; continue skips ahead."
+ },
+ {
+  "q": "Which of the following describes an iteration?",
+  "correct": [
+   "One loop pass"
+  ],
+  "wrong": [
+   "One file in a folder",
+   "One user on a system",
+   "One page in a report"
+  ],
+  "ex": "Each repetition is an iteration."
+ },
+ {
+  "q": "A for loop runs from 1 to 5.\nHow many iterations occur?",
+  "correct": [
+   "5"
+  ],
+  "wrong": [
+   "4",
+   "6",
+   "1"
+  ],
+  "ex": "Values 1, 2, 3, 4, and 5."
+ },
+ {
+  "q": "Which of the following describes a condition in branching?",
+  "correct": [
+   "A true/false test"
+  ],
+  "wrong": [
+   "A comment above code",
+   "A list of values",
+   "A file name"
+  ],
+  "ex": "Conditions decide which branch runs."
+ },
+ {
+  "q": "A program checks \"if temperature > 100\" and the temperature is 98.\nWhat happens?",
+  "correct": [
+   "The block is skipped"
+  ],
+  "wrong": [
+   "The if block runs",
+   "The program crashes",
+   "The loop repeats forever"
+  ],
+  "ex": "The condition is false."
+ },
+ {
+  "q": "Which of the following describes a sentinel value?",
+  "correct": [
+   "A stop value"
+  ],
+  "wrong": [
+   "A security guard program",
+   "A constant for pi",
+   "A comment marker"
+  ],
+  "ex": "Entering -1 to stop input is a sentinel."
+ },
+ {
+  "q": "A program reads scores until the user types -1.\nWhich BEST describes -1?",
+  "correct": [
+   "A sentinel"
+  ],
+  "wrong": [
+   "An index",
+   "A constant",
+   "A comment"
+  ],
+  "ex": "-1 signals the end of input."
+ },
+ {
+  "q": "A developer avoids infinite loops.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Update the variable",
+   "Reachable exits"
+  ],
+  "wrong": [
+   "Remove all conditions",
+   "Use while(true) without break",
+   "Ignore the counter"
+  ],
+  "ex": "Changing variables and reachable exits stop loops."
+ },
+ {
+  "q": "Which of the following describes a counter-controlled loop?",
+  "correct": [
+   "Runs N times"
+  ],
+  "wrong": [
+   "Runs until the user quits",
+   "Runs only once",
+   "Never runs"
+  ],
+  "ex": "A counter tracks iterations."
+ },
+ {
+  "q": "Which of the following describes an event-controlled loop?",
+  "correct": [
+   "Runs until an event"
+  ],
+  "wrong": [
+   "Runs exactly 10 times",
+   "Runs only in comments",
+   "Runs only at compile time"
+  ],
+  "ex": "It stops when a condition or event occurs."
+ },
+ {
+  "q": "A game loop keeps running until the player quits.\nWhich loop type is this?",
+  "correct": [
+   "Event-controlled"
+  ],
+  "wrong": [
+   "Counter-controlled",
+   "If",
+   "Switch"
+  ],
+  "ex": "It depends on the quit event."
+ },
+ {
+  "q": "Which of the following describes nested if statements?",
+  "correct": [
+   "An if statement placed inside another if statement"
+  ],
+  "wrong": [
+   "An if statement written inside a comment",
+   "An if statement that keeps looping forever",
+   "An if statement that has no condition"
+  ],
+  "ex": "Nested ifs check conditions in layers."
+ },
+ {
+  "q": "A program first checks if a user is logged in, then checks if she is an admin.\nWhich structure fits?",
+  "correct": [
+   "Nested ifs"
+  ],
+  "wrong": [
+   "A for loop",
+   "A constant",
+   "A comment"
+  ],
+  "ex": "The second check depends on the first."
+ },
+ {
+  "q": "Which of the following is NOT a control structure?",
+  "correct": [
+   "A comment"
+  ],
+  "wrong": [
+   "An if statement",
+   "A for loop",
+   "A while loop"
+  ],
+  "ex": "Comments don't control flow."
+ },
+ {
+  "q": "A student describes control flow.\nWhich are control flow tools? (Choose two.)",
+  "correct": [
+   "Branches",
+   "Loops"
+  ],
+  "wrong": [
+   "Variables",
+   "Constants",
+   "Comments"
+  ],
+  "ex": "Branches and loops control execution order."
+ },
+ {
+  "q": "A program loops through 30 students and prints only those with grades below 70.\nWhich concepts are combined?",
+  "correct": [
+   "A loop plus an if"
+  ],
+  "wrong": [
+   "Two constants",
+   "Two comments",
+   "A file and a folder"
+  ],
+  "ex": "The loop visits each; the if filters."
+ },
+ {
+  "q": "Which of the following describes sequence in programming?",
+  "correct": [
+   "Steps running in order"
+  ],
+  "wrong": [
+   "Steps chosen by condition",
+   "Steps that repeat",
+   "Steps that never run"
+  ],
+  "ex": "Sequence, selection, and iteration are basic structures."
+ },
+ {
+  "q": "A program reads input, calculates a total, then prints it, one step after another.\nWhich structure is this?",
+  "correct": [
+   "Sequence"
+  ],
+  "wrong": [
+   "Branching",
+   "Looping",
+   "Recursion"
+  ],
+  "ex": "Steps run in order."
+ },
+ {
+  "q": "A student lists the three basic control structures.\nWhich are basic structures? (Choose two.)",
+  "correct": [
+   "Selection",
+   "Iteration"
+  ],
+  "wrong": [
+   "Compilation",
+   "Formatting",
+   "Encryption"
+  ],
+  "ex": "Sequence, selection, and iteration are the basics."
+ },
+ {
+  "q": "Which of the following describes a loop's body?",
+  "correct": [
+   "The repeated code"
+  ],
+  "wrong": [
+   "The loop's name",
+   "The loop's comment",
+   "The loop's file"
+  ],
+  "ex": "The body runs on each iteration."
+ },
+ {
+  "q": "A for loop that should print 10 times prints 11 times.\nWhich error is MOST likely?",
+  "correct": [
+   "Off-by-one"
+  ],
+  "wrong": [
+   "A syntax error",
+   "A network error",
+   "A disk error"
+  ],
+  "ex": "The loop boundary is wrong by one."
+ },
+ {
+  "q": "Which of the following describes the condition in \"while (count < 5)\"?",
+  "correct": [
+   "The loop runs while count is below 5"
+  ],
+  "wrong": [
+   "The loop runs only when count is 5",
+   "The loop never runs",
+   "The loop runs forever no matter what"
+  ],
+  "ex": "It stops once count reaches 5."
+ },
+ {
+  "q": "A thermostat program turns on heat if it's below 68 and turns it off otherwise.\nWhich concept does this use?",
+  "correct": [
+   "Branching"
+  ],
+  "wrong": [
+   "Arrays",
+   "Constants",
+   "Comments"
+  ],
+  "ex": "if/else decides heat on or off."
+ },
+ {
+  "q": "Which of the following BEST summarizes branching vs. looping?",
+  "correct": [
+   "Choose vs. repeat"
+  ],
+  "wrong": [
+   "Declare vs. assign",
+   "Read vs. write",
+   "Compile vs. run"
+  ],
+  "ex": "Branches decide; loops repeat."
+ },
+ {
+  "q": "An ATM program must repeat a menu until the user chooses Exit, and choose an action for each option.\nWhich concepts are needed?",
+  "correct": [
+   "Loop + branches"
+  ],
+  "wrong": [
+   "Only named constants",
+   "Only comments",
+   "Only arrays"
+  ],
+  "ex": "The loop repeats; branches handle choices."
+ },
+ {
+  "q": "A developer writes a loop to process a list of orders.\nWhich choices are good? (Choose two.)",
+  "correct": [
+   "A for-each loop",
+   "A clear exit point"
+  ],
+  "wrong": [
+   "A loop with no exit",
+   "Copying code 100 times",
+   "Removing the list"
+  ],
+  "ex": "for-each loops and clear exits are safe choices."
+ }
+]

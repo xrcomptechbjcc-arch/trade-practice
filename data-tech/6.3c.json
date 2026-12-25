@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a password history policy?",
+  "correct": [
+   "It blocks users from reusing their recent passwords"
+  ],
+  "wrong": [
+   "It sets the minimum length for passwords",
+   "It locks accounts after several failed tries",
+   "It requires symbols in every new password"
+  ],
+  "ex": "History remembers previous passwords so they can't be reused."
+ },
+ {
+  "q": "A user changes her password and then immediately tries to change it back to the old one.\nWhich policy prevents this?",
+  "correct": [
+   "Password history"
+  ],
+  "wrong": [
+   "Account lockout",
+   "Maximum length",
+   "Screen timeout"
+  ],
+  "ex": "History blocks recently used passwords."
+ },
+ {
+  "q": "Which Windows setting controls how many old passwords are remembered?",
+  "correct": [
+   "Enforce password history"
+  ],
+  "wrong": [
+   "Account lockout duration",
+   "Maximum password length",
+   "Audit logon events"
+  ],
+  "ex": "\"Enforce password history\" sets the count."
+ },
+ {
+  "q": "An admin sets \"Enforce password history\" to 24.\nWhich BEST describes the effect?",
+  "correct": [
+   "Last 24 blocked"
+  ],
+  "wrong": [
+   "24-day expiry",
+   "Lock after 24",
+   "24-character minimum"
+  ],
+  "ex": "The last 24 passwords can't be reused."
+ },
+ {
+  "q": "Which of the following describes minimum password age's role with history?",
+  "correct": [
+   "Stops rapid cycling"
+  ],
+  "wrong": [
+   "Sets maximum age",
+   "Locks the account",
+   "Removes old passwords"
+  ],
+  "ex": "Without it, users can cycle quickly back to the original."
+ },
+ {
+  "q": "A user changes his password 25 times in one minute to get back to his favorite password.\nWhich setting would stop this?",
+  "correct": [
+   "Minimum password age"
+  ],
+  "wrong": [
+   "Maximum password length",
+   "Screen lock timeout",
+   "Logon audit policy"
+  ],
+  "ex": "A minimum age prevents rapid changes."
+ },
+ {
+  "q": "An admin configures history-related policies.\nWhich settings work together? (Choose two.)",
+  "correct": [
+   "Password history",
+   "Minimum age"
+  ],
+  "wrong": [
+   "Lockout threshold",
+   "Maximum length",
+   "Lockout duration"
+  ],
+  "ex": "History plus minimum age prevent reuse."
+ },
+ {
+  "q": "Which of the following is the main goal of password history?",
+  "correct": [
+   "Prevent reuse"
+  ],
+  "wrong": [
+   "Force longer passwords",
+   "Lock out attackers",
+   "Easier recall"
+  ],
+  "ex": "Reuse undermines password changes."
+ },
+ {
+  "q": "A password was leaked last year, and the user wants to switch back to it now.\nWhich risk applies?",
+  "correct": [
+   "Known compromise"
+  ],
+  "wrong": [
+   "Account lockout",
+   "Weaker hashing",
+   "Expired certificates"
+  ],
+  "ex": "Old leaked passwords are dangerous."
+ },
+ {
+  "q": "Which of the following describes how systems store password history?",
+  "correct": [
+   "As hashes, so the old passwords can't be read directly"
+  ],
+  "wrong": [
+   "As plain text saved in a shared document",
+   "As printed lists kept in a desk drawer",
+   "As emails that are sent to the user"
+  ],
+  "ex": "Old password hashes are compared."
+ },
+ {
+  "q": "A user changes \"Spring2026!\" to \"Spring2026@\" and the system allows it.\nWhich weakness remains?",
+  "correct": [
+   "Minor variation"
+  ],
+  "wrong": [
+   "History too long",
+   "Account locked",
+   "Too random"
+  ],
+  "ex": "Small tweaks are easy to guess."
+ },
+ {
+  "q": "A trainer explains history limits.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Small variations may pass",
+   "It doesn't stop cross-site reuse"
+  ],
+  "wrong": [
+   "It blocks every similar password",
+   "It replaces MFA entirely",
+   "It makes passwords random"
+  ],
+  "ex": "History compares exact matches on one system."
+ },
+ {
+  "q": "Which of the following describes \"password cycling\"?",
+  "correct": [
+   "Rotating back to old ones"
+  ],
+  "wrong": [
+   "Brute-forcing every combination",
+   "Trying one password everywhere",
+   "Changing passwords every day"
+  ],
+  "ex": "Users cycle through a few passwords."
+ },
+ {
+  "q": "An audit finds users alternate between two passwords every 90 days.\nWhich control was likely missing or too low?",
+  "correct": [
+   "Password history"
+  ],
+  "wrong": [
+   "Account lockout threshold",
+   "Minimum password length",
+   "Complexity requirements"
+  ],
+  "ex": "History should remember enough passwords."
+ },
+ {
+  "q": "Which of the following is a reasonable password history value?",
+  "correct": [
+   "24 passwords"
+  ],
+  "wrong": [
+   "Zero passwords remembered",
+   "One password remembered",
+   "Two passwords remembered"
+  ],
+  "ex": "Windows allows up to 24."
+ },
+ {
+  "q": "An admin sets password history to 1.\nWhich BEST describes this?",
+  "correct": [
+   "Too weak"
+  ],
+  "wrong": [
+   "Ideal for security teams",
+   "Maximum allowed by Windows",
+   "Stronger than 24 entries"
+  ],
+  "ex": "Users can alternate between two."
+ },
+ {
+  "q": "Which of the following describes history on a personal account vs. password managers?",
+  "correct": [
+   "Managers avoid reuse"
+  ],
+  "wrong": [
+   "Managers force reuse",
+   "Managers store plaintext",
+   "Managers delete history"
+  ],
+  "ex": "Generated unique passwords avoid reuse naturally."
+ },
+ {
+  "q": "A user wants to avoid reusing passwords.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "A password manager",
+   "New random ones"
+  ],
+  "wrong": [
+   "Add \"1\" to the old one",
+   "Rotate two favorites",
+   "Write old ones on notes"
+  ],
+  "ex": "Generate new, unique passwords."
+ },
+ {
+  "q": "A help desk tech resets a password to the user's previous one because she asked.\nWhich issue is this?",
+  "correct": [
+   "Bypasses history"
+  ],
+  "wrong": [
+   "Improves security",
+   "Best practice",
+   "Policy requirement"
+  ],
+  "ex": "Resetting to old passwords defeats history."
+ },
+ {
+  "q": "Which of the following BEST describes why history alone is not enough?",
+  "correct": [
+   "Variations still allowed"
+  ],
+  "wrong": [
+   "Blocks new passwords",
+   "Disables accounts",
+   "Removes MFA"
+  ],
+  "ex": "Combine with blocklists and length."
+ },
+ {
+  "q": "A company also checks new passwords against similar past ones.\nWhich benefit does this add?",
+  "correct": [
+   "Blocks near-reuse"
+  ],
+  "wrong": [
+   "Shorter passwords",
+   "Disables history",
+   "Faster logins"
+  ],
+  "ex": "Similarity checks catch small tweaks."
+ },
+ {
+  "q": "Which of the following describes password reuse within one system?",
+  "correct": [
+   "Using an old password again on the same system"
+  ],
+  "wrong": [
+   "Using many different sites with different passwords",
+   "Using a password manager app to store passwords",
+   "Using biometrics to log in to the system"
+  ],
+  "ex": "History addresses same-system reuse."
+ },
+ {
+  "q": "An auditor reviews policy settings.\nWhich are weak values? (Choose two.)",
+  "correct": [
+   "History of 0",
+   "Minimum age of 0 days"
+  ],
+  "wrong": [
+   "History of 24",
+   "Minimum age of 1 day",
+   "Length of 14 characters"
+  ],
+  "ex": "Zero values allow instant reuse."
+ },
+ {
+  "q": "A system has history 24 but minimum age 0.\nWhich problem remains?",
+  "correct": [
+   "Rapid cycling"
+  ],
+  "wrong": [
+   "Fast lockouts",
+   "Overlong passwords",
+   "No logins"
+  ],
+  "ex": "Users can change 24 times instantly."
+ },
+ {
+  "q": "Which of the following describes minimum password age?",
+  "correct": [
+   "Wait before changing"
+  ],
+  "wrong": [
+   "Maximum time before expiry",
+   "Failed tries allowed",
+   "Required length"
+  ],
+  "ex": "Sets days before another change."
+ },
+ {
+  "q": "A user is told \"You can't change your password yet.\"\nWhich setting MOST likely caused this?",
+  "correct": [
+   "Minimum age"
+  ],
+  "wrong": [
+   "Maximum length",
+   "Lockout threshold",
+   "Screen saver"
+  ],
+  "ex": "Minimum age blocks early changes."
+ },
+ {
+  "q": "Which of the following BEST summarizes password history?",
+  "correct": [
+   "It prevents users from reusing passwords they've used recently"
+  ],
+  "wrong": [
+   "It encrypts the entire hard drive on the PC",
+   "It speeds up traffic across the whole network",
+   "It hides the name of the Wi-Fi network"
+  ],
+  "ex": "It enforces fresh passwords."
+ },
+ {
+  "q": "A user forgot her password and asks to set it to the same one again after reset.\nWhich response is BEST?",
+  "correct": [
+   "Ask her to choose a new password she hasn't used"
+  ],
+  "wrong": [
+   "Reuse the old password now to save time",
+   "Disable the history policy just for her account",
+   "Have her share the password with the help desk"
+  ],
+  "ex": "Reuse undermines security."
+ },
+ {
+  "q": "A school sets password policy.\nWhich combinations are BEST? (Choose two.)",
+  "correct": [
+   "History of 24",
+   "Minimum age of 1 day"
+  ],
+  "wrong": [
+   "History of 0",
+   "Minimum age of 0 days",
+   "History of only 1"
+  ],
+  "ex": "Strong values prevent reuse."
+ },
+ {
+  "q": "Which of the following describes where Windows domain password policy is set?",
+  "correct": [
+   "Group Policy"
+  ],
+  "wrong": [
+   "Device Manager",
+   "Disk Management",
+   "Task Manager"
+  ],
+  "ex": "Domain password policies use GPOs."
+ },
+ {
+  "q": "An admin wants history enforced on all domain computers.\nWhich tool should be used?",
+  "correct": [
+   "Group Policy"
+  ],
+  "wrong": [
+   "Local Users and Groups",
+   "Device Manager",
+   "Event Viewer"
+  ],
+  "ex": "GPOs apply settings domain-wide."
+ },
+ {
+  "q": "Which of the following describes local password policy on a standalone PC?",
+  "correct": [
+   "Local Security Policy"
+  ],
+  "wrong": [
+   "Device Manager console",
+   "Local Users and Groups",
+   "Windows Defender settings"
+  ],
+  "ex": "secpol.msc configures local policy."
+ },
+ {
+  "q": "A teacher's standalone lab PC needs history configured.\nWhich tool is BEST?",
+  "correct": [
+   "secpol.msc"
+  ],
+  "wrong": [
+   "devmgmt.msc console",
+   "diskmgmt.msc console",
+   "taskschd.msc console"
+  ],
+  "ex": "Local Security Policy sets password rules."
+ },
+ {
+  "q": "A student reviews password policy terms.\nWhich relate to reuse? (Choose two.)",
+  "correct": [
+   "Password history",
+   "Minimum age"
+  ],
+  "wrong": [
+   "Lockout threshold",
+   "Screen timeout value",
+   "Display scaling level"
+  ],
+  "ex": "Both prevent reuse."
+ },
+ {
+  "q": "Which of the following describes the risk of reusing an old password after a breach?",
+  "correct": [
+   "Attackers may know it"
+  ],
+  "wrong": [
+   "It becomes stronger over time",
+   "It becomes encrypted again",
+   "It improves the account's availability"
+  ],
+  "ex": "Leaked passwords stay in attacker lists."
+ },
+ {
+  "q": "A company forces password changes after a breach.\nWhich setting ensures users pick truly new passwords?",
+  "correct": [
+   "Password history"
+  ],
+  "wrong": [
+   "Complexity requirements",
+   "Lockout threshold",
+   "Minimum password length"
+  ],
+  "ex": "History blocks old ones."
+ },
+ {
+  "q": "Which of the following is NOT related to password history?",
+  "correct": [
+   "Screen brightness"
+  ],
+  "wrong": [
+   "Previous password hashes",
+   "Number remembered",
+   "Minimum password age"
+  ],
+  "ex": "Brightness is unrelated."
+ },
+ {
+  "q": "Users complain they can't reuse any of their last 24 passwords.\nWhich response is BEST?",
+  "correct": [
+   "Recommend a manager"
+  ],
+  "wrong": [
+   "Disable password history",
+   "Set history to zero",
+   "Share one team password"
+  ],
+  "ex": "Managers make new passwords easy."
+ },
+ {
+  "q": "Which of the following describes an incremental password pattern?",
+  "correct": [
+   "Number increments"
+  ],
+  "wrong": [
+   "Random passwords",
+   "Random-word passphrases",
+   "Generated passwords"
+  ],
+  "ex": "e.g., Pass1, Pass2, Pass3."
+ },
+ {
+  "q": "A user's passwords over a year were \"Blue1!\", \"Blue2!\", \"Blue3!\", \"Blue4!\".\nWhich weakness applies?",
+  "correct": [
+   "Predictable sequence"
+  ],
+  "wrong": [
+   "Too random",
+   "Too long",
+   "Too unique"
+  ],
+  "ex": "Attackers can guess the next one."
+ },
+ {
+  "q": "A trainer gives anti-reuse tips.\nWhich are BEST? (Choose two.)",
+  "correct": [
+   "Never cycle back",
+   "Make it unrelated"
+  ],
+  "wrong": [
+   "Change only the last digit",
+   "Reuse after one year",
+   "Alternate two passwords"
+  ],
+  "ex": "New passwords should be unrelated."
+ },
+ {
+  "q": "Which of the following describes history's effect on brute force?",
+  "correct": [
+   "No direct effect"
+  ],
+  "wrong": [
+   "Doubles brute-force speed",
+   "Stops all brute force",
+   "Encrypts every password"
+  ],
+  "ex": "History addresses reuse, not guessing speed."
+ },
+ {
+  "q": "A manager asks whether password history stops phishing.\nWhich answer is BEST?",
+  "correct": [
+   "No, it doesn't"
+  ],
+  "wrong": [
+   "Yes, completely",
+   "Yes, if set to 24",
+   "Yes, on Fridays"
+  ],
+  "ex": "History only prevents reuse."
+ },
+ {
+  "q": "Which of the following describes reuse across sites vs. history?",
+  "correct": [
+   "History can't see passwords reused on other sites"
+  ],
+  "wrong": [
+   "History blocks the same password on every site",
+   "History shares the passwords with other websites",
+   "History deletes the user's other online accounts"
+  ],
+  "ex": "Cross-site reuse needs user discipline."
+ },
+ {
+  "q": "A user has unique passwords on one system but reuses them on other websites.\nWhich control helps with cross-site reuse?",
+  "correct": [
+   "A password manager"
+  ],
+  "wrong": [
+   "Password history on one server",
+   "Complexity requirements",
+   "Account lockout policy"
+  ],
+  "ex": "Managers track unique passwords everywhere."
+ },
+ {
+  "q": "An admin documents password policy.\nWhich items belong? (Choose two.)",
+  "correct": [
+   "History count",
+   "Minimum age"
+  ],
+  "wrong": [
+   "Office Wi-Fi name",
+   "Printer locations",
+   "Help desk hours"
+  ],
+  "ex": "Policy settings define reuse controls."
+ },
+ {
+  "q": "Which of the following describes a password blocklist?",
+  "correct": [
+   "A list of passwords that are banned because they're common"
+  ],
+  "wrong": [
+   "A list of approved users for the domain",
+   "A list of network devices on the LAN",
+   "A list of printers that users can reach"
+  ],
+  "ex": "Blocks weak or breached passwords."
+ },
+ {
+  "q": "An admin adds the company name to a blocklist.\nWhich benefit is MOST likely?",
+  "correct": [
+   "Fewer easy guesses"
+  ],
+  "wrong": [
+   "Faster password resets",
+   "Larger password history",
+   "Fewer account lockouts"
+  ],
+  "ex": "Company names are common in passwords."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of combining history with blocklists?",
+  "correct": [
+   "Fewer weak choices"
+  ],
+  "wrong": [
+   "Shorter passwords overall",
+   "Faster logins for users",
+   "Fewer account lockouts"
+  ],
+  "ex": "Together they improve password quality."
+ },
+ {
+  "q": "A user sets a new password identical to one used two changes ago.\nWhich result is expected with history of 24?",
+  "correct": [
+   "Rejected"
+  ],
+  "wrong": [
+   "Accepted without any warning",
+   "Account deleted immediately",
+   "History reset to zero"
+  ],
+  "ex": "It's within the last 24."
+ }
+]

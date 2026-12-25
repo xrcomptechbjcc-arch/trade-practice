@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes a service in an operating system?",
+  "correct": [
+   "A background program that runs with no window"
+  ],
+  "wrong": [
+   "A program the user opens from the desktop",
+   "A file that stores a user's documents",
+   "A scheduled backup job that runs nightly"
+  ],
+  "ex": "Services run in the background, often starting with the OS, to provide features like printing or updates."
+ },
+ {
+  "q": "Print jobs from every app on a Windows PC are stuck in the queue, and nothing prints.\nWhich service is MOST likely the problem?",
+  "correct": [
+   "The Print Spooler service, which queues print jobs"
+  ],
+  "wrong": [
+   "Windows Audio service",
+   "Windows Time service",
+   "DHCP Client service"
+  ],
+  "ex": "The Print Spooler service manages print jobs. Restarting it often clears stuck queues."
+ },
+ {
+  "q": "A technician needs to restart the Print Spooler service on a Windows PC.\nWhich tool is BEST?",
+  "correct": [
+   "The Services console, where services can be restarted"
+  ],
+  "wrong": [
+   "The Disk Management console",
+   "The Snipping Tool app",
+   "The Character Map tool"
+  ],
+  "ex": "The Services console (services.msc) can start, stop, and restart services."
+ },
+ {
+  "q": "Which tool lists and manages Windows services?",
+  "correct": [
+   "services.msc"
+  ],
+  "wrong": [
+   "msinfo32.exe report",
+   "notepad.exe editor",
+   "mspaint.exe editor"
+  ],
+  "ex": "services.msc opens the Services console."
+ },
+ {
+  "q": "A technician is reviewing a service's settings.\nWhich startup types can a Windows service have? (Choose two.)",
+  "correct": [
+   "Automatic",
+   "Manual"
+  ],
+  "wrong": [
+   "Compressed",
+   "Encrypted",
+   "Read-only"
+  ],
+  "ex": "Startup types include Automatic, Automatic (Delayed Start), Manual, and Disabled."
+ },
+ {
+  "q": "Which startup type starts a service when Windows boots?",
+  "correct": [
+   "Automatic"
+  ],
+  "wrong": [
+   "Manual only",
+   "Disabled",
+   "Stopped"
+  ],
+  "ex": "Automatic services start during boot."
+ },
+ {
+  "q": "Which startup type prevents a service from running at all?",
+  "correct": [
+   "Disabled"
+  ],
+  "wrong": [
+   "Automatic",
+   "Manual",
+   "Delayed start"
+  ],
+  "ex": "Disabled services can't start until the setting changes."
+ },
+ {
+  "q": "A PC has no sound after an update, and the volume icon shows a red X. The audio driver is fine.\nWhich service should be checked?",
+  "correct": [
+   "Windows Audio"
+  ],
+  "wrong": [
+   "Print Spooler",
+   "Windows Update",
+   "DNS Client"
+  ],
+  "ex": "The Windows Audio service must be running for sound."
+ },
+ {
+  "q": "Windows Update fails with errors, and a technician finds the update service is disabled.\nWhich is the BEST action?",
+  "correct": [
+   "Enable and start it"
+  ],
+  "wrong": [
+   "Delete the service from the registry",
+   "Reformat the drive to reset services",
+   "Disable the antivirus permanently"
+  ],
+  "ex": "The update service must be able to run for updates to install."
+ },
+ {
+  "q": "Which of the following describes a daemon?",
+  "correct": [
+   "A background service process that runs on Unix or Linux"
+  ],
+  "wrong": [
+   "A virus that hides in the Recycle Bin",
+   "A desktop app with a large window",
+   "A web page that runs on startup"
+  ],
+  "ex": "Daemons are Unix-style background services, like sshd or cron."
+ },
+ {
+  "q": "A Linux admin wants to check whether the SSH server is running.\nWhich command is MOST appropriate?",
+  "correct": [
+   "systemctl status"
+  ],
+  "wrong": [
+   "ipconfig /all",
+   "chkdsk C: /scan",
+   "netstat -rn | more"
+  ],
+  "ex": "systemctl manages and reports on Linux services."
+ },
+ {
+  "q": "A technician is listing common Windows services.\nWhich are Windows services? (Choose two.)",
+  "correct": [
+   "Print Spooler",
+   "Windows Update"
+  ],
+  "wrong": [
+   "Microsoft Word",
+   "Google Chrome",
+   "File Explorer window"
+  ],
+  "ex": "Print Spooler and Windows Update run as background services."
+ },
+ {
+  "q": "Which of the following is a security reason to disable unneeded services?",
+  "correct": [
+   "It shrinks the attack surface that attackers can use"
+  ],
+  "wrong": [
+   "It makes all of the passwords longer",
+   "It encrypts the whole hard drive automatically",
+   "It speeds up Windows Updates on the PC"
+  ],
+  "ex": "Fewer running services mean fewer ways for attackers to get in."
+ },
+ {
+  "q": "A server runs a remote access service no one uses anymore.\nWhich is the BEST action?",
+  "correct": [
+   "Disable the unused remote access service"
+  ],
+  "wrong": [
+   "Leave it running just in case",
+   "Share its password with users",
+   "Rename the service to hide it"
+  ],
+  "ex": "Disabling unused services reduces risk."
+ },
+ {
+  "q": "Which of the following BEST describes the difference between a service and an app?",
+  "correct": [
+   "Services run in the background without a window"
+  ],
+  "wrong": [
+   "Services always show a window on screen",
+   "Apps can run only before anyone logs in",
+   "Apps can't use any of the system memory"
+  ],
+  "ex": "Services usually run without a user interface."
+ },
+ {
+  "q": "A service is set to Automatic but shows \"Stopped\" after a reboot.\nWhich should a technician check NEXT?",
+  "correct": [
+   "Event Viewer logs"
+  ],
+  "wrong": [
+   "Device Manager drivers",
+   "Disk Management volumes",
+   "The Recycle Bin"
+  ],
+  "ex": "Event Viewer logs why a service failed to start."
+ },
+ {
+  "q": "Which of the following describes \"Automatic (Delayed Start)\"?",
+  "correct": [
+   "Starts it soon after boot"
+  ],
+  "wrong": [
+   "Prevents the service from starting",
+   "Starts the service only when clicked",
+   "Starts the service once a month"
+  ],
+  "ex": "Delayed start helps boot faster by starting less urgent services later."
+ },
+ {
+  "q": "A PC is slow to boot, and a technician wants non-critical services to start later.\nWhich startup type should she use?",
+  "correct": [
+   "Delayed Start"
+  ],
+  "wrong": [
+   "Disabled entirely",
+   "Manual on demand",
+   "Stopped at boot"
+  ],
+  "ex": "Delayed start lets critical startup finish first."
+ },
+ {
+  "q": "A technician is troubleshooting a failed service.\nWhich actions are appropriate? (Choose two.)",
+  "correct": [
+   "Check startup type",
+   "Check dependencies"
+  ],
+  "wrong": [
+   "Delete its executable",
+   "Reinstall the OS first",
+   "Disable all other services"
+  ],
+  "ex": "Startup type and dependent services often explain failures."
+ },
+ {
+  "q": "Which of the following describes a service dependency?",
+  "correct": [
+   "A service that needs another service to run first"
+  ],
+  "wrong": [
+   "A file that two different users share",
+   "A cable that connects two separate devices",
+   "A password that is set for a service"
+  ],
+  "ex": "If a required service is stopped, dependent services fail too."
+ },
+ {
+  "q": "A web server service won't start because a required networking service is stopped.\nWhich concept does this show?",
+  "correct": [
+   "Dependency"
+  ],
+  "wrong": [
+   "File compression",
+   "Disk partitioning",
+   "Driver rollback steps"
+  ],
+  "ex": "Services can depend on other services."
+ },
+ {
+  "q": "Which account type do many Windows services run under?",
+  "correct": [
+   "A built-in system account"
+  ],
+  "wrong": [
+   "A guest's personal account",
+   "An email account only",
+   "A social media account"
+  ],
+  "ex": "Services often run as Local System, Local Service, or Network Service."
+ },
+ {
+  "q": "A security audit finds a custom service running with full administrator rights it doesn't need.\nWhich change is BEST?",
+  "correct": [
+   "Use a limited account"
+  ],
+  "wrong": [
+   "Give it even more rights",
+   "Disable all security logging",
+   "Share the admin password"
+  ],
+  "ex": "Least privilege applies to services too."
+ },
+ {
+  "q": "Which of the following describes the Windows Time service?",
+  "correct": [
+   "Syncs the system clock"
+  ],
+  "wrong": [
+   "Keeps printer queues running",
+   "Keeps files compressed on disk",
+   "Keeps Windows updated"
+  ],
+  "ex": "Accurate time matters for logins, logs, and security."
+ },
+ {
+  "q": "Domain logins fail on a PC whose clock is 20 minutes off.\nWhich service should be checked?",
+  "correct": [
+   "Windows Time"
+  ],
+  "wrong": [
+   "Print Spooler",
+   "Windows Audio",
+   "Themes"
+  ],
+  "ex": "Large time differences can break authentication."
+ },
+ {
+  "q": "A student is learning about services.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "They can start before login",
+   "They can be stopped"
+  ],
+  "wrong": [
+   "Services always have windows",
+   "Services can't be disabled",
+   "Services exist only on Linux"
+  ],
+  "ex": "Services can start at boot and be controlled by admins."
+ },
+ {
+  "q": "Which Windows Task Manager tab lists services?",
+  "correct": [
+   "Services"
+  ],
+  "wrong": [
+   "Startup apps",
+   "App history",
+   "Users"
+  ],
+  "ex": "Task Manager's Services tab lists services and their status."
+ },
+ {
+  "q": "A technician wants a quick look at whether the Print Spooler is running without opening the full Services console.\nWhere can she check?",
+  "correct": [
+   "Task Manager's Services tab"
+  ],
+  "wrong": [
+   "The Recycle Bin",
+   "Device Manager",
+   "The Start menu's app listing"
+  ],
+  "ex": "Task Manager includes a Services tab."
+ },
+ {
+  "q": "Which of the following is MOST likely a sign that malware installed a service?",
+  "correct": [
+   "An unknown auto-start service"
+  ],
+  "wrong": [
+   "A known service set to Manual",
+   "Windows Update running weekly",
+   "Print Spooler running normally"
+  ],
+  "ex": "Unfamiliar automatic services can indicate malware."
+ },
+ {
+  "q": "A technician finds an unfamiliar service named \"SysHelper32\" running from a temp folder.\nWhich is the BEST action?",
+  "correct": [
+   "Investigate and scan it"
+  ],
+  "wrong": [
+   "Leave it running and ignore it",
+   "Give it administrator rights",
+   "Copy it to other computers"
+  ],
+  "ex": "Services running from temp folders are suspicious."
+ },
+ {
+  "q": "Which Linux command lists running services under systemd?",
+  "correct": [
+   "systemctl"
+  ],
+  "wrong": [
+   "ipconfig /displaydns",
+   "chkdsk /f /r",
+   "format c: /q"
+  ],
+  "ex": "systemctl shows systemd-managed services."
+ },
+ {
+  "q": "A server admin wants a web service to survive reboots.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Automatic startup",
+   "Recovery options"
+  ],
+  "wrong": [
+   "Set it to Disabled",
+   "Remove its dependencies",
+   "Stop it before each reboot"
+  ],
+  "ex": "Automatic start and recovery actions keep it running."
+ },
+ {
+  "q": "Which of the following describes service recovery options in Windows?",
+  "correct": [
+   "Actions taken when a service fails"
+  ],
+  "wrong": [
+   "Steps to recover deleted files",
+   "Steps to reset a forgotten password",
+   "Ways to reinstall Windows"
+  ],
+  "ex": "Recovery options can restart the service or run a program after failure."
+ },
+ {
+  "q": "A database service occasionally crashes overnight, and staff find it stopped each morning.\nWhich setting helps MOST?",
+  "correct": [
+   "Restart it on failure"
+  ],
+  "wrong": [
+   "Set it to Manual",
+   "Disable the service fully",
+   "Delay its start"
+  ],
+  "ex": "Recovery settings can restart a crashed service automatically."
+ },
+ {
+  "q": "Which of the following services MOST likely handles automatic IP addressing on a Windows client?",
+  "correct": [
+   "DHCP Client"
+  ],
+  "wrong": [
+   "Print Spooler",
+   "Windows Audio",
+   "Themes"
+  ],
+  "ex": "The DHCP Client service obtains IP settings."
+ },
+ {
+  "q": "A PC can't get an IP address, and the technician finds the DHCP Client service stopped.\nWhich is the BEST fix?",
+  "correct": [
+   "Start the service"
+  ],
+  "wrong": [
+   "Reinstall the app",
+   "Reinstall the printer driver",
+   "Restart File Explorer"
+  ],
+  "ex": "Starting the service lets the PC request an address."
+ },
+ {
+  "q": "Which of the following BEST describes a background process that provides network file sharing?",
+  "correct": [
+   "A file-sharing service running in the background"
+  ],
+  "wrong": [
+   "A word processing document saved on disk",
+   "A photo saved in the user's Pictures folder",
+   "A shortcut that sits on the user's desktop"
+  ],
+  "ex": "Services like Server (SMB) share files over the network."
+ },
+ {
+  "q": "A technician is hardening a new server.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Disable unused services",
+   "Keep needed services updated"
+  ],
+  "wrong": [
+   "Enable every available service",
+   "Run all services as admin",
+   "Turn off logging"
+  ],
+  "ex": "Fewer services and timely updates reduce risk."
+ },
+ {
+  "q": "A user reports that the indexing service makes her old laptop slow while searching for files in the background.\nWhich change is MOST likely to help?",
+  "correct": [
+   "Limit or pause indexing"
+  ],
+  "wrong": [
+   "Disable Windows Update forever",
+   "Remove the RAM",
+   "Delete the OS"
+  ],
+  "ex": "Reducing indexing work lowers background load."
+ },
+ {
+  "q": "Which of the following describes stopping a service?",
+  "correct": [
+   "It stops until started again"
+  ],
+  "wrong": [
+   "It deletes the service permanently",
+   "It encrypts the service's files",
+   "It renames the service"
+  ],
+  "ex": "Stopped services can be started again."
+ },
+ {
+  "q": "A technician stops a service for maintenance and then reboots. The service is running again.\nWhich BEST explains this?",
+  "correct": [
+   "It's set to Automatic"
+  ],
+  "wrong": [
+   "Its startup type is Disabled",
+   "The OS deleted and rebuilt it",
+   "The service was compressed"
+  ],
+  "ex": "Automatic services start at every boot."
+ },
+ {
+  "q": "Which macOS tool can show background processes, including daemons?",
+  "correct": [
+   "Activity Monitor"
+  ],
+  "wrong": [
+   "Time Machine",
+   "Finder sidebar",
+   "System Settings app"
+  ],
+  "ex": "Activity Monitor lists all running processes."
+ },
+ {
+  "q": "A student is comparing services across operating systems.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Windows: services.msc",
+   "Linux: systemctl"
+  ],
+  "wrong": [
+   "macOS: Device Manager",
+   "Linux: services.msc",
+   "Windows: systemctl"
+  ],
+  "ex": "Windows uses the Services console, and Linux uses systemctl."
+ },
+ {
+  "q": "A school's file server service stopped, and teachers can't open shared folders.\nWhich should be done FIRST?",
+  "correct": [
+   "Restart the stopped file server service"
+  ],
+  "wrong": [
+   "Buy new teacher laptops",
+   "Delete the shared folders",
+   "Change every user's password"
+  ],
+  "ex": "Restarting the stopped service restores access."
+ },
+ {
+  "q": "Which of the following is NOT a typical reason to restart a service?",
+  "correct": [
+   "To change wallpaper"
+  ],
+  "wrong": [
+   "To apply new settings",
+   "To clear a stuck state",
+   "To recover from an error"
+  ],
+  "ex": "Wallpaper changes don't need service restarts."
+ },
+ {
+  "q": "An admin changes a service's configuration file, but the change has no effect.\nWhich step was MOST likely missed?",
+  "correct": [
+   "Restarting the service"
+  ],
+  "wrong": [
+   "Restarting File Explorer",
+   "Clearing the Recycle Bin",
+   "Logging off the user"
+  ],
+  "ex": "Many services read settings only when they start."
+ },
+ {
+  "q": "Which Windows command-line tool can start and stop services?",
+  "correct": [
+   "net start"
+  ],
+  "wrong": [
+   "ping / tracert",
+   "ipconfig /renew",
+   "dir / cd"
+  ],
+  "ex": "net start and net stop control services from the command line."
+ },
+ {
+  "q": "A technician scripts a nightly restart of a service on 50 PCs.\nWhich approach fits BEST?",
+  "correct": [
+   "Command-line tools"
+  ],
+  "wrong": [
+   "Clicking each PC manually",
+   "Rebooting each server",
+   "Emailing each user"
+  ],
+  "ex": "Command-line tools can be scripted across many machines."
+ },
+ {
+  "q": "Which of the following describes the Windows Update service?",
+  "correct": [
+   "It downloads and installs updates for Windows"
+  ],
+  "wrong": [
+   "It prints documents for users on demand",
+   "It edits photos automatically in the background",
+   "It plays all of the system sounds"
+  ],
+  "ex": "The Windows Update service handles update downloads and installs."
+ },
+ {
+  "q": "An organization wants updates to install automatically on all PCs without users doing anything.\nWhich service must be running?",
+  "correct": [
+   "Windows Update"
+  ],
+  "wrong": [
+   "Print Spooler",
+   "Windows Audio",
+   "Windows Themes"
+  ],
+  "ex": "Automatic updates depend on the Windows Update service."
+ }
+]

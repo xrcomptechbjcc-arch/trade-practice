@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes an AI chatbot?",
+  "correct": [
+   "A program that converses in text"
+  ],
+  "wrong": [
+   "A robot that cleans office floors",
+   "A cable that connects two servers",
+   "A printer that scans documents"
+  ],
+  "ex": "AI chatbots answer questions and hold conversations using natural language."
+ },
+ {
+  "q": "A store's website answers customer questions about return policies at any hour through a chat window.\nWhich technology is MOST likely used?",
+  "correct": [
+   "An AI chatbot"
+  ],
+  "wrong": [
+   "A disk defragmenter",
+   "A pop-up blocker tool",
+   "A screen magnifier"
+  ],
+  "ex": "Chatbots handle common customer questions automatically."
+ },
+ {
+  "q": "A student lists common uses of AI chatbots.\nWhich are common uses? (Choose two.)",
+  "correct": [
+   "Customer service questions",
+   "Help desk FAQs"
+  ],
+  "wrong": [
+   "Replacing a failed power supply",
+   "Cooling a server room",
+   "Rewiring network cables"
+  ],
+  "ex": "Chatbots answer questions and route support requests."
+ },
+ {
+  "q": "Which of the following describes natural language processing (NLP)?",
+  "correct": [
+   "AI that reads and interprets human language"
+  ],
+  "wrong": [
+   "A cable standard used for computer networks",
+   "A file system used for flash drives",
+   "A method used for cooling down CPUs"
+  ],
+  "ex": "NLP lets chatbots understand and respond to everyday language."
+ },
+ {
+  "q": "A chatbot gives a confident but wrong answer about a company's warranty terms.\nWhich BEST describes this problem?",
+  "correct": [
+   "An AI hallucination"
+  ],
+  "wrong": [
+   "A disk fragmentation",
+   "A driver rollback",
+   "A DNS failure"
+  ],
+  "ex": "AI can produce false information that sounds correct."
+ },
+ {
+  "q": "Which of the following BEST describes an AI hallucination?",
+  "correct": [
+   "Output that sounds confident but is actually false"
+  ],
+  "wrong": [
+   "A display with flickering pixels",
+   "A virus that changes images",
+   "A printer printing blank pages"
+  ],
+  "ex": "AI may invent facts, citations, or details."
+ },
+ {
+  "q": "A student uses a chatbot to research a report, and it cites a book that doesn't exist.\nWhich is the BEST practice?",
+  "correct": [
+   "Verify each source before using it in the report"
+  ],
+  "wrong": [
+   "Trust the chatbot's sources",
+   "Copy the citations as-is",
+   "Ask the chatbot to promise"
+  ],
+  "ex": "AI output should be checked against reliable sources."
+ },
+ {
+  "q": "A teacher explains safe chatbot use.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Fact-check answers",
+   "Protect private data"
+  ],
+  "wrong": [
+   "Share passwords for better help",
+   "Trust every answer fully",
+   "Paste confidential files"
+  ],
+  "ex": "Verify outputs and protect sensitive information."
+ },
+ {
+  "q": "Which of the following is a privacy risk with chatbots?",
+  "correct": [
+   "Data you enter may be stored or reviewed"
+  ],
+  "wrong": [
+   "Chatbots delete all of your local files",
+   "Chatbots turn off the firewall on PCs",
+   "Chatbots read every email in your inbox"
+  ],
+  "ex": "Some services keep conversations and may use them for training."
+ },
+ {
+  "q": "An employee wants to paste a confidential client contract into a public chatbot to summarize it.\nWhich is the BEST action?",
+  "correct": [
+   "Check the company's AI policy before sharing anything"
+  ],
+  "wrong": [
+   "Paste it into the chatbot right away",
+   "Post the contract on a website first",
+   "Email the contract to a few friends"
+  ],
+  "ex": "Company policies govern what data can go into AI tools."
+ },
+ {
+  "q": "Which of the following describes a rule-based chatbot?",
+  "correct": [
+   "A bot that follows a set of fixed scripts"
+  ],
+  "wrong": [
+   "A bot that learns from all data",
+   "A bot that controls the office printers",
+   "A bot that cools the data center servers"
+  ],
+  "ex": "Rule-based bots follow decision trees and scripted answers."
+ },
+ {
+  "q": "Which of the following describes an AI-powered chatbot compared to a rule-based one?",
+  "correct": [
+   "It handles open questions"
+  ],
+  "wrong": [
+   "It only follows fixed menus",
+   "It never uses language",
+   "It works only offline"
+  ],
+  "ex": "AI chatbots generate responses to varied questions."
+ },
+ {
+  "q": "A help desk chatbot can only answer if users click one of five buttons.\nWhich type of chatbot is this?",
+  "correct": [
+   "Rule-based"
+  ],
+  "wrong": [
+   "Generative AI",
+   "Voice assistant",
+   "Self-driving"
+  ],
+  "ex": "Button-driven scripts are rule-based."
+ },
+ {
+  "q": "A company deploys a chatbot for IT support.\nWhich are likely benefits? (Choose two.)",
+  "correct": [
+   "24/7 FAQ answers",
+   "Fewer simple tickets"
+  ],
+  "wrong": [
+   "No need for any human staff",
+   "Guaranteed perfect accuracy",
+   "Free hardware repairs"
+  ],
+  "ex": "Chatbots handle routine questions any time."
+ },
+ {
+  "q": "Which of the following describes escalation in chatbot support?",
+  "correct": [
+   "Handoff to a human"
+  ],
+  "wrong": [
+   "Ending the chat session",
+   "Restarting the chatbot",
+   "Logging the conversation"
+  ],
+  "ex": "Complex issues should go to human agents."
+ },
+ {
+  "q": "A chatbot can't solve a user's unusual network issue.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Escalate to a human"
+  ],
+  "wrong": [
+   "Keep asking the same question",
+   "Close the ticket unresolved",
+   "Blame the user"
+  ],
+  "ex": "Escalation gets expert help."
+ },
+ {
+  "q": "Which of the following describes a prompt?",
+  "correct": [
+   "Input given to an AI"
+  ],
+  "wrong": [
+   "A printer's error light",
+   "A BIOS setup screen",
+   "A disk partition label"
+  ],
+  "ex": "Prompts are the questions or instructions users give AI."
+ },
+ {
+  "q": "A user gets vague answers from a chatbot about setting up a printer.\nWhich change MOST likely improves results?",
+  "correct": [
+   "Give the chatbot more specific details and context"
+  ],
+  "wrong": [
+   "Use much shorter and vaguer prompts instead",
+   "Ask the same question using random words",
+   "Type the whole prompt in all capitals"
+  ],
+  "ex": "Clear, detailed prompts get better answers."
+ },
+ {
+  "q": "A student writes better prompts.\nWhich techniques help? (Choose two.)",
+  "correct": [
+   "State the goal clearly",
+   "Include relevant context"
+  ],
+  "wrong": [
+   "Leave out all details",
+   "Use unrelated words",
+   "Ask several questions at once randomly"
+  ],
+  "ex": "Clear goals and context guide the AI."
+ },
+ {
+  "q": "Which of the following is MOST likely a limitation of chatbots?",
+  "correct": [
+   "They can be wrong"
+  ],
+  "wrong": [
+   "They can't process any text",
+   "They require printers",
+   "They only work on mainframes"
+  ],
+  "ex": "Chatbots may lack current information or make errors."
+ },
+ {
+  "q": "A chatbot says the latest version of a program is one that was replaced months ago.\nWhich BEST explains this?",
+  "correct": [
+   "Its training data is outdated and missing new releases"
+  ],
+  "wrong": [
+   "The computer's system clock is set wrong",
+   "The chatbot is currently offline for maintenance",
+   "The question asked was much too long"
+  ],
+  "ex": "Models may not know recent changes."
+ },
+ {
+  "q": "Which of the following describes bias in AI chatbots?",
+  "correct": [
+   "Unfair learned patterns"
+  ],
+  "wrong": [
+   "A slow response time",
+   "A setting for answer length",
+   "A memory limit"
+  ],
+  "ex": "AI can reflect biases in the data it learned from."
+ },
+ {
+  "q": "A hiring chatbot consistently favors certain applicants based on unrelated traits.\nWhich issue is this?",
+  "correct": [
+   "AI bias"
+  ],
+  "wrong": [
+   "Disk failure",
+   "Printer jam",
+   "Wi-Fi interference"
+  ],
+  "ex": "Biased data or design can cause unfair outcomes."
+ },
+ {
+  "q": "A school sets rules for student chatbot use.\nWhich rules are reasonable? (Choose two.)",
+  "correct": [
+   "Cite AI help when used",
+   "Check answers for accuracy"
+  ],
+  "wrong": [
+   "Submit AI text as original work",
+   "Share personal data with bots",
+   "Never verify information"
+  ],
+  "ex": "Transparency and fact-checking support academic honesty."
+ },
+ {
+  "q": "Which of the following describes a chatbot on a messaging app?",
+  "correct": [
+   "An automated account"
+  ],
+  "wrong": [
+   "A human who never sleeps",
+   "A virus in the phone",
+   "A printer in the cloud"
+  ],
+  "ex": "Messaging platforms host bots that respond automatically."
+ },
+ {
+  "q": "A bank's chatbot asks a customer to type her full password to \"verify her account.\"\nWhich is the BEST response?",
+  "correct": [
+   "Refuse; call the bank"
+  ],
+  "wrong": [
+   "Type the password",
+   "Type half the password",
+   "Post it publicly"
+  ],
+  "ex": "Legitimate services don't ask for full passwords in chat. This may be a scam."
+ },
+ {
+  "q": "Which of the following BEST describes conversational AI?",
+  "correct": [
+   "AI that converses"
+  ],
+  "wrong": [
+   "AI that only sorts files",
+   "AI that only cools servers",
+   "AI that only prints pages"
+  ],
+  "ex": "Conversational AI powers chatbots and voice assistants."
+ },
+ {
+  "q": "A company wants a chatbot to answer questions using only its own policy documents.\nWhich approach is BEST?",
+  "correct": [
+   "Ground it in those docs"
+  ],
+  "wrong": [
+   "Let it guess from the internet",
+   "Remove all documents",
+   "Use a printer"
+  ],
+  "ex": "Grounding answers in approved sources improves accuracy."
+ },
+ {
+  "q": "A technician evaluates a chatbot vendor.\nWhich factors matter? (Choose two.)",
+  "correct": [
+   "Privacy",
+   "Accuracy"
+  ],
+  "wrong": [
+   "Logo color",
+   "Office location",
+   "Chat window size"
+  ],
+  "ex": "Privacy and accuracy are key."
+ },
+ {
+  "q": "Which of the following describes chatbot conversation history?",
+  "correct": [
+   "Saved past chats"
+  ],
+  "wrong": [
+   "A list of printers",
+   "A list of drivers",
+   "A list of disk partitions"
+  ],
+  "ex": "Many chatbots save past conversations."
+ },
+ {
+  "q": "A user wants her chatbot conversations not saved.\nWhich setting should she look for?",
+  "correct": [
+   "Data controls"
+  ],
+  "wrong": [
+   "Pop-up blocker",
+   "Search engine",
+   "Theme color"
+  ],
+  "ex": "Many services offer history and data settings."
+ },
+ {
+  "q": "Which of the following is NOT a typical chatbot use?",
+  "correct": [
+   "Replacing a battery"
+  ],
+  "wrong": [
+   "Answering FAQs",
+   "Drafting email replies",
+   "Explaining concepts"
+  ],
+  "ex": "Hardware replacement needs physical work."
+ },
+ {
+  "q": "A student asks a chatbot to explain subnetting in simpler terms.\nWhich BEST describes this use?",
+  "correct": [
+   "A learning aid"
+  ],
+  "wrong": [
+   "A hardware repair",
+   "A disk check",
+   "A firewall rule"
+  ],
+  "ex": "Chatbots can explain concepts in different ways."
+ },
+ {
+  "q": "A student lists chatbot risks.\nWhich are risks? (Choose two.)",
+  "correct": [
+   "Incorrect answers",
+   "Privacy exposure"
+  ],
+  "wrong": [
+   "Faster replies",
+   "Easy access",
+   "Clear explanations"
+  ],
+  "ex": "Accuracy and privacy are main concerns."
+ },
+ {
+  "q": "Which of the following describes AI training data?",
+  "correct": [
+   "Model learning data"
+  ],
+  "wrong": [
+   "Data a model outputs",
+   "Data users delete",
+   "Data stored in logs"
+  ],
+  "ex": "Models learn patterns from large datasets."
+ },
+ {
+  "q": "A teacher asks why a chatbot sometimes writes in a certain style.\nWhich BEST explains it?",
+  "correct": [
+   "Its training data"
+  ],
+  "wrong": [
+   "Its random seed",
+   "Its screen settings",
+   "Its server clock"
+  ],
+  "ex": "Styles reflect training data."
+ },
+ {
+  "q": "Which of the following describes a chatbot's knowledge cutoff?",
+  "correct": [
+   "The date after which its training data ends"
+  ],
+  "wrong": [
+   "The time that a chat window closes",
+   "The limit on the length of messages",
+   "The limit on chats allowed per day"
+  ],
+  "ex": "Models may not know events after their cutoff."
+ },
+ {
+  "q": "A chatbot can browse the web and cites a live page in its answer.\nWhich is still the BEST practice?",
+  "correct": [
+   "Check the page"
+  ],
+  "wrong": [
+   "Assume it is always correct",
+   "Ignore the citation",
+   "Share without reading"
+  ],
+  "ex": "Verify sources even when cited."
+ },
+ {
+  "q": "A company writes an AI acceptable use policy.\nWhich items belong in it? (Choose two.)",
+  "correct": [
+   "Banned data types",
+   "Approved tools"
+  ],
+  "wrong": [
+   "Preferred chatbot themes",
+   "Desk arrangements",
+   "Device brands"
+  ],
+  "ex": "Policies define approved tools and data limits."
+ },
+ {
+  "q": "Which of the following BEST describes a support chatbot's purpose?",
+  "correct": [
+   "Quick common fixes"
+  ],
+  "wrong": [
+   "Replacing all hardware",
+   "Encrypting networks",
+   "Managing power grids"
+  ],
+  "ex": "Support bots handle routine requests."
+ },
+ {
+  "q": "A user asks a chatbot how to reset her company password, and it gives steps for a different company.\nWhich is the BEST action?",
+  "correct": [
+   "Use official steps"
+  ],
+  "wrong": [
+   "Use the chatbot's steps anyway",
+   "Share her password with the bot",
+   "Ignore the problem"
+  ],
+  "ex": "Official sources override generic AI answers."
+ },
+ {
+  "q": "Which of the following describes a voice chatbot?",
+  "correct": [
+   "A spoken chatbot"
+  ],
+  "wrong": [
+   "A chatbot that only prints",
+   "A chatbot that only blinks",
+   "A chatbot that only beeps"
+  ],
+  "ex": "Voice bots use speech recognition and text-to-speech."
+ },
+ {
+  "q": "A caller hears an automated voice that understands spoken questions about bill payments.\nWhich technology is likely used?",
+  "correct": [
+   "A voice chatbot"
+  ],
+  "wrong": [
+   "A disk cleanup",
+   "A printer driver",
+   "A pop-up blocker"
+  ],
+  "ex": "Voice bots handle phone support."
+ },
+ {
+  "q": "Which of the following BEST summarizes AI chatbots?",
+  "correct": [
+   "Helpful but fallible"
+  ],
+  "wrong": [
+   "Perfect sources of truth",
+   "Hardware repair tools",
+   "Network cables"
+  ],
+  "ex": "Chatbots are helpful but can be wrong."
+ },
+ {
+  "q": "A student uses a chatbot to brainstorm topics for a project.\nWhich BEST describes this use?",
+  "correct": [
+   "Idea generation"
+  ],
+  "wrong": [
+   "Hardware testing",
+   "Disk partitioning",
+   "Driver signing"
+  ],
+  "ex": "Chatbots help generate ideas."
+ },
+ {
+  "q": "A technician tests a new support chatbot.\nWhich tests are useful? (Choose two.)",
+  "correct": [
+   "Ask real questions",
+   "Check against docs"
+  ],
+  "wrong": [
+   "Ask only small talk",
+   "Skip testing entirely",
+   "Use random characters only"
+  ],
+  "ex": "Realistic tests and verification show quality."
+ },
+ {
+  "q": "Which of the following describes chatbot handoff?",
+  "correct": [
+   "Passing to an agent"
+  ],
+  "wrong": [
+   "Shaking hands with a robot",
+   "Moving a server",
+   "Moving a printer"
+  ],
+  "ex": "Handoffs move complex chats to humans."
+ },
+ {
+  "q": "A chatbot repeatedly misunderstands a user's question.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Rephrase it"
+  ],
+  "wrong": [
+   "Give up on support",
+   "Clear the browser cache",
+   "Restart the router"
+  ],
+  "ex": "Rephrasing or escalating helps."
+ },
+ {
+  "q": "A school wants a chatbot that answers parents' questions about schedules using the school's calendar.\nWhich setup is BEST?",
+  "correct": [
+   "Link it to the calendar"
+  ],
+  "wrong": [
+   "Let it guess dates freely",
+   "Use no school data at all",
+   "Use the printer's job log"
+  ],
+  "ex": "Grounding the bot in official data improves accuracy."
+ },
+ {
+  "q": "Which of the following is MOST likely true of chatbot answers?",
+  "correct": [
+   "They should be verified"
+  ],
+  "wrong": [
+   "They are always correct",
+   "They never change",
+   "They can't be wrong"
+  ],
+  "ex": "Always verify important information."
+ }
+]

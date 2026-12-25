@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes anti-malware software?",
+  "correct": [
+   "Detects malicious code"
+  ],
+  "wrong": [
+   "Speeds up internet downloads",
+   "Backs up every file daily",
+   "Manages printer queues"
+  ],
+  "ex": "Anti-malware finds and removes threats."
+ },
+ {
+  "q": "Which of the following BEST describes a host-based firewall?",
+  "correct": [
+   "Software that filters traffic going into and out of one device"
+  ],
+  "wrong": [
+   "Software that cools the CPU down under load",
+   "Software that encrypts the whole hard drive",
+   "Software that speeds up the computer's display"
+  ],
+  "ex": "It allows or blocks traffic to and from one device."
+ },
+ {
+  "q": "A laptop on public Wi-Fi should block unsolicited incoming connections.\nWhich control fits BEST?",
+  "correct": [
+   "Host firewall"
+  ],
+  "wrong": [
+   "Full-disk encryption",
+   "An antivirus scan",
+   "A VPN kill switch"
+  ],
+  "ex": "Firewalls block unwanted traffic."
+ },
+ {
+  "q": "A vendor releases a fix for a vulnerability in a browser.\nWhich action is BEST?",
+  "correct": [
+   "Install the update"
+  ],
+  "wrong": [
+   "Ignore it for a year",
+   "Uninstall the antivirus",
+   "Disable the firewall"
+  ],
+  "ex": "Patching closes known holes."
+ },
+ {
+  "q": "A technician hardens a new laptop.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Enable the firewall",
+   "Apply OS updates"
+  ],
+  "wrong": [
+   "Disable the screen lock",
+   "Turn off anti-malware",
+   "Use a blank password"
+  ],
+  "ex": "Firewalls and patches reduce risk."
+ },
+ {
+  "q": "Which of the following describes patching?",
+  "correct": [
+   "Applying fixes"
+  ],
+  "wrong": [
+   "Backing up data",
+   "Encrypting the drive",
+   "Defragmenting disks"
+  ],
+  "ex": "Patches fix bugs and vulnerabilities."
+ },
+ {
+  "q": "Which of the following describes automatic updates?",
+  "correct": [
+   "Patches download and install without user action"
+  ],
+  "wrong": [
+   "Users check for updates manually each month",
+   "The update service is disabled on the PC",
+   "Only the printer firmware is updated automatically"
+  ],
+  "ex": "Automation keeps systems current."
+ },
+ {
+  "q": "A home user never installs updates because \"they take too long.\"\nWhich risk increases MOST?",
+  "correct": [
+   "Known exploits"
+  ],
+  "wrong": [
+   "Data corruption",
+   "Account lockouts",
+   "Driver conflicts"
+  ],
+  "ex": "Unpatched flaws are attacked."
+ },
+ {
+  "q": "Which of the following describes a cable lock?",
+  "correct": [
+   "Physical laptop lock"
+  ],
+  "wrong": [
+   "A network password",
+   "A BIOS password",
+   "A disk encryption key"
+  ],
+  "ex": "Cable locks deter theft."
+ },
+ {
+  "q": "A school library has laptops on open tables.\nWhich control BEST deters theft?",
+  "correct": [
+   "Cable locks"
+  ],
+  "wrong": [
+   "Privacy filters",
+   "Screen locks",
+   "Disk encryption"
+  ],
+  "ex": "Physical locks secure devices."
+ },
+ {
+  "q": "A manager lists device authentication methods.\nWhich secure device login? (Choose two.)",
+  "correct": [
+   "Strong password",
+   "Fingerprint"
+  ],
+  "wrong": [
+   "No password",
+   "Shared PIN on a note",
+   "Auto-login enabled"
+  ],
+  "ex": "Strong authentication protects devices."
+ },
+ {
+  "q": "As a device security control, which of the following describes a screen lock?",
+  "correct": [
+   "Locks idle device"
+  ],
+  "wrong": [
+   "Brightens the display",
+   "Speeds the processor",
+   "Cleans the screen"
+  ],
+  "ex": "Screen locks require re-authentication."
+ },
+ {
+  "q": "A nurse walks away from a workstation showing patient records.\nWhich action is BEST?",
+  "correct": [
+   "Lock the screen"
+  ],
+  "wrong": [
+   "Log out of email",
+   "Close the window",
+   "Turn off monitor"
+  ],
+  "ex": "Win+L locks Windows quickly."
+ },
+ {
+  "q": "Which keyboard shortcut locks a Windows PC?",
+  "correct": [
+   "Windows + L"
+  ],
+  "wrong": [
+   "Ctrl + C",
+   "Alt + Tab",
+   "Windows + D"
+  ],
+  "ex": "Win+L locks the session."
+ },
+ {
+  "q": "Which of the following describes real-time protection?",
+  "correct": [
+   "Files are scanned constantly as they're opened or saved"
+  ],
+  "wrong": [
+   "Files are scanned manually once each month",
+   "Files are scanned on a weekly schedule only",
+   "Files are scanned only when a user asks"
+  ],
+  "ex": "Files are checked as they're used."
+ },
+ {
+  "q": "A user's antivirus definitions are 9 months old.\nWhich action is BEST?",
+  "correct": [
+   "Update them"
+  ],
+  "wrong": [
+   "Ignore it",
+   "Uninstall it",
+   "Disable scans"
+  ],
+  "ex": "New threats need current definitions."
+ },
+ {
+  "q": "A student lists anti-malware features.\nWhich are common features? (Choose two.)",
+  "correct": [
+   "Quarantine",
+   "Scheduled scans"
+  ],
+  "wrong": [
+   "Overclocking",
+   "Screen calibration",
+   "Disk partitioning"
+  ],
+  "ex": "Isolating and scanning are core features."
+ },
+ {
+  "q": "Which of the following describes quarantine?",
+  "correct": [
+   "Isolating files"
+  ],
+  "wrong": [
+   "Deleting the OS",
+   "Sharing infections",
+   "Faster scans"
+  ],
+  "ex": "Quarantine prevents execution while keeping the file."
+ },
+ {
+  "q": "Antivirus finds a suspicious file the user thinks is needed for work.\nWhich action is BEST?",
+  "correct": [
+   "Quarantine and verify"
+  ],
+  "wrong": [
+   "Run it anyway",
+   "Email it to friends",
+   "Disable the antivirus"
+  ],
+  "ex": "Verify before restoring."
+ },
+ {
+  "q": "Which of the following is a built-in Windows anti-malware tool?",
+  "correct": [
+   "Defender"
+  ],
+  "wrong": [
+   "Windows Firewall rules",
+   "BitLocker To Go",
+   "Windows Update"
+  ],
+  "ex": "Defender provides antivirus and firewall."
+ },
+ {
+  "q": "A Windows 11 user wants free built-in malware protection.\nWhich tool is BEST?",
+  "correct": [
+   "Microsoft Defender"
+  ],
+  "wrong": [
+   "Windows Media Player",
+   "Disk Defragmenter",
+   "Snipping Tool"
+  ],
+  "ex": "Defender is included."
+ },
+ {
+  "q": "Which of the following describes device encryption's role in securing devices?",
+  "correct": [
+   "Protects lost data"
+  ],
+  "wrong": [
+   "Blocks network attacks",
+   "Prevents phishing",
+   "Stops malware installs"
+  ],
+  "ex": "Encrypted disks stay unreadable if stolen."
+ },
+ {
+  "q": "A sales rep's laptop is stolen from a car.\nWhich control MOST protects the data?",
+  "correct": [
+   "Disk encryption"
+  ],
+  "wrong": [
+   "A cable lock",
+   "A screen lock",
+   "A firewall"
+  ],
+  "ex": "Encryption keeps data unreadable."
+ },
+ {
+  "q": "A phone owner secures her device.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Enable a screen lock",
+   "Turn on remote wipe"
+  ],
+  "wrong": [
+   "Disable all updates",
+   "Install pirated apps",
+   "Share her PIN publicly"
+  ],
+  "ex": "Locks and remote wipe protect data."
+ },
+ {
+  "q": "As a device security control, which of the following describes remote wipe?",
+  "correct": [
+   "Erasing a lost device"
+  ],
+  "wrong": [
+   "Cleaning a dirty screen",
+   "Charging remotely",
+   "Backing up photos"
+  ],
+  "ex": "Remote wipe deletes data on lost devices."
+ },
+ {
+  "q": "A company phone with client data is lost at an airport.\nWhich action is BEST?",
+  "correct": [
+   "Remote wipe"
+  ],
+  "wrong": [
+   "Wait a month",
+   "Post online",
+   "Buy a case"
+  ],
+  "ex": "Wipe it to protect data."
+ },
+ {
+  "q": "Which of the following BEST describes disabling unused services?",
+  "correct": [
+   "Less attack surface"
+  ],
+  "wrong": [
+   "Increasing screen size",
+   "Adding storage space",
+   "Speeding up printing"
+  ],
+  "ex": "Fewer services mean fewer targets."
+ },
+ {
+  "q": "A PC has file sharing enabled though the user never shares files.\nWhich action is BEST?",
+  "correct": [
+   "Disable sharing"
+  ],
+  "wrong": [
+   "Share more",
+   "Add users",
+   "Disable firewall"
+  ],
+  "ex": "Turn off unneeded features."
+ },
+ {
+  "q": "As a device hardening step, which of the following describes a BIOS/UEFI password?",
+  "correct": [
+   "A password that guards the firmware settings from changes"
+  ],
+  "wrong": [
+   "A password that makes the CPU run faster",
+   "A password that encrypts all outgoing email messages",
+   "A password that unlocks all network printers here"
+  ],
+  "ex": "Prevents unauthorized firmware changes."
+ },
+ {
+  "q": "An admin secures lab PCs physically.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Locked rooms",
+   "Cable locks"
+  ],
+  "wrong": [
+   "Open doors",
+   "Shared keys taped to desks",
+   "Unattended visitor access"
+  ],
+  "ex": "Physical barriers deter theft."
+ },
+ {
+  "q": "A firewall blocks a new game from connecting online.\nWhich action is BEST if the game is legitimate?",
+  "correct": [
+   "Allow that app"
+  ],
+  "wrong": [
+   "Disable the firewall",
+   "Uninstall Defender",
+   "Remove updates"
+  ],
+  "ex": "Add a specific exception."
+ },
+ {
+  "q": "Which of the following describes a privacy screen filter?",
+  "correct": [
+   "Limits side view"
+  ],
+  "wrong": [
+   "Blocks screen glare only",
+   "Blocks malware downloads",
+   "Encrypts the display"
+  ],
+  "ex": "Limits shoulder surfing."
+ },
+ {
+  "q": "A traveler works on confidential files on a crowded train.\nWhich accessory helps MOST?",
+  "correct": [
+   "Privacy filter"
+  ],
+  "wrong": [
+   "Screen lock timer",
+   "VPN connection",
+   "Cable lock"
+  ],
+  "ex": "Filters block side views."
+ },
+ {
+  "q": "Which of the following describes firmware updates?",
+  "correct": [
+   "Device code fixes"
+  ],
+  "wrong": [
+   "Antivirus definitions",
+   "App store downloads",
+   "Browser extensions"
+  ],
+  "ex": "Firmware patches fix device-level flaws."
+ },
+ {
+  "q": "A home router hasn't had a firmware update in five years.\nWhich action is BEST?",
+  "correct": [
+   "Update firmware"
+  ],
+  "wrong": [
+   "Reset it to defaults",
+   "Disable the firewall",
+   "Turn on WPS"
+  ],
+  "ex": "Old firmware has known vulnerabilities."
+ },
+ {
+  "q": "A trainer explains layered device security.\nWhich layers apply? (Choose two.)",
+  "correct": [
+   "Anti-malware",
+   "Patching"
+  ],
+  "wrong": [
+   "Weak passwords",
+   "Disabled firewall",
+   "Unlocked screens"
+  ],
+  "ex": "Defense in depth combines controls."
+ },
+ {
+  "q": "Which of the following describes an end-of-life OS?",
+  "correct": [
+   "An OS that no longer receives security patches from its vendor"
+  ],
+  "wrong": [
+   "A brand-new OS release that just came out",
+   "The fastest version of an OS available",
+   "A beta preview build of an upcoming OS"
+  ],
+  "ex": "EOL systems stay vulnerable."
+ },
+ {
+  "q": "A clinic still runs an OS that no longer receives security updates.\nWhich action is BEST?",
+  "correct": [
+   "Upgrade the OS"
+  ],
+  "wrong": [
+   "Keep using it",
+   "Turn off antivirus",
+   "Share admin rights"
+  ],
+  "ex": "Unsupported systems are risky."
+ },
+ {
+  "q": "Which of the following describes auto-lock timers?",
+  "correct": [
+   "Lock after idle time"
+  ],
+  "wrong": [
+   "Lock on startup only",
+   "Never lock screens",
+   "Lock printers"
+  ],
+  "ex": "Short timers reduce exposure."
+ },
+ {
+  "q": "A policy requires screens to lock after 5 idle minutes.\nWhich risk does this reduce?",
+  "correct": [
+   "Walk-up access"
+  ],
+  "wrong": [
+   "Slow downloads",
+   "Disk failures",
+   "Power outages"
+  ],
+  "ex": "Unattended sessions can be misused."
+ },
+ {
+  "q": "Which of the following describes USB port blocking?",
+  "correct": [
+   "A control that stops unknown USB devices from being used"
+  ],
+  "wrong": [
+   "A control that encrypts every USB drive automatically",
+   "A control that scans USB drives when inserted",
+   "A control that logs every USB file copy"
+  ],
+  "ex": "Limits malware and data theft."
+ },
+ {
+  "q": "A company protects against USB threats.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Block unknown USB",
+   "Scan removables"
+  ],
+  "wrong": [
+   "Encourage using found drives",
+   "Disable the antivirus",
+   "Allow all USB devices"
+  ],
+  "ex": "Restrict and scan removable media."
+ },
+ {
+  "q": "A kiosk PC in a lobby should not accept USB drives.\nWhich control is BEST?",
+  "correct": [
+   "Disable USB storage"
+  ],
+  "wrong": [
+   "Enable AutoRun",
+   "Scan drives manually",
+   "Use a guest account"
+  ],
+  "ex": "Block ports on public PCs."
+ },
+ {
+  "q": "Which of the following describes an application allow list?",
+  "correct": [
+   "Approved apps only"
+  ],
+  "wrong": [
+   "All apps run freely",
+   "Apps run as admin",
+   "Apps auto-delete daily"
+  ],
+  "ex": "Allow lists block unapproved software."
+ },
+ {
+  "q": "A school wants only approved apps to run on student PCs.\nWhich control fits BEST?",
+  "correct": [
+   "Allow listing"
+  ],
+  "wrong": [
+   "Open installs",
+   "Admin rights",
+   "Disabled updates"
+  ],
+  "ex": "Approved-only execution."
+ },
+ {
+  "q": "Which of the following describes EDR?",
+  "correct": [
+   "A tool that monitors endpoints and responds to threats"
+  ],
+  "wrong": [
+   "A type of driver used by office printers",
+   "A radio standard used by Wi-Fi networks",
+   "A type of connector used on network cables"
+  ],
+  "ex": "Endpoint detection and response watches behavior."
+ },
+ {
+  "q": "A user leaves for lunch.\nWhich are BEST practices? (Choose two.)",
+  "correct": [
+   "Lock the screen",
+   "Secure the laptop"
+  ],
+  "wrong": [
+   "Leave it logged in",
+   "Write the password on it",
+   "Leave the door open"
+  ],
+  "ex": "Protect unattended devices."
+ },
+ {
+  "q": "Updates are installed but the user postpones restarts for weeks.\nWhich issue results?",
+  "correct": [
+   "Unapplied patches"
+  ],
+  "wrong": [
+   "Corrupted user profiles",
+   "More free disk space",
+   "Lost user settings"
+  ],
+  "ex": "Many updates need restarts to take effect."
+ },
+ {
+  "q": "Which of the following BEST summarizes securing devices?",
+  "correct": [
+   "Layered controls"
+  ],
+  "wrong": [
+   "One strong password only",
+   "Antivirus alone",
+   "Physical locks alone"
+  ],
+  "ex": "Combine authentication, malware defense, patching, firewall, physical security."
+ },
+ {
+  "q": "A user wants to know whether Windows Firewall is turned on.\nWhere should she check FIRST?",
+  "correct": [
+   "Windows Security"
+  ],
+  "wrong": [
+   "Device Manager",
+   "Disk Management",
+   "Task Manager > Startup"
+  ],
+  "ex": "Windows Security shows firewall and antivirus status."
+ }
+]

@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes \"enabling passwords\" on a device?",
+  "correct": [
+   "Requiring users to sign in with a password or PIN"
+  ],
+  "wrong": [
+   "Removing the login screen from the device entirely",
+   "Turning on automatic sign-in for all users",
+   "Sharing one login among every single user"
+  ],
+  "ex": "Devices should require authentication."
+ },
+ {
+  "q": "A home PC logs in automatically with no password.\nWhich risk is MOST significant?",
+  "correct": [
+   "Anyone with physical access can use the PC"
+  ],
+  "wrong": [
+   "The PC takes much longer to boot up",
+   "The screen brightness is set too dim",
+   "The printer stops working with the PC"
+  ],
+  "ex": "No password means no access control."
+ },
+ {
+  "q": "A new phone offers to skip setting a screen lock.\nWhich choice is BEST?",
+  "correct": [
+   "Set a screen lock with a strong PIN"
+  ],
+  "wrong": [
+   "Skip the screen lock for more convenience",
+   "Use \"0000\" as the PIN for easy recall",
+   "Write the PIN on the back of the case"
+  ],
+  "ex": "Locks protect lost or stolen phones."
+ },
+ {
+  "q": "A trainer lists places to enable passwords.\nWhich should have passwords enabled? (Choose two.)",
+  "correct": [
+   "Device login",
+   "Router admin page"
+  ],
+  "wrong": [
+   "Calculator app",
+   "Desktop clock widget",
+   "Screen brightness"
+  ],
+  "ex": "Protect access points to data and settings."
+ },
+ {
+  "q": "Which of the following describes a screen saver password?",
+  "correct": [
+   "A password required to resume after the screen saver starts"
+  ],
+  "wrong": [
+   "A power setting used when the PC idles",
+   "A guard that prevents burn-in on the screen",
+   "A timeout that only turns off the display"
+  ],
+  "ex": "Requires sign-in after the screen saver."
+ },
+ {
+  "q": "An office PC shows a screen saver but resumes without a password.\nWhich setting should be enabled?",
+  "correct": [
+   "Require sign-in on resume"
+  ],
+  "wrong": [
+   "Shorter screen saver delay",
+   "Blank screen saver",
+   "Disable the screen saver"
+  ],
+  "ex": "Resuming should require authentication."
+ },
+ {
+  "q": "Which of the following describes a BIOS/UEFI password?",
+  "correct": [
+   "A password that locks the firmware settings from changes"
+  ],
+  "wrong": [
+   "A password that protects the user's email accounts",
+   "A password that protects all Wi-Fi traffic",
+   "A password that protects the network file shares"
+  ],
+  "ex": "Prevents changing boot settings."
+ },
+ {
+  "q": "A school wants to stop students from booting lab PCs from USB drives.\nWhich control helps MOST?",
+  "correct": [
+   "UEFI admin password"
+  ],
+  "wrong": [
+   "A Windows login PIN",
+   "Disk Cleanup",
+   "A guest account"
+  ],
+  "ex": "Lock firmware settings."
+ },
+ {
+  "q": "A user secures a new laptop.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "Sign-in required",
+   "Idle auto-lock"
+  ],
+  "wrong": [
+   "Enable automatic login",
+   "Disable the screen lock",
+   "Remove the user password"
+  ],
+  "ex": "Require authentication and auto-lock."
+ },
+ {
+  "q": "As a way of enabling sign-in, which of the following describes Windows Hello?",
+  "correct": [
+   "A sign-in feature that uses a PIN or biometrics"
+  ],
+  "wrong": [
+   "A greeting sound that plays at startup",
+   "A web browser that ships with Windows",
+   "A file manager that's built into Windows"
+  ],
+  "ex": "Hello uses PIN, face, or fingerprint."
+ },
+ {
+  "q": "A user wants quick but secure sign-in on a Windows laptop with a fingerprint reader.\nWhich feature fits BEST?",
+  "correct": [
+   "Windows Hello"
+  ],
+  "wrong": [
+   "Auto-login",
+   "Guest account",
+   "No password"
+  ],
+  "ex": "Biometrics plus PIN."
+ },
+ {
+  "q": "Which of the following describes password-protecting files?",
+  "correct": [
+   "Blocks opening"
+  ],
+  "wrong": [
+   "Smaller files",
+   "Hidden names",
+   "Faster opening"
+  ],
+  "ex": "Protected files need a password."
+ },
+ {
+  "q": "A teacher wants a grade spreadsheet to require a password to open.\nWhich feature fits BEST?",
+  "correct": [
+   "Encrypt it"
+  ],
+  "wrong": [
+   "Mark final",
+   "Read-only",
+   "Rename it"
+  ],
+  "ex": "Office supports password encryption."
+ },
+ {
+  "q": "A student lists devices that should have passwords enabled.\nWhich apply? (Choose two.)",
+  "correct": [
+   "Smartphones",
+   "Home routers"
+  ],
+  "wrong": [
+   "Paper notebooks",
+   "Analog clocks",
+   "Pencil sharpeners"
+  ],
+  "ex": "Digital devices need authentication."
+ },
+ {
+  "q": "Which of the following describes a router admin password?",
+  "correct": [
+   "A password that guards the router's configuration settings"
+  ],
+  "wrong": [
+   "The broadcast name of the Wi-Fi network",
+   "A setting that speeds up the internet",
+   "A setting that changes the IP address"
+  ],
+  "ex": "Separate from the Wi-Fi passphrase."
+ },
+ {
+  "q": "A user set a Wi-Fi password but never changed the router admin password.\nWhich risk remains?",
+  "correct": [
+   "Takeover"
+  ],
+  "wrong": [
+   "Slower downloads",
+   "Weaker Wi-Fi signal",
+   "Expired certificates"
+  ],
+  "ex": "Admin access controls the whole router."
+ },
+ {
+  "q": "Which of the following describes a Wi-Fi passphrase?",
+  "correct": [
+   "Network access key"
+  ],
+  "wrong": [
+   "Router admin login",
+   "Email password",
+   "BIOS password"
+  ],
+  "ex": "Controls who can join the network."
+ },
+ {
+  "q": "A coffee shop runs an open Wi-Fi network with no passphrase.\nWhich risk is MOST likely for users?",
+  "correct": [
+   "Traffic snooping"
+  ],
+  "wrong": [
+   "Router takeover",
+   "Account lockouts",
+   "Signal interference"
+  ],
+  "ex": "Open networks lack encryption."
+ },
+ {
+  "q": "A home user secures a router.\nWhich passwords should be set? (Choose two.)",
+  "correct": [
+   "Admin password",
+   "Wi-Fi passphrase"
+  ],
+  "wrong": [
+   "Router BIOS password",
+   "Printer admin PIN",
+   "Guest email password"
+  ],
+  "ex": "Both protect the network."
+ },
+ {
+  "q": "Which of the following describes app-level passwords or PINs?",
+  "correct": [
+   "Extra lock for apps"
+  ],
+  "wrong": [
+   "A device screen lock",
+   "A SIM card PIN",
+   "A Wi-Fi passphrase"
+  ],
+  "ex": "Sensitive apps can require their own PIN."
+ },
+ {
+  "q": "A banking app offers to require a PIN or fingerprint when opened.\nWhich choice is BEST?",
+  "correct": [
+   "Enable it"
+  ],
+  "wrong": [
+   "Disable it",
+   "Share the PIN",
+   "Use 0000"
+  ],
+  "ex": "Adds protection if the phone is unlocked."
+ },
+ {
+  "q": "Which of the following describes a guest account without a password?",
+  "correct": [
+   "Open access"
+  ],
+  "wrong": [
+   "Strong security",
+   "Encrypted access",
+   "MFA-protected access"
+  ],
+  "ex": "Disable or restrict guest access."
+ },
+ {
+  "q": "A kiosk PC must stay accessible without a password for the public.\nWhich approach is BEST?",
+  "correct": [
+   "Locked-down kiosk mode"
+  ],
+  "wrong": [
+   "Full admin with no password",
+   "Open file shares",
+   "Disabled firewall"
+  ],
+  "ex": "Restrict functionality when passwords can't be used."
+ },
+ {
+  "q": "An admin enables sign-in requirements.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "Disable auto-logon",
+   "Require Ctrl+Alt+Del"
+  ],
+  "wrong": [
+   "Enable blank passwords",
+   "Show last password",
+   "Disable lock screen"
+  ],
+  "ex": "Secure sign-in settings."
+ },
+ {
+  "q": "Which of the following describes blank passwords?",
+  "correct": [
+   "Major risk"
+  ],
+  "wrong": [
+   "Best practice",
+   "NIST-required",
+   "Encrypted"
+  ],
+  "ex": "Blank passwords allow anyone in."
+ },
+ {
+  "q": "A local account on a lab PC has a blank password.\nWhich action is BEST?",
+  "correct": [
+   "Set one"
+  ],
+  "wrong": [
+   "Keep blank",
+   "Share it",
+   "Rename PC"
+  ],
+  "ex": "Enable authentication."
+ },
+ {
+  "q": "Which of the following describes a voicemail PIN?",
+  "correct": [
+   "Guards messages"
+  ],
+  "wrong": [
+   "Unlocks phone",
+   "Faster calls",
+   "Blocks spam"
+  ],
+  "ex": "Voicemail should be protected."
+ },
+ {
+  "q": "A user never set up a voicemail PIN.\nWhich step is BEST?",
+  "correct": [
+   "Set a PIN"
+  ],
+  "wrong": [
+   "Delete voicemail",
+   "Change carrier",
+   "Ignore it"
+  ],
+  "ex": "Prevent unauthorized access."
+ },
+ {
+  "q": "A trainer lists lock types.\nWhich are device locks? (Choose two.)",
+  "correct": [
+   "PIN",
+   "Fingerprint"
+  ],
+  "wrong": [
+   "Caps lock",
+   "Num lock",
+   "Scroll lock"
+  ],
+  "ex": "Authentication-based locks."
+ },
+ {
+  "q": "Which of the following describes swipe-to-unlock security?",
+  "correct": [
+   "None really"
+  ],
+  "wrong": [
+   "Strong security",
+   "Encrypted unlock",
+   "MFA-protected unlock"
+  ],
+  "ex": "Swipe has no secret."
+ },
+ {
+  "q": "A phone uses swipe-to-unlock only.\nWhich change is BEST?",
+  "correct": [
+   "Add a PIN"
+  ],
+  "wrong": [
+   "Keep swipe only",
+   "Remove the lock",
+   "Share the phone"
+  ],
+  "ex": "Use a real lock."
+ },
+ {
+  "q": "Which of the following describes pattern locks?",
+  "correct": [
+   "Weaker than long PINs"
+  ],
+  "wrong": [
+   "Stronger than passwords",
+   "Unbreakable",
+   "Encrypted always"
+  ],
+  "ex": "Smudges and short patterns can be guessed."
+ },
+ {
+  "q": "A user's pattern lock is visible as smudges on the screen.\nWhich change is BEST?",
+  "correct": [
+   "Use a longer PIN"
+  ],
+  "wrong": [
+   "Keep the pattern",
+   "Use a simpler pattern",
+   "Remove the lock"
+  ],
+  "ex": "PINs or passwords leave less evidence."
+ },
+ {
+  "q": "A parent sets up a child's tablet.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "Device passcode",
+   "Purchase password"
+  ],
+  "wrong": [
+   "No lock",
+   "Shared admin account",
+   "Auto-login to stores"
+  ],
+  "ex": "Protect device and purchases."
+ },
+ {
+  "q": "Which of the following describes requiring a password for purchases?",
+  "correct": [
+   "Stops buys"
+  ],
+  "wrong": [
+   "Faster purchases",
+   "Removes payments",
+   "Encrypts apps"
+  ],
+  "ex": "Stops unauthorized purchases."
+ },
+ {
+  "q": "A child buys $200 of in-game items on a parent's tablet.\nWhich setting would have prevented this?",
+  "correct": [
+   "Purchase PIN"
+  ],
+  "wrong": [
+   "Screen time limit",
+   "Content filter",
+   "Guest profile"
+  ],
+  "ex": "Require authentication for purchases."
+ },
+ {
+  "q": "Which of the following describes \"remember me\" on shared PCs?",
+  "correct": [
+   "Stays signed in"
+  ],
+  "wrong": [
+   "Logs you out",
+   "Encrypts the page",
+   "Blocks all cookies"
+  ],
+  "ex": "Don't use on shared PCs."
+ },
+ {
+  "q": "A student checks \"Keep me signed in\" on a library computer.\nWhich risk applies?",
+  "correct": [
+   "Next user access"
+  ],
+  "wrong": [
+   "Session timeouts",
+   "Password expiry",
+   "Account lockout"
+  ],
+  "ex": "Avoid on public PCs."
+ },
+ {
+  "q": "A user leaves a shared PC.\nWhich actions are BEST? (Choose two.)",
+  "correct": [
+   "Sign out",
+   "Close browser"
+  ],
+  "wrong": [
+   "Leave email open",
+   "Save passwords there",
+   "Stay signed in"
+  ],
+  "ex": "End sessions."
+ },
+ {
+  "q": "Which of the following describes enabling a password on a printer's web admin?",
+  "correct": [
+   "Stops changes"
+  ],
+  "wrong": [
+   "Encrypts jobs",
+   "Blocks jobs",
+   "Logs jobs"
+  ],
+  "ex": "Unprotected admin pages can be abused."
+ },
+ {
+  "q": "Anyone on the network can change a printer's settings through its web page.\nWhich step is BEST?",
+  "correct": [
+   "Set a password"
+  ],
+  "wrong": [
+   "Disable printing",
+   "Update the driver",
+   "Move the printer"
+  ],
+  "ex": "Enable authentication."
+ },
+ {
+  "q": "Which of the following describes requiring a password for sudo or admin actions?",
+  "correct": [
+   "Confirms elevation"
+  ],
+  "wrong": [
+   "Faster commands",
+   "Removes logs",
+   "Shares rights"
+  ],
+  "ex": "Elevation requires authentication."
+ },
+ {
+  "q": "A Linux user must enter her password before installing software with sudo.\nWhich concept is this?",
+  "correct": [
+   "Reauth"
+  ],
+  "wrong": [
+   "Single sign-on",
+   "Guest access",
+   "Anonymous access"
+  ],
+  "ex": "Sensitive actions need confirmation."
+ },
+ {
+  "q": "A company enables passwords broadly.\nWhich items should require sign-in? (Choose two.)",
+  "correct": [
+   "Email",
+   "VPN"
+  ],
+  "wrong": [
+   "Break room TV channels",
+   "Office lights",
+   "Water cooler"
+  ],
+  "ex": "Systems with data need authentication."
+ },
+ {
+  "q": "Which of the following BEST summarizes enabling passwords?",
+  "correct": [
+   "Protect all access"
+  ],
+  "wrong": [
+   "Only protect email",
+   "Never protect phones",
+   "Only protect printers"
+  ],
+  "ex": "Enable authentication everywhere it matters."
+ },
+ {
+  "q": "A small business has many devices with no login required.\nWhich step should be done FIRST?",
+  "correct": [
+   "Require logins"
+  ],
+  "wrong": [
+   "New computers",
+   "New router",
+   "More printers"
+  ],
+  "ex": "Require logins on all devices."
+ },
+ {
+  "q": "Which of the following describes BitLocker startup PIN?",
+  "correct": [
+   "PIN before boot"
+  ],
+  "wrong": [
+   "PIN for Wi-Fi",
+   "PIN for printer",
+   "PIN for email"
+  ],
+  "ex": "Pre-boot authentication protects encrypted drives."
+ },
+ {
+  "q": "A laptop with sensitive data should require a PIN even before Windows starts.\nWhich feature fits BEST?",
+  "correct": [
+   "BitLocker PIN"
+  ],
+  "wrong": [
+   "A screen saver lock",
+   "A Windows Hello PIN",
+   "A guest account"
+  ],
+  "ex": "Pre-boot PIN adds protection."
+ },
+ {
+  "q": "Which of the following describes enabling passwords on smart home hubs?",
+  "correct": [
+   "Prevents control by others"
+  ],
+  "wrong": [
+   "Encrypts all hub traffic",
+   "Blocks firmware updates",
+   "Enables guest-only control"
+  ],
+  "ex": "Protect smart device control."
+ },
+ {
+  "q": "A smart doorbell app allows anyone who installs it to view the camera.\nWhich change is BEST?",
+  "correct": [
+   "Require login"
+  ],
+  "wrong": [
+   "Lower the camera resolution",
+   "Turn up the chime volume",
+   "Move the doorbell lower"
+  ],
+  "ex": "Enable authentication for the app."
+ }
+]

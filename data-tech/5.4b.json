@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes a local backup?",
+  "correct": [
+   "A backup stored on nearby physical media"
+  ],
+  "wrong": [
+   "A backup stored only in a cloud data center",
+   "A backup printed on paper for storage",
+   "A backup that exists only in RAM"
+  ],
+  "ex": "Local backups use flash drives, external drives, or SD cards."
+ },
+ {
+  "q": "Which of the following BEST describes a cloud backup?",
+  "correct": [
+   "Copies of data stored on a provider's internet servers"
+  ],
+  "wrong": [
+   "A backup on a USB drive in a desk",
+   "A backup on a camera SD card",
+   "A backup kept on a local NAS device"
+  ],
+  "ex": "Cloud backups are stored offsite by a provider."
+ },
+ {
+  "q": "A student lists local backup media.\nWhich are local media? (Choose two.)",
+  "correct": [
+   "External hard drive",
+   "USB flash drive"
+  ],
+  "wrong": [
+   "A cloud storage account",
+   "An online sync service",
+   "A remote data center"
+  ],
+  "ex": "External drives and flash drives are local."
+ },
+ {
+  "q": "A photographer wants a quick, large-capacity backup she can keep on her desk.\nWhich option is BEST?",
+  "correct": [
+   "An external hard drive"
+  ],
+  "wrong": [
+   "A single SD card from 2010",
+   "A printed photo album",
+   "A floppy disk"
+  ],
+  "ex": "External drives offer large, fast local backups."
+ },
+ {
+  "q": "A traveler wants backups that survive even if her laptop and bag are stolen.\nWhich option is BEST?",
+  "correct": [
+   "A cloud backup that's stored away from the laptop"
+  ],
+  "wrong": [
+   "A flash drive in the same bag",
+   "An SD card left inside the laptop",
+   "A sticky note that lists the files"
+  ],
+  "ex": "Cloud copies are stored elsewhere."
+ },
+ {
+  "q": "Which of the following is an advantage of local backups?",
+  "correct": [
+   "Fast offline restores"
+  ],
+  "wrong": [
+   "Automatic offsite protection",
+   "No physical media to lose",
+   "Unlimited storage at no cost"
+  ],
+  "ex": "Local backups restore quickly and work offline."
+ },
+ {
+  "q": "Which of the following is an advantage of cloud backups?",
+  "correct": [
+   "Offsite protection"
+  ],
+  "wrong": [
+   "They work with no internet ever",
+   "They need no account at all",
+   "They can't be accessed remotely"
+  ],
+  "ex": "Cloud backups survive fires, floods, and theft at the site."
+ },
+ {
+  "q": "A student compares local and cloud backups.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Local backups restore quickly",
+   "Cloud backups are offsite"
+  ],
+  "wrong": [
+   "Local backups are always offsite",
+   "Cloud backups need no internet",
+   "Both are immune to all risks"
+  ],
+  "ex": "Each has strengths."
+ },
+ {
+  "q": "Which of the following is a disadvantage of local backups?",
+  "correct": [
+   "A disaster at the site can destroy both copies"
+  ],
+  "wrong": [
+   "They always need an internet connection to work",
+   "They can't store any kind of files",
+   "They're always much slower than cloud backups"
+  ],
+  "ex": "Fire or theft can take both original and backup."
+ },
+ {
+  "q": "Which of the following is a disadvantage of cloud backups?",
+  "correct": [
+   "Internet-limited restores"
+  ],
+  "wrong": [
+   "No large files",
+   "Same-desk storage",
+   "No encryption"
+  ],
+  "ex": "Large restores over slow links take time."
+ },
+ {
+  "q": "A business with slow internet must restore 2 TB of data quickly after a server failure.\nWhich backup location is MOST helpful?",
+  "correct": [
+   "A local drive"
+  ],
+  "wrong": [
+   "Only a cloud copy",
+   "A paper archive",
+   "An email backup"
+  ],
+  "ex": "Local restores avoid slow downloads."
+ },
+ {
+  "q": "Which of the following describes an SD card as backup media?",
+  "correct": [
+   "Small flash storage"
+  ],
+  "wrong": [
+   "A large server rack",
+   "A network router",
+   "A printer cartridge"
+  ],
+  "ex": "SD cards are common in cameras and phones."
+ },
+ {
+  "q": "A camera's SD card is the only copy of a wedding's photos.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Copy the photos to another drive or the cloud"
+  ],
+  "wrong": [
+   "Format the card right away to reuse it",
+   "Keep shooting and record over the old photos",
+   "Leave the photos only on the card"
+  ],
+  "ex": "Make extra copies right away."
+ },
+ {
+  "q": "A family plans photo backups.\nWhich approach follows 3-2-1? (Choose two.)",
+  "correct": [
+   "An external drive copy",
+   "A cloud storage copy"
+  ],
+  "wrong": [
+   "Keep one copy on the phone only",
+   "Delete originals after copying",
+   "Keep all copies in one drawer"
+  ],
+  "ex": "Multiple media and an offsite copy follow 3-2-1."
+ },
+ {
+  "q": "Which of the following describes NAS as a backup target?",
+  "correct": [
+   "Storage on the local network that holds backups"
+  ],
+  "wrong": [
+   "A cloud provider's data center far away",
+   "The internal storage chip in a phone",
+   "The internal memory inside an office printer"
+  ],
+  "ex": "Network-attached storage serves backups to many PCs."
+ },
+ {
+  "q": "A small office wants all 10 PCs to back up to one shared device on its network.\nWhich device fits BEST?",
+  "correct": [
+   "A NAS"
+  ],
+  "wrong": [
+   "A USB hub",
+   "A webcam",
+   "A print server"
+  ],
+  "ex": "NAS centralizes local backups."
+ },
+ {
+  "q": "Which of the following describes optical media for backups?",
+  "correct": [
+   "CDs, DVDs, Blu-ray"
+  ],
+  "wrong": [
+   "USB flash drives",
+   "Cloud storage accounts",
+   "Network switches"
+  ],
+  "ex": "Optical discs are older, durable backup media."
+ },
+ {
+  "q": "Which of the following describes tape backup?",
+  "correct": [
+   "Magnetic archive tape"
+  ],
+  "wrong": [
+   "Optical disc archiving",
+   "Flash-based archiving",
+   "Cloud object storage"
+  ],
+  "ex": "Tape is still used for large, long-term archives."
+ },
+ {
+  "q": "An enterprise needs low-cost storage for years of archived backups.\nWhich media is MOST commonly used?",
+  "correct": [
+   "Tape"
+  ],
+  "wrong": [
+   "Sticky notes",
+   "Floppies",
+   "Paper"
+  ],
+  "ex": "Tape is cost-effective for archives."
+ },
+ {
+  "q": "A technician lists offsite backup options.\nWhich are offsite? (Choose two.)",
+  "correct": [
+   "Cloud storage",
+   "A drive kept elsewhere"
+  ],
+  "wrong": [
+   "A drive next to the server",
+   "A flash drive in the same room",
+   "An SD card in the camera"
+  ],
+  "ex": "Offsite means away from the main site."
+ },
+ {
+  "q": "A business rotates backup drives weekly, taking one home each Friday.\nWhich benefit does this give?",
+  "correct": [
+   "An offsite copy"
+  ],
+  "wrong": [
+   "Faster restores",
+   "More versions kept",
+   "Encrypted copies"
+  ],
+  "ex": "Taking drives offsite protects against local disasters."
+ },
+ {
+  "q": "Which of the following describes sync vs. backup?",
+  "correct": [
+   "Sync mirrors changes; backup keeps older versions"
+  ],
+  "wrong": [
+   "Sync and backup are always exactly identical",
+   "Backup deletes files, but sync keeps them",
+   "Sync is used only for office printers"
+  ],
+  "ex": "Deleting a synced file can delete it everywhere."
+ },
+ {
+  "q": "A user deletes a file from a synced cloud folder, and it disappears from all her devices.\nWhich BEST explains this?",
+  "correct": [
+   "Sync mirrors deletions"
+  ],
+  "wrong": [
+   "Cloud power loss",
+   "A hacked device",
+   "File compression"
+  ],
+  "ex": "Sync isn't a true backup without version history."
+ },
+ {
+  "q": "Which of the following is MOST important for cloud backup security?",
+  "correct": [
+   "Encryption and MFA"
+  ],
+  "wrong": [
+   "A user-friendly dashboard",
+   "Unlimited storage",
+   "Fast upload speeds"
+  ],
+  "ex": "Protect data and accounts."
+ },
+ {
+  "q": "A company stores backups in the cloud with a weak shared password.\nWhich improvement is BEST?",
+  "correct": [
+   "Enable MFA"
+  ],
+  "wrong": [
+   "Shorter passwords",
+   "Wider sharing",
+   "No encryption"
+  ],
+  "ex": "Account security protects backups."
+ },
+ {
+  "q": "A student lists local backup risks.\nWhich are risks? (Choose two.)",
+  "correct": [
+   "Theft of the drive",
+   "Fire or flood damage"
+  ],
+  "wrong": [
+   "Too much offsite protection",
+   "Automatic cloud redundancy",
+   "Unlimited versions"
+  ],
+  "ex": "Local media can be stolen or destroyed."
+ },
+ {
+  "q": "Which of the following describes flash drive durability concerns?",
+  "correct": [
+   "They can be lost or fail"
+  ],
+  "wrong": [
+   "They never fail",
+   "They are always waterproof",
+   "They last forever"
+  ],
+  "ex": "Small drives are easy to lose."
+ },
+ {
+  "q": "A student keeps all coursework on one flash drive, which she loses on a bus.\nWhich practice would have helped MOST?",
+  "correct": [
+   "A cloud copy"
+  ],
+  "wrong": [
+   "A bigger flash drive",
+   "A faster flash drive",
+   "Encrypting the drive"
+  ],
+  "ex": "Multiple copies prevent total loss."
+ },
+ {
+  "q": "Which of the following is NOT a local backup location?",
+  "correct": [
+   "A cloud backup service"
+  ],
+  "wrong": [
+   "An external hard drive",
+   "A flash drive",
+   "An SD card"
+  ],
+  "ex": "Cloud services are offsite."
+ },
+ {
+  "q": "A home user wants backups to happen automatically to the cloud without remembering.\nWhich feature is MOST important?",
+  "correct": [
+   "Scheduled backups"
+  ],
+  "wrong": [
+   "Manual monthly copying",
+   "Printed file lists",
+   "Unlimited storage"
+  ],
+  "ex": "Automation ensures backups run."
+ },
+ {
+  "q": "Which of the following describes a hybrid backup strategy?",
+  "correct": [
+   "Keeping backups both locally and in the cloud"
+  ],
+  "wrong": [
+   "Using only one flash drive for everything",
+   "Using only paper copies of each file",
+   "Using no backups of any kind at all"
+  ],
+  "ex": "Hybrid strategies combine speed and offsite safety."
+ },
+ {
+  "q": "A dental office backs up nightly to a NAS and weekly to a cloud service.\nWhich strategy is this?",
+  "correct": [
+   "Hybrid backup"
+  ],
+  "wrong": [
+   "Cloud-only backup",
+   "Local-only backup",
+   "No backup"
+  ],
+  "ex": "It uses both local and cloud."
+ },
+ {
+  "q": "A small business picks backup media.\nWhich factors matter? (Choose two.)",
+  "correct": [
+   "Capacity",
+   "Restore speed"
+  ],
+  "wrong": [
+   "Brand popularity",
+   "Enclosure color",
+   "Bundled software"
+  ],
+  "ex": "Capacity and speed are practical factors."
+ },
+ {
+  "q": "Which of the following describes cloud storage capacity?",
+  "correct": [
+   "Scalable, pay as used"
+  ],
+  "wrong": [
+   "Fixed at 1 GB forever",
+   "Unlimited and always free",
+   "Limited to one photo"
+  ],
+  "ex": "Cloud storage grows as needed for a fee."
+ },
+ {
+  "q": "A company's local backup drive is nearly full every month as data grows.\nWhich option scales MOST easily?",
+  "correct": [
+   "Cloud backup storage"
+  ],
+  "wrong": [
+   "A smaller drive",
+   "Deleting all backups",
+   "Printing files"
+  ],
+  "ex": "Cloud storage expands on demand."
+ },
+ {
+  "q": "Which of the following describes eject/safely remove before unplugging backup drives?",
+  "correct": [
+   "Ensuring writes finish"
+  ],
+  "wrong": [
+   "Making the drive larger",
+   "Encrypting the drive",
+   "Formatting the drive"
+  ],
+  "ex": "Safe removal prevents corruption."
+ },
+ {
+  "q": "A backup drive becomes corrupted after being unplugged mid-backup.\nWhich practice prevents this?",
+  "correct": [
+   "Eject safely"
+  ],
+  "wrong": [
+   "Unplug faster",
+   "Longer cables",
+   "USB hubs"
+  ],
+  "ex": "Let backups finish and eject properly."
+ },
+ {
+  "q": "Which of the following BEST summarizes backup locations?",
+  "correct": [
+   "Use both together"
+  ],
+  "wrong": [
+   "Local only, cloud never",
+   "Cloud only, local never",
+   "Tape only for all data"
+  ],
+  "ex": "Combining both is best practice."
+ },
+ {
+  "q": "A teacher backs up grade files.\nWhich choices are safest? (Choose two.)",
+  "correct": [
+   "School-approved cloud storage",
+   "An encrypted external drive"
+  ],
+  "wrong": [
+   "An unencrypted flash drive left on a desk",
+   "Personal email to everyone",
+   "A public file-sharing link"
+  ],
+  "ex": "Approved and encrypted storage protects student data."
+ },
+ {
+  "q": "A clinic must back up patient data to the cloud.\nWhich requirement is MOST important?",
+  "correct": [
+   "Encrypted, compliant"
+  ],
+  "wrong": [
+   "A friendly app",
+   "Unlimited storage",
+   "Fastest uploads"
+  ],
+  "ex": "Health data needs compliant, encrypted backups."
+ },
+ {
+  "q": "Which of the following describes restoring from cloud backup?",
+  "correct": [
+   "Downloading data back"
+  ],
+  "wrong": [
+   "Uploading data over the backups",
+   "Printing every backup file",
+   "Deleting the cloud account"
+  ],
+  "ex": "Restores bring data back down."
+ },
+ {
+  "q": "A user restores 50 GB from the cloud over a slow connection and it takes all day.\nWhich option might be faster?",
+  "correct": [
+   "A local copy"
+  ],
+  "wrong": [
+   "Renaming the files",
+   "A newer laptop",
+   "More system RAM"
+  ],
+  "ex": "Local restores avoid internet limits."
+ },
+ {
+  "q": "Which of the following describes keeping backups disconnected?",
+  "correct": [
+   "Air-gapped backups"
+  ],
+  "wrong": [
+   "Always-mounted backups",
+   "Backups on the same drive",
+   "Backups in RAM"
+  ],
+  "ex": "Disconnected backups resist ransomware."
+ },
+ {
+  "q": "Ransomware encrypts every connected drive on a PC, including the backup drive left plugged in.\nWhich practice would have protected the backup?",
+  "correct": [
+   "Disconnect it afterward"
+  ],
+  "wrong": [
+   "Leave it always connected",
+   "Use a bigger backup drive",
+   "Use a faster USB cable"
+  ],
+  "ex": "Air gaps protect backups."
+ },
+ {
+  "q": "A student lists cloud backup providers' features.\nWhich are useful? (Choose two.)",
+  "correct": [
+   "Version history",
+   "Encryption"
+  ],
+  "wrong": [
+   "Random deletion",
+   "Public sharing by default",
+   "No login required"
+  ],
+  "ex": "Versions and encryption protect data."
+ },
+ {
+  "q": "Which of the following describes an SD card's typical capacity compared to external HDDs?",
+  "correct": [
+   "Usually smaller"
+  ],
+  "wrong": [
+   "Always larger",
+   "Always identical",
+   "Unlimited"
+  ],
+  "ex": "External HDDs usually hold more."
+ },
+ {
+  "q": "A videographer needs to back up 6 TB of footage locally.\nWhich media fits BEST?",
+  "correct": [
+   "A large HDD or NAS"
+  ],
+  "wrong": [
+   "A single small SD card",
+   "A stack of CD-R discs",
+   "A box of floppy disks"
+  ],
+  "ex": "Large drives handle big footage."
+ },
+ {
+  "q": "Which of the following describes an external SSD compared to an external HDD?",
+  "correct": [
+   "Faster, more shock-resistant"
+  ],
+  "wrong": [
+   "Slower and fragile in every case",
+   "Unable to store backup files",
+   "Usable only inside a server"
+  ],
+  "ex": "SSDs have no moving parts."
+ },
+ {
+  "q": "A field technician needs a rugged backup drive that survives drops in a truck.\nWhich media is BEST?",
+  "correct": [
+   "An external SSD"
+  ],
+  "wrong": [
+   "A spinning desktop HDD",
+   "A stack of DVDs in a sleeve",
+   "A tape cartridge"
+  ],
+  "ex": "SSDs resist shock better than HDDs."
+ },
+ {
+  "q": "A student lists cloud backup considerations.\nWhich are concerns? (Choose two.)",
+  "correct": [
+   "Subscription cost",
+   "Provider privacy"
+  ],
+  "wrong": [
+   "USB port speed",
+   "Drive weight",
+   "SD card slot size"
+  ],
+  "ex": "Cost and privacy matter for cloud services."
+ }
+]

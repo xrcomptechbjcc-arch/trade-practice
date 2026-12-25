@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a query language?",
+  "correct": [
+   "A language used for requesting and managing data"
+  ],
+  "wrong": [
+   "A language used for styling web pages",
+   "A language used for writing CPU opcodes",
+   "A language for drawing diagrams and flowcharts"
+  ],
+  "ex": "Query languages like SQL retrieve and manage data in databases."
+ },
+ {
+  "q": "Which of the following is the MOST common query language for relational databases?",
+  "correct": [
+   "SQL"
+  ],
+  "wrong": [
+   "HTML",
+   "CSS",
+   "Assembly"
+  ],
+  "ex": "SQL (Structured Query Language) works with relational databases."
+ },
+ {
+  "q": "A manager wants a list of all customers in Texas from the company database.\nWhich language is BEST for this request?",
+  "correct": [
+   "SQL"
+  ],
+  "wrong": [
+   "HTML",
+   "CSS",
+   "Assembly"
+  ],
+  "ex": "SQL queries retrieve matching records."
+ },
+ {
+  "q": "Which SQL keyword retrieves data from a table?",
+  "correct": [
+   "SELECT"
+  ],
+  "wrong": [
+   "DELETE",
+   "DROP",
+   "PRINT"
+  ],
+  "ex": "SELECT reads data."
+ },
+ {
+  "q": "Which SQL keyword adds a new row to a table?",
+  "correct": [
+   "INSERT"
+  ],
+  "wrong": [
+   "SELECT",
+   "WHERE",
+   "UPDATE"
+  ],
+  "ex": "INSERT INTO adds records."
+ },
+ {
+  "q": "Which SQL keyword changes existing data in a table?",
+  "correct": [
+   "UPDATE"
+  ],
+  "wrong": [
+   "SELECT",
+   "CREATE",
+   "FROM"
+  ],
+  "ex": "UPDATE modifies existing rows."
+ },
+ {
+  "q": "Which SQL keyword removes rows from a table?",
+  "correct": [
+   "DELETE"
+  ],
+  "wrong": [
+   "SELECT",
+   "INSERT",
+   "WHERE"
+  ],
+  "ex": "DELETE removes rows; use WHERE to limit which ones."
+ },
+ {
+  "q": "A student matches SQL commands to actions.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "SELECT: read data",
+   "INSERT: add data"
+  ],
+  "wrong": [
+   "DELETE: add data",
+   "UPDATE: read data",
+   "SELECT: remove data"
+  ],
+  "ex": "SELECT reads and INSERT adds."
+ },
+ {
+  "q": "A query returns every student, but the teacher only wants students in grade 10.\nWhich clause should be added?",
+  "correct": [
+   "WHERE"
+  ],
+  "wrong": [
+   "FROM",
+   "INSERT",
+   "DROP"
+  ],
+  "ex": "WHERE filters rows by a condition."
+ },
+ {
+  "q": "Which SQL clause sorts query results?",
+  "correct": [
+   "ORDER BY"
+  ],
+  "wrong": [
+   "WHERE only",
+   "INSERT INTO",
+   "DELETE FROM"
+  ],
+  "ex": "ORDER BY sorts results."
+ },
+ {
+  "q": "A report should list products from highest to lowest price.\nWhich clause is needed?",
+  "correct": [
+   "ORDER BY price DESC"
+  ],
+  "wrong": [
+   "WHERE price DESC",
+   "INSERT INTO price DESC",
+   "GROUP BY price ASC"
+  ],
+  "ex": "DESC sorts in descending order."
+ },
+ {
+  "q": "Which of the following BEST describes this query: SELECT name FROM students;",
+  "correct": [
+   "It lists the name of every student in the table"
+  ],
+  "wrong": [
+   "It deletes the whole students table forever",
+   "It adds a new student called \"name\" to it",
+   "It changes every student name to blank"
+  ],
+  "ex": "SELECT name FROM students returns names."
+ },
+ {
+  "q": "An admin runs \"DELETE FROM orders;\" without a WHERE clause.\nWhat will MOST likely happen?",
+  "correct": [
+   "Every row in the orders table is deleted"
+  ],
+  "wrong": [
+   "Only one of the orders is removed",
+   "Nothing happens to the table at all",
+   "The whole database is backed up automatically"
+  ],
+  "ex": "Without WHERE, DELETE removes every row."
+ },
+ {
+  "q": "A technician writes safe SQL changes.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Back up first",
+   "Test with SELECT"
+  ],
+  "wrong": [
+   "Run DELETE without WHERE",
+   "Share admin passwords",
+   "Skip backups to save time"
+  ],
+  "ex": "Backups and testing filters prevent mistakes."
+ },
+ {
+  "q": "Which of the following describes a database table?",
+  "correct": [
+   "Data organized into rows and columns"
+  ],
+  "wrong": [
+   "A piece of office furniture",
+   "A list of printer jobs",
+   "A web page layout"
+  ],
+  "ex": "Tables store records (rows) and fields (columns)."
+ },
+ {
+  "q": "Which of the following describes a query?",
+  "correct": [
+   "A data request"
+  ],
+  "wrong": [
+   "A style rule for a web page",
+   "A loop in a script",
+   "A compiled program"
+  ],
+  "ex": "Queries ask the database for specific information."
+ },
+ {
+  "q": "A school clerk needs to count how many students are enrolled.\nWhich SQL function is BEST?",
+  "correct": [
+   "COUNT"
+  ],
+  "wrong": [
+   "PRINT",
+   "STYLE",
+   "LINK"
+  ],
+  "ex": "COUNT returns the number of rows."
+ },
+ {
+  "q": "Which SQL function adds numbers in a column?",
+  "correct": [
+   "SUM"
+  ],
+  "wrong": [
+   "COUNT",
+   "AVG",
+   "MAX"
+  ],
+  "ex": "SUM totals numeric values."
+ },
+ {
+  "q": "Which SQL function returns the average of a column?",
+  "correct": [
+   "AVG"
+  ],
+  "wrong": [
+   "SUM",
+   "COUNT",
+   "MAX"
+  ],
+  "ex": "AVG calculates the mean."
+ },
+ {
+  "q": "A student lists SQL aggregate functions.\nWhich are aggregate functions? (Choose two.)",
+  "correct": [
+   "SUM",
+   "MAX"
+  ],
+  "wrong": [
+   "SELECT",
+   "WHERE",
+   "FROM"
+  ],
+  "ex": "SUM and MAX summarize values."
+ },
+ {
+  "q": "A report needs the highest test score in the class.\nWhich SQL function fits BEST?",
+  "correct": [
+   "MAX"
+  ],
+  "wrong": [
+   "MIN",
+   "COUNT",
+   "AVG"
+  ],
+  "ex": "MAX returns the largest value."
+ },
+ {
+  "q": "Which of the following describes a JOIN in SQL?",
+  "correct": [
+   "Combining rows from related tables using a shared key"
+  ],
+  "wrong": [
+   "Adding a new user to a database",
+   "Deleting a table from a database for good",
+   "Printing a database table out on paper"
+  ],
+  "ex": "JOINs connect tables using related columns."
+ },
+ {
+  "q": "A query needs customer names from one table and their orders from another.\nWhich SQL feature is BEST?",
+  "correct": [
+   "JOIN"
+  ],
+  "wrong": [
+   "DROP",
+   "DELETE",
+   "PRINT"
+  ],
+  "ex": "JOIN combines related tables."
+ },
+ {
+  "q": "Which SQL keyword creates a new table?",
+  "correct": [
+   "CREATE TABLE"
+  ],
+  "wrong": [
+   "SELECT TABLE",
+   "DELETE TABLE",
+   "WHERE TABLE"
+  ],
+  "ex": "CREATE TABLE defines a new table."
+ },
+ {
+  "q": "Which SQL keyword deletes an entire table?",
+  "correct": [
+   "DROP TABLE"
+  ],
+  "wrong": [
+   "SELECT TABLE",
+   "INSERT TABLE",
+   "ORDER TABLE"
+  ],
+  "ex": "DROP TABLE removes the table and its data."
+ },
+ {
+  "q": "A student compares DELETE and DROP.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "DELETE removes rows",
+   "DROP removes tables"
+  ],
+  "wrong": [
+   "DROP adds new rows",
+   "DELETE creates tables",
+   "Both only read data"
+  ],
+  "ex": "DELETE removes data; DROP removes the structure."
+ },
+ {
+  "q": "A developer wants to remove a test table and all its structure permanently.\nWhich command fits?",
+  "correct": [
+   "DROP TABLE"
+  ],
+  "wrong": [
+   "DELETE FROM",
+   "SELECT FROM",
+   "UPDATE SET"
+  ],
+  "ex": "DROP removes the entire table."
+ },
+ {
+  "q": "Which of the following describes SQL injection?",
+  "correct": [
+   "An attack that sneaks malicious SQL in through user input"
+  ],
+  "wrong": [
+   "A medical shot that is given to databases",
+   "A way to add new printer drivers",
+   "A tool used for compressing database tables"
+  ],
+  "ex": "Attackers insert SQL through input fields to access data."
+ },
+ {
+  "q": "A login form lets attackers type SQL code that dumps the user table.\nWhich vulnerability is this?",
+  "correct": [
+   "SQL injection"
+  ],
+  "wrong": [
+   "Cross-site styling",
+   "Disk fragmentation",
+   "DNS caching"
+  ],
+  "ex": "Unvalidated input allows SQL injection."
+ },
+ {
+  "q": "A developer protects against SQL injection.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Use parameterized queries",
+   "Validate user input"
+  ],
+  "wrong": [
+   "Build queries from raw input",
+   "Show database errors to users",
+   "Share database passwords"
+  ],
+  "ex": "Parameterized queries and validation prevent injection."
+ },
+ {
+  "q": "Which of the following describes a query result set?",
+  "correct": [
+   "The rows a query returns"
+  ],
+  "wrong": [
+   "The table's full schema",
+   "The query's SQL text",
+   "The database's index list"
+  ],
+  "ex": "Result sets contain matching records."
+ },
+ {
+  "q": "A query returns no rows, though the teacher is sure matching students exist.\nWhich should she check FIRST?",
+  "correct": [
+   "The WHERE condition"
+  ],
+  "wrong": [
+   "The SELECT column list",
+   "The table's name",
+   "The ORDER BY clause"
+  ],
+  "ex": "A mistaken filter can exclude all rows."
+ },
+ {
+  "q": "Which of the following describes NoSQL query methods?",
+  "correct": [
+   "Non-relational queries"
+  ],
+  "wrong": [
+   "SQL used only on printers",
+   "Markup for web pages",
+   "Machine code for CPUs"
+  ],
+  "ex": "NoSQL databases use their own query methods or APIs."
+ },
+ {
+  "q": "A developer queries a document database using a filter like {\"city\":\"Austin\"}.\nWhich BEST describes this?",
+  "correct": [
+   "A NoSQL query"
+  ],
+  "wrong": [
+   "An HTML tag",
+   "A CSS rule",
+   "An assembly opcode"
+  ],
+  "ex": "Document databases often use JSON-like queries."
+ },
+ {
+  "q": "Which of the following is NOT a query language feature?",
+  "correct": [
+   "Styling fonts"
+  ],
+  "wrong": [
+   "Filtering records",
+   "Sorting records",
+   "Joining tables"
+  ],
+  "ex": "Styling is done with CSS."
+ },
+ {
+  "q": "A business analyst uses SQL.\nWhich tasks are typical? (Choose two.)",
+  "correct": [
+   "Pulling sales data",
+   "Summarizing totals"
+  ],
+  "wrong": [
+   "Designing a web page layout",
+   "Compiling an application",
+   "Writing device drivers"
+  ],
+  "ex": "SQL retrieves and summarizes data."
+ },
+ {
+  "q": "A manager asks for total sales grouped by region.\nWhich SQL clause groups results?",
+  "correct": [
+   "GROUP BY"
+  ],
+  "wrong": [
+   "ORDER BY only",
+   "WHERE only",
+   "DROP BY"
+  ],
+  "ex": "GROUP BY groups rows for aggregates."
+ },
+ {
+  "q": "Which of the following describes GROUP BY?",
+  "correct": [
+   "Grouping for totals"
+  ],
+  "wrong": [
+   "Deleting rows by group",
+   "Printing rows in groups",
+   "Encrypting rows by group"
+  ],
+  "ex": "GROUP BY works with SUM, COUNT, and AVG."
+ },
+ {
+  "q": "A teacher runs SELECT * FROM grades; and sees every column.\nWhat does the * mean?",
+  "correct": [
+   "All columns"
+  ],
+  "wrong": [
+   "No columns",
+   "Only the first column",
+   "Only numeric columns"
+  ],
+  "ex": "* selects all columns."
+ },
+ {
+  "q": "Which of the following describes SELECT DISTINCT?",
+  "correct": [
+   "Returning only the unique values from a column"
+  ],
+  "wrong": [
+   "Returning every duplicate value in a column",
+   "Deleting all of the duplicate rows forever",
+   "Sorting the values alphabetically and nothing else"
+  ],
+  "ex": "DISTINCT removes duplicates from results."
+ },
+ {
+  "q": "A student lists clauses in a SELECT query.\nWhich are valid SELECT clauses? (Choose two.)",
+  "correct": [
+   "WHERE",
+   "ORDER BY"
+  ],
+  "wrong": [
+   "STYLE BY",
+   "PRINT WHERE",
+   "LOOP WHILE"
+  ],
+  "ex": "WHERE filters and ORDER BY sorts."
+ },
+ {
+  "q": "A query must find customers whose names start with \"Mc.\"\nWhich operator fits BEST?",
+  "correct": [
+   "LIKE 'Mc%'"
+  ],
+  "wrong": [
+   "= 'Mc'",
+   "DROP 'Mc'",
+   "STYLE 'Mc'"
+  ],
+  "ex": "LIKE with % matches patterns."
+ },
+ {
+  "q": "Which of the following describes a stored procedure?",
+  "correct": [
+   "A saved, reusable set of SQL statements"
+  ],
+  "wrong": [
+   "A printed procedure manual on a shelf",
+   "A backup tape that is stored offsite",
+   "A cable kept in a supply closet"
+  ],
+  "ex": "Stored procedures bundle SQL for reuse."
+ },
+ {
+  "q": "A school runs the same complex report query every week.\nWhich feature helps reuse it?",
+  "correct": [
+   "A saved query"
+  ],
+  "wrong": [
+   "A table index",
+   "A temporary table",
+   "A stored backup"
+  ],
+  "ex": "Saved queries and procedures avoid retyping."
+ },
+ {
+  "q": "Which of the following BEST describes why query languages are declarative?",
+  "correct": [
+   "You state the result"
+  ],
+  "wrong": [
+   "You list each CPU step",
+   "You compile it first",
+   "You manage memory directly"
+  ],
+  "ex": "SQL describes the result, and the database decides how to get it."
+ },
+ {
+  "q": "A user writes UPDATE students SET grade = 11; with no WHERE clause.\nWhat will MOST likely happen?",
+  "correct": [
+   "All grades become 11"
+  ],
+  "wrong": [
+   "Only one student changes",
+   "Nothing changes",
+   "The table is deleted"
+  ],
+  "ex": "Without WHERE, UPDATE affects all rows."
+ },
+ {
+  "q": "Which of the following describes a database view?",
+  "correct": [
+   "A saved virtual table"
+  ],
+  "wrong": [
+   "A backup copy of a table",
+   "A table index",
+   "A printed report"
+  ],
+  "ex": "Views present query results as virtual tables."
+ },
+ {
+  "q": "A DBA limits access to sensitive columns.\nWhich tools help? (Choose two.)",
+  "correct": [
+   "Limited views",
+   "Permissions"
+  ],
+  "wrong": [
+   "Sharing admin passwords",
+   "DROP TABLE commands",
+   "Public read access"
+  ],
+  "ex": "Views and permissions restrict data."
+ },
+ {
+  "q": "An analyst needs data from a spreadsheet and a database in one report.\nWhich skill is MOST useful for the database part?",
+  "correct": [
+   "Writing SQL queries"
+  ],
+  "wrong": [
+   "Writing CSS styles",
+   "Writing HTML pages",
+   "Writing assembly code"
+  ],
+  "ex": "SQL extracts database data."
+ },
+ {
+  "q": "Which of the following BEST summarizes query languages?",
+  "correct": [
+   "Languages for data requests"
+  ],
+  "wrong": [
+   "Languages for designing web pages",
+   "Languages for controlling the CPU",
+   "Languages for printing out documents"
+  ],
+  "ex": "Query languages retrieve and manage data."
+ }
+]

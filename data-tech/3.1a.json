@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which file system is the default for modern Windows system drives?",
+  "correct": [
+   "NTFS"
+  ],
+  "wrong": [
+   "FAT32 on every drive",
+   "ext4 with journaling",
+   "APFS for all volumes"
+  ],
+  "ex": "Windows installs to NTFS, which supports permissions, encryption, compression, and large files."
+ },
+ {
+  "q": "Which file system is the default for modern macOS?",
+  "correct": [
+   "APFS"
+  ],
+  "wrong": [
+   "NTFS with BitLocker",
+   "ext4 with journaling",
+   "FAT32 for system use"
+  ],
+  "ex": "Apple File System (APFS) is the default on modern Macs."
+ },
+ {
+  "q": "Which file system is commonly used by Linux distributions?",
+  "correct": [
+   "ext4"
+  ],
+  "wrong": [
+   "NTFS with EFS enabled",
+   "APFS with FileVault",
+   "FAT16 on the boot drive"
+  ],
+  "ex": "ext4 is a common default Linux file system."
+ },
+ {
+  "q": "A user tries to copy a 6 GB video file to a USB flash drive and gets an error that the file is too large, although the drive has 20 GB free.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The drive is formatted FAT32, which limits files to 4 GB"
+  ],
+  "wrong": [
+   "The drive is formatted with the NTFS system",
+   "The video file is compressed too much",
+   "The USB port on the PC is USB 2.0"
+  ],
+  "ex": "FAT32 limits single files to 4 GB. exFAT or NTFS supports larger files."
+ },
+ {
+  "q": "A teacher needs a USB drive that works on both Windows and macOS and can store files larger than 4 GB.\nWhich file system is BEST?",
+  "correct": [
+   "exFAT"
+  ],
+  "wrong": [
+   "FAT32",
+   "ext4",
+   "NTFS with EFS"
+  ],
+  "ex": "exFAT supports large files and works on both Windows and macOS."
+ },
+ {
+  "q": "A technician is listing NTFS features.\nWhich features does NTFS support? (Choose two.)",
+  "correct": [
+   "File permissions",
+   "File encryption with EFS"
+  ],
+  "wrong": [
+   "A 4 GB maximum file size",
+   "Native use on macOS startup disks",
+   "No support for compression"
+  ],
+  "ex": "NTFS supports permissions, EFS encryption, and compression. FAT32 has the 4 GB limit."
+ },
+ {
+  "q": "Which of the following BEST describes file compression?",
+  "correct": [
+   "Shrinking files to save space"
+  ],
+  "wrong": [
+   "Scrambling files so only users with keys can read them",
+   "Copying files to a second location for safety",
+   "Deleting files that haven't been opened recently"
+  ],
+  "ex": "Compression reduces file size. Encryption protects files from being read."
+ },
+ {
+  "q": "Which of the following BEST describes file encryption?",
+  "correct": [
+   "Making data unreadable to anyone without the key"
+  ],
+  "wrong": [
+   "Shrinking files to save space on a drive",
+   "Renaming files to hide their real extensions",
+   "Moving files into a hidden system folder"
+  ],
+  "ex": "Encryption makes data unreadable without the correct key."
+ },
+ {
+  "q": "A manager's laptop holds confidential payroll files. She worries the data could be read if the laptop is stolen.\nWhich is the BEST protection?",
+  "correct": [
+   "Encrypt the drive"
+  ],
+  "wrong": [
+   "Compress the folder",
+   "Rename the files",
+   "Change the file extensions"
+  ],
+  "ex": "Encryption, such as BitLocker, protects data if a device is lost or stolen."
+ },
+ {
+  "q": "Which Windows feature encrypts an entire drive?",
+  "correct": [
+   "BitLocker"
+  ],
+  "wrong": [
+   "Disk Cleanup with compression",
+   "File History backups",
+   "Storage Sense cleanup"
+  ],
+  "ex": "BitLocker provides full-drive encryption on supported Windows editions."
+ },
+ {
+  "q": "Which macOS feature encrypts the startup disk?",
+  "correct": [
+   "FileVault"
+  ],
+  "wrong": [
+   "Time Machine",
+   "Spotlight",
+   "Disk Utility First Aid"
+  ],
+  "ex": "FileVault provides full-disk encryption on macOS."
+ },
+ {
+  "q": "A student is matching file extensions to file types.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   ".docx: document",
+   ".jpg: image"
+  ],
+  "wrong": [
+   ".exe: spreadsheet file",
+   ".mp3: video recording",
+   ".zip: web page file"
+  ],
+  "ex": ".docx files are Word documents, and .jpg files are images."
+ },
+ {
+  "q": "Which file extension indicates a compressed archive?",
+  "correct": [
+   ".zip"
+  ],
+  "wrong": [
+   ".txt",
+   ".png",
+   ".exe"
+  ],
+  "ex": ".zip files are compressed archives that can hold many files."
+ },
+ {
+  "q": "Which file extension MOST likely indicates an executable program on Windows?",
+  "correct": [
+   ".exe"
+  ],
+  "wrong": [
+   ".pdf",
+   ".csv",
+   ".jpg"
+  ],
+  "ex": ".exe files are Windows programs. They should only be run from trusted sources."
+ },
+ {
+  "q": "A user receives an email attachment named \"invoice.pdf.exe.\"\nWhich is the BEST response?",
+  "correct": [
+   "Don't open it, and report it as suspicious"
+  ],
+  "wrong": [
+   "Open it to read the invoice details",
+   "Rename it to invoice.pdf and then open it",
+   "Forward it to coworkers to check it"
+  ],
+  "ex": "The real extension is .exe, a program disguised as a PDF, which is a common malware trick."
+ },
+ {
+  "q": "Which of the following describes a file extension?",
+  "correct": [
+   "The suffix showing file type"
+  ],
+  "wrong": [
+   "The folder path that stores the file",
+   "The size of the file in bytes",
+   "The date the file was created"
+  ],
+  "ex": "Extensions like .docx or .png tell the OS which app opens the file."
+ },
+ {
+  "q": "Windows hides known file extensions, and a user can't tell whether \"report\" is a document or a program.\nWhich setting should be changed?",
+  "correct": [
+   "Show file name extensions"
+  ],
+  "wrong": [
+   "Turn on file compression",
+   "Turn off the firewall",
+   "Increase the screen resolution"
+  ],
+  "ex": "Showing extensions helps users identify file types and spot disguised files."
+ },
+ {
+  "q": "A technician is comparing FAT32 and NTFS.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "FAT32 has a 4 GB file size limit",
+   "NTFS supports file permissions"
+  ],
+  "wrong": [
+   "FAT32 supports EFS encryption",
+   "NTFS can't store files over 4 GB",
+   "FAT32 is required for Windows system drives"
+  ],
+  "ex": "FAT32 limits files to 4 GB and lacks permissions. NTFS supports both."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to use FAT32?",
+  "correct": [
+   "Compatibility with older devices"
+  ],
+  "wrong": [
+   "Support for very large single files",
+   "Built-in file-level encryption",
+   "Detailed NTFS-style permissions"
+  ],
+  "ex": "FAT32 is widely compatible with older devices like cameras and car stereos."
+ },
+ {
+  "q": "A car stereo only reads USB drives formatted with an older, widely supported file system.\nWhich file system should be used?",
+  "correct": [
+   "FAT32"
+  ],
+  "wrong": [
+   "NTFS",
+   "APFS",
+   "Btrfs"
+  ],
+  "ex": "Many simple devices only support FAT32."
+ },
+ {
+  "q": "Which of the following describes journaling in a file system?",
+  "correct": [
+   "Logging changes so the drive can recover from crashes"
+  ],
+  "wrong": [
+   "Compressing all of the files automatically each night",
+   "Encrypting files with a user's own password",
+   "Hiding the file extensions from all users"
+  ],
+  "ex": "Journaling file systems (NTFS, ext4, APFS) record changes so they can recover after a crash."
+ },
+ {
+  "q": "A PC lost power during a file save, but the NTFS drive recovered without corruption on restart.\nWhich feature MOST likely helped?",
+  "correct": [
+   "Journaling"
+  ],
+  "wrong": [
+   "Compression",
+   "File extensions",
+   "Hidden files"
+  ],
+  "ex": "Journaling helps file systems recover consistently after crashes."
+ },
+ {
+  "q": "Which of the following is a disadvantage of compressing files?",
+  "correct": [
+   "Extra CPU work to open them"
+  ],
+  "wrong": [
+   "Files become larger on the disk",
+   "Files can't be opened anymore",
+   "Files lose their extensions"
+  ],
+  "ex": "Compressed files must be decompressed, which uses CPU time."
+ },
+ {
+  "q": "A user wants to send 200 photos by email.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Compress them into a .zip file",
+   "Use a cloud sharing link"
+  ],
+  "wrong": [
+   "Rename all of them to .exe",
+   "Encrypt them without sharing a key",
+   "Change them to .txt files"
+  ],
+  "ex": "Zipping reduces size and bundles files. A cloud link avoids attachment limits."
+ },
+ {
+  "q": "Which of the following file types is MOST likely a spreadsheet?",
+  "correct": [
+   ".xlsx"
+  ],
+  "wrong": [
+   ".pptx",
+   ".docx",
+   ".mp4"
+  ],
+  "ex": ".xlsx is the Excel spreadsheet format."
+ },
+ {
+  "q": "Which of the following file types is MOST likely a presentation?",
+  "correct": [
+   ".pptx"
+  ],
+  "wrong": [
+   ".xlsx",
+   ".csv",
+   ".wav"
+  ],
+  "ex": ".pptx is the PowerPoint presentation format."
+ },
+ {
+  "q": "A user double-clicks a .csv file, and it opens in a spreadsheet program.\nWhich BEST explains this?",
+  "correct": [
+   "The OS links .csv to that app"
+  ],
+  "wrong": [
+   "The file was compressed into a .zip",
+   "The file was encrypted with BitLocker earlier",
+   "The file is actually an executable program"
+  ],
+  "ex": "File associations tell the OS which program opens each extension."
+ },
+ {
+  "q": "Which of the following describes a file association?",
+  "correct": [
+   "An extension linked to an app"
+  ],
+  "wrong": [
+   "A shortcut to a network drive",
+   "A backup copy of a file",
+   "A password set on a file"
+  ],
+  "ex": "File associations decide which app opens a file type by default."
+ },
+ {
+  "q": "A user's .pdf files suddenly open in a web browser instead of her PDF reader.\nWhich setting should be changed?",
+  "correct": [
+   "The default app for .pdf"
+  ],
+  "wrong": [
+   "The file system on the drive",
+   "The drive encryption setting",
+   "The browser's cookie settings"
+  ],
+  "ex": "Changing the default app fixes the file association."
+ },
+ {
+  "q": "A technician is listing image file extensions.\nWhich are image formats? (Choose two.)",
+  "correct": [
+   ".png",
+   ".gif"
+  ],
+  "wrong": [
+   ".mp3",
+   ".docx",
+   ".exe"
+  ],
+  "ex": ".png and .gif are image formats."
+ },
+ {
+  "q": "Which of the following file extensions is MOST likely an audio file?",
+  "correct": [
+   ".mp3"
+  ],
+  "wrong": [
+   ".mp4 video",
+   ".png image",
+   ".pdf document"
+  ],
+  "ex": ".mp3 is a common compressed audio format."
+ },
+ {
+  "q": "A video editor's project folder uses most of the drive, and she wants to save space without deleting files.\nWhich option is BEST?",
+  "correct": [
+   "Archive old projects"
+  ],
+  "wrong": [
+   "Encrypt every project file",
+   "Rename the files' extensions",
+   "Hide the project folder"
+  ],
+  "ex": "Compression or archiving to other storage saves space."
+ },
+ {
+  "q": "Which of the following describes lossless compression?",
+  "correct": [
+   "Size is reduced with no data lost"
+  ],
+  "wrong": [
+   "Size is reduced by removing detail",
+   "Files are encrypted with a key",
+   "Files are copied to a backup"
+  ],
+  "ex": "Lossless compression, like .zip, restores the exact original data."
+ },
+ {
+  "q": "Which of the following describes lossy compression?",
+  "correct": [
+   "Some data is removed to shrink files"
+  ],
+  "wrong": [
+   "No data is removed when shrinking files",
+   "Files are encrypted before they are saved",
+   "Files are moved into the cloud for storage"
+  ],
+  "ex": "Lossy formats like .jpg and .mp3 discard some detail to save space."
+ },
+ {
+  "q": "A student is classifying compression types.\nWhich formats use lossy compression? (Choose two.)",
+  "correct": [
+   ".jpg",
+   ".mp3"
+  ],
+  "wrong": [
+   ".zip",
+   ".png",
+   ".7z"
+  ],
+  "ex": "JPG and MP3 are lossy. ZIP, PNG, and 7z are lossless."
+ },
+ {
+  "q": "A photographer needs to store images with no loss in quality.\nWhich format is BEST?",
+  "correct": [
+   "A lossless format like PNG"
+  ],
+  "wrong": [
+   "A heavily compressed JPG",
+   "A low-quality GIF image file",
+   "A resized thumbnail JPG"
+  ],
+  "ex": "Lossless formats keep full image quality."
+ },
+ {
+  "q": "Which of the following BEST describes the maximum file size difference between FAT32 and exFAT?",
+  "correct": [
+   "exFAT supports much larger files"
+  ],
+  "wrong": [
+   "FAT32 supports much larger files",
+   "Both are limited to 4 GB",
+   "Neither can store videos"
+  ],
+  "ex": "exFAT removes FAT32's 4 GB file limit."
+ },
+ {
+  "q": "A user wants a USB drive to work only with Linux computers and use a journaling file system.\nWhich file system fits BEST?",
+  "correct": [
+   "ext4"
+  ],
+  "wrong": [
+   "FAT32",
+   "exFAT",
+   "APFS"
+  ],
+  "ex": "ext4 is a native Linux journaling file system."
+ },
+ {
+  "q": "Which of the following is NOT a file system?",
+  "correct": [
+   "HTML"
+  ],
+  "wrong": [
+   "NTFS",
+   "exFAT",
+   "ext4"
+  ],
+  "ex": "HTML is a web page markup language, not a file system."
+ },
+ {
+  "q": "A company wants to protect files on laptops.\nWhich encryption tools are appropriate? (Choose two.)",
+  "correct": [
+   "BitLocker on Windows",
+   "FileVault on macOS"
+  ],
+  "wrong": [
+   "Disk Cleanup on Windows",
+   "Time Machine on macOS",
+   "Task Manager on Windows"
+  ],
+  "ex": "BitLocker and FileVault encrypt drives."
+ },
+ {
+  "q": "An encrypted laptop is stolen. The thief removes the drive and connects it to another PC.\nWhat will MOST likely happen?",
+  "correct": [
+   "It can't be read without the key"
+  ],
+  "wrong": [
+   "The data opens normally on any PC",
+   "The files are automatically deleted from it",
+   "The drive is converted to FAT32 automatically"
+  ],
+  "ex": "Encrypted data stays unreadable without the key or password."
+ },
+ {
+  "q": "Which of the following is a risk of encrypting files?",
+  "correct": [
+   "Lost keys mean lost data"
+  ],
+  "wrong": [
+   "Files become publicly readable",
+   "Files grow to twice their size",
+   "Files lose their extensions"
+  ],
+  "ex": "Losing the key or recovery code can make data unrecoverable."
+ },
+ {
+  "q": "Before enabling BitLocker, a technician wants to avoid losing access if the user forgets her PIN.\nWhich step is MOST important?",
+  "correct": [
+   "Save the recovery key securely"
+  ],
+  "wrong": [
+   "Compress the drive first",
+   "Hide the file extensions",
+   "Change the file system to FAT32"
+  ],
+  "ex": "The recovery key unlocks the drive if the normal unlock fails."
+ },
+ {
+  "q": "Which of the following describes a .txt file?",
+  "correct": [
+   "A plain text file"
+  ],
+  "wrong": [
+   "A compressed archive",
+   "An executable program",
+   "A high-quality image"
+  ],
+  "ex": ".txt files hold plain text with no formatting."
+ },
+ {
+  "q": "Which file system is BEST for a large external drive used only with Windows PCs that needs permissions?",
+  "correct": [
+   "NTFS"
+  ],
+  "wrong": [
+   "FAT32",
+   "APFS",
+   "FAT16"
+  ],
+  "ex": "NTFS supports permissions and large files on Windows."
+ },
+ {
+  "q": "A user wants to see which file system a drive uses.\nWhere could she check? (Choose two.)",
+  "correct": [
+   "Drive Properties",
+   "Disk Management"
+  ],
+  "wrong": [
+   "The Recycle Bin",
+   "Task Manager",
+   "Device Manager list"
+  ],
+  "ex": "Drive Properties and Disk Management show the file system."
+ },
+ {
+  "q": "A user right-clicks a folder and chooses to compress its contents to save disk space on NTFS.\nWhich will MOST likely happen?",
+  "correct": [
+   "Less space; files open normally"
+  ],
+  "wrong": [
+   "Files are permanently deleted",
+   "Files become read-only forever",
+   "Files move to cloud storage only"
+  ],
+  "ex": "NTFS compression is transparent. Files open normally but use less space."
+ },
+ {
+  "q": "Which of the following describes a .pdf file?",
+  "correct": [
+   "A portable document format"
+  ],
+  "wrong": [
+   "A compressed audio file",
+   "An executable installer",
+   "A spreadsheet with formulas"
+  ],
+  "ex": "PDFs keep document layout consistent across devices."
+ },
+ {
+  "q": "A school wants students' USB drives to work on Windows lab PCs and their Chromebooks at home, with large video files.\nWhich file system is BEST?",
+  "correct": [
+   "exFAT"
+  ],
+  "wrong": [
+   "NTFS with EFS",
+   "ext4",
+   "APFS"
+  ],
+  "ex": "exFAT is widely supported and handles large files."
+ },
+ {
+  "q": "Which of the following file systems is MOST likely used on an iPhone?",
+  "correct": [
+   "APFS"
+  ],
+  "wrong": [
+   "NTFS",
+   "ext4",
+   "FAT32"
+  ],
+  "ex": "Apple devices use APFS."
+ }
+]

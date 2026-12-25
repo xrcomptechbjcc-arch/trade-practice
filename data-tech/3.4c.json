@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes the browser cache?",
+  "correct": [
+   "Stored copies of site files such as images"
+  ],
+  "wrong": [
+   "A list of the user's saved passwords",
+   "A folder of all downloaded app installers",
+   "A backup copy of the operating system"
+  ],
+  "ex": "The cache stores images, scripts, and pages so sites load faster on later visits."
+ },
+ {
+  "q": "Which is the main benefit of browser caching?",
+  "correct": [
+   "Faster page loads"
+  ],
+  "wrong": [
+   "Stronger Wi-Fi encryption on the network",
+   "Larger free space on the hard drive",
+   "Fewer pop-ups on every website"
+  ],
+  "ex": "Cached files don't need to be downloaded again."
+ },
+ {
+  "q": "After a school updates its website, one teacher still sees the old version while coworkers see the new one.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Old cached files"
+  ],
+  "wrong": [
+   "Expired cookies",
+   "A disabled extension",
+   "A DNS outage"
+  ],
+  "ex": "Cached copies can show outdated content. Clearing the cache or a hard refresh fixes it."
+ },
+ {
+  "q": "Which of the following describes a hard refresh?",
+  "correct": [
+   "Reloading the page without using cached files"
+  ],
+  "wrong": [
+   "Restarting the entire computer and the browser",
+   "Deleting every bookmark saved in the browser",
+   "Reinstalling the web browser from the start"
+  ],
+  "ex": "A hard refresh (Ctrl+F5 or Ctrl+Shift+R) reloads files from the server."
+ },
+ {
+  "q": "A web page looks broken after an update, and a normal refresh doesn't help.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Do a hard refresh"
+  ],
+  "wrong": [
+   "Clear all cookies",
+   "Reinstall the browser",
+   "Turn off the router"
+  ],
+  "ex": "A hard refresh bypasses cached files."
+ },
+ {
+  "q": "Which shortcut commonly performs a hard refresh in Windows browsers?",
+  "correct": [
+   "Ctrl+F5"
+  ],
+  "wrong": [
+   "Ctrl+P",
+   "Alt+F4",
+   "Ctrl+Shift+D"
+  ],
+  "ex": "Ctrl+F5 (or Ctrl+Shift+R) forces a full reload."
+ },
+ {
+  "q": "A technician explains clearing browsing data.\nWhich items can be cleared? (Choose two.)",
+  "correct": [
+   "Cached images and files",
+   "Cookies and site data"
+  ],
+  "wrong": [
+   "Installed hardware device drivers",
+   "The whole operating system",
+   "The BIOS or UEFI settings"
+  ],
+  "ex": "Browsers can clear cache, cookies, history, and more."
+ },
+ {
+  "q": "A user clears cookies and is logged out of every website.\nWhich BEST explains this?",
+  "correct": [
+   "Cookies stored her logins"
+  ],
+  "wrong": [
+   "The cache stored her passwords",
+   "The router reset itself",
+   "The OS was reinstalled"
+  ],
+  "ex": "Session cookies keep users signed in."
+ },
+ {
+  "q": "Which of the following describes the difference between cache and cookies?",
+  "correct": [
+   "Cache stores site files, while cookies store small data"
+  ],
+  "wrong": [
+   "Cookies store site files, while cache stores logins",
+   "They are exactly the same thing in browsers",
+   "Neither one is stored on the computer"
+  ],
+  "ex": "Cache holds site files. Cookies hold small data like logins and preferences."
+ },
+ {
+  "q": "A user wants to fix a broken page but stay logged in to other sites.\nWhat should she clear?",
+  "correct": [
+   "The cache only"
+  ],
+  "wrong": [
+   "All cookies",
+   "All saved passwords",
+   "All bookmarks"
+  ],
+  "ex": "Clearing only cached files avoids logging out."
+ },
+ {
+  "q": "Which shortcut opens the Clear browsing data menu in most browsers?",
+  "correct": [
+   "Ctrl+Shift+Del"
+  ],
+  "wrong": [
+   "Ctrl+Shift+N",
+   "Ctrl+Alt+Del",
+   "Ctrl+Shift+Tab"
+  ],
+  "ex": "Ctrl+Shift+Delete opens the clear data dialog."
+ },
+ {
+  "q": "A user's browser is slow and using a lot of disk space.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Clear the cache",
+   "Close unused tabs"
+  ],
+  "wrong": [
+   "Add more toolbars",
+   "Disable updates",
+   "Install more extensions"
+  ],
+  "ex": "Clearing cache and closing tabs free resources."
+ },
+ {
+  "q": "Which of the following is a downside of clearing the cache?",
+  "correct": [
+   "Sites load more slowly the first time afterward"
+  ],
+  "wrong": [
+   "Sites can never load again after that",
+   "All of the bookmarks are always deleted",
+   "The browser is uninstalled from the PC"
+  ],
+  "ex": "Files must be downloaded again after clearing."
+ },
+ {
+  "q": "A teacher clears her cache, and her favorite sites load more slowly the next day.\nWhich BEST explains this?",
+  "correct": [
+   "The files must reload"
+  ],
+  "wrong": [
+   "The internet is broken",
+   "The PC is infected",
+   "The router failed"
+  ],
+  "ex": "Pages rebuild the cache on the next visit."
+ },
+ {
+  "q": "Which of the following describes a time range when clearing data?",
+  "correct": [
+   "Choosing how far back in time to clear data"
+  ],
+  "wrong": [
+   "Setting a timer for the browser to close",
+   "Scheduling a restart of the whole computer",
+   "Limiting how long the sites take to load"
+  ],
+  "ex": "Users can clear the last hour, day, or all time."
+ },
+ {
+  "q": "A user wants to remove only today's browsing history.\nWhich option is BEST?",
+  "correct": [
+   "Clear the last day"
+  ],
+  "wrong": [
+   "Clear all-time data",
+   "Reinstall the browser",
+   "Format the drive"
+  ],
+  "ex": "The time range limits what's cleared."
+ },
+ {
+  "q": "A shared library PC must protect patrons.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "Clear data on exit",
+   "Disable password saving"
+  ],
+  "wrong": [
+   "Save all form data",
+   "Keep history forever",
+   "Allow all cookies permanently"
+  ],
+  "ex": "Clearing data and not saving passwords protect users."
+ },
+ {
+  "q": "Which of the following describes \"Clear cookies and site data when you close all windows\"?",
+  "correct": [
+   "Wiping cookies at exit"
+  ],
+  "wrong": [
+   "Deleting bookmarks at exit",
+   "Deleting downloads at exit",
+   "Deleting extensions at exit"
+  ],
+  "ex": "It removes cookies each time the browser closes."
+ },
+ {
+  "q": "A web app shows an outdated logo only for users who visited before the change.\nWhich is the BEST fix for those users?",
+  "correct": [
+   "Clear their cache"
+  ],
+  "wrong": [
+   "Reinstall Windows",
+   "Restart their routers",
+   "Change passwords"
+  ],
+  "ex": "Cached old images cause this."
+ },
+ {
+  "q": "Which of the following is stored in the cache?",
+  "correct": [
+   "Site images"
+  ],
+  "wrong": [
+   "The user's Wi-Fi password",
+   "The OS kernel files",
+   "The printer queue"
+  ],
+  "ex": "Cache stores web resources."
+ },
+ {
+  "q": "A site keeps showing an error even after the developer fixed it on the server.\nWhich should the user try FIRST?",
+  "correct": [
+   "A hard refresh"
+  ],
+  "wrong": [
+   "Reinstalling the browser",
+   "Clearing cookies",
+   "Restarting the router"
+  ],
+  "ex": "Cached error pages may persist."
+ },
+ {
+  "q": "A technician compares clearing options.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Clearing cookies signs you out",
+   "Clearing cache keeps logins"
+  ],
+  "wrong": [
+   "Clearing cache deletes downloads",
+   "Clearing history deletes bookmarks",
+   "Clearing cookies removes extensions"
+  ],
+  "ex": "Cookies hold logins. Cache doesn't."
+ },
+ {
+  "q": "Which of the following describes browsing history?",
+  "correct": [
+   "A list of the web pages you have visited"
+  ],
+  "wrong": [
+   "A list of installed apps on the PC",
+   "A list of printers connected to the PC",
+   "A list of drivers installed on the PC"
+  ],
+  "ex": "History records sites visited."
+ },
+ {
+  "q": "A user wants to keep history but remove saved form entries like old addresses.\nWhich data type should she clear?",
+  "correct": [
+   "Autofill data"
+  ],
+  "wrong": [
+   "Browsing history",
+   "Cached images",
+   "Saved bookmarks"
+  ],
+  "ex": "Form data stores autofill entries."
+ },
+ {
+  "q": "Which of the following BEST describes why caching improves speed?",
+  "correct": [
+   "Files load from the local disk instead of the web"
+  ],
+  "wrong": [
+   "Files are printed out ahead of time",
+   "Files are compressed into a .zip archive",
+   "Files are moved to the cloud for storage"
+  ],
+  "ex": "Local copies load faster than downloads."
+ },
+ {
+  "q": "A school's slow internet makes repeated visits to the same site faster than the first.\nWhich feature helps?",
+  "correct": [
+   "Browser caching"
+  ],
+  "wrong": [
+   "Disk partitioning",
+   "RAID mirroring",
+   "File encryption"
+  ],
+  "ex": "Cached files avoid re-downloading."
+ },
+ {
+  "q": "Which of the following describes a CDN in relation to caching?",
+  "correct": [
+   "Nearby caching servers"
+  ],
+  "wrong": [
+   "A cable connecting two networks",
+   "A file format for documents",
+   "A browser cache setting"
+  ],
+  "ex": "Content delivery networks cache content closer to users."
+ },
+ {
+  "q": "A user troubleshoots a website that won't load correctly.\nWhich steps are reasonable? (Choose two.)",
+  "correct": [
+   "Hard refresh",
+   "Clear site cache"
+  ],
+  "wrong": [
+   "Replace the CPU",
+   "Reformat the drive",
+   "Remove the RAM"
+  ],
+  "ex": "Refreshing and clearing cache fix many display issues."
+ },
+ {
+  "q": "A user wants to clear data for just one site, not all sites.\nWhich option is BEST?",
+  "correct": [
+   "That site's data"
+  ],
+  "wrong": [
+   "Clear all browsing data",
+   "Reinstall the browser",
+   "Restart the router"
+  ],
+  "ex": "Browsers can remove data for individual sites."
+ },
+ {
+  "q": "Which of the following describes cached passwords?",
+  "correct": [
+   "Saved logins in the browser"
+  ],
+  "wrong": [
+   "Passwords stored in the BIOS",
+   "Passwords printed on paper",
+   "Passwords for the router only"
+  ],
+  "ex": "Browsers can save passwords. Clearing them requires re-entry."
+ },
+ {
+  "q": "Before clearing \"Passwords\" from the browser, a user worries about losing access.\nWhich step is BEST first?",
+  "correct": [
+   "Know her logins"
+  ],
+  "wrong": [
+   "Format the drive",
+   "Delete her bookmarks",
+   "Disable Wi-Fi"
+  ],
+  "ex": "Cleared passwords must be re-entered."
+ },
+ {
+  "q": "Which of the following describes the cache size?",
+  "correct": [
+   "Space cached files use"
+  ],
+  "wrong": [
+   "The size of downloads",
+   "The amount of RAM installed",
+   "The number of open tabs"
+  ],
+  "ex": "The cache can grow large over time."
+ },
+ {
+  "q": "A technician reviews privacy settings after a shared PC session.\nWhich data should be cleared? (Choose two.)",
+  "correct": [
+   "Cookies",
+   "History"
+  ],
+  "wrong": [
+   "Bookmarks",
+   "Saved passwords",
+   "Extensions"
+  ],
+  "ex": "Cookies and history reveal browsing activity."
+ },
+ {
+  "q": "An online form keeps showing an old error message after the user fixed her input.\nWhich is the BEST quick step?",
+  "correct": [
+   "Refresh the page"
+  ],
+  "wrong": [
+   "Reinstall the browser",
+   "Clear saved passwords",
+   "Reinstall drivers"
+  ],
+  "ex": "Refreshing loads the current state."
+ },
+ {
+  "q": "Which of the following describes a \"cached version\" of a page?",
+  "correct": [
+   "An older stored copy"
+  ],
+  "wrong": [
+   "A page that's encrypted",
+   "A page that can't load",
+   "A page with no images"
+  ],
+  "ex": "Cached versions may be outdated."
+ },
+ {
+  "q": "A developer says, \"Clear your cache,\" after a site update.\nWhich problem is she trying to fix?",
+  "correct": [
+   "Old files showing"
+  ],
+  "wrong": [
+   "Weak Wi-Fi signal",
+   "Low disk space",
+   "Pop-ups appearing"
+  ],
+  "ex": "Clearing cache loads updated files."
+ },
+ {
+  "q": "Which of the following is NOT cleared by clearing the cache?",
+  "correct": [
+   "Downloads"
+  ],
+  "wrong": [
+   "Cached images",
+   "Cached scripts",
+   "Cached page files"
+  ],
+  "ex": "Downloads are separate from the cache."
+ },
+ {
+  "q": "A user cleared her browser cache and worries her downloaded PDFs are gone.\nWhich is TRUE?",
+  "correct": [
+   "Her downloads remain"
+  ],
+  "wrong": [
+   "All downloads are deleted",
+   "PDFs are encrypted",
+   "PDFs move to the cloud"
+  ],
+  "ex": "Clearing cache doesn't delete downloaded files."
+ },
+ {
+  "q": "A user wants better privacy.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "Clear cookies regularly",
+   "Block third-party cookies"
+  ],
+  "wrong": [
+   "Save all passwords on shared PCs",
+   "Disable all updates",
+   "Allow all pop-ups"
+  ],
+  "ex": "Cookie controls improve privacy."
+ },
+ {
+  "q": "Which of the following describes cache corruption?",
+  "correct": [
+   "Damaged cached files"
+  ],
+  "wrong": [
+   "A virus in the BIOS",
+   "A broken power cable",
+   "A cracked screen"
+  ],
+  "ex": "Corrupted cache can break pages."
+ },
+ {
+  "q": "Pages randomly display garbled images only in one browser on one PC.\nWhich is the MOST likely fix?",
+  "correct": [
+   "Clear its cache"
+  ],
+  "wrong": [
+   "Reinstall the browser",
+   "Reinstall the OS",
+   "Replace the router"
+  ],
+  "ex": "A corrupted cache is a likely cause."
+ },
+ {
+  "q": "Which of the following describes the browser's \"Empty cache and hard reload\" option?",
+  "correct": [
+   "Clear and reload"
+  ],
+  "wrong": [
+   "Closing all open tabs",
+   "Removing extensions",
+   "Resetting passwords"
+  ],
+  "ex": "This developer option clears cache for the page and reloads."
+ },
+ {
+  "q": "A school wants lab browsers to clear data automatically each night.\nWhich approach is BEST?",
+  "correct": [
+   "A browser policy"
+  ],
+  "wrong": [
+   "Ask students to clear it",
+   "Disable the browser",
+   "Replace the PCs nightly"
+  ],
+  "ex": "Policies automate clearing."
+ },
+ {
+  "q": "Which of the following describes offline caching for web apps?",
+  "correct": [
+   "Data kept for offline"
+  ],
+  "wrong": [
+   "Printing data for later",
+   "Deleting data when offline",
+   "Encrypting data in the BIOS"
+  ],
+  "ex": "Some web apps cache data to work without internet."
+ },
+ {
+  "q": "A user's email web app still shows messages while the internet is down.\nWhich BEST explains this?",
+  "correct": [
+   "Offline cache"
+  ],
+  "wrong": [
+   "A satellite link",
+   "A printer cache",
+   "A BIOS backup"
+  ],
+  "ex": "Offline caching keeps data available."
+ },
+ {
+  "q": "Which of the following is MOST likely after clearing all browsing data?",
+  "correct": [
+   "Sites sign you out"
+  ],
+  "wrong": [
+   "Sites load faster at first",
+   "Bookmarks disappear",
+   "Extensions are deleted"
+  ],
+  "ex": "Clearing cookies signs users out."
+ },
+ {
+  "q": "A teacher only wants to fix one stuck page without affecting other sites.\nWhich option is BEST?",
+  "correct": [
+   "Hard refresh it"
+  ],
+  "wrong": [
+   "Clear all cookies",
+   "Reinstall the browser",
+   "Restart the server"
+  ],
+  "ex": "A hard refresh targets just that page."
+ },
+ {
+  "q": "An admin changes a company logo on the intranet, and most staff see it, but one user still sees the old logo.\nWhich should that user do FIRST?",
+  "correct": [
+   "Clear her cache"
+  ],
+  "wrong": [
+   "Restart her router",
+   "Reinstall Windows",
+   "Change her password"
+  ],
+  "ex": "Her cached copy is outdated."
+ },
+ {
+  "q": "Which Mac browser shortcut commonly performs a hard refresh?",
+  "correct": [
+   "Cmd+Shift+R"
+  ],
+  "wrong": [
+   "Cmd+Option+Q",
+   "Cmd+Shift+W",
+   "Cmd+Shift+P"
+  ],
+  "ex": "Cmd+Shift+R reloads without cache in most Mac browsers."
+ },
+ {
+  "q": "A user wants to keep logins but fix a stale page.\nWhich steps fit? (Choose two.)",
+  "correct": [
+   "Hard refresh",
+   "Clear cache only"
+  ],
+  "wrong": [
+   "Clear all cookies",
+   "Clear passwords",
+   "Reset the browser"
+  ],
+  "ex": "Avoid clearing cookies or passwords to stay signed in."
+ }
+]

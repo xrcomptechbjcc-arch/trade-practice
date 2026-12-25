@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes assembly language?",
+  "correct": [
+   "Low-level code close to machine code"
+  ],
+  "wrong": [
+   "High-level code that reads like English",
+   "Markup that describes web page content",
+   "Queries that pull data from tables"
+  ],
+  "ex": "Assembly uses short mnemonics that map closely to CPU instructions."
+ },
+ {
+  "q": "Which tool converts assembly language into machine code?",
+  "correct": [
+   "An assembler, which turns mnemonics into machine code"
+  ],
+  "wrong": [
+   "A web browser application",
+   "A database query engine",
+   "A CSS style processor"
+  ],
+  "ex": "Assemblers translate assembly into machine code."
+ },
+ {
+  "q": "A student lists traits of assembly language.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "It is specific to a CPU type",
+   "It uses short mnemonics"
+  ],
+  "wrong": [
+   "It is the same on every CPU",
+   "It describes web page layout",
+   "It queries relational tables"
+  ],
+  "ex": "Assembly is CPU-specific and uses mnemonics like MOV and ADD."
+ },
+ {
+  "q": "Which of the following is an example of an assembly instruction?",
+  "correct": [
+   "MOV AX, 5"
+  ],
+  "wrong": [
+   "SELECT * FROM users",
+   "<h1>Title</h1>",
+   "print(\"hello\")"
+  ],
+  "ex": "MOV moves data into a register."
+ },
+ {
+  "q": "A developer writes code like \"ADD R1, R2\" for a microcontroller.\nWhich language is she using?",
+  "correct": [
+   "Assembly"
+  ],
+  "wrong": [
+   "SQL",
+   "HTML",
+   "CSS"
+  ],
+  "ex": "Instructions like ADD with registers are assembly."
+ },
+ {
+  "q": "Which of the following describes a register?",
+  "correct": [
+   "A small, very fast storage location inside the CPU"
+  ],
+  "wrong": [
+   "A cash register used in a store",
+   "A list of all the installed programs",
+   "A folder stored on the hard drive"
+  ],
+  "ex": "Registers hold data the CPU is working on."
+ },
+ {
+  "q": "A firmware engineer needs precise control over a small chip's hardware and timing.\nWhich language type is MOST appropriate?",
+  "correct": [
+   "Assembly language"
+  ],
+  "wrong": [
+   "Markup language",
+   "Query language",
+   "Style language"
+  ],
+  "ex": "Assembly gives direct hardware control."
+ },
+ {
+  "q": "Which of the following is a disadvantage of assembly language?",
+  "correct": [
+   "It is hard to read, write, and maintain"
+  ],
+  "wrong": [
+   "It runs too slowly on every CPU",
+   "It can't control any of the hardware",
+   "It works the same way on all CPUs"
+  ],
+  "ex": "Assembly is detailed and error-prone for humans."
+ },
+ {
+  "q": "Which of the following is an advantage of assembly language?",
+  "correct": [
+   "Fine control and efficiency"
+  ],
+  "wrong": [
+   "Works on every CPU unchanged",
+   "Easiest language for beginners",
+   "Best for web page styling"
+  ],
+  "ex": "Assembly allows precise, efficient code."
+ },
+ {
+  "q": "A student compares high-level and low-level languages.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "High-level languages are easier to read",
+   "Low-level languages are closer to hardware"
+  ],
+  "wrong": [
+   "Low-level languages are easier for beginners",
+   "High-level languages are CPU-specific",
+   "They are always identical"
+  ],
+  "ex": "High-level languages trade some control for readability."
+ },
+ {
+  "q": "Which of the following describes a mnemonic in assembly?",
+  "correct": [
+   "A short instruction name"
+  ],
+  "wrong": [
+   "A long password for the CPU",
+   "A memory address",
+   "A compiled binary"
+  ],
+  "ex": "Mnemonics like JMP and CMP name instructions."
+ },
+ {
+  "q": "An assembly program written for an ARM chip won't run on an x86 PC.\nWhich BEST explains this?",
+  "correct": [
+   "Assembly is written for one specific CPU architecture"
+  ],
+  "wrong": [
+   "The PC's screen is much too large",
+   "The PC needs to have more RAM",
+   "The file is a markup document instead"
+  ],
+  "ex": "Instruction sets differ between CPU families."
+ },
+ {
+  "q": "Which of the following describes an instruction set?",
+  "correct": [
+   "Commands a CPU knows"
+  ],
+  "wrong": [
+   "A printed manual for users",
+   "A set of keyboard shortcuts",
+   "A list of library functions"
+  ],
+  "ex": "x86 and ARM have different instruction sets."
+ },
+ {
+  "q": "A student lists CPU instruction set families.\nWhich are instruction sets? (Choose two.)",
+  "correct": [
+   "x86",
+   "ARM"
+  ],
+  "wrong": [
+   "HTML",
+   "SQL",
+   "CSS"
+  ],
+  "ex": "x86 and ARM are CPU architectures."
+ },
+ {
+  "q": "A security analyst examines a virus by reading its low-level instructions.\nWhich language knowledge helps MOST?",
+  "correct": [
+   "Assembly"
+  ],
+  "wrong": [
+   "HTML",
+   "CSS",
+   "Markdown"
+  ],
+  "ex": "Reverse engineering often requires reading assembly."
+ },
+ {
+  "q": "Which of the following describes disassembly?",
+  "correct": [
+   "Machine code to assembly"
+  ],
+  "wrong": [
+   "Taking a PC case apart",
+   "Removing a printer tray",
+   "Unplugging network cables"
+  ],
+  "ex": "Disassemblers show machine code as assembly instructions."
+ },
+ {
+  "q": "Which of the following BEST describes machine code compared to assembly?",
+  "correct": [
+   "Machine code is binary, while assembly uses mnemonics"
+  ],
+  "wrong": [
+   "Assembly is binary; machine code is mnemonics",
+   "They are both kinds of markup languages",
+   "They are both kinds of query languages"
+  ],
+  "ex": "Assembly is a human-readable form of machine code."
+ },
+ {
+  "q": "A student sees \"10110000 01100001\" and \"MOV AL, 61h\" describing the same instruction.\nWhich BEST describes the relationship?",
+  "correct": [
+   "Binary and assembly"
+  ],
+  "wrong": [
+   "Two HTML tags",
+   "Two SQL queries in a row",
+   "Two CSS style rules"
+  ],
+  "ex": "Assembly mnemonics map to binary machine instructions."
+ },
+ {
+  "q": "Which of the following is MOST likely written in assembly today?",
+  "correct": [
+   "Small critical code"
+  ],
+  "wrong": [
+   "Entire modern web apps",
+   "Web page layouts",
+   "Database reports"
+  ],
+  "ex": "Assembly is used for small, critical sections."
+ },
+ {
+  "q": "A technician explains where assembly is still used.\nWhich uses are common? (Choose two.)",
+  "correct": [
+   "Device firmware",
+   "Bootloaders"
+  ],
+  "wrong": [
+   "Web page styling",
+   "Spreadsheet formulas",
+   "Email signatures"
+  ],
+  "ex": "Firmware and bootloaders may use assembly."
+ },
+ {
+  "q": "Which of the following describes the JMP instruction?",
+  "correct": [
+   "It jumps to a different instruction in the program"
+  ],
+  "wrong": [
+   "It prints a page of text to paper",
+   "It saves a file to the disk drive",
+   "It sends an email to the admin"
+  ],
+  "ex": "JMP changes the flow of execution."
+ },
+ {
+  "q": "A developer needs code that runs with the fewest CPU cycles possible on a tiny sensor.\nWhich approach is MOST likely?",
+  "correct": [
+   "Tuned assembly"
+  ],
+  "wrong": [
+   "An HTML page",
+   "A CSS style file",
+   "A JSON data file"
+  ],
+  "ex": "Assembly allows cycle-level optimization."
+ },
+ {
+  "q": "Which of the following is NOT a trait of assembly language?",
+  "correct": [
+   "Portable to every CPU"
+  ],
+  "wrong": [
+   "Close to machine code",
+   "Uses mnemonics",
+   "Uses registers"
+  ],
+  "ex": "Assembly isn't portable across CPU families."
+ },
+ {
+  "q": "A team must port software to a new CPU family.\nWhich part needs the MOST rewriting?",
+  "correct": [
+   "Assembly code"
+  ],
+  "wrong": [
+   "HTML templates",
+   "CSS style sheets",
+   "SQL query files"
+  ],
+  "ex": "Assembly is tied to the original CPU."
+ },
+ {
+  "q": "Which of the following describes the ADD instruction in assembly?",
+  "correct": [
+   "It adds two values, often stored in registers"
+  ],
+  "wrong": [
+   "It adds a printer to the system",
+   "It adds a user to the database",
+   "It adds a tab to the browser"
+  ],
+  "ex": "ADD performs arithmetic."
+ },
+ {
+  "q": "A student orders languages from lowest to highest level.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Machine code is lowest",
+   "Python is higher-level"
+  ],
+  "wrong": [
+   "HTML is lower than machine code",
+   "Assembly is higher than Python",
+   "SQL is lower than machine code"
+  ],
+  "ex": "Machine code is lowest; Python is high-level."
+ },
+ {
+  "q": "Which of the following describes a high-level language?",
+  "correct": [
+   "Readable code that is far removed from the hardware"
+  ],
+  "wrong": [
+   "Hard to read and tied to one CPU",
+   "Code written only as binary ones and zeros",
+   "Code used only for styling web pages"
+  ],
+  "ex": "High-level languages abstract hardware details."
+ },
+ {
+  "q": "A beginner programmer wants to build an app quickly without learning CPU details.\nWhich language type is BEST?",
+  "correct": [
+   "A high-level one"
+  ],
+  "wrong": [
+   "Assembly language",
+   "Raw machine code",
+   "A CPU instruction set"
+  ],
+  "ex": "High-level languages are easier to learn."
+ },
+ {
+  "q": "Which of the following describes a CMP instruction?",
+  "correct": [
+   "Compares two values"
+  ],
+  "wrong": [
+   "Compresses a file",
+   "Computes a web style",
+   "Connects a printer"
+  ],
+  "ex": "CMP compares values for later jumps."
+ },
+ {
+  "q": "A student sees CMP followed by a conditional jump in assembly code.\nWhich concept does this pair create?",
+  "correct": [
+   "A branch"
+  ],
+  "wrong": [
+   "A printed report",
+   "A web page layout",
+   "A file backup"
+  ],
+  "ex": "Compare and jump create branching."
+ },
+ {
+  "q": "Which of the following describes an assembler compared to a compiler?",
+  "correct": [
+   "Each targets a code level"
+  ],
+  "wrong": [
+   "Compiler translates assembly; assembler translates HTML",
+   "Both style web pages",
+   "Both query databases"
+  ],
+  "ex": "Each tool targets a different language level."
+ },
+ {
+  "q": "A student lists low-level programming concepts.\nWhich are low-level concepts? (Choose two.)",
+  "correct": [
+   "Registers",
+   "Addresses"
+  ],
+  "wrong": [
+   "CSS selectors",
+   "HTML headings",
+   "SQL views"
+  ],
+  "ex": "Registers and addresses are low-level."
+ },
+ {
+  "q": "A teacher asks why most apps aren't written in assembly.\nWhich is the BEST answer?",
+  "correct": [
+   "It's hard to maintain"
+  ],
+  "wrong": [
+   "It can't run on any CPU",
+   "It only works in browsers",
+   "It can't do math"
+  ],
+  "ex": "High-level languages are more productive."
+ },
+ {
+  "q": "Which of the following describes a memory address?",
+  "correct": [
+   "A location number in memory"
+  ],
+  "wrong": [
+   "An email address for a CPU",
+   "A street address for a server",
+   "A web URL for RAM"
+  ],
+  "ex": "Assembly often works directly with memory addresses."
+ },
+ {
+  "q": "A debugger shows a program's assembly instructions and register values while it runs.\nWhich skill helps read this view?",
+  "correct": [
+   "Understanding assembly"
+  ],
+  "wrong": [
+   "Understanding CSS",
+   "Understanding HTML",
+   "Understanding Markdown"
+  ],
+  "ex": "Low-level debugging shows assembly."
+ },
+ {
+  "q": "Which of the following BEST describes the trade-off of assembly?",
+  "correct": [
+   "Control vs. ease"
+  ],
+  "wrong": [
+   "Speed vs. control",
+   "Portability vs. size",
+   "Safety vs. speed"
+  ],
+  "ex": "Assembly gives control at the cost of difficulty."
+ },
+ {
+  "q": "A technician explains why compilers output machine code.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "CPUs run machine code",
+   "Assembly may come first"
+  ],
+  "wrong": [
+   "CPUs run HTML directly",
+   "CPUs run SQL directly",
+   "Compilers output CSS files"
+  ],
+  "ex": "Compilers translate to machine code, sometimes via assembly."
+ },
+ {
+  "q": "A student writes a short assembly program for a class microcontroller kit.\nWhich tool must she use before loading it onto the chip?",
+  "correct": [
+   "An assembler"
+  ],
+  "wrong": [
+   "A browser",
+   "A spreadsheet",
+   "A word processor"
+  ],
+  "ex": "The assembler produces machine code for the chip."
+ },
+ {
+  "q": "Which of the following is MOST likely true about assembly code size?",
+  "correct": [
+   "It can be compact"
+  ],
+  "wrong": [
+   "It is always huge",
+   "It can't be stored",
+   "It needs a printer"
+  ],
+  "ex": "Hand-written assembly can be small and efficient."
+ },
+ {
+  "q": "An embedded device has only 2 KB of memory for its program.\nWhich language approach helps fit the code?",
+  "correct": [
+   "Compact code"
+  ],
+  "wrong": [
+   "A large web framework",
+   "HTML pages",
+   "Big JSON files"
+  ],
+  "ex": "Compact code is needed for tiny memory."
+ },
+ {
+  "q": "Which of the following describes the term \"low-level\" in programming?",
+  "correct": [
+   "Close to the hardware"
+  ],
+  "wrong": [
+   "Low quality code",
+   "Code on the floor",
+   "Code for children only"
+  ],
+  "ex": "Low-level means near the hardware."
+ },
+ {
+  "q": "A student compares assembly and Python.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Assembly: more control",
+   "Python: easier to read"
+  ],
+  "wrong": [
+   "Python uses CPU registers directly",
+   "Assembly is easier for beginners",
+   "They are the same language"
+  ],
+  "ex": "Assembly is low-level; Python is high-level."
+ },
+ {
+  "q": "A company's legacy system has a critical routine written in assembly that no one understands.\nWhich risk does this create?",
+  "correct": [
+   "Hard upkeep"
+  ],
+  "wrong": [
+   "Faster updates",
+   "Easier hiring",
+   "Simpler testing"
+  ],
+  "ex": "Assembly is hard to maintain."
+ },
+ {
+  "q": "Which of the following BEST summarizes assembly language?",
+  "correct": [
+   "CPU-specific code"
+  ],
+  "wrong": [
+   "Portable, high-level code",
+   "Markup for pages",
+   "Queries for data"
+  ],
+  "ex": "Assembly is low-level and tied to a CPU."
+ },
+ {
+  "q": "A student asks which language a CPU actually executes.\nWhich is the BEST answer?",
+  "correct": [
+   "Machine code"
+  ],
+  "wrong": [
+   "HTML",
+   "SQL",
+   "Python source"
+  ],
+  "ex": "All code becomes machine code to run."
+ },
+ {
+  "q": "Which of the following describes a bootloader?",
+  "correct": [
+   "Code that loads the OS"
+  ],
+  "wrong": [
+   "A boot that holds a laptop",
+   "A printer driver",
+   "A web page loader"
+  ],
+  "ex": "Bootloaders are often partly written in assembly."
+ },
+ {
+  "q": "A student lists translation tools.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Assembler: asm to binary",
+   "Compiler: code to binary"
+  ],
+  "wrong": [
+   "Interpreter: HTML to CSS",
+   "Assembler: SQL to HTML",
+   "Compiler: CSS to SQL"
+  ],
+  "ex": "Each tool translates to machine code."
+ },
+ {
+  "q": "A student writes MOV, ADD, and JMP instructions in a file.\nWhich type of file is this MOST likely?",
+  "correct": [
+   "Assembly source"
+  ],
+  "wrong": [
+   "A web page",
+   "A style sheet",
+   "A spreadsheet"
+  ],
+  "ex": "These are assembly mnemonics."
+ },
+ {
+  "q": "Which of the following is MOST likely the hardest to read for a beginner?",
+  "correct": [
+   "Machine code"
+  ],
+  "wrong": [
+   "Python",
+   "HTML markup",
+   "Markdown text"
+  ],
+  "ex": "Raw binary machine code is hardest to read."
+ },
+ {
+  "q": "A student compiles C code and asks the compiler to output the intermediate low-level listing.\nWhich output will she MOST likely see?",
+  "correct": [
+   "Assembly code"
+  ],
+  "wrong": [
+   "HTML markup",
+   "CSS style rules",
+   "SQL statements"
+  ],
+  "ex": "Compilers can emit assembly listings."
+ }
+]

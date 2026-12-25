@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST explains why a router's default admin password should be changed?",
+  "correct": [
+   "Default passwords are published online and in manuals"
+  ],
+  "wrong": [
+   "Default passwords turn off the router's firewall",
+   "Default passwords expire after just one day",
+   "Default passwords encrypt the router's admin page"
+  ],
+  "ex": "Default router logins are listed online."
+ },
+ {
+  "q": "A home router's admin page accepts \"admin/password.\"\nWhich action is BEST FIRST?",
+  "correct": [
+   "Change the default admin password right away"
+  ],
+  "wrong": [
+   "Leave it for the ISP technician to change",
+   "Write it on the router's label for reference",
+   "Share it with the neighbors in the building"
+  ],
+  "ex": "Secure the admin login immediately."
+ },
+ {
+  "q": "Which of the following is the difference between the router admin password and the Wi-Fi passphrase?",
+  "correct": [
+   "The admin password controls settings; the passphrase controls network access"
+  ],
+  "wrong": [
+   "They're always set to the same value",
+   "The admin password is only for printers",
+   "The Wi-Fi passphrase is what manages settings"
+  ],
+  "ex": "One controls configuration; the other joins the network."
+ },
+ {
+  "q": "A guest who knows the Wi-Fi passphrase logs in to the router admin page with the default password and changes settings.\nWhich mistake allowed this?",
+  "correct": [
+   "Default admin password"
+  ],
+  "wrong": [
+   "A strong Wi-Fi passphrase",
+   "WPA3 encryption enabled",
+   "A neutral SSID name"
+  ],
+  "ex": "Admin credentials must differ and be strong."
+ },
+ {
+  "q": "A trainer lists router hardening steps.\nWhich are BEST? (Choose two.)",
+  "correct": [
+   "Change admin password",
+   "Update firmware"
+  ],
+  "wrong": [
+   "Enable remote admin with defaults",
+   "Use WEP for compatibility",
+   "Post the password on the router"
+  ],
+  "ex": "Secure login and patch."
+ },
+ {
+  "q": "Which of the following describes remote management on a home router?",
+  "correct": [
+   "Admin from the internet"
+  ],
+  "wrong": [
+   "Wi-Fi for guests only",
+   "Printer sharing over USB",
+   "Parental controls only"
+  ],
+  "ex": "Usually best disabled."
+ },
+ {
+  "q": "A router allows admin access from the internet with default credentials.\nWhich risk is MOST significant?",
+  "correct": [
+   "Remote takeover"
+  ],
+  "wrong": [
+   "Slower internet speeds",
+   "Weaker Wi-Fi encryption",
+   "DHCP exhaustion"
+  ],
+  "ex": "Attackers can reconfigure it remotely."
+ },
+ {
+  "q": "Which of the following describes a strong router admin password?",
+  "correct": [
+   "A long, unique password that isn't used anywhere else"
+  ],
+  "wrong": [
+   "The model number printed on the router",
+   "The word \"admin\" typed in all caps",
+   "The same name as the Wi-Fi network"
+  ],
+  "ex": "Same standards as other passwords."
+ },
+ {
+  "q": "An admin sets the router password to the same value as the Wi-Fi passphrase.\nWhich risk applies?",
+  "correct": [
+   "Users get admin"
+  ],
+  "wrong": [
+   "Weaker Wi-Fi encryption",
+   "WPA3 turns off",
+   "The SSID hides"
+  ],
+  "ex": "Anyone on Wi-Fi could manage the router."
+ },
+ {
+  "q": "A small business secures its router.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Unique admin password",
+   "Disable remote admin"
+  ],
+  "wrong": [
+   "Keep default credentials",
+   "Share admin with staff",
+   "Enable WPS PIN"
+  ],
+  "ex": "Limit and protect admin access."
+ },
+ {
+  "q": "Which of the following describes WPS PIN risk?",
+  "correct": [
+   "Attackers can brute-force the WPS PIN quickly"
+  ],
+  "wrong": [
+   "The WPS PIN is too long to type",
+   "The WPS PIN is always encrypted securely",
+   "The WPS PIN is never used at all"
+  ],
+  "ex": "WPS PINs can be cracked quickly."
+ },
+ {
+  "q": "A router has WPS enabled with an 8-digit PIN.\nWhich action is BEST?",
+  "correct": [
+   "Disable WPS"
+  ],
+  "wrong": [
+   "Keep it enabled",
+   "Share the PIN",
+   "Print the PIN"
+  ],
+  "ex": "WPS weaknesses are well known."
+ },
+ {
+  "q": "Which of the following describes changing the default admin username?",
+  "correct": [
+   "Adds difficulty"
+  ],
+  "wrong": [
+   "Removes passwords",
+   "Speeds Wi-Fi",
+   "Encrypts traffic"
+  ],
+  "ex": "Attackers must guess both."
+ },
+ {
+  "q": "A router allows changing the admin username from \"admin.\"\nWhich choice is BEST?",
+  "correct": [
+   "Change it too"
+  ],
+  "wrong": [
+   "Keep \"admin\"",
+   "Use \"root\"",
+   "Use \"password\""
+  ],
+  "ex": "Non-default usernames help."
+ },
+ {
+  "q": "A student lists router admin risks.\nWhich are risks? (Choose two.)",
+  "correct": [
+   "Default logins",
+   "Old firmware"
+  ],
+  "wrong": [
+   "Strong passphrase",
+   "WPA3 enabled",
+   "Disabled WPS"
+  ],
+  "ex": "Defaults and outdated software."
+ },
+ {
+  "q": "Which of the following describes what an attacker can do with router admin access?",
+  "correct": [
+   "Redirect DNS"
+  ],
+  "wrong": [
+   "Fix your printer",
+   "Speed your PC",
+   "Clean malware"
+  ],
+  "ex": "Malicious DNS sends users to fake sites."
+ },
+ {
+  "q": "Users on a home network keep landing on fake banking sites.\nWhich router change is MOST likely?",
+  "correct": [
+   "DNS changed"
+  ],
+  "wrong": [
+   "SSID renamed",
+   "Band changed",
+   "Channel changed"
+  ],
+  "ex": "Attackers alter DNS on hijacked routers."
+ },
+ {
+  "q": "Which of the following describes accessing router admin pages over HTTPS?",
+  "correct": [
+   "Protects login"
+  ],
+  "wrong": [
+   "Slows down Wi-Fi",
+   "Removes password",
+   "Hides SSID"
+  ],
+  "ex": "Encrypted admin sessions."
+ },
+ {
+  "q": "A router admin page uses HTTP only.\nWhich risk applies on a shared network?",
+  "correct": [
+   "Sniffed password"
+  ],
+  "wrong": [
+   "Expired certificate",
+   "Weaker Wi-Fi",
+   "Lockouts"
+  ],
+  "ex": "HTTP exposes credentials."
+ },
+ {
+  "q": "A technician documents router setup.\nWhich items belong? (Choose two.)",
+  "correct": [
+   "New admin credentials",
+   "Firmware version"
+  ],
+  "wrong": [
+   "Neighbor's Wi-Fi",
+   "Default password left",
+   "Remote admin open"
+  ],
+  "ex": "Record secured settings."
+ },
+ {
+  "q": "Which of the following describes resetting a router to factory defaults?",
+  "correct": [
+   "Default login back"
+  ],
+  "wrong": [
+   "Encrypts the router",
+   "Speeds up Wi-Fi",
+   "Removes firmware"
+  ],
+  "ex": "Change defaults again after reset."
+ },
+ {
+  "q": "After a factory reset, a router is back to \"admin/admin.\"\nWhich step is BEST?",
+  "correct": [
+   "Change it"
+  ],
+  "wrong": [
+   "Leave it as is",
+   "Post it online",
+   "Share it with guests"
+  ],
+  "ex": "Resets restore weak defaults."
+ },
+ {
+  "q": "Which of the following describes physical access risk to routers?",
+  "correct": [
+   "Reset abuse"
+  ],
+  "wrong": [
+   "Signal jamming",
+   "DNS spoofing",
+   "Evil twins"
+  ],
+  "ex": "Physical reset restores defaults."
+ },
+ {
+  "q": "A router sits in an unlocked public hallway.\nWhich action is BEST?",
+  "correct": [
+   "Lock it up"
+  ],
+  "wrong": [
+   "Leave it there",
+   "Add a big label",
+   "Remove passwords"
+  ],
+  "ex": "Prevent tampering."
+ },
+ {
+  "q": "A home user secures router access.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "Strong admin pw",
+   "Wired-only admin"
+  ],
+  "wrong": [
+   "Admin from internet",
+   "WPS enabled",
+   "Default password"
+  ],
+  "ex": "Restrict admin access."
+ },
+ {
+  "q": "Which of the following describes ISP-provided router passwords?",
+  "correct": [
+   "Change them too"
+  ],
+  "wrong": [
+   "Never change them",
+   "Always secure",
+   "Required to share"
+  ],
+  "ex": "Even ISP defaults should be changed if allowed."
+ },
+ {
+  "q": "An ISP router label shows a unique admin password.\nWhich action is BEST?",
+  "correct": [
+   "Change it anyway"
+  ],
+  "wrong": [
+   "Leave it",
+   "Post a photo of it",
+   "Share it online"
+  ],
+  "ex": "Labels can be seen by visitors."
+ },
+ {
+  "q": "Which of the following BEST describes a router firmware update's security value?",
+  "correct": [
+   "Fixes flaws"
+  ],
+  "wrong": [
+   "Changes the SSID",
+   "Adds more ports",
+   "Removes passwords"
+  ],
+  "ex": "Patches close holes."
+ },
+ {
+  "q": "A router vendor announces a critical admin page vulnerability.\nWhich action is BEST?",
+  "correct": [
+   "Update firmware"
+  ],
+  "wrong": [
+   "Ignore it",
+   "Share admin password",
+   "Enable remote admin"
+  ],
+  "ex": "Patch promptly."
+ },
+ {
+  "q": "An auditor checks a router.\nWhich findings are risks? (Choose two.)",
+  "correct": [
+   "admin/admin",
+   "WAN admin on"
+  ],
+  "wrong": [
+   "WPA3 enabled",
+   "Firmware current",
+   "Neutral SSID"
+  ],
+  "ex": "Defaults and exposure."
+ },
+ {
+  "q": "Which of the following describes admin session timeout on routers?",
+  "correct": [
+   "Logs out idle admins"
+  ],
+  "wrong": [
+   "Keeps admins logged in",
+   "Speeds Wi-Fi",
+   "Changes SSID"
+  ],
+  "ex": "Reduces hijacking risk."
+ },
+ {
+  "q": "A technician leaves the router admin page open on a shared PC.\nWhich feature limits risk?",
+  "correct": [
+   "Timeouts"
+  ],
+  "wrong": [
+   "MAC filtering",
+   "Hidden SSID",
+   "WPS button"
+  ],
+  "ex": "Idle sessions end."
+ },
+ {
+  "q": "Which of the following describes storing the router admin password?",
+  "correct": [
+   "In a password manager vault protected by MFA"
+  ],
+  "wrong": [
+   "On the label stuck to the router",
+   "On a sticky note near the computer",
+   "In an email draft in the inbox"
+  ],
+  "ex": "Secure storage."
+ },
+ {
+  "q": "A family forgets the new router admin password.\nWhich option is MOST likely needed?",
+  "correct": [
+   "Factory reset"
+  ],
+  "wrong": [
+   "Call neighbors",
+   "Buy new Wi-Fi",
+   "Change SSID"
+  ],
+  "ex": "Reset then reconfigure securely."
+ },
+ {
+  "q": "A trainer lists router admin best practices.\nWhich are BEST? (Choose two.)",
+  "correct": [
+   "Strong, unique",
+   "Stored safely"
+  ],
+  "wrong": [
+   "Same as Wi-Fi key",
+   "Written on router",
+   "Shared with guests"
+  ],
+  "ex": "Protect and store."
+ },
+ {
+  "q": "Which of the following describes UPnP risk on routers?",
+  "correct": [
+   "Auto-opens ports"
+  ],
+  "wrong": [
+   "Closes all ports",
+   "Encrypts traffic",
+   "Hides the SSID"
+  ],
+  "ex": "Malware can open ports via UPnP."
+ },
+ {
+  "q": "A security guide suggests disabling UPnP on a home router.\nWhich risk does this reduce?",
+  "correct": [
+   "Open ports"
+  ],
+  "wrong": [
+   "Slow Wi-Fi",
+   "Weak signal",
+   "Lost passwords"
+  ],
+  "ex": "Prevents automatic port openings."
+ },
+ {
+  "q": "Which of the following BEST summarizes changing router defaults?",
+  "correct": [
+   "Step one"
+  ],
+  "wrong": [
+   "An optional step",
+   "Never needed",
+   "Only for ISPs"
+  ],
+  "ex": "Do it at setup."
+ },
+ {
+  "q": "A teacher sets up a classroom router for a robotics lab.\nWhich step should come FIRST?",
+  "correct": [
+   "Admin password"
+  ],
+  "wrong": [
+   "Connect students",
+   "Post the SSID",
+   "Enable WPS"
+  ],
+  "ex": "Secure administration first."
+ },
+ {
+  "q": "A student compares router passwords.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "They differ",
+   "Both strong"
+  ],
+  "wrong": [
+   "Admin can stay default",
+   "Wi-Fi key can be blank",
+   "They must match"
+  ],
+  "ex": "Separate and strong."
+ },
+ {
+  "q": "Which of the following describes a default password lookup site?",
+  "correct": [
+   "Lists vendor defaults"
+  ],
+  "wrong": [
+   "Encrypts passwords",
+   "Generates passphrases",
+   "Removes malware"
+  ],
+  "ex": "Attackers use these lists."
+ },
+ {
+  "q": "An attacker searches \"router model default password\" online.\nWhich defense defeats this?",
+  "correct": [
+   "New creds"
+  ],
+  "wrong": [
+   "Hiding the router",
+   "New SSID only",
+   "Disabling WPS"
+  ],
+  "ex": "Unique passwords aren't in lists."
+ },
+ {
+  "q": "Which of the following is NOT a router admin hardening step?",
+  "correct": [
+   "Enabling WPS PIN"
+  ],
+  "wrong": [
+   "Changing default password",
+   "Updating firmware",
+   "Disabling remote admin"
+  ],
+  "ex": "WPS PIN weakens security."
+ },
+ {
+  "q": "A router's admin page is reachable from the guest network.\nWhich change is BEST?",
+  "correct": [
+   "Block guests"
+  ],
+  "wrong": [
+   "Allow guests admin",
+   "Remove passwords",
+   "Switch to WEP"
+  ],
+  "ex": "Guests shouldn't reach management."
+ },
+ {
+  "q": "Which of the following describes \"admin over wireless\" disable option?",
+  "correct": [
+   "Wired-only admin"
+  ],
+  "wrong": [
+   "Wireless-only admin",
+   "No admin at all",
+   "Guest admin"
+  ],
+  "ex": "Limits who can manage the router."
+ },
+ {
+  "q": "A home user discovers unknown router settings changes.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "New admin pw",
+   "Check DNS"
+  ],
+  "wrong": [
+   "Ignore the changes",
+   "Enable remote admin",
+   "Share the password"
+  ],
+  "ex": "Regain control and verify settings."
+ },
+ {
+  "q": "A router's admin password is \"12345.\"\nWhich change is BEST?",
+  "correct": [
+   "A passphrase"
+  ],
+  "wrong": [
+   "\"123456\"",
+   "\"admin\"",
+   "Leave it blank"
+  ],
+  "ex": "Use strong passwords."
+ },
+ {
+  "q": "Which of the following describes logging on routers?",
+  "correct": [
+   "Admin records"
+  ],
+  "wrong": [
+   "Speeds the router",
+   "Hides the SSID",
+   "Encrypts Wi-Fi"
+  ],
+  "ex": "Logs show login attempts."
+ },
+ {
+  "q": "A router's log shows hundreds of failed admin logins from an internet address.\nWhich setting change is BEST?",
+  "correct": [
+   "Disable remote admin access from the WAN side"
+  ],
+  "wrong": [
+   "Rename the Wi-Fi network to something new",
+   "Switch the Wi-Fi to the 2.4 GHz band",
+   "Increase the router's wireless transmit power level"
+  ],
+  "ex": "Remove remote management exposure."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of changing a router's default password?",
+  "correct": [
+   "Block easy logins"
+  ],
+  "wrong": [
+   "Boost wireless signal strength",
+   "Increase download speeds",
+   "Change the network name"
+  ],
+  "ex": "Default credentials give attackers easy access."
+ }
+]

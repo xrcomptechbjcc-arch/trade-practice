@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes a password manager?",
+  "correct": [
+   "An encrypted vault that stores and fills in passwords"
+  ],
+  "wrong": [
+   "An app that organizes desktop sticky notes",
+   "A device that boosts a Wi-Fi signal",
+   "A tool that clears the browser history"
+  ],
+  "ex": "Managers store and generate credentials securely."
+ },
+ {
+  "q": "A trainer lists password manager features.\nWhich are common features? (Choose two.)",
+  "correct": [
+   "Password generation",
+   "Autofill"
+  ],
+  "wrong": [
+   "Overclocking the CPU",
+   "Printing passwords daily",
+   "Sharing vaults publicly"
+  ],
+  "ex": "Managers generate and fill passwords."
+ },
+ {
+  "q": "A user has 120 accounts and can't remember unique passwords.\nWhich solution is BEST?",
+  "correct": [
+   "A password manager"
+  ],
+  "wrong": [
+   "One password for all accounts",
+   "A notebook on the desk",
+   "Passwords in an email draft"
+  ],
+  "ex": "Managers handle many unique passwords."
+ },
+ {
+  "q": "Which of the following protects a password manager vault?",
+  "correct": [
+   "Master password + MFA"
+  ],
+  "wrong": [
+   "A shared office password",
+   "No password at all",
+   "The user's birthday"
+  ],
+  "ex": "Strong master password plus MFA."
+ },
+ {
+  "q": "A user forgets the master password to a zero-knowledge password manager.\nWhich outcome is MOST likely?",
+  "correct": [
+   "The vault may be unrecoverable because only she knows the key"
+  ],
+  "wrong": [
+   "The vendor emails her all of her saved passwords",
+   "The vault opens automatically after a short wait",
+   "Every password is reset to \"1234\" by default"
+  ],
+  "ex": "Zero-knowledge vendors can't decrypt vaults."
+ },
+ {
+  "q": "Which of the following describes zero-knowledge architecture?",
+  "correct": [
+   "The vendor can't read the contents of the user's vault"
+  ],
+  "wrong": [
+   "The vendor can read every password the user saves",
+   "The vault is stored in plain text on servers",
+   "No encryption is used anywhere in the service"
+  ],
+  "ex": "Encryption happens on the user's device."
+ },
+ {
+  "q": "A manager autofills a password on \"paypa1.com\" but not on \"paypal.com.\"\nWhich BEST explains this?",
+  "correct": [
+   "The site's domain doesn't match the saved login"
+  ],
+  "wrong": [
+   "The site's security certificate has already expired",
+   "The browser just installed a new update",
+   "The vault had a sync error earlier"
+  ],
+  "ex": "Autofill matches exact domains, which helps catch phishing."
+ },
+ {
+  "q": "Which of the following is a phishing-related benefit of password managers?",
+  "correct": [
+   "It fills passwords only on the matching real domain"
+  ],
+  "wrong": [
+   "It blocks every incoming email message automatically",
+   "It removes all malware from the computer",
+   "It speeds up the Wi-Fi connection at home"
+  ],
+  "ex": "Autofill only works on the saved domain."
+ },
+ {
+  "q": "A user picks a password manager.\nWhich features matter MOST? (Choose two.)",
+  "correct": [
+   "Strong encryption",
+   "MFA support"
+  ],
+  "wrong": [
+   "Browser themes",
+   "Free trial length",
+   "Import speed"
+  ],
+  "ex": "Security features come first."
+ },
+ {
+  "q": "Which of the following describes a browser's built-in password manager?",
+  "correct": [
+   "Basic saved passwords"
+  ],
+  "wrong": [
+   "A hardware security key",
+   "An antivirus program",
+   "A firewall rule set"
+  ],
+  "ex": "Browsers can save and fill passwords."
+ },
+ {
+  "q": "A company wants employees to share team credentials securely.\nWhich feature fits BEST?",
+  "correct": [
+   "Shared vaults"
+  ],
+  "wrong": [
+   "Group email threads",
+   "Printed lists",
+   "Chat messages"
+  ],
+  "ex": "Shared vaults control access."
+ },
+ {
+  "q": "As a password manager feature, which of the following describes a password generator?",
+  "correct": [
+   "Creates random passwords"
+  ],
+  "wrong": [
+   "Guesses users' passwords",
+   "Prints passwords on paper",
+   "Emails passwords out"
+  ],
+  "ex": "Generators make strong unique passwords."
+ },
+ {
+  "q": "A manager creates \"8r$Lm2!qXz@7Wv#d\" for a new account.\nWhich BEST describes this password?",
+  "correct": [
+   "Random and strong"
+  ],
+  "wrong": [
+   "Short and weak",
+   "A dictionary word",
+   "A PIN"
+  ],
+  "ex": "Long and random."
+ },
+ {
+  "q": "A student lists password manager risks.\nWhich are risks? (Choose two.)",
+  "correct": [
+   "Weak master",
+   "Device malware"
+  ],
+  "wrong": [
+   "Unique passwords",
+   "Strong encryption",
+   "MFA on the vault"
+  ],
+  "ex": "Protect the master password and device."
+ },
+ {
+  "q": "Which of the following describes an offline (local) password manager?",
+  "correct": [
+   "Vault stored on device"
+  ],
+  "wrong": [
+   "Vault stored on paper",
+   "No encryption at all",
+   "Shared publicly online"
+  ],
+  "ex": "Local vaults avoid cloud sync."
+ },
+ {
+  "q": "A user wants passwords on phone and laptop automatically.\nWhich feature is needed?",
+  "correct": [
+   "Cloud sync"
+  ],
+  "wrong": [
+   "Paper backup",
+   "Local-only mode",
+   "Printing"
+  ],
+  "ex": "Sync keeps devices in step."
+ },
+ {
+  "q": "Which of the following describes an emergency access feature?",
+  "correct": [
+   "Trusted contact access"
+  ],
+  "wrong": [
+   "Public password sharing",
+   "Removing encryption",
+   "Disabling MFA"
+  ],
+  "ex": "Lets a trusted person access in emergencies."
+ },
+ {
+  "q": "A user wants her spouse to access accounts if something happens to her.\nWhich feature fits BEST?",
+  "correct": [
+   "Emergency access"
+  ],
+  "wrong": [
+   "Reused passwords",
+   "A sticky note",
+   "Public sharing"
+  ],
+  "ex": "Controlled emergency access is safer."
+ },
+ {
+  "q": "An admin deploys an enterprise password manager.\nWhich benefits apply? (Choose two.)",
+  "correct": [
+   "Central policy control",
+   "Easier offboarding"
+  ],
+  "wrong": [
+   "Shared plaintext lists",
+   "No MFA needed",
+   "Unlimited reuse"
+  ],
+  "ex": "Admins manage access and policies."
+ },
+ {
+  "q": "Which of the following describes a passkey stored in a password manager?",
+  "correct": [
+   "A crypto key"
+  ],
+  "wrong": [
+   "A plain text password",
+   "A Wi-Fi password",
+   "A PIN code"
+  ],
+  "ex": "Many managers now store passkeys."
+ },
+ {
+  "q": "A manager flags \"This password appeared in a data breach.\"\nWhich action is BEST?",
+  "correct": [
+   "Change it"
+  ],
+  "wrong": [
+   "Ignore it",
+   "Share it",
+   "Reuse it"
+  ],
+  "ex": "Replace breached passwords."
+ },
+ {
+  "q": "Which of the following is MORE secure than a notebook of passwords?",
+  "correct": [
+   "An encrypted password manager protected by a strong master password"
+  ],
+  "wrong": [
+   "A sticky note attached to the desk",
+   "An email sent to yourself with passwords",
+   "A plain text file saved on the desktop"
+  ],
+  "ex": "Encryption protects stored passwords."
+ },
+ {
+  "q": "A user stores passwords in \"passwords.txt\" on the desktop.\nWhich risk applies MOST?",
+  "correct": [
+   "The passwords are stored in plain text anyone can read"
+  ],
+  "wrong": [
+   "The passwords use weak hashing that's easy to crack",
+   "The file may cause sync conflicts across devices",
+   "The account may get locked out after errors"
+  ],
+  "ex": "Malware or others can read it."
+ },
+ {
+  "q": "A trainer compares storage methods.\nWhich are unsafe? (Choose two.)",
+  "correct": [
+   "Desktop spreadsheet",
+   "Monitor sticky note"
+  ],
+  "wrong": [
+   "Encrypted manager",
+   "Hardware security key",
+   "Manager with MFA"
+  ],
+  "ex": "Plaintext and visible notes are unsafe."
+ },
+ {
+  "q": "Which of the following describes the master password's importance?",
+  "correct": [
+   "Key to all passwords"
+  ],
+  "wrong": [
+   "Used for printing only",
+   "Optional for security",
+   "Shared with IT always"
+  ],
+  "ex": "It protects the entire vault."
+ },
+ {
+  "q": "A user's master password is \"manager123.\"\nWhich change is BEST?",
+  "correct": [
+   "A long passphrase"
+  ],
+  "wrong": [
+   "A shorter password",
+   "Share it with family",
+   "Remove MFA from it"
+  ],
+  "ex": "The master password must be strong and unique."
+ },
+ {
+  "q": "Which of the following describes autofill risk on shared computers?",
+  "correct": [
+   "Others can log in"
+  ],
+  "wrong": [
+   "Logins are slower",
+   "Passwords get longer",
+   "Sync errors"
+  ],
+  "ex": "Don't save passwords on shared PCs."
+ },
+ {
+  "q": "A library PC asks, \"Save password for this site?\"\nWhich response is BEST?",
+  "correct": [
+   "Never save"
+  ],
+  "wrong": [
+   "Save it",
+   "Save all",
+   "Save and share"
+  ],
+  "ex": "Shared PCs aren't personal vaults."
+ },
+ {
+  "q": "A user secures a password manager.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Enable MFA on the vault",
+   "Lock vault when idle"
+  ],
+  "wrong": [
+   "Share the master password",
+   "Disable auto-lock",
+   "Store master on a note"
+  ],
+  "ex": "Protect access to the vault."
+ },
+ {
+  "q": "Which of the following describes vault auto-lock?",
+  "correct": [
+   "Idle lock"
+  ],
+  "wrong": [
+   "Unlocks automatically",
+   "Deletes the vault",
+   "Shares the vault"
+  ],
+  "ex": "Auto-lock reduces exposure."
+ },
+ {
+  "q": "A user leaves a laptop with the manager unlocked for hours.\nWhich setting would help?",
+  "correct": [
+   "Shorter lock"
+  ],
+  "wrong": [
+   "A longer auto-lock",
+   "No lock at all",
+   "A shared vault"
+  ],
+  "ex": "Lock sooner when idle."
+ },
+ {
+  "q": "Which of the following describes manager-stored security answers?",
+  "correct": [
+   "Random answers"
+  ],
+  "wrong": [
+   "Real public answers",
+   "Shared family answers",
+   "Printed answers"
+  ],
+  "ex": "Store random answers safely."
+ },
+ {
+  "q": "A manager suggests storing fake random answers for security questions.\nWhich benefit applies?",
+  "correct": [
+   "Not guessable"
+  ],
+  "wrong": [
+   "Easier to share",
+   "Easier to recall",
+   "Shorter answers"
+  ],
+  "ex": "Random answers resist research attacks."
+ },
+ {
+  "q": "A school chooses a manager for staff.\nWhich criteria are MOST important? (Choose two.)",
+  "correct": [
+   "Encryption",
+   "Admin controls"
+  ],
+  "wrong": [
+   "Theme options",
+   "Browser support count",
+   "Import speed"
+  ],
+  "ex": "Security and management."
+ },
+ {
+  "q": "Which of the following describes manager breach monitoring?",
+  "correct": [
+   "Leak alerts"
+  ],
+  "wrong": [
+   "Blocks all websites",
+   "Cleans viruses away",
+   "Speeds up networks"
+  ],
+  "ex": "Monitors breach data for your accounts."
+ },
+ {
+  "q": "A user wants to know which saved passwords are weak or reused.\nWhich feature helps?",
+  "correct": [
+   "Security audit"
+  ],
+  "wrong": [
+   "Password generator",
+   "Autofill",
+   "Import wizard"
+  ],
+  "ex": "Audits highlight weak spots."
+ },
+ {
+  "q": "Which of the following BEST describes password managers and reuse?",
+  "correct": [
+   "Make uniqueness easy"
+  ],
+  "wrong": [
+   "Encourage reuse",
+   "Require one password",
+   "Ban new passwords"
+  ],
+  "ex": "Unique passwords become practical."
+ },
+ {
+  "q": "An employee leaves; her shared vault access must be removed.\nWhich action is BEST?",
+  "correct": [
+   "Revoke access"
+  ],
+  "wrong": [
+   "Keep access",
+   "Share her vault",
+   "Print passwords"
+  ],
+  "ex": "Remove access at offboarding."
+ },
+ {
+  "q": "A student lists manager types.\nWhich are types? (Choose two.)",
+  "correct": [
+   "Cloud-based",
+   "Local/offline"
+  ],
+  "wrong": [
+   "Biometric-only",
+   "Hardware-based",
+   "Browser-free"
+  ],
+  "ex": "Cloud and local managers exist."
+ },
+ {
+  "q": "Which of the following describes manager import?",
+  "correct": [
+   "Brings logins in"
+  ],
+  "wrong": [
+   "Deletes all passwords",
+   "Prints passwords",
+   "Shares passwords"
+  ],
+  "ex": "Import from browsers or other managers."
+ },
+ {
+  "q": "A user switches from browser-saved passwords to a dedicated manager.\nWhich step is FIRST?",
+  "correct": [
+   "Import passwords"
+  ],
+  "wrong": [
+   "Delete the manager",
+   "Print passwords",
+   "Reuse one password"
+  ],
+  "ex": "Import, then clear browser storage."
+ },
+ {
+  "q": "Which of the following describes clipboard risk when copying passwords?",
+  "correct": [
+   "Other apps may read it"
+  ],
+  "wrong": [
+   "Clipboard is encrypted",
+   "Copying is always safe",
+   "Clipboard is offline"
+  ],
+  "ex": "Managers often clear the clipboard."
+ },
+ {
+  "q": "A manager clears copied passwords from the clipboard after 30 seconds.\nWhich risk does this reduce?",
+  "correct": [
+   "Snooping"
+  ],
+  "wrong": [
+   "Shoulder surfing",
+   "Tailgating",
+   "Phishing calls"
+  ],
+  "ex": "Limits exposure of copied secrets."
+ },
+ {
+  "q": "A trainer explains manager benefits.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Unique passwords",
+   "Domain matching"
+  ],
+  "wrong": [
+   "Reusing one password",
+   "Removing MFA",
+   "Plaintext storage"
+  ],
+  "ex": "Uniqueness and domain matching."
+ },
+ {
+  "q": "Which of the following is NOT a password manager feature?",
+  "correct": [
+   "Overclocking"
+  ],
+  "wrong": [
+   "Autofill logins",
+   "Generation",
+   "Secure notes"
+  ],
+  "ex": "Managers don't overclock."
+ },
+ {
+  "q": "A user stores Wi-Fi keys and software licenses in a manager.\nWhich feature is she using?",
+  "correct": [
+   "Secure notes"
+  ],
+  "wrong": [
+   "Autofill only",
+   "Breach alerts",
+   "Generation"
+  ],
+  "ex": "Secure notes hold other secrets."
+ },
+ {
+  "q": "Which of the following describes the risk of no vault backup?",
+  "correct": [
+   "Data loss"
+  ],
+  "wrong": [
+   "Weaker encryption",
+   "Sync conflicts",
+   "Account lockout"
+  ],
+  "ex": "Export or sync for recovery."
+ },
+ {
+  "q": "A user's only vault is on a laptop that dies.\nWhich practice would have helped?",
+  "correct": [
+   "Encrypted backup"
+  ],
+  "wrong": [
+   "Printed list",
+   "Shorter passwords",
+   "Reuse"
+  ],
+  "ex": "Keep a secure backup or sync."
+ },
+ {
+  "q": "Which of the following BEST summarizes password managers?",
+  "correct": [
+   "Unique and safe"
+  ],
+  "wrong": [
+   "Weak, reused, public",
+   "Paper, notes, email",
+   "Shared, plain, printed"
+  ],
+  "ex": "Managers enable good password habits."
+ },
+ {
+  "q": "A coworker says password managers are risky because \"all eggs are in one basket.\"\nWhich reply is BEST?",
+  "correct": [
+   "It's well protected"
+  ],
+  "wrong": [
+   "Use sticky notes instead",
+   "Reuse one password instead",
+   "Skip passwords entirely"
+  ],
+  "ex": "Encryption + strong master + MFA outweigh reuse risks."
+ }
+]

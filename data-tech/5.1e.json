@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes Big Data?",
+  "correct": [
+   "Data sets too large for ordinary tools to handle"
+  ],
+  "wrong": [
+   "A single large spreadsheet on one laptop",
+   "A big file on a USB flash drive",
+   "A printed report that has many pages"
+  ],
+  "ex": "Big Data needs specialized storage and processing."
+ },
+ {
+  "q": "A student lists the \"V\" characteristics of Big Data.\nWhich are commonly listed? (Choose two.)",
+  "correct": [
+   "Volume",
+   "Velocity"
+  ],
+  "wrong": [
+   "Vacuum",
+   "Voltage",
+   "Vibration"
+  ],
+  "ex": "Volume, velocity, and variety are the classic three Vs."
+ },
+ {
+  "q": "Which Big Data characteristic refers to the amount of data?",
+  "correct": [
+   "Volume"
+  ],
+  "wrong": [
+   "Velocity",
+   "Variety",
+   "Veracity"
+  ],
+  "ex": "Volume is the size of the data."
+ },
+ {
+  "q": "Which Big Data characteristic refers to the speed of data arriving?",
+  "correct": [
+   "Velocity"
+  ],
+  "wrong": [
+   "Volume",
+   "Variety",
+   "Value"
+  ],
+  "ex": "Velocity is how fast data is generated and processed."
+ },
+ {
+  "q": "Which Big Data characteristic refers to different data types and formats?",
+  "correct": [
+   "Variety"
+  ],
+  "wrong": [
+   "Velocity",
+   "Volume",
+   "Veracity"
+  ],
+  "ex": "Variety includes text, images, video, and sensor data."
+ },
+ {
+  "q": "Which Big Data characteristic refers to data trustworthiness?",
+  "correct": [
+   "Veracity"
+  ],
+  "wrong": [
+   "Velocity",
+   "Volume",
+   "Variety"
+  ],
+  "ex": "Veracity is about accuracy and reliability."
+ },
+ {
+  "q": "A social media platform receives millions of posts, photos, and videos every minute.\nWhich Vs are MOST clearly shown?",
+  "correct": [
+   "Volume, velocity, and variety all at the same time"
+  ],
+  "wrong": [
+   "Only a small dataset that grows slowly",
+   "Only one type of data arriving at once",
+   "No Big Data traits shown at all"
+  ],
+  "ex": "Huge, fast, varied data fits Big Data."
+ },
+ {
+  "q": "Sensors on a jet engine send thousands of readings per second during a flight.\nWhich characteristic does this MOST show?",
+  "correct": [
+   "Velocity"
+  ],
+  "wrong": [
+   "Volume",
+   "Variety",
+   "Veracity"
+  ],
+  "ex": "High-speed data streams show velocity."
+ },
+ {
+  "q": "A company handles Big Data.\nWhich technologies are commonly used? (Choose two.)",
+  "correct": [
+   "Distributed storage",
+   "Parallel processing"
+  ],
+  "wrong": [
+   "A single floppy disk",
+   "One spreadsheet tab",
+   "A printed ledger"
+  ],
+  "ex": "Big Data spreads storage and processing across many machines."
+ },
+ {
+  "q": "Which of the following describes distributed computing for Big Data?",
+  "correct": [
+   "Many computers sharing the work of processing data"
+  ],
+  "wrong": [
+   "One computer doing all the work alone",
+   "One very large spreadsheet on a PC",
+   "A single table stored in a database"
+  ],
+  "ex": "Distributing work makes large datasets manageable."
+ },
+ {
+  "q": "An analysis would take a week on one server, so the company spreads it across 100 servers.\nWhich approach is this?",
+  "correct": [
+   "Distributed work"
+  ],
+  "wrong": [
+   "Disk defragmentation",
+   "File compression",
+   "Printer pooling"
+  ],
+  "ex": "Splitting work across machines speeds processing."
+ },
+ {
+  "q": "Which of the following describes a data lake?",
+  "correct": [
+   "A raw data store"
+  ],
+  "wrong": [
+   "A pond near a data center",
+   "A single small spreadsheet",
+   "A printer's paper tray"
+  ],
+  "ex": "Data lakes hold raw structured and unstructured data."
+ },
+ {
+  "q": "Which of the following describes a data warehouse?",
+  "correct": [
+   "A store of structured data organized for analysis"
+  ],
+  "wrong": [
+   "A building used for storing old printers",
+   "A raw dump of random unorganized files",
+   "A box that holds the backup tapes"
+  ],
+  "ex": "Warehouses organize data for reporting."
+ },
+ {
+  "q": "A student compares data lakes and data warehouses.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Lakes hold raw data",
+   "Warehouses hold clean data"
+  ],
+  "wrong": [
+   "Lakes only store spreadsheets",
+   "Warehouses store only videos",
+   "Both are physical ponds"
+  ],
+  "ex": "Lakes keep raw data; warehouses keep prepared data."
+ },
+ {
+  "q": "A company keeps all raw logs, images, and sensor data in one place for future analysis.\nWhich storage concept fits?",
+  "correct": [
+   "A data lake"
+  ],
+  "wrong": [
+   "A single CSV file",
+   "A printer queue",
+   "A USB stick"
+  ],
+  "ex": "Lakes store raw varied data."
+ },
+ {
+  "q": "Which of the following is a common use of Big Data?",
+  "correct": [
+   "Fraud detection"
+  ],
+  "wrong": [
+   "Typing letters",
+   "Editing photos",
+   "Sending emails"
+  ],
+  "ex": "Big Data analytics spots patterns at scale."
+ },
+ {
+  "q": "A credit card company scans billions of transactions to flag unusual activity instantly.\nWhich BEST describes this?",
+  "correct": [
+   "Big Data analytics"
+  ],
+  "wrong": [
+   "Manual bookkeeping",
+   "Disk cleanup",
+   "Driver rollback"
+  ],
+  "ex": "Huge, fast data analysis detects fraud."
+ },
+ {
+  "q": "Which of the following describes unstructured data in Big Data?",
+  "correct": [
+   "Data without a fixed format"
+  ],
+  "wrong": [
+   "Data in neat rows and columns",
+   "Data only in SQL tables",
+   "Data with no value"
+  ],
+  "ex": "Emails, videos, and images are unstructured."
+ },
+ {
+  "q": "A student lists unstructured data examples.\nWhich are unstructured? (Choose two.)",
+  "correct": [
+   "Video files",
+   "Social media posts"
+  ],
+  "wrong": [
+   "A relational table of orders",
+   "A fixed-width CSV of IDs",
+   "A spreadsheet of prices"
+  ],
+  "ex": "Free-form content lacks fixed structure."
+ },
+ {
+  "q": "Which of the following describes cloud platforms for Big Data?",
+  "correct": [
+   "On-demand scaling"
+  ],
+  "wrong": [
+   "Small local hard drives only",
+   "Fixed on-premises servers",
+   "Offline tape archives only"
+  ],
+  "ex": "Cloud services scale to handle Big Data."
+ },
+ {
+  "q": "A startup needs to analyze huge datasets occasionally without buying servers.\nWhich option is BEST?",
+  "correct": [
+   "Cloud services"
+  ],
+  "wrong": [
+   "A desktop PC",
+   "A flash drive",
+   "A spreadsheet"
+  ],
+  "ex": "Cloud scales up only when needed."
+ },
+ {
+  "q": "Which of the following describes the value of Big Data?",
+  "correct": [
+   "Better decisions"
+  ],
+  "wrong": [
+   "Larger files",
+   "Slower computers",
+   "Higher costs"
+  ],
+  "ex": "Value comes from useful insights."
+ },
+ {
+  "q": "A city analyzes traffic sensor data to adjust stoplight timing.\nWhich outcome shows Big Data value?",
+  "correct": [
+   "Shorter commute times"
+  ],
+  "wrong": [
+   "Longer commute times",
+   "More printed maps",
+   "More traffic sensors only"
+  ],
+  "ex": "Insights improve services."
+ },
+ {
+  "q": "Which of the following is a challenge of Big Data?",
+  "correct": [
+   "Storing and securing huge volumes of data"
+  ],
+  "wrong": [
+   "Having far too little data to analyze",
+   "Data that never changes in any way",
+   "Data that is always clean and correct"
+  ],
+  "ex": "Scale makes storage and security harder."
+ },
+ {
+  "q": "A company faces Big Data challenges.\nWhich are common challenges? (Choose two.)",
+  "correct": [
+   "Data quality at scale",
+   "Privacy and security"
+  ],
+  "wrong": [
+   "Not enough data at all",
+   "Data that is too small",
+   "Data that never arrives"
+  ],
+  "ex": "Quality and protection are hard at scale."
+ },
+ {
+  "q": "A Big Data project produces wrong insights because many sensor readings are faulty.\nWhich V does this problem relate to?",
+  "correct": [
+   "Veracity"
+  ],
+  "wrong": [
+   "Velocity",
+   "Volume",
+   "Variety"
+  ],
+  "ex": "Veracity concerns data accuracy."
+ },
+ {
+  "q": "Which of the following describes Hadoop?",
+  "correct": [
+   "A distributed data framework"
+  ],
+  "wrong": [
+   "A relational SQL database engine",
+   "A spreadsheet application",
+   "A Wi-Fi security standard"
+  ],
+  "ex": "Hadoop stores and processes data across clusters."
+ },
+ {
+  "q": "Which of the following describes a cluster?",
+  "correct": [
+   "A group of linked computers that work as one"
+  ],
+  "wrong": [
+   "A single large server in a rack",
+   "A folder that has many files in it",
+   "A set of related tables in a database"
+  ],
+  "ex": "Clusters share processing work."
+ },
+ {
+  "q": "A research team links 50 servers to process genome data together.\nWhich BEST describes the 50 servers?",
+  "correct": [
+   "A cluster"
+  ],
+  "wrong": [
+   "A partition",
+   "A pixel",
+   "A peripheral"
+  ],
+  "ex": "Linked servers form a cluster."
+ },
+ {
+  "q": "Which of the following describes streaming data?",
+  "correct": [
+   "Data processed as it arrives"
+  ],
+  "wrong": [
+   "Data saved and analyzed years later",
+   "Data printed on paper",
+   "Data stored on DVDs"
+  ],
+  "ex": "Streaming analytics handles real-time data."
+ },
+ {
+  "q": "A stock trading platform must react to price changes within milliseconds.\nWhich type of processing is needed?",
+  "correct": [
+   "Stream processing"
+  ],
+  "wrong": [
+   "Batch reports",
+   "Printed summaries",
+   "Manual review"
+  ],
+  "ex": "Fast markets need real-time processing."
+ },
+ {
+  "q": "A student compares batch and stream processing.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Batch runs later",
+   "Stream runs continuously"
+  ],
+  "wrong": [
+   "Batch is always real-time",
+   "Stream waits for monthly reports",
+   "Both require printers"
+  ],
+  "ex": "Batch is scheduled; stream is continuous."
+ },
+ {
+  "q": "Which of the following describes IoT's role in Big Data?",
+  "correct": [
+   "Devices streaming data"
+  ],
+  "wrong": [
+   "Devices that delete data",
+   "Devices that block data",
+   "Devices that only store data"
+  ],
+  "ex": "Sensors and smart devices create huge data volumes."
+ },
+ {
+  "q": "Thousands of smart meters report electricity use every 15 minutes.\nWhich BEST describes the result?",
+  "correct": [
+   "IoT Big Data"
+  ],
+  "wrong": [
+   "A small, static dataset",
+   "A single text file",
+   "A printed bill only"
+  ],
+  "ex": "Many devices produce constant data."
+ },
+ {
+  "q": "Which of the following is NOT a Big Data V?",
+  "correct": [
+   "Visibility"
+  ],
+  "wrong": [
+   "Volume",
+   "Velocity",
+   "Variety of data"
+  ],
+  "ex": "Visibility of monitors isn't a Big Data trait."
+ },
+ {
+  "q": "A company plans a Big Data project.\nWhich steps are important? (Choose two.)",
+  "correct": [
+   "Define business goals",
+   "Plan data governance"
+  ],
+  "wrong": [
+   "Collect everything with no purpose",
+   "Ignore security",
+   "Skip data quality checks"
+  ],
+  "ex": "Goals and governance guide success."
+ },
+ {
+  "q": "A company collects massive data but never analyzes it.\nWhich Big Data V is missing?",
+  "correct": [
+   "Value"
+  ],
+  "wrong": [
+   "Volume",
+   "Velocity",
+   "Variety"
+  ],
+  "ex": "Data has value only when used."
+ },
+ {
+  "q": "Which of the following describes scalability in Big Data systems?",
+  "correct": [
+   "Growing with data"
+  ],
+  "wrong": [
+   "Shrinking storage each year",
+   "Using only one hard drive",
+   "Using only one CPU forever"
+  ],
+  "ex": "Scalable systems add resources as needed."
+ },
+ {
+  "q": "A video platform's storage needs double every year.\nWhich system quality is MOST important?",
+  "correct": [
+   "Scalability"
+  ],
+  "wrong": [
+   "Portability",
+   "Low cost only",
+   "Small size"
+  ],
+  "ex": "Systems must scale with growth."
+ },
+ {
+  "q": "Which of the following describes personalization powered by Big Data?",
+  "correct": [
+   "Tailoring with data"
+  ],
+  "wrong": [
+   "Encrypting every record",
+   "Printing custom labels",
+   "Deleting old data"
+  ],
+  "ex": "Big Data powers recommendations."
+ },
+ {
+  "q": "A music app suggests songs based on patterns from millions of listeners.\nWhich technology makes this possible?",
+  "correct": [
+   "Big Data analytics"
+  ],
+  "wrong": [
+   "A single small playlist",
+   "A printer driver",
+   "A disk partition"
+  ],
+  "ex": "Large-scale patterns drive suggestions."
+ },
+ {
+  "q": "A student lists Big Data sources.\nWhich are common sources? (Choose two.)",
+  "correct": [
+   "Website clickstreams",
+   "IoT sensors"
+  ],
+  "wrong": [
+   "A single paper receipt",
+   "One printed photo",
+   "A handwritten note"
+  ],
+  "ex": "Clicks and sensors produce huge data."
+ },
+ {
+  "q": "Which of the following BEST summarizes Big Data?",
+  "correct": [
+   "Huge, fast, varied data"
+  ],
+  "wrong": [
+   "Small files on one laptop",
+   "Printed reports",
+   "Single spreadsheets"
+  ],
+  "ex": "Big Data exceeds traditional tools."
+ },
+ {
+  "q": "A hospital network combines patient records, scans, and device data from 40 hospitals for research.\nWhich characteristics stand out?",
+  "correct": [
+   "Volume and variety"
+  ],
+  "wrong": [
+   "Tiny volume only",
+   "One data type only",
+   "No data at all"
+  ],
+  "ex": "Many sources and formats show volume and variety."
+ },
+ {
+  "q": "Which of the following describes privacy concerns with Big Data?",
+  "correct": [
+   "Combined data sets can re-identify individual people"
+  ],
+  "wrong": [
+   "Big Data is always fully anonymous to everyone",
+   "Big Data never has any personal info",
+   "Privacy concerns only affect the office printers"
+  ],
+  "ex": "Linking datasets can re-identify people."
+ },
+ {
+  "q": "Researchers combine \"anonymous\" datasets and accidentally identify individuals.\nWhich risk does this show?",
+  "correct": [
+   "Re-identification"
+  ],
+  "wrong": [
+   "Compression",
+   "Fragmentation",
+   "Driver conflicts"
+  ],
+  "ex": "Combined data can expose identities."
+ },
+ {
+  "q": "Which of the following describes NoSQL databases in Big Data?",
+  "correct": [
+   "Flexible, scalable DBs"
+  ],
+  "wrong": [
+   "Databases that never store data",
+   "Databases printed on paper",
+   "Databases with no queries"
+  ],
+  "ex": "NoSQL handles scale and variety well."
+ },
+ {
+  "q": "A company stores billions of JSON documents from apps and needs horizontal scaling.\nWhich database type fits BEST?",
+  "correct": [
+   "A NoSQL database"
+  ],
+  "wrong": [
+   "A single spreadsheet",
+   "A paper filing cabinet",
+   "A USB stick"
+  ],
+  "ex": "NoSQL scales out for big, varied data."
+ },
+ {
+  "q": "A delivery company analyzes GPS pings from 20,000 trucks every few seconds.\nWhich Big Data trait is MOST clearly shown?",
+  "correct": [
+   "Velocity"
+  ],
+  "wrong": [
+   "Simplicity",
+   "Scarcity",
+   "Stability"
+  ],
+  "ex": "Constant, fast data shows velocity."
+ },
+ {
+  "q": "A school district starts a Big Data initiative.\nWhich questions should it answer first? (Choose two.)",
+  "correct": [
+   "What problem are we solving?",
+   "How do we protect data?"
+  ],
+  "wrong": [
+   "What brand should servers be?",
+   "Which charts look best?",
+   "How fast is the internet?"
+  ],
+  "ex": "Goals and privacy come first."
+ }
+]

@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes authentication?",
+  "correct": [
+   "Proving that a user is who they claim to be"
+  ],
+  "wrong": [
+   "Granting permissions to a user's files and folders",
+   "Recording what each user does on the system",
+   "Encrypting the data that's stored on the disk"
+  ],
+  "ex": "Authentication verifies who someone is."
+ },
+ {
+  "q": "Which of the following BEST describes authorization?",
+  "correct": [
+   "Granting access"
+  ],
+  "wrong": [
+   "Proving who you are",
+   "Recording all logins",
+   "Hashing passwords"
+  ],
+  "ex": "Authorization decides what an authenticated user can do."
+ },
+ {
+  "q": "Which of the following BEST describes accounting in AAA?",
+  "correct": [
+   "Tracking and logging what users do on a system"
+  ],
+  "wrong": [
+   "Proving a user's identity at the login screen",
+   "Granting a user access to a shared folder",
+   "Encrypting the data sent across the network"
+  ],
+  "ex": "Accounting records what users did."
+ },
+ {
+  "q": "Which of the following BEST describes non-repudiation?",
+  "correct": [
+   "Can't deny actions"
+  ],
+  "wrong": [
+   "Can't log in twice",
+   "Can't change passwords",
+   "Can't open email"
+  ],
+  "ex": "Proof that an action came from a specific person."
+ },
+ {
+  "q": "A user types a username and password to sign in to a school portal.\nWhich AAA step is occurring?",
+  "correct": [
+   "Authentication"
+  ],
+  "wrong": [
+   "Authorization",
+   "Accounting",
+   "Non-repudiation"
+  ],
+  "ex": "Credentials prove identity."
+ },
+ {
+  "q": "After signing in, a student can view grades but can't edit them.\nWhich AAA function controls this?",
+  "correct": [
+   "Authorization"
+  ],
+  "wrong": [
+   "Authentication",
+   "Accounting",
+   "Encryption"
+  ],
+  "ex": "Permissions define allowed actions."
+ },
+ {
+  "q": "A server logs every time an admin changes a firewall rule.\nWhich AAA function is this?",
+  "correct": [
+   "Accounting"
+  ],
+  "wrong": [
+   "Authentication",
+   "Authorization",
+   "Availability"
+  ],
+  "ex": "Logs track actions for auditing."
+ },
+ {
+  "q": "A manager digitally signs a contract so she can't later claim she never approved it.\nWhich concept does this provide?",
+  "correct": [
+   "Non-repudiation"
+  ],
+  "wrong": [
+   "Availability",
+   "Load balancing",
+   "Compression"
+  ],
+  "ex": "Digital signatures prove origin."
+ },
+ {
+  "q": "A trainer lists the AAA components.\nWhich are part of AAA? (Choose two.)",
+  "correct": [
+   "Authorization",
+   "Accounting"
+  ],
+  "wrong": [
+   "Availability",
+   "Anonymization",
+   "Antivirus"
+  ],
+  "ex": "AAA = authentication, authorization, accounting."
+ },
+ {
+  "q": "Which of the following is the correct AAA order?",
+  "correct": [
+   "Authenticate, authorize, account"
+  ],
+  "wrong": [
+   "Account, authorize, authenticate",
+   "Authorize, account, authenticate",
+   "Authorize, authenticate, account"
+  ],
+  "ex": "Prove identity, then grant access, then track."
+ },
+ {
+  "q": "An employee's badge opens the lobby but not the server room.\nWhich concept explains this?",
+  "correct": [
+   "Authorization"
+  ],
+  "wrong": [
+   "Authentication only",
+   "Accounting only",
+   "Non-repudiation"
+  ],
+  "ex": "The badge holder lacks permission for that room."
+ },
+ {
+  "q": "An auditor reviews which users opened a sensitive file last month.\nWhich AAA function provides this?",
+  "correct": [
+   "Accounting"
+  ],
+  "wrong": [
+   "Authentication",
+   "Authorization",
+   "Encryption"
+  ],
+  "ex": "Audit logs come from accounting."
+ },
+ {
+  "q": "Which of the following provides non-repudiation for email?",
+  "correct": [
+   "Digital signatures"
+  ],
+  "wrong": [
+   "Large attachment limits",
+   "Spam filtering rules",
+   "Auto-reply messages"
+  ],
+  "ex": "Signatures tie messages to senders."
+ },
+ {
+  "q": "A security team wants to prove who sent a message.\nWhich help with non-repudiation? (Choose two.)",
+  "correct": [
+   "Digital signatures",
+   "Audit logs"
+  ],
+  "wrong": [
+   "Shared team accounts",
+   "Anonymous guest logins",
+   "Shared guest passwords"
+  ],
+  "ex": "Signatures and logs tie actions to people."
+ },
+ {
+  "q": "Five employees share one login to a finance system.\nWhich AAA problem does this create?",
+  "correct": [
+   "Weak accountability"
+  ],
+  "wrong": [
+   "Weak authorization",
+   "Poor availability",
+   "Weak encryption"
+  ],
+  "ex": "Shared accounts can't tie actions to individuals."
+ },
+ {
+  "q": "Which of the following is an example of authentication?",
+  "correct": [
+   "Scanning a fingerprint"
+  ],
+  "wrong": [
+   "Setting folder permissions",
+   "Reviewing event logs",
+   "Assigning user roles"
+  ],
+  "ex": "Biometrics verify identity."
+ },
+ {
+  "q": "Which of the following is an example of authorization?",
+  "correct": [
+   "Giving a user read-only access to a shared folder"
+  ],
+  "wrong": [
+   "Typing a password at the Windows login screen",
+   "Scanning a face to unlock a laptop",
+   "Reviewing log files after a security incident"
+  ],
+  "ex": "Permissions are authorization."
+ },
+ {
+  "q": "Which of the following is an example of accounting?",
+  "correct": [
+   "A login history showing who signed in and when"
+  ],
+  "wrong": [
+   "A fingerprint scan used to unlock a phone",
+   "A permission setting on a shared network folder",
+   "A password prompt shown at the sign-in screen"
+  ],
+  "ex": "Histories record activity."
+ },
+ {
+  "q": "A bank requires a signed receipt when customers withdraw cash.\nWhich concept does the signature MOST support?",
+  "correct": [
+   "Non-repudiation"
+  ],
+  "wrong": [
+   "Authorization",
+   "Confidentiality",
+   "Availability"
+  ],
+  "ex": "Signed proof prevents denial."
+ },
+ {
+  "q": "A user enters correct credentials but gets \"Access denied\" when opening HR files.\nWhich step failed?",
+  "correct": [
+   "Authorization"
+  ],
+  "wrong": [
+   "Authentication",
+   "Network connection",
+   "Power supply"
+  ],
+  "ex": "Identity was proven, but permission was lacking."
+ },
+ {
+  "q": "A student lists authentication methods.\nWhich authenticate users? (Choose two.)",
+  "correct": [
+   "Passwords",
+   "Smart cards"
+  ],
+  "wrong": [
+   "Audit logs",
+   "Access lists",
+   "File shares"
+  ],
+  "ex": "Something you know or have proves identity."
+ },
+ {
+  "q": "Which of the following describes RADIUS?",
+  "correct": [
+   "An AAA server protocol"
+  ],
+  "wrong": [
+   "A wireless encryption type",
+   "A file system format",
+   "A directory database"
+  ],
+  "ex": "RADIUS centralizes AAA for networks."
+ },
+ {
+  "q": "A school wants one central server to verify Wi-Fi logins and log usage.\nWhich solution fits BEST?",
+  "correct": [
+   "A RADIUS server"
+  ],
+  "wrong": [
+   "A network print server",
+   "A DHCP address pool",
+   "A proxy web cache"
+  ],
+  "ex": "RADIUS provides centralized AAA."
+ },
+ {
+  "q": "Which of the following BEST explains why logs need accurate timestamps?",
+  "correct": [
+   "So events can be placed in the correct order"
+  ],
+  "wrong": [
+   "So the log files can be compressed more easily",
+   "So the log files take up less disk space",
+   "So user names can be hidden from the reviewers"
+  ],
+  "ex": "Time order is critical for investigations."
+ },
+ {
+  "q": "An investigator can't tell which login came first because server clocks differ.\nWhich fix is BEST?",
+  "correct": [
+   "Sync clocks (NTP)"
+  ],
+  "wrong": [
+   "Delete older logs",
+   "Turn off logging",
+   "Increase log size"
+  ],
+  "ex": "NTP keeps timestamps consistent."
+ },
+ {
+  "q": "Which of the following is NOT an AAA function?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Authentication",
+   "Authorization",
+   "Accounting"
+  ],
+  "ex": "Availability belongs to CIA."
+ },
+ {
+  "q": "An admin designs access to a payroll app.\nWhich are authorization decisions? (Choose two.)",
+  "correct": [
+   "Who can edit pay",
+   "Who can view reports"
+  ],
+  "wrong": [
+   "Who typed a password",
+   "Which logs to keep",
+   "Which fingerprint matched"
+  ],
+  "ex": "Authorization defines allowed actions."
+ },
+ {
+  "q": "A user claims he never deleted a file, but the log shows his account did it at 3:02 p.m.\nWhich concept is the log supporting?",
+  "correct": [
+   "Accountability"
+  ],
+  "wrong": [
+   "Availability",
+   "Compression",
+   "Redundancy"
+  ],
+  "ex": "Logs tie actions to accounts."
+ },
+ {
+  "q": "Which of the following describes identification vs. authentication?",
+  "correct": [
+   "Claim vs. proof"
+  ],
+  "wrong": [
+   "Proof vs. claim",
+   "Log vs. permission",
+   "Permission vs. log"
+  ],
+  "ex": "A username claims identity; a password proves it."
+ },
+ {
+  "q": "A user types her username at a login screen.\nWhich step has she completed?",
+  "correct": [
+   "Identification"
+  ],
+  "wrong": [
+   "Authorization",
+   "Accounting",
+   "Encryption"
+  ],
+  "ex": "The username claims an identity."
+ },
+ {
+  "q": "Which of the following BEST supports accountability?",
+  "correct": [
+   "Unique user accounts"
+  ],
+  "wrong": [
+   "Shared team passwords",
+   "Anonymous guest access",
+   "Generic admin logins"
+  ],
+  "ex": "Unique accounts tie actions to people."
+ },
+ {
+  "q": "A company replaces a shared \"admin\" login with personal admin accounts.\nWhich benefit is MOST likely?",
+  "correct": [
+   "Accountability"
+  ],
+  "wrong": [
+   "Encryption",
+   "Availability",
+   "Fewer resets"
+  ],
+  "ex": "Actions can be traced to individuals."
+ },
+ {
+  "q": "A security analyst reviews AAA logs.\nWhich data do accounting logs record? (Choose two.)",
+  "correct": [
+   "Login times",
+   "Actions taken"
+  ],
+  "wrong": [
+   "File contents",
+   "Password values",
+   "Encryption keys"
+  ],
+  "ex": "Accounting tracks who did what and when."
+ },
+ {
+  "q": "Which of the following describes a digital certificate's role in authentication?",
+  "correct": [
+   "Proves identity"
+  ],
+  "wrong": [
+   "Speeds up downloads",
+   "Compresses images",
+   "Prints documents"
+  ],
+  "ex": "Certificates bind identities to keys."
+ },
+ {
+  "q": "A website presents a valid certificate to a browser.\nWhich does this help prove?",
+  "correct": [
+   "The site's identity"
+  ],
+  "wrong": [
+   "The user's password",
+   "The printer's status",
+   "The disk's capacity"
+  ],
+  "ex": "Certificates authenticate servers."
+ },
+ {
+  "q": "Which of the following describes role-based access?",
+  "correct": [
+   "Users get rights based on their job role"
+  ],
+  "wrong": [
+   "Users get rights based on their device type",
+   "Users get rights based on whatever they choose",
+   "Users get rights based on the login time"
+  ],
+  "ex": "RBAC assigns permissions to roles."
+ },
+ {
+  "q": "All nurses get access to patient charts; all clerks get access to billing.\nWhich model is this?",
+  "correct": [
+   "RBAC"
+  ],
+  "wrong": [
+   "Shared group passwords",
+   "Anonymous guest access",
+   "Open public access"
+  ],
+  "ex": "Permissions follow job roles."
+ },
+ {
+  "q": "Which of the following describes the purpose of auditing?",
+  "correct": [
+   "Reviewing activity"
+  ],
+  "wrong": [
+   "Encrypting traffic",
+   "Backing up files",
+   "Assigning IPs"
+  ],
+  "ex": "Audits check what happened."
+ },
+ {
+  "q": "A manager lists non-repudiation tools.\nWhich provide non-repudiation? (Choose two.)",
+  "correct": [
+   "Signed documents",
+   "Signed emails"
+  ],
+  "wrong": [
+   "Shared logins",
+   "Guest Wi-Fi",
+   "Open file shares"
+  ],
+  "ex": "Signatures prove origin."
+ },
+ {
+  "q": "A user signs into email, opens a shared folder, and the system records both actions.\nWhich AAA steps occurred?",
+  "correct": [
+   "All three"
+  ],
+  "wrong": [
+   "Only authentication",
+   "Only accounting",
+   "Only authorization"
+  ],
+  "ex": "Login, access, and logging cover all of AAA."
+ },
+ {
+  "q": "Which of the following describes \"something you are\"?",
+  "correct": [
+   "Biometrics"
+  ],
+  "wrong": [
+   "A password",
+   "A smart card",
+   "A PIN code"
+  ],
+  "ex": "Biometrics measure physical traits."
+ },
+ {
+  "q": "A data center uses a palm scanner at the door.\nWhich AAA function is the scanner performing?",
+  "correct": [
+   "Authentication"
+  ],
+  "wrong": [
+   "Accounting only",
+   "Authorization only",
+   "Availability"
+  ],
+  "ex": "It verifies identity."
+ },
+ {
+  "q": "Which of the following describes logging failed logins?",
+  "correct": [
+   "Accounting"
+  ],
+  "wrong": [
+   "Authorization",
+   "Availability",
+   "Integrity"
+  ],
+  "ex": "Records of attempts are accounting."
+ },
+ {
+  "q": "An admin sees 500 failed logins for one account overnight.\nWhich AAA function revealed this?",
+  "correct": [
+   "Accounting"
+  ],
+  "wrong": [
+   "Authorization",
+   "Availability",
+   "Compression"
+  ],
+  "ex": "Logs exposed the attack."
+ },
+ {
+  "q": "A student matches terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "PIN – authenticate",
+   "ACL – authorize"
+  ],
+  "wrong": [
+   "Logs – authorization",
+   "Fingerprint – accounting",
+   "Signature – availability"
+  ],
+  "ex": "Each AAA step has its own tools."
+ },
+ {
+  "q": "Which of the following BEST describes least privilege's link to AAA?",
+  "correct": [
+   "It guides authorization"
+  ],
+  "wrong": [
+   "It replaces authentication",
+   "It removes accounting",
+   "It disables logging"
+  ],
+  "ex": "Least privilege sets minimal permissions."
+ },
+ {
+  "q": "A new intern is given admin rights \"just in case.\"\nWhich principle is violated?",
+  "correct": [
+   "Least privilege"
+  ],
+  "wrong": [
+   "Non-repudiation",
+   "Data availability",
+   "Redundancy"
+  ],
+  "ex": "Users should get only what they need."
+ },
+ {
+  "q": "Which of the following describes session timeouts?",
+  "correct": [
+   "Users are signed out automatically after inactivity"
+  ],
+  "wrong": [
+   "Passwords are reset automatically every single day",
+   "Files are backed up automatically every few hours",
+   "Logs are deleted automatically after each session"
+  ],
+  "ex": "Idle sessions end automatically."
+ },
+ {
+  "q": "A shared lab PC stays logged in to a student's email after she leaves.\nWhich control would help MOST?",
+  "correct": [
+   "A session timeout"
+  ],
+  "wrong": [
+   "A longer password",
+   "A firewall rule",
+   "Disk encryption"
+  ],
+  "ex": "Timeouts reduce unauthorized use."
+ },
+ {
+  "q": "A help desk tech must confirm a caller's identity before resetting a password.\nWhich AAA step is the tech performing FIRST?",
+  "correct": [
+   "Authentication"
+  ],
+  "wrong": [
+   "Authorization",
+   "Accounting",
+   "Availability"
+  ],
+  "ex": "Verify identity before acting."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a database record?",
+  "correct": [
+   "One full row of related data in a table"
+  ],
+  "wrong": [
+   "A single column heading in a table",
+   "The whole database server and its files",
+   "A backup copy stored on a tape"
+  ],
+  "ex": "A record holds all fields for one item, such as one customer."
+ },
+ {
+  "q": "A Customers table has a row for \"Ana Ruiz\" with her ID, email, and phone.\nWhich BEST describes that row?",
+  "correct": [
+   "A record"
+  ],
+  "wrong": [
+   "A field",
+   "A schema",
+   "A query"
+  ],
+  "ex": "Each row is a record."
+ },
+ {
+  "q": "Which of the following describes a field in a record?",
+  "correct": [
+   "One attribute, like Email"
+  ],
+  "wrong": [
+   "A whole table of customers",
+   "A printed copy of a row",
+   "The database software"
+  ],
+  "ex": "Fields are columns holding single attributes."
+ },
+ {
+  "q": "A student labels parts of a table.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Row: record",
+   "Column: field"
+  ],
+  "wrong": [
+   "Row: field",
+   "Column: record",
+   "Table: field"
+  ],
+  "ex": "Rows are records; columns are fields."
+ },
+ {
+  "q": "A Products table has 500 rows and 6 columns.\nHow many records does it contain?",
+  "correct": [
+   "500"
+  ],
+  "wrong": [
+   "6",
+   "3,000",
+   "506"
+  ],
+  "ex": "Each row is a record."
+ },
+ {
+  "q": "Which of the following describes a unique identifier for a record?",
+  "correct": [
+   "A primary key"
+  ],
+  "wrong": [
+   "A column heading",
+   "A foreign key",
+   "A field name"
+  ],
+  "ex": "Primary keys uniquely identify each record."
+ },
+ {
+  "q": "Two customers named \"John Smith\" exist in a table.\nWhich field BEST tells them apart?",
+  "correct": [
+   "Customer ID"
+  ],
+  "wrong": [
+   "First name",
+   "Last name",
+   "City of residence"
+  ],
+  "ex": "Unique IDs distinguish records."
+ },
+ {
+  "q": "Which of the following describes adding a record?",
+  "correct": [
+   "Inserting a new row"
+  ],
+  "wrong": [
+   "Adding a new column to every row",
+   "Deleting a table",
+   "Printing the table"
+  ],
+  "ex": "New records are new rows."
+ },
+ {
+  "q": "Which of the following describes a null value in a record?",
+  "correct": [
+   "A field that has no value entered at all"
+  ],
+  "wrong": [
+   "A field that holds the number zero",
+   "A field that contains a single space",
+   "A field that holds the word \"null\""
+  ],
+  "ex": "Null means unknown or missing."
+ },
+ {
+  "q": "A customer didn't provide a fax number, so the field is empty.\nWhich value does the field MOST likely hold?",
+  "correct": [
+   "Null"
+  ],
+  "wrong": [
+   "Zero",
+   "True",
+   "\"Fax\""
+  ],
+  "ex": "Missing values are null."
+ },
+ {
+  "q": "A student checks a record for quality.\nWhich issues are problems? (Choose two.)",
+  "correct": [
+   "Missing fields",
+   "Bad email"
+  ],
+  "wrong": [
+   "A correct phone number",
+   "A valid date",
+   "A unique ID"
+  ],
+  "ex": "Missing and invalid data reduce quality."
+ },
+ {
+  "q": "Which of the following describes a duplicate record?",
+  "correct": [
+   "The same item stored as two or more records"
+  ],
+  "wrong": [
+   "A backup copy on a USB drive",
+   "A record that has a lot of fields",
+   "A record that has no fields at all"
+  ],
+  "ex": "Duplicates cause errors in counts and reports."
+ },
+ {
+  "q": "A mailing list sends two catalogs to the same household.\nWhich problem is MOST likely?",
+  "correct": [
+   "Duplicates"
+  ],
+  "wrong": [
+   "Missing tables",
+   "Orphaned rows",
+   "Slow queries"
+  ],
+  "ex": "The household was entered twice."
+ },
+ {
+  "q": "Which of the following describes a record's fields having data types?",
+  "correct": [
+   "Each field accepts only one set data type"
+  ],
+  "wrong": [
+   "Every field holds any data at all",
+   "Every field holds only plain text values",
+   "Fields have no rules about their data"
+  ],
+  "ex": "Dates, numbers, and text each have types."
+ },
+ {
+  "q": "A BirthDate field rejects the entry \"next Tuesday.\"\nWhich BEST explains this?",
+  "correct": [
+   "It needs a date"
+  ],
+  "wrong": [
+   "The database is broken",
+   "The table is locked",
+   "The field is a key"
+  ],
+  "ex": "Typed fields validate input."
+ },
+ {
+  "q": "In a database, which of the following describes an UPDATE operation on a record?",
+  "correct": [
+   "Changing a row"
+  ],
+  "wrong": [
+   "Adding a new table",
+   "Removing a column",
+   "Exporting to CSV"
+  ],
+  "ex": "Updates modify existing records."
+ },
+ {
+  "q": "A clerk manages employee records.\nWhich are record-level actions? (Choose two.)",
+  "correct": [
+   "Adding a new hire",
+   "Updating an address"
+  ],
+  "wrong": [
+   "Renaming the database server",
+   "Adding a new table",
+   "Changing a column type"
+  ],
+  "ex": "Records are added and updated."
+ },
+ {
+  "q": "In a database, which of the following describes a DELETE operation on a record?",
+  "correct": [
+   "Removing a row from a table"
+  ],
+  "wrong": [
+   "Removing a column from all rows",
+   "Removing a database server",
+   "Removing a printer"
+  ],
+  "ex": "Deletes remove records."
+ },
+ {
+  "q": "A store discontinues a product and removes it from the Products table.\nWhich action occurred?",
+  "correct": [
+   "A record was deleted"
+  ],
+  "wrong": [
+   "A field was added",
+   "A table was renamed",
+   "A report was printed"
+  ],
+  "ex": "The product's row was removed."
+ },
+ {
+  "q": "Which of the following describes a composite record view?",
+  "correct": [
+   "Joined related data"
+  ],
+  "wrong": [
+   "Printing a single field",
+   "Deleting a related table",
+   "Formatting a drive"
+  ],
+  "ex": "Queries can join data into one view."
+ },
+ {
+  "q": "An order screen shows the customer's name, order date, and product names together.\nWhich BEST explains how this is built?",
+  "correct": [
+   "Joining related records"
+  ],
+  "wrong": [
+   "Using one flat cell",
+   "Printing from three printers",
+   "Deleting duplicate fields"
+  ],
+  "ex": "Joins combine related data."
+ },
+ {
+  "q": "Which of the following describes record count?",
+  "correct": [
+   "The number of rows in a table"
+  ],
+  "wrong": [
+   "The number of columns in a table",
+   "The number of tables in a server",
+   "The number of printers on the network"
+  ],
+  "ex": "COUNT shows how many records exist."
+ },
+ {
+  "q": "A manager wants to know how many orders were placed today.\nWhich approach fits?",
+  "correct": [
+   "Count today's rows"
+  ],
+  "wrong": [
+   "Count the table's columns",
+   "Count the tables",
+   "Count the indexes"
+  ],
+  "ex": "Counting rows answers the question."
+ },
+ {
+  "q": "A student lists examples of records.\nWhich are records? (Choose two.)",
+  "correct": [
+   "One student's entry",
+   "One product's entry"
+  ],
+  "wrong": [
+   "The \"Price\" column heading",
+   "The database's file name",
+   "The server's IP address"
+  ],
+  "ex": "Records describe individual items."
+ },
+ {
+  "q": "Which of the following describes a default value in a record?",
+  "correct": [
+   "An automatic value"
+  ],
+  "wrong": [
+   "A value that can never change",
+   "A value from a printer",
+   "A value from the BIOS"
+  ],
+  "ex": "Defaults fill fields automatically."
+ },
+ {
+  "q": "New user accounts are marked \"Active\" unless an admin changes it.\nWhich feature sets this automatically?",
+  "correct": [
+   "A default"
+  ],
+  "wrong": [
+   "A primary key",
+   "A foreign key",
+   "A report filter"
+  ],
+  "ex": "Defaults fill in missing entries."
+ },
+ {
+  "q": "Which of the following describes a timestamp field?",
+  "correct": [
+   "A field that records the date and time of an event"
+  ],
+  "wrong": [
+   "A field recording the user's full name",
+   "A field recording a total dollar amount",
+   "A field recording a yes or no status"
+  ],
+  "ex": "Timestamps track when records change."
+ },
+ {
+  "q": "An audit needs to know when each order record was created.\nWhich field helps MOST?",
+  "correct": [
+   "A timestamp"
+  ],
+  "wrong": [
+   "A status field",
+   "A notes field",
+   "A nickname field"
+  ],
+  "ex": "Timestamps show when records were made."
+ },
+ {
+  "q": "Which of the following is NOT part of a database record?",
+  "correct": [
+   "A cable"
+  ],
+  "wrong": [
+   "Field values",
+   "A unique ID",
+   "Data types"
+  ],
+  "ex": "Hardware isn't part of a record."
+ },
+ {
+  "q": "A developer designs a Students table.\nWhich fields make sense? (Choose two.)",
+  "correct": [
+   "StudentID",
+   "LastName"
+  ],
+  "wrong": [
+   "ServerName",
+   "TableSize",
+   "IndexType"
+  ],
+  "ex": "Fields should describe students."
+ },
+ {
+  "q": "A teacher looks up one student's complete enrollment info.\nWhich unit of data is she viewing?",
+  "correct": [
+   "A record"
+  ],
+  "wrong": [
+   "A database server",
+   "A schema",
+   "A partition"
+  ],
+  "ex": "One student's entry is a record."
+ },
+ {
+  "q": "Which of the following describes record validation?",
+  "correct": [
+   "Pre-save checks"
+  ],
+  "wrong": [
+   "Deleting a record after saving",
+   "Printing a record twice",
+   "Encrypting the record's printer"
+  ],
+  "ex": "Validation catches bad data early."
+ },
+ {
+  "q": "A form refuses to save an order with no customer selected.\nWhich feature is this?",
+  "correct": [
+   "Validation"
+  ],
+  "wrong": [
+   "Data export",
+   "Report design",
+   "Index rebuild"
+  ],
+  "ex": "Required data is checked before saving."
+ },
+ {
+  "q": "Which of the following describes a record's lifecycle?",
+  "correct": [
+   "Created to deleted"
+  ],
+  "wrong": [
+   "Printed, scanned, faxed",
+   "Plugged, unplugged, replaced",
+   "Booted, restarted, shut down"
+  ],
+  "ex": "Records change over time."
+ },
+ {
+  "q": "An old customer record must be kept for seven years but no longer appears in daily screens.\nWhich action fits BEST?",
+  "correct": [
+   "Archive the record"
+  ],
+  "wrong": [
+   "Delete it immediately",
+   "Print it and shred it",
+   "Duplicate it"
+  ],
+  "ex": "Archiving keeps records without clutter."
+ },
+ {
+  "q": "A student compares records and tables.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "A table holds many records",
+   "A record holds many fields"
+  ],
+  "wrong": [
+   "A record holds many tables",
+   "A field holds many tables",
+   "Tables have no records"
+  ],
+  "ex": "Tables contain records; records contain fields."
+ },
+ {
+  "q": "Which of the following describes an orphan record?",
+  "correct": [
+   "A row whose related parent record no longer exists"
+  ],
+  "wrong": [
+   "A record with far too many fields",
+   "A record that is stored on paper",
+   "A record that has no data types"
+  ],
+  "ex": "Orphans reference rows that no longer exist."
+ },
+ {
+  "q": "Orders still reference a customer ID that was deleted.\nWhich problem is this?",
+  "correct": [
+   "Orphan records"
+  ],
+  "wrong": [
+   "Duplicate indexes",
+   "Locked records",
+   "Missing columns"
+  ],
+  "ex": "The parent record is gone."
+ },
+ {
+  "q": "Which of the following BEST summarizes a database record?",
+  "correct": [
+   "All the data for one item"
+  ],
+  "wrong": [
+   "All the tables in a database",
+   "One column heading",
+   "The database software"
+  ],
+  "ex": "A record represents one entity."
+ },
+ {
+  "q": "A hospital's Patients table has a row for each patient visit instead of each patient, causing repeated names.\nWhich design issue is MOST likely?",
+  "correct": [
+   "Mixed record types"
+  ],
+  "wrong": [
+   "Too few indexes",
+   "Missing primary key",
+   "Too many columns"
+  ],
+  "ex": "Separate tables for patients and visits avoid repetition."
+ },
+ {
+  "q": "Which of the following describes a record identifier that's auto-generated?",
+  "correct": [
+   "An auto-increment ID"
+  ],
+  "wrong": [
+   "A manually typed nickname",
+   "A foreign key value",
+   "A composite key"
+  ],
+  "ex": "Auto-increment IDs number new records automatically."
+ },
+ {
+  "q": "Each new order gets the next number automatically: 1001, 1002, 1003.\nWhich feature is used?",
+  "correct": [
+   "Auto-increment"
+  ],
+  "wrong": [
+   "Manual entry by staff",
+   "A foreign key",
+   "A lookup list"
+  ],
+  "ex": "The database assigns sequential IDs."
+ },
+ {
+  "q": "A database admin cleans records.\nWhich tasks improve quality? (Choose two.)",
+  "correct": [
+   "Merge duplicates",
+   "Fill required data"
+  ],
+  "wrong": [
+   "Add random values",
+   "Delete all IDs",
+   "Remove all date fields"
+  ],
+  "ex": "Merging and completing data help."
+ },
+ {
+  "q": "Which of the following describes a record lock?",
+  "correct": [
+   "Blocking dual edits"
+  ],
+  "wrong": [
+   "Locking the whole database",
+   "Locking a table design",
+   "Locking a user account"
+  ],
+  "ex": "Locks avoid conflicting changes."
+ },
+ {
+  "q": "One clerk edits a customer record while another tries to edit the same record and must wait.\nWhich feature is working?",
+  "correct": [
+   "Record locking"
+  ],
+  "wrong": [
+   "Data export",
+   "Report printing",
+   "Index sorting"
+  ],
+  "ex": "Locking prevents conflicting edits."
+ },
+ {
+  "q": "Which of the following describes a record's primary purpose?",
+  "correct": [
+   "Storing data about one entity"
+  ],
+  "wrong": [
+   "Storing every table in a server",
+   "Storing query results",
+   "Storing index data"
+  ],
+  "ex": "Each record represents one thing."
+ },
+ {
+  "q": "A shop's Products table includes price, stock, and description for each item.\nWhich BEST describes each item's row?",
+  "correct": [
+   "A product record"
+  ],
+  "wrong": [
+   "A product field",
+   "A product schema",
+   "A product query"
+  ],
+  "ex": "The row is a record."
+ },
+ {
+  "q": "A gradebook table has one row per student per assignment.\nWhich BEST describes each row?",
+  "correct": [
+   "A record"
+  ],
+  "wrong": [
+   "A field",
+   "A schema",
+   "A database"
+  ],
+  "ex": "Each row is a record."
+ },
+ {
+  "q": "A student identifies fields in an Orders record.\nWhich are fields? (Choose two.)",
+  "correct": [
+   "OrderDate",
+   "TotalAmount"
+  ],
+  "wrong": [
+   "The Orders table itself",
+   "The database server",
+   "The backup tape"
+  ],
+  "ex": "Fields are individual attributes."
+ },
+ {
+  "q": "Which of the following describes a record's fields in a spreadsheet view?",
+  "correct": [
+   "The columns"
+  ],
+  "wrong": [
+   "The rows",
+   "The sheet tabs",
+   "The charts"
+  ],
+  "ex": "Fields appear as columns."
+ }
+]

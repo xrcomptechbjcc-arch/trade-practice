@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a process?",
+  "correct": [
+   "A running instance of a program in memory"
+  ],
+  "wrong": [
+   "A program file saved on the hard drive",
+   "A folder that stores the system's settings",
+   "A cable that connects two computers together"
+  ],
+  "ex": "A process is a program loaded into memory and running. One app can create several processes."
+ },
+ {
+  "q": "A user opens three browser windows and sees many browser entries in Task Manager.\nWhich BEST explains this?",
+  "correct": [
+   "One app can run several separate processes"
+  ],
+  "wrong": [
+   "The browser was installed three separate times",
+   "The PC has a virus in every window",
+   "Task Manager is showing some old files"
+  ],
+  "ex": "Modern apps often split work into multiple processes."
+ },
+ {
+  "q": "Which of the following describes a process ID (PID)?",
+  "correct": [
+   "A number that identifies a running process"
+  ],
+  "wrong": [
+   "A password used to start a program",
+   "A serial number on the CPU chip",
+   "A file extension used for program files"
+  ],
+  "ex": "The OS assigns each process a unique PID."
+ },
+ {
+  "q": "A spreadsheet app freezes and won't close normally.\nWhich is the BEST action on Windows?",
+  "correct": [
+   "End the process in Task Manager"
+  ],
+  "wrong": [
+   "Uninstall the app",
+   "Delete the app's installer file",
+   "Reformat the system drive"
+  ],
+  "ex": "Ending the process closes the frozen program."
+ },
+ {
+  "q": "A technician is reviewing a slow PC in Task Manager.\nWhich process details help find the cause? (Choose two.)",
+  "correct": [
+   "CPU usage",
+   "Memory usage"
+  ],
+  "wrong": [
+   "Process ID",
+   "Window title",
+   "Start time"
+  ],
+  "ex": "High CPU or memory use points to the problem process."
+ },
+ {
+  "q": "Which of the following describes a background process?",
+  "correct": [
+   "A process with no window"
+  ],
+  "wrong": [
+   "A process shown on the taskbar only",
+   "A process that can never use memory",
+   "A process that runs only on servers"
+  ],
+  "ex": "Background processes run without user interaction, such as updaters."
+ },
+ {
+  "q": "A laptop's fan runs loudly while idle. Task Manager shows an unknown process at 95% CPU.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Research it and scan"
+  ],
+  "wrong": [
+   "Ignore it since the laptop is idle",
+   "Delete random files from Windows",
+   "Turn off the fan in the BIOS"
+  ],
+  "ex": "Unknown, high-CPU processes may be malware such as cryptominers."
+ },
+ {
+  "q": "Which macOS tool shows running processes?",
+  "correct": [
+   "Activity Monitor"
+  ],
+  "wrong": [
+   "Time Machine backups",
+   "Finder sidebar view",
+   "Disk Utility First Aid"
+  ],
+  "ex": "Activity Monitor lists processes and resource use."
+ },
+ {
+  "q": "Which Linux command lists running processes?",
+  "correct": [
+   "ps"
+  ],
+  "wrong": [
+   "ls",
+   "cd",
+   "mv"
+  ],
+  "ex": "ps lists processes. top shows them live."
+ },
+ {
+  "q": "Which Linux command ends a process by its PID?",
+  "correct": [
+   "kill"
+  ],
+  "wrong": [
+   "ls",
+   "cat",
+   "chmod"
+  ],
+  "ex": "kill sends a signal to end a process."
+ },
+ {
+  "q": "A Linux admin finds a stuck process with PID 4821.\nWhich command ends it?",
+  "correct": [
+   "kill 4821"
+  ],
+  "wrong": [
+   "ls 4821",
+   "cd 4821",
+   "chmod 4821"
+  ],
+  "ex": "kill with the PID ends the process."
+ },
+ {
+  "q": "A student is comparing a program and a process.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "A program is stored on disk",
+   "A process runs in memory"
+  ],
+  "wrong": [
+   "A process is stored only on disk",
+   "A program always uses CPU time",
+   "They are always the same thing"
+  ],
+  "ex": "Programs are files; processes are running instances in memory."
+ },
+ {
+  "q": "Which of the following BEST describes multitasking?",
+  "correct": [
+   "Running several processes at the same time"
+  ],
+  "wrong": [
+   "Running one process at a time only",
+   "Storing many different files in one folder",
+   "Using many CPU cores for one task"
+  ],
+  "ex": "The OS shares CPU time among many processes."
+ },
+ {
+  "q": "A user streams music, edits a document, and downloads a file at the same time.\nWhich OS feature allows this?",
+  "correct": [
+   "Multitasking"
+  ],
+  "wrong": [
+   "File compression",
+   "Disk partitioning",
+   "Drive encryption"
+  ],
+  "ex": "Multitasking lets several processes run simultaneously."
+ },
+ {
+  "q": "Which of the following describes a thread?",
+  "correct": [
+   "A smaller task running inside a process"
+  ],
+  "wrong": [
+   "A cable that connects to a CPU",
+   "A file that stores the user's passwords",
+   "A folder that holds the system logs"
+  ],
+  "ex": "Processes can run multiple threads to do work in parallel."
+ },
+ {
+  "q": "Which of the following describes process priority?",
+  "correct": [
+   "How much CPU time a process gets"
+  ],
+  "wrong": [
+   "How large the program file is",
+   "How many users installed the app",
+   "How bright the app's window is"
+  ],
+  "ex": "Higher-priority processes get more CPU time."
+ },
+ {
+  "q": "A video editor wants her render process to get more CPU time than background tasks.\nWhich change is MOST appropriate?",
+  "correct": [
+   "Raise the render's priority"
+  ],
+  "wrong": [
+   "Lower the render's priority",
+   "End the antivirus process",
+   "Close File Explorer"
+  ],
+  "ex": "Raising priority gives a process more CPU scheduling time."
+ },
+ {
+  "q": "A technician sees a process using a lot of memory.\nWhich actions are reasonable? (Choose two.)",
+  "correct": [
+   "Close it if unneeded",
+   "Check for updates"
+  ],
+  "wrong": [
+   "Delete Windows system files",
+   "Remove RAM from the PC",
+   "Disable all antivirus apps"
+  ],
+  "ex": "Closing or updating a leaking app often fixes memory issues."
+ },
+ {
+  "q": "Which of the following describes a memory leak?",
+  "correct": [
+   "An app using more memory over time"
+  ],
+  "wrong": [
+   "RAM physically leaking from slots",
+   "A file losing data when copied",
+   "A cable losing signal over distance"
+  ],
+  "ex": "A leaking app doesn't release memory, so use grows until restart."
+ },
+ {
+  "q": "A web app's memory use grows from 500 MB to 6 GB over a workday until the PC slows down.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A memory leak"
+  ],
+  "wrong": [
+   "A full hard drive",
+   "A driver conflict",
+   "A failing power supply"
+  ],
+  "ex": "Steadily rising memory use is a classic memory leak."
+ },
+ {
+  "q": "Which Task Manager tab shows each process's details, including PID?",
+  "correct": [
+   "Details"
+  ],
+  "wrong": [
+   "Startup apps",
+   "App history",
+   "Users"
+  ],
+  "ex": "The Details tab shows PIDs and other process information."
+ },
+ {
+  "q": "A technician needs the PID of a process to match it with a log entry.\nWhere in Task Manager should she look?",
+  "correct": [
+   "The Details tab"
+  ],
+  "wrong": [
+   "The Startup apps tab",
+   "The Users tab",
+   "The App history tab"
+  ],
+  "ex": "The Details tab lists PIDs."
+ },
+ {
+  "q": "Which of the following BEST describes a \"Not Responding\" app?",
+  "correct": [
+   "It isn't handling input"
+  ],
+  "wrong": [
+   "Its file has been deleted",
+   "Its window was minimized",
+   "Its license has expired"
+  ],
+  "ex": "The process is busy or stuck and not responding to the OS."
+ },
+ {
+  "q": "A technician is explaining how the OS manages processes.\nWhich tasks does the OS do? (Choose two.)",
+  "correct": [
+   "Schedules CPU time",
+   "Allocates memory"
+  ],
+  "wrong": [
+   "Prints user documents only",
+   "Designs app icons",
+   "Writes web pages"
+  ],
+  "ex": "The OS schedules CPU time and allocates memory to processes."
+ },
+ {
+  "q": "Closing a frozen app in Task Manager loses the user's unsaved work.\nWhich habit BEST prevents this?",
+  "correct": [
+   "Save work often"
+  ],
+  "wrong": [
+   "Turn off autosave",
+   "Open more apps",
+   "Disable save prompts"
+  ],
+  "ex": "Saving frequently or using autosave limits data loss."
+ },
+ {
+  "q": "Which of the following describes a parent process?",
+  "correct": [
+   "One that starts others"
+  ],
+  "wrong": [
+   "A process that uses no memory",
+   "A process that runs only at night",
+   "A process that deletes files"
+  ],
+  "ex": "Parent processes create child processes."
+ },
+ {
+  "q": "Ending a browser's main process also closes all its tab processes.\nWhich BEST explains this?",
+  "correct": [
+   "The tabs are child processes"
+  ],
+  "wrong": [
+   "The tabs are separate programs",
+   "The tabs are services",
+   "The tabs are drivers"
+  ],
+  "ex": "Ending a parent can end its children."
+ },
+ {
+  "q": "Which of the following is MOST likely a system process that shouldn't be ended?",
+  "correct": [
+   "A core Windows process"
+  ],
+  "wrong": [
+   "A frozen game app",
+   "An idle music player",
+   "An unused calculator app"
+  ],
+  "ex": "Ending core system processes can crash Windows."
+ },
+ {
+  "q": "A user wants to end a process named \"csrss.exe\" because she doesn't recognize it.\nWhich is the BEST advice?",
+  "correct": [
+   "Leave it; it's critical"
+  ],
+  "wrong": [
+   "End it immediately to save memory",
+   "Delete its file from System32",
+   "Rename it so it stops loading"
+  ],
+  "ex": "csrss.exe is a critical Windows process."
+ },
+ {
+  "q": "A technician is investigating an unknown process.\nWhich details help decide whether it's legitimate? (Choose two.)",
+  "correct": [
+   "Its file location",
+   "Its publisher"
+  ],
+  "wrong": [
+   "Its icon image",
+   "Its window size",
+   "Its current memory usage"
+  ],
+  "ex": "Location and digital signature help identify legitimate processes."
+ },
+ {
+  "q": "Which of the following describes a zombie process on Linux?",
+  "correct": [
+   "An ended, still-listed one"
+  ],
+  "wrong": [
+   "A virus that infects processes",
+   "A process using all CPU time",
+   "A process with no PID at all"
+  ],
+  "ex": "Zombie processes have ended but haven't been cleaned up by their parent."
+ },
+ {
+  "q": "An app slows down only when many other programs are open, and the PC has 4 GB of RAM.\nWhich is the MOST likely issue?",
+  "correct": [
+   "Too little memory"
+  ],
+  "wrong": [
+   "A slow hard drive",
+   "A driver conflict",
+   "A full Recycle Bin"
+  ],
+  "ex": "Too many processes can exhaust RAM, causing slowdowns."
+ },
+ {
+  "q": "Which of the following BEST describes context switching?",
+  "correct": [
+   "The CPU swapping processes"
+  ],
+  "wrong": [
+   "A user switching between apps",
+   "A file moving between folders",
+   "A process ending normally"
+  ],
+  "ex": "The CPU switches between processes to share time."
+ },
+ {
+  "q": "A technician wants to stop a process that keeps restarting after she ends it.\nWhich is the MOST likely reason it restarts?",
+  "correct": [
+   "A service relaunches it"
+  ],
+  "wrong": [
+   "The OS file cache restores it",
+   "Task Manager can't end it",
+   "It's set to high priority"
+  ],
+  "ex": "Services, scheduled tasks, or startup entries can relaunch processes."
+ },
+ {
+  "q": "Which of the following describes Task Manager's \"End task\" option?",
+  "correct": [
+   "It closes the selected process"
+  ],
+  "wrong": [
+   "It uninstalls the program",
+   "It deletes the program's files",
+   "It encrypts the program"
+  ],
+  "ex": "End task stops the running process but doesn't uninstall it."
+ },
+ {
+  "q": "A student is learning process states.\nWhich are common process states? (Choose two.)",
+  "correct": [
+   "Running",
+   "Waiting"
+  ],
+  "wrong": [
+   "Compressed",
+   "Encrypted",
+   "Formatted"
+  ],
+  "ex": "Processes are typically running, ready, or waiting."
+ },
+ {
+  "q": "A game stutters while a backup app runs in the background.\nWhich is the BEST quick fix?",
+  "correct": [
+   "Pause the backup"
+  ],
+  "wrong": [
+   "Delete the game's save files",
+   "End the antivirus scan",
+   "Reinstall the game"
+  ],
+  "ex": "Reducing background load frees CPU and disk for the game."
+ },
+ {
+  "q": "Which of the following is MOST likely to show which process is using the network?",
+  "correct": [
+   "Resource Monitor"
+  ],
+  "wrong": [
+   "Disk Cleanup tool",
+   "Character Map",
+   "Task Scheduler"
+  ],
+  "ex": "Resource Monitor shows per-process network activity."
+ },
+ {
+  "q": "A user's internet is slow, and she suspects an app is uploading data in the background.\nWhich tool is BEST to find it?",
+  "correct": [
+   "Resource Monitor"
+  ],
+  "wrong": [
+   "Disk Management",
+   "Device Manager",
+   "Event Viewer log"
+  ],
+  "ex": "Resource Monitor lists network use by process."
+ },
+ {
+  "q": "Which of the following describes an executable file?",
+  "correct": [
+   "A file that starts and runs a program"
+  ],
+  "wrong": [
+   "A file that stores only image data",
+   "A file that holds only plain text",
+   "A file that stores only music tracks"
+  ],
+  "ex": "Executables (.exe, .app, binaries) launch processes."
+ },
+ {
+  "q": "A technician is troubleshooting high CPU.\nWhich tools can show CPU use by process? (Choose two.)",
+  "correct": [
+   "Task Manager",
+   "Activity Monitor"
+  ],
+  "wrong": [
+   "Disk Cleanup utility",
+   "Device Manager",
+   "Disk Utility"
+  ],
+  "ex": "Task Manager and Activity Monitor show CPU by process."
+ },
+ {
+  "q": "A Mac user wants to close a frozen app that won't respond to clicks.\nWhich is the BEST option?",
+  "correct": [
+   "Force Quit the app"
+  ],
+  "wrong": [
+   "Delete the Applications folder",
+   "Erase the disk",
+   "Turn off Wi-Fi"
+  ],
+  "ex": "Force Quit ends the frozen app's process."
+ },
+ {
+  "q": "Which of the following describes the Linux top command?",
+  "correct": [
+   "A live view of running processes and resources"
+  ],
+  "wrong": [
+   "A tool that copies files between folders",
+   "A tool that changes the current folder",
+   "A tool that deletes old user accounts"
+  ],
+  "ex": "top shows processes and resource use in real time."
+ },
+ {
+  "q": "A server runs slowly, and the admin wants a live, sorted view of which processes use the most CPU on Linux.\nWhich command is BEST?",
+  "correct": [
+   "top"
+  ],
+  "wrong": [
+   "ls",
+   "pwd",
+   "cd"
+  ],
+  "ex": "top shows live CPU use by process."
+ },
+ {
+  "q": "Which of the following is NOT a process detail shown in Task Manager?",
+  "correct": [
+   "Favorite color"
+  ],
+  "wrong": [
+   "CPU usage",
+   "Memory usage",
+   "Process name shown"
+  ],
+  "ex": "Task Manager shows name, CPU, memory, disk, and network use."
+ },
+ {
+  "q": "A user reports an app that \"keeps running\" after she closes its window.\nWhich is the MOST likely explanation?",
+  "correct": [
+   "It runs in the background"
+  ],
+  "wrong": [
+   "It was uninstalled automatically",
+   "It was compressed by the OS",
+   "It's a hidden file"
+  ],
+  "ex": "Some apps keep running in the background, such as in the system tray."
+ },
+ {
+  "q": "Which of the following BEST describes the system tray (notification area)?",
+  "correct": [
+   "Icons for background apps"
+  ],
+  "wrong": [
+   "A folder for deleted items",
+   "A list of installed drivers",
+   "A menu for printing files"
+  ],
+  "ex": "The notification area shows background apps."
+ },
+ {
+  "q": "A technician wants to reduce background processes.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Disable startup apps",
+   "Remove unused apps"
+  ],
+  "wrong": [
+   "Add more desktop icons",
+   "Enable more services",
+   "Open more browser tabs"
+  ],
+  "ex": "Fewer startup and installed apps means fewer background processes."
+ },
+ {
+  "q": "A PC slows down a few minutes after login every day, and Task Manager shows many startup apps.\nWhich is the BEST fix?",
+  "correct": [
+   "Disable startup apps"
+  ],
+  "wrong": [
+   "Replace the hard drive cable",
+   "Reinstall every driver",
+   "Add more RAM"
+  ],
+  "ex": "Fewer startup apps reduce load after login."
+ },
+ {
+  "q": "Two copies of the same app appear in Task Manager after a user opened it twice.\nWhich BEST describes what is running?",
+  "correct": [
+   "Two processes, one app"
+  ],
+  "wrong": [
+   "Two different programs",
+   "Two background services",
+   "Two hardware drivers"
+  ],
+  "ex": "Each launch can create a separate process from the same program file."
+ }
+]

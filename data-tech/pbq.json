@@ -1,0 +1,1062 @@
+[
+ {
+  "unit": 1,
+  "obj": "1.1",
+  "type": "match",
+  "title": "Input, processing, output, storage",
+  "q": "A new student is learning how a computer works. Match each item to the stage of computing it represents.",
+  "items": [
+   [
+    "Typing a report on a keyboard",
+    "Input"
+   ],
+   [
+    "The CPU calculating a spreadsheet formula",
+    "Processing"
+   ],
+   [
+    "A document coming out of a printer",
+    "Output"
+   ],
+   [
+    "Saving the report to an SSD",
+    "Storage"
+   ],
+   [
+    "Scanning a barcode at a checkout",
+    "Input"
+   ],
+   [
+    "Music playing through speakers",
+    "Output"
+   ]
+  ],
+  "choices": [
+   "Input",
+   "Processing",
+   "Output",
+   "Storage"
+  ],
+  "ex": "Input devices send data in, the CPU processes it, output devices present results, and storage keeps data for later.",
+  "id": "TECH-01"
+ },
+ {
+  "unit": 1,
+  "obj": "1.2",
+  "type": "cfg",
+  "title": "Number system conversions",
+  "q": "Convert each value to the requested notational system.",
+  "fields": [
+   {
+    "label": "Binary 1010 in decimal",
+    "answer": "10",
+    "opts": [
+     "10",
+     "5",
+     "12",
+     "1010"
+    ]
+   },
+   {
+    "label": "Decimal 255 in hexadecimal",
+    "answer": "FF",
+    "opts": [
+     "FF",
+     "EE",
+     "F0",
+     "255"
+    ]
+   },
+   {
+    "label": "Hexadecimal 1A in decimal",
+    "answer": "26",
+    "opts": [
+     "26",
+     "16",
+     "110",
+     "20"
+    ]
+   },
+   {
+    "label": "Decimal 7 in binary",
+    "answer": "111",
+    "opts": [
+     "111",
+     "110",
+     "101",
+     "1000"
+    ]
+   },
+   {
+    "label": "Octal 17 in decimal",
+    "answer": "15",
+    "opts": [
+     "15",
+     "17",
+     "8",
+     "23"
+    ]
+   }
+  ],
+  "ex": "1010 = 8+2 = 10. 255 = 15x16 + 15 = FF. 1A = 16+10 = 26. 7 = 4+2+1 = 111. Octal 17 = 1x8 + 7 = 15.",
+  "id": "TECH-02"
+ },
+ {
+  "unit": 1,
+  "obj": "1.3",
+  "type": "order",
+  "title": "Storage units, smallest to largest",
+  "q": "Put these units of storage in order from smallest to largest.",
+  "steps": [
+   "Bit",
+   "Byte",
+   "Kilobyte (KB)",
+   "Megabyte (MB)",
+   "Gigabyte (GB)",
+   "Terabyte (TB)",
+   "Petabyte (PB)"
+  ],
+  "ex": "A byte is 8 bits, and each step after that is roughly 1,000 (or 1,024) times larger: KB, MB, GB, TB, PB.",
+  "id": "TECH-03"
+ },
+ {
+  "unit": 1,
+  "obj": "1.3",
+  "type": "cfg",
+  "title": "Units of measure",
+  "q": "A customer asks about several specifications. Choose the correct unit for each.",
+  "fields": [
+   {
+    "label": "Internet download speed of 500",
+    "answer": "Mbps",
+    "opts": [
+     "Mbps",
+     "MB",
+     "GHz",
+     "RPM"
+    ]
+   },
+   {
+    "label": "Processor clock speed of 3.6",
+    "answer": "GHz",
+    "opts": [
+     "GHz",
+     "Gbps",
+     "GB",
+     "TB"
+    ]
+   },
+   {
+    "label": "Laptop memory of 16",
+    "answer": "GB",
+    "opts": [
+     "GB",
+     "GHz",
+     "Mbps",
+     "KB"
+    ]
+   },
+   {
+    "label": "External hard drive capacity of 4",
+    "answer": "TB",
+    "opts": [
+     "TB",
+     "Tbps",
+     "GHz",
+     "MHz"
+    ]
+   }
+  ],
+  "ex": "Network throughput is measured in bits per second (Mbps), processor speed in hertz (GHz), and memory and storage in bytes (GB, TB).",
+  "id": "TECH-04"
+ },
+ {
+  "unit": 1,
+  "obj": "1.4",
+  "type": "order",
+  "title": "Troubleshooting methodology",
+  "q": "A user's laptop will not connect to the printer. Put the CompTIA troubleshooting steps in order.",
+  "steps": [
+   "Identify the problem",
+   "Research knowledge base and internet, if applicable",
+   "Establish a theory of probable cause",
+   "Test the theory to determine the cause",
+   "Establish a plan of action to resolve the problem",
+   "Implement the solution or escalate",
+   "Verify full system functionality",
+   "Document findings, actions, and outcomes"
+  ],
+  "ex": "The Tech+ methodology starts with identifying the problem and researching, then tests a theory, plans and implements a fix, verifies, and documents.",
+  "id": "TECH-05"
+ },
+ {
+  "unit": 2,
+  "obj": "2.2",
+  "type": "match",
+  "title": "Internal components",
+  "q": "You are labeling parts for a computer build class. Match each component to its purpose.",
+  "items": [
+   [
+    "Executes program instructions",
+    "CPU"
+   ],
+   [
+    "Holds running programs and data temporarily",
+    "RAM"
+   ],
+   [
+    "Connects all components and provides slots",
+    "Motherboard"
+   ],
+   [
+    "Converts AC wall power to DC for components",
+    "Power supply"
+   ],
+   [
+    "Renders images for the display",
+    "GPU"
+   ],
+   [
+    "Removes heat from the processor",
+    "Cooling fan and heat sink"
+   ]
+  ],
+  "choices": [
+   "CPU",
+   "RAM",
+   "Motherboard",
+   "Power supply",
+   "GPU",
+   "Cooling fan and heat sink",
+   "NIC"
+  ],
+  "ex": "Each internal component has one main job: the CPU processes, RAM holds working data, the motherboard connects everything, the PSU supplies DC power, the GPU draws graphics, and cooling removes heat.",
+  "id": "TECH-06"
+ },
+ {
+  "unit": 2,
+  "obj": "2.3",
+  "type": "match",
+  "title": "Storage types",
+  "q": "Match each storage need to the storage type that fits BEST.",
+  "items": [
+   [
+    "Fast boot drive with no moving parts",
+    "Solid-state drive (SSD)"
+   ],
+   [
+    "Large, low-cost storage that uses spinning platters",
+    "Hard disk drive (HDD)"
+   ],
+   [
+    "Small portable drive that plugs into a USB port",
+    "Flash drive"
+   ],
+   [
+    "Files stored with a provider and reached over the internet",
+    "Cloud storage"
+   ],
+   [
+    "Storage shared by several users on the local network",
+    "Network-attached storage (NAS)"
+   ]
+  ],
+  "choices": [
+   "Solid-state drive (SSD)",
+   "Hard disk drive (HDD)",
+   "Flash drive",
+   "Cloud storage",
+   "Network-attached storage (NAS)",
+   "Optical disc"
+  ],
+  "ex": "SSDs are fast with no moving parts, HDDs offer cheap capacity, flash drives are portable, cloud storage is internet-based, and NAS is shared on the local network.",
+  "id": "TECH-07"
+ },
+ {
+  "unit": 2,
+  "obj": "2.5",
+  "type": "match",
+  "title": "I/O interfaces",
+  "q": "A technician is connecting devices. Match each task to the interface that fits BEST.",
+  "items": [
+   [
+    "Connect a laptop to a living-room TV",
+    "HDMI"
+   ],
+   [
+    "Connect a keyboard, phone charger, or flash drive",
+    "USB"
+   ],
+   [
+    "Pair wireless earbuds with a phone",
+    "Bluetooth"
+   ],
+   [
+    "Pay with a phone by tapping a card reader",
+    "NFC"
+   ],
+   [
+    "Connect a computer to a wired network",
+    "RJ45 (Ethernet)"
+   ],
+   [
+    "Daisy-chain two monitors from one port on a graphics card",
+    "DisplayPort"
+   ]
+  ],
+  "choices": [
+   "HDMI",
+   "USB",
+   "Bluetooth",
+   "NFC",
+   "RJ45 (Ethernet)",
+   "DisplayPort",
+   "VGA"
+  ],
+  "ex": "HDMI is the common TV connection, DisplayPort supports daisy-chaining monitors, USB connects many peripherals, Bluetooth and NFC are short-range wireless, and RJ45 is the wired Ethernet connector.",
+  "id": "TECH-08"
+ },
+ {
+  "unit": 2,
+  "obj": "2.6",
+  "type": "match",
+  "title": "Cloud service models",
+  "q": "Match each scenario to the cloud service model it describes.",
+  "items": [
+   [
+    "Students use a web-based email and office suite",
+    "SaaS"
+   ],
+   [
+    "Developers deploy an app without managing servers",
+    "PaaS"
+   ],
+   [
+    "A company rents virtual servers and installs its own OS",
+    "IaaS"
+   ],
+   [
+    "Running Linux inside a window on a Windows PC",
+    "Virtual machine"
+   ]
+  ],
+  "choices": [
+   "SaaS",
+   "PaaS",
+   "IaaS",
+   "Virtual machine",
+   "Bare metal"
+  ],
+  "ex": "SaaS delivers finished applications, PaaS provides a platform for code, IaaS provides virtual hardware, and a VM runs another OS on top of a host.",
+  "id": "TECH-09"
+ },
+ {
+  "unit": 2,
+  "obj": "2.7",
+  "type": "match",
+  "title": "Internet service types",
+  "q": "Match each description to the internet service type.",
+  "items": [
+   [
+    "Uses light over glass strands for very high speeds",
+    "Fiber"
+   ],
+   [
+    "Uses the TV coaxial cable network",
+    "Cable"
+   ],
+   [
+    "Uses the existing telephone lines",
+    "DSL"
+   ],
+   [
+    "Uses a dish and orbiting spacecraft, good for remote areas",
+    "Satellite"
+   ],
+   [
+    "Uses 4G or 5G cell towers",
+    "Cellular"
+   ]
+  ],
+  "choices": [
+   "Fiber",
+   "Cable",
+   "DSL",
+   "Satellite",
+   "Cellular",
+   "Dial-up"
+  ],
+  "ex": "Fiber uses light, cable uses coax, DSL uses phone lines, satellite uses a dish, and cellular uses mobile networks.",
+  "id": "TECH-10"
+ },
+ {
+  "unit": 2,
+  "obj": "2.8",
+  "type": "match",
+  "title": "Network devices",
+  "q": "Match each networking job to the device that does it.",
+  "items": [
+   [
+    "Connects the home network to the internet and forwards traffic between networks",
+    "Router"
+   ],
+   [
+    "Connects many wired devices inside one network",
+    "Switch"
+   ],
+   [
+    "Lets laptops and phones join the network wirelessly",
+    "Access point"
+   ],
+   [
+    "Converts the provider's signal for the home network",
+    "Modem"
+   ],
+   [
+    "Blocks unwanted traffic based on rules",
+    "Firewall"
+   ]
+  ],
+  "choices": [
+   "Router",
+   "Switch",
+   "Access point",
+   "Modem",
+   "Firewall",
+   "Hub"
+  ],
+  "ex": "Routers connect networks, switches connect wired devices, access points add Wi-Fi, modems translate the ISP signal, and firewalls filter traffic.",
+  "id": "TECH-11"
+ },
+ {
+  "unit": 2,
+  "obj": "2.8",
+  "type": "cfg",
+  "title": "Common ports",
+  "q": "Choose the default port for each service.",
+  "fields": [
+   {
+    "label": "HTTP (web)",
+    "answer": "80",
+    "opts": [
+     "80",
+     "443",
+     "25",
+     "21"
+    ]
+   },
+   {
+    "label": "HTTPS (secure web)",
+    "answer": "443",
+    "opts": [
+     "443",
+     "80",
+     "22",
+     "3389"
+    ]
+   },
+   {
+    "label": "DNS (name resolution)",
+    "answer": "53",
+    "opts": [
+     "53",
+     "67",
+     "110",
+     "143"
+    ]
+   },
+   {
+    "label": "SSH (secure remote shell)",
+    "answer": "22",
+    "opts": [
+     "22",
+     "23",
+     "21",
+     "25"
+    ]
+   },
+   {
+    "label": "SMTP (send email)",
+    "answer": "25",
+    "opts": [
+     "25",
+     "110",
+     "143",
+     "53"
+    ]
+   }
+  ],
+  "ex": "HTTP 80, HTTPS 443, DNS 53, SSH 22, SMTP 25.",
+  "id": "TECH-12"
+ },
+ {
+  "unit": 2,
+  "obj": "2.9",
+  "type": "cfg",
+  "title": "Setting up a small wireless network",
+  "q": "You are setting up Wi-Fi for a small office. Choose the BEST setting for each item.",
+  "fields": [
+   {
+    "label": "Encryption",
+    "answer": "WPA3",
+    "opts": [
+     "WPA3",
+     "WEP",
+     "Open",
+     "WPS"
+    ]
+   },
+   {
+    "label": "Router admin password",
+    "answer": "Change the default",
+    "opts": [
+     "Change the default",
+     "Keep the default",
+     "Leave blank"
+    ]
+   },
+   {
+    "label": "Band for longest range",
+    "answer": "2.4 GHz",
+    "opts": [
+     "2.4 GHz",
+     "5 GHz",
+     "6 GHz"
+    ]
+   },
+   {
+    "label": "Band for highest speed near the router",
+    "answer": "5 GHz",
+    "opts": [
+     "5 GHz",
+     "2.4 GHz"
+    ]
+   },
+   {
+    "label": "Network for visitors",
+    "answer": "Separate guest network",
+    "opts": [
+     "Separate guest network",
+     "Same network as staff",
+     "Wired only"
+    ]
+   }
+  ],
+  "ex": "Use WPA3, change default credentials, use 2.4 GHz for range and 5 GHz for speed, and keep guests on a separate network.",
+  "id": "TECH-13"
+ },
+ {
+  "unit": 3,
+  "obj": "3.1",
+  "type": "match",
+  "title": "Operating system components",
+  "q": "Match each description to the operating system component.",
+  "items": [
+   [
+    "Core of the OS that manages hardware and memory",
+    "Kernel"
+   ],
+   [
+    "Software that lets the OS talk to a device",
+    "Driver"
+   ],
+   [
+    "Organizes files and folders on a drive",
+    "File system"
+   ],
+   [
+    "Lets the user give commands with icons and windows",
+    "Graphical user interface"
+   ],
+   [
+    "Lets the user type commands",
+    "Command-line interface"
+   ]
+  ],
+  "choices": [
+   "Kernel",
+   "Driver",
+   "File system",
+   "Graphical user interface",
+   "Command-line interface",
+   "Firmware"
+  ],
+  "ex": "The kernel manages hardware, drivers support devices, the file system organizes data, and the GUI and CLI are ways to interact with the OS.",
+  "id": "TECH-14"
+ },
+ {
+  "unit": 3,
+  "obj": "3.3",
+  "type": "match",
+  "title": "Software types",
+  "q": "Match each task to the type of software that fits BEST.",
+  "items": [
+   [
+    "Writing a cover letter",
+    "Word processing"
+   ],
+   [
+    "Tracking a budget with formulas",
+    "Spreadsheet"
+   ],
+   [
+    "Building slides for a class talk",
+    "Presentation"
+   ],
+   [
+    "Video meetings and chat with a team",
+    "Collaboration"
+   ],
+   [
+    "Scanning the computer for malware",
+    "Antivirus"
+   ]
+  ],
+  "choices": [
+   "Word processing",
+   "Spreadsheet",
+   "Presentation",
+   "Collaboration",
+   "Antivirus",
+   "Database"
+  ],
+  "ex": "Each productivity type fits a job: documents, calculations, slides, teamwork, and protection.",
+  "id": "TECH-15"
+ },
+ {
+  "unit": 3,
+  "obj": "3.3",
+  "type": "match",
+  "title": "Software licensing",
+  "q": "Match each description to the licensing type.",
+  "items": [
+   [
+    "Source code is public and can be changed and shared",
+    "Open source"
+   ],
+   [
+    "Owned by a company; the code is not shared",
+    "Proprietary"
+   ],
+   [
+    "Paid monthly or yearly to keep using the software",
+    "Subscription"
+   ],
+   [
+    "Paid once to use the software indefinitely",
+    "Single-use (perpetual) license"
+   ],
+   [
+    "Free to try for a limited time",
+    "Trial"
+   ]
+  ],
+  "choices": [
+   "Open source",
+   "Proprietary",
+   "Subscription",
+   "Single-use (perpetual) license",
+   "Trial",
+   "Site license"
+  ],
+  "ex": "Licenses differ in cost model and in whether the source code is available.",
+  "id": "TECH-16"
+ },
+ {
+  "unit": 3,
+  "obj": "3.4",
+  "type": "cfg",
+  "title": "Browser features",
+  "q": "A user asks how to do several things in their web browser. Choose the BEST feature for each.",
+  "fields": [
+   {
+    "label": "Browse without saving history on a shared PC",
+    "answer": "Private browsing",
+    "opts": [
+     "Private browsing",
+     "Bookmarks",
+     "Extensions",
+     "Cache"
+    ]
+   },
+   {
+    "label": "Save a site to find it again quickly",
+    "answer": "Bookmarks",
+    "opts": [
+     "Bookmarks",
+     "Cookies",
+     "Proxy",
+     "Pop-up blocker"
+    ]
+   },
+   {
+    "label": "Fix a site that shows outdated content",
+    "answer": "Clear the cache",
+    "opts": [
+     "Clear the cache",
+     "Add an extension",
+     "Enable pop-ups"
+    ]
+   },
+   {
+    "label": "Check a site is using an encrypted connection",
+    "answer": "Padlock and HTTPS",
+    "opts": [
+     "Padlock and HTTPS",
+     "Bookmark star",
+     "Download list"
+    ]
+   }
+  ],
+  "ex": "Private browsing avoids saved history, bookmarks save sites, clearing the cache fixes stale pages, and HTTPS with a padlock shows encryption.",
+  "id": "TECH-17"
+ },
+ {
+  "unit": 4,
+  "obj": "4.1",
+  "type": "match",
+  "title": "Programming language categories",
+  "q": "Match each language to its category.",
+  "items": [
+   [
+    "Python",
+    "Interpreted / scripting"
+   ],
+   [
+    "C++",
+    "Compiled"
+   ],
+   [
+    "HTML",
+    "Markup"
+   ],
+   [
+    "SQL",
+    "Query"
+   ],
+   [
+    "Assembly",
+    "Low-level (assembly)"
+   ]
+  ],
+  "choices": [
+   "Interpreted / scripting",
+   "Compiled",
+   "Markup",
+   "Query",
+   "Low-level (assembly)"
+  ],
+  "ex": "Python is usually interpreted, C++ is compiled, HTML marks up content, SQL queries databases, and assembly is close to machine code.",
+  "id": "TECH-18"
+ },
+ {
+  "unit": 4,
+  "obj": "4.2",
+  "type": "match",
+  "title": "Data types",
+  "q": "A student is writing a program. Match each value to the BEST data type.",
+  "items": [
+   [
+    "42",
+    "Integer"
+   ],
+   [
+    "3.75",
+    "Float"
+   ],
+   [
+    "\"Bamberg\"",
+    "String"
+   ],
+   [
+    "True",
+    "Boolean"
+   ],
+   [
+    "'A'",
+    "Character"
+   ]
+  ],
+  "choices": [
+   "Integer",
+   "Float",
+   "String",
+   "Boolean",
+   "Character"
+  ],
+  "ex": "Whole numbers are integers, decimals are floats, text is a string, true/false values are Boolean, and a single letter is a character.",
+  "id": "TECH-19"
+ },
+ {
+  "unit": 4,
+  "obj": "4.4",
+  "type": "order",
+  "title": "Flowchart for a login check",
+  "q": "Put the steps of a simple login program in order.",
+  "steps": [
+   "Start",
+   "Ask the user for a username and password",
+   "Compare the entries to the stored values",
+   "If they match, show the welcome screen; if not, show an error",
+   "End"
+  ],
+  "ex": "Programs follow a logical sequence: input, processing (comparison), a branch for the decision, and an end.",
+  "id": "TECH-20"
+ },
+ {
+  "unit": 5,
+  "obj": "5.2",
+  "type": "match",
+  "title": "Database terms",
+  "q": "Match each database term to its meaning.",
+  "items": [
+   [
+    "A single entry, such as one student",
+    "Record (row)"
+   ],
+   [
+    "One attribute, such as LastName",
+    "Field (column)"
+   ],
+   [
+    "Uniquely identifies each record",
+    "Primary key"
+   ],
+   [
+    "Links a record to another table",
+    "Foreign key"
+   ],
+   [
+    "A collection of related records",
+    "Table"
+   ]
+  ],
+  "choices": [
+   "Record (row)",
+   "Field (column)",
+   "Primary key",
+   "Foreign key",
+   "Table",
+   "Query"
+  ],
+  "ex": "Tables hold records (rows) made of fields (columns). The primary key is unique, and a foreign key links tables.",
+  "id": "TECH-21"
+ },
+ {
+  "unit": 5,
+  "obj": "5.3",
+  "type": "match",
+  "title": "Database structures",
+  "q": "Match each description to the database structure.",
+  "items": [
+   [
+    "Tables with rows and columns linked by keys",
+    "Relational"
+   ],
+   [
+    "Flexible documents such as JSON",
+    "Non-relational (NoSQL)"
+   ],
+   [
+    "A single table or spreadsheet with no links",
+    "Flat file"
+   ],
+   [
+    "Large store of raw data for analysis",
+    "Data warehouse / data lake"
+   ]
+  ],
+  "choices": [
+   "Relational",
+   "Non-relational (NoSQL)",
+   "Flat file",
+   "Data warehouse / data lake",
+   "Hierarchical file folder"
+  ],
+  "ex": "Relational databases use linked tables, NoSQL stores flexible documents, flat files are single tables, and warehouses and lakes hold data for analysis.",
+  "id": "TECH-22"
+ },
+ {
+  "unit": 5,
+  "obj": "5.4",
+  "type": "cfg",
+  "title": "Backup plan",
+  "q": "Build a backup plan for a small office that follows the 3-2-1 rule. Choose the BEST option for each item.",
+  "fields": [
+   {
+    "label": "Number of copies of the data",
+    "answer": "3",
+    "opts": [
+     "3",
+     "1",
+     "2",
+     "5"
+    ]
+   },
+   {
+    "label": "Different storage types",
+    "answer": "2",
+    "opts": [
+     "2",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "Copies kept off site",
+    "answer": "1",
+    "opts": [
+     "1",
+     "0",
+     "3"
+    ]
+   },
+   {
+    "label": "Backup that copies everything each time",
+    "answer": "Full",
+    "opts": [
+     "Full",
+     "Incremental",
+     "Differential"
+    ]
+   },
+   {
+    "label": "Backup that copies only changes since the last backup of any kind",
+    "answer": "Incremental",
+    "opts": [
+     "Incremental",
+     "Full",
+     "Differential"
+    ]
+   }
+  ],
+  "ex": "3-2-1 means three copies, on two types of media, with one off site. A full backup copies everything; an incremental copies only changes since the last backup.",
+  "id": "TECH-23"
+ },
+ {
+  "unit": 6,
+  "obj": "6.1",
+  "type": "match",
+  "title": "CIA triad",
+  "q": "Match each security measure to the part of the CIA triad it MAINLY protects.",
+  "items": [
+   [
+    "Encrypting a laptop's drive",
+    "Confidentiality"
+   ],
+   [
+    "Using hashes to detect file changes",
+    "Integrity"
+   ],
+   [
+    "Keeping a backup generator for the server room",
+    "Availability"
+   ],
+   [
+    "Requiring a password to open payroll files",
+    "Confidentiality"
+   ],
+   [
+    "Using redundant internet connections",
+    "Availability"
+   ]
+  ],
+  "choices": [
+   "Confidentiality",
+   "Integrity",
+   "Availability"
+  ],
+  "ex": "Confidentiality keeps data private, integrity keeps it unchanged, and availability keeps it accessible.",
+  "id": "TECH-24"
+ },
+ {
+  "unit": 6,
+  "obj": "6.3",
+  "type": "cfg",
+  "title": "Password policy",
+  "q": "You are writing a password policy for students. Choose the BEST setting for each item.",
+  "fields": [
+   {
+    "label": "Minimum length",
+    "answer": "12 or more characters",
+    "opts": [
+     "12 or more characters",
+     "6 characters",
+     "4 digits"
+    ]
+   },
+   {
+    "label": "Character types",
+    "answer": "Mix of upper, lower, numbers, symbols",
+    "opts": [
+     "Mix of upper, lower, numbers, symbols",
+     "Lowercase only",
+     "Numbers only"
+    ]
+   },
+   {
+    "label": "Reusing passwords on other sites",
+    "answer": "Never",
+    "opts": [
+     "Never",
+     "Allowed",
+     "Only for email"
+    ]
+   },
+   {
+    "label": "Storing many passwords",
+    "answer": "Password manager",
+    "opts": [
+     "Password manager",
+     "Sticky note",
+     "Text file on the desktop"
+    ]
+   },
+   {
+    "label": "Extra protection at login",
+    "answer": "Multifactor authentication",
+    "opts": [
+     "Multifactor authentication",
+     "Security question only",
+     "None"
+    ]
+   }
+  ],
+  "ex": "Long, complex, unique passwords stored in a password manager plus MFA are the best practice.",
+  "id": "TECH-25"
+ },
+ {
+  "unit": 6,
+  "obj": "6.4",
+  "type": "match",
+  "title": "Encryption uses",
+  "q": "Match each situation to the type of encryption that applies.",
+  "items": [
+   [
+    "A stolen laptop's files can't be read",
+    "Data at rest"
+   ],
+   [
+    "Shopping on an HTTPS website",
+    "Data in transit"
+   ],
+   [
+    "Connecting to the office network from home securely",
+    "VPN"
+   ],
+   [
+    "Only the recipient can read a message on a chat app",
+    "End-to-end encryption"
+   ]
+  ],
+  "choices": [
+   "Data at rest",
+   "Data in transit",
+   "VPN",
+   "End-to-end encryption",
+   "Hashing"
+  ],
+  "ex": "Drive encryption protects data at rest, HTTPS protects data in transit, a VPN creates an encrypted tunnel, and end-to-end encryption protects messages between users.",
+  "id": "TECH-26"
+ }
+]

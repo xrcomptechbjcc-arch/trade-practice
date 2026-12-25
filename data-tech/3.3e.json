@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes remote support software?",
+  "correct": [
+   "Tools to help users from afar"
+  ],
+  "wrong": [
+   "Tools that block remote connections",
+   "Tools that back up files to the cloud",
+   "Tools that scan for malware"
+  ],
+  "ex": "Remote support tools let technicians view or control a user's device over a network."
+ },
+ {
+  "q": "A help desk technician needs to see and control a user's screen at a branch office 200 miles away.\nWhich type of software is BEST?",
+  "correct": [
+   "Remote support software that shares control of the screen"
+  ],
+  "wrong": [
+   "A word processing application",
+   "A visual diagramming tool",
+   "A file compression utility"
+  ],
+  "ex": "Remote support tools allow screen viewing and control from a distance."
+ },
+ {
+  "q": "A student lists remote support tools.\nWhich are remote access or support tools? (Choose two.)",
+  "correct": [
+   "Remote Desktop Connection",
+   "Quick Assist"
+  ],
+  "wrong": [
+   "Microsoft Excel worksheets",
+   "Windows Disk Cleanup",
+   "Character Map utility"
+  ],
+  "ex": "Remote Desktop and Quick Assist provide remote access and support."
+ },
+ {
+  "q": "Which Windows tool lets a helper view or control another person's PC after they share a code?",
+  "correct": [
+   "Quick Assist"
+  ],
+  "wrong": [
+   "Task Scheduler",
+   "Disk Management",
+   "Event Viewer"
+  ],
+  "ex": "Quick Assist uses a security code to start a support session."
+ },
+ {
+  "q": "Which protocol does Windows Remote Desktop use?",
+  "correct": [
+   "RDP"
+  ],
+  "wrong": [
+   "SMTP",
+   "FTP",
+   "DNS"
+  ],
+  "ex": "Remote Desktop uses RDP, usually on port 3389."
+ },
+ {
+  "q": "An admin needs to log in to a Windows server's desktop from her office PC.\nWhich tool is BEST?",
+  "correct": [
+   "Remote Desktop Connection"
+  ],
+  "wrong": [
+   "Windows Disk Cleanup tool",
+   "Microsoft Paint editor",
+   "Task Manager"
+  ],
+  "ex": "Remote Desktop opens a full session on the remote computer."
+ },
+ {
+  "q": "Which of the following describes unattended remote access?",
+  "correct": [
+   "Access without a user present"
+  ],
+  "wrong": [
+   "Access only while the user watches",
+   "Access only from the same LAN",
+   "Access only by phone"
+  ],
+  "ex": "Unattended access lets technicians connect to devices such as servers when no one is there."
+ },
+ {
+  "q": "Which of the following describes attended remote support?",
+  "correct": [
+   "A support session that the user joins and approves"
+  ],
+  "wrong": [
+   "A session with no user approval needed",
+   "A session that runs only while offline",
+   "A session that uses printed paper forms"
+  ],
+  "ex": "In attended support, the user is present and usually accepts the session."
+ },
+ {
+  "q": "A caller claiming to be from \"Microsoft Support\" asks a user to install remote access software so he can fix a virus.\nWhich is the BEST response?",
+  "correct": [
+   "Hang up and report the call as a scam"
+  ],
+  "wrong": [
+   "Install the software just as he tells her",
+   "Give him all of her bank details",
+   "Share her login password with the caller"
+  ],
+  "ex": "Unsolicited tech support calls are common scams."
+ },
+ {
+  "q": "A technician starts a remote support session.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Get the user's permission",
+   "Verify the user's identity"
+  ],
+  "wrong": [
+   "Share admin passwords in chat",
+   "Leave the session open overnight",
+   "Disable all logging first"
+  ],
+  "ex": "Consent and identity checks protect users and the organization."
+ },
+ {
+  "q": "Which of the following is a security risk of remote access?",
+  "correct": [
+   "Attackers taking control"
+  ],
+  "wrong": [
+   "Sessions could be too slow",
+   "Drivers could be outdated",
+   "Licenses could expire"
+  ],
+  "ex": "Weakly secured remote access lets attackers in."
+ },
+ {
+  "q": "A company exposes RDP directly to the internet with simple passwords.\nWhich change is BEST?",
+  "correct": [
+   "Put RDP behind a VPN and require MFA"
+  ],
+  "wrong": [
+   "Use even simpler passwords for all RDP accounts",
+   "Share the RDP password publicly with everyone",
+   "Disable all of the logging on the server"
+  ],
+  "ex": "VPNs and MFA protect remote access."
+ },
+ {
+  "q": "Which of the following describes screen sharing in remote support?",
+  "correct": [
+   "The tech sees the screen"
+  ],
+  "wrong": [
+   "Splitting one monitor into two",
+   "Copying files to the tech's PC",
+   "Installing a remote agent"
+  ],
+  "ex": "The technician sees what the user sees."
+ },
+ {
+  "q": "Which of the following describes remote control?",
+  "correct": [
+   "The tech uses the remote mouse"
+  ],
+  "wrong": [
+   "The user controls a TV remote",
+   "The tech reboots by phone only",
+   "The user prints from far away"
+  ],
+  "ex": "Remote control lets the technician operate the user's device."
+ },
+ {
+  "q": "A user is uncomfortable letting the technician control her mouse but wants help.\nWhich option is BEST?",
+  "correct": [
+   "View-only screen sharing"
+  ],
+  "wrong": [
+   "Full unattended access",
+   "Sharing her password",
+   "Turning off the computer"
+  ],
+  "ex": "View-only lets the tech guide without taking control."
+ },
+ {
+  "q": "A help desk chooses a remote support tool.\nWhich features are important? (Choose two.)",
+  "correct": [
+   "Encrypted connections",
+   "Session logging"
+  ],
+  "wrong": [
+   "Shared admin passwords",
+   "No user prompts ever",
+   "Public access links"
+  ],
+  "ex": "Encryption and logs improve security and accountability."
+ },
+ {
+  "q": "Which of the following describes SSH?",
+  "correct": [
+   "Secure, encrypted remote command-line access to a system"
+  ],
+  "wrong": [
+   "A tool used for drawing network diagrams",
+   "A program that edits spreadsheets and charts",
+   "A service for sending and receiving email"
+  ],
+  "ex": "SSH provides encrypted command-line access, usually on port 22."
+ },
+ {
+  "q": "A Linux admin needs to manage a server's command line remotely and securely.\nWhich tool is BEST?",
+  "correct": [
+   "SSH"
+  ],
+  "wrong": [
+   "Telnet",
+   "FTP",
+   "SMTP"
+  ],
+  "ex": "SSH encrypts the session. Telnet does not."
+ },
+ {
+  "q": "Why is Telnet considered insecure?",
+  "correct": [
+   "It sends data unencrypted"
+  ],
+  "wrong": [
+   "It can't send any text",
+   "It requires a printer",
+   "It only works offline"
+  ],
+  "ex": "Telnet sends credentials in plain text."
+ },
+ {
+  "q": "A student compares remote access protocols.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "SSH is encrypted",
+   "RDP shows a desktop"
+  ],
+  "wrong": [
+   "Telnet is the most secure",
+   "SSH only shows pictures",
+   "RDP only works offline"
+  ],
+  "ex": "SSH is encrypted CLI access; RDP is a graphical desktop."
+ },
+ {
+  "q": "Which of the following describes VNC?",
+  "correct": [
+   "Remote desktop sharing"
+  ],
+  "wrong": [
+   "A spreadsheet file format",
+   "A wireless security standard",
+   "A disk partition type"
+  ],
+  "ex": "VNC shares a desktop across platforms."
+ },
+ {
+  "q": "A technician supports Windows, macOS, and Linux desktops with one remote viewing tool.\nWhich option is MOST likely cross-platform?",
+  "correct": [
+   "VNC"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "Device Manager",
+   "Event Viewer"
+  ],
+  "ex": "VNC works across many operating systems."
+ },
+ {
+  "q": "Which of the following describes file transfer in remote support tools?",
+  "correct": [
+   "Sending files during a session"
+  ],
+  "wrong": [
+   "Printing files on the user's printer",
+   "Deleting files from the user's PC",
+   "Hiding files from the user"
+  ],
+  "ex": "Many tools let techs send logs or installers."
+ },
+ {
+  "q": "A technician needs a log file from a user's PC during a remote session.\nWhich feature helps MOST?",
+  "correct": [
+   "File transfer"
+  ],
+  "wrong": [
+   "A printed screenshot",
+   "A faxed log file",
+   "Phone dictation"
+  ],
+  "ex": "File transfer moves files directly."
+ },
+ {
+  "q": "Which of the following BEST describes the user's role when a session ends?",
+  "correct": [
+   "Confirm the session has closed"
+  ],
+  "wrong": [
+   "Leave the tool running forever",
+   "Share the session code online",
+   "Give the tech her password"
+  ],
+  "ex": "Users should confirm sessions end so no one can reconnect."
+ },
+ {
+  "q": "After a remote session, the tech's icon still shows the tool is connected.\nWhich is the BEST action for the user?",
+  "correct": [
+   "End the session"
+  ],
+  "wrong": [
+   "Leave it connected",
+   "Restart the router",
+   "Close only the chat window"
+  ],
+  "ex": "Ending the session prevents unwanted access."
+ },
+ {
+  "q": "A business secures remote support.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "MFA for techs",
+   "Approved tools only"
+  ],
+  "wrong": [
+   "Let anyone install remote apps",
+   "Disable session timeouts",
+   "Use one shared tech login"
+  ],
+  "ex": "MFA and approved tools reduce risk."
+ },
+ {
+  "q": "Which of the following describes a session timeout?",
+  "correct": [
+   "Automatically ending a session after it sits idle"
+  ],
+  "wrong": [
+   "A clock displayed in the taskbar corner",
+   "A short delay before a document prints",
+   "A wait for software updates to finish"
+  ],
+  "ex": "Timeouts close idle sessions."
+ },
+ {
+  "q": "A technician forgets to disconnect from a user's PC at the end of the day.\nWhich setting would help MOST?",
+  "correct": [
+   "Idle session timeout"
+  ],
+  "wrong": [
+   "Louder notifications",
+   "Larger fonts",
+   "Higher resolution"
+  ],
+  "ex": "Timeouts end forgotten sessions."
+ },
+ {
+  "q": "Which of the following describes remote management tools (RMM)?",
+  "correct": [
+   "Tools for monitoring and managing many devices remotely"
+  ],
+  "wrong": [
+   "Tools that run only on one PC",
+   "Tools that are used for video meetings",
+   "Tools that are used for chat support"
+  ],
+  "ex": "RMM tools let IT teams monitor, patch, and support many devices."
+ },
+ {
+  "q": "An IT provider manages 500 client PCs and wants alerts when disks fill up.\nWhich type of tool is BEST?",
+  "correct": [
+   "An RMM platform"
+  ],
+  "wrong": [
+   "A word processor",
+   "A slide deck app",
+   "A video chat app"
+  ],
+  "ex": "RMM tools monitor and alert across many devices."
+ },
+ {
+  "q": "A student lists signs of a remote access scam.\nWhich are warning signs? (Choose two.)",
+  "correct": [
+   "An unexpected call about a virus",
+   "A demand for gift card payment"
+  ],
+  "wrong": [
+   "A ticket you opened with IT",
+   "A known coworker's scheduled visit",
+   "A company-approved support tool"
+  ],
+  "ex": "Unsolicited calls and odd payment demands signal scams."
+ },
+ {
+  "q": "Which of the following describes a session code in remote support?",
+  "correct": [
+   "A one-time code to connect"
+  ],
+  "wrong": [
+   "A permanent admin password",
+   "A Wi-Fi network password",
+   "A printer PIN code"
+  ],
+  "ex": "One-time codes link the tech and user for a single session."
+ },
+ {
+  "q": "A user is asked to read a Quick Assist code to an IT tech she called.\nWhich is MOST appropriate?",
+  "correct": [
+   "Give it to the tech"
+  ],
+  "wrong": [
+   "Post it publicly",
+   "Share it with anyone who calls",
+   "Ignore the session"
+  ],
+  "ex": "Share codes only with trusted, verified support staff."
+ },
+ {
+  "q": "Which of the following is NOT remote support software?",
+  "correct": [
+   "Spreadsheet app"
+  ],
+  "wrong": [
+   "Remote Desktop app",
+   "Quick Assist",
+   "VNC viewer app"
+  ],
+  "ex": "Spreadsheets aren't remote support tools."
+ },
+ {
+  "q": "Remote Desktop fails to connect, and the server's firewall blocks port 3389.\nWhich is the MOST likely fix?",
+  "correct": [
+   "Allow RDP in the firewall"
+  ],
+  "wrong": [
+   "Change the desktop wallpaper",
+   "Lower the screen resolution",
+   "Update the graphics driver"
+  ],
+  "ex": "RDP traffic must be allowed."
+ },
+ {
+  "q": "Which of the following describes Remote Assistance compared to Remote Desktop?",
+  "correct": [
+   "The user stays and watches"
+  ],
+  "wrong": [
+   "The user must be logged off",
+   "It works only on servers",
+   "It needs no network"
+  ],
+  "ex": "Remote Assistance is attended; Remote Desktop opens its own session."
+ },
+ {
+  "q": "A technician documents a remote session.\nWhich details should be recorded? (Choose two.)",
+  "correct": [
+   "What was changed",
+   "When the session occurred"
+  ],
+  "wrong": [
+   "The user's personal photos",
+   "The user's private messages",
+   "The user's bank details"
+  ],
+  "ex": "Documenting changes and time supports accountability."
+ },
+ {
+  "q": "A school needs to install software on 60 lab PCs without visiting each one.\nWhich approach is BEST?",
+  "correct": [
+   "Remote deployment"
+  ],
+  "wrong": [
+   "Walk to each PC with a USB",
+   "Email users to install it",
+   "Print the installer"
+  ],
+  "ex": "Remote management tools deploy software centrally."
+ },
+ {
+  "q": "Which of the following describes a jump box or bastion host?",
+  "correct": [
+   "A secure gateway server"
+  ],
+  "wrong": [
+   "A box that stores spare cables",
+   "A tool that boots from USB",
+   "A shared remote desktop"
+  ],
+  "ex": "Admins connect to a hardened jump box before accessing internal systems."
+ },
+ {
+  "q": "A company wants all admin remote access to go through one hardened, logged server.\nWhich solution fits BEST?",
+  "correct": [
+   "A jump box"
+  ],
+  "wrong": [
+   "A shared password file",
+   "An open RDP port",
+   "A public kiosk"
+  ],
+  "ex": "Jump boxes centralize and log admin access."
+ },
+ {
+  "q": "Which of the following describes remote wipe?",
+  "correct": [
+   "Erasing a lost device"
+  ],
+  "wrong": [
+   "Clearing a browser's cache",
+   "Resetting a password remotely",
+   "Deleting browser history only"
+  ],
+  "ex": "Remote wipe protects data on lost or stolen devices."
+ },
+ {
+  "q": "A manager's company phone is stolen.\nWhich remote action is BEST to protect company data?",
+  "correct": [
+   "Remote wipe"
+  ],
+  "wrong": [
+   "Remote printing",
+   "Remote restart",
+   "Remote volume change"
+  ],
+  "ex": "Wiping removes sensitive data."
+ },
+ {
+  "q": "A technician explains benefits of remote support.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Faster help",
+   "Lower costs"
+  ],
+  "wrong": [
+   "No need for any security",
+   "Works without a network",
+   "Replaces all hardware"
+  ],
+  "ex": "Remote support saves time and money."
+ },
+ {
+  "q": "Which of the following describes remote support's need for network access?",
+  "correct": [
+   "Both the user's PC and the tech must be online"
+  ],
+  "wrong": [
+   "Only the tech needs a network connection",
+   "No network is ever needed for support",
+   "Only a printer needs to be online"
+  ],
+  "ex": "Remote sessions require connectivity on both ends."
+ },
+ {
+  "q": "A user's PC can't reach the internet, and the help desk can't start a remote session.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Troubleshoot by phone"
+  ],
+  "wrong": [
+   "Keep retrying the session",
+   "Reinstall the remote tool",
+   "Restart the user's router"
+  ],
+  "ex": "Without connectivity, guide the user by phone or visit in person."
+ },
+ {
+  "q": "Which of the following describes a remote desktop session's display?",
+  "correct": [
+   "The remote screen shown locally"
+  ],
+  "wrong": [
+   "The local screen sent to a printer",
+   "A blank screen with no content",
+   "A recorded video only"
+  ],
+  "ex": "The remote desktop appears in a window on the local device."
+ },
+ {
+  "q": "An admin wants remote access to require a company VPN connection first.\nWhich benefit does this give?",
+  "correct": [
+   "Remote access isn't exposed publicly"
+  ],
+  "wrong": [
+   "Remote access gets slower on purpose",
+   "Remote access needs no passwords",
+   "Remote access works offline"
+  ],
+  "ex": "VPN-first access hides remote services from the internet."
+ },
+ {
+  "q": "A teacher at home can't open a classroom app, and IT asks her to join a support session from a link.\nWhich step should she take FIRST?",
+  "correct": [
+   "Verify it's from IT"
+  ],
+  "wrong": [
+   "Click any link she receives",
+   "Share her password in chat",
+   "Disable her antivirus software"
+  ],
+  "ex": "Verify support requests before granting access."
+ },
+ {
+  "q": "Which port does RDP use by default?",
+  "correct": [
+   "3389"
+  ],
+  "wrong": [
+   "22",
+   "443",
+   "5900"
+  ],
+  "ex": "RDP listens on TCP 3389 by default."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a flat file?",
+  "correct": [
+   "Data stored in a single, simple table or file"
+  ],
+  "wrong": [
+   "Data that is spread across linked tables",
+   "Data that is stored only in server RAM",
+   "Data printed on a flat sheet of paper"
+  ],
+  "ex": "Flat files, like a single CSV or spreadsheet, have no relationships."
+ },
+ {
+  "q": "Which of the following is a common example of a flat file?",
+  "correct": [
+   "A CSV file that holds values separated by commas"
+  ],
+  "wrong": [
+   "A relational database server in a data center",
+   "A cloud data warehouse used for analytics",
+   "A distributed NoSQL cluster of many servers"
+  ],
+  "ex": "CSV and simple spreadsheets are flat files."
+ },
+ {
+  "q": "Twenty employees try to edit the same spreadsheet file on a shared drive at once, and changes get lost.\nWhich database advantage would help MOST?",
+  "correct": [
+   "Multi-user access"
+  ],
+  "wrong": [
+   "Smaller file sizes",
+   "Built-in charting",
+   "Fewer table columns"
+  ],
+  "ex": "Databases manage many simultaneous users."
+ },
+ {
+  "q": "Which of the following describes concurrent users?",
+  "correct": [
+   "Simultaneous users"
+  ],
+  "wrong": [
+   "Solo night users",
+   "Inactive users",
+   "Print-only users"
+  ],
+  "ex": "Databases handle concurrency with locking and transactions."
+ },
+ {
+  "q": "A student compares flat files and databases.\nWhich are database advantages? (Choose two.)",
+  "correct": [
+   "Many-user support",
+   "Scalability"
+  ],
+  "wrong": [
+   "Always smaller than a CSV",
+   "No software needed",
+   "No structure required"
+  ],
+  "ex": "Databases handle concurrency and growth."
+ },
+ {
+  "q": "Which of the following describes scalability for databases?",
+  "correct": [
+   "Handling more data and users as the business grows"
+  ],
+  "wrong": [
+   "Shrinking the amount of data every month",
+   "Using a single small file forever and ever",
+   "Printing more and more paper reports daily"
+  ],
+  "ex": "Databases scale better than flat files."
+ },
+ {
+  "q": "A small spreadsheet of 200 customers grows to 2 million records and becomes painfully slow.\nWhich is the BEST solution?",
+  "correct": [
+   "Move to a database"
+  ],
+  "wrong": [
+   "Add more spreadsheet tabs",
+   "Email copies of the file",
+   "Split it into many files"
+  ],
+  "ex": "Databases scale to large datasets."
+ },
+ {
+  "q": "Which of the following describes database speed advantages?",
+  "correct": [
+   "Indexes let databases find records without reading everything"
+  ],
+  "wrong": [
+   "Databases never need to use a CPU",
+   "Databases store all of their data on paper",
+   "Databases are always smaller than flat files"
+  ],
+  "ex": "Indexing speeds searches."
+ },
+ {
+  "q": "Finding one customer in a huge flat file takes minutes, but the database returns it instantly.\nWhich feature MOST likely explains the speed?",
+  "correct": [
+   "Indexing"
+  ],
+  "wrong": [
+   "Caching",
+   "Compression",
+   "Encryption"
+  ],
+  "ex": "Indexes help databases search quickly."
+ },
+ {
+  "q": "Which of the following describes \"variety of data\" in databases?",
+  "correct": [
+   "Many data types"
+  ],
+  "wrong": [
+   "Storing only one number per file",
+   "Storing only text with no numbers",
+   "Storing only photos"
+  ],
+  "ex": "Databases manage text, numbers, dates, and more."
+ },
+ {
+  "q": "A company decides between a flat file and a database.\nWhen is a flat file reasonable? (Choose two.)",
+  "correct": [
+   "A small, simple list",
+   "A single user editing it"
+  ],
+  "wrong": [
+   "Thousands of concurrent users",
+   "Complex related data",
+   "Strict security needs"
+  ],
+  "ex": "Flat files suit small, simple, single-user data."
+ },
+ {
+  "q": "A teacher keeps a simple list of 25 students' T-shirt sizes for a field trip.\nWhich option is BEST?",
+  "correct": [
+   "A simple spreadsheet"
+  ],
+  "wrong": [
+   "A large enterprise database cluster",
+   "A data warehouse",
+   "A Hadoop cluster"
+  ],
+  "ex": "A flat file is enough for small data."
+ },
+ {
+  "q": "Which of the following is a disadvantage of flat files?",
+  "correct": [
+   "Data is often duplicated across many rows"
+  ],
+  "wrong": [
+   "They can't store any text at all",
+   "They always require a separate database server",
+   "They can't be opened by most apps"
+  ],
+  "ex": "Repeating data in flat files causes inconsistencies."
+ },
+ {
+  "q": "A flat file repeats each customer's address on every order row, and some copies get out of date.\nWhich problem does this show?",
+  "correct": [
+   "Data redundancy"
+  ],
+  "wrong": [
+   "Data encryption",
+   "Data compression",
+   "Data streaming"
+  ],
+  "ex": "Repeated data leads to inconsistency."
+ },
+ {
+  "q": "Which of the following describes data redundancy?",
+  "correct": [
+   "The same data repeated in more than one place"
+  ],
+  "wrong": [
+   "Data stored only once in one place",
+   "Data that is fully encrypted at rest",
+   "Data that is compressed to save space"
+  ],
+  "ex": "Redundancy wastes space and causes errors."
+ },
+ {
+  "q": "Which of the following describes data integrity?",
+  "correct": [
+   "Data that stays accurate and consistent over time"
+  ],
+  "wrong": [
+   "Data that is printed out very neatly",
+   "Data that is stored only on paper",
+   "Data that is deleted every single day"
+  ],
+  "ex": "Databases enforce integrity with rules."
+ },
+ {
+  "q": "A database rejects an order for a customer ID that doesn't exist.\nWhich database benefit does this show?",
+  "correct": [
+   "Integrity rules"
+  ],
+  "wrong": [
+   "Faster exports",
+   "More storage",
+   "Better charts"
+  ],
+  "ex": "Rules keep data consistent."
+ },
+ {
+  "q": "A student lists database benefits over flat files.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Less redundancy",
+   "Better security"
+  ],
+  "wrong": [
+   "No need for backups",
+   "No need for structure",
+   "Fewer users allowed"
+  ],
+  "ex": "Databases reduce redundancy and control access."
+ },
+ {
+  "q": "Which of the following describes record locking?",
+  "correct": [
+   "Blocking edit collisions"
+  ],
+  "wrong": [
+   "Locking the database file",
+   "Locking user accounts",
+   "Locking table designs"
+  ],
+  "ex": "Locking protects data during edits."
+ },
+ {
+  "q": "Two bank tellers update the same account balance at the same moment.\nWhich database feature prevents a wrong balance?",
+  "correct": [
+   "Transactions"
+  ],
+  "wrong": [
+   "Indexes",
+   "Views",
+   "Triggers only"
+  ],
+  "ex": "Transactions keep concurrent changes consistent."
+ },
+ {
+  "q": "Which of the following describes a transaction?",
+  "correct": [
+   "All-or-nothing changes"
+  ],
+  "wrong": [
+   "Store purchases",
+   "Printed receipts",
+   "Network packets"
+  ],
+  "ex": "Transactions keep data consistent."
+ },
+ {
+  "q": "A money transfer subtracts from one account but fails before adding to the other.\nWhich database feature should undo the partial change?",
+  "correct": [
+   "A rollback"
+  ],
+  "wrong": [
+   "A commit",
+   "A backup",
+   "An index rebuild"
+  ],
+  "ex": "Rollbacks undo incomplete transactions."
+ },
+ {
+  "q": "Which of the following describes database security compared to flat files?",
+  "correct": [
+   "Detailed permissions"
+  ],
+  "wrong": [
+   "No passwords at all",
+   "Everyone sees everything",
+   "Security only on paper"
+  ],
+  "ex": "Databases can restrict access by user and table."
+ },
+ {
+  "q": "HR wants managers to see employee names but not salaries.\nWhich option supports this BEST?",
+  "correct": [
+   "Database permissions"
+  ],
+  "wrong": [
+   "A shared spreadsheet",
+   "A printed list",
+   "A public CSV"
+  ],
+  "ex": "Databases control access to specific fields."
+ },
+ {
+  "q": "A company outgrows spreadsheets.\nWhich signs suggest moving to a database? (Choose two.)",
+  "correct": [
+   "Many editors",
+   "Large data"
+  ],
+  "wrong": [
+   "A list of five items",
+   "One user only",
+   "No growth expected"
+  ],
+  "ex": "Concurrency and size point to databases."
+ },
+ {
+  "q": "Which of the following is a database advantage for speed?",
+  "correct": [
+   "Optimized query engines"
+  ],
+  "wrong": [
+   "Exporting data to CSV",
+   "Larger file sizes",
+   "Manual sorting by users"
+  ],
+  "ex": "Query engines optimize data retrieval."
+ },
+ {
+  "q": "A flat file must be fully read every time someone searches for a product.\nWhich BEST explains why it's slow?",
+  "correct": [
+   "No indexes"
+  ],
+  "wrong": [
+   "Few columns",
+   "Many users",
+   "Many backups"
+  ],
+  "ex": "Without indexes, searches scan everything."
+ },
+ {
+  "q": "Which of the following describes a flat file's portability?",
+  "correct": [
+   "Opens almost anywhere"
+  ],
+  "wrong": [
+   "Impossible to share",
+   "Only opens in one database",
+   "Requires a server to read"
+  ],
+  "ex": "CSVs open in spreadsheets and text editors."
+ },
+ {
+  "q": "A vendor needs to send product data to many partners using different software.\nWhich format is MOST portable?",
+  "correct": [
+   "A CSV file"
+  ],
+  "wrong": [
+   "A proprietary database file",
+   "A disk image",
+   "A printed catalog"
+  ],
+  "ex": "CSVs are widely supported."
+ },
+ {
+  "q": "Which of the following is NOT a flat file feature?",
+  "correct": [
+   "Table relationships"
+  ],
+  "wrong": [
+   "A simple structure",
+   "Easy portability",
+   "A single table of data"
+  ],
+  "ex": "Relationships are a database feature."
+ },
+ {
+  "q": "A student lists database features.\nWhich are typical? (Choose two.)",
+  "correct": [
+   "Table relationships",
+   "Multi-user access"
+  ],
+  "wrong": [
+   "One file with no structure",
+   "No security controls",
+   "No query language"
+  ],
+  "ex": "Databases relate tables and support many users."
+ },
+ {
+  "q": "An online store with thousands of simultaneous shoppers stores orders.\nWhich storage choice is BEST?",
+  "correct": [
+   "A database"
+  ],
+  "wrong": [
+   "A single text file",
+   "A printed ledger",
+   "A USB spreadsheet"
+  ],
+  "ex": "Databases handle concurrency and scale."
+ },
+ {
+  "q": "Which of the following describes the trade-off of flat files?",
+  "correct": [
+   "Simple but limited"
+  ],
+  "wrong": [
+   "Complex but unlimited",
+   "Fast for all large data",
+   "Secure for all users"
+  ],
+  "ex": "Flat files are easy but don't scale well."
+ },
+ {
+  "q": "A club treasurer uses one spreadsheet for 30 members' dues with no issues.\nWhich BEST explains why a database isn't necessary?",
+  "correct": [
+   "The data is small and simple"
+  ],
+  "wrong": [
+   "Spreadsheets are always faster",
+   "Databases can't store dues",
+   "Databases need the cloud"
+  ],
+  "ex": "Small, simple data fits a flat file."
+ },
+ {
+  "q": "Which of the following describes data variety support in databases?",
+  "correct": [
+   "Different data types in fields"
+  ],
+  "wrong": [
+   "Only one type allowed per database",
+   "Only text allowed",
+   "Only images allowed"
+  ],
+  "ex": "Fields can be dates, numbers, text, and more."
+ },
+ {
+  "q": "A database stores customer names (text), birthdays (dates), and balances (numbers).\nWhich capability does this show?",
+  "correct": [
+   "Varied types"
+  ],
+  "wrong": [
+   "No structure",
+   "Text only",
+   "Numbers only"
+  ],
+  "ex": "Databases handle varied types."
+ },
+ {
+  "q": "A manager compares options for growing data.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Databases scale better than flat files",
+   "Flat files are simpler for small data"
+  ],
+  "wrong": [
+   "Flat files handle millions of users best",
+   "Databases can't grow",
+   "Both are identical"
+  ],
+  "ex": "Each fits different needs."
+ },
+ {
+  "q": "Which of the following describes concurrency conflicts in flat files?",
+  "correct": [
+   "Overwritten changes"
+  ],
+  "wrong": [
+   "Too many indexes",
+   "Slow queries",
+   "Locked files"
+  ],
+  "ex": "Flat files lack locking, so edits collide."
+ },
+ {
+  "q": "Two staff save the same shared spreadsheet, and one person's changes vanish.\nWhich problem is this?",
+  "correct": [
+   "An overwrite conflict"
+  ],
+  "wrong": [
+   "A printer jam",
+   "A network cable fault",
+   "A driver error"
+  ],
+  "ex": "Without locking, saves overwrite each other."
+ },
+ {
+  "q": "Which of the following BEST describes speed for small data?",
+  "correct": [
+   "Flat files may be fast enough"
+  ],
+  "wrong": [
+   "Flat files are always too slow",
+   "Databases are always slower",
+   "Speed doesn't matter"
+  ],
+  "ex": "Small datasets don't need database overhead."
+ },
+ {
+  "q": "A school wants attendance data shared by 80 teachers in real time with access controls.\nWhich option is BEST?",
+  "correct": [
+   "A database"
+  ],
+  "wrong": [
+   "A text file",
+   "Printed sheets",
+   "Email chains"
+  ],
+  "ex": "Databases support many users and permissions."
+ },
+ {
+  "q": "Which of the following describes normalization's goal?",
+  "correct": [
+   "Reducing duplicate data"
+  ],
+  "wrong": [
+   "Increasing duplicate data",
+   "Printing data neatly",
+   "Compressing images"
+  ],
+  "ex": "Normalization splits data into related tables."
+ },
+ {
+  "q": "A designer splits a flat file into Customers and Orders tables linked by customer ID.\nWhich process is this?",
+  "correct": [
+   "Normalization"
+  ],
+  "wrong": [
+   "Defragmentation",
+   "Encryption",
+   "Compression"
+  ],
+  "ex": "Splitting reduces redundancy."
+ },
+ {
+  "q": "A student lists flat file examples.\nWhich are flat files? (Choose two.)",
+  "correct": [
+   "A CSV export",
+   "A simple list"
+  ],
+  "wrong": [
+   "A relational database",
+   "A data warehouse",
+   "A NoSQL cluster"
+  ],
+  "ex": "CSVs and simple lists are flat."
+ },
+ {
+  "q": "Which of the following BEST summarizes flat file vs. database?",
+  "correct": [
+   "Simple vs. scalable"
+  ],
+  "wrong": [
+   "Fast vs. slow always",
+   "Local vs. cloud",
+   "Text vs. numbers only"
+  ],
+  "ex": "Databases add structure, concurrency, and scale."
+ },
+ {
+  "q": "A startup expects rapid growth in users and data next year.\nWhich choice is wiser now?",
+  "correct": [
+   "A database"
+  ],
+  "wrong": [
+   "One CSV forever",
+   "Printed forms",
+   "Sticky notes"
+  ],
+  "ex": "Databases handle growth."
+ },
+ {
+  "q": "Which of the following describes a database index?",
+  "correct": [
+   "A structure that speeds up searches"
+  ],
+  "wrong": [
+   "A list of chapter titles in a book only",
+   "A printed table of contents",
+   "A file of passwords"
+  ],
+  "ex": "Indexes help queries find rows quickly."
+ },
+ {
+  "q": "Searches by last name are slow in a large customer table.\nWhich change is MOST likely to help?",
+  "correct": [
+   "Index last name"
+  ],
+  "wrong": [
+   "Remove all indexes",
+   "Add more columns",
+   "Export the table"
+  ],
+  "ex": "Indexes speed lookups on that column."
+ },
+ {
+  "q": "A nonprofit tracks donations in one spreadsheet, and the same donor appears with three spellings.\nWhich database benefit would help MOST?",
+  "correct": [
+   "Data rules"
+  ],
+  "wrong": [
+   "More charts",
+   "Larger tables",
+   "More spreadsheet tabs"
+  ],
+  "ex": "Databases enforce consistency."
+ },
+ {
+  "q": "A student lists flat file limits.\nWhich are limits? (Choose two.)",
+  "correct": [
+   "Weak multi-user use",
+   "Duplicate data"
+  ],
+  "wrong": [
+   "Easy to open in many apps",
+   "Simple to create",
+   "Portable file format"
+  ],
+  "ex": "Concurrency and redundancy are flat file weaknesses."
+ }
+]

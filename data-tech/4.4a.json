@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes pseudocode?",
+  "correct": [
+   "A plain-language outline of a program's logic"
+  ],
+  "wrong": [
+   "Machine code that the CPU runs directly",
+   "A compiled program file built for Windows",
+   "A database query that is written in SQL"
+  ],
+  "ex": "Pseudocode describes logic in simple language before real coding."
+ },
+ {
+  "q": "A student plans a program on paper with steps like \"IF score > 90 THEN print A.\"\nWhich technique is she using?",
+  "correct": [
+   "Pseudocode"
+  ],
+  "wrong": [
+   "Assembly",
+   "A schema",
+   "Compiling"
+  ],
+  "ex": "Pseudocode outlines logic without exact syntax."
+ },
+ {
+  "q": "Which of the following BEST describes a flowchart?",
+  "correct": [
+   "A diagram of a process using shapes"
+  ],
+  "wrong": [
+   "A chart of stock prices over time",
+   "A spreadsheet full of numbers and formulas",
+   "A table of records in a database"
+  ],
+  "ex": "Flowcharts show steps and decisions visually."
+ },
+ {
+  "q": "Which flowchart shape usually represents a decision?",
+  "correct": [
+   "Diamond"
+  ],
+  "wrong": [
+   "Oval",
+   "Rectangle",
+   "Parallelogram"
+  ],
+  "ex": "Diamonds show yes/no decisions."
+ },
+ {
+  "q": "Which flowchart shape usually represents a process step?",
+  "correct": [
+   "Rectangle"
+  ],
+  "wrong": [
+   "Diamond",
+   "Oval",
+   "Arrow"
+  ],
+  "ex": "Rectangles show actions."
+ },
+ {
+  "q": "Which flowchart shape usually represents start or end?",
+  "correct": [
+   "Oval"
+  ],
+  "wrong": [
+   "Diamond",
+   "Rectangle",
+   "Parallelogram"
+  ],
+  "ex": "Ovals (terminators) mark start and end."
+ },
+ {
+  "q": "Which flowchart shape commonly represents input or output?",
+  "correct": [
+   "Parallelogram"
+  ],
+  "wrong": [
+   "Diamond",
+   "Oval",
+   "Rectangle"
+  ],
+  "ex": "Parallelograms show data in or out."
+ },
+ {
+  "q": "A student matches flowchart shapes.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Diamond: decision",
+   "Oval: start/end"
+  ],
+  "wrong": [
+   "Rectangle: decision",
+   "Diamond: start/end",
+   "Oval: process step"
+  ],
+  "ex": "Diamonds decide; ovals start and end."
+ },
+ {
+  "q": "A flowchart shows \"Is the password correct?\" with Yes and No arrows.\nWhich shape should contain the question?",
+  "correct": [
+   "Diamond"
+  ],
+  "wrong": [
+   "Oval",
+   "Rectangle",
+   "Circle"
+  ],
+  "ex": "Decisions go in diamonds."
+ },
+ {
+  "q": "Which of the following BEST describes code comments?",
+  "correct": [
+   "Notes for people that the computer ignores when running"
+  ],
+  "wrong": [
+   "Commands that run before the program starts",
+   "Errors that are reported by the compiler",
+   "Messages sent to users while it runs"
+  ],
+  "ex": "Comments explain code for humans."
+ },
+ {
+  "q": "A student lists comment symbols in common languages.\nWhich are comment markers? (Choose two.)",
+  "correct": [
+   "// in Java",
+   "# in Python"
+  ],
+  "wrong": [
+   "<h1> in HTML pages",
+   "SELECT in SQL queries",
+   "MOV in assembly code"
+  ],
+  "ex": "// and # start single-line comments."
+ },
+ {
+  "q": "A new developer can't understand why a tricky calculation uses a certain formula.\nWhich practice would have helped MOST?",
+  "correct": [
+   "A comment explaining it"
+  ],
+  "wrong": [
+   "A shorter variable name",
+   "Removing all spacing",
+   "More global variables"
+  ],
+  "ex": "Comments explain the why behind code."
+ },
+ {
+  "q": "Which of the following describes documentation?",
+  "correct": [
+   "Written text that explains how software works and is used"
+  ],
+  "wrong": [
+   "A compiled file full of machine code",
+   "A list of the source file names",
+   "Code with all of its comments removed"
+  ],
+  "ex": "Documentation helps users and developers understand software."
+ },
+ {
+  "q": "A team writes project documentation.\nWhich items belong in it? (Choose two.)",
+  "correct": [
+   "Install steps",
+   "Module purposes"
+  ],
+  "wrong": [
+   "Team members' passwords",
+   "Private customer data",
+   "Random personal notes"
+  ],
+  "ex": "Docs explain setup and design without sensitive data."
+ },
+ {
+  "q": "Which of the following describes a README file?",
+  "correct": [
+   "A file that explains a project and its use"
+  ],
+  "wrong": [
+   "A file that deletes old code automatically",
+   "A file that compiles all of the code",
+   "A file that stores all of the passwords"
+  ],
+  "ex": "READMEs describe purpose, setup, and usage."
+ },
+ {
+  "q": "Which of the following describes object-oriented methods as an organizational technique?",
+  "correct": [
+   "Using classes and objects"
+  ],
+  "wrong": [
+   "Organizing code into one long file",
+   "Using only global variables",
+   "Writing one function per file"
+  ],
+  "ex": "OOP groups related data and behavior."
+ },
+ {
+  "q": "A team designs a school system with Student, Teacher, and Course classes.\nWhich organizational technique is this?",
+  "correct": [
+   "OOP design"
+  ],
+  "wrong": [
+   "Assembly programming",
+   "Markup page layout",
+   "Disk partitioning"
+  ],
+  "ex": "Classes organize the system."
+ },
+ {
+  "q": "Which of the following is a benefit of pseudocode?",
+  "correct": [
+   "Planning logic first"
+  ],
+  "wrong": [
+   "Running directly on the CPU",
+   "Replacing all testing",
+   "Encrypting the program"
+  ],
+  "ex": "Pseudocode helps think through logic first."
+ },
+ {
+  "q": "A teacher wants students to focus on logic without worrying about syntax errors.\nWhich tool fits BEST?",
+  "correct": [
+   "Pseudocode"
+  ],
+  "wrong": [
+   "Assembly",
+   "Machine code",
+   "SQL"
+  ],
+  "ex": "Pseudocode ignores language syntax."
+ },
+ {
+  "q": "Which of the following describes arrows in flowcharts?",
+  "correct": [
+   "The direction of flow"
+  ],
+  "wrong": [
+   "The size of each step",
+   "A decision point",
+   "The start or end"
+  ],
+  "ex": "Arrows connect steps in order."
+ },
+ {
+  "q": "A student reviews a flowchart for a login process.\nWhich elements should it include? (Choose two.)",
+  "correct": [
+   "A start oval",
+   "A login decision"
+  ],
+  "wrong": [
+   "A loop counter",
+   "A variable list",
+   "A class name list"
+  ],
+  "ex": "Flowcharts show start/end and decisions."
+ },
+ {
+  "q": "Which of the following BEST describes inline comments?",
+  "correct": [
+   "Same-line comments"
+  ],
+  "wrong": [
+   "Comments in a separate book",
+   "Comments printed on paper",
+   "Comments stored in the BIOS"
+  ],
+  "ex": "Inline comments explain a specific line."
+ },
+ {
+  "q": "A developer adds \"# convert to Celsius\" at the end of a line of code.\nWhich BEST describes this?",
+  "correct": [
+   "An inline comment"
+  ],
+  "wrong": [
+   "A syntax error",
+   "A function call",
+   "A variable declaration"
+  ],
+  "ex": "The note explains that line."
+ },
+ {
+  "q": "Which of the following describes \"commenting out\" code?",
+  "correct": [
+   "Disabling it as a comment"
+  ],
+  "wrong": [
+   "Deleting code permanently",
+   "Adding a docstring",
+   "Compiling code faster"
+  ],
+  "ex": "Commenting out disables code temporarily."
+ },
+ {
+  "q": "A developer wants to temporarily disable a line for testing without deleting it.\nWhich is the BEST approach?",
+  "correct": [
+   "Comment it out"
+  ],
+  "wrong": [
+   "Delete the file",
+   "Reinstall the IDE",
+   "Rename the project"
+  ],
+  "ex": "Comments disable code without removing it."
+ },
+ {
+  "q": "Which of the following is NOT a code organization technique?",
+  "correct": [
+   "Defragmenting"
+  ],
+  "wrong": [
+   "Pseudocode",
+   "Flowcharts",
+   "Comments"
+  ],
+  "ex": "Defragmenting is disk maintenance."
+ },
+ {
+  "q": "A student lists ways to plan a program.\nWhich are planning tools? (Choose two.)",
+  "correct": [
+   "Pseudocode",
+   "Flowcharts"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "Device Manager",
+   "RAID"
+  ],
+  "ex": "Both outline logic before coding."
+ },
+ {
+  "q": "A team leader wants a visual overview of how an ordering process flows.\nWhich tool is BEST?",
+  "correct": [
+   "A flowchart"
+  ],
+  "wrong": [
+   "A comment",
+   "A variable",
+   "A constant"
+  ],
+  "ex": "Flowcharts show process flow visually."
+ },
+ {
+  "q": "Which of the following describes a docstring?",
+  "correct": [
+   "In-code documentation"
+  ],
+  "wrong": [
+   "A string that deletes documents",
+   "A cable for document printers",
+   "A password for documents"
+  ],
+  "ex": "Python docstrings describe functions and classes."
+ },
+ {
+  "q": "A Python function starts with a triple-quoted text describing its parameters.\nWhich BEST describes this text?",
+  "correct": [
+   "A docstring"
+  ],
+  "wrong": [
+   "A loop",
+   "A constant",
+   "An array"
+  ],
+  "ex": "Docstrings document code."
+ },
+ {
+  "q": "Which of the following BEST describes why comments shouldn't repeat obvious code?",
+  "correct": [
+   "They add clutter"
+  ],
+  "wrong": [
+   "They make the CPU slower",
+   "They break the compiler",
+   "They hide variables"
+  ],
+  "ex": "Good comments explain intent, not the obvious."
+ },
+ {
+  "q": "A comment says \"x = x + 1 // add one to x.\"\nWhich is the BEST feedback?",
+  "correct": [
+   "It adds little value"
+  ],
+  "wrong": [
+   "The comment is required",
+   "The comment fixes a bug",
+   "The comment speeds the code"
+  ],
+  "ex": "Comments should explain why, not restate what."
+ },
+ {
+  "q": "A team writes good comments.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Explain why code exists",
+   "Keep comments up to date"
+  ],
+  "wrong": [
+   "Restate every line",
+   "Leave outdated comments",
+   "Use comments for passwords"
+  ],
+  "ex": "Clear, current comments help readers."
+ },
+ {
+  "q": "Which of the following describes outdated comments?",
+  "correct": [
+   "Comments that no longer match the code and mislead"
+  ],
+  "wrong": [
+   "Comments that have old dates in them",
+   "Comments written in a different spoken language",
+   "Comments that are much too long to read"
+  ],
+  "ex": "Outdated comments mislead readers."
+ },
+ {
+  "q": "A function's comment says it returns a string, but it now returns a number.\nWhich is the BEST action?",
+  "correct": [
+   "Update the comment"
+  ],
+  "wrong": [
+   "Delete the function",
+   "Ignore the mismatch",
+   "Add another wrong comment"
+  ],
+  "ex": "Comments must match the code."
+ },
+ {
+  "q": "Which of the following describes modular design?",
+  "correct": [
+   "Splitting a program into parts"
+  ],
+  "wrong": [
+   "Writing everything in one file",
+   "Using only one variable",
+   "Using no functions"
+  ],
+  "ex": "Modules organize code by purpose."
+ },
+ {
+  "q": "A large app is split into login, billing, and reporting modules.\nWhich benefit does this give?",
+  "correct": [
+   "Easier maintenance"
+  ],
+  "wrong": [
+   "Slower performance always",
+   "Smaller file sizes",
+   "Faster compiling"
+  ],
+  "ex": "Modules can be worked on separately."
+ },
+ {
+  "q": "A student compares pseudocode and flowcharts.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Pseudocode uses text",
+   "Flowcharts use shapes"
+  ],
+  "wrong": [
+   "Pseudocode runs on the CPU",
+   "Flowcharts are compiled",
+   "Both are database queries"
+  ],
+  "ex": "Both are planning tools in different forms."
+ },
+ {
+  "q": "Which of the following describes a code style guide?",
+  "correct": [
+   "Formatting rules"
+  ],
+  "wrong": [
+   "A list of approved libraries",
+   "A debugger manual",
+   "A testing checklist"
+  ],
+  "ex": "Style guides keep code consistent."
+ },
+ {
+  "q": "Each developer on a team formats code differently, making reviews hard.\nWhich is the BEST fix?",
+  "correct": [
+   "Use a style guide"
+  ],
+  "wrong": [
+   "Stop all code reviews",
+   "Use random formatting",
+   "Remove all comments"
+  ],
+  "ex": "Consistent style improves readability."
+ },
+ {
+  "q": "Which of the following describes indentation in code?",
+  "correct": [
+   "Spacing that shows structure"
+  ],
+  "wrong": [
+   "Dents in the laptop case",
+   "Spaces inside variable names",
+   "Extra lines in a printout"
+  ],
+  "ex": "Indentation shows blocks like loops and branches."
+ },
+ {
+  "q": "Python code fails because a loop's body isn't indented.\nWhich BEST explains this?",
+  "correct": [
+   "Python uses indentation to mark which lines form a block"
+  ],
+  "wrong": [
+   "Python ignores all of the spacing in code",
+   "Python doesn't require any structure in programs",
+   "Python can't run any kind of loop"
+  ],
+  "ex": "Indentation is part of Python's syntax."
+ },
+ {
+  "q": "Which of the following BEST summarizes organizational techniques?",
+  "correct": [
+   "Ways to plan code"
+  ],
+  "wrong": [
+   "Ways to clean a computer",
+   "Ways to speed up Wi-Fi",
+   "Ways to print reports"
+  ],
+  "ex": "Pseudocode, flowcharts, comments, and OOP organize code."
+ },
+ {
+  "q": "A new programmer joins a project.\nWhich resources help her MOST? (Choose two.)",
+  "correct": [
+   "Clear documentation",
+   "Well-commented code"
+  ],
+  "wrong": [
+   "Unlabeled variables",
+   "Outdated READMEs",
+   "Code with no structure"
+  ],
+  "ex": "Documentation and comments speed onboarding."
+ },
+ {
+  "q": "A student writes \"START → get score → IF score ≥ 60 → print Pass, ELSE print Fail → END.\"\nWhich technique does this resemble?",
+  "correct": [
+   "Pseudocode"
+  ],
+  "wrong": [
+   "Machine code",
+   "SQL",
+   "HTML"
+  ],
+  "ex": "It's a plain-language outline of logic."
+ },
+ {
+  "q": "Which of the following describes a UML class diagram?",
+  "correct": [
+   "A class structure map"
+  ],
+  "wrong": [
+   "A photo of a classroom",
+   "A chart of network speeds",
+   "A list of printers"
+  ],
+  "ex": "UML diagrams model OOP designs."
+ },
+ {
+  "q": "Before coding, a team draws boxes for each class with properties and methods.\nWhich tool are they using?",
+  "correct": [
+   "A class diagram"
+  ],
+  "wrong": [
+   "A pie chart",
+   "A truth table only",
+   "A disk map"
+  ],
+  "ex": "Class diagrams show OOP structure."
+ },
+ {
+  "q": "Which of the following describes block comments?",
+  "correct": [
+   "Multi-line comments"
+  ],
+  "wrong": [
+   "Comments that block code from compiling",
+   "Comments that block websites",
+   "Comments that block users"
+  ],
+  "ex": "Block comments like /* ... */ span lines."
+ },
+ {
+  "q": "A student wants to check her algorithm's logic with her teacher before writing any Java code.\nWhich is the BEST thing to bring?",
+  "correct": [
+   "Pseudocode"
+  ],
+  "wrong": [
+   "Executable",
+   "Backup",
+   "Image"
+  ],
+  "ex": "Pseudocode shares logic without syntax."
+ },
+ {
+  "q": "A developer returns to her own code after six months and can't recall why a rule was added.\nWhich habit would have helped MOST?",
+  "correct": [
+   "Writing comments"
+  ],
+  "wrong": [
+   "Using shorter names",
+   "Removing indentation",
+   "Skipping tests"
+  ],
+  "ex": "Comments preserve intent."
+ }
+]

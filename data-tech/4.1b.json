@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a compiled language?",
+  "correct": [
+   "Code translated to machine code first"
+  ],
+  "wrong": [
+   "Code read and run one line at a time",
+   "Code that only describes page layout",
+   "Code that only queries database tables"
+  ],
+  "ex": "A compiler converts source code into an executable before it runs."
+ },
+ {
+  "q": "A student lists compiled languages.\nWhich are typically compiled? (Choose two.)",
+  "correct": [
+   "C++",
+   "C"
+  ],
+  "wrong": [
+   "HTML markup",
+   "JavaScript in browsers",
+   "SQL queries"
+  ],
+  "ex": "C and C++ are classic compiled languages."
+ },
+ {
+  "q": "Which of the following describes a compiler?",
+  "correct": [
+   "A tool that builds executables from source code"
+  ],
+  "wrong": [
+   "A tool that styles all web pages",
+   "A tool that backs up the databases",
+   "A tool that blocks the pop-up windows"
+  ],
+  "ex": "Compilers translate source code into machine code."
+ },
+ {
+  "q": "A game studio needs its graphics engine to run as fast as possible on PCs.\nWhich language type is MOST likely used?",
+  "correct": [
+   "A compiled language that produces fast machine code"
+  ],
+  "wrong": [
+   "A markup language used for page layout",
+   "A query language used for requesting data",
+   "A simple shell scripting language for tasks"
+  ],
+  "ex": "Compiled code runs fast because it's already machine code."
+ },
+ {
+  "q": "Which of the following is an advantage of compiled languages?",
+  "correct": [
+   "Faster program execution"
+  ],
+  "wrong": [
+   "No build step is ever needed",
+   "Code runs on every CPU unchanged",
+   "Source code is always visible to users"
+  ],
+  "ex": "Compiled programs usually run faster than interpreted ones."
+ },
+ {
+  "q": "Which of the following is a disadvantage of compiled languages?",
+  "correct": [
+   "Code must be rebuilt after changes"
+  ],
+  "wrong": [
+   "Programs always run more slowly",
+   "They can't create desktop applications",
+   "They can't use variables or loops"
+  ],
+  "ex": "Changes require recompiling before testing."
+ },
+ {
+  "q": "A developer changes one line in a C program, but the old behavior still appears when she runs it.\nWhich step was MOST likely skipped?",
+  "correct": [
+   "Recompiling"
+  ],
+  "wrong": [
+   "Reformatting",
+   "Defragmenting",
+   "Restarting Wi-Fi"
+  ],
+  "ex": "Compiled programs must be rebuilt after changes."
+ },
+ {
+  "q": "Which of the following describes source code?",
+  "correct": [
+   "Human-readable instructions that programmers write and edit"
+  ],
+  "wrong": [
+   "Machine code made of ones and zeros only",
+   "A printed user manual for the program",
+   "A license key used to unlock the software"
+  ],
+  "ex": "Source code is what programmers write."
+ },
+ {
+  "q": "Which of the following describes machine code?",
+  "correct": [
+   "CPU binary instructions"
+  ],
+  "wrong": [
+   "HTML tag text",
+   "SQL query text",
+   "Programmer comment text"
+  ],
+  "ex": "Machine code is the CPU's native language."
+ },
+ {
+  "q": "A technician explains the compile process.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Source code goes into a compiler",
+   "The output is an executable"
+  ],
+  "wrong": [
+   "The output is always an HTML page",
+   "No errors can ever occur",
+   "The compiler runs inside a printer"
+  ],
+  "ex": "Compilers turn source into executables and report errors."
+ },
+ {
+  "q": "A compiler stops with \"syntax error on line 42.\"\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Fix the code on that line"
+  ],
+  "wrong": [
+   "Reinstall the operating system",
+   "Replace the computer's RAM",
+   "Delete the compiler program"
+  ],
+  "ex": "Syntax errors must be fixed before compiling succeeds."
+ },
+ {
+  "q": "Which of the following describes a syntax error?",
+  "correct": [
+   "Broken language rules"
+  ],
+  "wrong": [
+   "Code that gives wrong results",
+   "An error while the program runs",
+   "A missing library at runtime"
+  ],
+  "ex": "Syntax errors include missing semicolons or brackets."
+ },
+ {
+  "q": "Which of the following BEST describes a runtime error?",
+  "correct": [
+   "An error that happens while the program is running"
+  ],
+  "wrong": [
+   "An error in the source code's syntax",
+   "An error found by the compiler first",
+   "An error in a code comment line"
+  ],
+  "ex": "Runtime errors happen during execution, such as dividing by zero."
+ },
+ {
+  "q": "A compiled program builds fine but crashes when a user enters zero as a divisor.\nWhich type of error is this?",
+  "correct": [
+   "A runtime error"
+  ],
+  "wrong": [
+   "A syntax error",
+   "A markup error",
+   "A hardware error"
+  ],
+  "ex": "The code compiled but failed during execution."
+ },
+ {
+  "q": "Which of the following describes a logic error?",
+  "correct": [
+   "Wrong results, no crash"
+  ],
+  "wrong": [
+   "Code won't compile at all",
+   "Code crashes when run",
+   "Code uses wrong keywords"
+  ],
+  "ex": "Logic errors produce incorrect output without crashing."
+ },
+ {
+  "q": "A grade program runs without errors but calculates averages too high.\nWhich type of error is MOST likely?",
+  "correct": [
+   "A logic error"
+  ],
+  "wrong": [
+   "A syntax error",
+   "A compile error",
+   "A driver error"
+  ],
+  "ex": "The program runs but its logic is wrong."
+ },
+ {
+  "q": "A student lists compiled languages used for apps.\nWhich are commonly compiled? (Choose two.)",
+  "correct": [
+   "Go",
+   "Rust"
+  ],
+  "wrong": [
+   "HTML",
+   "CSS",
+   "Markdown"
+  ],
+  "ex": "Go and Rust compile to native code."
+ },
+ {
+  "q": "Which of the following describes an executable file on Windows?",
+  "correct": [
+   "A compiled .exe"
+  ],
+  "wrong": [
+   "A .txt note",
+   "An .html page",
+   "A .css sheet"
+  ],
+  "ex": ".exe files contain compiled program code."
+ },
+ {
+  "q": "A user double-clicks app.exe to start a program.\nWhich type of file is this?",
+  "correct": [
+   "An executable program"
+  ],
+  "wrong": [
+   "A markup document",
+   "A database table",
+   "A CSS style sheet"
+  ],
+  "ex": ".exe files are compiled programs."
+ },
+ {
+  "q": "Which of the following describes platform dependence in compiled code?",
+  "correct": [
+   "Built code runs on a specific OS/CPU"
+  ],
+  "wrong": [
+   "Built code runs on every device unchanged",
+   "Built code runs only in browsers",
+   "Built code runs only on printers"
+  ],
+  "ex": "Executables are usually built for a particular OS and CPU."
+ },
+ {
+  "q": "A Windows .exe file won't run on a Mac.\nWhich BEST explains this?",
+  "correct": [
+   "The program was compiled for Windows, not macOS"
+  ],
+  "wrong": [
+   "The Mac's screen is much too small",
+   "The Mac has too much RAM installed",
+   "The file is really a markup document"
+  ],
+  "ex": "Compiled programs target specific platforms."
+ },
+ {
+  "q": "Which of the following describes Java's approach?",
+  "correct": [
+   "Bytecode for the JVM"
+  ],
+  "wrong": [
+   "Interpreted only as HTML markup",
+   "Written only as CPU assembly",
+   "Used only for database queries"
+  ],
+  "ex": "Java compiles to bytecode that runs on the JVM."
+ },
+ {
+  "q": "A student compares compiled and interpreted code.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Compiled runs faster",
+   "Interpreted tests faster"
+  ],
+  "wrong": [
+   "Compiled code never needs a build step",
+   "Interpreted code always runs fastest",
+   "Neither has any errors"
+  ],
+  "ex": "Compiled code trades build time for speed."
+ },
+ {
+  "q": "Which of the following describes a build?",
+  "correct": [
+   "Making a runnable program"
+  ],
+  "wrong": [
+   "Building a computer case by hand",
+   "Building a network rack",
+   "Building a printer tray"
+  ],
+  "ex": "A build compiles and packages code."
+ },
+ {
+  "q": "A team's nightly process compiles all code and reports failures each morning.\nWhich BEST describes this process?",
+  "correct": [
+   "Automated build"
+  ],
+  "wrong": [
+   "Disk cleanup",
+   "RAID rebuild",
+   "Driver rollback"
+  ],
+  "ex": "Automated builds catch problems early."
+ },
+ {
+  "q": "Which of the following describes debugging?",
+  "correct": [
+   "Fixing code errors"
+  ],
+  "wrong": [
+   "Compiling code to binary",
+   "Documenting code changes",
+   "Optimizing code for speed"
+  ],
+  "ex": "Debugging locates and fixes bugs."
+ },
+ {
+  "q": "A developer steps through code line by line to see where a value changes unexpectedly.\nWhich tool is she using?",
+  "correct": [
+   "A debugger"
+  ],
+  "wrong": [
+   "A printer",
+   "A scanner",
+   "A network router"
+  ],
+  "ex": "Debuggers let developers pause and inspect code."
+ },
+ {
+  "q": "Which of the following describes an IDE?",
+  "correct": [
+   "An app for writing, building, and debugging code"
+  ],
+  "wrong": [
+   "A cable used for connecting hard drives",
+   "A protocol used for sending all email",
+   "A file system used for flash drives"
+  ],
+  "ex": "Integrated development environments combine an editor, compiler, and debugger."
+ },
+ {
+  "q": "A student lists IDE features.\nWhich are common features? (Choose two.)",
+  "correct": [
+   "Code editor",
+   "Debugger"
+  ],
+  "wrong": [
+   "Disk defragmenter",
+   "Task scheduler",
+   "Firewall"
+  ],
+  "ex": "IDEs include editors and debuggers."
+ },
+ {
+  "q": "A student wants one app to write, compile, and debug C# code.\nWhich tool fits BEST?",
+  "correct": [
+   "An IDE"
+  ],
+  "wrong": [
+   "A spreadsheet",
+   "A web browser",
+   "A file manager"
+  ],
+  "ex": "IDEs combine development tools."
+ },
+ {
+  "q": "Which of the following describes C#?",
+  "correct": [
+   "A compiled .NET language"
+  ],
+  "wrong": [
+   "A markup language for pages",
+   "A query language for databases",
+   "An assembly language for CPUs"
+  ],
+  "ex": "C# is a compiled language used for Windows and other apps."
+ },
+ {
+  "q": "A developer builds a Windows desktop app with the .NET platform.\nWhich language is MOST likely used?",
+  "correct": [
+   "C#"
+  ],
+  "wrong": [
+   "HTML",
+   "CSS",
+   "SQL"
+  ],
+  "ex": "C# is the main .NET language."
+ },
+ {
+  "q": "Which of the following BEST describes why compiled code can be harder to reverse?",
+  "correct": [
+   "No source is included"
+  ],
+  "wrong": [
+   "Executables are printed on paper",
+   "Executables are always encrypted",
+   "Executables have no instructions"
+  ],
+  "ex": "Compiled programs ship as machine code, not readable source."
+ },
+ {
+  "q": "A company doesn't want customers to easily read its program's source code.\nWhich approach helps?",
+  "correct": [
+   "Ship a compiled build"
+  ],
+  "wrong": [
+   "Distribute raw script files",
+   "Post the code on a website",
+   "Email the source to customers"
+  ],
+  "ex": "Compiled binaries don't include readable source."
+ },
+ {
+  "q": "A technician installs a compiled app.\nWhich must match for it to run? (Choose two.)",
+  "correct": [
+   "The OS",
+   "The CPU type"
+  ],
+  "wrong": [
+   "The source code editor",
+   "The compiler version",
+   "The programmer's IDE"
+  ],
+  "ex": "Builds target a specific OS and architecture."
+ },
+ {
+  "q": "Which of the following describes 64-bit and 32-bit builds?",
+  "correct": [
+   "Builds per CPU type"
+  ],
+  "wrong": [
+   "Versions for different languages",
+   "Debug and release builds",
+   "Interpreted vs. compiled"
+  ],
+  "ex": "Programs are compiled for specific architectures."
+ },
+ {
+  "q": "A 64-bit app won't install on an old 32-bit OS.\nWhich BEST explains this?",
+  "correct": [
+   "Architecture mismatch"
+  ],
+  "wrong": [
+   "Missing source",
+   "Syntax errors",
+   "Expired license"
+  ],
+  "ex": "64-bit apps need a 64-bit OS."
+ },
+ {
+  "q": "Which of the following is NOT typically a compiled language?",
+  "correct": [
+   "HTML"
+  ],
+  "wrong": [
+   "C",
+   "C++",
+   "Rust"
+  ],
+  "ex": "HTML is markup."
+ },
+ {
+  "q": "A student writes C code and wants to run it.\nWhich step is required FIRST?",
+  "correct": [
+   "Compile the code"
+  ],
+  "wrong": [
+   "Upload it to a web browser",
+   "Save it as a style sheet",
+   "Convert it to a database"
+  ],
+  "ex": "C must be compiled before running."
+ },
+ {
+  "q": "Which of the following describes a linker?",
+  "correct": [
+   "A tool joining code"
+  ],
+  "wrong": [
+   "A tool that checks syntax",
+   "A hyperlink on a web page",
+   "A tool that runs scripts"
+  ],
+  "ex": "Linkers join object files and libraries into an executable."
+ },
+ {
+  "q": "A student lists steps in building a C program.\nWhich are steps? (Choose two.)",
+  "correct": [
+   "Compiling",
+   "Linking"
+  ],
+  "wrong": [
+   "Defragmenting",
+   "Partitioning",
+   "Printing"
+  ],
+  "ex": "Compiling and linking create the executable."
+ },
+ {
+  "q": "Which of the following describes a library in programming?",
+  "correct": [
+   "Reusable, prewritten code that a program can call"
+  ],
+  "wrong": [
+   "A room full of printed reference books",
+   "A folder that holds the user's photos",
+   "A list of printers on the network"
+  ],
+  "ex": "Libraries provide functions developers can reuse."
+ },
+ {
+  "q": "A program uses prewritten code for math functions instead of writing them from scratch.\nWhich BEST describes the prewritten code?",
+  "correct": [
+   "A library"
+  ],
+  "wrong": [
+   "A driver",
+   "A partition",
+   "A firewall"
+  ],
+  "ex": "Libraries save development time."
+ },
+ {
+  "q": "Which of the following BEST describes cross-compiling?",
+  "correct": [
+   "Building for another platform"
+  ],
+  "wrong": [
+   "Compiling two languages together",
+   "Converting code to a script",
+   "Interpreting compiled code"
+  ],
+  "ex": "Cross-compilers create programs for another OS or CPU."
+ },
+ {
+  "q": "A developer builds firmware on a PC that will run on a small embedded device.\nWhich technique is she using?",
+  "correct": [
+   "Cross-compiling"
+  ],
+  "wrong": [
+   "Defragmenting",
+   "Disk partitioning",
+   "RAID mirroring"
+  ],
+  "ex": "Cross-compilers target different hardware."
+ },
+ {
+  "q": "Which of the following describes compile time?",
+  "correct": [
+   "During compilation"
+  ],
+  "wrong": [
+   "At runtime",
+   "At install time",
+   "While writing"
+  ],
+  "ex": "Compile-time checks catch some errors before running."
+ },
+ {
+  "q": "A student lists benefits of compile-time checking.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Catches some errors early",
+   "Finds type mismatches"
+  ],
+  "wrong": [
+   "Fixes all logic errors",
+   "Prevents all crashes",
+   "Removes the need for testing"
+  ],
+  "ex": "Compilers catch syntax and type errors before runtime."
+ },
+ {
+  "q": "A team needs a fast, efficient program for a device with little memory.\nWhich language type is MOST suitable?",
+  "correct": [
+   "A compiled language like C"
+  ],
+  "wrong": [
+   "A markup language like HTML",
+   "A style language like CSS",
+   "A data format like JSON"
+  ],
+  "ex": "Compiled languages produce efficient code."
+ },
+ {
+  "q": "Which of the following BEST summarizes compiled languages?",
+  "correct": [
+   "Built first, then run fast"
+  ],
+  "wrong": [
+   "Run line by line, no build",
+   "Describe structure only",
+   "Query tables only"
+  ],
+  "ex": "Compilation produces fast executables."
+ },
+ {
+  "q": "A teacher compares Python and C for a class project that must run very fast.\nWhich is MOST likely faster at runtime?",
+  "correct": [
+   "C"
+  ],
+  "wrong": [
+   "Python",
+   "HTML",
+   "Markdown"
+  ],
+  "ex": "Compiled C is typically faster than interpreted Python."
+ }
+]

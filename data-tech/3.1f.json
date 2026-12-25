@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a device driver?",
+  "correct": [
+   "Software that lets the OS use hardware"
+  ],
+  "wrong": [
+   "A cable that powers an external device",
+   "A program that edits photos and videos",
+   "A folder that stores all downloaded files"
+  ],
+  "ex": "Drivers translate between the OS and a specific hardware device."
+ },
+ {
+  "q": "A user plugs in a new printer, but Windows lists it as \"Unknown device\" and it won't print.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A missing driver"
+  ],
+  "wrong": [
+   "A full Recycle Bin folder",
+   "A failed Windows update",
+   "A corrupt user profile"
+  ],
+  "ex": "Without the correct driver, the OS can't communicate with the device."
+ },
+ {
+  "q": "Which Windows tool is used to update, roll back, or disable drivers?",
+  "correct": [
+   "Device Manager"
+  ],
+  "wrong": [
+   "Disk Cleanup utility tool",
+   "Event Viewer system logs",
+   "Character Map symbol tool"
+  ],
+  "ex": "Device Manager manages drivers for each device."
+ },
+ {
+  "q": "After a graphics driver update, a PC's screen flickers and games crash.\nWhich is the BEST first step?",
+  "correct": [
+   "Roll back the driver"
+  ],
+  "wrong": [
+   "Reformat the system drive",
+   "Replace the graphics card",
+   "Disable Windows Update forever"
+  ],
+  "ex": "Rolling back returns to the previously working driver."
+ },
+ {
+  "q": "A technician needs a driver for a new network card.\nWhich sources are BEST? (Choose two.)",
+  "correct": [
+   "The manufacturer's website",
+   "Windows Update"
+  ],
+  "wrong": [
+   "A pop-up ad offering drivers",
+   "A random file-sharing site",
+   "An email from an unknown sender"
+  ],
+  "ex": "Official sources reduce the risk of malware and bad drivers."
+ },
+ {
+  "q": "Which of the following describes Plug and Play?",
+  "correct": [
+   "Automatic device setup"
+  ],
+  "wrong": [
+   "Manual driver installs for every device",
+   "A standard for hot-swapping drives",
+   "A USB power-saving feature"
+  ],
+  "ex": "Plug and Play detects devices and installs drivers automatically."
+ },
+ {
+  "q": "A user connects a USB mouse, and it works within seconds without any setup.\nWhich feature made this possible?",
+  "correct": [
+   "Plug and Play"
+  ],
+  "wrong": [
+   "Disk partitioning",
+   "File compression",
+   "System Restore"
+  ],
+  "ex": "Windows detected the mouse and loaded a generic driver automatically."
+ },
+ {
+  "q": "Which symbol in Device Manager MOST likely shows a device problem?",
+  "correct": [
+   "A yellow warning icon"
+  ],
+  "wrong": [
+   "A green check mark icon",
+   "A blue folder icon beside it",
+   "A white document icon"
+  ],
+  "ex": "A yellow exclamation mark indicates a driver or device issue."
+ },
+ {
+  "q": "Which of the following describes a generic driver?",
+  "correct": [
+   "A basic, all-purpose driver"
+  ],
+  "wrong": [
+   "A driver made for only one model",
+   "A driver that edits photos",
+   "A driver that encrypts files"
+  ],
+  "ex": "Generic drivers give basic function. Manufacturer drivers often add full features."
+ },
+ {
+  "q": "A new graphics card works, but only at low resolution with no gaming features.\nWhich is the BEST fix?",
+  "correct": [
+   "Install the maker's driver"
+  ],
+  "wrong": [
+   "Lower the screen resolution",
+   "Replace the HDMI cable twice",
+   "Disable the graphics card"
+  ],
+  "ex": "Generic display drivers lack advanced features. The manufacturer's driver adds them."
+ },
+ {
+  "q": "A technician is listing devices that need drivers.\nWhich devices need drivers? (Choose two.)",
+  "correct": [
+   "Printers",
+   "Graphics cards"
+  ],
+  "wrong": [
+   "Text documents",
+   "Spreadsheets",
+   "Web pages"
+  ],
+  "ex": "Hardware devices need drivers. Documents don't."
+ },
+ {
+  "q": "Which of the following describes a signed driver?",
+  "correct": [
+   "A digitally verified driver"
+  ],
+  "wrong": [
+   "A driver with the user's name on it",
+   "A driver printed on paper",
+   "A driver stored in the cloud only"
+  ],
+  "ex": "Signatures confirm the publisher and that the driver hasn't been changed."
+ },
+ {
+  "q": "Windows warns that a driver from an unknown site is unsigned.\nWhich is the BEST action?",
+  "correct": [
+   "Get a signed driver from the maker"
+  ],
+  "wrong": [
+   "Install it anyway and ignore warnings",
+   "Disable all driver signing checks",
+   "Share it with other users"
+  ],
+  "ex": "Unsigned drivers can be unstable or malicious."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause a blue screen (BSOD) after hardware changes?",
+  "correct": [
+   "A faulty driver"
+  ],
+  "wrong": [
+   "A full Downloads folder",
+   "An expired app license",
+   "An unused user account"
+  ],
+  "ex": "Bad drivers are a common cause of system crashes."
+ },
+ {
+  "q": "A PC crashes with a blue screen naming a network driver file every time it connects to Wi-Fi.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Update or roll it back"
+  ],
+  "wrong": [
+   "Replace the device",
+   "Clear the browser cache",
+   "Run Disk Cleanup"
+  ],
+  "ex": "The error points to the network driver."
+ },
+ {
+  "q": "A technician is updating a driver in Device Manager.\nWhich options are available? (Choose two.)",
+  "correct": [
+   "Search automatically",
+   "Browse for a driver"
+  ],
+  "wrong": [
+   "Compress the driver file",
+   "Encrypt the device",
+   "Rename the device"
+  ],
+  "ex": "Device Manager can search automatically or install from a local file."
+ },
+ {
+  "q": "Which of the following describes disabling a device in Device Manager?",
+  "correct": [
+   "It stops until re-enabled"
+  ],
+  "wrong": [
+   "It permanently removes the hardware",
+   "It deletes all of the user's files",
+   "It reformats the hard drive"
+  ],
+  "ex": "Disabled devices stay installed but don't function."
+ },
+ {
+  "q": "A teacher wants to temporarily stop a laptop's webcam from working during exams.\nWhich approach is BEST?",
+  "correct": [
+   "Disable it in Device Manager"
+  ],
+  "wrong": [
+   "Remove the laptop's battery",
+   "Uninstall the operating system",
+   "Format the drive"
+  ],
+  "ex": "Disabling the device is quick and reversible."
+ },
+ {
+  "q": "Which of the following describes uninstalling a device driver?",
+  "correct": [
+   "Removing the driver from the OS"
+  ],
+  "wrong": [
+   "Removing the device's plastic case",
+   "Removing the user's documents",
+   "Removing the operating system"
+  ],
+  "ex": "Uninstalling removes the driver. Windows may reinstall a driver on restart."
+ },
+ {
+  "q": "A sound card driver is corrupted, and updating it fails.\nWhich is the BEST approach?",
+  "correct": [
+   "Reinstall the driver"
+  ],
+  "wrong": [
+   "Replace the speakers",
+   "Raise the system volume",
+   "Disable Windows Update"
+  ],
+  "ex": "A clean reinstall replaces corrupted driver files."
+ },
+ {
+  "q": "Which of the following BEST describes driver compatibility?",
+  "correct": [
+   "The driver matches the device and OS version"
+  ],
+  "wrong": [
+   "The driver is the newest version available",
+   "The driver came from Windows Update directly",
+   "The driver is digitally signed by Microsoft"
+  ],
+  "ex": "Drivers must support the OS and architecture, such as 64-bit Windows 11."
+ },
+ {
+  "q": "A user installs a 32-bit printer driver on 64-bit Windows, and it fails.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Wrong architecture"
+  ],
+  "wrong": [
+   "Unsigned driver",
+   "Wrong language",
+   "Wrong file name used"
+  ],
+  "ex": "64-bit Windows requires 64-bit drivers."
+ },
+ {
+  "q": "A technician is troubleshooting a device after a driver update.\nWhich steps are reasonable? (Choose two.)",
+  "correct": [
+   "Roll back the driver",
+   "Check the maker's site"
+  ],
+  "wrong": [
+   "Delete the System32 folder",
+   "Disable all other devices",
+   "Reinstall every app"
+  ],
+  "ex": "Rolling back and checking for fixed drivers are standard steps."
+ },
+ {
+  "q": "Which of the following describes firmware compared to a driver?",
+  "correct": [
+   "Firmware runs on the device itself, not in the OS"
+  ],
+  "wrong": [
+   "Firmware runs only inside the operating system",
+   "Firmware is a type of text document",
+   "Firmware is a cloud service you subscribe to"
+  ],
+  "ex": "Firmware is stored on the hardware. Drivers run in the OS."
+ },
+ {
+  "q": "A printer has a known bug fixed by the manufacturer in a new version of the software inside the printer.\nWhich should be updated?",
+  "correct": [
+   "The printer firmware"
+  ],
+  "wrong": [
+   "The PC's display driver",
+   "The user's password",
+   "The printer's power cable"
+  ],
+  "ex": "Firmware updates fix bugs in the device's own software."
+ },
+ {
+  "q": "Which Windows feature can automatically install many drivers?",
+  "correct": [
+   "Windows Update"
+  ],
+  "wrong": [
+   "Device Manager",
+   "Task Scheduler",
+   "Disk Cleanup"
+  ],
+  "ex": "Windows Update delivers many drivers automatically."
+ },
+ {
+  "q": "After a clean Windows install, the PC has no network driver and can't get online.\nWhich is the BEST solution?",
+  "correct": [
+   "Bring the driver by USB"
+  ],
+  "wrong": [
+   "Wait for Windows Update to run",
+   "Restart the PC again",
+   "Reinstall Windows again"
+  ],
+  "ex": "Without network access, drivers must be brought in on removable media."
+ },
+ {
+  "q": "Which of the following describes a driver rollback?",
+  "correct": [
+   "Returning to the driver that was used before"
+  ],
+  "wrong": [
+   "Installing the newest beta driver from the web",
+   "Removing the device's hardware from the PC",
+   "Restoring all of the user's saved files"
+  ],
+  "ex": "Rollback reverts to the driver used before the last update."
+ },
+ {
+  "q": "A student is learning about drivers.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "They link OS and hardware",
+   "Bad ones can cause crashes"
+  ],
+  "wrong": [
+   "Drivers are only for printers",
+   "Drivers are never updated",
+   "Drivers exist only on Linux"
+  ],
+  "ex": "Drivers enable hardware and can cause instability if faulty."
+ },
+ {
+  "q": "An IT team wants to test driver updates before rolling them out to 300 PCs.\nWhich practice is BEST?",
+  "correct": [
+   "Test on a few PCs first"
+  ],
+  "wrong": [
+   "Install on all PCs at once",
+   "Never update drivers",
+   "Let users pick drivers"
+  ],
+  "ex": "Testing avoids widespread problems from bad drivers."
+ },
+ {
+  "q": "Which of the following is MOST likely a sign of a missing driver?",
+  "correct": [
+   "An \"Unknown device\" entry"
+  ],
+  "wrong": [
+   "A file opening in the wrong app",
+   "A slow website loading",
+   "A full system drive"
+  ],
+  "ex": "Unknown devices usually lack a driver."
+ },
+ {
+  "q": "A technician sees \"Unknown device\" in Device Manager but isn't sure what hardware it is.\nWhich detail helps identify it?",
+  "correct": [
+   "Its hardware ID"
+  ],
+  "wrong": [
+   "Its driver date",
+   "Its device name",
+   "Its resource usage"
+  ],
+  "ex": "Hardware IDs (vendor and device codes) identify the device."
+ },
+ {
+  "q": "Which of the following describes kernel-mode drivers?",
+  "correct": [
+   "Deep system access"
+  ],
+  "wrong": [
+   "Drivers that run in a browser",
+   "Drivers with limited access",
+   "Drivers stored in documents"
+  ],
+  "ex": "Kernel-mode drivers run with high privileges, so bugs can crash the system."
+ },
+ {
+  "q": "A technician is cleaning up after removing an old printer.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Remove the printer device",
+   "Remove its unused driver"
+  ],
+  "wrong": [
+   "Delete all user documents",
+   "Reformat the drive",
+   "Disable Windows Update"
+  ],
+  "ex": "Removing old devices and drivers avoids conflicts."
+ },
+ {
+  "q": "A laptop's touchpad stopped working after a Windows update, though the hardware is fine.\nWhich is the MOST likely cause?",
+  "correct": [
+   "An updated driver"
+  ],
+  "wrong": [
+   "A cracked screen",
+   "A full hard drive",
+   "A weak Wi-Fi signal"
+  ],
+  "ex": "Updates can replace drivers with incompatible versions."
+ },
+ {
+  "q": "Which macOS behavior BEST describes drivers on Macs?",
+  "correct": [
+   "Most drivers are already built into macOS"
+  ],
+  "wrong": [
+   "Every device needs a manual driver install",
+   "Macs can't use any printers at all",
+   "Macs can't use any USB devices at all"
+  ],
+  "ex": "macOS includes many drivers, and updates come with system updates."
+ },
+ {
+  "q": "A Linux user's new Wi-Fi adapter isn't detected, and the maker offers a kernel module.\nWhich BEST describes the module?",
+  "correct": [
+   "A driver for Linux"
+  ],
+  "wrong": [
+   "A web browser plugin",
+   "A shell script",
+   "A system service"
+  ],
+  "ex": "Linux drivers are often loadable kernel modules."
+ },
+ {
+  "q": "Which of the following describes a driver conflict?",
+  "correct": [
+   "Two drivers clashing over the same device"
+  ],
+  "wrong": [
+   "Two users sharing a single computer at once",
+   "Two files that have the same name",
+   "Two apps that are open at once"
+  ],
+  "ex": "Conflicting drivers can cause devices to fail."
+ },
+ {
+  "q": "A technician wants drivers to stay stable on lab PCs.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Use tested versions",
+   "Make restore points"
+  ],
+  "wrong": [
+   "Install beta drivers on all PCs",
+   "Disable all driver signing",
+   "Let students install drivers"
+  ],
+  "ex": "Tested drivers and restore points limit risk."
+ },
+ {
+  "q": "A webcam works in one app but shows \"No camera found\" in another.\nWhich should be checked FIRST?",
+  "correct": [
+   "The app's camera permissions"
+  ],
+  "wrong": [
+   "The webcam's driver file size",
+   "The USB port speed",
+   "Windows Update history"
+  ],
+  "ex": "Privacy settings can block apps from using the camera even with a working driver."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of driver updates?",
+  "correct": [
+   "Fixing bugs"
+  ],
+  "wrong": [
+   "Changing the desktop theme",
+   "Adding new hardware",
+   "Removing user accounts"
+  ],
+  "ex": "Updates improve stability, performance, and compatibility."
+ },
+ {
+  "q": "A game publisher recommends the latest graphics driver to fix a crash.\nWhere should the driver come from?",
+  "correct": [
+   "The GPU maker's site"
+  ],
+  "wrong": [
+   "A random forum link",
+   "An unknown email attachment",
+   "A pop-up ad"
+  ],
+  "ex": "Get drivers from official sources."
+ },
+ {
+  "q": "Which of the following is NOT a device that needs a driver?",
+  "correct": [
+   "A Word document"
+  ],
+  "wrong": [
+   "A scanner",
+   "A webcam",
+   "A network adapter"
+  ],
+  "ex": "Documents aren't hardware and don't need drivers."
+ },
+ {
+  "q": "A user plugs in a USB flash drive, and it appears in File Explorer immediately.\nWhich BEST explains why no driver install was needed?",
+  "correct": [
+   "A built-in OS driver"
+  ],
+  "wrong": [
+   "The drive has no data on it",
+   "The drive is encrypted",
+   "The drive uses Bluetooth"
+  ],
+  "ex": "Common devices like USB storage use built-in drivers."
+ },
+ {
+  "q": "Which of the following describes the \"Roll Back Driver\" button being grayed out?",
+  "correct": [
+   "No earlier driver version is saved to roll back to"
+  ],
+  "wrong": [
+   "The device is working perfectly right now",
+   "The device has no hardware installed in it",
+   "The operating system is not installed yet"
+  ],
+  "ex": "Rollback needs a previous driver version to return to."
+ },
+ {
+  "q": "A technician installs a new printer on a network.\nWhich items are typically needed? (Choose two.)",
+  "correct": [
+   "The printer driver",
+   "The printer's IP"
+  ],
+  "wrong": [
+   "The user's password",
+   "The printer's serial number",
+   "The print server's OS"
+  ],
+  "ex": "The driver and network location let PCs print to it."
+ },
+ {
+  "q": "A school's new interactive displays need special touch features that don't work with default drivers.\nWhich is the BEST step?",
+  "correct": [
+   "Install vendor drivers"
+  ],
+  "wrong": [
+   "Disable touch input",
+   "Run Disk Cleanup",
+   "Replace the HDMI cable"
+  ],
+  "ex": "Vendor drivers enable full features."
+ },
+ {
+  "q": "Which of the following BEST describes driver signing enforcement?",
+  "correct": [
+   "Blocking unsigned drivers"
+  ],
+  "wrong": [
+   "Blocking all USB devices",
+   "Blocking all Windows updates",
+   "Blocking all printers"
+  ],
+  "ex": "Windows enforces signed drivers to improve security and stability."
+ },
+ {
+  "q": "A technician needs to see which driver version a network adapter uses.\nWhere should she look?",
+  "correct": [
+   "Device Manager's Driver tab"
+  ],
+  "wrong": [
+   "The Recycle Bin's properties",
+   "Task Manager's Startup tab",
+   "Event Viewer's System log"
+  ],
+  "ex": "The Driver tab shows version, date, and provider."
+ },
+ {
+  "q": "A user's new USB headset has no sound until a companion app from the maker is installed.\nWhich does the companion package MOST likely include?",
+  "correct": [
+   "A device driver"
+  ],
+  "wrong": [
+   "A new web browser",
+   "A system restore point",
+   "A firmware backup"
+  ],
+  "ex": "Vendor packages often include drivers plus control software."
+ }
+]

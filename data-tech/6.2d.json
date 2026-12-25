@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes a digital certificate for a website?",
+  "correct": [
+   "Proof that a website really belongs to the named organization"
+  ],
+  "wrong": [
+   "A coupon that works at online stores",
+   "A record of the pages in your browser history",
+   "A list of passwords saved in the browser"
+  ],
+  "ex": "Certificates bind a domain to a public key."
+ },
+ {
+  "q": "Which of the following issues trusted website certificates?",
+  "correct": [
+   "A trusted certificate authority (CA) that verifies site owners"
+  ],
+  "wrong": [
+   "The user's own web browser on the PC",
+   "The local router provided by the ISP",
+   "The BIOS firmware on the user's computer"
+  ],
+  "ex": "CAs verify and sign certificates."
+ },
+ {
+  "q": "A browser shows a padlock icon next to a bank's URL.\nWhich does this indicate?",
+  "correct": [
+   "The connection to the site is using HTTPS"
+  ],
+  "wrong": [
+   "The website doesn't show any ads to visitors",
+   "The bank's website is offline right now",
+   "The page is loading from the browser cache"
+  ],
+  "ex": "The padlock means an encrypted, certificate-backed connection."
+ },
+ {
+  "q": "A browser displays \"Your connection is not private\" when visiting a store.\nWhich action is BEST?",
+  "correct": [
+   "Don't proceed"
+  ],
+  "wrong": [
+   "Enter card details",
+   "Disable warnings",
+   "Clear the cache"
+  ],
+  "ex": "Invalid certificates can signal attacks."
+ },
+ {
+  "q": "A trainer lists invalid certificate causes.\nWhich make a certificate invalid? (Choose two.)",
+  "correct": [
+   "It has expired",
+   "Domain name mismatch"
+  ],
+  "wrong": [
+   "The site loads quickly",
+   "The padlock is gray",
+   "The page has images"
+  ],
+  "ex": "Expired or mismatched certs fail validation."
+ },
+ {
+  "q": "Which of the following describes an expired certificate?",
+  "correct": [
+   "Past its valid date"
+  ],
+  "wrong": [
+   "Issued for a new site",
+   "Signed by a CA",
+   "Using strong encryption"
+  ],
+  "ex": "Certificates have validity periods."
+ },
+ {
+  "q": "Which of the following describes a self-signed certificate?",
+  "correct": [
+   "Not CA-signed"
+  ],
+  "wrong": [
+   "Public CA-signed",
+   "Always trusted",
+   "Bank-required"
+  ],
+  "ex": "Browsers don't trust self-signed certs by default."
+ },
+ {
+  "q": "A school's internal printer page shows a certificate warning because it uses a self-signed certificate.\nWhich BEST explains the warning?",
+  "correct": [
+   "No trusted CA"
+  ],
+  "wrong": [
+   "Broken printer",
+   "Page too large",
+   "Slow network"
+  ],
+  "ex": "Self-signed certs aren't in the trust store."
+ },
+ {
+  "q": "A certificate for \"shop.example.com\" is presented on \"login.example.net.\"\nWhich problem is this?",
+  "correct": [
+   "Name mismatch"
+  ],
+  "wrong": [
+   "Expired date",
+   "Strong encryption",
+   "Valid chain"
+  ],
+  "ex": "The domain doesn't match."
+ },
+ {
+  "q": "Which of the following describes HTTPS?",
+  "correct": [
+   "HTTP traffic that is encrypted using TLS between browser and site"
+  ],
+  "wrong": [
+   "HTTP traffic sent in plain text over port 80",
+   "A protocol used to transfer files between servers",
+   "A protocol used to send and receive email"
+  ],
+  "ex": "HTTPS uses TLS."
+ },
+ {
+  "q": "Which port does HTTPS typically use?",
+  "correct": [
+   "443"
+  ],
+  "wrong": [
+   "80",
+   "8080",
+   "110"
+  ],
+  "ex": "HTTP uses 80; HTTPS uses 443."
+ },
+ {
+  "q": "A user checks a site before shopping.\nWhich signs help? (Choose two.)",
+  "correct": [
+   "HTTPS in the URL",
+   "No certificate errors"
+  ],
+  "wrong": [
+   "Pop-up prize offers",
+   "Misspelled domain",
+   "Urgent countdown timers"
+  ],
+  "ex": "Valid HTTPS is a basic check."
+ },
+ {
+  "q": "Which of the following is TRUE about the padlock icon?",
+  "correct": [
+   "It doesn't prove that the site is honest"
+  ],
+  "wrong": [
+   "It proves that the site is honest and safe",
+   "It blocks all malware from the site",
+   "It hides your IP address from the website"
+  ],
+  "ex": "Scam sites can have valid certificates too."
+ },
+ {
+  "q": "A phishing site uses HTTPS with a valid certificate for \"amaz0n-deals.com.\"\nWhich statement is TRUE?",
+  "correct": [
+   "HTTPS isn't enough"
+  ],
+  "wrong": [
+   "The site is safe",
+   "It's really Amazon",
+   "Amazon is the CA"
+  ],
+  "ex": "Check the domain, not just the padlock."
+ },
+ {
+  "q": "Which of the following describes TLS?",
+  "correct": [
+   "A crypto protocol"
+  ],
+  "wrong": [
+   "A document file format",
+   "A printer port type",
+   "A Wi-Fi channel"
+  ],
+  "ex": "TLS secures HTTPS connections."
+ },
+ {
+  "q": "A user wants to view a site's certificate details.\nWhich action is BEST?",
+  "correct": [
+   "Click the padlock"
+  ],
+  "wrong": [
+   "Restart the PC",
+   "Open Device Manager",
+   "Clear history"
+  ],
+  "ex": "The padlock shows certificate info."
+ },
+ {
+  "q": "Which of the following describes a certificate chain?",
+  "correct": [
+   "Path to a root"
+  ],
+  "wrong": [
+   "A list of revoked certs",
+   "A list of cookies",
+   "A browser plug-in"
+  ],
+  "ex": "Intermediate certs link to a trusted root."
+ },
+ {
+  "q": "A site is missing its intermediate certificate, and some browsers show errors.\nWhich BEST explains this?",
+  "correct": [
+   "Broken chain"
+  ],
+  "wrong": [
+   "Fast loading",
+   "Good encryption",
+   "Valid domain"
+  ],
+  "ex": "Browsers can't build trust to a root."
+ },
+ {
+  "q": "A student lists safe browsing practices.\nWhich are safe? (Choose two.)",
+  "correct": [
+   "Heed warnings",
+   "Type known URLs"
+  ],
+  "wrong": [
+   "Click pop-up ads",
+   "Ignore browser updates",
+   "Download unknown files"
+  ],
+  "ex": "Warnings and direct URLs reduce risk."
+ },
+ {
+  "q": "Which of the following describes a root certificate store?",
+  "correct": [
+   "Trusted CA list"
+  ],
+  "wrong": [
+   "A download folder",
+   "A password list",
+   "A cookie jar"
+  ],
+  "ex": "Browsers and OSs ship with trusted roots."
+ },
+ {
+  "q": "A system clock is set to 2015, and many HTTPS sites show certificate errors.\nWhich fix is BEST?",
+  "correct": [
+   "Correct the clock"
+  ],
+  "wrong": [
+   "Reinstall the browser",
+   "Disable HTTPS",
+   "Clear the cookies"
+  ],
+  "ex": "Wrong dates make valid certs look invalid."
+ },
+ {
+  "q": "Which of the following describes mixed content?",
+  "correct": [
+   "An HTTPS page that also loads some items over HTTP"
+  ],
+  "wrong": [
+   "A web page that contains many embedded videos",
+   "A web page written in two different languages",
+   "A web page that shows a large number of ads"
+  ],
+  "ex": "Unencrypted elements weaken security."
+ },
+ {
+  "q": "A secure page loads some images over HTTP, and the padlock shows a warning.\nWhich issue is this?",
+  "correct": [
+   "Mixed content"
+  ],
+  "wrong": [
+   "Expired domain",
+   "Malware",
+   "DNS failure"
+  ],
+  "ex": "Not all parts are encrypted."
+ },
+ {
+  "q": "Which of the following describes a revoked certificate?",
+  "correct": [
+   "A certificate that was cancelled before its expiration date"
+  ],
+  "wrong": [
+   "A certificate the admin renewed a little early",
+   "A certificate that the site signed for itself",
+   "A certificate that will stay valid forever"
+  ],
+  "ex": "CAs revoke compromised certs."
+ },
+ {
+  "q": "A company's private key is stolen, so the CA cancels its certificate.\nWhich status does the certificate have?",
+  "correct": [
+   "Revoked"
+  ],
+  "wrong": [
+   "Renewed",
+   "Upgraded",
+   "Valid"
+  ],
+  "ex": "Revocation stops trust."
+ },
+ {
+  "q": "A browser shows a certificate warning.\nWhich responses are BEST? (Choose two.)",
+  "correct": [
+   "Leave the site",
+   "Report it"
+  ],
+  "wrong": [
+   "Click \"Proceed anyway\"",
+   "Enter your password",
+   "Disable the browser's checks"
+  ],
+  "ex": "Don't bypass warnings."
+ },
+ {
+  "q": "Which of the following describes a man-in-the-middle risk with invalid certificates?",
+  "correct": [
+   "Interception"
+  ],
+  "wrong": [
+   "Expired DNS records",
+   "Larger file downloads",
+   "Mixed content"
+  ],
+  "ex": "Attackers may present fake certs."
+ },
+ {
+  "q": "On public Wi-Fi, every site suddenly shows certificate errors.\nWhich is MOST likely?",
+  "correct": [
+   "Interception"
+  ],
+  "wrong": [
+   "A DNS outage",
+   "Normal behavior",
+   "Expired cookies"
+  ],
+  "ex": "Widespread errors suggest a MitM."
+ },
+ {
+  "q": "Which of the following describes Extended Validation (EV) certificates?",
+  "correct": [
+   "Stricter ID checks"
+  ],
+  "wrong": [
+   "Free self-signed certs",
+   "Expired certificates",
+   "Email-only certificates"
+  ],
+  "ex": "EV requires more organization verification."
+ },
+ {
+  "q": "A user wants to confirm a site really belongs to her bank.\nWhich check is BEST?",
+  "correct": [
+   "Check the domain"
+  ],
+  "wrong": [
+   "Look for a padlock",
+   "Check the page design",
+   "Read the reviews"
+  ],
+  "ex": "The exact domain matters."
+ },
+ {
+  "q": "Which of the following describes browser pop-up blockers?",
+  "correct": [
+   "Stop pop-ups"
+  ],
+  "wrong": [
+   "Block websites",
+   "Encrypt traffic",
+   "Faster Wi-Fi"
+  ],
+  "ex": "They reduce scam pop-ups."
+ },
+ {
+  "q": "A school sets browser policies.\nWhich improve safety? (Choose two.)",
+  "correct": [
+   "Automatic browser updates",
+   "Pop-up blocking"
+  ],
+  "wrong": [
+   "Disable certificate checks",
+   "Allow all extensions",
+   "Turn off safe browsing"
+  ],
+  "ex": "Keep browsers updated and restrictive."
+ },
+ {
+  "q": "Which of the following describes safe browsing warnings?",
+  "correct": [
+   "Bad-site alerts"
+  ],
+  "wrong": [
+   "Certificate expiry",
+   "Pop-up blocking",
+   "Download progress"
+  ],
+  "ex": "Browsers flag dangerous sites."
+ },
+ {
+  "q": "A browser shows a red \"Deceptive site ahead\" page.\nWhich action is BEST?",
+  "correct": [
+   "Go back"
+  ],
+  "wrong": [
+   "Continue anyway",
+   "Enter credentials",
+   "Download the file"
+  ],
+  "ex": "Heed the warning."
+ },
+ {
+  "q": "Which of the following BEST describes a certificate's validity period?",
+  "correct": [
+   "Valid dates"
+  ],
+  "wrong": [
+   "Key size",
+   "Issuer name",
+   "Serial number"
+  ],
+  "ex": "Certificates are valid only within dates."
+ },
+ {
+  "q": "An admin forgets to renew the company website certificate.\nWhich will visitors MOST likely see?",
+  "correct": [
+   "Expiry warning"
+  ],
+  "wrong": [
+   "Mixed content",
+   "Redirect loop",
+   "DNS error"
+  ],
+  "ex": "Browsers flag expired certs."
+ },
+ {
+  "q": "Which of the following describes HSTS?",
+  "correct": [
+   "Forces HTTPS"
+  ],
+  "wrong": [
+   "Hides the site",
+   "Blocks cookies",
+   "Speeds images"
+  ],
+  "ex": "HSTS tells browsers to use HTTPS only."
+ },
+ {
+  "q": "A user evaluates a link in an email.\nWhich checks help? (Choose two.)",
+  "correct": [
+   "Hover over it",
+   "Spot typos"
+  ],
+  "wrong": [
+   "Trust any padlock",
+   "Trust shortened links",
+   "Trust urgent wording"
+  ],
+  "ex": "Inspect destinations carefully."
+ },
+ {
+  "q": "Which of the following describes typosquatting?",
+  "correct": [
+   "Look-alike domains"
+  ],
+  "wrong": [
+   "DNS cache poisoning",
+   "Search engine spam",
+   "URL shortening"
+  ],
+  "ex": "Attackers register similar names."
+ },
+ {
+  "q": "A user accidentally visits \"gooogle.com\" and sees a fake login page.\nWhich technique is this?",
+  "correct": [
+   "Typosquatting"
+  ],
+  "wrong": [
+   "Whaling attack",
+   "Tailgating",
+   "Baiting attack"
+  ],
+  "ex": "Misspelled domains trap users."
+ },
+ {
+  "q": "Which of the following describes downloading from HTTP vs. HTTPS?",
+  "correct": [
+   "HTTP can be altered"
+  ],
+  "wrong": [
+   "HTTP is always safer",
+   "Both are encrypted",
+   "HTTPS is unencrypted"
+  ],
+  "ex": "Plain HTTP can be tampered with in transit."
+ },
+ {
+  "q": "A download page offers the same file over HTTP and HTTPS.\nWhich option is BEST?",
+  "correct": [
+   "The HTTPS link"
+  ],
+  "wrong": [
+   "The HTTP link",
+   "Either is the same",
+   "Neither works"
+  ],
+  "ex": "HTTPS protects integrity in transit."
+ },
+ {
+  "q": "Which of the following describes the browser cache?",
+  "correct": [
+   "Stored site files"
+  ],
+  "wrong": [
+   "Saved passwords only",
+   "A virus list",
+   "A firewall rule"
+  ],
+  "ex": "Caches speed up repeat visits."
+ },
+ {
+  "q": "A student lists certificate fields.\nWhich are certificate fields? (Choose two.)",
+  "correct": [
+   "Issuer",
+   "Valid dates"
+  ],
+  "wrong": [
+   "Password",
+   "Browser version",
+   "User's IP address"
+  ],
+  "ex": "Certs list issuer, subject, dates, key."
+ },
+ {
+  "q": "A user sees an \"Issued to: localhost\" certificate on a public shopping site.\nWhich conclusion is BEST?",
+  "correct": [
+   "Don't trust it"
+  ],
+  "wrong": [
+   "It's normal",
+   "It's self-signed by design",
+   "It's an EV cert"
+  ],
+  "ex": "Mismatched subjects are suspicious."
+ },
+ {
+  "q": "Which of the following describes a certificate's public key?",
+  "correct": [
+   "Shared key"
+  ],
+  "wrong": [
+   "A secret password",
+   "A user PIN code",
+   "A Wi-Fi network key"
+  ],
+  "ex": "The public key is shared openly."
+ },
+ {
+  "q": "A coworker says the padlock means a site can't be a scam.\nWhich correction is BEST?",
+  "correct": [
+   "Only encryption"
+  ],
+  "wrong": [
+   "He is correct",
+   "Padlocks block malware",
+   "Padlocks verify reviews"
+  ],
+  "ex": "Encryption isn't trustworthiness."
+ },
+ {
+  "q": "Which of the following BEST summarizes certificate safety?",
+  "correct": [
+   "Valid + right domain"
+  ],
+  "wrong": [
+   "Any padlock is safe",
+   "Ignore all warnings",
+   "HTTP is fine for logins"
+  ],
+  "ex": "Check both validity and domain."
+ },
+ {
+  "q": "A login page uses plain HTTP.\nWhich risk applies?",
+  "correct": [
+   "Sniffed logins"
+  ],
+  "wrong": [
+   "Certificate errors",
+   "Mixed content",
+   "Expired cookies"
+  ],
+  "ex": "Unencrypted logins can be sniffed."
+ },
+ {
+  "q": "Which of the following describes certificate pinning?",
+  "correct": [
+   "Known certs only"
+  ],
+  "wrong": [
+   "Pin a cert to a wall",
+   "Print certificates",
+   "Share certificates"
+  ],
+  "ex": "Apps reject unexpected certs."
+ }
+]

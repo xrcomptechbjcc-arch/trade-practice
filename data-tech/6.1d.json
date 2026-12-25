@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes single-factor authentication?",
+  "correct": [
+   "Using just one type of proof, such as a password"
+  ],
+  "wrong": [
+   "Using two different types of proof at login",
+   "Using one login to reach many different apps",
+   "Using no login at all to reach the system"
+  ],
+  "ex": "For example, a password alone."
+ },
+ {
+  "q": "Which of the following BEST describes multifactor authentication (MFA)?",
+  "correct": [
+   "Using two or more different types of factors to sign in"
+  ],
+  "wrong": [
+   "Typing two different passwords one after the other",
+   "Typing the same password twice to confirm it",
+   "Using one login for every site on the web"
+  ],
+  "ex": "MFA combines different factor categories."
+ },
+ {
+  "q": "As an authentication method, which of the following BEST describes single sign-on (SSO)?",
+  "correct": [
+   "One login, many apps"
+  ],
+  "wrong": [
+   "One app, many logins",
+   "Two factors every time",
+   "No password at all"
+  ],
+  "ex": "SSO lets users access multiple systems after one authentication."
+ },
+ {
+  "q": "A user signs in with a password and then enters a code from an authenticator app.\nWhich authentication type is this?",
+  "correct": [
+   "MFA"
+  ],
+  "wrong": [
+   "Single-factor",
+   "SSO",
+   "Anonymous"
+  ],
+  "ex": "Something you know plus something you have."
+ },
+ {
+  "q": "An employee logs in to the company portal once and can open email, HR, and payroll without new logins.\nWhich technology is this?",
+  "correct": [
+   "SSO"
+  ],
+  "wrong": [
+   "MFA",
+   "VPN",
+   "Firewall"
+  ],
+  "ex": "SSO shares one authentication across apps."
+ },
+ {
+  "q": "A website asks for a password and then a second password.\nWhich BEST describes this?",
+  "correct": [
+   "Single-factor"
+  ],
+  "wrong": [
+   "Multifactor",
+   "Biometric login",
+   "Single sign-on"
+  ],
+  "ex": "Two passwords are the same factor type."
+ },
+ {
+  "q": "A trainer lists authentication factor categories.\nWhich are factor categories? (Choose two.)",
+  "correct": [
+   "Something you know",
+   "Something you have"
+  ],
+  "wrong": [
+   "Something you print",
+   "Something you email",
+   "Something you delete"
+  ],
+  "ex": "Know, have, are (plus somewhere you are, something you do)."
+ },
+ {
+  "q": "Which factor type is a fingerprint?",
+  "correct": [
+   "Something you are"
+  ],
+  "wrong": [
+   "Something you know",
+   "Something you have",
+   "Somewhere you are"
+  ],
+  "ex": "Biometrics are inherence factors."
+ },
+ {
+  "q": "Which factor type is a PIN?",
+  "correct": [
+   "Something you know"
+  ],
+  "wrong": [
+   "Something you have",
+   "Something you are",
+   "Something you do"
+  ],
+  "ex": "Memorized secrets are knowledge factors."
+ },
+ {
+  "q": "Which factor type is a smart card?",
+  "correct": [
+   "Something you have"
+  ],
+  "wrong": [
+   "Something you know",
+   "Something you are",
+   "Somewhere you are"
+  ],
+  "ex": "Physical tokens are possession factors."
+ },
+ {
+  "q": "A bank login requires a password and a fingerprint.\nHow many factor types are used?",
+  "correct": [
+   "Two"
+  ],
+  "wrong": [
+   "One",
+   "Three",
+   "Zero"
+  ],
+  "ex": "Knowledge plus inherence."
+ },
+ {
+  "q": "An ATM requires a bank card and a PIN.\nWhich BEST describes this?",
+  "correct": [
+   "MFA"
+  ],
+  "wrong": [
+   "Single-factor",
+   "SSO",
+   "Open access"
+  ],
+  "ex": "Card (have) plus PIN (know)."
+ },
+ {
+  "q": "A user picks a second factor.\nWhich are possession factors? (Choose two.)",
+  "correct": [
+   "Security key",
+   "Phone app"
+  ],
+  "wrong": [
+   "Mother's maiden name",
+   "A fingerprint scan",
+   "A memorized PIN code"
+  ],
+  "ex": "Devices you hold are \"something you have.\""
+ },
+ {
+  "q": "Which of the following is a benefit of MFA?",
+  "correct": [
+   "A stolen password alone isn't enough to sign in"
+  ],
+  "wrong": [
+   "Users never need to type passwords again",
+   "Logins become instant for every single user",
+   "Accounts can never be locked out by mistake"
+  ],
+  "ex": "Attackers need more than one factor."
+ },
+ {
+  "q": "An attacker steals a user's password, but the account also requires a phone prompt.\nWhich control blocks the attacker?",
+  "correct": [
+   "MFA"
+  ],
+  "wrong": [
+   "A longer username",
+   "Password history",
+   "Account lockout"
+  ],
+  "ex": "The second factor stops password-only attacks."
+ },
+ {
+  "q": "Which of the following is a risk of SSO?",
+  "correct": [
+   "One stolen login can expose many apps at once"
+  ],
+  "wrong": [
+   "Users have too many passwords to remember",
+   "Logins become much slower every single time",
+   "Access to the apps is never logged"
+  ],
+  "ex": "A compromised SSO login opens all linked apps."
+ },
+ {
+  "q": "A company uses SSO and wants to reduce the risk of one stolen password exposing every app.\nWhich addition is BEST?",
+  "correct": [
+   "Require MFA"
+  ],
+  "wrong": [
+   "Disable logging",
+   "Share passwords",
+   "Remove timeouts"
+  ],
+  "ex": "MFA protects the single entry point."
+ },
+ {
+  "q": "Which of the following is a benefit of SSO for users?",
+  "correct": [
+   "Fewer passwords"
+  ],
+  "wrong": [
+   "More logins",
+   "More resets",
+   "Longer logins"
+  ],
+  "ex": "One login reduces password fatigue."
+ },
+ {
+  "q": "A school evaluates SSO.\nWhich are SSO benefits? (Choose two.)",
+  "correct": [
+   "Fewer help desk resets",
+   "Easier user experience"
+  ],
+  "wrong": [
+   "More passwords to track",
+   "Separate logins per app",
+   "No need for any security"
+  ],
+  "ex": "SSO simplifies access and support."
+ },
+ {
+  "q": "Which of the following is \"somewhere you are\"?",
+  "correct": [
+   "A GPS location check that confirms the user's country"
+  ],
+  "wrong": [
+   "A password typed in at the login screen",
+   "A hardware token that is plugged into USB",
+   "A face scan done by the laptop camera"
+  ],
+  "ex": "Location can be an authentication factor."
+ },
+ {
+  "q": "A login is blocked because it comes from a country where the company has no staff.\nWhich factor is being used?",
+  "correct": [
+   "Location"
+  ],
+  "wrong": [
+   "Knowledge",
+   "Possession",
+   "Inherence"
+  ],
+  "ex": "Geolocation restricts access."
+ },
+ {
+  "q": "Which of the following is \"something you do\"?",
+  "correct": [
+   "Typing rhythm"
+  ],
+  "wrong": [
+   "A password",
+   "A smart card",
+   "A retina scan"
+  ],
+  "ex": "Behavioral patterns are \"something you do.\""
+ },
+ {
+  "q": "A user receives a texted code after entering a password.\nWhich factor does the texted code represent?",
+  "correct": [
+   "Something you have"
+  ],
+  "wrong": [
+   "Something you know",
+   "Something you are",
+   "Somewhere you are"
+  ],
+  "ex": "The phone receiving the code is a possession factor."
+ },
+ {
+  "q": "Which of the following is considered the STRONGEST second factor?",
+  "correct": [
+   "A hardware key"
+  ],
+  "wrong": [
+   "An SMS text code",
+   "A security question",
+   "A second password"
+  ],
+  "ex": "Hardware keys resist phishing and SIM swaps."
+ },
+ {
+  "q": "An attacker hijacks a victim's phone number to receive SMS codes.\nWhich attack is this?",
+  "correct": [
+   "SIM swapping"
+  ],
+  "wrong": [
+   "Shoulder surfing",
+   "Tailgating",
+   "Dumpster diving"
+  ],
+  "ex": "SIM swaps redirect texts to the attacker."
+ },
+ {
+  "q": "A security team ranks MFA methods.\nWhich are stronger than SMS codes? (Choose two.)",
+  "correct": [
+   "Authenticator apps",
+   "Hardware keys"
+  ],
+  "wrong": [
+   "Security questions",
+   "Email reminders",
+   "Password hints"
+  ],
+  "ex": "Apps and keys resist interception better."
+ },
+ {
+  "q": "Which of the following describes a security question as a factor?",
+  "correct": [
+   "Something you know"
+  ],
+  "wrong": [
+   "Something you have",
+   "Something you are",
+   "Something you do"
+  ],
+  "ex": "Answers are memorized knowledge."
+ },
+ {
+  "q": "A login asks for a password and a security question.\nWhich BEST describes this?",
+  "correct": [
+   "Single-factor"
+  ],
+  "wrong": [
+   "Multifactor",
+   "Biometric",
+   "SSO"
+  ],
+  "ex": "Both are knowledge factors."
+ },
+ {
+  "q": "Which of the following describes a one-time password (OTP)?",
+  "correct": [
+   "A code that can be used only one time"
+  ],
+  "wrong": [
+   "A password that is used forever and never changes",
+   "A password shared by an entire team",
+   "A default password set for admin accounts"
+  ],
+  "ex": "OTPs expire after one use or a short time."
+ },
+ {
+  "q": "An authenticator app shows a 6-digit code that changes every 30 seconds.\nWhich type of code is this?",
+  "correct": [
+   "A TOTP"
+  ],
+  "wrong": [
+   "A static PIN",
+   "A master password",
+   "A Wi-Fi key"
+  ],
+  "ex": "Time-based one-time passwords rotate."
+ },
+ {
+  "q": "Which of the following describes push-notification MFA?",
+  "correct": [
+   "Approving a sign-in request with a tap on your phone"
+  ],
+  "wrong": [
+   "Typing a long password into the login box",
+   "Scanning a barcode label on an ID badge",
+   "Inserting a floppy disk that holds a key"
+  ],
+  "ex": "The user taps approve on a trusted device."
+ },
+ {
+  "q": "A user gets repeated MFA push prompts she didn't request.\nWhich action is BEST?",
+  "correct": [
+   "Deny and report"
+  ],
+  "wrong": [
+   "Approve to stop them",
+   "Turn off her phone",
+   "Ignore forever"
+  ],
+  "ex": "Unrequested prompts signal an attack."
+ },
+ {
+  "q": "A student lists biometric methods.\nWhich are biometrics? (Choose two.)",
+  "correct": [
+   "Face scan",
+   "Iris scan"
+  ],
+  "wrong": [
+   "A smart card",
+   "A PIN code",
+   "A key fob"
+  ],
+  "ex": "Biometrics measure body traits."
+ },
+ {
+  "q": "Which of the following describes federated identity?",
+  "correct": [
+   "Trust across organizations"
+  ],
+  "wrong": [
+   "One password per website",
+   "Logging in with no identity",
+   "A local-only account"
+  ],
+  "ex": "Federation lets one identity work across partners."
+ },
+ {
+  "q": "A website offers \"Sign in with Google.\"\nWhich concept does this use?",
+  "correct": [
+   "Federated SSO"
+  ],
+  "wrong": [
+   "Single-factor PINs",
+   "Local accounts only",
+   "Anonymous access"
+  ],
+  "ex": "An external identity provider handles login."
+ },
+ {
+  "q": "Which of the following BEST describes passwordless login?",
+  "correct": [
+   "No typed password"
+  ],
+  "wrong": [
+   "No security at all",
+   "No user account",
+   "No device needed"
+  ],
+  "ex": "Uses keys, biometrics, or links instead."
+ },
+ {
+  "q": "A user signs in by touching a fingerprint reader tied to a passkey.\nWhich BEST describes this?",
+  "correct": [
+   "Passwordless login"
+  ],
+  "wrong": [
+   "Shared credentials",
+   "Guest access",
+   "Open Wi-Fi"
+  ],
+  "ex": "Passkeys replace passwords with cryptographic keys."
+ },
+ {
+  "q": "An admin enables MFA for remote users.\nWhich combinations are true MFA? (Choose two.)",
+  "correct": [
+   "Password + hardware key",
+   "PIN + fingerprint"
+  ],
+  "wrong": [
+   "Password + security question",
+   "PIN + second PIN",
+   "Two security questions"
+  ],
+  "ex": "True MFA uses different categories."
+ },
+ {
+  "q": "Which of the following is a drawback of biometrics?",
+  "correct": [
+   "Can't be changed"
+  ],
+  "wrong": [
+   "Easy to forget",
+   "Easy to share",
+   "Easy to write down"
+  ],
+  "ex": "A compromised fingerprint can't be reset."
+ },
+ {
+  "q": "A user loses her phone with the authenticator app.\nWhich prepared step helps her regain access?",
+  "correct": [
+   "Backup codes"
+  ],
+  "wrong": [
+   "Password hints",
+   "Security questions",
+   "Her email"
+  ],
+  "ex": "Recovery codes restore MFA access."
+ },
+ {
+  "q": "Which of the following describes adaptive authentication?",
+  "correct": [
+   "Risk-based prompts"
+  ],
+  "wrong": [
+   "Same prompt always",
+   "No prompts ever",
+   "Random lockouts"
+  ],
+  "ex": "Unusual logins get extra checks."
+ },
+ {
+  "q": "A user logging in from a new device is asked for an extra code; at home she isn't.\nWhich approach is this?",
+  "correct": [
+   "Adaptive MFA"
+  ],
+  "wrong": [
+   "Single-factor only",
+   "Anonymous login",
+   "Shared accounts"
+  ],
+  "ex": "Context changes the required checks."
+ },
+ {
+  "q": "Which of the following is MOST important to protect when SSO is used?",
+  "correct": [
+   "The SSO account"
+  ],
+  "wrong": [
+   "The guest account",
+   "The local cache",
+   "The browser history"
+  ],
+  "ex": "It's the key to every linked app."
+ },
+ {
+  "q": "A trainer explains SSO.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "One login opens many apps",
+   "MFA strengthens SSO"
+  ],
+  "wrong": [
+   "SSO requires many passwords",
+   "SSO removes all risk",
+   "SSO blocks every app"
+  ],
+  "ex": "SSO is convenient but should be protected."
+ },
+ {
+  "q": "A shop's register requires only a 4-digit PIN to process refunds.\nWhich improvement is BEST?",
+  "correct": [
+   "Add MFA"
+  ],
+  "wrong": [
+   "Shorten the PIN",
+   "Share the PIN",
+   "Post the PIN"
+  ],
+  "ex": "Refunds are sensitive enough for MFA."
+ },
+ {
+  "q": "Which of the following describes a smart card login?",
+  "correct": [
+   "Card plus PIN"
+  ],
+  "wrong": [
+   "Card only always",
+   "PIN only always",
+   "No credentials"
+  ],
+  "ex": "Smart cards usually pair with a PIN."
+ },
+ {
+  "q": "A military base requires a CAC card and PIN at every workstation.\nWhich BEST describes this?",
+  "correct": [
+   "MFA"
+  ],
+  "wrong": [
+   "Single-factor",
+   "SSO only",
+   "Open access"
+  ],
+  "ex": "Card and PIN are two categories."
+ },
+ {
+  "q": "Which of the following is NOT an authentication factor category?",
+  "correct": [
+   "Something you ate"
+  ],
+  "wrong": [
+   "Something you know",
+   "Something you have",
+   "Something you are"
+  ],
+  "ex": "Eating isn't a factor category."
+ },
+ {
+  "q": "An office wants staff to stop writing many passwords on sticky notes.\nWhich approach helps MOST?",
+  "correct": [
+   "SSO"
+  ],
+  "wrong": [
+   "More passwords",
+   "Shorter timeouts",
+   "Shared logins"
+  ],
+  "ex": "Fewer passwords reduce note-writing."
+ },
+ {
+  "q": "Which of the following describes a hardware token?",
+  "correct": [
+   "A code-making device"
+  ],
+  "wrong": [
+   "A printed password list",
+   "A shared Wi-Fi key",
+   "A biometric scanner"
+  ],
+  "ex": "Tokens generate or hold credentials."
+ }
+]

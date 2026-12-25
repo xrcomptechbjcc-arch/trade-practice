@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes the char data type?",
+  "correct": [
+   "A single character"
+  ],
+  "wrong": [
+   "A whole sentence of many characters",
+   "A whole number with no decimal point",
+   "A true or false value only"
+  ],
+  "ex": "A char holds one letter, digit, or symbol."
+ },
+ {
+  "q": "A survey form stores a single letter answer: A, B, C, or D.\nWhich data type fits BEST?",
+  "correct": [
+   "Char"
+  ],
+  "wrong": [
+   "String of many words",
+   "Floating-point number",
+   "Boolean true/false"
+  ],
+  "ex": "One letter fits a char."
+ },
+ {
+  "q": "A student lists values that fit the char type.\nWhich are valid char values? (Choose two.)",
+  "correct": [
+   "'Y'",
+   "'7'"
+  ],
+  "wrong": [
+   "\"Yes please\"",
+   "3.14159",
+   "\"Hello world\""
+  ],
+  "ex": "A char holds exactly one character, including a digit like '7'."
+ },
+ {
+  "q": "Which of the following is MOST likely stored as a char?",
+  "correct": [
+   "A middle initial"
+  ],
+  "wrong": [
+   "A full street address",
+   "A bank account balance",
+   "A list of student names"
+  ],
+  "ex": "A middle initial is one character."
+ },
+ {
+  "q": "Which of the following describes how a char is commonly written in many languages?",
+  "correct": [
+   "Written inside single quotes, as in 'A'"
+  ],
+  "wrong": [
+   "Written inside double quotes, as in \"Apple\"",
+   "Written inside square brackets, as in [A]",
+   "Written inside angle brackets, as in <A>"
+  ],
+  "ex": "Many languages use single quotes for chars."
+ },
+ {
+  "q": "A program stores 'M' or 'F' for a size code on a uniform order form.\nWhich data type is BEST?",
+  "correct": [
+   "Char"
+  ],
+  "wrong": [
+   "Integer number",
+   "Float number",
+   "Array of strings"
+  ],
+  "ex": "A one-letter code fits a char."
+ },
+ {
+  "q": "Which of the following describes ASCII?",
+  "correct": [
+   "A character-number code"
+  ],
+  "wrong": [
+   "A worldwide character set",
+   "An image compression format",
+   "A database query language"
+  ],
+  "ex": "ASCII assigns numbers to characters, like 65 for 'A'."
+ },
+ {
+  "q": "A student learns that the letter 'A' is stored as 65 in memory.\nWhich encoding does this describe?",
+  "correct": [
+   "ASCII"
+  ],
+  "wrong": [
+   "HTML",
+   "SQL",
+   "Base64 images"
+  ],
+  "ex": "In ASCII, 'A' is 65."
+ },
+ {
+  "q": "Which of the following describes Unicode?",
+  "correct": [
+   "A worldwide character set"
+  ],
+  "wrong": [
+   "A single 7-bit English code",
+   "An image file format",
+   "A protocol for sending email"
+  ],
+  "ex": "Unicode covers characters from most writing systems, plus emoji."
+ },
+ {
+  "q": "A developer supports names in many languages.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Unicode covers many scripts",
+   "ASCII is basic English"
+  ],
+  "wrong": [
+   "ASCII includes every language",
+   "Unicode supports only numbers",
+   "Neither supports letters"
+  ],
+  "ex": "ASCII is limited; Unicode is broad."
+ },
+ {
+  "q": "An app shows garbled symbols when users type names with accents like \"José.\"\nWhich is the MOST likely fix?",
+  "correct": [
+   "Use UTF-8"
+  ],
+  "wrong": [
+   "Use ASCII",
+   "Use a float",
+   "Use a Boolean"
+  ],
+  "ex": "UTF-8 handles accented characters."
+ },
+ {
+  "q": "Which of the following describes UTF-8?",
+  "correct": [
+   "A common Unicode encoding"
+  ],
+  "wrong": [
+   "A type of USB connector",
+   "A wireless security protocol",
+   "A disk partition style"
+  ],
+  "ex": "UTF-8 is widely used for text on the web."
+ },
+ {
+  "q": "Which of the following describes the difference between '5' as a char and 5 as an integer?",
+  "correct": [
+   "One is a text character, and one is a number"
+  ],
+  "wrong": [
+   "Both of them are the same value",
+   "Both of them are stored as Boolean values",
+   "Both of them are stored as floats"
+  ],
+  "ex": "'5' is a character; 5 is numeric."
+ },
+ {
+  "q": "A program adds '5' + 1 and gets an unexpected result instead of 6.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The '5' is stored as text, not a number"
+  ],
+  "wrong": [
+   "The variable is actually a Boolean value",
+   "The 5 is being stored as a float",
+   "Integers can't be added together at all"
+  ],
+  "ex": "Characters must be converted to numbers for math."
+ },
+ {
+  "q": "Which of the following is NOT a valid single char?",
+  "correct": [
+   "\"Hi\""
+  ],
+  "wrong": [
+   "'H' (a letter)",
+   "'!' (a symbol)",
+   "'9' (a digit)"
+  ],
+  "ex": "\"Hi\" has two characters."
+ },
+ {
+  "q": "A student lists examples of single characters.\nWhich are single characters? (Choose two.)",
+  "correct": [
+   "'?'",
+   "'z'"
+  ],
+  "wrong": [
+   "\"zip\"",
+   "\"??\"",
+   "12.5"
+  ],
+  "ex": "Each char holds one symbol."
+ },
+ {
+  "q": "Which of the following describes how much memory a basic ASCII char uses?",
+  "correct": [
+   "About 1 byte"
+  ],
+  "wrong": [
+   "About 1 kilobyte",
+   "About 1 megabyte",
+   "About 1 gigabyte"
+  ],
+  "ex": "An ASCII character typically uses one byte."
+ },
+ {
+  "q": "A teacher asks how many characters fit in 10 bytes using basic ASCII.\nWhich is the BEST answer?",
+  "correct": [
+   "10"
+  ],
+  "wrong": [
+   "1",
+   "80",
+   "1,000"
+  ],
+  "ex": "Each ASCII char uses one byte."
+ },
+ {
+  "q": "Which of the following describes a char compared to a string?",
+  "correct": [
+   "A char is one character; a string is a sequence"
+  ],
+  "wrong": [
+   "A string is one character; a char is many",
+   "They are both stored as whole numbers",
+   "They are both true or false values"
+  ],
+  "ex": "Strings are sequences of characters."
+ },
+ {
+  "q": "A game stores which key the player pressed: W, A, S, or D.\nWhich data type is BEST?",
+  "correct": [
+   "Char"
+  ],
+  "wrong": [
+   "Float",
+   "Boolean",
+   "Array of numbers"
+  ],
+  "ex": "A single key fits a char."
+ },
+ {
+  "q": "A programmer validates a yes/no prompt that accepts 'Y' or 'N'.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "It can be a char",
+   "Compare it to 'Y'"
+  ],
+  "wrong": [
+   "The input must be a float",
+   "The input must be an array",
+   "The input can't be compared"
+  ],
+  "ex": "Single-letter answers can be stored and compared as chars."
+ },
+ {
+  "q": "Which of the following describes a special character?",
+  "correct": [
+   "A symbol like @"
+  ],
+  "wrong": [
+   "A capital letter only",
+   "A number only",
+   "A blank space only"
+  ],
+  "ex": "Special characters are symbols beyond letters and digits."
+ },
+ {
+  "q": "A password rule requires at least one special character.\nWhich of the following meets the rule?",
+  "correct": [
+   "'#'"
+  ],
+  "wrong": [
+   "'b'",
+   "'K'",
+   "'4'"
+  ],
+  "ex": "# is a special character."
+ },
+ {
+  "q": "Which of the following describes an escape character like \\n?",
+  "correct": [
+   "A special code, such as a newline, inside text"
+  ],
+  "wrong": [
+   "A key that exits every program at once",
+   "A file that escapes from a folder",
+   "A virus that escapes the antivirus scanner"
+  ],
+  "ex": "\\n represents a new line in many languages."
+ },
+ {
+  "q": "A program prints \"Line1\\nLine2\" and the output appears on two lines.\nWhich BEST explains this?",
+  "correct": [
+   "\\n is the newline character, which starts a new line"
+  ],
+  "wrong": [
+   "\\n is the code for a tab character",
+   "\\n is a marker for a null value",
+   "\\n ends the whole program right away"
+  ],
+  "ex": "\\n inserts a line break."
+ },
+ {
+  "q": "Which of the following BEST describes case sensitivity with chars?",
+  "correct": [
+   "'a' and 'A' are treated as different characters"
+  ],
+  "wrong": [
+   "'a' and 'A' are always treated as equal",
+   "Chars have no uppercase or lowercase at all",
+   "Case only matters when you store numbers"
+  ],
+  "ex": "Uppercase and lowercase have different codes."
+ },
+ {
+  "q": "A program checks if input == 'y', but the user typed 'Y' and the check failed.\nWhich is the BEST fix?",
+  "correct": [
+   "Lowercase the input"
+  ],
+  "wrong": [
+   "Replace the keyboard",
+   "Restart the computer",
+   "Use a float instead"
+  ],
+  "ex": "Normalizing case avoids mismatches."
+ },
+ {
+  "q": "A student lists char-related concepts.\nWhich are related to chars? (Choose two.)",
+  "correct": [
+   "ASCII codes",
+   "Unicode"
+  ],
+  "wrong": [
+   "Floating-point decimals",
+   "Database joins",
+   "CPU registers only"
+  ],
+  "ex": "ASCII and Unicode define character codes."
+ },
+ {
+  "q": "Which of the following data types would store the single grade letter 'B'?",
+  "correct": [
+   "Char"
+  ],
+  "wrong": [
+   "Integer",
+   "Float",
+   "Boolean"
+  ],
+  "ex": "One letter is a char."
+ },
+ {
+  "q": "A shipping system uses one-letter codes for priority: H, M, or L.\nWhich data type is MOST efficient?",
+  "correct": [
+   "Char"
+  ],
+  "wrong": [
+   "String array",
+   "Float",
+   "Double"
+  ],
+  "ex": "One letter fits a char."
+ },
+ {
+  "q": "Which of the following describes the char type in Python?",
+  "correct": [
+   "It uses 1-char strings"
+  ],
+  "wrong": [
+   "Python stores chars as floats",
+   "Python stores chars as Booleans",
+   "Python can't store letters"
+  ],
+  "ex": "Python has no separate char type; single characters are strings of length 1."
+ },
+ {
+  "q": "A Java program declares char initial = 'K';\nWhich value does initial hold?",
+  "correct": [
+   "The character K"
+  ],
+  "wrong": [
+   "The number 0",
+   "The word \"initial\"",
+   "The value true"
+  ],
+  "ex": "The variable holds 'K'."
+ },
+ {
+  "q": "Which of the following describes a whitespace character?",
+  "correct": [
+   "A space or tab"
+  ],
+  "wrong": [
+   "A null character",
+   "A newline only",
+   "A Unicode emoji"
+  ],
+  "ex": "Whitespace characters create spacing."
+ },
+ {
+  "q": "A developer trims user input.\nWhich characters are whitespace? (Choose two.)",
+  "correct": [
+   "Space",
+   "Tab"
+  ],
+  "wrong": [
+   "'A' (letter)",
+   "'7' (digit)",
+   "'#' (symbol)"
+  ],
+  "ex": "Spaces and tabs are whitespace."
+ },
+ {
+  "q": "A login fails because the user typed a space after her username.\nWhich fix helps?",
+  "correct": [
+   "Trim the input"
+  ],
+  "wrong": [
+   "Add more spaces",
+   "Use a float type",
+   "Restart the router"
+  ],
+  "ex": "Trimming removes extra spaces."
+ },
+ {
+  "q": "Which of the following is NOT a char type example?",
+  "correct": [
+   "42.0"
+  ],
+  "wrong": [
+   "'x' (a letter)",
+   "'$' (a symbol)",
+   "'0' (a digit)"
+  ],
+  "ex": "42.0 is a floating-point number."
+ },
+ {
+  "q": "A teacher stores a seat row letter like 'G' for each student.\nWhich data type is BEST?",
+  "correct": [
+   "Char"
+  ],
+  "wrong": [
+   "Float",
+   "Boolean",
+   "Integer"
+  ],
+  "ex": "A single letter fits a char."
+ },
+ {
+  "q": "Which of the following describes converting a char to its numeric code?",
+  "correct": [
+   "Getting its code value"
+  ],
+  "wrong": [
+   "Deleting the char permanently",
+   "Printing the char on paper",
+   "Encrypting the char forever"
+  ],
+  "ex": "Functions like ord() return a character's code."
+ },
+ {
+  "q": "A program needs to check whether a character is a digit.\nWhich approach is BEST?",
+  "correct": [
+   "Use isdigit()"
+  ],
+  "wrong": [
+   "Ask the user to restart",
+   "Convert it to Boolean",
+   "Store it as a float"
+  ],
+  "ex": "Many languages have functions like isdigit()."
+ },
+ {
+  "q": "A student compares char values.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "'A' comes before 'B'",
+   "Chars can be compared"
+  ],
+  "wrong": [
+   "Chars can't be compared",
+   "'A' and 'a' are identical",
+   "Chars are always floats"
+  ],
+  "ex": "Character codes allow comparisons and sorting."
+ },
+ {
+  "q": "Which of the following describes a null character?",
+  "correct": [
+   "Code 0 (\\0)"
+  ],
+  "wrong": [
+   "The letter N",
+   "A space character",
+   "The number 100"
+  ],
+  "ex": "The null character (\\0) often marks the end of strings in C."
+ },
+ {
+  "q": "A C program marks the end of text with a special character with code 0.\nWhich character is this?",
+  "correct": [
+   "The null character"
+  ],
+  "wrong": [
+   "The newline character",
+   "The tab character",
+   "The letter O"
+  ],
+  "ex": "C strings end with \\0."
+ },
+ {
+  "q": "Which of the following BEST summarizes the char type?",
+  "correct": [
+   "One character"
+  ],
+  "wrong": [
+   "A whole paragraph",
+   "A decimal number",
+   "A yes/no value"
+  ],
+  "ex": "Char holds a single character."
+ },
+ {
+  "q": "A form field accepts a single-digit menu choice like '3' that won't be used in math.\nWhich data type is reasonable?",
+  "correct": [
+   "Char"
+  ],
+  "wrong": [
+   "Float",
+   "Boolean",
+   "Double"
+  ],
+  "ex": "A one-character code that isn't used in math can be a char."
+ },
+ {
+  "q": "Which of the following describes emoji in data?",
+  "correct": [
+   "Unicode characters"
+  ],
+  "wrong": [
+   "ASCII-only letters",
+   "Floating-point numbers",
+   "Boolean values"
+  ],
+  "ex": "Emoji are part of Unicode."
+ },
+ {
+  "q": "A chat app shows boxes instead of emoji on an old system.\nWhich is the MOST likely reason?",
+  "correct": [
+   "No Unicode support"
+  ],
+  "wrong": [
+   "A failing hard drive",
+   "A slow network",
+   "A loose cable"
+  ],
+  "ex": "Systems need Unicode and fonts to display emoji."
+ },
+ {
+  "q": "A developer chooses data types for a form.\nWhich fields fit char? (Choose two.)",
+  "correct": [
+   "Size code",
+   "Middle initial"
+  ],
+  "wrong": [
+   "A full name",
+   "A price",
+   "A true/false checkbox"
+  ],
+  "ex": "One-character fields fit char."
+ },
+ {
+  "q": "Which of the following describes char in SQL databases?",
+  "correct": [
+   "Fixed-length text"
+  ],
+  "wrong": [
+   "A true/false field",
+   "A decimal number field",
+   "A date field only"
+  ],
+  "ex": "SQL CHAR stores fixed-length text."
+ },
+ {
+  "q": "A database column stores US state abbreviations like \"TX\" and \"NY.\"\nWhich SQL type fits BEST?",
+  "correct": [
+   "CHAR(2)"
+  ],
+  "wrong": [
+   "BOOLEAN",
+   "FLOAT",
+   "INTEGER"
+  ],
+  "ex": "CHAR(2) stores exactly two characters."
+ },
+ {
+  "q": "A school database tracks each student's homeroom wing with one letter: N, S, E, or W.\nWhich data type fits BEST?",
+  "correct": [
+   "Char"
+  ],
+  "wrong": [
+   "Float",
+   "Integer",
+   "Boolean"
+  ],
+  "ex": "A single-letter code fits a char."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a browser extension?",
+  "correct": [
+   "An add-on that adds features to a browser"
+  ],
+  "wrong": [
+   "A setting in the browser for privacy",
+   "A second browser window that is open",
+   "A plug-in that is used for printers"
+  ],
+  "ex": "Extensions (add-ons) add features such as ad blocking or password management."
+ },
+ {
+  "q": "Where should users get browser extensions?",
+  "correct": [
+   "The browser's official store"
+  ],
+  "wrong": [
+   "Links in pop-up advertisements",
+   "Files sent by unknown senders",
+   "Random file-sharing websites"
+  ],
+  "ex": "Official stores like the Chrome Web Store review extensions, reducing risk."
+ },
+ {
+  "q": "A user wants to add a grammar-checking tool to her browser.\nWhich is the BEST first step?",
+  "correct": [
+   "Find it in the official store"
+  ],
+  "wrong": [
+   "Download it from a pop-up ad",
+   "Copy it from a friend's USB drive",
+   "Install it from an email link"
+  ],
+  "ex": "Official stores are the safest source for extensions."
+ },
+ {
+  "q": "A technician reviews an extension before installing it.\nWhich checks are BEST? (Choose two.)",
+  "correct": [
+   "Its permissions",
+   "Its publisher"
+  ],
+  "wrong": [
+   "Its icon",
+   "Its name length",
+   "Its file size"
+  ],
+  "ex": "Permissions and publisher reputation help judge safety."
+ },
+ {
+  "q": "A simple calculator extension asks to \"Read and change all your data on all websites.\"\nWhich is the BEST action?",
+  "correct": [
+   "Don't install it, since it asks for too much access"
+  ],
+  "wrong": [
+   "Install it right away without any checks",
+   "Install it in every browser on the PC",
+   "Share it with all of her coworkers"
+  ],
+  "ex": "A calculator doesn't need access to all site data."
+ },
+ {
+  "q": "Which of the following describes disabling an extension?",
+  "correct": [
+   "Turning it off for now without removing it"
+  ],
+  "wrong": [
+   "Deleting it from the browser for good",
+   "Updating it to the newest version available",
+   "Copying it over to a different computer"
+  ],
+  "ex": "Disabled extensions stay installed but don't run."
+ },
+ {
+  "q": "Which of the following describes removing an extension?",
+  "correct": [
+   "Uninstalling it from the browser"
+  ],
+  "wrong": [
+   "Turning it off temporarily",
+   "Hiding its icon from the toolbar",
+   "Pinning it to the toolbar"
+  ],
+  "ex": "Removing deletes the extension."
+ },
+ {
+  "q": "A website breaks, and a technician suspects an extension is causing it.\nWhich is the BEST troubleshooting step?",
+  "correct": [
+   "Disable them one by one"
+  ],
+  "wrong": [
+   "Reinstall the operating system",
+   "Replace the network adapter",
+   "Buy a new computer"
+  ],
+  "ex": "Disabling extensions one by one finds the culprit."
+ },
+ {
+  "q": "A user wants to keep an extension for later but stop it from running now.\nWhich action is BEST?",
+  "correct": [
+   "Disable it"
+  ],
+  "wrong": [
+   "Remove it",
+   "Reinstall it",
+   "Update it"
+  ],
+  "ex": "Disabling keeps it installed but inactive."
+ },
+ {
+  "q": "A student lists common extension types.\nWhich are common extensions? (Choose two.)",
+  "correct": [
+   "Ad blockers",
+   "Password tools"
+  ],
+  "wrong": [
+   "Device drivers",
+   "BIOS updates",
+   "Disk partitions"
+  ],
+  "ex": "Ad blockers and password managers are popular extensions."
+ },
+ {
+  "q": "Which of the following describes extension permissions?",
+  "correct": [
+   "What it can access"
+  ],
+  "wrong": [
+   "How fast an extension downloads",
+   "How many icons it shows",
+   "How bright its toolbar is"
+  ],
+  "ex": "Permissions define access to sites, tabs, and data."
+ },
+ {
+  "q": "A user's browser shows new toolbars and ads after installing a \"free video downloader.\"\nWhich is the MOST likely cause?",
+  "correct": [
+   "An adware extension that was installed with it"
+  ],
+  "wrong": [
+   "A failing hard drive inside the PC",
+   "A slow internet link at the office",
+   "A full Recycle Bin on the desktop"
+  ],
+  "ex": "Some extensions add adware."
+ },
+ {
+  "q": "Which of the following is a sign of a malicious extension?",
+  "correct": [
+   "Unexpected redirects"
+  ],
+  "wrong": [
+   "Faster, cleaner web pages",
+   "Fewer pop-ups than before",
+   "A smaller browser window"
+  ],
+  "ex": "Ads and redirects often come from bad extensions."
+ },
+ {
+  "q": "An admin wants to allow only approved extensions on company browsers.\nWhich approach is BEST?",
+  "correct": [
+   "An allowlist policy"
+  ],
+  "wrong": [
+   "Let users install anything",
+   "Disable browser updates",
+   "Remove all antivirus"
+  ],
+  "ex": "Policies restrict installs to approved extensions."
+ },
+ {
+  "q": "A technician cleans up a slow browser.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Remove unused ones",
+   "Update needed ones"
+  ],
+  "wrong": [
+   "Install more toolbars",
+   "Allow all pop-ups",
+   "Disable browser updates"
+  ],
+  "ex": "Fewer, updated extensions improve speed and safety."
+ },
+ {
+  "q": "Which of the following describes updating an extension?",
+  "correct": [
+   "Getting its newer version"
+  ],
+  "wrong": [
+   "Turning it off for a week",
+   "Moving it to a new folder",
+   "Renaming its toolbar icon"
+  ],
+  "ex": "Updates fix bugs and security issues."
+ },
+ {
+  "q": "A user wants her password manager extension available only on her work profile, not personal.\nWhich approach is BEST?",
+  "correct": [
+   "Add it to the work browser profile"
+  ],
+  "wrong": [
+   "Install it on every profile on the PC",
+   "Disable the whole browser for a while",
+   "Share the work profile with her coworkers"
+  ],
+  "ex": "Extensions are installed per browser profile."
+ },
+ {
+  "q": "Which of the following describes pinning an extension?",
+  "correct": [
+   "Showing its toolbar icon"
+  ],
+  "wrong": [
+   "Locking it from all updates",
+   "Removing it from the browser",
+   "Running it in private mode"
+  ],
+  "ex": "Pinned extensions are easy to reach."
+ },
+ {
+  "q": "A user can't find her installed note-taking extension's button.\nWhich is the BEST step?",
+  "correct": [
+   "Pin it"
+  ],
+  "wrong": [
+   "Remove and forget it",
+   "Restart the router",
+   "Change the home page"
+  ],
+  "ex": "Pinning makes its icon visible."
+ },
+ {
+  "q": "Which of the following describes allowing an extension in private mode?",
+  "correct": [
+   "Running it when private"
+  ],
+  "wrong": [
+   "Hiding it from the toolbar",
+   "Deleting it after each use",
+   "Updating it automatically"
+  ],
+  "ex": "Extensions are often off in private mode until allowed."
+ },
+ {
+  "q": "A user installs an ad blocker.\nWhich outcomes are likely? (Choose two.)",
+  "correct": [
+   "Fewer ads",
+   "Some sites object"
+  ],
+  "wrong": [
+   "Faster page scripts",
+   "Stronger encryption",
+   "More cookies saved"
+  ],
+  "ex": "Ad blockers remove ads, and some sites detect them."
+ },
+ {
+  "q": "A news site won't load content until the user turns off her ad blocker for that site.\nWhich option is BEST?",
+  "correct": [
+   "Allow ads on that site only"
+  ],
+  "wrong": [
+   "Uninstall the browser",
+   "Disable all extensions forever",
+   "Turn off the firewall"
+  ],
+  "ex": "Site exceptions keep the blocker on elsewhere."
+ },
+ {
+  "q": "Which of the following describes a plug-in compared to an extension?",
+  "correct": [
+   "Older technology for special content like Flash"
+  ],
+  "wrong": [
+   "A newer type of browser tab feature",
+   "A cable that adds features to PCs",
+   "A file format used for digital photos"
+  ],
+  "ex": "Plug-ins like Flash handled special content; most are now retired."
+ },
+ {
+  "q": "An old web page asks the user to install a Flash plug-in.\nWhich is the BEST response?",
+  "correct": [
+   "Decline; it's retired"
+  ],
+  "wrong": [
+   "Install it from the pop-up",
+   "Disable antivirus first",
+   "Lower the browser's security"
+  ],
+  "ex": "Flash is unsupported and insecure."
+ },
+ {
+  "q": "Which of the following describes extension sync?",
+  "correct": [
+   "They follow your profile"
+  ],
+  "wrong": [
+   "Extensions run only on one device",
+   "Extensions update the OS",
+   "Extensions change the BIOS"
+  ],
+  "ex": "Signed-in profiles can sync extensions to other devices."
+ },
+ {
+  "q": "A user signs in to Chrome on a new laptop, and her extensions appear automatically.\nWhich feature caused this?",
+  "correct": [
+   "Profile sync"
+  ],
+  "wrong": [
+   "Private mode",
+   "Cache clearing",
+   "Pop-up blocking"
+  ],
+  "ex": "Sync restores extensions on new devices."
+ },
+ {
+  "q": "A school reviews extension risks.\nWhich are valid concerns? (Choose two.)",
+  "correct": [
+   "Data collection",
+   "New owners"
+  ],
+  "wrong": [
+   "Extensions slowing updates",
+   "Extensions adding RAM",
+   "Extensions changing themes"
+  ],
+  "ex": "Extensions can collect data, and sold extensions may become malicious."
+ },
+ {
+  "q": "Which of the following is MOST likely a safe extension practice?",
+  "correct": [
+   "Install only what you need"
+  ],
+  "wrong": [
+   "Install every popular extension",
+   "Allow all permissions always",
+   "Ignore extension updates"
+  ],
+  "ex": "Fewer extensions mean fewer risks."
+ },
+ {
+  "q": "A teacher has 25 extensions and the browser is slow to start.\nWhich is the BEST fix?",
+  "correct": [
+   "Remove unused ones"
+  ],
+  "wrong": [
+   "Add more extensions",
+   "Clear the cache",
+   "Reinstall the browser"
+  ],
+  "ex": "Each extension uses resources."
+ },
+ {
+  "q": "Which browser page lists installed extensions in Chrome?",
+  "correct": [
+   "chrome://extensions"
+  ],
+  "wrong": [
+   "chrome://downloads",
+   "chrome://history",
+   "chrome://settings/print"
+  ],
+  "ex": "chrome://extensions manages extensions."
+ },
+ {
+  "q": "A user needs to remove a suspicious extension in Edge.\nWhere should she go?",
+  "correct": [
+   "Its Extensions page"
+  ],
+  "wrong": [
+   "The Windows Recycle Bin",
+   "Control Panel's programs list",
+   "The Disk Management tool"
+  ],
+  "ex": "Extensions are managed in the browser's extensions page."
+ },
+ {
+  "q": "A technician lists ways an extension might be a risk.\nWhich are risks? (Choose two.)",
+  "correct": [
+   "Reading your data",
+   "Injecting ads"
+  ],
+  "wrong": [
+   "Speeding up the CPU",
+   "Adding storage space",
+   "Blocking updates"
+  ],
+  "ex": "Extensions can read data and inject content."
+ },
+ {
+  "q": "Which of the following describes an extension's site access setting?",
+  "correct": [
+   "Which sites it can run on"
+  ],
+  "wrong": [
+   "How long the site takes to load",
+   "How bright the site appears",
+   "How many tabs a site opens"
+  ],
+  "ex": "Site access can be limited to specific sites or on click."
+ },
+ {
+  "q": "A user wants a translation extension to run only when she clicks it.\nWhich setting is BEST?",
+  "correct": [
+   "Site access: on click"
+  ],
+  "wrong": [
+   "Site access: all sites",
+   "Remove the extension",
+   "Disable the browser"
+  ],
+  "ex": "\"On click\" limits access until needed."
+ },
+ {
+  "q": "Which of the following is NOT a typical browser extension?",
+  "correct": [
+   "A GPU driver"
+  ],
+  "wrong": [
+   "An ad blocker",
+   "A password manager",
+   "A grammar checker"
+  ],
+  "ex": "Drivers are OS software, not browser extensions."
+ },
+ {
+  "q": "A company's security team finds an extension sending browsing data to an unknown server.\nWhich is the BEST action?",
+  "correct": [
+   "Remove and block it"
+  ],
+  "wrong": [
+   "Leave it but warn users",
+   "Make it required for all",
+   "Disable the firewall"
+  ],
+  "ex": "Remove and block malicious extensions."
+ },
+ {
+  "q": "Which of the following describes reinstalling an extension?",
+  "correct": [
+   "Remove, then re-add it"
+  ],
+  "wrong": [
+   "Updating the OS kernel",
+   "Reformatting the drive",
+   "Pinning it to the toolbar"
+  ],
+  "ex": "Reinstalling can fix corrupted extensions."
+ },
+ {
+  "q": "A user wants a safer browser setup.\nWhich extension practices help? (Choose two.)",
+  "correct": [
+   "Review permissions",
+   "Remove unknown ones"
+  ],
+  "wrong": [
+   "Allow all extensions in private mode",
+   "Install extensions from email links",
+   "Never update extensions"
+  ],
+  "ex": "Reviews and cleanups reduce risk."
+ },
+ {
+  "q": "A user's search engine keeps switching to an unfamiliar site after installing a coupon extension.\nWhich is the BEST fix?",
+  "correct": [
+   "Remove it"
+  ],
+  "wrong": [
+   "Clear the cache",
+   "Reinstall the printer",
+   "Disable Wi-Fi"
+  ],
+  "ex": "Removing the hijacking extension and resetting settings fixes it."
+ },
+ {
+  "q": "Which of the following describes a theme compared to an extension?",
+  "correct": [
+   "It only changes looks"
+  ],
+  "wrong": [
+   "A theme adds security features",
+   "A theme blocks ads on pages",
+   "A theme stores passwords"
+  ],
+  "ex": "Themes change colors and backgrounds."
+ },
+ {
+  "q": "A student installs an extension that claims to \"speed up the internet\" but asks for all-site access.\nWhich is the BEST response?",
+  "correct": [
+   "Be skeptical and skip it"
+  ],
+  "wrong": [
+   "Install it on all school PCs",
+   "Allow it full permissions",
+   "Share it on social media"
+  ],
+  "ex": "Too-good claims plus broad access are red flags."
+ },
+ {
+  "q": "Which of the following BEST describes \"Add to Chrome\" or \"Get\" buttons in stores?",
+  "correct": [
+   "Install buttons"
+  ],
+  "wrong": [
+   "Buttons that remove the browser",
+   "Buttons that format the drive",
+   "Buttons that change drivers"
+  ],
+  "ex": "These buttons install extensions."
+ },
+ {
+  "q": "A technician checks an extension's store page.\nWhich details help judge trust? (Choose two.)",
+  "correct": [
+   "User reviews",
+   "Developer"
+  ],
+  "wrong": [
+   "Icon design",
+   "Name length",
+   "Screenshot count"
+  ],
+  "ex": "Usage, reviews, and developer identity help."
+ },
+ {
+  "q": "A user wants to quickly check whether an extension slows a site.\nWhich approach is quickest?",
+  "correct": [
+   "Use a private window"
+  ],
+  "wrong": [
+   "Reinstall the OS",
+   "Change the router settings",
+   "Replace the RAM"
+  ],
+  "ex": "Private windows usually run without extensions."
+ },
+ {
+  "q": "Which of the following describes an extension conflict?",
+  "correct": [
+   "Two extensions clashing and interfering with each other"
+  ],
+  "wrong": [
+   "Two browsers installed on the same PC",
+   "Two users sharing a single PC at once",
+   "Two tabs open on the same website"
+  ],
+  "ex": "Conflicting extensions can break pages."
+ },
+ {
+  "q": "Two ad blockers are installed, and some pages break.\nWhich is the BEST fix?",
+  "correct": [
+   "Keep only one"
+  ],
+  "wrong": [
+   "Install a third blocker",
+   "Disable the firewall",
+   "Clear the cache"
+  ],
+  "ex": "Duplicate tools can conflict."
+ },
+ {
+  "q": "Which of the following is MOST likely to keep extensions secure?",
+  "correct": [
+   "Automatic updates"
+  ],
+  "wrong": [
+   "Never updating",
+   "Disabling browser updates",
+   "Allowing all permissions"
+  ],
+  "ex": "Updates fix vulnerabilities."
+ },
+ {
+  "q": "An employee needs a PDF signing extension for her job.\nWhich approach is BEST?",
+  "correct": [
+   "Ask IT for one"
+  ],
+  "wrong": [
+   "Install any free one found online",
+   "Ask a friend to email one",
+   "Disable company policies"
+  ],
+  "ex": "IT can approve safe, compliant tools."
+ },
+ {
+  "q": "A user wants to stop an extension from running on her banking site but keep it elsewhere.\nWhich setting is BEST?",
+  "correct": [
+   "Exclude that site"
+  ],
+  "wrong": [
+   "Remove the whole browser",
+   "Turn off the PC each time",
+   "Disable Wi-Fi on the PC"
+  ],
+  "ex": "Site access settings can exclude specific sites."
+ },
+ {
+  "q": "A user installed an extension yesterday, and today her browser crashes often.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Disable the new one"
+  ],
+  "wrong": [
+   "Replace the hard drive",
+   "Reinstall all drivers",
+   "Buy more RAM"
+  ],
+  "ex": "Recent changes are the likely cause."
+ }
+]

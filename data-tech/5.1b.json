@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a data-driven business decision?",
+  "correct": [
+   "A choice based on evidence gathered from data"
+  ],
+  "wrong": [
+   "A choice made by flipping a coin each time",
+   "A choice based only on a manager's mood",
+   "A choice made without any information at all"
+  ],
+  "ex": "Data-driven decisions rely on evidence instead of guesses."
+ },
+ {
+  "q": "Which of the following describes data capture and collection?",
+  "correct": [
+   "Gathering data from sources such as forms and sensors"
+  ],
+  "wrong": [
+   "Deleting data from all of the old servers",
+   "Printing all of the data on office paper",
+   "Encrypting data on a laptop's hard drive"
+  ],
+  "ex": "Data can be collected from forms, sensors, sales, and websites."
+ },
+ {
+  "q": "A student lists data collection methods.\nWhich are collection methods? (Choose two.)",
+  "correct": [
+   "Online surveys",
+   "Point-of-sale transactions"
+  ],
+  "wrong": [
+   "Defragmenting a hard drive",
+   "Compressing a database",
+   "Encrypting a file share"
+  ],
+  "ex": "Surveys and sales systems capture data."
+ },
+ {
+  "q": "A coffee shop wants to know which drinks sell best at each time of day.\nWhich data source is MOST useful?",
+  "correct": [
+   "The shop's sales transaction records by time of day"
+  ],
+  "wrong": [
+   "The shop's Wi-Fi usage logs each day",
+   "The uptime reports for the shop's website",
+   "The weekly list of employee work schedules"
+  ],
+  "ex": "Sales records show what sold and when."
+ },
+ {
+  "q": "Which of the following BEST describes correlation?",
+  "correct": [
+   "A relationship in which two variables change together"
+  ],
+  "wrong": [
+   "Proof that one thing directly causes another",
+   "A cable that joins two network switches",
+   "A password that two different users share"
+  ],
+  "ex": "Correlation shows variables change together, not necessarily cause."
+ },
+ {
+  "q": "Ice cream sales and sunburns both rise in summer.\nWhich BEST describes their relationship?",
+  "correct": [
+   "They are correlated, but one doesn't cause the other"
+  ],
+  "wrong": [
+   "One of them directly causes the other",
+   "They are completely unrelated in every way",
+   "They are proven to be the same thing"
+  ],
+  "ex": "Hot weather drives both; correlation isn't causation."
+ },
+ {
+  "q": "Which of the following describes causation?",
+  "correct": [
+   "One factor directly causes another"
+  ],
+  "wrong": [
+   "Two factors happen to change together",
+   "Two factors are never related",
+   "Two factors share a database"
+  ],
+  "ex": "Causation requires evidence beyond correlation."
+ },
+ {
+  "q": "A manager reviews a report showing two trends move together.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Correlation doesn't prove causation",
+   "Other factors may explain both"
+  ],
+  "wrong": [
+   "Correlation always proves causation",
+   "The trends must be identical",
+   "Data can't show relationships"
+  ],
+  "ex": "Look for other explanations before concluding cause."
+ },
+ {
+  "q": "Which of the following describes meaningful reporting?",
+  "correct": [
+   "Clear reports that help people make decisions"
+  ],
+  "wrong": [
+   "Long reports that reach no conclusions at all",
+   "Raw data dumps without any context given",
+   "Reports that are kept from the decision-makers"
+  ],
+  "ex": "Good reports highlight what matters."
+ },
+ {
+  "q": "A manager receives a 200-page spreadsheet with no summary and can't decide anything.\nWhich improvement is BEST?",
+  "correct": [
+   "A clear summary with key metrics"
+  ],
+  "wrong": [
+   "Add 200 more pages of raw data",
+   "Remove all numbers from the report",
+   "Add more decimal places throughout"
+  ],
+  "ex": "Summaries and key metrics make reports actionable."
+ },
+ {
+  "q": "Which of the following describes a KPI?",
+  "correct": [
+   "A key measure of how well goals are met"
+  ],
+  "wrong": [
+   "A log file that lists performance indicators",
+   "A kind of data dictionary for a database",
+   "A kernel process identifier for the OS"
+  ],
+  "ex": "Key performance indicators track goals like sales growth."
+ },
+ {
+  "q": "A help desk tracks average ticket resolution time each week.\nWhich BEST describes this metric?",
+  "correct": [
+   "A KPI metric"
+  ],
+  "wrong": [
+   "A firewall rule",
+   "A drive letter",
+   "A file extension"
+  ],
+  "ex": "It measures performance."
+ },
+ {
+  "q": "A store chooses useful KPIs.\nWhich are reasonable KPIs? (Choose two.)",
+  "correct": [
+   "Monthly sales revenue",
+   "Customer return rate"
+  ],
+  "wrong": [
+   "Number of chairs in the office",
+   "Number of servers in the rack",
+   "Number of open browser tabs"
+  ],
+  "ex": "KPIs measure business performance."
+ },
+ {
+  "q": "Which of the following describes a dashboard?",
+  "correct": [
+   "A visual summary of key data"
+  ],
+  "wrong": [
+   "A car part that holds gauges only",
+   "A cable panel in a server room",
+   "A list of computer drivers"
+  ],
+  "ex": "Dashboards display KPIs and trends at a glance."
+ },
+ {
+  "q": "A school principal wants to see attendance trends at a glance every morning.\nWhich tool is BEST?",
+  "correct": [
+   "A dashboard"
+  ],
+  "wrong": [
+   "A raw log",
+   "A print queue",
+   "A prompt"
+  ],
+  "ex": "Dashboards present key data visually."
+ },
+ {
+  "q": "Which of the following describes data visualization?",
+  "correct": [
+   "Showing data as charts or graphs"
+  ],
+  "wrong": [
+   "Hiding data inside encrypted files",
+   "Printing data with no formatting",
+   "Deleting data after collection"
+  ],
+  "ex": "Visuals make patterns easier to see."
+ },
+ {
+  "q": "An analyst needs to show how sales changed month by month over a year.\nWhich chart type fits BEST?",
+  "correct": [
+   "A line chart"
+  ],
+  "wrong": [
+   "A single number",
+   "A pie chart of one month",
+   "A table of addresses"
+  ],
+  "ex": "Line charts show trends over time."
+ },
+ {
+  "q": "Which of the following BEST describes how data supports decisions?",
+  "correct": [
+   "It shows evidence"
+  ],
+  "wrong": [
+   "It removes the need to think",
+   "It guarantees every outcome",
+   "It replaces all managers"
+  ],
+  "ex": "Data informs, but people still decide."
+ },
+ {
+  "q": "A business must decide whether to open a store in a new city.\nWhich data is MOST useful?",
+  "correct": [
+   "Local demand data"
+  ],
+  "wrong": [
+   "Server uptime data",
+   "Employee login times",
+   "Website color tests"
+  ],
+  "ex": "Market data supports location decisions."
+ },
+ {
+  "q": "An analyst prepares data for a decision.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Clean the data",
+   "Check its accuracy"
+  ],
+  "wrong": [
+   "Ignore missing values",
+   "Invent missing numbers",
+   "Use only one random record"
+  ],
+  "ex": "Clean, accurate data leads to sound decisions."
+ },
+ {
+  "q": "Which of the following describes \"garbage in, garbage out\"?",
+  "correct": [
+   "Bad input data gives bad results"
+  ],
+  "wrong": [
+   "Big data always needs big storage",
+   "Old data should always be deleted",
+   "Deleted data can never be recovered"
+  ],
+  "ex": "Poor data quality leads to poor decisions."
+ },
+ {
+  "q": "A survey had many fake responses, and the resulting decision backfired.\nWhich concept explains this?",
+  "correct": [
+   "Garbage in, garbage out"
+  ],
+  "wrong": [
+   "Correlation equals causation",
+   "Data monetization",
+   "Data compression"
+  ],
+  "ex": "Bad data led to a bad decision."
+ },
+ {
+  "q": "Which of the following describes a data source?",
+  "correct": [
+   "Where data comes from"
+  ],
+  "wrong": [
+   "Where data is backed up",
+   "Where data is displayed",
+   "Where reports are printed"
+  ],
+  "ex": "Sources include databases, sensors, forms, and logs."
+ },
+ {
+  "q": "A factory uses sensors on machines to record temperature every minute.\nWhich BEST describes the sensors?",
+  "correct": [
+   "Automated sources"
+  ],
+  "wrong": [
+   "Manual paper forms",
+   "Printer devices",
+   "Display devices"
+  ],
+  "ex": "Sensors capture data automatically."
+ },
+ {
+  "q": "Which of the following describes A/B testing?",
+  "correct": [
+   "Comparing two versions"
+  ],
+  "wrong": [
+   "Testing two backup copies",
+   "Running two queries at once",
+   "Grading tests A and B"
+  ],
+  "ex": "A/B tests compare outcomes with data."
+ },
+ {
+  "q": "A website shows half its visitors a green button and half a blue one, then compares clicks.\nWhich method is this?",
+  "correct": [
+   "A/B testing"
+  ],
+  "wrong": [
+   "Data deletion",
+   "Disk partitioning",
+   "Driver signing"
+  ],
+  "ex": "The data shows which version performs better."
+ },
+ {
+  "q": "A manager uses data responsibly.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Know its limits",
+   "Use many sources"
+  ],
+  "wrong": [
+   "Trust one chart blindly",
+   "Ignore conflicting data",
+   "Hide data from the team"
+  ],
+  "ex": "Context and multiple sources improve decisions."
+ },
+ {
+  "q": "Which of the following describes bias in data?",
+  "correct": [
+   "Unrepresentative data"
+  ],
+  "wrong": [
+   "Data stored on biased hard drives",
+   "Data printed in bold text",
+   "Data compressed into .zip"
+  ],
+  "ex": "Biased samples lead to misleading conclusions."
+ },
+ {
+  "q": "A survey about all students only asked students in the computer club.\nWhich problem is MOST likely?",
+  "correct": [
+   "Sampling bias"
+  ],
+  "wrong": [
+   "Disk failure",
+   "Network latency",
+   "Printer jams"
+  ],
+  "ex": "The sample doesn't represent all students."
+ },
+ {
+  "q": "Which of the following describes historical data?",
+  "correct": [
+   "Data about past events"
+  ],
+  "wrong": [
+   "Data about the future only",
+   "Data with no dates",
+   "Data on printers"
+  ],
+  "ex": "Past data shows trends."
+ },
+ {
+  "q": "A retailer studies the last five holiday seasons to plan inventory.\nWhich data is being used?",
+  "correct": [
+   "Historical sales data"
+  ],
+  "wrong": [
+   "Real-time sensor data only",
+   "Random guesses",
+   "Competitor pricing only"
+  ],
+  "ex": "Past seasons guide planning."
+ },
+ {
+  "q": "Which of the following describes real-time data?",
+  "correct": [
+   "Data as it happens"
+  ],
+  "wrong": [
+   "Data from ten years ago",
+   "Data printed last month",
+   "Data that never updates"
+  ],
+  "ex": "Real-time data supports immediate decisions."
+ },
+ {
+  "q": "A delivery company reroutes trucks based on live traffic.\nWhich data type is MOST important?",
+  "correct": [
+   "Real-time data"
+  ],
+  "wrong": [
+   "Historical archives only",
+   "Printed maps",
+   "Old surveys"
+  ],
+  "ex": "Live data enables immediate decisions."
+ },
+ {
+  "q": "A student lists ways to present data meaningfully.\nWhich are effective? (Choose two.)",
+  "correct": [
+   "Charts that match the data",
+   "Clear titles and labels"
+  ],
+  "wrong": [
+   "Unlabeled axes",
+   "Random colors without meaning",
+   "3D effects that distort values"
+  ],
+  "ex": "Clear labels and fitting charts aid understanding."
+ },
+ {
+  "q": "Which of the following is NOT part of data-driven decision-making?",
+  "correct": [
+   "Ignoring evidence"
+  ],
+  "wrong": [
+   "Collecting data",
+   "Analyzing data",
+   "Reporting results"
+  ],
+  "ex": "Data-driven means using evidence."
+ },
+ {
+  "q": "A manager collects customer feedback but never reads it before making changes.\nWhich step is missing?",
+  "correct": [
+   "Analyzing the data"
+  ],
+  "wrong": [
+   "Collecting the data",
+   "Storing the data",
+   "Backing up the data"
+  ],
+  "ex": "Data must be analyzed to inform decisions."
+ },
+ {
+  "q": "Which of the following describes a trend?",
+  "correct": [
+   "A direction over time"
+  ],
+  "wrong": [
+   "A single random value",
+   "A one-time outlier",
+   "A data source"
+  ],
+  "ex": "Trends show increases or decreases."
+ },
+ {
+  "q": "Website visits have risen every month for a year.\nWhich BEST describes this?",
+  "correct": [
+   "An upward trend"
+  ],
+  "wrong": [
+   "A random error",
+   "A downward trend",
+   "No change"
+  ],
+  "ex": "Consistent increases form a trend."
+ },
+ {
+  "q": "Which of the following describes an outlier?",
+  "correct": [
+   "An extreme value"
+  ],
+  "wrong": [
+   "The most common value",
+   "The average value",
+   "A missing value only"
+  ],
+  "ex": "Outliers can signal errors or special events."
+ },
+ {
+  "q": "One day shows 10,000 sales while every other day shows about 100.\nWhich BEST describes that day's value?",
+  "correct": [
+   "An outlier"
+  ],
+  "wrong": [
+   "The median",
+   "The trend",
+   "The mode"
+  ],
+  "ex": "It's far from the rest."
+ },
+ {
+  "q": "An analyst finds an outlier.\nWhich actions are appropriate? (Choose two.)",
+  "correct": [
+   "Check for errors",
+   "Look for a cause"
+  ],
+  "wrong": [
+   "Delete it without checking",
+   "Ignore all other data",
+   "Assume it's always correct"
+  ],
+  "ex": "Investigate before deciding what to do."
+ },
+ {
+  "q": "Which of the following describes a data-informed culture?",
+  "correct": [
+   "One that values evidence"
+  ],
+  "wrong": [
+   "A team that never shares data",
+   "A company with no reports",
+   "A group that guesses"
+  ],
+  "ex": "Such cultures use data in daily decisions."
+ },
+ {
+  "q": "A school uses test score data to decide which subjects need extra tutoring.\nWhich BEST describes this?",
+  "correct": [
+   "Data-driven"
+  ],
+  "wrong": [
+   "Random",
+   "Hardware-based",
+   "Network-based"
+  ],
+  "ex": "Evidence guides the decision."
+ },
+ {
+  "q": "Which of the following describes collecting only needed data?",
+  "correct": [
+   "Data minimization"
+  ],
+  "wrong": [
+   "Data maximization",
+   "Data duplication",
+   "Data fragmentation"
+  ],
+  "ex": "Collecting less reduces cost and privacy risk."
+ },
+ {
+  "q": "A sign-up form asks for a user's blood type, though the app only sends newsletters.\nWhich principle does this violate?",
+  "correct": [
+   "Data minimization"
+  ],
+  "wrong": [
+   "Data visualization",
+   "Correlation",
+   "A/B testing"
+  ],
+  "ex": "Only collect data you need."
+ },
+ {
+  "q": "Which of the following BEST summarizes data-driven decisions?",
+  "correct": [
+   "Collect, analyze, decide"
+  ],
+  "wrong": [
+   "Guess, decide, then forget",
+   "Print, delete, repeat",
+   "Ignore, wait, react"
+  ],
+  "ex": "Decisions follow a data process."
+ },
+ {
+  "q": "A company improves its reports.\nWhich changes make reports more meaningful? (Choose two.)",
+  "correct": [
+   "Key metrics",
+   "Context"
+  ],
+  "wrong": [
+   "Remove all conclusions",
+   "Add unrelated data",
+   "Use confusing labels"
+  ],
+  "ex": "Focus and context help readers act."
+ },
+ {
+  "q": "A report shows sales rose 10%, but doesn't compare to last year or goals.\nWhich improvement is BEST?",
+  "correct": [
+   "Add comparisons"
+  ],
+  "wrong": [
+   "Remove the figure",
+   "Add decimals",
+   "Delete the report"
+  ],
+  "ex": "Context makes numbers meaningful."
+ },
+ {
+  "q": "A gym tracks class attendance and sees yoga classes are always full while spin classes are half empty.\nWhich decision is MOST data-driven?",
+  "correct": [
+   "Add yoga classes"
+  ],
+  "wrong": [
+   "Cancel yoga classes",
+   "Repaint the gym",
+   "Buy new printers"
+  ],
+  "ex": "Demand data supports adding more yoga."
+ },
+ {
+  "q": "Which of the following describes a survey as a data tool?",
+  "correct": [
+   "Collecting opinions"
+  ],
+  "wrong": [
+   "A way to compress files",
+   "A way to encrypt disks",
+   "A way to repair printers"
+  ],
+  "ex": "Surveys gather feedback data."
+ }
+]

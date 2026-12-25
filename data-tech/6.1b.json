@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes PII?",
+  "correct": [
+   "Data identifying a person"
+  ],
+  "wrong": [
+   "Data about network speeds",
+   "Anonymized usage statistics",
+   "Aggregated sales totals"
+  ],
+  "ex": "PII is personally identifiable information."
+ },
+ {
+  "q": "A trainer lists examples of PII.\nWhich are PII? (Choose two.)",
+  "correct": [
+   "Social Security number",
+   "Home address"
+  ],
+  "wrong": [
+   "Average room temperature",
+   "A company's public phone",
+   "A printer model number"
+  ],
+  "ex": "These identify a specific person."
+ },
+ {
+  "q": "Which of the following BEST describes GDPR?",
+  "correct": [
+   "EU data privacy law"
+  ],
+  "wrong": [
+   "A wireless security protocol",
+   "A US tax regulation",
+   "A file compression format"
+  ],
+  "ex": "GDPR governs personal data of people in the EU."
+ },
+ {
+  "q": "A US online store sells to customers in France and collects their email addresses.\nWhich regulation MOST likely applies?",
+  "correct": [
+   "GDPR"
+  ],
+  "wrong": [
+   "PCI DSS",
+   "WPA3",
+   "OSI"
+  ],
+  "ex": "GDPR applies to EU residents' data, wherever the company is."
+ },
+ {
+  "q": "Which of the following describes a cookie consent banner's purpose?",
+  "correct": [
+   "Asking visitors for permission before tracking them"
+  ],
+  "wrong": [
+   "Speeding up how fast the page loads",
+   "Blocking every ad shown on the website",
+   "Encrypting the whole web page for safety"
+  ],
+  "ex": "Many privacy laws require consent for non-essential cookies."
+ },
+ {
+  "q": "A website shows a banner asking users to accept or reject tracking cookies.\nWhich privacy principle does this support?",
+  "correct": [
+   "User consent"
+  ],
+  "wrong": [
+   "Data minimization",
+   "Data retention limits",
+   "Breach notification"
+  ],
+  "ex": "Consent lets users control tracking."
+ },
+ {
+  "q": "Which of the following describes a tracking cookie?",
+  "correct": [
+   "Data that follows a user's browsing from site to site"
+  ],
+  "wrong": [
+   "A file that cleans malware off a PC",
+   "A program that speeds up the Wi-Fi",
+   "A setting that blocks ads on pages"
+  ],
+  "ex": "Tracking cookies record activity across sites."
+ },
+ {
+  "q": "A student posts her full birthdate, school, and home town on a public social profile.\nWhich risk does this create MOST?",
+  "correct": [
+   "Identity theft"
+  ],
+  "wrong": [
+   "Account lockout",
+   "Malware infection",
+   "Data corruption"
+  ],
+  "ex": "Public PII helps attackers impersonate people."
+ },
+ {
+  "q": "A teacher lists safe social networking habits.\nWhich are safe? (Choose two.)",
+  "correct": [
+   "Set profiles to private",
+   "Limit personal details"
+  ],
+  "wrong": [
+   "Accept all friend requests",
+   "Post vacation dates live",
+   "Share your home address"
+  ],
+  "ex": "Limiting exposure protects privacy."
+ },
+ {
+  "q": "A user posts photos saying the family will be away on vacation for two weeks.\nWhich risk is MOST likely?",
+  "correct": [
+   "Burglary"
+  ],
+  "wrong": [
+   "Account takeover",
+   "Phishing",
+   "Malware"
+  ],
+  "ex": "Announcing absence signals an empty home."
+ },
+ {
+  "q": "Which of the following BEST describes email privacy risk?",
+  "correct": [
+   "Others may read it"
+  ],
+  "wrong": [
+   "Email always self-destructs",
+   "Email can't be forwarded",
+   "Email is always encrypted"
+  ],
+  "ex": "Email can be intercepted or forwarded."
+ },
+ {
+  "q": "An employee needs to send a client's tax documents by email.\nWhich approach is BEST?",
+  "correct": [
+   "Encrypt the email or use a secure portal"
+  ],
+  "wrong": [
+   "Send it to many people at once",
+   "Post it on the company's social media",
+   "Paste it into the email's subject line"
+  ],
+  "ex": "Encryption protects sensitive email."
+ },
+ {
+  "q": "Which of the following is a privacy risk of file sharing?",
+  "correct": [
+   "Oversharing access"
+  ],
+  "wrong": [
+   "Corrupted files",
+   "Lost integrity",
+   "Exceeded quotas"
+  ],
+  "ex": "Public links can expose files to anyone."
+ },
+ {
+  "q": "A teacher shares a gradebook with \"Anyone with the link can view.\"\nWhich risk does this create?",
+  "correct": [
+   "Wider exposure"
+  ],
+  "wrong": [
+   "Loss of file integrity",
+   "Version conflicts",
+   "Sync failures"
+  ],
+  "ex": "Link sharing can spread beyond intended people."
+ },
+ {
+  "q": "Which of the following BEST protects shared cloud files?",
+  "correct": [
+   "Specific-person sharing"
+  ],
+  "wrong": [
+   "Public links",
+   "Social media posts",
+   "No passwords"
+  ],
+  "ex": "Limit access to named users."
+ },
+ {
+  "q": "Which of the following is a privacy concern with instant messaging?",
+  "correct": [
+   "Recipients can screenshot or forward private messages"
+  ],
+  "wrong": [
+   "Messages can never be deleted by anyone",
+   "Chats are always visible to the public",
+   "Contacts are always encrypted on the phone"
+  ],
+  "ex": "Others can capture and share chats."
+ },
+ {
+  "q": "A user wants IM messages that the provider can't read.\nWhich feature is BEST?",
+  "correct": [
+   "End-to-end encryption"
+  ],
+  "wrong": [
+   "Read receipts",
+   "Message reactions",
+   "Larger message limits"
+  ],
+  "ex": "E2EE limits access to the endpoints."
+ },
+ {
+  "q": "A privacy officer lists GDPR rights.\nWhich are GDPR rights? (Choose two.)",
+  "correct": [
+   "Right to access data",
+   "Right to erasure"
+  ],
+  "wrong": [
+   "Right to free services",
+   "Right to anonymous logins",
+   "Right to unlimited storage"
+  ],
+  "ex": "GDPR grants access and deletion rights."
+ },
+ {
+  "q": "Which of the following describes the \"right to be forgotten\"?",
+  "correct": [
+   "Requesting deletion"
+  ],
+  "wrong": [
+   "Forgetting passwords",
+   "Clearing caches",
+   "Resetting routers"
+  ],
+  "ex": "Individuals can ask for their data to be erased."
+ },
+ {
+  "q": "A former customer asks a company to delete all of her personal data.\nWhich GDPR right is she using?",
+  "correct": [
+   "Right to erasure"
+  ],
+  "wrong": [
+   "Right to rectification",
+   "Right to portability",
+   "Right to object"
+  ],
+  "ex": "Erasure is also called the right to be forgotten."
+ },
+ {
+  "q": "Which of the following is NOT PII by itself?",
+  "correct": [
+   "A city's weather"
+  ],
+  "wrong": [
+   "A passport number",
+   "A full name and birthdate",
+   "A personal phone number"
+  ],
+  "ex": "Weather isn't tied to a person."
+ },
+ {
+  "q": "A school database stores student names, IDs, and medical notes.\nWhich BEST describes this data?",
+  "correct": [
+   "Sensitive PII"
+  ],
+  "wrong": [
+   "Public data only",
+   "Non-personal data",
+   "Anonymous statistics"
+  ],
+  "ex": "It identifies students and includes sensitive info."
+ },
+ {
+  "q": "Which of the following BEST describes data minimization?",
+  "correct": [
+   "Collect only needs"
+  ],
+  "wrong": [
+   "Compressing every file",
+   "Deleting all data daily",
+   "Storing data on small drives"
+  ],
+  "ex": "Less data collected means less risk."
+ },
+ {
+  "q": "A sign-up form asks for a Social Security number to join a newsletter.\nWhich privacy principle does this violate?",
+  "correct": [
+   "Data minimization"
+  ],
+  "wrong": [
+   "Network segmentation",
+   "Load balancing",
+   "Version control"
+  ],
+  "ex": "An SSN isn't needed for a newsletter."
+ },
+ {
+  "q": "A student reviews a site's privacy settings.\nWhich reduce tracking? (Choose two.)",
+  "correct": [
+   "Reject extra cookies",
+   "Clear cookies"
+  ],
+  "wrong": [
+   "Accept all cookies always",
+   "Disable browser updates",
+   "Share location everywhere"
+  ],
+  "ex": "Rejecting and clearing cookies limits tracking."
+ },
+ {
+  "q": "Under privacy regulations, which of the following describes a privacy policy?",
+  "correct": [
+   "How data is used"
+  ],
+  "wrong": [
+   "How the site is hosted",
+   "How passwords are stored",
+   "How ads are rendered"
+  ],
+  "ex": "Policies disclose data collection and use."
+ },
+ {
+  "q": "A user wants to know how an app will share her contact list.\nWhich document should she read?",
+  "correct": [
+   "The app's privacy policy, which explains how data is shared"
+  ],
+  "wrong": [
+   "The FAQ for the app's terms of service",
+   "The release notes for the app's update",
+   "The user guide and tutorials for the app"
+  ],
+  "ex": "Privacy policies explain data sharing."
+ },
+ {
+  "q": "Which of the following describes oversharing on social media?",
+  "correct": [
+   "Posting too much personal information about yourself"
+  ],
+  "wrong": [
+   "Posting too few photos on your profile",
+   "Using a strong, unique password for accounts",
+   "Logging out after each use of the site"
+  ],
+  "ex": "Oversharing gives attackers useful details."
+ },
+ {
+  "q": "An attacker answers a victim's security questions using facts from her public posts.\nWhich habit enabled this?",
+  "correct": [
+   "Oversharing"
+  ],
+  "wrong": [
+   "MFA",
+   "Privacy",
+   "Passwords"
+  ],
+  "ex": "Public details reveal security answers."
+ },
+ {
+  "q": "Which of the following describes third-party cookies?",
+  "correct": [
+   "Other sites' cookies"
+  ],
+  "wrong": [
+   "Cookies made by the OS",
+   "Cookies stored on routers",
+   "Cookies used by printers"
+  ],
+  "ex": "Third-party cookies often track across sites."
+ },
+ {
+  "q": "A privacy trainer lists sensitive PII.\nWhich are sensitive PII? (Choose two.)",
+  "correct": [
+   "Medical records",
+   "Bank numbers"
+  ],
+  "wrong": [
+   "A public job title",
+   "A company's address",
+   "A city of residence"
+  ],
+  "ex": "These can cause serious harm if leaked."
+ },
+ {
+  "q": "An HR employee sends payroll data to the wrong email address.\nWhich type of incident is this?",
+  "correct": [
+   "A data breach"
+  ],
+  "wrong": [
+   "A system upgrade",
+   "A routine backup",
+   "A hardware fault"
+  ],
+  "ex": "Unauthorized disclosure of PII is a breach."
+ },
+ {
+  "q": "Which of the following describes geotagging privacy risk?",
+  "correct": [
+   "Photos reveal location"
+  ],
+  "wrong": [
+   "Photos lose their metadata",
+   "Photos get compressed badly",
+   "Photos become encrypted"
+  ],
+  "ex": "GPS metadata can show where photos were taken."
+ },
+ {
+  "q": "A user posts a photo taken at home, and the image metadata includes GPS coordinates.\nWhich step BEST protects privacy?",
+  "correct": [
+   "Strip location"
+  ],
+  "wrong": [
+   "Enlarge it",
+   "Add a filter",
+   "Post twice"
+  ],
+  "ex": "Strip metadata or disable geotagging."
+ },
+ {
+  "q": "Which of the following BEST describes anonymized data?",
+  "correct": [
+   "De-identified data"
+  ],
+  "wrong": [
+   "Named data",
+   "Printed data",
+   "SD card data"
+  ],
+  "ex": "Anonymization removes links to people."
+ },
+ {
+  "q": "A researcher removes names and IDs from survey results before sharing them.\nWhich practice is this?",
+  "correct": [
+   "Anonymization"
+  ],
+  "wrong": [
+   "Encryption in transit",
+   "Load balancing",
+   "Defragmentation"
+  ],
+  "ex": "Removing identifiers protects privacy."
+ },
+ {
+  "q": "A user cares about IM privacy.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Use E2EE apps",
+   "Auto-delete chats"
+  ],
+  "wrong": [
+   "Share chats publicly",
+   "Use one shared account",
+   "Turn off phone locks"
+  ],
+  "ex": "Encryption and auto-deletion reduce exposure."
+ },
+ {
+  "q": "Which of the following describes a data controller under GDPR?",
+  "correct": [
+   "Sets data purposes"
+  ],
+  "wrong": [
+   "Repairs the data center",
+   "Sells computer hardware",
+   "Builds network cables"
+  ],
+  "ex": "Controllers determine purposes of processing."
+ },
+ {
+  "q": "A company collects EU customer data without telling them why.\nWhich GDPR principle is violated?",
+  "correct": [
+   "Transparency"
+  ],
+  "wrong": [
+   "Load balancing",
+   "Redundancy",
+   "Compression"
+  ],
+  "ex": "GDPR requires clear disclosure."
+ },
+ {
+  "q": "Which of the following BEST describes \"opt-in\" consent?",
+  "correct": [
+   "Users actively agree"
+  ],
+  "wrong": [
+   "Users are enrolled automatically",
+   "Users can never leave",
+   "Users pay a fee first"
+  ],
+  "ex": "Opt-in requires an active choice."
+ },
+ {
+  "q": "A newsletter signs people up automatically with a pre-checked box.\nWhich privacy problem does this create?",
+  "correct": [
+   "No real consent"
+  ],
+  "wrong": [
+   "Data over-retention",
+   "Missing encryption",
+   "Breach notification"
+  ],
+  "ex": "Pre-checked boxes aren't active consent."
+ },
+ {
+  "q": "Which of the following is a privacy risk on public file-sharing (P2P) networks?",
+  "correct": [
+   "Exposed folders"
+  ],
+  "wrong": [
+   "Slower ISP speeds",
+   "Disk fragmentation",
+   "Router overheating"
+  ],
+  "ex": "Misconfigured sharing can expose private files."
+ },
+ {
+  "q": "A school sends report cards electronically.\nWhich protect privacy? (Choose two.)",
+  "correct": [
+   "Secure portal access",
+   "Verified recipients"
+  ],
+  "wrong": [
+   "Public posting online",
+   "Mass email with CC",
+   "Unencrypted USB drives"
+  ],
+  "ex": "Controlled delivery protects student data."
+ },
+ {
+  "q": "A teacher emails all parents and puts every address in the CC field.\nWhich is BEST to use instead?",
+  "correct": [
+   "BCC"
+  ],
+  "wrong": [
+   "Reply-all",
+   "CC",
+   "A distribution list"
+  ],
+  "ex": "BCC hides recipients from each other."
+ },
+ {
+  "q": "Which of the following describes a \"do not track\" setting?",
+  "correct": [
+   "A request not to track"
+  ],
+  "wrong": [
+   "A guaranteed ad blocker",
+   "A virus scanner",
+   "A firewall rule"
+  ],
+  "ex": "Sites may or may not honor it."
+ },
+ {
+  "q": "A user wants fewer targeted ads based on browsing.\nWhich step helps MOST?",
+  "correct": [
+   "Block third-party cookies in the browser settings"
+  ],
+  "wrong": [
+   "Clear the DNS resolver cache every day",
+   "Turn off the pop-up blocker in the browser",
+   "Use a longer password for the account"
+  ],
+  "ex": "Third-party cookies drive ad tracking."
+ },
+ {
+  "q": "Which of the following describes PII under privacy laws?",
+  "correct": [
+   "Protected data"
+  ],
+  "wrong": [
+   "Public software code",
+   "Aggregated statistics",
+   "Any network diagram"
+  ],
+  "ex": "Laws require protecting PII."
+ },
+ {
+  "q": "A student reviews social privacy settings.\nWhich settings improve privacy? (Choose two.)",
+  "correct": [
+   "Limit who can tag you",
+   "Hide your friends list"
+  ],
+  "wrong": [
+   "Make all posts public",
+   "Share live location",
+   "Allow anyone to message"
+  ],
+  "ex": "Restricting visibility limits exposure."
+ },
+ {
+  "q": "Which of the following BEST describes a privacy breach notification?",
+  "correct": [
+   "Alerting victims"
+  ],
+  "wrong": [
+   "Sales coupons",
+   "Router updates",
+   "Printed receipts"
+  ],
+  "ex": "Many laws require notifying affected individuals."
+ },
+ {
+  "q": "A company discovers EU customer data was stolen.\nWhich action does GDPR generally require?",
+  "correct": [
+   "Timely notice"
+  ],
+  "wrong": [
+   "Deleting the website",
+   "Ignoring the incident",
+   "Paying the attackers"
+  ],
+  "ex": "GDPR requires prompt notification."
+ }
+]

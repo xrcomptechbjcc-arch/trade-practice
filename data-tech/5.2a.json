@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes the purpose of a database?",
+  "correct": [
+   "Organized storage that makes data easy to find and change"
+  ],
+  "wrong": [
+   "Printing all reports directly onto paper only",
+   "Displaying web pages in a browser only",
+   "Cooling the CPU inside of a server"
+  ],
+  "ex": "Databases store data so it can be searched, updated, and reported."
+ },
+ {
+  "q": "A student lists common database uses.\nWhich are core database uses? (Choose two.)",
+  "correct": [
+   "Creating records",
+   "Querying data"
+  ],
+  "wrong": [
+   "Formatting hard drives",
+   "Defragmenting disks",
+   "Managing printers"
+  ],
+  "ex": "Databases create, import, query, and report on data."
+ },
+ {
+  "q": "Which of the following describes creating a database?",
+  "correct": [
+   "Defining its tables"
+  ],
+  "wrong": [
+   "Typing records into a form",
+   "Printing a blank form for data",
+   "Deleting old spreadsheets"
+  ],
+  "ex": "Creation sets up tables and fields."
+ },
+ {
+  "q": "A new club wants a database to track members' names, emails, and join dates.\nWhich step comes FIRST?",
+  "correct": [
+   "Create the tables"
+  ],
+  "wrong": [
+   "Run monthly reports",
+   "Delete old records",
+   "Print member cards"
+  ],
+  "ex": "Structure must exist before data is added."
+ },
+ {
+  "q": "Which of the following describes importing data?",
+  "correct": [
+   "Loading data from an outside source into the database"
+  ],
+  "wrong": [
+   "Sending the data out to a printer",
+   "Deleting data from a table in it",
+   "Encrypting the data on a hard drive"
+  ],
+  "ex": "Imports load data from files like CSV."
+ },
+ {
+  "q": "A school moves 5,000 student records from a spreadsheet into a new database.\nWhich database use is this?",
+  "correct": [
+   "Importing data"
+  ],
+  "wrong": [
+   "Querying data",
+   "Reporting data",
+   "Deleting data"
+  ],
+  "ex": "The data comes from another source."
+ },
+ {
+  "q": "Which file format is MOST commonly used to import table data?",
+  "correct": [
+   "CSV"
+  ],
+  "wrong": [
+   "MP3",
+   "PNG",
+   "EXE"
+  ],
+  "ex": "CSV files hold rows and columns as text."
+ },
+ {
+  "q": "Which of the following describes data input?",
+  "correct": [
+   "Entering new data"
+  ],
+  "wrong": [
+   "Exporting data to a printer",
+   "Deleting data from storage",
+   "Compressing data into .zip"
+  ],
+  "ex": "Input adds new records through forms or entry."
+ },
+ {
+  "q": "A receptionist adds each new patient's details through an on-screen form.\nWhich database use is this?",
+  "correct": [
+   "Data input"
+  ],
+  "wrong": [
+   "Data reporting",
+   "Data deletion",
+   "Data compression"
+  ],
+  "ex": "Entering new records is input."
+ },
+ {
+  "q": "Which of the following describes a form in a database?",
+  "correct": [
+   "A data entry screen"
+  ],
+  "wrong": [
+   "A printed tax document",
+   "A type of file system",
+   "A network cable"
+  ],
+  "ex": "Forms make data entry easier and consistent."
+ },
+ {
+  "q": "Which of the following describes querying a database?",
+  "correct": [
+   "Asking the database for specific data that matches criteria"
+  ],
+  "wrong": [
+   "Turning off the database server for maintenance",
+   "Printing out the database schema on paper",
+   "Copying the database to a USB drive"
+  ],
+  "ex": "Queries retrieve matching records."
+ },
+ {
+  "q": "A manager wants a list of all customers who spent over $500 last year.\nWhich database use fits?",
+  "correct": [
+   "A query"
+  ],
+  "wrong": [
+   "A form",
+   "An import",
+   "A backup"
+  ],
+  "ex": "Queries filter data."
+ },
+ {
+  "q": "Which of the following describes a database report?",
+  "correct": [
+   "A formatted summary of data for people to read"
+  ],
+  "wrong": [
+   "A raw dump of every single record",
+   "A form that is used for entering data",
+   "A backup copy of all of the tables"
+  ],
+  "ex": "Reports present data for reading and decisions."
+ },
+ {
+  "q": "A principal wants a printable summary of attendance by grade each month.\nWhich database feature fits BEST?",
+  "correct": [
+   "A report"
+  ],
+  "wrong": [
+   "A form",
+   "An import",
+   "A constraint"
+  ],
+  "ex": "Reports summarize and format data."
+ },
+ {
+  "q": "A student matches database tasks.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Query: find data",
+   "Report: summarize"
+  ],
+  "wrong": [
+   "Form: delete the database",
+   "Import: print records",
+   "Report: format a drive"
+  ],
+  "ex": "Queries find; reports present."
+ },
+ {
+  "q": "Which of the following describes updating a record?",
+  "correct": [
+   "Changing data"
+  ],
+  "wrong": [
+   "Adding a new table",
+   "Deleting the database",
+   "Printing a report"
+  ],
+  "ex": "Updates fix or change stored values."
+ },
+ {
+  "q": "A customer moves, and a clerk changes her address in the database.\nWhich operation is this?",
+  "correct": [
+   "Update"
+  ],
+  "wrong": [
+   "Import",
+   "Report",
+   "Create table"
+  ],
+  "ex": "Changing existing data is an update."
+ },
+ {
+  "q": "Which of the following describes deleting a record?",
+  "correct": [
+   "Removing a row of data"
+  ],
+  "wrong": [
+   "Removing a column",
+   "Removing a table design",
+   "Removing the DBMS"
+  ],
+  "ex": "Deletes remove records."
+ },
+ {
+  "q": "A student lists CRUD operations.\nWhich are CRUD operations? (Choose two.)",
+  "correct": [
+   "Create",
+   "Read"
+  ],
+  "wrong": [
+   "Compile",
+   "Unplug",
+   "Defragment"
+  ],
+  "ex": "CRUD is Create, Read, Update, Delete."
+ },
+ {
+  "q": "Which of the following describes a DBMS?",
+  "correct": [
+   "Software that creates, manages, and controls databases"
+  ],
+  "wrong": [
+   "A type of query language for data",
+   "A spreadsheet app used to track budgets",
+   "A tool used to compress large files"
+  ],
+  "ex": "Database management systems include MySQL, SQL Server, and Oracle."
+ },
+ {
+  "q": "A company runs MySQL to store and manage its order data.\nWhich BEST describes MySQL?",
+  "correct": [
+   "A DBMS"
+  ],
+  "wrong": [
+   "A web browser",
+   "A spreadsheet",
+   "An operating system"
+  ],
+  "ex": "MySQL is a database management system."
+ },
+ {
+  "q": "Which of the following describes exporting data?",
+  "correct": [
+   "Sending data out"
+  ],
+  "wrong": [
+   "Bringing data into a database",
+   "Deleting data permanently",
+   "Encrypting data at rest"
+  ],
+  "ex": "Exports create files like CSV from database data."
+ },
+ {
+  "q": "An analyst needs order data in a spreadsheet for charts.\nWhich step is BEST?",
+  "correct": [
+   "Export the data to CSV"
+  ],
+  "wrong": [
+   "Delete the orders table",
+   "Print the database",
+   "Format the drive"
+  ],
+  "ex": "Exporting moves data to other tools."
+ },
+ {
+  "q": "Which of the following describes data validation in input forms?",
+  "correct": [
+   "Checking entries"
+  ],
+  "wrong": [
+   "Printing entries on paper",
+   "Deleting entries daily",
+   "Encrypting entries in RAM"
+  ],
+  "ex": "Validation blocks bad data like letters in a phone field."
+ },
+ {
+  "q": "A form accepts \"abc\" as a birth date, causing report errors.\nWhich feature is missing?",
+  "correct": [
+   "Input validation"
+  ],
+  "wrong": [
+   "Data export",
+   "Report formatting",
+   "Disk cleanup"
+  ],
+  "ex": "Validation prevents invalid entries."
+ },
+ {
+  "q": "A developer designs a data entry form.\nWhich features help data quality? (Choose two.)",
+  "correct": [
+   "Drop-down lists",
+   "Required fields"
+  ],
+  "wrong": [
+   "Free text for every field",
+   "No validation at all",
+   "Random default values"
+  ],
+  "ex": "Controlled choices and required fields reduce errors."
+ },
+ {
+  "q": "Which of the following describes a parameterized report?",
+  "correct": [
+   "One that asks for input"
+  ],
+  "wrong": [
+   "A report with no data",
+   "A report that deletes data",
+   "A report saved as an image only"
+  ],
+  "ex": "Parameters let users filter reports."
+ },
+ {
+  "q": "A sales report asks the user to pick a start and end date each time it runs.\nWhich feature is this?",
+  "correct": [
+   "Parameters"
+  ],
+  "wrong": [
+   "Imports",
+   "Tables",
+   "Deletion"
+  ],
+  "ex": "Parameters customize the report."
+ },
+ {
+  "q": "Which of the following describes a database's main advantage over paper records?",
+  "correct": [
+   "Fast search and edits"
+  ],
+  "wrong": [
+   "Needs no electricity ever",
+   "Can't be backed up",
+   "Works without any software"
+  ],
+  "ex": "Databases make finding and changing data fast."
+ },
+ {
+  "q": "A clinic still keeps patient cards in filing cabinets and struggles to find records quickly.\nWhich improvement is BEST?",
+  "correct": [
+   "Move records into a database"
+  ],
+  "wrong": [
+   "Buy more filing cabinets",
+   "Print more cards",
+   "Hire someone to memorize them"
+  ],
+  "ex": "Databases speed up searches."
+ },
+ {
+  "q": "Which of the following is NOT a typical database use?",
+  "correct": [
+   "Charging a battery"
+  ],
+  "wrong": [
+   "Querying stored data",
+   "Creating reports",
+   "Importing data"
+  ],
+  "ex": "Charging is a hardware task."
+ },
+ {
+  "q": "A library uses a database.\nWhich tasks fit? (Choose two.)",
+  "correct": [
+   "Searching by author",
+   "Overdue reports"
+  ],
+  "wrong": [
+   "Formatting the server disk",
+   "Installing the OS",
+   "Configuring the router"
+  ],
+  "ex": "Searches and reports are database tasks."
+ },
+ {
+  "q": "A librarian searches the catalog for books published after 2020 by a certain author.\nWhich use is this?",
+  "correct": [
+   "Querying"
+  ],
+  "wrong": [
+   "Importing",
+   "Creating tables",
+   "Backing up"
+  ],
+  "ex": "Searching with criteria is a query."
+ },
+ {
+  "q": "Which of the following describes a bulk import?",
+  "correct": [
+   "Loading many records into a database at once"
+  ],
+  "wrong": [
+   "Typing one record at a time by hand",
+   "Printing a large number of records at once",
+   "Deleting many tables at the same time"
+  ],
+  "ex": "Bulk imports save time."
+ },
+ {
+  "q": "A store loads 20,000 product records from a supplier file in one step.\nWhich BEST describes this?",
+  "correct": [
+   "A bulk import"
+  ],
+  "wrong": [
+   "A single form entry",
+   "A report",
+   "A backup"
+  ],
+  "ex": "Many records were loaded at once."
+ },
+ {
+  "q": "Which of the following describes a table in a database?",
+  "correct": [
+   "Related records in rows"
+  ],
+  "wrong": [
+   "A piece of furniture in an office",
+   "A list of printer settings",
+   "A network routing list"
+  ],
+  "ex": "Tables store data about one subject."
+ },
+ {
+  "q": "A business stores customers in one table and orders in another.\nWhich BEST describes each table?",
+  "correct": [
+   "Related records"
+  ],
+  "wrong": [
+   "A printed report",
+   "A single field",
+   "A backup file"
+  ],
+  "ex": "Each table groups related data."
+ },
+ {
+  "q": "Which of the following describes a field?",
+  "correct": [
+   "One data item (column)"
+  ],
+  "wrong": [
+   "A large open area of grass",
+   "A whole database server",
+   "A network cable"
+  ],
+  "ex": "Fields hold attributes like Name or Email."
+ },
+ {
+  "q": "A student designs a Customers table.\nWhich make good fields? (Choose two.)",
+  "correct": [
+   "Email",
+   "Phone number"
+  ],
+  "wrong": [
+   "The entire order history in one cell",
+   "A comma list of all products",
+   "A calculated total stored as text"
+  ],
+  "ex": "Fields store single attributes."
+ },
+ {
+  "q": "A teacher wants to see which students missed more than five days.\nWhich approach is BEST?",
+  "correct": [
+   "A filtered query"
+  ],
+  "wrong": [
+   "Import the data again",
+   "Delete all records",
+   "Print every student page"
+  ],
+  "ex": "A filtered query finds those students."
+ },
+ {
+  "q": "Which of the following BEST summarizes database uses?",
+  "correct": [
+   "Create, input, query"
+  ],
+  "wrong": [
+   "Print, scan, fax, copy",
+   "Boot, restart, shut down",
+   "Plug, unplug, replace"
+  ],
+  "ex": "These are core database tasks."
+ },
+ {
+  "q": "A gym imports old members, adds new ones through a form, searches for expired memberships, and prints a monthly summary.\nWhich database uses are shown?",
+  "correct": [
+   "All four uses"
+  ],
+  "wrong": [
+   "Only reporting",
+   "Only deleting data",
+   "Only backups"
+  ],
+  "ex": "All four core uses appear."
+ },
+ {
+  "q": "Which of the following describes a report's audience?",
+  "correct": [
+   "Decision-makers"
+  ],
+  "wrong": [
+   "The server",
+   "The DBMS",
+   "Backups"
+  ],
+  "ex": "Reports serve decision-makers and users."
+ },
+ {
+  "q": "A report includes 40 columns, but the manager only needs totals.\nWhich change is BEST?",
+  "correct": [
+   "Show only totals"
+  ],
+  "wrong": [
+   "Add 40 more columns",
+   "Remove all numbers",
+   "Print it smaller"
+  ],
+  "ex": "Reports should fit their audience."
+ },
+ {
+  "q": "A clerk imports a CSV file.\nWhich checks are wise? (Choose two.)",
+  "correct": [
+   "Map columns",
+   "Check bad rows"
+  ],
+  "wrong": [
+   "Import without looking",
+   "Delete the CSV first",
+   "Ignore error messages"
+  ],
+  "ex": "Mapping and checking prevent bad imports."
+ },
+ {
+  "q": "Which of the following describes a saved query?",
+  "correct": [
+   "A reusable query"
+  ],
+  "wrong": [
+   "A deleted query",
+   "A printed query",
+   "A query on a USB drive only"
+  ],
+  "ex": "Saved queries save time."
+ },
+ {
+  "q": "An office runs the same \"unpaid invoices\" query every Friday.\nWhich feature saves time?",
+  "correct": [
+   "A saved query"
+  ],
+  "wrong": [
+   "A new database each week",
+   "Retyping it each time",
+   "Exporting to CSV"
+  ],
+  "ex": "Saved queries can be rerun easily."
+ },
+ {
+  "q": "Which of the following describes a dashboard connected to a database?",
+  "correct": [
+   "Live charts that update from the database's data"
+  ],
+  "wrong": [
+   "A printed paper chart on the wall",
+   "A map of disk partitions on a PC",
+   "A Wi-Fi heat map of the office"
+  ],
+  "ex": "Dashboards display current data."
+ },
+ {
+  "q": "A warehouse manager wants inventory levels updated on screen throughout the day.\nWhich tool is BEST?",
+  "correct": [
+   "A live dashboard"
+  ],
+  "wrong": [
+   "A yearly printed report",
+   "A paper ledger",
+   "A USB backup"
+  ],
+  "ex": "Dashboards show near-real-time data."
+ },
+ {
+  "q": "A small business switches from paper records to a database.\nWhich benefits are likely? (Choose two.)",
+  "correct": [
+   "Faster searches",
+   "Easier reports"
+  ],
+  "wrong": [
+   "No need for backups",
+   "No need for passwords",
+   "No need for computers"
+  ],
+  "ex": "Databases speed searching and reporting."
+ }
+]

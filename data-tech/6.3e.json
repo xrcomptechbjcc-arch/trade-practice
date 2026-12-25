@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes password reuse across sites?",
+  "correct": [
+   "Using the same password on many different sites"
+  ],
+  "wrong": [
+   "Using a unique password for each and every site",
+   "Keeping passwords in a password manager vault",
+   "Using a passphrase made of random words"
+  ],
+  "ex": "Reuse spreads risk across accounts."
+ },
+ {
+  "q": "Which attack exploits password reuse across sites?",
+  "correct": [
+   "Credential stuffing, which tries leaked logins on other sites"
+  ],
+  "wrong": [
+   "Shoulder surfing while someone types a password",
+   "Dumpster diving for papers that list passwords",
+   "Tailgating through a door behind an employee"
+  ],
+  "ex": "Leaked credentials are tried on other sites."
+ },
+ {
+  "q": "A gaming site is breached, and attackers then log in to a user's email with the same password.\nWhich attack is this?",
+  "correct": [
+   "Credential stuffing"
+  ],
+  "wrong": [
+   "Brute force",
+   "Watering hole",
+   "Tailgating"
+  ],
+  "ex": "Reused credentials enable account takeover."
+ },
+ {
+  "q": "A user reuses one password for bank, email, and shopping sites.\nWhich risk is MOST significant?",
+  "correct": [
+   "One leak exposes all"
+  ],
+  "wrong": [
+   "Faster logins on every site",
+   "Stronger password over time",
+   "More account lockouts"
+  ],
+  "ex": "A single breach compromises all accounts."
+ },
+ {
+  "q": "A trainer explains reuse risk.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Breaches leak them",
+   "They're tried elsewhere"
+  ],
+  "wrong": [
+   "Reuse makes accounts safer",
+   "Sites share passwords legally",
+   "MFA increases reuse risk"
+  ],
+  "ex": "Leaked credentials are widely replayed."
+ },
+ {
+  "q": "Which of the following is the BEST defense against credential stuffing?",
+  "correct": [
+   "Using unique passwords for every site and turning on MFA"
+  ],
+  "wrong": [
+   "Using one strong password everywhere you sign in",
+   "Changing only the last digit of the password",
+   "Writing passwords on notes kept near the PC"
+  ],
+  "ex": "Unique credentials and MFA stop replay."
+ },
+ {
+  "q": "A user wants unique passwords for 80 sites.\nWhich tool helps MOST?",
+  "correct": [
+   "A password manager"
+  ],
+  "wrong": [
+   "A sticky note",
+   "A spreadsheet",
+   "One shared password"
+  ],
+  "ex": "Managers generate and store unique passwords."
+ },
+ {
+  "q": "Which of the following describes \"Have I Been Pwned\"-style services?",
+  "correct": [
+   "A service that checks if your email was in a breach"
+  ],
+  "wrong": [
+   "A service that scans your computer for viruses",
+   "A service that tests the speed of your Wi-Fi",
+   "A site where you download printer drivers"
+  ],
+  "ex": "They show if your email appeared in breaches."
+ },
+ {
+  "q": "A user learns her email appeared in three data breaches.\nWhich action is BEST?",
+  "correct": [
+   "Change reused passwords"
+  ],
+  "wrong": [
+   "Delete her email",
+   "Ignore the alerts",
+   "Post the alert"
+  ],
+  "ex": "Update affected and reused passwords."
+ },
+ {
+  "q": "A user secures accounts after a breach.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Change it",
+   "Enable MFA"
+  ],
+  "wrong": [
+   "Reuse it on new sites",
+   "Share it with family",
+   "Disable account alerts"
+  ],
+  "ex": "Replace and add a second factor."
+ },
+ {
+  "q": "Which of the following describes \"password variation\" reuse?",
+  "correct": [
+   "Slight tweaks per site"
+  ],
+  "wrong": [
+   "Fully random per site",
+   "Manager-generated per site",
+   "Passphrases per site"
+  ],
+  "ex": "e.g., Netflix1!, Amazon1! — predictable."
+ },
+ {
+  "q": "A user's passwords are \"Blue!Facebook\" and \"Blue!Amazon.\"\nWhich weakness applies?",
+  "correct": [
+   "Guessable pattern"
+  ],
+  "wrong": [
+   "Too random",
+   "Too long",
+   "Too unique"
+  ],
+  "ex": "Attackers can infer the pattern."
+ },
+ {
+  "q": "Which of the following describes work vs. personal password reuse risk?",
+  "correct": [
+   "Personal leak hits work"
+  ],
+  "wrong": [
+   "Work accounts can't be breached",
+   "Personal sites never leak",
+   "Reuse improves compliance"
+  ],
+  "ex": "Reused work passwords put the company at risk."
+ },
+ {
+  "q": "An employee uses her work password on a hobby forum that gets breached.\nWhich risk is MOST likely?",
+  "correct": [
+   "Work account takeover"
+  ],
+  "wrong": [
+   "Forum account lockout",
+   "Malware on her PC",
+   "Email spam increase"
+  ],
+  "ex": "Attackers test leaked credentials on work systems."
+ },
+ {
+  "q": "A company fights reuse.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Breached-password checks",
+   "MFA enforcement"
+  ],
+  "wrong": [
+   "Allowing shared accounts",
+   "Disabling login alerts",
+   "Banning password managers"
+  ],
+  "ex": "Detect leaked passwords and add factors."
+ },
+ {
+  "q": "Which of the following describes why sites store hashes instead of passwords?",
+  "correct": [
+   "Limit breach damage"
+  ],
+  "wrong": [
+   "Make logins faster",
+   "Save database space",
+   "Allow password recovery"
+  ],
+  "ex": "Hashes are harder to reverse, especially with salt."
+ },
+ {
+  "q": "A breached site stored passwords in plain text.\nWhich BEST describes the consequence?",
+  "correct": [
+   "Passwords exposed directly"
+  ],
+  "wrong": [
+   "Passwords stayed hidden",
+   "Hashes were cracked slowly",
+   "Nothing was exposed"
+  ],
+  "ex": "Plaintext storage exposes everything."
+ },
+ {
+  "q": "Which of the following describes reuse with MFA enabled?",
+  "correct": [
+   "Still risky, less so"
+  ],
+  "wrong": [
+   "Completely safe always",
+   "More dangerous than before",
+   "Not allowed by browsers"
+  ],
+  "ex": "MFA reduces but doesn't remove reuse risk."
+ },
+ {
+  "q": "Attackers have a user's reused password, but her account requires an authenticator code.\nWhich result is MOST likely?",
+  "correct": [
+   "Login blocked"
+  ],
+  "wrong": [
+   "Login succeeds",
+   "Account deleted",
+   "Password encrypted"
+  ],
+  "ex": "The second factor stops the attacker."
+ },
+ {
+  "q": "A student lists signs of credential stuffing.\nWhich are signs? (Choose two.)",
+  "correct": [
+   "Odd login alerts",
+   "Mass failed logins"
+  ],
+  "wrong": [
+   "Expired certificates",
+   "Slow page loads",
+   "Full mailboxes"
+  ],
+  "ex": "Unusual login activity."
+ },
+ {
+  "q": "Which of the following describes a login alert?",
+  "correct": [
+   "New sign-in notice"
+  ],
+  "wrong": [
+   "A password expiry notice",
+   "A spam warning",
+   "A calendar reminder"
+  ],
+  "ex": "Alerts warn of unexpected access."
+ },
+ {
+  "q": "A user gets \"New sign-in from another country\" but didn't log in.\nWhich action is BEST?",
+  "correct": [
+   "Change password, enable MFA"
+  ],
+  "wrong": [
+   "Ignore the alert",
+   "Reply to the email with her password",
+   "Turn off alerts"
+  ],
+  "ex": "Secure the account immediately."
+ },
+ {
+  "q": "Which of the following describes a \"master password\"?",
+  "correct": [
+   "A password that unlocks the password manager's vault"
+  ],
+  "wrong": [
+   "A password that opens every website directly",
+   "A password shared by an entire team",
+   "The default password that ships on a router"
+  ],
+  "ex": "One strong password protects the vault."
+ },
+ {
+  "q": "A user reuses her password manager's master password on a shopping site.\nWhich risk is MOST serious?",
+  "correct": [
+   "Vault exposure"
+  ],
+  "wrong": [
+   "Account lockout",
+   "Slower autofill",
+   "Sync errors"
+  ],
+  "ex": "The master password must be unique."
+ },
+ {
+  "q": "A trainer gives reuse tips.\nWhich are BEST? (Choose two.)",
+  "correct": [
+   "Unique password per site",
+   "Let a manager generate them"
+  ],
+  "wrong": [
+   "Add the site name to one password",
+   "Use the same strong one",
+   "Reuse only on \"safe\" sites"
+  ],
+  "ex": "Uniqueness everywhere."
+ },
+ {
+  "q": "Which of the following describes account takeover (ATO)?",
+  "correct": [
+   "Hijacked account"
+  ],
+  "wrong": [
+   "User upgrades account",
+   "Admin deletes account",
+   "Account lockout"
+  ],
+  "ex": "Often results from reused passwords."
+ },
+ {
+  "q": "After an ATO, a user's social account posts scam links.\nWhich was the MOST likely cause?",
+  "correct": [
+   "Reused password"
+  ],
+  "wrong": [
+   "Bright screen settings",
+   "Slow network speed",
+   "Large photos"
+  ],
+  "ex": "Credential stuffing frequently leads to ATO."
+ },
+ {
+  "q": "Which of the following describes passkeys' effect on reuse?",
+  "correct": [
+   "No password to reuse"
+  ],
+  "wrong": [
+   "Same passkey on all sites",
+   "Passkeys are shared publicly",
+   "Passkeys require reuse"
+  ],
+  "ex": "Passkeys are unique per site."
+ },
+ {
+  "q": "A site offers passkey login instead of a password.\nWhich benefit is MOST relevant to reuse?",
+  "correct": [
+   "Nothing reusable"
+  ],
+  "wrong": [
+   "Longer passwords",
+   "More symbols",
+   "Shared login"
+  ],
+  "ex": "Passkeys eliminate reusable secrets."
+ },
+ {
+  "q": "An admin investigates many failed logins using real usernames.\nWhich are likely? (Choose two.)",
+  "correct": [
+   "Stuffing",
+   "Leaked user lists"
+  ],
+  "wrong": [
+   "Phishing campaign",
+   "Malware outbreak",
+   "DDoS attack"
+  ],
+  "ex": "Attackers use leaked lists."
+ },
+ {
+  "q": "Which of the following describes rate limiting logins?",
+  "correct": [
+   "Slowing down repeated login attempts after failures"
+  ],
+  "wrong": [
+   "Speeding up logins for every user account",
+   "Removing the passwords from all user accounts",
+   "Disabling the MFA prompts for every user"
+  ],
+  "ex": "Limits automated attacks."
+ },
+ {
+  "q": "A website limits logins to 5 per minute per IP.\nWhich attack does this hinder MOST?",
+  "correct": [
+   "Bot stuffing"
+  ],
+  "wrong": [
+   "Shoulder surfing",
+   "Tailgating at doors",
+   "Dumpster diving"
+  ],
+  "ex": "Automation is slowed."
+ },
+ {
+  "q": "Which of the following describes CAPTCHA on login pages?",
+  "correct": [
+   "Blocks bots"
+  ],
+  "wrong": [
+   "Encrypts traffic",
+   "Stores passwords",
+   "Speeds up logins"
+  ],
+  "ex": "CAPTCHAs deter automated attempts."
+ },
+ {
+  "q": "A shopping site adds CAPTCHA after several failed logins.\nWhich threat is targeted?",
+  "correct": [
+   "Bots"
+  ],
+  "wrong": [
+   "Viruses on USB",
+   "Weak Wi-Fi",
+   "Printer spam"
+  ],
+  "ex": "Bots run credential stuffing."
+ },
+ {
+  "q": "A user audits her passwords.\nWhich findings need action? (Choose two.)",
+  "correct": [
+   "One pw on 10 sites",
+   "Breached pw in use"
+  ],
+  "wrong": [
+   "Unique passwords everywhere",
+   "MFA on her email",
+   "A manager-generated password"
+  ],
+  "ex": "Reuse and breached passwords need fixing."
+ },
+ {
+  "q": "Which of the following describes password manager \"security audit\" features?",
+  "correct": [
+   "Flags reused passwords"
+  ],
+  "wrong": [
+   "Deletes all passwords",
+   "Shares passwords publicly",
+   "Disables MFA"
+  ],
+  "ex": "Audits find weak or reused passwords."
+ },
+ {
+  "q": "A manager's audit shows 15 reused passwords.\nWhich step is BEST?",
+  "correct": [
+   "Replace"
+  ],
+  "wrong": [
+   "Ignore them all",
+   "Share them with IT",
+   "Print them out"
+  ],
+  "ex": "Generate unique replacements."
+ },
+ {
+  "q": "Which of the following accounts is MOST important to protect from reuse?",
+  "correct": [
+   "Primary email"
+  ],
+  "wrong": [
+   "A news site",
+   "A recipe blog",
+   "A forum"
+  ],
+  "ex": "Email resets other accounts."
+ },
+ {
+  "q": "An attacker controls a user's email through a reused password.\nWhich further risk is MOST likely?",
+  "correct": [
+   "Other account resets"
+  ],
+  "wrong": [
+   "Better spam filtering",
+   "Account lockout",
+   "Mailbox deletion only"
+  ],
+  "ex": "Email access enables resets elsewhere."
+ },
+ {
+  "q": "A company educates staff.\nWhich messages are BEST? (Choose two.)",
+  "correct": [
+   "No work reuse",
+   "Use the manager"
+  ],
+  "wrong": [
+   "Reuse strong passwords",
+   "Write passwords on desks",
+   "Share with your team"
+  ],
+  "ex": "Clear rules reduce reuse."
+ },
+ {
+  "q": "Which of the following BEST describes the \"one breach, many accounts\" problem?",
+  "correct": [
+   "Reuse risk"
+  ],
+  "wrong": [
+   "Encryption risk",
+   "Backup risk",
+   "Power risk"
+  ],
+  "ex": "Reuse multiplies impact."
+ },
+ {
+  "q": "A user says, \"My password is strong, so reusing it is fine.\"\nWhich reply is BEST?",
+  "correct": [
+   "Strength doesn't stop leaks"
+  ],
+  "wrong": [
+   "That's correct",
+   "Only weak ones leak",
+   "Strong ones can't be stolen"
+  ],
+  "ex": "Any password can be leaked by a breached site."
+ },
+ {
+  "q": "Which of the following describes breach dumps?",
+  "correct": [
+   "Collections of leaked usernames and passwords from breaches"
+  ],
+  "wrong": [
+   "Recycled old hardware from a data center",
+   "Backup archive files stored on a server",
+   "Job logs saved by a network printer"
+  ],
+  "ex": "Attackers trade and reuse dumps."
+ },
+ {
+  "q": "Security news reports a dump of 100 million emails and passwords.\nWhich action is BEST for users?",
+  "correct": [
+   "Check, change"
+  ],
+  "wrong": [
+   "Ignore the report",
+   "Reuse passwords more",
+   "Post your passwords"
+  ],
+  "ex": "Check exposure and update."
+ },
+ {
+  "q": "A student matches defenses.\nWhich stop credential stuffing? (Choose two.)",
+  "correct": [
+   "Unique passwords",
+   "MFA"
+  ],
+  "wrong": [
+   "Shared logins",
+   "Reused passwords",
+   "Disabled alerts"
+  ],
+  "ex": "Both prevent replay success."
+ },
+ {
+  "q": "Which of the following is NOT a reuse defense?",
+  "correct": [
+   "One password"
+  ],
+  "wrong": [
+   "Password managers",
+   "MFA prompts",
+   "Breach monitoring"
+  ],
+  "ex": "Same password everywhere is the problem."
+ },
+ {
+  "q": "A parent uses one password for the family's streaming, email, and banking.\nWhich change is BEST?",
+  "correct": [
+   "Unique passwords + MFA"
+  ],
+  "wrong": [
+   "A shorter password",
+   "Weekly password changes",
+   "Password hints"
+  ],
+  "ex": "Separate and protect."
+ },
+ {
+  "q": "Which of the following describes security questions reused across sites?",
+  "correct": [
+   "Reused secrets"
+  ],
+  "wrong": [
+   "Always unique answers",
+   "Never leaked anywhere",
+   "Encrypted everywhere"
+  ],
+  "ex": "Same answers are reuse too."
+ },
+ {
+  "q": "A user gives the same \"mother's maiden name\" answer on every site.\nWhich suggestion is BEST?",
+  "correct": [
+   "Random answers"
+  ],
+  "wrong": [
+   "Use real answers",
+   "Post the answer",
+   "Skip passwords"
+  ],
+  "ex": "Store random answers in a manager."
+ },
+ {
+  "q": "Which of the following BEST summarizes reuse guidance?",
+  "correct": [
+   "Unique everywhere"
+  ],
+  "wrong": [
+   "Reuse strong ones",
+   "Reuse on low-risk sites",
+   "Reuse weak ones"
+  ],
+  "ex": "Each account needs its own password."
+ }
+]

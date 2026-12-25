@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes data in transit?",
+  "correct": [
+   "Data that is moving across a network between systems"
+  ],
+  "wrong": [
+   "Data that is stored on a hard drive",
+   "Data that is saved on a USB drive",
+   "Data that is archived on backup tape"
+  ],
+  "ex": "Data in transit travels across networks."
+ },
+ {
+  "q": "Which of the following protects web traffic in transit?",
+  "correct": [
+   "HTTPS, which encrypts web traffic between browser and server"
+  ],
+  "wrong": [
+   "Plain HTTP sent unencrypted over port 80",
+   "FTP transfers without any encryption at all",
+   "Telnet sessions used for remote device management"
+  ],
+  "ex": "HTTPS uses TLS encryption."
+ },
+ {
+  "q": "A user logs in to a site over HTTP on public Wi-Fi.\nWhich risk is MOST significant?",
+  "correct": [
+   "Sniffed credentials"
+  ],
+  "wrong": [
+   "Slower page loads only",
+   "Expired certificates",
+   "Mixed content"
+  ],
+  "ex": "HTTP sends data in plaintext."
+ },
+ {
+  "q": "Which of the following BEST describes a VPN?",
+  "correct": [
+   "An encrypted tunnel that protects traffic over untrusted networks"
+  ],
+  "wrong": [
+   "An encryption mode used by Wi-Fi routers",
+   "A tool that backs up local files nightly",
+   "A firewall that runs on a single host"
+  ],
+  "ex": "VPNs encrypt traffic between endpoints."
+ },
+ {
+  "q": "A remote employee must access company files from a hotel network.\nWhich solution is BEST?",
+  "correct": [
+   "Company VPN"
+  ],
+  "wrong": [
+   "Hotel Wi-Fi alone",
+   "Emailing files",
+   "Plain FTP"
+  ],
+  "ex": "VPNs protect traffic over untrusted networks."
+ },
+ {
+  "q": "A trainer lists in-transit protections.\nWhich encrypt data in transit? (Choose two.)",
+  "correct": [
+   "TLS",
+   "VPN"
+  ],
+  "wrong": [
+   "BitLocker",
+   "FileVault",
+   "EFS"
+  ],
+  "ex": "The others protect data at rest."
+ },
+ {
+  "q": "Which of the following describes email encryption in transit?",
+  "correct": [
+   "TLS between servers"
+  ],
+  "wrong": [
+   "BitLocker on the inbox",
+   "Spam filtering rules",
+   "Mailbox quotas"
+  ],
+  "ex": "TLS protects messages while moving."
+ },
+ {
+  "q": "Which of the following describes end-to-end email encryption?",
+  "correct": [
+   "Only the intended recipients can read the message"
+  ],
+  "wrong": [
+   "Only the mail servers can read the message",
+   "Anyone on the network can read the message",
+   "No one is able to send the message at all"
+  ],
+  "ex": "S/MIME or PGP encrypt content end to end."
+ },
+ {
+  "q": "A lawyer wants only the client to read an email, not the mail providers.\nWhich option fits BEST?",
+  "correct": [
+   "S/MIME or PGP"
+  ],
+  "wrong": [
+   "Plain email with BCC",
+   "TLS between servers",
+   "A read receipt"
+  ],
+  "ex": "End-to-end protects content."
+ },
+ {
+  "q": "Which of the following describes S/MIME?",
+  "correct": [
+   "A standard that signs and encrypts email messages"
+  ],
+  "wrong": [
+   "A security protocol used on wireless networks",
+   "A tool that encrypts an entire disk",
+   "A file format used for compressing data"
+  ],
+  "ex": "Uses certificates to sign and encrypt email."
+ },
+ {
+  "q": "A student lists secure transfer protocols.\nWhich are secure? (Choose two.)",
+  "correct": [
+   "SFTP",
+   "HTTPS"
+  ],
+  "wrong": [
+   "FTP",
+   "Telnet",
+   "HTTP"
+  ],
+  "ex": "SFTP and HTTPS encrypt traffic."
+ },
+ {
+  "q": "An admin manages a router remotely using Telnet.\nWhich replacement is BEST?",
+  "correct": [
+   "SSH"
+  ],
+  "wrong": [
+   "FTP",
+   "HTTP",
+   "SNMPv1"
+  ],
+  "ex": "SSH encrypts remote sessions."
+ },
+ {
+  "q": "Which port does SSH typically use?",
+  "correct": [
+   "22"
+  ],
+  "wrong": [
+   "23",
+   "21",
+   "80"
+  ],
+  "ex": "Telnet is 23; SSH is 22."
+ },
+ {
+  "q": "Which of the following describes mobile app encryption in transit?",
+  "correct": [
+   "The app uses TLS to encrypt data it sends"
+  ],
+  "wrong": [
+   "The app stores all of its data in plaintext",
+   "The app turns off Wi-Fi security on the phone",
+   "The app prints out all of the data"
+  ],
+  "ex": "Secure apps use TLS to servers."
+ },
+ {
+  "q": "A banking app sends data to its server using TLS.\nWhich data state is protected?",
+  "correct": [
+   "In transit"
+  ],
+  "wrong": [
+   "At rest",
+   "In printer memory",
+   "On paper"
+  ],
+  "ex": "TLS protects moving data."
+ },
+ {
+  "q": "A user on public Wi-Fi protects traffic.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Use a VPN",
+   "Use HTTPS sites"
+  ],
+  "wrong": [
+   "Use HTTP sites",
+   "Disable encryption",
+   "Share Wi-Fi password publicly"
+  ],
+  "ex": "Encrypt traffic on untrusted networks."
+ },
+ {
+  "q": "Which of the following describes a man-in-the-middle attack?",
+  "correct": [
+   "An attacker secretly intercepts traffic between two parties"
+  ],
+  "wrong": [
+   "Stealing a laptop that was left on a desk",
+   "Guessing many different passwords until one works",
+   "Flooding a server with too much traffic"
+  ],
+  "ex": "Attackers sit between sender and receiver."
+ },
+ {
+  "q": "An attacker sets up a fake Wi-Fi hotspot named \"Airport_Free_WiFi.\"\nWhich attack is this?",
+  "correct": [
+   "Evil twin"
+  ],
+  "wrong": [
+   "Tailgating",
+   "Dumpster diving",
+   "Shoulder surfing"
+  ],
+  "ex": "Rogue hotspots intercept traffic."
+ },
+ {
+  "q": "Which of the following BEST protects against evil twin snooping?",
+  "correct": [
+   "VPN"
+  ],
+  "wrong": [
+   "A hidden SSID",
+   "A host firewall",
+   "MAC filtering"
+  ],
+  "ex": "VPN encrypts traffic regardless of hotspot."
+ },
+ {
+  "q": "A teacher uploads grades to a portal; the URL shows \"https://\".\nWhich protection is in place?",
+  "correct": [
+   "TLS encryption"
+  ],
+  "wrong": [
+   "Full-disk encryption",
+   "File-level EFS",
+   "No encryption at all"
+  ],
+  "ex": "HTTPS protects the upload."
+ },
+ {
+  "q": "A company secures email in transit.\nWhich measures apply? (Choose two.)",
+  "correct": [
+   "Server-to-server TLS",
+   "S/MIME"
+  ],
+  "wrong": [
+   "Plaintext SMTP only",
+   "Public mailing lists",
+   "Disabled certificates"
+  ],
+  "ex": "Transport and end-to-end protections."
+ },
+ {
+  "q": "Which of the following describes Wi-Fi encryption's role?",
+  "correct": [
+   "Protects wireless link"
+  ],
+  "wrong": [
+   "Protects stored files",
+   "Protects printed pages",
+   "Protects USB drives"
+  ],
+  "ex": "WPA2/WPA3 encrypt the wireless hop."
+ },
+ {
+  "q": "A home network uses WPA3, but a user visits an HTTP site.\nWhich statement is TRUE?",
+  "correct": [
+   "Only Wi-Fi hop secured"
+  ],
+  "wrong": [
+   "It's end-to-end encrypted",
+   "HTTP becomes HTTPS",
+   "The site encrypts itself"
+  ],
+  "ex": "Wi-Fi encryption covers only the wireless hop."
+ },
+ {
+  "q": "Which of the following describes TLS versions today?",
+  "correct": [
+   "Use TLS 1.2+"
+  ],
+  "wrong": [
+   "SSL 2.0 only",
+   "SSL 3.0 only",
+   "TLS 1.0 only"
+  ],
+  "ex": "Older versions are insecure."
+ },
+ {
+  "q": "A server still allows SSL 3.0 connections.\nWhich action is BEST?",
+  "correct": [
+   "Disable SSL"
+  ],
+  "wrong": [
+   "Keep SSL 3.0",
+   "Remove TLS",
+   "Use plain HTTP"
+  ],
+  "ex": "Legacy protocols have known flaws."
+ },
+ {
+  "q": "A student lists insecure in-transit protocols.\nWhich are insecure? (Choose two.)",
+  "correct": [
+   "FTP",
+   "Telnet"
+  ],
+  "wrong": [
+   "SSH",
+   "SFTP",
+   "HTTPS/TLS"
+  ],
+  "ex": "They send data in plaintext."
+ },
+ {
+  "q": "Which of the following describes encrypted messaging apps?",
+  "correct": [
+   "E2E encrypted chats"
+  ],
+  "wrong": [
+   "Plaintext chats always",
+   "Public chat rooms",
+   "Printed messages"
+  ],
+  "ex": "Signal and WhatsApp use E2EE."
+ },
+ {
+  "q": "A journalist needs to message a source privately.\nWhich choice is BEST?",
+  "correct": [
+   "An E2EE app"
+  ],
+  "wrong": [
+   "SMS texts",
+   "A public forum",
+   "Plain email"
+  ],
+  "ex": "End-to-end encryption protects content."
+ },
+ {
+  "q": "Which of the following describes SMS text encryption?",
+  "correct": [
+   "Generally not E2E"
+  ],
+  "wrong": [
+   "Always end-to-end",
+   "Military-grade always",
+   "Unreadable by carriers"
+  ],
+  "ex": "Standard SMS isn't end-to-end encrypted."
+ },
+ {
+  "q": "A company sends one-time codes by SMS.\nWhich limitation applies?",
+  "correct": [
+   "Interception"
+  ],
+  "wrong": [
+   "Perfect security",
+   "No delivery ever",
+   "Encrypted always"
+  ],
+  "ex": "SMS can be intercepted or SIM-swapped."
+ },
+ {
+  "q": "A remote worker connects to work.\nWhich protect data in transit? (Choose two.)",
+  "correct": [
+   "VPN",
+   "HTTPS portals"
+  ],
+  "wrong": [
+   "Open Wi-Fi alone",
+   "Telnet",
+   "FTP"
+  ],
+  "ex": "Encrypted connections."
+ },
+ {
+  "q": "Which of the following describes a split-tunnel VPN?",
+  "correct": [
+   "Only some traffic tunneled"
+  ],
+  "wrong": [
+   "All traffic always tunneled",
+   "No traffic encrypted",
+   "Only printing traffic"
+  ],
+  "ex": "Some traffic goes directly to the internet."
+ },
+ {
+  "q": "A company wants ALL remote traffic to go through its VPN for inspection.\nWhich configuration fits?",
+  "correct": [
+   "Full tunnel"
+  ],
+  "wrong": [
+   "Split tunnel",
+   "No VPN",
+   "Open Wi-Fi"
+  ],
+  "ex": "Full tunnel routes everything."
+ },
+ {
+  "q": "Which of the following describes certificate warnings' relation to transit security?",
+  "correct": [
+   "Interception"
+  ],
+  "wrong": [
+   "Expired DNS records",
+   "Mixed content",
+   "Weak passwords"
+  ],
+  "ex": "Invalid certs may signal MitM."
+ },
+ {
+  "q": "A mobile app ignores certificate errors and connects anyway.\nWhich risk applies?",
+  "correct": [
+   "MitM exposure"
+  ],
+  "wrong": [
+   "Expired certificates",
+   "Data at rest exposure",
+   "Weak passwords"
+  ],
+  "ex": "Apps must validate certificates."
+ },
+ {
+  "q": "A trainer compares at rest vs. in transit.\nWhich are in transit protections? (Choose two.)",
+  "correct": [
+   "TLS",
+   "IPsec VPN"
+  ],
+  "wrong": [
+   "BitLocker",
+   "FileVault",
+   "SED"
+  ],
+  "ex": "Network encryption protects moving data."
+ },
+ {
+  "q": "Which of the following describes IPsec?",
+  "correct": [
+   "IP-level crypto"
+  ],
+  "wrong": [
+   "Printer protocol",
+   "File format",
+   "Display standard"
+  ],
+  "ex": "Often used for VPNs."
+ },
+ {
+  "q": "Two offices connect their networks over the internet securely.\nWhich solution fits BEST?",
+  "correct": [
+   "A VPN"
+  ],
+  "wrong": [
+   "Open FTP shares",
+   "Plain HTTP links",
+   "Telnet sessions"
+  ],
+  "ex": "Encrypts traffic between sites."
+ },
+ {
+  "q": "Which of the following describes HTTPS for form submissions?",
+  "correct": [
+   "Encrypts input"
+  ],
+  "wrong": [
+   "Prints form data",
+   "Compresses images",
+   "Speeds up Wi-Fi"
+  ],
+  "ex": "Protects data as it's sent."
+ },
+ {
+  "q": "A donation form uses HTTP for credit card entry.\nWhich action is BEST?",
+  "correct": [
+   "Don't submit"
+  ],
+  "wrong": [
+   "Submit anyway",
+   "Email the card",
+   "Post the card"
+  ],
+  "ex": "Card data must use HTTPS."
+ },
+ {
+  "q": "An admin secures file transfers.\nWhich methods are BEST? (Choose two.)",
+  "correct": [
+   "SFTP",
+   "FTPS"
+  ],
+  "wrong": [
+   "FTP",
+   "TFTP",
+   "Telnet"
+  ],
+  "ex": "Encrypted variants protect data."
+ },
+ {
+  "q": "Which of the following describes DNS over HTTPS (DoH)?",
+  "correct": [
+   "Private lookups"
+  ],
+  "wrong": [
+   "Encrypted email",
+   "DNS caching",
+   "Faster name resolution"
+  ],
+  "ex": "Hides DNS queries from snoopers."
+ },
+ {
+  "q": "A user wants her ISP not to see which domains she looks up.\nWhich feature helps?",
+  "correct": [
+   "Encrypted DNS"
+  ],
+  "wrong": [
+   "Incognito mode",
+   "Clearing history",
+   "Ad blocker"
+  ],
+  "ex": "DoH/DoT encrypt lookups."
+ },
+ {
+  "q": "Which of the following BEST summarizes data in transit encryption?",
+  "correct": [
+   "Protects moving data"
+  ],
+  "wrong": [
+   "Protects stored data",
+   "Speeds networks",
+   "Removes passwords"
+  ],
+  "ex": "Network encryption."
+ },
+ {
+  "q": "A company encrypts laptops but sends reports by plain FTP.\nWhich gap remains?",
+  "correct": [
+   "Transit gap"
+  ],
+  "wrong": [
+   "At-rest exposure",
+   "Physical theft",
+   "Power loss"
+  ],
+  "ex": "Encrypt both states."
+ },
+ {
+  "q": "A mobile developer secures an app.\nWhich practices apply? (Choose two.)",
+  "correct": [
+   "Use TLS for APIs",
+   "Validate certificates"
+  ],
+  "wrong": [
+   "Send passwords via HTTP",
+   "Disable TLS checks",
+   "Log passwords in plaintext"
+  ],
+  "ex": "Secure the connection."
+ },
+ {
+  "q": "Which of the following describes RDP security in transit?",
+  "correct": [
+   "Use VPN or gateway"
+  ],
+  "wrong": [
+   "Expose RDP openly",
+   "Disable encryption",
+   "Use Telnet"
+  ],
+  "ex": "Don't expose RDP directly."
+ },
+ {
+  "q": "An office exposes RDP directly to the internet.\nWhich change is BEST?",
+  "correct": [
+   "Require VPN"
+  ],
+  "wrong": [
+   "Keep it open",
+   "Remove passwords",
+   "Switch to Telnet"
+  ],
+  "ex": "Limit exposure."
+ },
+ {
+  "q": "Which of the following describes HTTPS port 443 vs. HTTP port 80?",
+  "correct": [
+   "443 is encrypted"
+  ],
+  "wrong": [
+   "80 is encrypted",
+   "Both encrypted",
+   "Neither encrypted"
+  ],
+  "ex": "HTTPS uses TLS."
+ },
+ {
+  "q": "A user checks whether a webmail session is encrypted in transit.\nWhich indicator is BEST?",
+  "correct": [
+   "HTTPS padlock"
+  ],
+  "wrong": [
+   "A login page",
+   "A large inbox quota",
+   "A cookie banner"
+  ],
+  "ex": "HTTPS shows TLS protection."
+ }
+]

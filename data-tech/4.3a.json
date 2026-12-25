@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a variable?",
+  "correct": [
+   "A named value that can change while a program runs"
+  ],
+  "wrong": [
+   "A value that can never change once set",
+   "A cable that connects two computers together",
+   "A comment that explains the code below"
+  ],
+  "ex": "Variables store data that can be updated while a program runs."
+ },
+ {
+  "q": "Which of the following BEST describes a constant?",
+  "correct": [
+   "A named value that doesn't change"
+  ],
+  "wrong": [
+   "A value that changes every second",
+   "A loop that repeats forever",
+   "A function that returns nothing"
+  ],
+  "ex": "Constants hold fixed values, like PI or a tax rate."
+ },
+ {
+  "q": "A program stores a player's score, which goes up during the game.\nWhich identifier type fits BEST?",
+  "correct": [
+   "A variable, since the score changes over time"
+  ],
+  "wrong": [
+   "A constant that never changes its value",
+   "A comment written in the source code",
+   "A file extension used for the game"
+  ],
+  "ex": "Scores change, so they belong in variables."
+ },
+ {
+  "q": "A program uses the value of pi (3.14159) in many calculations and it must never change.\nWhich identifier type fits BEST?",
+  "correct": [
+   "A constant, since pi's value never changes"
+  ],
+  "wrong": [
+   "A variable that keeps updating its value",
+   "A Boolean flag that toggles between values",
+   "A loop counter that increments each time"
+  ],
+  "ex": "Fixed values belong in constants."
+ },
+ {
+  "q": "Which of the following describes an identifier?",
+  "correct": [
+   "A name for a code item"
+  ],
+  "wrong": [
+   "A badge worn by IT staff",
+   "A serial number on a CPU",
+   "A label on a network cable"
+  ],
+  "ex": "Identifiers name program elements."
+ },
+ {
+  "q": "A student lists good identifier names.\nWhich are clear, descriptive names? (Choose two.)",
+  "correct": [
+   "studentCount",
+   "TAX_RATE"
+  ],
+  "wrong": [
+   "x1q (random letters)",
+   "a (one letter)",
+   "zz9 (no meaning)"
+  ],
+  "ex": "Descriptive names make code easier to read."
+ },
+ {
+  "q": "Which of the following is a common naming style for constants?",
+  "correct": [
+   "ALL_CAPS_WITH_UNDERSCORES"
+  ],
+  "wrong": [
+   "alllowercase",
+   "rAnDoMcAsE",
+   "9namesFirst"
+  ],
+  "ex": "Constants are often written like MAX_USERS."
+ },
+ {
+  "q": "Which of the following describes camelCase?",
+  "correct": [
+   "Words joined by capitals"
+  ],
+  "wrong": [
+   "Using all capital letters",
+   "Using underscores between all words",
+   "Using spaces inside names"
+  ],
+  "ex": "camelCase starts lowercase and capitalizes each new word."
+ },
+ {
+  "q": "A program fails because a variable is named \"total price\" with a space.\nWhich is the BEST fix?",
+  "correct": [
+   "Use totalPrice or total_price"
+  ],
+  "wrong": [
+   "Add another space to the name",
+   "Put the name in a comment",
+   "Rename it to 9totalprice"
+  ],
+  "ex": "Identifiers usually can't contain spaces."
+ },
+ {
+  "q": "Which of the following is NOT usually allowed at the start of an identifier?",
+  "correct": [
+   "A digit"
+  ],
+  "wrong": [
+   "A letter",
+   "An underscore",
+   "A lowercase letter"
+  ],
+  "ex": "Most languages don't allow names starting with digits."
+ },
+ {
+  "q": "Which of the following describes assigning a value?",
+  "correct": [
+   "Storing a value in a variable"
+  ],
+  "wrong": [
+   "Deleting a variable from memory",
+   "Printing a variable on paper",
+   "Encrypting a variable's name"
+  ],
+  "ex": "x = 5 assigns 5 to x."
+ },
+ {
+  "q": "A program runs \"count = count + 1\" inside a loop.\nWhat does this line do?",
+  "correct": [
+   "Increases count by one"
+  ],
+  "wrong": [
+   "Resets count to zero",
+   "Deletes the count variable",
+   "Makes count a constant"
+  ],
+  "ex": "It updates the variable's value."
+ },
+ {
+  "q": "A student compares variables and constants.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Variables can change",
+   "Constants stay the same"
+  ],
+  "wrong": [
+   "Constants change each loop",
+   "Variables can never be updated",
+   "Both must be numbers"
+  ],
+  "ex": "The difference is whether the value can change."
+ },
+ {
+  "q": "Which of the following describes declaring a variable?",
+  "correct": [
+   "Creating it"
+  ],
+  "wrong": [
+   "Deleting it from the program",
+   "Printing it to the screen",
+   "Moving it to another computer"
+  ],
+  "ex": "Declarations introduce variables, like int age;"
+ },
+ {
+  "q": "A Java program includes \"final double TAX = 0.07;\".\nWhich BEST describes TAX?",
+  "correct": [
+   "A constant"
+  ],
+  "wrong": [
+   "A loop",
+   "A function",
+   "An array"
+  ],
+  "ex": "final makes it unchangeable in Java."
+ },
+ {
+  "q": "Which of the following describes variable scope?",
+  "correct": [
+   "Where a variable can be used"
+  ],
+  "wrong": [
+   "How big the variable's value is",
+   "What type the variable holds",
+   "When the variable was declared"
+  ],
+  "ex": "Scope defines where in code a variable is accessible."
+ },
+ {
+  "q": "A variable created inside a function can't be used outside it.\nWhich concept explains this?",
+  "correct": [
+   "Local scope"
+  ],
+  "wrong": [
+   "Global scope",
+   "Constant values",
+   "Data types"
+  ],
+  "ex": "Local variables exist only within their block or function."
+ },
+ {
+  "q": "Which of the following describes a global variable?",
+  "correct": [
+   "A variable usable anywhere in a program"
+  ],
+  "wrong": [
+   "A variable that exists only in one loop",
+   "A variable that is stored on the internet",
+   "A variable used for world maps only"
+  ],
+  "ex": "Globals are accessible throughout the program."
+ },
+ {
+  "q": "A developer reviews scope.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Locals stay in a block",
+   "Too many globals cause bugs"
+  ],
+  "wrong": [
+   "Globals can never be read",
+   "Locals are visible everywhere",
+   "Scope only affects constants"
+  ],
+  "ex": "Limiting scope reduces unexpected changes."
+ },
+ {
+  "q": "Which of the following describes initializing a variable?",
+  "correct": [
+   "Setting a start value"
+  ],
+  "wrong": [
+   "Removing it from memory",
+   "Making it a constant",
+   "Making it a comment"
+  ],
+  "ex": "int total = 0; initializes total."
+ },
+ {
+  "q": "A program uses a total variable before giving it any value and gets an error.\nWhich step was missed?",
+  "correct": [
+   "Initializing it"
+  ],
+  "wrong": [
+   "Deleting the variable",
+   "Commenting the variable",
+   "Printing the variable"
+  ],
+  "ex": "Variables usually need a starting value."
+ },
+ {
+  "q": "Which of the following BEST describes a reserved word?",
+  "correct": [
+   "A word the programming language already uses itself"
+  ],
+  "wrong": [
+   "A word saved in a dictionary file",
+   "A password that is reserved for admins",
+   "A name that is reserved for printers"
+  ],
+  "ex": "Keywords like if and while can't be used as names."
+ },
+ {
+  "q": "A program fails when a variable is named \"if.\"\nWhich is the MOST likely reason?",
+  "correct": [
+   "The word if is a reserved keyword in the language"
+  ],
+  "wrong": [
+   "The name \"if\" is too long to use",
+   "The name \"if\" is a constant value",
+   "The name \"if\" is stored as a number"
+  ],
+  "ex": "Keywords can't be identifiers."
+ },
+ {
+  "q": "Which of the following describes case sensitivity in identifiers?",
+  "correct": [
+   "Score ≠ score"
+  ],
+  "wrong": [
+   "Score and score are always the same",
+   "Case never matters in code",
+   "Only numbers are case-sensitive"
+  ],
+  "ex": "Many languages treat different cases as different identifiers."
+ },
+ {
+  "q": "A program sets Total = 10 but later prints total, which is empty.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Total and total are different names because case matters"
+  ],
+  "wrong": [
+   "The variable is a constant that can't change",
+   "The data type of the variable is wrong",
+   "The variable's value is set to null"
+  ],
+  "ex": "Total and total are different identifiers."
+ },
+ {
+  "q": "A team writes naming guidelines.\nWhich rules are BEST? (Choose two.)",
+  "correct": [
+   "Use descriptive names",
+   "Follow one consistent style"
+  ],
+  "wrong": [
+   "Use single letters for everything",
+   "Mix styles randomly",
+   "Reuse names for different things"
+  ],
+  "ex": "Clear and consistent names improve readability."
+ },
+ {
+  "q": "Which of the following describes a magic number?",
+  "correct": [
+   "An unexplained number in code"
+  ],
+  "wrong": [
+   "A number that changes by itself",
+   "A random number generator",
+   "A number in a magic trick"
+  ],
+  "ex": "Replacing magic numbers with named constants improves clarity."
+ },
+ {
+  "q": "Code uses 0.0825 in 12 places as a sales tax rate.\nWhich change is BEST?",
+  "correct": [
+   "Create a named constant"
+  ],
+  "wrong": [
+   "Change each to a random value",
+   "Delete the tax calculations",
+   "Comment out the numbers"
+  ],
+  "ex": "A constant like SALES_TAX makes changes easy and safe."
+ },
+ {
+  "q": "Which of the following is an advantage of constants?",
+  "correct": [
+   "One place to update"
+  ],
+  "wrong": [
+   "Values change automatically",
+   "They run faster than loops",
+   "They create new files"
+  ],
+  "ex": "Changing a constant updates every use."
+ },
+ {
+  "q": "A shipping fee changes from $5 to $6 and was stored as a constant.\nHow many places must be updated?",
+  "correct": [
+   "Only one place"
+  ],
+  "wrong": [
+   "Every line using it",
+   "None; it updates",
+   "Only the comments"
+  ],
+  "ex": "Update the constant's definition once."
+ },
+ {
+  "q": "Which of the following describes a variable's data type?",
+  "correct": [
+   "The kind of data it holds"
+  ],
+  "wrong": [
+   "The variable's name",
+   "The variable's scope",
+   "The variable's memory address"
+  ],
+  "ex": "Types include integer, float, string, and Boolean."
+ },
+ {
+  "q": "A variable holds \"Ana,\" then the program tries to divide it by 2.\nWhich problem is MOST likely?",
+  "correct": [
+   "A type error"
+  ],
+  "wrong": [
+   "A network error",
+   "A printer error",
+   "A disk error"
+  ],
+  "ex": "Text can't be divided like numbers."
+ },
+ {
+  "q": "A student lists valid variable names in most languages.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "first_name",
+   "userAge"
+  ],
+  "wrong": [
+   "2ndPlace",
+   "user age",
+   "class (a keyword)"
+  ],
+  "ex": "Names can't start with digits, contain spaces, or be keywords."
+ },
+ {
+  "q": "Which of the following describes dynamic typing?",
+  "correct": [
+   "Types are set at runtime"
+  ],
+  "wrong": [
+   "Types never exist",
+   "Types set at compile time",
+   "Types can't change"
+  ],
+  "ex": "Languages like Python decide variable types while running."
+ },
+ {
+  "q": "Which of the following describes static typing?",
+  "correct": [
+   "Types checked early"
+  ],
+  "wrong": [
+   "Types change randomly at runtime",
+   "Types are stored on paper",
+   "Types only apply to comments"
+  ],
+  "ex": "Languages like Java and C# check types at compile time."
+ },
+ {
+  "q": "A Python variable holds 5, then later holds \"five,\" and the program still runs.\nWhich concept allows this?",
+  "correct": [
+   "Dynamic typing"
+  ],
+  "wrong": [
+   "Static typing",
+   "Constant values",
+   "Reserved words"
+  ],
+  "ex": "Python variables can change type."
+ },
+ {
+  "q": "Which of the following is NOT a good variable name?",
+  "correct": [
+   "x"
+  ],
+  "wrong": [
+   "totalSales",
+   "customerEmail",
+   "maxRetries"
+  ],
+  "ex": "Single letters are unclear except in short loops."
+ },
+ {
+  "q": "A reviewer can't tell what variables a, b, and c mean in a payroll program.\nWhich improvement is BEST?",
+  "correct": [
+   "Rename them descriptively"
+  ],
+  "wrong": [
+   "Add more single-letter names",
+   "Delete the variables",
+   "Convert them to constants"
+  ],
+  "ex": "Clear names make code readable."
+ },
+ {
+  "q": "Which of the following describes a loop counter variable?",
+  "correct": [
+   "Tracks repetitions"
+  ],
+  "wrong": [
+   "A constant that never changes",
+   "A comment above the loop",
+   "A file that stores loops"
+  ],
+  "ex": "Counters like i track iterations."
+ },
+ {
+  "q": "A developer chooses between variable and constant.\nWhich values fit constants? (Choose two.)",
+  "correct": [
+   "Days in a week",
+   "Max login tries"
+  ],
+  "wrong": [
+   "Current user's score",
+   "Today's temperature",
+   "Items in a cart"
+  ],
+  "ex": "Fixed rules and facts fit constants."
+ },
+ {
+  "q": "A program defines MAX_STUDENTS = 30 and a loop that adds students.\nWhich is TRUE?",
+  "correct": [
+   "MAX_STUDENTS is a constant"
+  ],
+  "wrong": [
+   "MAX_STUDENTS is a loop",
+   "MAX_STUDENTS is a function",
+   "MAX_STUDENTS is a comment"
+  ],
+  "ex": "The all-caps name signals a constant."
+ },
+ {
+  "q": "Which of the following describes snake_case?",
+  "correct": [
+   "lower_with_underscores"
+  ],
+  "wrong": [
+   "WordsJoinedByCapitals",
+   "ALLCAPSNOBREAKS",
+   "words with spaces"
+  ],
+  "ex": "snake_case looks like total_price."
+ },
+ {
+  "q": "A Python style guide recommends variable names like first_name.\nWhich style is this?",
+  "correct": [
+   "snake_case"
+  ],
+  "wrong": [
+   "camelCase",
+   "PascalCase",
+   "UPPER_CASE"
+  ],
+  "ex": "Python commonly uses snake_case."
+ },
+ {
+  "q": "Which of the following describes PascalCase?",
+  "correct": [
+   "EachWordCapitalized"
+  ],
+  "wrong": [
+   "all_lower_underscores",
+   "ALL_CAPS_UNDERSCORES",
+   "lowerFirstWordOnly"
+  ],
+  "ex": "PascalCase is common for class names."
+ },
+ {
+  "q": "A student matches naming styles.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "camelCase: totalPrice",
+   "UPPER_CASE: MAX_SIZE"
+  ],
+  "wrong": [
+   "snake_case: TotalPrice",
+   "PascalCase: max_size",
+   "camelCase: MAX_SIZE"
+  ],
+  "ex": "Each style has a recognizable pattern."
+ },
+ {
+  "q": "A program tries to change a constant's value and gets an error.\nWhich BEST explains this?",
+  "correct": [
+   "It can't be reassigned"
+  ],
+  "wrong": [
+   "Constants must be strings",
+   "Constants must be loops",
+   "Constants are always global"
+  ],
+  "ex": "Reassigning constants is blocked."
+ },
+ {
+  "q": "Which of the following BEST summarizes variables and constants?",
+  "correct": [
+   "Changing vs. fixed"
+  ],
+  "wrong": [
+   "Loops vs. branches",
+   "Files vs. folders",
+   "Comments vs. code"
+  ],
+  "ex": "Variables change; constants don't."
+ },
+ {
+  "q": "A game stores GRAVITY = 9.8 and playerHeight, which changes as the player jumps.\nWhich is the variable?",
+  "correct": [
+   "playerHeight"
+  ],
+  "wrong": [
+   "GRAVITY",
+   "9.8",
+   "Both are constants"
+  ],
+  "ex": "playerHeight changes during play."
+ },
+ {
+  "q": "A program stores the current date's temperature reading, updated every hour.\nWhich identifier type fits BEST?",
+  "correct": [
+   "A variable"
+  ],
+  "wrong": [
+   "A constant",
+   "A keyword",
+   "A comment"
+  ],
+  "ex": "Values that update belong in variables."
+ },
+ {
+  "q": "A student lists values that fit variables.\nWhich fit variables? (Choose two.)",
+  "correct": [
+   "A running total",
+   "A user's current input"
+  ],
+  "wrong": [
+   "The number of days in a week",
+   "The value of pi",
+   "A fixed company name"
+  ],
+  "ex": "Changing values fit variables."
+ }
+]

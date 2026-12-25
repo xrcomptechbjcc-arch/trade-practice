@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following is a privacy risk of using AI chatbots at work?",
+  "correct": [
+   "Leaking sensitive data"
+  ],
+  "wrong": [
+   "Slower network speeds overall",
+   "Higher software license costs",
+   "More spam email arriving"
+  ],
+  "ex": "Prompts may be stored or used for training."
+ },
+ {
+  "q": "An employee pastes a confidential client contract into a public AI chatbot to summarize it.\nWhich risk is MOST significant?",
+  "correct": [
+   "Data exposure"
+  ],
+  "wrong": [
+   "Inaccurate summaries",
+   "Spelling errors",
+   "License violation"
+  ],
+  "ex": "Public AI tools may retain input."
+ },
+ {
+  "q": "A company wants staff to use AI tools safely.\nWhich policy is BEST?",
+  "correct": [
+   "Approved AI tools only"
+  ],
+  "wrong": [
+   "Paste anything anywhere",
+   "Ban all computers",
+   "Share prompts publicly"
+  ],
+  "ex": "Use vetted tools with data protections."
+ },
+ {
+  "q": "A trainer lists safe AI practices.\nWhich are safe? (Choose two.)",
+  "correct": [
+   "Remove PII from prompts",
+   "Use company-approved AI"
+  ],
+  "wrong": [
+   "Paste passwords for help",
+   "Upload client records",
+   "Share student grades"
+  ],
+  "ex": "Minimize sensitive data in AI tools."
+ },
+ {
+  "q": "Which of the following describes AI-generated misinformation risk?",
+  "correct": [
+   "Inaccurate content"
+  ],
+  "wrong": [
+   "Guaranteed accuracy",
+   "Encrypted answers",
+   "Leaked prompts"
+  ],
+  "ex": "AI can produce false but convincing output."
+ },
+ {
+  "q": "A student cites an AI chatbot's legal advice without checking any source.\nWhich risk applies?",
+  "correct": [
+   "Unverified claims"
+  ],
+  "wrong": [
+   "Data leakage",
+   "Plagiarism detection",
+   "Account lockout"
+  ],
+  "ex": "Verify AI output."
+ },
+ {
+  "q": "Which of the following describes an AI tool's data retention setting?",
+  "correct": [
+   "Whether your chats are saved and for how long"
+  ],
+  "wrong": [
+   "Which AI model is used to write the replies",
+   "Who is allowed to share your chats with others",
+   "How the replies are formatted and styled"
+  ],
+  "ex": "Some tools let users disable history."
+ },
+ {
+  "q": "A user wants an AI chatbot not to store her conversations.\nWhich setting should she check?",
+  "correct": [
+   "Chat history"
+  ],
+  "wrong": [
+   "Model selection",
+   "Sharing settings",
+   "Notification settings"
+  ],
+  "ex": "Retention controls affect privacy."
+ },
+ {
+  "q": "Which of the following describes oversharing on social networking?",
+  "correct": [
+   "Too much info"
+  ],
+  "wrong": [
+   "Too few followers",
+   "Too many likes",
+   "Too short posts"
+  ],
+  "ex": "Oversharing aids attackers."
+ },
+ {
+  "q": "A user reviews social media privacy.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Review app permissions",
+   "Limit profile visibility"
+  ],
+  "wrong": [
+   "Accept all friend requests",
+   "Share your phone number",
+   "Post your schedule"
+  ],
+  "ex": "Control who sees what."
+ },
+ {
+  "q": "A quiz app asks to access a user's friends list and messages.\nWhich action is BEST?",
+  "correct": [
+   "Deny access"
+  ],
+  "wrong": [
+   "Grant everything",
+   "Share your password",
+   "Post the results"
+  ],
+  "ex": "Third-party apps harvest data."
+ },
+ {
+  "q": "Which of the following describes email tracking pixels?",
+  "correct": [
+   "Hidden trackers"
+  ],
+  "wrong": [
+   "Large email images",
+   "Inbox spam filters",
+   "Email signatures"
+  ],
+  "ex": "Pixels report when an email is opened."
+ },
+ {
+  "q": "A user wants senders not to know when she opens emails.\nWhich setting helps MOST?",
+  "correct": [
+   "Block remote images"
+  ],
+  "wrong": [
+   "Increase inbox size",
+   "Turn off spam filtering",
+   "Enable read receipts"
+  ],
+  "ex": "Blocking images stops tracking pixels."
+ },
+ {
+  "q": "Which of the following describes the risk of \"reply all\" with sensitive data?",
+  "correct": [
+   "Wrong recipients"
+  ],
+  "wrong": [
+   "Email spoofing",
+   "Malware attachments",
+   "Lost formatting"
+  ],
+  "ex": "Sensitive info may reach the wrong people."
+ },
+ {
+  "q": "A manager accidentally sends salary data to the whole department.\nWhich privacy issue is this?",
+  "correct": [
+   "Data leak"
+  ],
+  "wrong": [
+   "Data backup",
+   "Data compression",
+   "Data integrity"
+  ],
+  "ex": "Misdirected email exposes data."
+ },
+ {
+  "q": "A worker shares files with a client.\nWhich practices protect privacy? (Choose two.)",
+  "correct": [
+   "Share with named people",
+   "Set link expiration"
+  ],
+  "wrong": [
+   "Use public \"anyone\" links",
+   "Post links on social media",
+   "Disable passwords"
+  ],
+  "ex": "Limit and expire access."
+ },
+ {
+  "q": "Which of the following describes file metadata privacy risk?",
+  "correct": [
+   "Hidden author data"
+  ],
+  "wrong": [
+   "Larger file sizes overall",
+   "Corrupted document files",
+   "Broken links between files"
+  ],
+  "ex": "Metadata can reveal names and places."
+ },
+ {
+  "q": "A lawyer sends a Word document that still contains tracked changes and comments.\nWhich risk applies?",
+  "correct": [
+   "Hidden info leaks"
+  ],
+  "wrong": [
+   "Macro malware",
+   "Larger file size",
+   "Broken formatting"
+  ],
+  "ex": "Inspect documents before sharing."
+ },
+ {
+  "q": "Which Microsoft Office feature removes hidden metadata?",
+  "correct": [
+   "Document Inspector"
+  ],
+  "wrong": [
+   "Track Changes",
+   "Protect Document",
+   "Compatibility Checker"
+  ],
+  "ex": "It finds and removes hidden data."
+ },
+ {
+  "q": "Which of the following describes instant messaging privacy settings?",
+  "correct": [
+   "Control who contacts you"
+  ],
+  "wrong": [
+   "Control message encryption",
+   "Control backup schedules",
+   "Control chat archiving"
+  ],
+  "ex": "Limit contacts and visibility."
+ },
+ {
+  "q": "A student gets IM requests from strangers.\nWhich setting helps MOST?",
+  "correct": [
+   "Allowing messages only from people in your contacts"
+  ],
+  "wrong": [
+   "Turning off read receipts for every chat",
+   "Turning off typing indicators in the app",
+   "Turning on message previews for all chats"
+  ],
+  "ex": "Restrict who can message."
+ },
+ {
+  "q": "A school discusses IM privacy.\nWhich risks apply? (Choose two.)",
+  "correct": [
+   "Screenshots shared",
+   "Messages forwarded"
+  ],
+  "wrong": [
+   "Messages auto-encrypt for all apps",
+   "IM can't be saved",
+   "IM never leaves the phone"
+  ],
+  "ex": "Others can capture and share messages."
+ },
+ {
+  "q": "As a privacy setting, which of the following describes read receipts?",
+  "correct": [
+   "Show read status"
+  ],
+  "wrong": [
+   "Encrypt all sent messages",
+   "Delete old messages automatically",
+   "Block incoming spam messages"
+  ],
+  "ex": "They reveal activity timing."
+ },
+ {
+  "q": "A user wants others not to know when she reads messages.\nWhich setting should she disable?",
+  "correct": [
+   "Read receipts"
+  ],
+  "wrong": [
+   "Encryption",
+   "Screen lock",
+   "Automatic updates"
+  ],
+  "ex": "Turning them off hides read status."
+ },
+ {
+  "q": "Which of the following describes AI voice assistants' privacy concern?",
+  "correct": [
+   "Always-on mics"
+  ],
+  "wrong": [
+   "Weak Wi-Fi encryption",
+   "Firmware bugs",
+   "Bluetooth pairing"
+  ],
+  "ex": "Devices may record more than intended."
+ },
+ {
+  "q": "A family wants a smart speaker to stop listening during private conversations.\nWhich action is BEST?",
+  "correct": [
+   "Mute the mic"
+  ],
+  "wrong": [
+   "Raise the volume",
+   "Change the voice",
+   "Move it closer"
+  ],
+  "ex": "Physical mute stops listening."
+ },
+ {
+  "q": "An employee uses AI for writing help.\nWhich inputs should be avoided? (Choose two.)",
+  "correct": [
+   "Customer SSNs",
+   "Internal passwords"
+  ],
+  "wrong": [
+   "A public blog topic",
+   "Generic grammar questions",
+   "Public product names"
+  ],
+  "ex": "Never share sensitive data with AI tools."
+ },
+ {
+  "q": "Which of the following describes social login privacy trade-offs?",
+  "correct": [
+   "Shares profile data"
+  ],
+  "wrong": [
+   "Hides all data",
+   "Removes passwords everywhere",
+   "Blocks ads"
+  ],
+  "ex": "Signing in with social accounts shares info."
+ },
+ {
+  "q": "A game asks to sign in with Facebook and access the user's friends and birthday.\nWhich concern is MOST relevant?",
+  "correct": [
+   "Data sharing"
+  ],
+  "wrong": [
+   "Account lockout",
+   "Weak encryption",
+   "Malware in the game"
+  ],
+  "ex": "Social login can share personal data."
+ },
+ {
+  "q": "Which of the following describes location sharing in social apps?",
+  "correct": [
+   "Shows your place"
+  ],
+  "wrong": [
+   "Exposes passwords",
+   "Shares your contacts",
+   "Uploads photos"
+  ],
+  "ex": "Location sharing exposes routines."
+ },
+ {
+  "q": "A teen shares live location publicly on a social app.\nWhich setting change is BEST?",
+  "correct": [
+   "Friends only or off"
+  ],
+  "wrong": [
+   "Public always",
+   "Share with strangers",
+   "Post check-ins"
+  ],
+  "ex": "Restrict location visibility."
+ },
+ {
+  "q": "A trainer lists file-sharing privacy steps.\nWhich help? (Choose two.)",
+  "correct": [
+   "Password links",
+   "Revoke when done"
+  ],
+  "wrong": [
+   "Share publicly forever",
+   "Use one shared account",
+   "Ignore audit logs"
+  ],
+  "ex": "Protect and revoke."
+ },
+ {
+  "q": "Which of the following describes deepfake privacy harm?",
+  "correct": [
+   "Fake real people"
+  ],
+  "wrong": [
+   "Leaked passwords",
+   "Encrypted video files",
+   "Tracking cookies"
+  ],
+  "ex": "Deepfakes misuse likeness."
+ },
+ {
+  "q": "Someone posts AI-altered images of a classmate.\nWhich action is BEST?",
+  "correct": [
+   "Report it"
+  ],
+  "wrong": [
+   "Share it more",
+   "Like it",
+   "Ignore it forever"
+  ],
+  "ex": "Report misuse to the platform and school."
+ },
+ {
+  "q": "Which of the following describes encrypted email privacy?",
+  "correct": [
+   "Only the intended recipients are able to read it"
+  ],
+  "wrong": [
+   "Anyone on the internet can read it",
+   "The message is posted to a public site",
+   "The message deletes itself after it's read"
+  ],
+  "ex": "Encryption protects content."
+ },
+ {
+  "q": "A doctor emails test results to a patient.\nWhich method is BEST?",
+  "correct": [
+   "Send the results through a secure patient portal"
+  ],
+  "wrong": [
+   "Send a plain email to several family members",
+   "Send a direct message over social media",
+   "Post the results on a public forum"
+  ],
+  "ex": "Health data needs protection."
+ },
+ {
+  "q": "A user reviews AI tool terms.\nWhich details matter for privacy? (Choose two.)",
+  "correct": [
+   "Training use",
+   "Retention"
+  ],
+  "wrong": [
+   "App icon color",
+   "App download count",
+   "Launch animation"
+  ],
+  "ex": "Know how data is used and kept."
+ },
+ {
+  "q": "Which of the following describes \"public by default\" settings?",
+  "correct": [
+   "Visible to all"
+  ],
+  "wrong": [
+   "Content is always hidden",
+   "Content is fully encrypted",
+   "Content gets deleted automatically"
+  ],
+  "ex": "Change defaults to private."
+ },
+ {
+  "q": "A new social account makes all posts public by default.\nWhich action is BEST?",
+  "correct": [
+   "Make private"
+  ],
+  "wrong": [
+   "Keep them public",
+   "Post even more",
+   "Add strangers"
+  ],
+  "ex": "Adjust defaults."
+ },
+ {
+  "q": "Which of the following describes data brokers?",
+  "correct": [
+   "Data sellers"
+  ],
+  "wrong": [
+   "Antivirus vendors",
+   "Printer makers",
+   "Cable installers"
+  ],
+  "ex": "Brokers compile and sell info."
+ },
+ {
+  "q": "A user finds her address and phone on people-search sites.\nWhich action helps MOST?",
+  "correct": [
+   "Request removal of her listing from each people-search site"
+  ],
+  "wrong": [
+   "Post more of her personal info online",
+   "Close all of her social media accounts",
+   "Buy a new phone with a new number"
+  ],
+  "ex": "Many sites offer opt-outs."
+ },
+ {
+  "q": "A student shares a group project file.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "Team can edit",
+   "Others view"
+  ],
+  "wrong": [
+   "Edit for anyone",
+   "Public search indexing",
+   "No sharing records"
+  ],
+  "ex": "Give least access needed."
+ },
+ {
+  "q": "Which of the following describes disappearing messages?",
+  "correct": [
+   "Auto-delete after time"
+  ],
+  "wrong": [
+   "Messages that never send",
+   "Encrypted backups",
+   "Spam filtering"
+  ],
+  "ex": "They limit stored history."
+ },
+ {
+  "q": "A journalist wants sensitive chats removed automatically after a day.\nWhich feature fits BEST?",
+  "correct": [
+   "Messages that auto-delete after a set amount of time"
+  ],
+  "wrong": [
+   "Read receipts showing when messages are read",
+   "A mode that allows only saved contacts",
+   "A group chat mode for many people"
+  ],
+  "ex": "Auto-deletion reduces exposure."
+ },
+ {
+  "q": "Which of the following describes the risk of sharing screenshots of chats?",
+  "correct": [
+   "Others exposed"
+  ],
+  "wrong": [
+   "Improves privacy",
+   "Encrypts the chats",
+   "Speeds up apps"
+  ],
+  "ex": "Screenshots share others' private messages."
+ },
+ {
+  "q": "An AI image generator's terms say uploaded photos may be used to train models.\nWhich concern is MOST relevant?",
+  "correct": [
+   "Image reuse"
+  ],
+  "wrong": [
+   "Upload speed",
+   "File size limits",
+   "File format"
+  ],
+  "ex": "Your images may be reused."
+ },
+ {
+  "q": "A user secures email privacy.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Use BCC for groups",
+   "Encrypt sensitive mail"
+  ],
+  "wrong": [
+   "CC everyone",
+   "Use public Wi-Fi without VPN",
+   "Share passwords by email"
+  ],
+  "ex": "BCC and encryption protect recipients and content."
+ },
+ {
+  "q": "Which of the following BEST summarizes privacy across apps?",
+  "correct": [
+   "Share minimally"
+  ],
+  "wrong": [
+   "Share everything",
+   "Ignore settings",
+   "Accept all terms"
+  ],
+  "ex": "Less shared means less exposed."
+ },
+ {
+  "q": "A teacher uploads student essays with names to an AI grader not approved by the school.\nWhich issue is MOST likely?",
+  "correct": [
+   "Privacy violation"
+  ],
+  "wrong": [
+   "Inaccurate grades",
+   "Licensing issue",
+   "Slower grading"
+  ],
+  "ex": "Student data needs approved tools."
+ },
+ {
+  "q": "Which of the following describes reviewing app permissions periodically?",
+  "correct": [
+   "It trims access that apps no longer need"
+  ],
+  "wrong": [
+   "It gives every app more access than before",
+   "It updates every app to the latest version",
+   "It resets the data stored by each app"
+  ],
+  "ex": "Periodic reviews reduce data exposure."
+ }
+]

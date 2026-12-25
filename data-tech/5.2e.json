@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes a cloud database?",
+  "correct": [
+   "A database hosted by a cloud provider"
+  ],
+  "wrong": [
+   "A database stored only on a USB drive",
+   "A database printed out on paper forms",
+   "A database inside a single laptop's RAM"
+  ],
+  "ex": "Cloud databases run on provider infrastructure and are reached over the internet."
+ },
+ {
+  "q": "Which of the following BEST describes a local database?",
+  "correct": [
+   "A database that runs on the organization's own hardware"
+  ],
+  "wrong": [
+   "A database run by a cloud provider",
+   "A database stored only in a browser tab",
+   "A database that needs no hardware at all"
+  ],
+  "ex": "Local databases live on equipment the organization controls."
+ },
+ {
+  "q": "A student compares cloud and local databases.\nWhich are cloud advantages? (Choose two.)",
+  "correct": [
+   "Access from many locations",
+   "Easy scaling"
+  ],
+  "wrong": [
+   "No internet ever needed",
+   "Full physical control of hardware",
+   "No ongoing costs"
+  ],
+  "ex": "Cloud databases scale and are reachable anywhere online."
+ },
+ {
+  "q": "A student compares cloud and local databases.\nWhich are local advantages? (Choose two.)",
+  "correct": [
+   "Works offline",
+   "Hardware control"
+  ],
+  "wrong": [
+   "Unlimited automatic scaling",
+   "No maintenance needed",
+   "Provider handles all backups"
+  ],
+  "ex": "Local systems work offline and stay under direct control."
+ },
+ {
+  "q": "A ship at sea needs its inventory database available with no internet connection.\nWhich option is BEST?",
+  "correct": [
+   "A local database"
+  ],
+  "wrong": [
+   "A cloud-only database",
+   "A web-only spreadsheet",
+   "An online-only app"
+  ],
+  "ex": "Local databases work offline."
+ },
+ {
+  "q": "A startup's staff work from many cities and need the same customer data.\nWhich option is BEST?",
+  "correct": [
+   "A cloud database that staff can reach from anywhere"
+  ],
+  "wrong": [
+   "A database stored on one office PC",
+   "A paper filing system in the office",
+   "A USB drive passed around between staff"
+  ],
+  "ex": "Cloud access works from anywhere."
+ },
+ {
+  "q": "Which of the following describes data availability?",
+  "correct": [
+   "Being able to access data whenever it is needed"
+  ],
+  "wrong": [
+   "Data being printed out whenever it's asked",
+   "Data being deleted on a set schedule",
+   "Data being compressed into a .zip file"
+  ],
+  "ex": "Availability means users can reach data when they need it."
+ },
+ {
+  "q": "Which of the following describes online access to data?",
+  "correct": [
+   "Reaching the data over a network connection"
+  ],
+  "wrong": [
+   "Reading the data only from paper printouts",
+   "Using the data without any device at all",
+   "Storing the data inside a desk drawer"
+  ],
+  "ex": "Online access depends on connectivity."
+ },
+ {
+  "q": "Which of the following describes offline access to data?",
+  "correct": [
+   "Using data even when no network is available"
+  ],
+  "wrong": [
+   "Using data only while on the internet",
+   "Using data only from the cloud service",
+   "Using data only through an attached printer"
+  ],
+  "ex": "Offline access needs local copies."
+ },
+ {
+  "q": "A field technician needs customer records in rural areas with no cell service.\nWhich feature is MOST important?",
+  "correct": [
+   "Offline access with sync"
+  ],
+  "wrong": [
+   "Cloud-only access",
+   "Printed screenshots only",
+   "Local-only storage"
+  ],
+  "ex": "Offline copies that sync later keep work going."
+ },
+ {
+  "q": "Which of the following describes synchronization?",
+  "correct": [
+   "Updating data copies to match"
+  ],
+  "wrong": [
+   "Deleting all copies of data",
+   "Printing data on two printers",
+   "Encrypting data twice"
+  ],
+  "ex": "Sync merges changes between local and cloud copies."
+ },
+ {
+  "q": "A sales rep edits orders offline, and they upload when she reconnects.\nWhich process is this?",
+  "correct": [
+   "Synchronization"
+  ],
+  "wrong": [
+   "Defragmentation",
+   "Partitioning",
+   "Compression"
+  ],
+  "ex": "Sync updates the central copy."
+ },
+ {
+  "q": "A company plans for availability.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Redundant servers",
+   "Backups in another location"
+  ],
+  "wrong": [
+   "A single server with no backup",
+   "No internet connection",
+   "One shared password"
+  ],
+  "ex": "Redundancy and offsite backups keep data available."
+ },
+ {
+  "q": "Which of the following describes uptime?",
+  "correct": [
+   "Working time"
+  ],
+  "wrong": [
+   "The time a system is off",
+   "The time spent printing",
+   "The time spent rebooting"
+  ],
+  "ex": "Uptime measures availability."
+ },
+ {
+  "q": "A cloud provider promises 99.9% uptime.\nWhich BEST describes this promise?",
+  "correct": [
+   "Availability promise"
+  ],
+  "wrong": [
+   "Storage guarantee",
+   "Security guarantee",
+   "Pricing guarantee"
+  ],
+  "ex": "Uptime commitments are part of SLAs."
+ },
+ {
+  "q": "Which of the following describes an SLA?",
+  "correct": [
+   "A service agreement"
+  ],
+  "wrong": [
+   "A type of network cable",
+   "A printer language",
+   "A file system type"
+  ],
+  "ex": "Service level agreements define uptime and support."
+ },
+ {
+  "q": "Which of the following is a risk of cloud-only data?",
+  "correct": [
+   "An outage at the provider means no access to data"
+  ],
+  "wrong": [
+   "Data can never be shared with others",
+   "Data can't be scaled up at all",
+   "Data is always kept on paper copies"
+  ],
+  "ex": "Cloud data needs connectivity."
+ },
+ {
+  "q": "A store's internet goes down, and its cloud point-of-sale can't look up prices.\nWhich risk does this show?",
+  "correct": [
+   "Internet dependence"
+  ],
+  "wrong": [
+   "Too much local storage",
+   "Vendor lock-in",
+   "Weak encryption"
+  ],
+  "ex": "Cloud systems depend on internet access."
+ },
+ {
+  "q": "Which of the following is a risk of local-only data?",
+  "correct": [
+   "Loss if the site is damaged"
+  ],
+  "wrong": [
+   "No access without internet",
+   "Unlimited automatic scaling",
+   "Provider outages"
+  ],
+  "ex": "Fires or floods can destroy local data without offsite copies."
+ },
+ {
+  "q": "A flood damages an office server that held the only copy of client records.\nWhich practice would have prevented the loss?",
+  "correct": [
+   "Offsite backups"
+  ],
+  "wrong": [
+   "Faster internet",
+   "More RAM",
+   "Larger local drives"
+  ],
+  "ex": "Offsite copies survive local disasters."
+ },
+ {
+  "q": "A school chooses where to host its student database.\nWhich factors matter? (Choose two.)",
+  "correct": [
+   "Internet uptime",
+   "Privacy rules"
+  ],
+  "wrong": [
+   "Server hardware brand",
+   "Database file format",
+   "Table naming style"
+  ],
+  "ex": "Connectivity and compliance guide hosting decisions."
+ },
+ {
+  "q": "Which of the following describes a hybrid approach?",
+  "correct": [
+   "Local plus cloud"
+  ],
+  "wrong": [
+   "Using only paper and pencils",
+   "Using only one hard drive",
+   "Using only printers"
+  ],
+  "ex": "Hybrid setups combine benefits of both."
+ },
+ {
+  "q": "A clinic keeps a local database for speed and offline use, plus a cloud copy for disaster recovery.\nWhich approach is this?",
+  "correct": [
+   "Hybrid"
+  ],
+  "wrong": [
+   "Cloud-only",
+   "Local-only",
+   "Paper-only"
+  ],
+  "ex": "It combines local and cloud."
+ },
+ {
+  "q": "Which of the following describes latency in cloud databases?",
+  "correct": [
+   "Network delay"
+  ],
+  "wrong": [
+   "Database size",
+   "Storage cost",
+   "Table count"
+  ],
+  "ex": "Distance and network add delay."
+ },
+ {
+  "q": "Users far from the cloud region notice slow database responses.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Network latency"
+  ],
+  "wrong": [
+   "Too much RAM",
+   "Too many indexes",
+   "Disk encryption"
+  ],
+  "ex": "Distance increases latency."
+ },
+ {
+  "q": "Which of the following describes database replication?",
+  "correct": [
+   "Copies on many servers"
+  ],
+  "wrong": [
+   "Printing data many times",
+   "Deleting duplicate servers",
+   "Compressing data into one file"
+  ],
+  "ex": "Replicas improve availability."
+ },
+ {
+  "q": "A company keeps database copies in two regions so one can take over if the other fails.\nWhich feature is used?",
+  "correct": [
+   "Replication"
+  ],
+  "wrong": [
+   "Defragmentation",
+   "File compression",
+   "Printer pooling"
+  ],
+  "ex": "Replication supports availability."
+ },
+ {
+  "q": "A student lists cloud database considerations.\nWhich are important? (Choose two.)",
+  "correct": [
+   "Provider security",
+   "Ongoing costs"
+  ],
+  "wrong": [
+   "Server hardware brand",
+   "Data center location only",
+   "Database file format"
+  ],
+  "ex": "Security and cost matter."
+ },
+ {
+  "q": "Which of the following describes \"always online\" requirements?",
+  "correct": [
+   "It needs connectivity"
+  ],
+  "wrong": [
+   "The app works without any network",
+   "The app runs on paper",
+   "The app never stores data"
+  ],
+  "ex": "Some apps require connectivity at all times."
+ },
+ {
+  "q": "A traveling auditor's app fails whenever she's on a plane.\nWhich design change helps?",
+  "correct": [
+   "Add offline mode"
+  ],
+  "wrong": [
+   "Remove local storage",
+   "Require constant internet",
+   "Disable syncing"
+  ],
+  "ex": "Offline mode supports disconnected work."
+ },
+ {
+  "q": "Which of the following describes cloud data ownership concerns?",
+  "correct": [
+   "Who controls data"
+  ],
+  "wrong": [
+   "Who built the data center",
+   "Who pays for bandwidth",
+   "Who designs the app"
+  ],
+  "ex": "Contracts should define control and access."
+ },
+ {
+  "q": "A company worries about where its cloud data is physically stored for legal reasons.\nWhich concept is this?",
+  "correct": [
+   "Data residency"
+  ],
+  "wrong": [
+   "Data compression",
+   "Data correlation",
+   "Data streaming"
+  ],
+  "ex": "Laws may require data to stay in certain countries."
+ },
+ {
+  "q": "Which of the following describes data residency?",
+  "correct": [
+   "Where data is stored"
+  ],
+  "wrong": [
+   "The home address of a user",
+   "How long data is kept",
+   "Who owns the data"
+  ],
+  "ex": "Residency matters for compliance."
+ },
+ {
+  "q": "An admin improves offline availability.\nWhich features help? (Choose two.)",
+  "correct": [
+   "Local caching",
+   "Later syncing"
+  ],
+  "wrong": [
+   "Cloud-only storage",
+   "No local copies",
+   "Disabling sync"
+  ],
+  "ex": "Local copies plus sync support offline use."
+ },
+ {
+  "q": "A teacher wants lesson files available at home with or without internet.\nWhich setup is BEST?",
+  "correct": [
+   "Cloud with offline sync"
+  ],
+  "wrong": [
+   "Files only on a school server",
+   "Files only in email",
+   "Files only printed"
+  ],
+  "ex": "Offline sync provides both."
+ },
+ {
+  "q": "Which of the following is NOT an availability measure?",
+  "correct": [
+   "Wallpaper"
+  ],
+  "wrong": [
+   "Redundant servers",
+   "Backups",
+   "Replication"
+  ],
+  "ex": "Wallpaper doesn't affect availability."
+ },
+ {
+  "q": "A local database server has no backup and fails on a Friday night.\nWhich BEST describes the availability impact?",
+  "correct": [
+   "Data is unavailable until repaired"
+  ],
+  "wrong": [
+   "Data is always available",
+   "Data moves to the cloud automatically",
+   "Data prints itself"
+  ],
+  "ex": "No redundancy means downtime."
+ },
+ {
+  "q": "Which of the following describes elasticity in the cloud?",
+  "correct": [
+   "Auto-scaling"
+  ],
+  "wrong": [
+   "Fixed capacity",
+   "Manual scaling",
+   "Replication"
+  ],
+  "ex": "Elastic resources match demand."
+ },
+ {
+  "q": "A ticket site gets huge traffic when concert tickets go on sale.\nWhich cloud feature helps MOST?",
+  "correct": [
+   "Elastic scaling"
+  ],
+  "wrong": [
+   "A single small server",
+   "Offline mode only",
+   "Paper tickets"
+  ],
+  "ex": "Elastic scaling handles spikes."
+ },
+ {
+  "q": "Which of the following BEST summarizes cloud vs. local data?",
+  "correct": [
+   "Reach vs. control"
+  ],
+  "wrong": [
+   "Fast vs. slow always",
+   "Cheap vs. free",
+   "New vs. old systems"
+  ],
+  "ex": "Each has trade-offs."
+ },
+ {
+  "q": "A business weighs cloud vs. local.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Cloud needs internet",
+   "Local needs upkeep"
+  ],
+  "wrong": [
+   "Cloud never has outages",
+   "Local never fails",
+   "Both need no backups"
+  ],
+  "ex": "Each option has dependencies."
+ },
+ {
+  "q": "A small business has no IT staff to maintain servers.\nWhich option is MOST practical?",
+  "correct": [
+   "A managed cloud database"
+  ],
+  "wrong": [
+   "A self-built local server farm",
+   "A paper ledger",
+   "A USB drive"
+  ],
+  "ex": "Providers handle maintenance."
+ },
+ {
+  "q": "Which of the following describes downtime?",
+  "correct": [
+   "Time a system is unavailable"
+  ],
+  "wrong": [
+   "Time spent downloading files",
+   "Time between backups",
+   "Time spent on maintenance only"
+  ],
+  "ex": "Downtime reduces availability."
+ },
+ {
+  "q": "A cloud provider schedules maintenance that makes a database unavailable for one hour.\nWhich BEST describes that hour?",
+  "correct": [
+   "Planned"
+  ],
+  "wrong": [
+   "Uptime",
+   "Replication",
+   "Elasticity"
+  ],
+  "ex": "Scheduled unavailability is planned downtime."
+ },
+ {
+  "q": "Which of the following describes a local network database?",
+  "correct": [
+   "A LAN database"
+  ],
+  "wrong": [
+   "A database only on the internet",
+   "A database on a single phone",
+   "A database printed for staff"
+  ],
+  "ex": "LAN databases serve on-site users."
+ },
+ {
+  "q": "An office's database is on a server in the back room and only available on the office network.\nWhich describes its availability?",
+  "correct": [
+   "On-site only"
+  ],
+  "wrong": [
+   "Available everywhere online",
+   "Never available",
+   "Only on printers"
+  ],
+  "ex": "LAN-only databases aren't reachable remotely without VPN."
+ },
+ {
+  "q": "Which of the following describes a VPN's role for local databases?",
+  "correct": [
+   "Remote LAN access"
+  ],
+  "wrong": [
+   "Speeding up queries",
+   "Backing up the database",
+   "Encrypting the disks"
+  ],
+  "ex": "VPNs let remote users reach local systems."
+ },
+ {
+  "q": "Remote staff need secure access to an on-site database.\nWhich solution is BEST?",
+  "correct": [
+   "A VPN connection"
+  ],
+  "wrong": [
+   "A public open port",
+   "A shared password on email",
+   "A printed copy"
+  ],
+  "ex": "VPNs provide secure remote access."
+ },
+ {
+  "q": "A hospital needs records available even if one data center goes offline.\nWhich feature is MOST important?",
+  "correct": [
+   "Offsite replication"
+  ],
+  "wrong": [
+   "A single server",
+   "Paper backups",
+   "Local RAID"
+  ],
+  "ex": "Replicas keep data available."
+ },
+ {
+  "q": "Which of the following describes \"offline-first\" apps?",
+  "correct": [
+   "Local first, sync later"
+  ],
+  "wrong": [
+   "Apps that never store data",
+   "Apps that need constant internet",
+   "Apps that only print"
+  ],
+  "ex": "Offline-first designs support unreliable connections."
+ }
+]

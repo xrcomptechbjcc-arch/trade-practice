@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes an array?",
+  "correct": [
+   "Many items stored together under one name"
+  ],
+  "wrong": [
+   "A single true or false value only",
+   "A comment that explains how a function works",
+   "A loop that never stops running at all"
+  ],
+  "ex": "Arrays store multiple values, often of the same type, in order."
+ },
+ {
+  "q": "A program stores the test scores of 30 students.\nWhich structure fits BEST?",
+  "correct": [
+   "An array"
+  ],
+  "wrong": [
+   "A Boolean",
+   "A char",
+   "A constant"
+  ],
+  "ex": "Arrays hold many related values."
+ },
+ {
+  "q": "Which of the following describes an array index?",
+  "correct": [
+   "A number that gives an item's position in the array"
+  ],
+  "wrong": [
+   "The total size of the whole array",
+   "The value that is stored in the item",
+   "The name that is given to the array"
+  ],
+  "ex": "Indexes locate items in an array."
+ },
+ {
+  "q": "In most programming languages, which index refers to the FIRST element of an array?",
+  "correct": [
+   "0"
+  ],
+  "wrong": [
+   "1",
+   "The last index",
+   "-1"
+  ],
+  "ex": "Most languages use zero-based indexing."
+ },
+ {
+  "q": "An array is [\"red\", \"green\", \"blue\"].\nWhich value is at index 1?",
+  "correct": [
+   "\"green\""
+  ],
+  "wrong": [
+   "\"red\"",
+   "\"blue\"",
+   "An error"
+  ],
+  "ex": "Index 0 is \"red,\" index 1 is \"green.\""
+ },
+ {
+  "q": "An array has 5 elements and uses zero-based indexing.\nWhich index is the LAST element?",
+  "correct": [
+   "4"
+  ],
+  "wrong": [
+   "5",
+   "0",
+   "6"
+  ],
+  "ex": "The last index is length minus one."
+ },
+ {
+  "q": "Which of the following describes array length?",
+  "correct": [
+   "Its element count"
+  ],
+  "wrong": [
+   "The size of each element",
+   "The array's first index",
+   "The array's data type"
+  ],
+  "ex": "Length counts elements."
+ },
+ {
+  "q": "A program tries to read index 10 of an array with 5 elements.\nWhich problem occurs?",
+  "correct": [
+   "An index out-of-bounds error"
+  ],
+  "wrong": [
+   "A successful read of a value",
+   "A network timeout",
+   "A printer jam"
+  ],
+  "ex": "Index 10 doesn't exist in a 5-element array."
+ },
+ {
+  "q": "A student lists good uses for arrays.\nWhich fit arrays? (Choose two.)",
+  "correct": [
+   "Daily temperatures",
+   "Class roster names"
+  ],
+  "wrong": [
+   "A single on/off setting",
+   "One user's age",
+   "One letter grade"
+  ],
+  "ex": "Arrays store lists of related values."
+ },
+ {
+  "q": "Which of the following describes iterating over an array?",
+  "correct": [
+   "Visiting each element in turn"
+  ],
+  "wrong": [
+   "Deleting the array completely",
+   "Printing the array's name only",
+   "Renaming the array"
+  ],
+  "ex": "Loops often process each element."
+ },
+ {
+  "q": "A program must add up every value in an array of sales numbers.\nWhich approach is BEST?",
+  "correct": [
+   "Loop through the array"
+  ],
+  "wrong": [
+   "Use a single variable only",
+   "Use a Boolean flag",
+   "Use a comment"
+  ],
+  "ex": "Loops sum each element."
+ },
+ {
+  "q": "Which of the following describes a two-dimensional array?",
+  "correct": [
+   "An array organized into rows and columns of values"
+  ],
+  "wrong": [
+   "An array that holds only two items",
+   "An array that is stored on two drives",
+   "An array that is printed out twice"
+  ],
+  "ex": "2D arrays model grids or tables."
+ },
+ {
+  "q": "A game stores a tic-tac-toe board of 3 rows and 3 columns.\nWhich structure fits BEST?",
+  "correct": [
+   "A 2D array"
+  ],
+  "wrong": [
+   "A single string",
+   "A Boolean",
+   "A constant"
+  ],
+  "ex": "Grids fit two-dimensional arrays."
+ },
+ {
+  "q": "Which of the following describes a fixed-size array?",
+  "correct": [
+   "Its size is set when created"
+  ],
+  "wrong": [
+   "Its size changes every second",
+   "It holds unlimited items always",
+   "It can't hold any items"
+  ],
+  "ex": "Some languages require array sizes at creation."
+ },
+ {
+  "q": "Which of the following describes a dynamic array or list?",
+  "correct": [
+   "A list that can grow or shrink as needed"
+  ],
+  "wrong": [
+   "It must stay the same size forever",
+   "It can only hold one single item",
+   "It can only store text values inside"
+  ],
+  "ex": "Lists in Python and ArrayLists in Java can resize."
+ },
+ {
+  "q": "A student compares fixed arrays and dynamic lists.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Fixed arrays have a set size",
+   "Dynamic lists can add items"
+  ],
+  "wrong": [
+   "Fixed arrays grow automatically",
+   "Dynamic lists can't remove items",
+   "Both hold only one item"
+  ],
+  "ex": "The difference is whether size can change."
+ },
+ {
+  "q": "A to-do app must let users add as many tasks as they like.\nWhich structure is BEST?",
+  "correct": [
+   "A dynamic list"
+  ],
+  "wrong": [
+   "A fixed array of 3",
+   "A single string",
+   "A constant"
+  ],
+  "ex": "Dynamic lists grow as needed."
+ },
+ {
+  "q": "Which of the following describes appending to a list?",
+  "correct": [
+   "Adding to the end"
+  ],
+  "wrong": [
+   "Removing the first item",
+   "Sorting all items",
+   "Deleting the list"
+  ],
+  "ex": "Append adds to the end."
+ },
+ {
+  "q": "A program adds a new score to the end of an existing scores list.\nWhich operation is this?",
+  "correct": [
+   "Append"
+  ],
+  "wrong": [
+   "Remove",
+   "Sort",
+   "Reverse"
+  ],
+  "ex": "Appending adds at the end."
+ },
+ {
+  "q": "Which of the following describes sorting an array?",
+  "correct": [
+   "Ordering items"
+  ],
+  "wrong": [
+   "Removing items",
+   "Doubling items",
+   "Hiding items"
+  ],
+  "ex": "Sorting arranges values alphabetically or numerically."
+ },
+ {
+  "q": "A leaderboard must show scores from highest to lowest.\nWhich operation is needed?",
+  "correct": [
+   "Sort descending"
+  ],
+  "wrong": [
+   "Append scores",
+   "Remove scores",
+   "Reverse names"
+  ],
+  "ex": "Descending sort orders high to low."
+ },
+ {
+  "q": "A student lists array operations.\nWhich are common operations? (Choose two.)",
+  "correct": [
+   "Accessing by index",
+   "Searching for a value"
+  ],
+  "wrong": [
+   "Compiling to assembly",
+   "Casting to Boolean",
+   "Declaring a constant"
+  ],
+  "ex": "Arrays support access, search, sort, and more."
+ },
+ {
+  "q": "Which of the following describes searching an array?",
+  "correct": [
+   "Looking for a match"
+  ],
+  "wrong": [
+   "Deleting items one by one",
+   "Printing the array name",
+   "Encrypting the array"
+  ],
+  "ex": "Searches find whether and where a value exists."
+ },
+ {
+  "q": "A program checks whether \"Ana\" is in a list of registered users.\nWhich operation is used?",
+  "correct": [
+   "Search"
+  ],
+  "wrong": [
+   "Append",
+   "Sort",
+   "Pop"
+  ],
+  "ex": "Searching finds a match."
+ },
+ {
+  "q": "Which of the following describes an element?",
+  "correct": [
+   "One item that is stored inside an array"
+  ],
+  "wrong": [
+   "The whole program file on the disk",
+   "A chemical on the periodic table only",
+   "A loop that repeats some steps again"
+  ],
+  "ex": "Each stored value is an element."
+ },
+ {
+  "q": "A program changes the third item in an array to a new value.\nWhich index is used in zero-based languages?",
+  "correct": [
+   "2"
+  ],
+  "wrong": [
+   "3",
+   "1",
+   "0"
+  ],
+  "ex": "The third item is at index 2."
+ },
+ {
+  "q": "Which of the following describes an array's homogeneous type in many languages?",
+  "correct": [
+   "All elements share one data type"
+  ],
+  "wrong": [
+   "All elements are different types",
+   "Elements have no type at all",
+   "Elements are always Booleans"
+  ],
+  "ex": "Arrays in languages like Java hold one type."
+ },
+ {
+  "q": "A Java array is declared as int[] scores.\nWhich values can it store?",
+  "correct": [
+   "Integers"
+  ],
+  "wrong": [
+   "Strings",
+   "Booleans",
+   "Mixed types"
+  ],
+  "ex": "int[] holds integers."
+ },
+ {
+  "q": "A developer uses a list of student names.\nWhich tasks are easy with a list? (Choose two.)",
+  "correct": [
+   "Counting them",
+   "Printing each"
+  ],
+  "wrong": [
+   "Compiling the OS",
+   "Replacing a CPU",
+   "Wiring a network"
+  ],
+  "ex": "Lists support counting and iteration."
+ },
+ {
+  "q": "Which of the following describes removing an item from a list?",
+  "correct": [
+   "Taking one out"
+  ],
+  "wrong": [
+   "Adding an element to the list",
+   "Sorting the list by value",
+   "Copying the list to paper"
+  ],
+  "ex": "Remove deletes an element."
+ },
+ {
+  "q": "A shopping cart list needs an item taken out when the user clicks \"Remove.\"\nWhich operation fits?",
+  "correct": [
+   "Remove it"
+  ],
+  "wrong": [
+   "Append it",
+   "Sort the list",
+   "Reverse it"
+  ],
+  "ex": "Removing deletes the item."
+ },
+ {
+  "q": "Which of the following describes an array's advantage over many separate variables?",
+  "correct": [
+   "One name, many values"
+  ],
+  "wrong": [
+   "Arrays never use memory",
+   "Arrays run without a CPU",
+   "Arrays don't need indexes"
+  ],
+  "ex": "Arrays group related data."
+ },
+ {
+  "q": "A program uses score1, score2, ... score50 as separate variables.\nWhich improvement is BEST?",
+  "correct": [
+   "Use one scores array"
+  ],
+  "wrong": [
+   "Add score51 to score100",
+   "Delete all the scores",
+   "Convert them to comments"
+  ],
+  "ex": "Arrays simplify handling many related values."
+ },
+ {
+  "q": "Which of the following is NOT an array operation?",
+  "correct": [
+   "Formatting a drive"
+  ],
+  "wrong": [
+   "Reading an element",
+   "Updating an element",
+   "Sorting elements"
+  ],
+  "ex": "Formatting drives isn't an array operation."
+ },
+ {
+  "q": "A student checks array indexing.\nIn zero-based indexing, which statements are TRUE? (Choose two.)",
+  "correct": [
+   "The first index is 0",
+   "The last index is length - 1"
+  ],
+  "wrong": [
+   "The first index is 1",
+   "The last index is length + 1",
+   "Indexes start at 10"
+  ],
+  "ex": "Zero-based indexes run from 0 to length - 1."
+ },
+ {
+  "q": "A list holds [5, 10, 15, 20]. A program prints the element at index 3.\nWhich value prints?",
+  "correct": [
+   "20"
+  ],
+  "wrong": [
+   "15",
+   "10",
+   "5"
+  ],
+  "ex": "Index 3 is the fourth element, 20."
+ },
+ {
+  "q": "Which of the following describes a list in Python?",
+  "correct": [
+   "An ordered, editable list"
+  ],
+  "wrong": [
+   "A single true/false value",
+   "A fixed text message",
+   "A compiled program"
+  ],
+  "ex": "Python lists can grow and hold mixed types."
+ },
+ {
+  "q": "Which of the following BEST describes a dictionary or map?",
+  "correct": [
+   "Key/value pairs"
+  ],
+  "wrong": [
+   "Numbered pages only",
+   "A single decimal value",
+   "A list of drivers"
+  ],
+  "ex": "Maps look up values by keys, not indexes."
+ },
+ {
+  "q": "A program looks up a student's grade using the student's ID as the key.\nWhich structure fits BEST?",
+  "correct": [
+   "A map"
+  ],
+  "wrong": [
+   "A single Boolean",
+   "A char",
+   "A constant"
+  ],
+  "ex": "Key/value structures look up by key."
+ },
+ {
+  "q": "A student compares arrays and dictionaries.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Arrays use numeric indexes",
+   "Dictionaries use keys"
+  ],
+  "wrong": [
+   "Arrays use only text keys",
+   "Dictionaries have no values",
+   "Both are single values"
+  ],
+  "ex": "Arrays index by number; maps by key."
+ },
+ {
+  "q": "A loop runs \"for each name in names: print(name).\"\nWhat does it do?",
+  "correct": [
+   "Prints every name"
+  ],
+  "wrong": [
+   "Prints only the first name",
+   "Deletes every name",
+   "Sorts the names"
+  ],
+  "ex": "For-each loops visit each element."
+ },
+ {
+  "q": "Which of the following describes an off-by-one error with arrays?",
+  "correct": [
+   "A loop one step off"
+  ],
+  "wrong": [
+   "An array with only one item",
+   "A loop that never runs",
+   "An index that is a string"
+  ],
+  "ex": "Off-by-one errors often cause out-of-bounds access."
+ },
+ {
+  "q": "A loop runs from index 0 to length (inclusive) and crashes at the end.\nWhich error is this?",
+  "correct": [
+   "Off-by-one"
+  ],
+  "wrong": [
+   "Syntax",
+   "Network",
+   "Disk"
+  ],
+  "ex": "The loop should stop at length - 1."
+ },
+ {
+  "q": "Which of the following BEST summarizes arrays?",
+  "correct": [
+   "Indexed collections"
+  ],
+  "wrong": [
+   "Single values that never change",
+   "Comments for code",
+   "Loops for repeating tasks"
+  ],
+  "ex": "Arrays store many values in order."
+ },
+ {
+  "q": "A weather app keeps the last 7 days of high temperatures.\nWhich structure fits BEST?",
+  "correct": [
+   "An array"
+  ],
+  "wrong": [
+   "A Boolean flag",
+   "A char value",
+   "A constant"
+  ],
+  "ex": "A small array stores the week's values."
+ },
+ {
+  "q": "Which of the following describes an empty array?",
+  "correct": [
+   "An array that contains no elements at all"
+  ],
+  "wrong": [
+   "An array that holds just one element",
+   "An array filled with nothing but zeros",
+   "An array that holds only blank spaces"
+  ],
+  "ex": "Its length is 0."
+ },
+ {
+  "q": "A developer prevents array errors.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Check bounds",
+   "Use for-each loops"
+  ],
+  "wrong": [
+   "Access random indexes",
+   "Ignore array length",
+   "Assume arrays are never empty"
+  ],
+  "ex": "Bounds checks and for-each loops avoid errors."
+ },
+ {
+  "q": "A program reads the first element of an empty list and crashes.\nWhich check would prevent this?",
+  "correct": [
+   "Check whether the list is empty before reading it"
+  ],
+  "wrong": [
+   "Check the data type of the list",
+   "Check the name of the variable used",
+   "Check the syntax of the loop used"
+  ],
+  "ex": "Verify a list has items before accessing them."
+ },
+ {
+  "q": "Which of the following describes \"pop\" on a list?",
+  "correct": [
+   "Remove and return one"
+  ],
+  "wrong": [
+   "Adding an item to the start",
+   "Sorting the list",
+   "Printing the list"
+  ],
+  "ex": "Pop removes an item, often the last."
+ },
+ {
+  "q": "A teacher's program stores quiz scores in a list.\nWhich tasks are easy with the list? (Choose two.)",
+  "correct": [
+   "Finding the top score",
+   "Averaging scores"
+  ],
+  "wrong": [
+   "Replacing the computer's RAM",
+   "Reinstalling the OS",
+   "Rewiring the network"
+  ],
+  "ex": "Lists support max, average, and other calculations."
+ }
+]

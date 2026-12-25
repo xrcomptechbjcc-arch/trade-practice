@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes an SSID?",
+  "correct": [
+   "The name that identifies a wireless network to users"
+  ],
+  "wrong": [
+   "The password for the router's admin page",
+   "The encryption key used for Wi-Fi traffic",
+   "The hardware MAC address of the router"
+  ],
+  "ex": "The SSID identifies a Wi-Fi network."
+ },
+ {
+  "q": "A new router broadcasts \"NETGEAR-5G-24\" as its network name.\nWhich security concern does the default SSID raise?",
+  "correct": [
+   "Reveals router brand"
+  ],
+  "wrong": [
+   "Makes Wi-Fi slower",
+   "Disables encryption",
+   "Blocks every connection"
+  ],
+  "ex": "Brand hints help attackers look up default weaknesses."
+ },
+ {
+  "q": "A family wants to rename its Wi-Fi network.\nWhere is the SSID usually changed?",
+  "correct": [
+   "Router admin page"
+  ],
+  "wrong": [
+   "Windows Device Manager",
+   "The printer's control panel",
+   "The phone's camera app"
+  ],
+  "ex": "Wireless settings on the router control the SSID."
+ },
+ {
+  "q": "A trainer gives SSID naming tips.\nWhich are BEST? (Choose two.)",
+  "correct": [
+   "Avoid personal names",
+   "Avoid router brand"
+  ],
+  "wrong": [
+   "Use your home address",
+   "Use your full name",
+   "Include your Wi-Fi password"
+  ],
+  "ex": "Don't reveal identity or equipment."
+ },
+ {
+  "q": "Which of the following SSIDs is BEST for privacy?",
+  "correct": [
+   "BlueHeron22"
+  ],
+  "wrong": [
+   "Smith_Family_Apt4B",
+   "TP-LINK_Default",
+   "Password=Fido123"
+  ],
+  "ex": "Neutral names reveal nothing."
+ },
+ {
+  "q": "A neighbor's SSID is \"Johnson 1425 Oak St.\"\nWhich risk applies?",
+  "correct": [
+   "Reveals identity"
+  ],
+  "wrong": [
+   "Evil twin risk",
+   "Weaker encryption",
+   "Signal interference"
+  ],
+  "ex": "Personal info aids targeting."
+ },
+ {
+  "q": "Which of the following describes hiding the SSID (disabling broadcast)?",
+  "correct": [
+   "Weak security alone"
+  ],
+  "wrong": [
+   "Strong encryption method",
+   "Required by WPA3 always",
+   "Blocks all attackers"
+  ],
+  "ex": "Hidden SSIDs are still discoverable."
+ },
+ {
+  "q": "A user hides her SSID and thinks the network is now secure without a password.\nWhich statement is TRUE?",
+  "correct": [
+   "It's still exposed"
+  ],
+  "wrong": [
+   "It's fully secure",
+   "It's encrypted now",
+   "It's invisible to tools"
+  ],
+  "ex": "Sniffers can find hidden SSIDs."
+ },
+ {
+  "q": "An admin secures a small office Wi-Fi.\nWhich steps matter MOST? (Choose two.)",
+  "correct": [
+   "Use WPA3 or WPA2",
+   "Strong passphrase"
+  ],
+  "wrong": [
+   "Hide SSID only",
+   "Use the default SSID",
+   "Leave it open"
+  ],
+  "ex": "Encryption and strong keys matter most."
+ },
+ {
+  "q": "Which of the following describes SSID broadcast?",
+  "correct": [
+   "The router announces the network name to nearby devices"
+  ],
+  "wrong": [
+   "The router encrypts all traffic on the network",
+   "The router speeds up the wireless network",
+   "The router removes the password from Wi-Fi"
+  ],
+  "ex": "Beacons advertise the SSID."
+ },
+ {
+  "q": "A business has separate SSIDs for staff and guests.\nWhich benefit is MOST likely?",
+  "correct": [
+   "Separation"
+  ],
+  "wrong": [
+   "Faster internet",
+   "Stronger encryption",
+   "Fewer devices"
+  ],
+  "ex": "Guests stay off the internal network."
+ },
+ {
+  "q": "Which of the following describes a guest network?",
+  "correct": [
+   "Separate visitor Wi-Fi"
+  ],
+  "wrong": [
+   "The main staff network",
+   "A wired-only network",
+   "The router admin page"
+  ],
+  "ex": "Isolates guests from internal devices."
+ },
+ {
+  "q": "Visitors at a dental office need internet but not access to patient systems.\nWhich setup fits BEST?",
+  "correct": [
+   "Guest SSID"
+  ],
+  "wrong": [
+   "Same staff SSID",
+   "Open admin page",
+   "Shared staff password"
+  ],
+  "ex": "Guest networks separate access."
+ },
+ {
+  "q": "A student lists SSID facts.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "SSID is the network name",
+   "Changing it is a setup step"
+  ],
+  "wrong": [
+   "SSID encrypts traffic",
+   "SSID is the admin password",
+   "SSID controls signal strength"
+  ],
+  "ex": "It's a name, not security."
+ },
+ {
+  "q": "Which of the following describes an evil twin's use of SSIDs?",
+  "correct": [
+   "Copies a real SSID"
+  ],
+  "wrong": [
+   "Encrypts real traffic",
+   "Hides real networks",
+   "Speeds real networks"
+  ],
+  "ex": "Fake APs use trusted names."
+ },
+ {
+  "q": "A user sees two networks named \"CoffeeShop\" at the same café.\nWhich risk is MOST likely?",
+  "correct": [
+   "Evil twin"
+  ],
+  "wrong": [
+   "Channel overlap",
+   "Band steering",
+   "A guest network"
+  ],
+  "ex": "Duplicate names may be fake."
+ },
+ {
+  "q": "Which of the following describes SSID length limits?",
+  "correct": [
+   "Up to 32 characters"
+  ],
+  "wrong": [
+   "Up to 3 characters",
+   "Up to 1,000 characters",
+   "Unlimited length"
+  ],
+  "ex": "SSIDs can be up to 32 bytes."
+ },
+ {
+  "q": "An admin types a 40-character SSID and the router rejects it.\nWhich BEST explains this?",
+  "correct": [
+   "Over 32 chars"
+  ],
+  "wrong": [
+   "It's too short",
+   "It needs symbols",
+   "It needs WPA1"
+  ],
+  "ex": "SSIDs max at 32 characters."
+ },
+ {
+  "q": "A home user changes the SSID.\nWhich effects occur? (Choose two.)",
+  "correct": [
+   "Devices reconnect",
+   "Not default now"
+  ],
+  "wrong": [
+   "Encryption turns off",
+   "Password disappears",
+   "Router resets fully"
+  ],
+  "ex": "Devices see a new network name."
+ },
+ {
+  "q": "Which of the following describes \"security through obscurity\" with SSIDs?",
+  "correct": [
+   "Hiding isn't security"
+  ],
+  "wrong": [
+   "Hiding is strong security",
+   "Obscurity encrypts data",
+   "Obscurity replaces WPA"
+  ],
+  "ex": "Don't rely on hiding."
+ },
+ {
+  "q": "An IT intern suggests hiding the SSID instead of using WPA3.\nWhich response is BEST?",
+  "correct": [
+   "Use WPA3 regardless"
+  ],
+  "wrong": [
+   "Agree to hide only",
+   "Remove the password",
+   "Use WEP"
+  ],
+  "ex": "Encryption is essential."
+ },
+ {
+  "q": "Which of the following BEST describes why default SSIDs are risky?",
+  "correct": [
+   "Hint at defaults"
+  ],
+  "wrong": [
+   "Encrypt traffic",
+   "Speed connections",
+   "Block attackers"
+  ],
+  "ex": "Defaults suggest unchanged settings."
+ },
+ {
+  "q": "An attacker sees \"Linksys\" as an SSID and tries \"admin/admin\" on the router.\nWhich practices would have helped?",
+  "correct": [
+   "Rename, new login"
+  ],
+  "wrong": [
+   "Switch to 2.4 GHz only",
+   "Enable WPS pairing",
+   "Turn on UPnP"
+  ],
+  "ex": "Change SSID and admin credentials."
+ },
+ {
+  "q": "A school sets up Wi-Fi.\nWhich SSID choices are BEST? (Choose two.)",
+  "correct": [
+   "Neutral staff network name",
+   "Separate guest SSID"
+  ],
+  "wrong": [
+   "SSID with the Wi-Fi password",
+   "Default vendor SSID",
+   "Principal's home address"
+  ],
+  "ex": "Neutral and separated."
+ },
+ {
+  "q": "Which of the following describes an SSID with offensive or threatening text?",
+  "correct": [
+   "Poor choice"
+  ],
+  "wrong": [
+   "Best practice",
+   "Stronger security",
+   "Encrypted"
+  ],
+  "ex": "Names are public and may cause issues."
+ },
+ {
+  "q": "A tenant names his Wi-Fi \"FBI Surveillance Van.\"\nWhich BEST describes this choice?",
+  "correct": [
+   "No security value"
+  ],
+  "wrong": [
+   "Strong security",
+   "Required by WPA",
+   "An encrypted name"
+  ],
+  "ex": "Names add no security."
+ },
+ {
+  "q": "Which of the following describes dual-band SSIDs?",
+  "correct": [
+   "Names for 2.4/5 GHz"
+  ],
+  "wrong": [
+   "Two passwords for admin",
+   "Two routers required",
+   "Two encryption keys"
+  ],
+  "ex": "Bands can share or use separate names."
+ },
+ {
+  "q": "A router shows \"HomeNet\" and \"HomeNet-5G.\"\nWhich BEST explains this?",
+  "correct": [
+   "The router broadcasts separate 2.4 GHz and 5 GHz bands"
+  ],
+  "wrong": [
+   "The home is connected to two different ISPs",
+   "An attacker set up an evil twin network",
+   "The second one is a guest network only"
+  ],
+  "ex": "Bands may have separate SSIDs."
+ },
+ {
+  "q": "A technician configures SSIDs.\nWhich settings are commonly paired with SSID setup? (Choose two.)",
+  "correct": [
+   "Security mode",
+   "Passphrase"
+  ],
+  "wrong": [
+   "Channel width",
+   "DHCP range",
+   "MAC address"
+  ],
+  "ex": "Name, security, key."
+ },
+ {
+  "q": "Which of the following describes SSID's role in security overall?",
+  "correct": [
+   "Identification only"
+  ],
+  "wrong": [
+   "Main encryption",
+   "Admin authentication",
+   "Firewall rules"
+  ],
+  "ex": "The name doesn't protect traffic."
+ },
+ {
+  "q": "A user asks if changing her SSID will stop neighbors from using her Wi-Fi.\nWhich answer is BEST?",
+  "correct": [
+   "No; use a key"
+  ],
+  "wrong": [
+   "Yes, completely",
+   "Yes, if it's hidden",
+   "Yes, if it's long"
+  ],
+  "ex": "Access control comes from encryption keys."
+ },
+ {
+  "q": "Which of the following describes the router setting to change SSID?",
+  "correct": [
+   "Wireless"
+  ],
+  "wrong": [
+   "Firewall logs",
+   "Firmware info",
+   "DHCP lease table"
+  ],
+  "ex": "Found under wireless/WLAN settings."
+ },
+ {
+  "q": "A tech opens the router page but can't find SSID settings.\nWhich section should she check?",
+  "correct": [
+   "Wireless"
+  ],
+  "wrong": [
+   "System log",
+   "Time zone",
+   "Firmware"
+  ],
+  "ex": "SSID is a wireless setting."
+ },
+ {
+  "q": "An office uses multiple APs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "One SSID, many APs",
+   "Clients can roam"
+  ],
+  "wrong": [
+   "Each AP needs a unique SSID",
+   "SSIDs encrypt roaming",
+   "SSIDs replace passwords"
+  ],
+  "ex": "Same SSID allows roaming."
+ },
+ {
+  "q": "Which of the following describes SSID visibility to neighbors?",
+  "correct": [
+   "Public nearby"
+  ],
+  "wrong": [
+   "Visible only to owner",
+   "An encrypted name",
+   "Hidden always"
+  ],
+  "ex": "Broadcasted names are public."
+ },
+ {
+  "q": "A shop names its Wi-Fi \"Shop-Guest\" and staff network \"Shop-Staff.\"\nWhich risk does naming the staff SSID create?",
+  "correct": [
+   "Marks a target"
+  ],
+  "wrong": [
+   "Weaker encryption",
+   "Evil twin creation",
+   "Channel conflicts"
+  ],
+  "ex": "Obvious names can attract attention; still use strong security."
+ },
+ {
+  "q": "Which of the following describes 802.11 beacons?",
+  "correct": [
+   "Frames announcing SSID"
+  ],
+  "wrong": [
+   "Light beacons on routers",
+   "Printer signals",
+   "Bluetooth pairing"
+  ],
+  "ex": "APs broadcast beacons."
+ },
+ {
+  "q": "A wireless scanner shows an AP with no name but sending beacons.\nWhich BEST explains this?",
+  "correct": [
+   "Hidden SSID"
+  ],
+  "wrong": [
+   "Broken router",
+   "Printer signal",
+   "No Wi-Fi"
+  ],
+  "ex": "Hidden SSIDs still send beacons."
+ },
+ {
+  "q": "A trainer lists SSID myths.\nWhich are myths? (Choose two.)",
+  "correct": [
+   "Hidden SSIDs are invisible",
+   "SSID names encrypt data"
+  ],
+  "wrong": [
+   "SSIDs identify networks",
+   "SSIDs can be changed",
+   "Defaults should be changed"
+  ],
+  "ex": "Hiding and naming aren't security."
+ },
+ {
+  "q": "Which of the following describes when to change the SSID?",
+  "correct": [
+   "During initial setup, before any devices start connecting"
+  ],
+  "wrong": [
+   "Only after a breach has been detected",
+   "Never, because the default name is fine",
+   "Every hour throughout the day and night"
+  ],
+  "ex": "Configure on day one."
+ },
+ {
+  "q": "A technician installs a new home router.\nWhich order is BEST?",
+  "correct": [
+   "Login, SSID, WPA"
+  ],
+  "wrong": [
+   "Leave all defaults",
+   "Only change the SSID",
+   "Only hide the SSID"
+  ],
+  "ex": "Secure admin access, name, and encryption."
+ },
+ {
+  "q": "Which of the following BEST summarizes SSID best practice?",
+  "correct": [
+   "Neutral name"
+  ],
+  "wrong": [
+   "Personal address",
+   "Brand default",
+   "Password inside"
+  ],
+  "ex": "Avoid revealing info."
+ },
+ {
+  "q": "A coworker's SSID includes her Wi-Fi password so guests can find it.\nWhich risk applies?",
+  "correct": [
+   "Key exposed"
+  ],
+  "wrong": [
+   "Weaker encryption",
+   "Evil twin risk",
+   "Channel conflicts"
+  ],
+  "ex": "Never place keys in SSIDs."
+ },
+ {
+  "q": "A user evaluates SSID names.\nWhich are poor choices? (Choose two.)",
+  "correct": [
+   "\"Apt3B Diaz\"",
+   "\"ASUS_123\""
+  ],
+  "wrong": [
+   "\"MapleLeaf47\"",
+   "\"QuietRiver\"",
+   "\"BlueOrbit\""
+  ],
+  "ex": "Personal and default names."
+ },
+ {
+  "q": "Which of the following describes connecting to known SSIDs automatically?",
+  "correct": [
+   "Can join fakes"
+  ],
+  "wrong": [
+   "Always safe",
+   "Encrypted always",
+   "Requires admin"
+  ],
+  "ex": "Devices may join evil twins with same name."
+ },
+ {
+  "q": "A phone auto-joins \"Starbucks WiFi\" in a strange city.\nWhich setting reduces risk?",
+  "correct": [
+   "No auto-join"
+  ],
+  "wrong": [
+   "Disable Bluetooth",
+   "Enable location",
+   "Use 5 GHz only"
+  ],
+  "ex": "Avoid automatic joining of open networks."
+ },
+ {
+  "q": "Which of the following describes forgetting old networks?",
+  "correct": [
+   "It stops the device from auto-joining that network again"
+  ],
+  "wrong": [
+   "It deletes the router from the network",
+   "It changes the SSID of the old network",
+   "It speeds up the device's Wi-Fi connection"
+  ],
+  "ex": "Remove unused saved networks."
+ },
+ {
+  "q": "A laptop has 40 saved public Wi-Fi networks.\nWhich action is BEST?",
+  "correct": [
+   "Forget unused"
+  ],
+  "wrong": [
+   "Save more networks",
+   "Share the list",
+   "Ignore it"
+  ],
+  "ex": "Reduce automatic exposure."
+ },
+ {
+  "q": "Which of the following describes an SSID in WPA2-Personal key derivation?",
+  "correct": [
+   "The SSID is used as a salt when deriving the key"
+  ],
+  "wrong": [
+   "The SSID isn't used at all in the process",
+   "The SSID replaces the router's admin password",
+   "The SSID is the router's MAC address"
+  ],
+  "ex": "The SSID is used as a salt for the PSK."
+ },
+ {
+  "q": "A café owner wants customers to easily identify the correct Wi-Fi network.\nWhich SSID approach is BEST?",
+  "correct": [
+   "Post the official network name where customers can see it"
+  ],
+  "wrong": [
+   "Keep using the router's default network name",
+   "Put the Wi-Fi passphrase in the network name",
+   "Hide the SSID so customers can't see it"
+  ],
+  "ex": "Posting the real SSID helps users avoid evil twins."
+ }
+]

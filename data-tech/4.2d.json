@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes the Boolean data type?",
+  "correct": [
+   "A value that can only be true or false"
+  ],
+  "wrong": [
+   "A whole number that has no decimal",
+   "A sequence of letters and other characters",
+   "A number that has a decimal point"
+  ],
+  "ex": "Booleans hold one of two values: true or false."
+ },
+ {
+  "q": "A form has a checkbox: \"Subscribe to newsletter.\"\nWhich data type fits BEST?",
+  "correct": [
+   "Boolean"
+  ],
+  "wrong": [
+   "Float with decimals",
+   "String of text",
+   "Integer counter"
+  ],
+  "ex": "A checked/unchecked box maps to true/false."
+ },
+ {
+  "q": "A student lists fields that fit Booleans.\nWhich are Boolean fields? (Choose two.)",
+  "correct": [
+   "Is the account active?",
+   "Has the fee been paid?"
+  ],
+  "wrong": [
+   "Customer's full name",
+   "Order total in dollars",
+   "Number of logins"
+  ],
+  "ex": "Yes/no questions fit Booleans."
+ },
+ {
+  "q": "Which values can a Boolean hold?",
+  "correct": [
+   "True or false"
+  ],
+  "wrong": [
+   "Any whole number at all",
+   "Any letter or symbol",
+   "Any decimal value"
+  ],
+  "ex": "Only two states exist."
+ },
+ {
+  "q": "Which of the following describes Boolean logic?",
+  "correct": [
+   "Logic with true/false"
+  ],
+  "wrong": [
+   "Adding decimal numbers together",
+   "Joining strings of text",
+   "Sorting files by name"
+  ],
+  "ex": "AND, OR, and NOT combine Boolean values."
+ },
+ {
+  "q": "A login succeeds only if the username is correct AND the password is correct.\nIf the username is correct but the password is wrong, what is the result?",
+  "correct": [
+   "False"
+  ],
+  "wrong": [
+   "True",
+   "Maybe",
+   "Zero"
+  ],
+  "ex": "AND requires both conditions to be true."
+ },
+ {
+  "q": "A discount applies if a customer is a student OR a senior.\nIf the customer is a senior but not a student, what is the result?",
+  "correct": [
+   "True"
+  ],
+  "wrong": [
+   "False",
+   "Null",
+   "Zero"
+  ],
+  "ex": "OR is true if either condition is true."
+ },
+ {
+  "q": "Which operator reverses a Boolean value?",
+  "correct": [
+   "NOT"
+  ],
+  "wrong": [
+   "AND",
+   "OR",
+   "XOR"
+  ],
+  "ex": "NOT true is false."
+ },
+ {
+  "q": "Which of the following is the result of NOT false?",
+  "correct": [
+   "True"
+  ],
+  "wrong": [
+   "False",
+   "Zero",
+   "Null"
+  ],
+  "ex": "NOT flips the value."
+ },
+ {
+  "q": "A student evaluates AND.\nWhich expressions are true? (Choose two.)",
+  "correct": [
+   "true AND true",
+   "NOT false AND true"
+  ],
+  "wrong": [
+   "true AND false",
+   "false AND false",
+   "false AND NOT false"
+  ],
+  "ex": "AND is true only when both sides are true."
+ },
+ {
+  "q": "A student evaluates OR.\nWhich expressions are true? (Choose two.)",
+  "correct": [
+   "true OR false",
+   "false OR true"
+  ],
+  "wrong": [
+   "false OR false",
+   "NOT true OR false",
+   "false OR NOT true"
+  ],
+  "ex": "OR is true if at least one side is true."
+ },
+ {
+  "q": "Which of the following describes a comparison that returns a Boolean?",
+  "correct": [
+   "5 > 3"
+  ],
+  "wrong": [
+   "5 + 3",
+   "\"5\" + \"3\"",
+   "5 * 3"
+  ],
+  "ex": "Comparisons like > return true or false."
+ },
+ {
+  "q": "A program evaluates 10 == 10.\nWhich result is correct?",
+  "correct": [
+   "True"
+  ],
+  "wrong": [
+   "False",
+   "20",
+   "0"
+  ],
+  "ex": "== checks equality."
+ },
+ {
+  "q": "A program evaluates 4 != 4.\nWhich result is correct?",
+  "correct": [
+   "False"
+  ],
+  "wrong": [
+   "True",
+   "Error",
+   "Null"
+  ],
+  "ex": "!= means \"not equal,\" and 4 equals 4."
+ },
+ {
+  "q": "Which of the following describes a Boolean flag?",
+  "correct": [
+   "A true/false tracker"
+  ],
+  "wrong": [
+   "A constant number value",
+   "A comment in the code",
+   "An array of strings"
+  ],
+  "ex": "Flags record conditions like isLoggedIn."
+ },
+ {
+  "q": "A game tracks whether the player has a key using hasKey.\nWhich data type should hasKey be?",
+  "correct": [
+   "Boolean"
+  ],
+  "wrong": [
+   "Float",
+   "String",
+   "Integer"
+  ],
+  "ex": "Having or not having maps to true/false."
+ },
+ {
+  "q": "Which of the following describes how many bits a Boolean logically needs?",
+  "correct": [
+   "One bit"
+  ],
+  "wrong": [
+   "Eight bytes",
+   "One kilobyte",
+   "One megabyte"
+  ],
+  "ex": "Two states fit in one bit, though languages often use a full byte."
+ },
+ {
+  "q": "A developer writes conditions.\nWhich expressions return Booleans? (Choose two.)",
+  "correct": [
+   "age >= 18",
+   "name == \"Ana\""
+  ],
+  "wrong": [
+   "age + 18",
+   "name + \"Ana\" + \"!\"",
+   "age * 2 + 18"
+  ],
+  "ex": "Comparisons return true/false."
+ },
+ {
+  "q": "Which of the following describes truth tables?",
+  "correct": [
+   "Logic result charts"
+  ],
+  "wrong": [
+   "Tables of employee names",
+   "Tables of printer settings",
+   "Tables of network speeds"
+  ],
+  "ex": "Truth tables list outputs for every input combination."
+ },
+ {
+  "q": "A student builds a table showing outputs of AND for every combination of two inputs.\nWhich BEST describes this table?",
+  "correct": [
+   "A truth table"
+  ],
+  "wrong": [
+   "A pivot table",
+   "A database table",
+   "A routing table"
+  ],
+  "ex": "Truth tables show logical results."
+ },
+ {
+  "q": "Which of the following describes XOR?",
+  "correct": [
+   "It is true only when exactly one input is true"
+  ],
+  "wrong": [
+   "It is true when both inputs are true",
+   "It is true when both inputs are false",
+   "It is always true for any inputs"
+  ],
+  "ex": "Exclusive OR is true when inputs differ."
+ },
+ {
+  "q": "A light switch system turns on when exactly one of two switches is flipped.\nWhich logic operator matches?",
+  "correct": [
+   "XOR"
+  ],
+  "wrong": [
+   "AND",
+   "NOT",
+   "NAND"
+  ],
+  "ex": "XOR is true when inputs differ."
+ },
+ {
+  "q": "Which of the following describes 1 and 0 as Booleans in many systems?",
+  "correct": [
+   "The value 1 means true, and 0 means false"
+  ],
+  "wrong": [
+   "The value 1 means false, and 0 means true",
+   "Both 1 and 0 are always true",
+   "Both 1 and 0 are always false"
+  ],
+  "ex": "Many systems map 1 to true and 0 to false."
+ },
+ {
+  "q": "A database column uses 1 for \"yes\" and 0 for \"no.\"\nWhich data concept does it represent?",
+  "correct": [
+   "Booleans"
+  ],
+  "wrong": [
+   "Float values",
+   "String values",
+   "Char values"
+  ],
+  "ex": "1/0 often stores Booleans."
+ },
+ {
+  "q": "A student lists Boolean operators.\nWhich are Boolean operators? (Choose two.)",
+  "correct": [
+   "AND",
+   "OR"
+  ],
+  "wrong": [
+   "SUM",
+   "AVG",
+   "COUNT"
+  ],
+  "ex": "AND and OR are logical operators."
+ },
+ {
+  "q": "Which of the following describes short-circuit evaluation?",
+  "correct": [
+   "Skipping a check whose result can't change the answer"
+  ],
+  "wrong": [
+   "Causing an electrical short in a PC",
+   "Cutting a cable to stop the power",
+   "Restarting a program as quickly as possible"
+  ],
+  "ex": "false AND anything is false, so the second part may be skipped."
+ },
+ {
+  "q": "In \"isAdmin AND deleteAll()\", isAdmin is false.\nWhat happens with short-circuit evaluation?",
+  "correct": [
+   "deleteAll() isn't called"
+  ],
+  "wrong": [
+   "deleteAll() always runs",
+   "The program deletes isAdmin",
+   "The CPU shuts down"
+  ],
+  "ex": "AND with false stops early."
+ },
+ {
+  "q": "Which of the following describes the Boolean data type in SQL?",
+  "correct": [
+   "A true/false column"
+  ],
+  "wrong": [
+   "A free-text column",
+   "A calendar date column",
+   "A decimal number column"
+  ],
+  "ex": "Some databases have BOOLEAN or BIT types."
+ },
+ {
+  "q": "A store database tracks whether each item is on sale.\nWhich column type fits BEST?",
+  "correct": [
+   "BOOLEAN"
+  ],
+  "wrong": [
+   "VARCHAR(200)",
+   "DECIMAL(10,2)",
+   "DATETIME(6)"
+  ],
+  "ex": "On-sale status is yes/no."
+ },
+ {
+  "q": "Which of the following is NOT a Boolean value?",
+  "correct": [
+   "\"true\""
+  ],
+  "wrong": [
+   "true",
+   "false",
+   "NOT true"
+  ],
+  "ex": "\"true\" in quotes is a string."
+ },
+ {
+  "q": "A program checks if status == true, but status holds the string \"true.\"\nWhich problem is MOST likely?",
+  "correct": [
+   "A string value isn't the same as a Boolean"
+  ],
+  "wrong": [
+   "The value is stored as a float type",
+   "The loop in the program never ends",
+   "The array in the program is empty"
+  ],
+  "ex": "Type mismatches cause unexpected comparisons."
+ },
+ {
+  "q": "A developer chooses types for a user profile.\nWhich fields fit Boolean? (Choose two.)",
+  "correct": [
+   "Email verified",
+   "2FA enabled"
+  ],
+  "wrong": [
+   "Display name",
+   "Birth year",
+   "Profile photo URL"
+  ],
+  "ex": "Verified/enabled settings are yes/no."
+ },
+ {
+  "q": "Which of the following describes a condition in an if statement?",
+  "correct": [
+   "A true/false test"
+  ],
+  "wrong": [
+   "A loop counter",
+   "A function parameter",
+   "A constant value"
+  ],
+  "ex": "if runs code when its condition is true."
+ },
+ {
+  "q": "A program runs \"if (isRaining) takeUmbrella();\" and isRaining is true.\nWhat happens?",
+  "correct": [
+   "takeUmbrella() runs"
+  ],
+  "wrong": [
+   "Nothing runs",
+   "The program ends",
+   "isRaining becomes false"
+  ],
+  "ex": "The condition is true, so the code runs."
+ },
+ {
+  "q": "Which of the following describes De Morgan's law in simple terms?",
+  "correct": [
+   "A rule that links NOT with AND and OR"
+  ],
+  "wrong": [
+   "A AND B is always equal to true",
+   "A OR B is always equal to false",
+   "NOT A is always equal to A itself"
+  ],
+  "ex": "De Morgan's laws transform AND/OR with NOT."
+ },
+ {
+  "q": "A security rule allows access only when the user is NOT on a blocklist.\nWhich operator is central to the rule?",
+  "correct": [
+   "NOT"
+  ],
+  "wrong": [
+   "SUM",
+   "AVG",
+   "COUNT"
+  ],
+  "ex": "NOT reverses the blocklist check."
+ },
+ {
+  "q": "Which of the following describes a toggle?",
+  "correct": [
+   "Flipping a Boolean"
+  ],
+  "wrong": [
+   "Adding one to a number",
+   "Joining two strings",
+   "Rounding a decimal"
+  ],
+  "ex": "Toggling sets x = NOT x."
+ },
+ {
+  "q": "A dark-mode button switches the setting on and off each click.\nWhich operation does it perform?",
+  "correct": [
+   "Toggle it"
+  ],
+  "wrong": [
+   "Add a float",
+   "Join strings",
+   "Divide integers"
+  ],
+  "ex": "Each click flips true/false."
+ },
+ {
+  "q": "A student evaluates NOT.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "NOT true is false",
+   "NOT false is true"
+  ],
+  "wrong": [
+   "NOT true is true",
+   "NOT false is false",
+   "NOT changes numbers to text"
+  ],
+  "ex": "NOT reverses the value."
+ },
+ {
+  "q": "Which of the following BEST summarizes Booleans?",
+  "correct": [
+   "Two-state values"
+  ],
+  "wrong": [
+   "Unlimited text values",
+   "Decimal measurements",
+   "Whole-number counts"
+  ],
+  "ex": "Booleans represent true/false."
+ },
+ {
+  "q": "A thermostat app tracks whether the heater is currently running.\nWhich data type fits BEST?",
+  "correct": [
+   "Boolean"
+  ],
+  "wrong": [
+   "Float",
+   "String",
+   "Integer"
+  ],
+  "ex": "Running or not is true/false."
+ },
+ {
+  "q": "Which of the following describes \"truthy\" values in some languages?",
+  "correct": [
+   "Values that are treated as true in conditions"
+  ],
+  "wrong": [
+   "Values that are always treated as false",
+   "Values that can never be compared at all",
+   "Values that are stored only in SQL"
+  ],
+  "ex": "In JavaScript, non-empty strings are truthy."
+ },
+ {
+  "q": "A JavaScript check treats an empty string \"\" as false in an if statement.\nWhich concept explains this?",
+  "correct": [
+   "Falsy values"
+  ],
+  "wrong": [
+   "Integer overflow",
+   "String length",
+   "Float precision"
+  ],
+  "ex": "Empty strings are falsy."
+ },
+ {
+  "q": "Which of the following describes Boolean expressions in search engines?",
+  "correct": [
+   "AND/OR/NOT filters"
+  ],
+  "wrong": [
+   "Using quotes to sort pages",
+   "Using wildcards only",
+   "Using page rank scores"
+  ],
+  "ex": "Boolean searches combine terms."
+ },
+ {
+  "q": "A librarian searches \"networks AND security NOT wireless.\"\nWhich results appear?",
+  "correct": [
+   "Both, minus wireless"
+  ],
+  "wrong": [
+   "Only wireless results",
+   "Any result at all",
+   "No results ever"
+  ],
+  "ex": "AND requires both; NOT excludes."
+ },
+ {
+  "q": "A developer writes access logic.\nWhich conditions allow access with OR? (Choose two.)",
+  "correct": [
+   "OR with isAdmin true",
+   "OR with isOwner true"
+  ],
+  "wrong": [
+   "isAdmin OR isOwner, where both are false",
+   "isAdmin AND isOwner, where one is false",
+   "NOT isAdmin, where isAdmin is true"
+  ],
+  "ex": "OR needs at least one true."
+ },
+ {
+  "q": "Which of the following describes NAND?",
+  "correct": [
+   "NOT of AND"
+  ],
+  "wrong": [
+   "AND of NOT",
+   "A type of RAM chip only",
+   "A network cable type"
+  ],
+  "ex": "NAND is true unless both inputs are true."
+ },
+ {
+  "q": "An alarm should sound when the door is open AND the system is armed.\nIf the door is closed and the system is armed, what is the result?",
+  "correct": [
+   "False"
+  ],
+  "wrong": [
+   "True",
+   "Armed",
+   "Open"
+  ],
+  "ex": "AND needs both conditions true."
+ },
+ {
+  "q": "Which of the following is the result of true OR false?",
+  "correct": [
+   "True"
+  ],
+  "wrong": [
+   "False",
+   "Null",
+   "Zero"
+  ],
+  "ex": "OR is true if either side is true."
+ },
+ {
+  "q": "A school app records whether each student has returned a permission slip.\nWhich data type fits BEST?",
+  "correct": [
+   "Boolean"
+  ],
+  "wrong": [
+   "Float",
+   "Integer",
+   "String"
+  ],
+  "ex": "Returned or not is a yes/no value."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a browser's default search engine?",
+  "correct": [
+   "The engine that searches when you type in the address bar"
+  ],
+  "wrong": [
+   "The engine that renders every web page",
+   "The engine inside the computer's cooling fan",
+   "The engine that installs all new extensions"
+  ],
+  "ex": "Searches typed in the address bar go to the default search engine."
+ },
+ {
+  "q": "A user wants searches from her address bar to use Bing instead of Google.\nWhich setting should she change?",
+  "correct": [
+   "The default search engine"
+  ],
+  "wrong": [
+   "The browser's home page only",
+   "The pop-up blocker exceptions",
+   "The cache clearing schedule"
+  ],
+  "ex": "Changing the default search engine redirects address bar searches."
+ },
+ {
+  "q": "A student lists common search engines.\nWhich are search engines? (Choose two.)",
+  "correct": [
+   "Google",
+   "DuckDuckGo"
+  ],
+  "wrong": [
+   "Microsoft Excel",
+   "Windows Defender",
+   "Adobe Reader"
+  ],
+  "ex": "Google and DuckDuckGo are search engines. Bing and Yahoo are others."
+ },
+ {
+  "q": "A user's searches suddenly go to an unfamiliar engine full of ads.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A browser hijacker"
+  ],
+  "wrong": [
+   "A new graphics card driver",
+   "A full Recycle Bin folder",
+   "An expired certificate"
+  ],
+  "ex": "Hijackers change the default search engine to show ads."
+ },
+ {
+  "q": "Where is the default search engine usually changed?",
+  "correct": [
+   "Browser settings"
+  ],
+  "wrong": [
+   "Device Manager hardware list",
+   "Disk Management console",
+   "The BIOS setup screen"
+  ],
+  "ex": "Search settings are in the browser's settings."
+ },
+ {
+  "q": "A user changes her default search back, but it keeps switching to a strange site.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Remove any suspicious extensions that change settings"
+  ],
+  "wrong": [
+   "Clear the browser cache",
+   "Reinstall the printer driver",
+   "Change the homepage back"
+  ],
+  "ex": "An extension may keep changing the setting."
+ },
+ {
+  "q": "Which of the following describes a privacy-focused search engine?",
+  "correct": [
+   "A search engine that limits tracking of your searches"
+  ],
+  "wrong": [
+   "One that shows users the most ads",
+   "One that requires a printer to work",
+   "One that saves all searches publicly online"
+  ],
+  "ex": "Engines like DuckDuckGo limit tracking and profiling."
+ },
+ {
+  "q": "A user wants searches that aren't tied to a personal profile.\nWhich choice is BEST?",
+  "correct": [
+   "A privacy engine"
+  ],
+  "wrong": [
+   "A faster engine",
+   "A VPN extension",
+   "A private window"
+  ],
+  "ex": "Privacy engines don't build user profiles."
+ },
+ {
+  "q": "A technician resets a hijacked browser.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Restore search",
+   "Remove bad add-ons"
+  ],
+  "wrong": [
+   "Disable antivirus",
+   "Allow all pop-ups",
+   "Install more toolbars"
+  ],
+  "ex": "Restoring settings and removing extensions fixes hijacks."
+ },
+ {
+  "q": "Which of the following describes the omnibox or address bar search?",
+  "correct": [
+   "Searching directly from the browser's URL bar"
+  ],
+  "wrong": [
+   "A box that stores old shopping receipts",
+   "A toolbar that holds the printer settings",
+   "A box used to block pop-up windows"
+  ],
+  "ex": "Modern address bars handle both URLs and searches."
+ },
+ {
+  "q": "A company wants all employees to use its approved search engine.\nWhich approach is BEST?",
+  "correct": [
+   "A browser policy"
+  ],
+  "wrong": [
+   "Ask users to remember",
+   "Disable the internet",
+   "Replace all PCs"
+  ],
+  "ex": "Policies set and lock the search engine."
+ },
+ {
+  "q": "Which of the following describes search suggestions?",
+  "correct": [
+   "Predicted searches shown as you type"
+  ],
+  "wrong": [
+   "Ads printed on paper",
+   "Results saved to a drive",
+   "Settings for the router"
+  ],
+  "ex": "Suggestions predict queries as users type."
+ },
+ {
+  "q": "A user doesn't want her typed text sent to the search engine before she presses Enter.\nWhich setting should she turn off?",
+  "correct": [
+   "Suggestions"
+  ],
+  "wrong": [
+   "Pop-up blocking",
+   "Private mode",
+   "Bookmarks bar"
+  ],
+  "ex": "Suggestions send keystrokes to the engine for predictions."
+ },
+ {
+  "q": "Which of the following describes adding a site search shortcut?",
+  "correct": [
+   "A shortcut that searches one specific site directly"
+  ],
+  "wrong": [
+   "Adding a bookmark folder",
+   "Adding a new extension",
+   "Adding a new homepage"
+  ],
+  "ex": "Site search shortcuts let users search one site directly."
+ },
+ {
+  "q": "A user wants better search results.\nWhich techniques help? (Choose two.)",
+  "correct": [
+   "Use quotes for exact phrases",
+   "Add specific keywords"
+  ],
+  "wrong": [
+   "Type random letters",
+   "Use only one-letter searches",
+   "Search while offline"
+  ],
+  "ex": "Quotes and specific terms improve results."
+ },
+ {
+  "q": "A student wants results with the exact phrase \"network topology.\"\nWhich search is BEST?",
+  "correct": [
+   "\"network topology\""
+  ],
+  "wrong": [
+   "network or topology",
+   "network-topology?",
+   "topology network*"
+  ],
+  "ex": "Quotes search for the exact phrase."
+ },
+ {
+  "q": "Which search operator limits results to one website?",
+  "correct": [
+   "site:"
+  ],
+  "wrong": [
+   "file:",
+   "link:",
+   "type:"
+  ],
+  "ex": "site:example.com limits results to that domain."
+ },
+ {
+  "q": "A user wants results only from a government website domain.\nWhich search is BEST?",
+  "correct": [
+   "site:.gov"
+  ],
+  "wrong": [
+   "link:.gov",
+   "type:.gov",
+   "domain=.gov"
+  ],
+  "ex": "site:.gov limits results to government sites."
+ },
+ {
+  "q": "Which of the following describes sponsored results?",
+  "correct": [
+   "Paid ads in search results"
+  ],
+  "wrong": [
+   "Results from government sites",
+   "Results saved as bookmarks",
+   "Results stored in cache"
+  ],
+  "ex": "Sponsored results are labeled ads."
+ },
+ {
+  "q": "The top search result is labeled \"Sponsored.\"\nWhich BEST describes it?",
+  "correct": [
+   "A paid advertisement"
+  ],
+  "wrong": [
+   "The most trusted site",
+   "A government site",
+   "A virus warning"
+  ],
+  "ex": "Sponsored results are ads, not necessarily the best match."
+ },
+ {
+  "q": "A teacher explains evaluating search results.\nWhich checks help? (Choose two.)",
+  "correct": [
+   "Check the site's domain",
+   "Note sponsored labels"
+  ],
+  "wrong": [
+   "Trust the first result always",
+   "Click every ad first",
+   "Ignore source names"
+  ],
+  "ex": "Checking sources and ad labels improves judgment."
+ },
+ {
+  "q": "Which of the following describes SafeSearch?",
+  "correct": [
+   "Filtering explicit results"
+  ],
+  "wrong": [
+   "Encrypting search history",
+   "Speeding up searches",
+   "Saving searches to a drive"
+  ],
+  "ex": "SafeSearch filters explicit content."
+ },
+ {
+  "q": "A school wants student searches to filter explicit content.\nWhich setting is BEST?",
+  "correct": [
+   "SafeSearch"
+  ],
+  "wrong": [
+   "Private browsing mode",
+   "Cache clearing",
+   "Pop-up exceptions"
+  ],
+  "ex": "SafeSearch can be enforced by policy or network settings."
+ },
+ {
+  "q": "Which of the following describes search history?",
+  "correct": [
+   "Past searches"
+  ],
+  "wrong": [
+   "A list of installed apps",
+   "A list of printers",
+   "A list of drivers"
+  ],
+  "ex": "Search engines and browsers can store past searches."
+ },
+ {
+  "q": "A user wants to remove past searches from her account.\nWhere should she look?",
+  "correct": [
+   "Account activity"
+  ],
+  "wrong": [
+   "The Recycle Bin",
+   "Device Manager",
+   "The extensions page"
+  ],
+  "ex": "Search providers let users delete activity."
+ },
+ {
+  "q": "A user wants more private searching.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "A privacy engine",
+   "No search history"
+  ],
+  "wrong": [
+   "Share her account",
+   "Use public PCs signed in",
+   "Allow all cookies"
+  ],
+  "ex": "Privacy engines and disabled history reduce tracking."
+ },
+ {
+  "q": "Which of the following describes the browser's home page compared to the search engine?",
+  "correct": [
+   "They are separate settings that work independently"
+  ],
+  "wrong": [
+   "They are always exactly the same setting",
+   "The home page controls all of the printers",
+   "The search engine controls the whole OS"
+  ],
+  "ex": "Users can set each independently."
+ },
+ {
+  "q": "A user changed her home page to a news site but searches still use Google.\nWhich BEST explains this?",
+  "correct": [
+   "Search is set separately"
+  ],
+  "wrong": [
+   "The browser is broken",
+   "The PC is infected",
+   "The news site is offline"
+  ],
+  "ex": "Home page and search engine are separate."
+ },
+ {
+  "q": "Which of the following is NOT a search engine?",
+  "correct": [
+   "Excel"
+  ],
+  "wrong": [
+   "Bing",
+   "Google",
+   "Yahoo"
+  ],
+  "ex": "Word is a word processor."
+ },
+ {
+  "q": "A user wants image results only.\nWhich option is BEST?",
+  "correct": [
+   "The Images tab"
+  ],
+  "wrong": [
+   "The Shopping tab",
+   "The Maps tab",
+   "The News tab"
+  ],
+  "ex": "The Images tab shows image results."
+ },
+ {
+  "q": "Which operator excludes a word from results?",
+  "correct": [
+   "The minus sign"
+  ],
+  "wrong": [
+   "The plus sign",
+   "The equals sign",
+   "The percent sign"
+  ],
+  "ex": "A minus before a word excludes it, like jaguar -car."
+ },
+ {
+  "q": "A student searching \"jaguar\" keeps getting car results but wants the animal.\nWhich search is BEST?",
+  "correct": [
+   "jaguar -car"
+  ],
+  "wrong": [
+   "jaguar +car",
+   "jaguar=car",
+   "jaguar%car"
+  ],
+  "ex": "The minus sign removes car-related results."
+ },
+ {
+  "q": "A technician sets up a lab browser.\nWhich search settings apply? (Choose two.)",
+  "correct": [
+   "Set the approved engine",
+   "Enforce SafeSearch"
+  ],
+  "wrong": [
+   "Allow hijacker extensions",
+   "Disable updates",
+   "Remove the address bar"
+  ],
+  "ex": "Approved engine and SafeSearch support school use."
+ },
+ {
+  "q": "Which of the following describes a search engine's results page?",
+  "correct": [
+   "A list of links that match your search"
+  ],
+  "wrong": [
+   "A page that shows the printer settings",
+   "A list of all your saved passwords",
+   "A list of the system's device drivers"
+  ],
+  "ex": "Results pages list matching sites."
+ },
+ {
+  "q": "A user's search engine changed after installing a free PDF converter.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Bundled app"
+  ],
+  "wrong": [
+   "The OS update",
+   "The cache",
+   "The router"
+  ],
+  "ex": "Bundled installers can change browser settings."
+ },
+ {
+  "q": "Which of the following describes filetype: in searches?",
+  "correct": [
+   "Limiting search results to a specific file type"
+  ],
+  "wrong": [
+   "Changing the browser's default file type setting",
+   "Converting the found files into PDF format",
+   "Deleting the files from the search results"
+  ],
+  "ex": "filetype:pdf finds PDF results."
+ },
+ {
+  "q": "A student wants PDF guides about Wi-Fi.\nWhich search is BEST?",
+  "correct": [
+   "Wi-Fi filetype:pdf"
+  ],
+  "wrong": [
+   "Wi-Fi guide type:pdf",
+   "Wi-Fi guide format=pdf",
+   "Wi-Fi guide ext.pdf"
+  ],
+  "ex": "filetype:pdf limits results to PDFs."
+ },
+ {
+  "q": "Which of the following describes search engine optimization (SEO)?",
+  "correct": [
+   "Ranking pages higher"
+  ],
+  "wrong": [
+   "Making searches private",
+   "Making search faster",
+   "Blocking search ads"
+  ],
+  "ex": "SEO helps pages appear higher in results."
+ },
+ {
+  "q": "A user wants to verify a search result is trustworthy.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Check the author",
+   "Compare sources"
+  ],
+  "wrong": [
+   "Trust the first ad",
+   "Ignore all dates",
+   "Skip the domain"
+  ],
+  "ex": "Checking authors and comparing sources builds trust."
+ },
+ {
+  "q": "A browser asks whether to keep the new search engine after an extension tried to change it.\nWhich is the BEST response?",
+  "correct": [
+   "Keep the original"
+  ],
+  "wrong": [
+   "Accept the change",
+   "Disable antivirus",
+   "Share the prompt"
+  ],
+  "ex": "Unexpected search changes are suspicious."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to change the default engine?",
+  "correct": [
+   "Preference"
+  ],
+  "wrong": [
+   "To repair the browser",
+   "To add more RAM",
+   "To block pop-ups"
+  ],
+  "ex": "Users choose engines for results, privacy, or policy."
+ },
+ {
+  "q": "A teacher wants to search one news site directly from the address bar.\nWhich feature is BEST?",
+  "correct": [
+   "Site search"
+  ],
+  "wrong": [
+   "A pop-up exception",
+   "A private window",
+   "A cache clear"
+  ],
+  "ex": "Site search shortcuts query one site."
+ },
+ {
+  "q": "Which of the following describes a search engine's index?",
+  "correct": [
+   "A database of web pages the engine has crawled"
+  ],
+  "wrong": [
+   "A list of jobs waiting at the printer",
+   "A list of the system's device drivers",
+   "A disk partition table on the drive"
+  ],
+  "ex": "Engines index pages to find results quickly."
+ },
+ {
+  "q": "A new website doesn't appear in search results yet.\nWhich BEST explains this?",
+  "correct": [
+   "Not indexed yet"
+  ],
+  "wrong": [
+   "It is encrypted",
+   "It has a pop-up",
+   "It uses HTTPS"
+  ],
+  "ex": "Engines must crawl and index new pages."
+ },
+ {
+  "q": "A user's address bar searches stopped working.\nWhich checks help? (Choose two.)",
+  "correct": [
+   "Search setting",
+   "Extensions"
+  ],
+  "wrong": [
+   "Cache size",
+   "Printer queue",
+   "Pop-up blocker"
+  ],
+  "ex": "Settings and extensions affect address bar searches."
+ },
+ {
+  "q": "Which of the following BEST summarizes default search engine settings?",
+  "correct": [
+   "Where searches go"
+  ],
+  "wrong": [
+   "They decide pop-up rules",
+   "They decide cookie rules",
+   "They decide the cache size"
+  ],
+  "ex": "The default engine handles address bar searches."
+ },
+ {
+  "q": "An IT team locks the default search engine on managed PCs.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Consistency"
+  ],
+  "wrong": [
+   "Faster CPUs",
+   "Fewer ads",
+   "Larger caches"
+  ],
+  "ex": "Locking prevents hijacks and keeps a standard setup."
+ },
+ {
+  "q": "A user types \"weather Chicago\" in the address bar and gets a results page.\nWhich setting determined where that search went?",
+  "correct": [
+   "The default engine"
+  ],
+  "wrong": [
+   "The home page",
+   "The download folder",
+   "The pop-up blocker"
+  ],
+  "ex": "Address bar searches use the default search engine."
+ },
+ {
+  "q": "A shopper wants search results from only one online store.\nWhich search is BEST?",
+  "correct": [
+   "site:store.com shoes"
+  ],
+  "wrong": [
+   "shoes type:storename.com",
+   "shoes link:storename.com",
+   "shoes in:storename.com"
+  ],
+  "ex": "The site: operator limits results to one domain."
+ },
+ {
+  "q": "Which of the following BEST describes a web search engine service?",
+  "correct": [
+   "A web search service"
+  ],
+  "wrong": [
+   "A browser's rendering code",
+   "A computer's cooling fan",
+   "A printer's spooler"
+  ],
+  "ex": "Search engines find content across the web."
+ }
+]

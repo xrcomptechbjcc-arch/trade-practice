@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST explains why password length matters?",
+  "correct": [
+   "More guesses needed"
+  ],
+  "wrong": [
+   "Shorter hashing time",
+   "Less storage for hashes",
+   "Fewer lockouts triggered"
+  ],
+  "ex": "Each added character multiplies possible combinations."
+ },
+ {
+  "q": "A user's 6-character password was cracked in minutes by brute force.\nWhich change MOST improves resistance?",
+  "correct": [
+   "A longer password"
+  ],
+  "wrong": [
+   "A shorter password",
+   "Reusing an old one",
+   "Writing it on a note"
+  ],
+  "ex": "Length increases brute-force time dramatically."
+ },
+ {
+  "q": "Which of the following is generally the BEST minimum password length today?",
+  "correct": [
+   "12+ characters"
+  ],
+  "wrong": [
+   "4 characters",
+   "6 characters",
+   "8 characters only"
+  ],
+  "ex": "Current guidance favors 12–16 or more."
+ },
+ {
+  "q": "A company policy requires 8-character passwords; the security team wants stronger protection with little user pain.\nWhich change is BEST?",
+  "correct": [
+   "Allow longer passphrases instead of short complex passwords"
+  ],
+  "wrong": [
+   "Require only 4-character PINs for every account",
+   "Remove the password requirement from all accounts",
+   "Have the team share one common password"
+  ],
+  "ex": "Passphrases are long yet memorable."
+ },
+ {
+  "q": "Which of the following describes a passphrase?",
+  "correct": [
+   "Several words together"
+  ],
+  "wrong": [
+   "A single dictionary word",
+   "A 4-digit PIN code",
+   "A username only"
+  ],
+  "ex": "Multiple words create length."
+ },
+ {
+  "q": "A student chooses \"purple-tiger-river-lamp\" as a password.\nWhich BEST describes this?",
+  "correct": [
+   "A strong passphrase"
+  ],
+  "wrong": [
+   "A weak short password",
+   "A default password",
+   "A PIN code"
+  ],
+  "ex": "Long random words resist guessing."
+ },
+ {
+  "q": "A trainer compares passwords.\nWhich traits make passwords stronger? (Choose two.)",
+  "correct": [
+   "Greater length",
+   "Multiple words"
+  ],
+  "wrong": [
+   "Using a pet name",
+   "Using one short word",
+   "Using a birth year"
+  ],
+  "ex": "Longer strings have far more combinations."
+ },
+ {
+  "q": "Which of the following describes brute-force attacks?",
+  "correct": [
+   "Trying every possible combination until the right one works"
+  ],
+  "wrong": [
+   "Asking users politely to reveal their passwords",
+   "Reading the user manual for default passwords",
+   "Sending spam emails to many user accounts"
+  ],
+  "ex": "Brute force tests all possibilities."
+ },
+ {
+  "q": "An attacker's tool tries every possible 8-character combination.\nWhich defense MOST slows this attack?",
+  "correct": [
+   "Longer passwords"
+  ],
+  "wrong": [
+   "Password expiration",
+   "Shorter usernames",
+   "Password hints"
+  ],
+  "ex": "Length grows the search space exponentially."
+ },
+ {
+  "q": "Which of the following describes how each extra character affects combinations?",
+  "correct": [
+   "Multiplies"
+  ],
+  "wrong": [
+   "Halves them",
+   "Has no effect",
+   "Subtracts one"
+  ],
+  "ex": "Combinations grow exponentially with length."
+ },
+ {
+  "q": "A password uses only lowercase letters (26 options per character).\nHow many combinations does a 2-character password have?",
+  "correct": [
+   "676"
+  ],
+  "wrong": [
+   "520",
+   "052",
+   "260"
+  ],
+  "ex": "26 × 26 = 676."
+ },
+ {
+  "q": "A PIN uses digits 0–9.\nHow many combinations does a 4-digit PIN have?",
+  "correct": [
+   "10,000"
+  ],
+  "wrong": [
+   "40,000",
+   "1,000",
+   "100,000"
+  ],
+  "ex": "10^4 = 10,000."
+ },
+ {
+  "q": "A manager sets password length rules.\nWhich are good practices? (Choose two.)",
+  "correct": [
+   "Allow long passwords",
+   "Encourage passphrases"
+  ],
+  "wrong": [
+   "Cap passwords at 8",
+   "Require 4 characters max",
+   "Block spaces in passwords"
+  ],
+  "ex": "Support length and passphrases."
+ },
+ {
+  "q": "Which of the following is a problem with maximum length limits of 8?",
+  "correct": [
+   "Limits strength"
+  ],
+  "wrong": [
+   "Improves security",
+   "Prevents reuse",
+   "Blocks dictionary words"
+  ],
+  "ex": "Caps prevent strong passphrases."
+ },
+ {
+  "q": "A website rejects any password longer than 10 characters.\nWhich BEST describes this policy?",
+  "correct": [
+   "Weak policy"
+  ],
+  "wrong": [
+   "Strong policy",
+   "Best practice",
+   "Required by law"
+  ],
+  "ex": "Short caps limit security."
+ },
+ {
+  "q": "Which of the following is MOST resistant to brute force?",
+  "correct": [
+   "A long passphrase"
+  ],
+  "wrong": [
+   "An 8-character password",
+   "A 6-digit PIN code",
+   "A 4-letter word"
+  ],
+  "ex": "Length dominates strength."
+ },
+ {
+  "q": "A user wants a strong password she can remember.\nWhich approach is BEST?",
+  "correct": [
+   "A passphrase"
+  ],
+  "wrong": [
+   "Her pet's name",
+   "Her own birthday",
+   "\"Password1\""
+  ],
+  "ex": "Passphrases combine strength and memorability."
+ },
+ {
+  "q": "Which of the following describes a dictionary attack?",
+  "correct": [
+   "Trying common words"
+  ],
+  "wrong": [
+   "Trying every combination",
+   "Reading user mail",
+   "Scanning ports"
+  ],
+  "ex": "Lists of common words and passwords are tested."
+ },
+ {
+  "q": "\"sunshine\" is cracked instantly though it has 8 characters.\nWhich BEST explains this?",
+  "correct": [
+   "Common word"
+  ],
+  "wrong": [
+   "Too long",
+   "Too complex",
+   "Encrypted"
+  ],
+  "ex": "Dictionary words fall quickly."
+ },
+ {
+  "q": "A student evaluates password length.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Longer is stronger",
+   "Phrases add length"
+  ],
+  "wrong": [
+   "Short is safer",
+   "Length doesn't matter",
+   "4 characters is ideal"
+  ],
+  "ex": "Length is key."
+ },
+ {
+  "q": "Which of the following describes NIST guidance on length?",
+  "correct": [
+   "Favor longer passwords"
+  ],
+  "wrong": [
+   "Favor 4-digit PINs",
+   "Ban long passwords",
+   "Require 6 characters max"
+  ],
+  "ex": "NIST supports long passwords and passphrases."
+ },
+ {
+  "q": "A school sets a 15-character minimum for staff accounts.\nWhich benefit is MOST likely?",
+  "correct": [
+   "Harder to crack"
+  ],
+  "wrong": [
+   "Fewer account lockouts",
+   "Faster hashing",
+   "Easier recall"
+  ],
+  "ex": "More length, more combinations."
+ },
+ {
+  "q": "Which of the following is a weakness of short PINs on phones?",
+  "correct": [
+   "Few combinations"
+  ],
+  "wrong": [
+   "Too many combinations",
+   "Hard to type",
+   "Encrypted always"
+  ],
+  "ex": "Short PINs can be guessed."
+ },
+ {
+  "q": "A phone allows 4- or 6-digit PINs.\nWhich is MORE secure?",
+  "correct": [
+   "6 digits"
+  ],
+  "wrong": [
+   "4 digits",
+   "Equal",
+   "Neither"
+  ],
+  "ex": "1,000,000 vs. 10,000 combinations."
+ },
+ {
+  "q": "Which of the following describes password entropy?",
+  "correct": [
+   "A measure of how random and unpredictable a password is"
+  ],
+  "wrong": [
+   "A measure of how old a password currently is",
+   "The length of the hash that's stored for it",
+   "The number of times a password was reused"
+  ],
+  "ex": "Higher entropy means harder to guess."
+ },
+ {
+  "q": "Two passwords: \"dog\" and \"dog-blue-rocket-tree.\"\nWhich has higher entropy?",
+  "correct": [
+   "The longer one"
+  ],
+  "wrong": [
+   "The shorter one",
+   "They're equal",
+   "Neither has any"
+  ],
+  "ex": "More length adds entropy."
+ },
+ {
+  "q": "A help desk advises users.\nWhich tips improve length-based strength? (Choose two.)",
+  "correct": [
+   "Use 4+ words",
+   "Add separators"
+  ],
+  "wrong": [
+   "Use one short word",
+   "Use your own name",
+   "Use 1234 as a base"
+  ],
+  "ex": "Multiple words with separators add length."
+ },
+ {
+  "q": "Which of the following is TRUE about long but common phrases?",
+  "correct": [
+   "Can still be guessed"
+  ],
+  "wrong": [
+   "Are always unbreakable",
+   "Need no other checks",
+   "Are illegal to use"
+  ],
+  "ex": "Famous quotes are in attack lists."
+ },
+ {
+  "q": "A user picks \"tobeornottobe\" as a passphrase.\nWhich weakness applies?",
+  "correct": [
+   "It's a famous phrase that attackers often try first"
+  ],
+  "wrong": [
+   "It's too short to use as a passphrase",
+   "It's too random for a user to recall",
+   "It's too complex for most people to type"
+  ],
+  "ex": "Well-known phrases are in dictionaries."
+ },
+ {
+  "q": "Which of the following BEST balances length and memorability?",
+  "correct": [
+   "Random words"
+  ],
+  "wrong": [
+   "A random 30-symbol string",
+   "A single word",
+   "A short PIN"
+  ],
+  "ex": "Random word lists are easy to recall."
+ },
+ {
+  "q": "An admin account uses a 10-character password.\nWhich change is BEST for a high-value account?",
+  "correct": [
+   "Longer plus MFA"
+  ],
+  "wrong": [
+   "Shorter plus no MFA",
+   "Share it",
+   "Write it down"
+  ],
+  "ex": "Privileged accounts need extra strength."
+ },
+ {
+  "q": "Which of the following is NOT a benefit of longer passwords?",
+  "correct": [
+   "Faster typing"
+  ],
+  "wrong": [
+   "Harder brute force",
+   "More combinations",
+   "Higher entropy"
+  ],
+  "ex": "Longer passwords take more typing."
+ },
+ {
+  "q": "A trainer explains brute-force time.\nWhich increase cracking time? (Choose two.)",
+  "correct": [
+   "More characters",
+   "More symbol types"
+  ],
+  "wrong": [
+   "Fewer characters",
+   "Common words",
+   "Reusing old passwords"
+  ],
+  "ex": "Length and variety both help."
+ },
+ {
+  "q": "A password with 8 lowercase letters is upgraded to 16 lowercase letters.\nWhich BEST describes the result?",
+  "correct": [
+   "Vastly stronger"
+  ],
+  "wrong": [
+   "Twice as weak",
+   "Unchanged",
+   "Slightly weaker"
+  ],
+  "ex": "26^16 is astronomically larger than 26^8."
+ },
+ {
+  "q": "Which of the following describes a password's minimum length setting?",
+  "correct": [
+   "The fewest characters a password is allowed to have"
+  ],
+  "wrong": [
+   "The most characters a password is allowed to have",
+   "The number of days until a password expires",
+   "The number of failed tries before lockout"
+  ],
+  "ex": "Policies enforce minimum length."
+ },
+ {
+  "q": "An admin wants Windows to reject passwords under 14 characters.\nWhich setting applies?",
+  "correct": [
+   "Minimum length"
+  ],
+  "wrong": [
+   "Maximum password age",
+   "Password history",
+   "Account lockout"
+  ],
+  "ex": "Minimum password length policy."
+ },
+ {
+  "q": "Which of the following is MOST likely to be cracked quickly?",
+  "correct": [
+   "\"abc123\""
+  ],
+  "wrong": [
+   "A 5-word passphrase",
+   "A 20-character random string",
+   "A 16-character phrase"
+  ],
+  "ex": "Short and common."
+ },
+ {
+  "q": "A student lists weak password traits.\nWhich are weak? (Choose two.)",
+  "correct": [
+   "Under 8 chars",
+   "One common word"
+  ],
+  "wrong": [
+   "A 20+ character phrase",
+   "Four random words",
+   "A long passphrase"
+  ],
+  "ex": "Short and common is weak."
+ },
+ {
+  "q": "A website shows a password strength meter that turns green at 16 characters.\nWhich factor is the meter MOST likely rewarding?",
+  "correct": [
+   "Length"
+  ],
+  "wrong": [
+   "Reuse",
+   "Age",
+   "Username"
+  ],
+  "ex": "Strength meters weigh length heavily."
+ },
+ {
+  "q": "Which of the following describes \"password spraying\"?",
+  "correct": [
+   "Common pw, many users"
+  ],
+  "wrong": [
+   "One account, every password",
+   "Leaked passwords reused",
+   "Phishing many users"
+  ],
+  "ex": "Attackers try a few common passwords widely."
+ },
+ {
+  "q": "An attacker tries \"Winter2026!\" against 5,000 accounts.\nWhich attack is this?",
+  "correct": [
+   "Password spraying"
+  ],
+  "wrong": [
+   "Brute force on one",
+   "Phishing",
+   "Tailgating"
+  ],
+  "ex": "Few passwords, many accounts."
+ },
+ {
+  "q": "Which of the following BEST protects against spraying?",
+  "correct": [
+   "Unique long passwords"
+  ],
+  "wrong": [
+   "Seasonal passwords",
+   "Company-name passwords",
+   "Shared passwords"
+  ],
+  "ex": "Avoid predictable patterns."
+ },
+ {
+  "q": "An admin reviews length rules.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "12+ minimum",
+   "64+ allowed"
+  ],
+  "wrong": [
+   "Maximum of 8",
+   "Minimum of 4",
+   "No spaces allowed"
+  ],
+  "ex": "Generous limits support passphrases."
+ },
+ {
+  "q": "A user says long passwords are too hard to type on a phone.\nWhich suggestion helps MOST?",
+  "correct": [
+   "A password manager"
+  ],
+  "wrong": [
+   "Use \"1234\" instead",
+   "Disable the lock",
+   "Share it with IT"
+  ],
+  "ex": "Managers autofill long passwords."
+ },
+ {
+  "q": "Which of the following describes keyspace?",
+  "correct": [
+   "The total number of possible combinations for a password"
+  ],
+  "wrong": [
+   "The file size of a single encryption key",
+   "A secure storage location for encryption keys",
+   "A wireless channel used by a Wi-Fi network"
+  ],
+  "ex": "Keyspace grows with length and character set."
+ },
+ {
+  "q": "A password uses 26 lowercase letters and is 3 characters long.\nHow many combinations exist?",
+  "correct": [
+   "17,576"
+  ],
+  "wrong": [
+   "1,757",
+   "676",
+   "17,000"
+  ],
+  "ex": "26^3 = 17,576."
+ },
+ {
+  "q": "Which of the following describes why \"Password123!\" is weak despite its length?",
+  "correct": [
+   "It follows a common pattern that crackers try early"
+  ],
+  "wrong": [
+   "It's far too long for most systems",
+   "It's too random for an attacker to guess",
+   "It's too unique to show up in wordlists"
+  ],
+  "ex": "Predictable patterns are tried first."
+ },
+ {
+  "q": "A user lengthens \"cat\" to \"catcatcatcat.\"\nWhich weakness remains?",
+  "correct": [
+   "Repetition"
+  ],
+  "wrong": [
+   "It's too random",
+   "It's too long",
+   "It's too unique"
+  ],
+  "ex": "Repeated patterns are easily guessed."
+ },
+ {
+  "q": "Which of the following BEST summarizes password length?",
+  "correct": [
+   "Longer is stronger"
+  ],
+  "wrong": [
+   "Shorter is stronger",
+   "Length is irrelevant",
+   "4 is best"
+  ],
+  "ex": "Length is the most important factor."
+ },
+ {
+  "q": "An app allows a 64-character passphrase.\nWhich BEST describes this?",
+  "correct": [
+   "Good practice"
+  ],
+  "wrong": [
+   "A security risk",
+   "A bug",
+   "Illegal"
+  ],
+  "ex": "Long limits allow strong passphrases."
+ }
+]

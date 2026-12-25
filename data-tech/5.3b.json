@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a relational database?",
+  "correct": [
+   "Data in related tables linked by keys"
+  ],
+  "wrong": [
+   "Data in one giant text file",
+   "Data stored only as images",
+   "Data kept in a single spreadsheet cell"
+  ],
+  "ex": "Relational databases connect tables through keys."
+ },
+ {
+  "q": "Which of the following describes a primary key?",
+  "correct": [
+   "A field that uniquely identifies each row in a table"
+  ],
+  "wrong": [
+   "A field that links to another table only",
+   "A key used to unlock a server room",
+   "A password used by the database administrator"
+  ],
+  "ex": "Each row's primary key value is unique."
+ },
+ {
+  "q": "Which of the following describes a foreign key?",
+  "correct": [
+   "A field that links to a key in another table"
+  ],
+  "wrong": [
+   "A key that comes from another country",
+   "A duplicate of every row in a table",
+   "A field that stores the users' passwords"
+  ],
+  "ex": "Foreign keys create relationships between tables."
+ },
+ {
+  "q": "An Orders table has a CustomerID field that matches the ID in the Customers table.\nIn the Orders table, what is CustomerID?",
+  "correct": [
+   "A foreign key"
+  ],
+  "wrong": [
+   "A primary key of Orders",
+   "A schema",
+   "A view"
+  ],
+  "ex": "It references the Customers primary key."
+ },
+ {
+  "q": "Each student in a Students table has a unique StudentID.\nWhich BEST describes StudentID?",
+  "correct": [
+   "The primary key"
+  ],
+  "wrong": [
+   "A foreign key",
+   "A constraint name",
+   "A report"
+  ],
+  "ex": "It uniquely identifies each student."
+ },
+ {
+  "q": "A student labels relational terms.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Row: record",
+   "Column: field"
+  ],
+  "wrong": [
+   "Row: schema",
+   "Column: database",
+   "Table: primary key"
+  ],
+  "ex": "Rows are records; columns are fields."
+ },
+ {
+  "q": "Which of the following BEST describes a database schema in a relational system?",
+  "correct": [
+   "The defined structure of the tables, fields, and relationships"
+  ],
+  "wrong": [
+   "A list of the printer's current settings",
+   "A random sample of rows from a table",
+   "A backup copy of the whole database"
+  ],
+  "ex": "Schemas define how data is organized."
+ },
+ {
+  "q": "A designer documents every table, its fields, data types, and keys before building a database.\nWhich is she creating?",
+  "correct": [
+   "A schema"
+  ],
+  "wrong": [
+   "A report",
+   "A backup",
+   "A form"
+  ],
+  "ex": "The schema defines structure."
+ },
+ {
+  "q": "Which of the following describes a constraint?",
+  "correct": [
+   "A data rule"
+  ],
+  "wrong": [
+   "A speed-limiting cable",
+   "A column-limiting report",
+   "A page-limiting printer"
+  ],
+  "ex": "Constraints enforce data rules."
+ },
+ {
+  "q": "A student lists common constraints.\nWhich are constraints? (Choose two.)",
+  "correct": [
+   "NOT NULL",
+   "UNIQUE"
+  ],
+  "wrong": [
+   "SELECT",
+   "ORDER BY",
+   "GROUP BY"
+  ],
+  "ex": "NOT NULL and UNIQUE restrict values."
+ },
+ {
+  "q": "A database refuses to save a customer with no email address.\nWhich constraint is MOST likely applied?",
+  "correct": [
+   "NOT NULL"
+  ],
+  "wrong": [
+   "UNIQUE",
+   "DEFAULT",
+   "FOREIGN KEY"
+  ],
+  "ex": "NOT NULL requires a value."
+ },
+ {
+  "q": "A database rejects a second account with the same username.\nWhich constraint is MOST likely applied?",
+  "correct": [
+   "UNIQUE"
+  ],
+  "wrong": [
+   "NOT NULL",
+   "DEFAULT",
+   "CHECK"
+  ],
+  "ex": "UNIQUE prevents duplicates."
+ },
+ {
+  "q": "Which of the following describes a CHECK constraint?",
+  "correct": [
+   "A condition rule"
+  ],
+  "wrong": [
+   "A payment by bank check",
+   "A printed checklist",
+   "A spell checker"
+  ],
+  "ex": "CHECK (age >= 0) blocks negative ages."
+ },
+ {
+  "q": "A rule prevents saving a product price below zero.\nWhich constraint type fits?",
+  "correct": [
+   "CHECK"
+  ],
+  "wrong": [
+   "UNIQUE",
+   "NOT NULL",
+   "FOREIGN KEY"
+  ],
+  "ex": "CHECK enforces conditions."
+ },
+ {
+  "q": "Which of the following describes referential integrity?",
+  "correct": [
+   "Every foreign key must point to a valid existing row"
+  ],
+  "wrong": [
+   "Every table must have its own printer",
+   "All data must be in one table",
+   "Keys must be printed out on paper"
+  ],
+  "ex": "It prevents orphan records."
+ },
+ {
+  "q": "A database blocks an order for CustomerID 999 because no customer 999 exists.\nWhich concept prevents this?",
+  "correct": [
+   "Integrity rules"
+  ],
+  "wrong": [
+   "Data compression",
+   "Data streaming",
+   "Data visualization"
+  ],
+  "ex": "Foreign keys must reference real records."
+ },
+ {
+  "q": "A designer chooses a primary key.\nWhich properties are required? (Choose two.)",
+  "correct": [
+   "Unique for every row",
+   "Never null"
+  ],
+  "wrong": [
+   "Changes frequently",
+   "Shared by many rows",
+   "Optional for some rows"
+  ],
+  "ex": "Primary keys must be unique and not null."
+ },
+ {
+  "q": "Which of the following describes a one-to-many relationship?",
+  "correct": [
+   "One row in a table relates to many rows in another"
+  ],
+  "wrong": [
+   "Many tables that are stored in one server",
+   "One field that appears in many databases",
+   "One printer that is shared by many users"
+  ],
+  "ex": "One customer can have many orders."
+ },
+ {
+  "q": "One teacher teaches many classes, but each class has one teacher.\nWhich relationship is this?",
+  "correct": [
+   "One-to-many"
+  ],
+  "wrong": [
+   "One-to-one",
+   "Many-to-many",
+   "None"
+  ],
+  "ex": "One teacher, many classes."
+ },
+ {
+  "q": "Which of the following describes a many-to-many relationship?",
+  "correct": [
+   "Many records on each side relate"
+  ],
+  "wrong": [
+   "One record relates to one record",
+   "No records relate",
+   "Only one table exists"
+  ],
+  "ex": "Students and courses are many-to-many."
+ },
+ {
+  "q": "Students take many courses, and each course has many students.\nWhich table usually connects them?",
+  "correct": [
+   "A junction table"
+  ],
+  "wrong": [
+   "A single student column",
+   "A printer table",
+   "A report table"
+  ],
+  "ex": "A junction table holds pairs of keys."
+ },
+ {
+  "q": "Which of the following describes a one-to-one relationship?",
+  "correct": [
+   "Each record matches exactly one record in the other table"
+  ],
+  "wrong": [
+   "One record matches many records in another",
+   "Many records match many records in another",
+   "No records match each other at all"
+  ],
+  "ex": "Each person has one passport record, for example."
+ },
+ {
+  "q": "A student matches relationships.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Customer→orders: 1-to-many",
+   "Students↔courses: M-to-M"
+  ],
+  "wrong": [
+   "Person to passport: many-to-many",
+   "Order to customer: many-to-many",
+   "Course to students: one-to-one"
+  ],
+  "ex": "Match real-world relationships."
+ },
+ {
+  "q": "Which of the following describes a composite key?",
+  "correct": [
+   "A multi-field key"
+  ],
+  "wrong": [
+   "A key made of plastic and metal",
+   "A key for two doors",
+   "A key with no fields"
+  ],
+  "ex": "Combined fields uniquely identify rows."
+ },
+ {
+  "q": "An Enrollment table uses StudentID plus CourseID together to identify each row.\nWhich BEST describes this key?",
+  "correct": [
+   "A composite key"
+  ],
+  "wrong": [
+   "A single foreign key",
+   "A NOT NULL constraint",
+   "A default value"
+  ],
+  "ex": "Two fields form the key."
+ },
+ {
+  "q": "Which of the following describes normalization?",
+  "correct": [
+   "Reducing duplication"
+  ],
+  "wrong": [
+   "Adding indexes",
+   "Encrypting tables",
+   "Merging files"
+  ],
+  "ex": "Normalization splits data into related tables."
+ },
+ {
+  "q": "Customer addresses are repeated on every order row, causing errors when addresses change.\nWhich fix is BEST?",
+  "correct": [
+   "Normalize the tables"
+  ],
+  "wrong": [
+   "Add more repeated columns",
+   "Print the table",
+   "Remove all keys"
+  ],
+  "ex": "Store each fact once."
+ },
+ {
+  "q": "A designer normalizes tables.\nWhich benefits result? (Choose two.)",
+  "correct": [
+   "Less duplicate data",
+   "Easier updates"
+  ],
+  "wrong": [
+   "More repeated values",
+   "No need for keys",
+   "Larger tables always"
+  ],
+  "ex": "Normalization reduces redundancy."
+ },
+ {
+  "q": "Which of the following describes an index?",
+  "correct": [
+   "A structure that speeds up finding rows in a table"
+  ],
+  "wrong": [
+   "A list of the employees' phone numbers",
+   "A printed table of contents and nothing else",
+   "A type of constraint that deletes rows"
+  ],
+  "ex": "Indexes speed searches on columns."
+ },
+ {
+  "q": "Queries filtering by email are slow on a table with millions of rows.\nWhich change helps MOST?",
+  "correct": [
+   "Add an index on email"
+  ],
+  "wrong": [
+   "Remove the primary key",
+   "Drop all constraints",
+   "Print the table"
+  ],
+  "ex": "Indexes speed lookups."
+ },
+ {
+  "q": "Which of the following describes a field's data type in a relational table?",
+  "correct": [
+   "The kind of value"
+  ],
+  "wrong": [
+   "The width of the column",
+   "The table it belongs to",
+   "The user who created it"
+  ],
+  "ex": "Types like INT, VARCHAR, DATE define values."
+ },
+ {
+  "q": "A designer sets a BirthDate column to DATE type.\nWhich benefit does this give?",
+  "correct": [
+   "Only dates allowed"
+  ],
+  "wrong": [
+   "Any text can be stored",
+   "Faster table joins",
+   "The column becomes a key"
+  ],
+  "ex": "Types validate data."
+ },
+ {
+  "q": "Which of the following is NOT a relational database term?",
+  "correct": [
+   "Wallpaper"
+  ],
+  "wrong": [
+   "Table",
+   "Primary key",
+   "Foreign key"
+  ],
+  "ex": "Wallpaper isn't a database term."
+ },
+ {
+  "q": "A student lists relational DBMS products.\nWhich are relational databases? (Choose two.)",
+  "correct": [
+   "MySQL",
+   "Microsoft SQL Server"
+  ],
+  "wrong": [
+   "MongoDB document store",
+   "Redis key/value store",
+   "A CSV file"
+  ],
+  "ex": "MySQL and SQL Server are relational."
+ },
+ {
+  "q": "A school database has Students, Courses, and Enrollments tables linked by IDs.\nWhich type of database is this?",
+  "correct": [
+   "Relational"
+  ],
+  "wrong": [
+   "Key/value",
+   "Document store",
+   "Flat file"
+  ],
+  "ex": "Linked tables are relational."
+ },
+ {
+  "q": "Which of the following describes a surrogate key?",
+  "correct": [
+   "An artificial ID"
+  ],
+  "wrong": [
+   "A natural value like an email address",
+   "A physical key to a rack",
+   "A password for a table"
+  ],
+  "ex": "Auto-numbered IDs are surrogate keys."
+ },
+ {
+  "q": "Which of the following describes a natural key?",
+  "correct": [
+   "A real-world value"
+  ],
+  "wrong": [
+   "A randomly generated number only",
+   "A key made of wood",
+   "A key printed on paper"
+  ],
+  "ex": "Natural keys come from real data, like a VIN."
+ },
+ {
+  "q": "A car database uses each vehicle's VIN as its primary key.\nWhich type of key is this?",
+  "correct": [
+   "A natural key"
+  ],
+  "wrong": [
+   "A surrogate key",
+   "A foreign key",
+   "A default key"
+  ],
+  "ex": "The VIN is a real-world identifier."
+ },
+ {
+  "q": "A designer chooses between natural and surrogate keys.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Surrogates stay stable",
+   "Naturals use real data"
+  ],
+  "wrong": [
+   "Surrogate keys must be emails",
+   "Natural keys are always random",
+   "Neither can be unique"
+  ],
+  "ex": "Each has trade-offs."
+ },
+ {
+  "q": "Which of the following describes a table's columns in schema terms?",
+  "correct": [
+   "Named, typed fields"
+  ],
+  "wrong": [
+   "Records with values",
+   "Printed rows",
+   "Backup tapes"
+  ],
+  "ex": "Columns define attributes."
+ },
+ {
+  "q": "A DBA adds a new Phone column to the Customers table.\nWhich part of the database changed?",
+  "correct": [
+   "The schema"
+  ],
+  "wrong": [
+   "Only one record",
+   "The printer",
+   "The network"
+  ],
+  "ex": "Adding columns changes the schema."
+ },
+ {
+  "q": "Which of the following describes cascading delete?",
+  "correct": [
+   "Auto-deleting children"
+  ],
+  "wrong": [
+   "Deleting images",
+   "Deleting fields",
+   "Deleting printers"
+  ],
+  "ex": "Cascades remove dependent rows."
+ },
+ {
+  "q": "Deleting a customer also deletes that customer's orders automatically.\nWhich feature is this?",
+  "correct": [
+   "Cascading delete"
+  ],
+  "wrong": [
+   "Data compression",
+   "Index rebuild",
+   "Default value"
+  ],
+  "ex": "The delete cascades to related rows."
+ },
+ {
+  "q": "A student lists benefits of relational databases.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Data integrity",
+   "SQL queries"
+  ],
+  "wrong": [
+   "No structure needed",
+   "No keys needed",
+   "No data types"
+  ],
+  "ex": "Relational databases enforce rules and support SQL."
+ },
+ {
+  "q": "Which of the following BEST summarizes a relational database?",
+  "correct": [
+   "Tables linked by keys"
+  ],
+  "wrong": [
+   "Files, folders, and photos",
+   "Documents in collections",
+   "Keys paired with values"
+  ],
+  "ex": "Relational design links tables with keys."
+ },
+ {
+  "q": "A business wants strict rules so orders can't reference missing products.\nWhich database type fits BEST?",
+  "correct": [
+   "A relational database"
+  ],
+  "wrong": [
+   "A folder of images",
+   "A flat text file",
+   "A paper ledger"
+  ],
+  "ex": "Foreign keys enforce relationships."
+ },
+ {
+  "q": "Which of the following describes a DEFAULT constraint?",
+  "correct": [
+   "A fallback value"
+  ],
+  "wrong": [
+   "A value that can never be set",
+   "A key from another table",
+   "A printed form"
+  ],
+  "ex": "DEFAULT fills in missing values."
+ },
+ {
+  "q": "New orders automatically get Status = \"Pending\" unless set otherwise.\nWhich constraint is used?",
+  "correct": [
+   "DEFAULT"
+  ],
+  "wrong": [
+   "UNIQUE",
+   "CHECK",
+   "FOREIGN KEY"
+  ],
+  "ex": "DEFAULT supplies a starting value."
+ },
+ {
+  "q": "Which of the following describes a junction table's keys?",
+  "correct": [
+   "Two foreign keys"
+  ],
+  "wrong": [
+   "No keys at all",
+   "Only printer IDs",
+   "Only image files"
+  ],
+  "ex": "Junction tables link two tables."
+ },
+ {
+  "q": "A developer must ensure each email in the Users table appears only once.\nWhich constraint should she add?",
+  "correct": [
+   "UNIQUE"
+  ],
+  "wrong": [
+   "DEFAULT",
+   "NULL",
+   "CHECK only"
+  ],
+  "ex": "UNIQUE prevents duplicates."
+ }
+]

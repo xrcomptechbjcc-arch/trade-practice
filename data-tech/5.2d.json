@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes data persistence?",
+  "correct": [
+   "Data remains available even after the power is off"
+  ],
+  "wrong": [
+   "Data disappears as soon as the app closes",
+   "Data exists only while it's on the screen",
+   "Data is stored only in CPU cache"
+  ],
+  "ex": "Persistent data is saved to nonvolatile storage like disks."
+ },
+ {
+  "q": "Which storage type provides persistence?",
+  "correct": [
+   "An SSD or hard drive"
+  ],
+  "wrong": [
+   "RAM that clears at shutdown",
+   "CPU registers during processing",
+   "A screen's video buffer"
+  ],
+  "ex": "SSDs and HDDs keep data without power."
+ },
+ {
+  "q": "A game stores a player's progress only in RAM, and it's lost when the device restarts.\nWhich is missing?",
+  "correct": [
+   "Disk storage"
+  ],
+  "wrong": [
+   "A faster CPU",
+   "More RAM",
+   "A network card"
+  ],
+  "ex": "Saving to disk or a database makes data persist."
+ },
+ {
+  "q": "A student compares volatile and persistent storage.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "RAM is volatile",
+   "Databases persist data"
+  ],
+  "wrong": [
+   "RAM keeps data with no power",
+   "SSDs lose data when off",
+   "Registers are long-term storage"
+  ],
+  "ex": "RAM loses data without power; disks keep it."
+ },
+ {
+  "q": "Which of the following describes volatile memory?",
+  "correct": [
+   "Memory lost without power"
+  ],
+  "wrong": [
+   "Memory that keeps data forever",
+   "Memory printed on paper",
+   "Memory stored in the cloud only"
+  ],
+  "ex": "RAM is volatile."
+ },
+ {
+  "q": "A user types a long document, the power goes out, and unsaved work is lost.\nWhich BEST explains the loss?",
+  "correct": [
+   "It was only in RAM"
+  ],
+  "wrong": [
+   "It was on the SSD",
+   "It was in the cloud",
+   "It was in a database"
+  ],
+  "ex": "Unsaved work lives in RAM."
+ },
+ {
+  "q": "Which of the following describes how databases achieve persistence?",
+  "correct": [
+   "Writing committed data to disk so it lasts"
+  ],
+  "wrong": [
+   "Keeping data in RAM and nowhere else",
+   "Caching the data inside a web browser",
+   "Showing the data in a printed report"
+  ],
+  "ex": "Databases save committed data to disk."
+ },
+ {
+  "q": "Which of the following describes a committed transaction?",
+  "correct": [
+   "Changes that are saved permanently to the database"
+  ],
+  "wrong": [
+   "Changes that will be undone later on",
+   "Changes that appear only on the screen",
+   "Changes that are stored in RAM only"
+  ],
+  "ex": "Committed changes persist."
+ },
+ {
+  "q": "An order is confirmed, and the database commits it. Then the server reboots.\nWhat happens to the order?",
+  "correct": [
+   "It remains saved"
+  ],
+  "wrong": [
+   "It is lost forever",
+   "It is printed",
+   "It is duplicated"
+  ],
+  "ex": "Committed data persists."
+ },
+ {
+  "q": "Which of the following describes a database log for recovery?",
+  "correct": [
+   "A history of changes used to recover the database"
+  ],
+  "wrong": [
+   "A list of the results from queries",
+   "A list that shows only user logins",
+   "A list of the names of the tables"
+  ],
+  "ex": "Transaction logs help recover after crashes."
+ },
+ {
+  "q": "A database crashes mid-update, and on restart it recovers to a consistent state.\nWhich feature MOST likely helped?",
+  "correct": [
+   "Logs"
+  ],
+  "wrong": [
+   "Indexes",
+   "Views",
+   "Caches"
+  ],
+  "ex": "Logs replay or roll back changes."
+ },
+ {
+  "q": "A developer ensures data persists.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Save to a database",
+   "Commit transactions"
+  ],
+  "wrong": [
+   "Keep data only in variables",
+   "Store data only in RAM",
+   "Skip saving"
+  ],
+  "ex": "Saving and committing persist data."
+ },
+ {
+  "q": "Which of the following describes caching compared to persistent storage?",
+  "correct": [
+   "Cache is temporary; storage is lasting"
+  ],
+  "wrong": [
+   "Cache is permanent; storage is temporary",
+   "Both are always the same",
+   "Neither stores data"
+  ],
+  "ex": "Caches speed access but aren't the source of truth."
+ },
+ {
+  "q": "A web app shows cached data, but the database holds the true, saved values.\nWhich is the persistent source?",
+  "correct": [
+   "The database"
+  ],
+  "wrong": [
+   "The cache",
+   "The browser",
+   "The RAM buffer"
+  ],
+  "ex": "The database persists the data."
+ },
+ {
+  "q": "Which of the following describes nonvolatile storage?",
+  "correct": [
+   "Storage that keeps data even without power"
+  ],
+  "wrong": [
+   "Storage that clears itself on every reboot",
+   "Storage that is used only as a cache",
+   "Storage that sits in the CPU registers"
+  ],
+  "ex": "Flash, SSDs, and HDDs are nonvolatile."
+ },
+ {
+  "q": "A student lists persistent storage examples.\nWhich are persistent? (Choose two.)",
+  "correct": [
+   "SSD",
+   "HDD"
+  ],
+  "wrong": [
+   "RAM sticks",
+   "CPU cache",
+   "CPU registers"
+  ],
+  "ex": "SSDs and HDDs keep data without power."
+ },
+ {
+  "q": "A web shop's shopping cart disappears when the user closes the browser.\nWhich change makes carts persist?",
+  "correct": [
+   "Save carts in a DB"
+  ],
+  "wrong": [
+   "Keep carts in RAM only",
+   "Store carts in a cookie only",
+   "Clear the cache"
+  ],
+  "ex": "Saving carts server-side keeps them."
+ },
+ {
+  "q": "Which of the following describes session data?",
+  "correct": [
+   "Temporary data for one visit"
+  ],
+  "wrong": [
+   "Permanent data stored for years",
+   "Data printed on receipts",
+   "Data on a backup tape"
+  ],
+  "ex": "Session data often isn't persistent."
+ },
+ {
+  "q": "A login session ends when the browser closes, but the user's account details remain.\nWhich data is persistent?",
+  "correct": [
+   "Account data"
+  ],
+  "wrong": [
+   "Session data",
+   "The display",
+   "RAM contents"
+  ],
+  "ex": "Account data is stored in the database."
+ },
+ {
+  "q": "Which of the following describes durability in databases?",
+  "correct": [
+   "Committed changes survive crashes and power failures"
+  ],
+  "wrong": [
+   "Data that is physically tough and durable",
+   "Data that is printed on thick paper",
+   "Data that never changes at any time"
+  ],
+  "ex": "Durability is part of ACID."
+ },
+ {
+  "q": "Which of the following describes ACID?",
+  "correct": [
+   "Transaction properties"
+  ],
+  "wrong": [
+   "A chemical",
+   "A cable standard",
+   "A protocol"
+  ],
+  "ex": "Atomicity, Consistency, Isolation, Durability."
+ },
+ {
+  "q": "A student lists ACID properties.\nWhich are ACID properties? (Choose two.)",
+  "correct": [
+   "Atomicity",
+   "Durability"
+  ],
+  "wrong": [
+   "Availability only",
+   "Compression",
+   "Fragmentation"
+  ],
+  "ex": "ACID = atomicity, consistency, isolation, durability."
+ },
+ {
+  "q": "A payroll system must never lose a completed payment record even if power fails.\nWhich ACID property is MOST relevant?",
+  "correct": [
+   "Durability"
+  ],
+  "wrong": [
+   "Isolation",
+   "Atomicity",
+   "Compression"
+  ],
+  "ex": "Durability keeps committed data after failures."
+ },
+ {
+  "q": "Which of the following describes atomicity?",
+  "correct": [
+   "All steps succeed or none do"
+  ],
+  "wrong": [
+   "Data is split into atoms",
+   "Data is stored on small drives",
+   "Data is printed in parts"
+  ],
+  "ex": "Atomic transactions are all-or-nothing."
+ },
+ {
+  "q": "A transfer must debit one account and credit another, or do neither.\nWhich ACID property ensures this?",
+  "correct": [
+   "Atomicity"
+  ],
+  "wrong": [
+   "Durability",
+   "Visibility",
+   "Portability"
+  ],
+  "ex": "All-or-nothing is atomicity."
+ },
+ {
+  "q": "Which of the following describes persistence in mobile apps?",
+  "correct": [
+   "Saving data lastingly"
+  ],
+  "wrong": [
+   "Keeping data only on screen",
+   "Losing data when the app closes",
+   "Printing data from the phone"
+  ],
+  "ex": "Apps persist data in local storage or cloud databases."
+ },
+ {
+  "q": "A notes app keeps notes after the phone restarts.\nWhich BEST explains this?",
+  "correct": [
+   "The notes are saved persistently to storage"
+  ],
+  "wrong": [
+   "The notes stay only in the phone's RAM",
+   "The notes stay in the app's cache",
+   "The notes are kept in a browser tab"
+  ],
+  "ex": "Persistent storage keeps notes."
+ },
+ {
+  "q": "Which of the following is NOT persistent storage?",
+  "correct": [
+   "RAM"
+  ],
+  "wrong": [
+   "SSD",
+   "HDD",
+   "Flash drive"
+  ],
+  "ex": "RAM is volatile."
+ },
+ {
+  "q": "A database admin protects persistence.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Backups",
+   "Reliable disks"
+  ],
+  "wrong": [
+   "Running only in RAM",
+   "Skipping commits",
+   "Disabling logs"
+  ],
+  "ex": "Backups and reliable storage protect data."
+ },
+ {
+  "q": "A server's disk fails, but data is restored from last night's backup.\nWhich concept is shown?",
+  "correct": [
+   "Data recovery"
+  ],
+  "wrong": [
+   "Volatile memory loss",
+   "Screen refresh",
+   "Driver rollback"
+  ],
+  "ex": "Backups restore persisted data."
+ },
+ {
+  "q": "Which of the following describes write caching risk?",
+  "correct": [
+   "Unflushed data loss"
+  ],
+  "wrong": [
+   "Data in cache is always permanent",
+   "Cache slows every write",
+   "Cache encrypts data"
+  ],
+  "ex": "Unflushed cache data can be lost."
+ },
+ {
+  "q": "A storage controller uses write cache with no battery backup, and a power outage corrupts data.\nWhich is the BEST improvement?",
+  "correct": [
+   "A UPS"
+  ],
+  "wrong": [
+   "More RAM",
+   "A faster CPU",
+   "A bigger cache"
+  ],
+  "ex": "Protecting cache prevents loss."
+ },
+ {
+  "q": "Which of the following describes a UPS for persistence?",
+  "correct": [
+   "Backup power"
+  ],
+  "wrong": [
+   "Shipping",
+   "A USB drive",
+   "Printer ink"
+  ],
+  "ex": "Uninterruptible power supplies prevent sudden shutdowns."
+ },
+ {
+  "q": "A small office's database server keeps corrupting during brief power outages.\nWhich device helps MOST?",
+  "correct": [
+   "A UPS"
+  ],
+  "wrong": [
+   "More RAM",
+   "A faster SSD",
+   "A network switch"
+  ],
+  "ex": "A UPS keeps power on during outages."
+ },
+ {
+  "q": "A student lists causes of data loss.\nWhich are causes? (Choose two.)",
+  "correct": [
+   "Unsaved work",
+   "Disk failure"
+  ],
+  "wrong": [
+   "Adding indexes",
+   "Read-only access",
+   "Query caching"
+  ],
+  "ex": "Unsaved data and hardware failure cause loss."
+ },
+ {
+  "q": "Which of the following describes \"saving\" in an app?",
+  "correct": [
+   "Writing to disk"
+  ],
+  "wrong": [
+   "Closing the app window",
+   "Printing the screen",
+   "Turning off Wi-Fi"
+  ],
+  "ex": "Saving moves data from RAM to disk."
+ },
+ {
+  "q": "A user enables autosave in a word processor.\nWhich benefit does this give?",
+  "correct": [
+   "Work persists frequently"
+  ],
+  "wrong": [
+   "Work stays only in RAM",
+   "Work prints automatically",
+   "Work is deleted daily"
+  ],
+  "ex": "Autosave reduces loss."
+ },
+ {
+  "q": "Which of the following BEST summarizes persistence?",
+  "correct": [
+   "Data that lasts"
+  ],
+  "wrong": [
+   "Data lost at every restart",
+   "Data shown only on screen",
+   "Data printed once"
+  ],
+  "ex": "Persistence keeps data long-term."
+ },
+ {
+  "q": "A school's attendance app stores records in a cloud database.\nWhat happens if a teacher's laptop breaks?",
+  "correct": [
+   "Records remain in the cloud"
+  ],
+  "wrong": [
+   "All records are lost",
+   "Records move to RAM",
+   "Records print automatically"
+  ],
+  "ex": "Data persists in the cloud."
+ },
+ {
+  "q": "Which of the following describes consistency in ACID?",
+  "correct": [
+   "Rules stay valid"
+  ],
+  "wrong": [
+   "Data stays in RAM",
+   "Data is always encrypted",
+   "Data is never duplicated"
+  ],
+  "ex": "Consistency keeps the database valid."
+ },
+ {
+  "q": "Which of the following describes isolation in ACID?",
+  "correct": [
+   "No interference"
+  ],
+  "wrong": [
+   "Separate rooms",
+   "Unplugged data",
+   "Separate buildings"
+  ],
+  "ex": "Isolation prevents concurrent transactions from colliding."
+ },
+ {
+  "q": "A student matches ACID properties.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Atomicity: all/none",
+   "Durability: lasting"
+  ],
+  "wrong": [
+   "Isolation: printing data",
+   "Consistency: deleting data",
+   "Durability: data in RAM only"
+  ],
+  "ex": "Each property ensures reliability."
+ },
+ {
+  "q": "A developer stores app settings in a file instead of a variable so they remain after restart.\nWhich concept does this apply?",
+  "correct": [
+   "Data persistence"
+  ],
+  "wrong": [
+   "Data compression",
+   "Data streaming",
+   "Data visualization"
+  ],
+  "ex": "Files persist settings."
+ },
+ {
+  "q": "Which of the following describes a persistent identifier?",
+  "correct": [
+   "A stable ID"
+  ],
+  "wrong": [
+   "An ID that changes every session",
+   "A temporary session token",
+   "A random cache key"
+  ],
+  "ex": "Persistent IDs keep references stable."
+ },
+ {
+  "q": "A shared link to a research paper must keep working for years.\nWhich feature helps?",
+  "correct": [
+   "A persistent identifier"
+  ],
+  "wrong": [
+   "A temporary session ID",
+   "A cache entry",
+   "A RAM pointer"
+  ],
+  "ex": "Persistent IDs stay stable."
+ },
+ {
+  "q": "Which of the following describes in-memory databases?",
+  "correct": [
+   "RAM-based databases"
+  ],
+  "wrong": [
+   "Databases stored only on tape",
+   "Databases with no storage at all",
+   "Spreadsheet-based databases"
+  ],
+  "ex": "They often also save to disk for persistence."
+ },
+ {
+  "q": "An in-memory database is used for speed, but the team still needs data after reboots.\nWhich feature should be enabled?",
+  "correct": [
+   "Disk snapshots"
+  ],
+  "wrong": [
+   "Disable all saving",
+   "More RAM",
+   "Larger caches"
+  ],
+  "ex": "Snapshots add persistence."
+ },
+ {
+  "q": "A survey app keeps answers in memory and uploads them only when the user taps Submit. The app crashes first.\nWhich change protects answers BEST?",
+  "correct": [
+   "Save drafts to disk"
+  ],
+  "wrong": [
+   "Keep drafts in RAM",
+   "Refresh the page often",
+   "Use a bigger cache"
+  ],
+  "ex": "Saving drafts prevents loss."
+ },
+ {
+  "q": "A student lists volatile storage.\nWhich are volatile? (Choose two.)",
+  "correct": [
+   "RAM",
+   "CPU cache"
+  ],
+  "wrong": [
+   "SSD",
+   "HDD",
+   "Flash drive"
+  ],
+  "ex": "RAM and cache lose data without power."
+ },
+ {
+  "q": "Which of the following describes a database's on-disk data files?",
+  "correct": [
+   "Files that hold persisted data"
+  ],
+  "wrong": [
+   "Files that store query caches",
+   "Files that hold the DBMS code",
+   "Files that hold temp sort data"
+  ],
+  "ex": "Data files persist the database."
+ }
+]

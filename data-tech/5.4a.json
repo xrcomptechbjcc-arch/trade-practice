@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes a file backup?",
+  "correct": [
+   "Copies of selected files and folders kept for recovery"
+  ],
+  "wrong": [
+   "A full image of the whole system drive",
+   "A snapshot of only the OS settings",
+   "A deleted copy in the Recycle Bin"
+  ],
+  "ex": "File backups protect documents and data files."
+ },
+ {
+  "q": "Which of the following BEST describes a system backup?",
+  "correct": [
+   "A full image of the operating system, apps, and data"
+  ],
+  "wrong": [
+   "A copy of only one Word document",
+   "A copy of the Documents folder only",
+   "A list of all the installed programs"
+  ],
+  "ex": "System images restore an entire computer."
+ },
+ {
+  "q": "A user's laptop drive fails, and she wants the OS, apps, and files back exactly as before.\nWhich backup type is BEST?",
+  "correct": [
+   "A system image backup"
+  ],
+  "wrong": [
+   "A single-file copy",
+   "A printed screenshot",
+   "A browser bookmark export"
+  ],
+  "ex": "System images restore everything."
+ },
+ {
+  "q": "A student only needs to protect her essays and project files.\nWhich backup type is MOST efficient?",
+  "correct": [
+   "A file backup of just her essays and projects"
+  ],
+  "wrong": [
+   "A full system image taken every day",
+   "A printed copy of the whole OS",
+   "A screenshot of each of the files"
+  ],
+  "ex": "File backups are smaller and faster."
+ },
+ {
+  "q": "A technician explains backup types.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "File: selected data",
+   "System: whole PC"
+  ],
+  "wrong": [
+   "File backups restore the OS",
+   "System backups copy only one file",
+   "Neither can be restored"
+  ],
+  "ex": "Choose the type by what must be recovered."
+ },
+ {
+  "q": "Which of the following describes restoring data?",
+  "correct": [
+   "Copying data back"
+  ],
+  "wrong": [
+   "Deleting data from the backup",
+   "Printing the backup log",
+   "Renaming the backup file"
+  ],
+  "ex": "Restoring recovers lost or damaged data."
+ },
+ {
+  "q": "A user deleted a folder by mistake last week and has nightly backups.\nWhich action is BEST?",
+  "correct": [
+   "Restore the folder"
+  ],
+  "wrong": [
+   "Reinstall the OS",
+   "Buy a new laptop",
+   "Format the whole drive"
+  ],
+  "ex": "Restore just the needed data."
+ },
+ {
+  "q": "Which of the following describes a full backup?",
+  "correct": [
+   "Copying all selected data every time"
+  ],
+  "wrong": [
+   "Copying only changed files since the last backup",
+   "Copying nothing at all",
+   "Copying only file names"
+  ],
+  "ex": "Full backups take the most time and space."
+ },
+ {
+  "q": "Which of the following describes an incremental backup?",
+  "correct": [
+   "Changes since last backup"
+  ],
+  "wrong": [
+   "Copying everything every time",
+   "Copying changes since the last full backup only",
+   "Copying only system settings"
+  ],
+  "ex": "Incremental backups are fast but need the full plus each increment to restore."
+ },
+ {
+  "q": "Which of the following describes a differential backup?",
+  "correct": [
+   "Copying changes since the last full backup"
+  ],
+  "wrong": [
+   "Copying changes since the last incremental backup",
+   "Copying everything every time",
+   "Copying nothing"
+  ],
+  "ex": "Differentials grow until the next full backup."
+ },
+ {
+  "q": "A company runs a full backup Sunday and backs up only changes since the previous day's backup each weekday.\nWhich weekday backup type is this?",
+  "correct": [
+   "Incremental"
+  ],
+  "wrong": [
+   "Differential",
+   "Full",
+   "Mirror"
+  ],
+  "ex": "Each backs up changes since the last backup."
+ },
+ {
+  "q": "A company runs a full backup Sunday and, each weekday, backs up all changes since Sunday.\nWhich weekday backup type is this?",
+  "correct": [
+   "Differential"
+  ],
+  "wrong": [
+   "Incremental",
+   "Full",
+   "Snapshot only"
+  ],
+  "ex": "Changes since the last full backup are differential."
+ },
+ {
+  "q": "A student compares incremental and differential backups.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Incrementals stay small",
+   "Differential: full + latest"
+  ],
+  "wrong": [
+   "Differential backups shrink each day",
+   "Incremental restores need only one file",
+   "Both copy everything daily"
+  ],
+  "ex": "Each trades backup size against restore steps."
+ },
+ {
+  "q": "An admin must restore Thursday's data with a full backup Sunday and incrementals Monday–Thursday.\nWhich backups are needed?",
+  "correct": [
+   "Full + all incrementals"
+  ],
+  "wrong": [
+   "Only Thursday's incremental",
+   "Only Sunday's full backup",
+   "Only Wednesday's incremental"
+  ],
+  "ex": "Incremental restores need the full and every increment."
+ },
+ {
+  "q": "Which of the following describes the 3-2-1 backup rule?",
+  "correct": [
+   "3 copies, 2 media, 1 offsite"
+  ],
+  "wrong": [
+   "3 servers, 2 printers, 1 router",
+   "3 users, 2 passwords, 1 admin",
+   "3 backups per year only"
+  ],
+  "ex": "3-2-1 is a common best practice."
+ },
+ {
+  "q": "A small business keeps its only backup on a drive next to the server.\nWhich risk does this create?",
+  "correct": [
+   "One fire hits both"
+  ],
+  "wrong": [
+   "Backups run too slowly",
+   "Files are too small",
+   "Backups can't be verified"
+  ],
+  "ex": "Offsite copies protect against local disasters."
+ },
+ {
+  "q": "A business follows good backup practices.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Test restores regularly",
+   "Keep an offsite copy"
+  ],
+  "wrong": [
+   "Never check backups",
+   "Keep one copy only",
+   "Store backups on the same disk"
+  ],
+  "ex": "Testing and offsite copies make backups reliable."
+ },
+ {
+  "q": "Which of the following describes testing a backup?",
+  "correct": [
+   "Test-restoring it"
+  ],
+  "wrong": [
+   "Deleting it to save space",
+   "Printing its file list",
+   "Renaming it"
+  ],
+  "ex": "Untested backups may fail when needed."
+ },
+ {
+  "q": "A company discovers during a crisis that its backups were corrupted for months.\nWhich practice would have caught this?",
+  "correct": [
+   "Restore tests"
+  ],
+  "wrong": [
+   "Larger backup drives",
+   "More frequent backups",
+   "Backup encryption"
+  ],
+  "ex": "Test restores verify backups."
+ },
+ {
+  "q": "Which of the following describes backup frequency?",
+  "correct": [
+   "How often backups run"
+  ],
+  "wrong": [
+   "How large backup drives are",
+   "How bright the screen is",
+   "How loud the server is"
+  ],
+  "ex": "Frequency depends on how much data loss is acceptable."
+ },
+ {
+  "q": "A business can't afford to lose more than one hour of orders.\nWhich backup schedule is MOST appropriate?",
+  "correct": [
+   "Hourly backups"
+  ],
+  "wrong": [
+   "Yearly backups",
+   "Monthly backups",
+   "No backups"
+  ],
+  "ex": "Frequent backups limit data loss."
+ },
+ {
+  "q": "Which of the following describes RPO (recovery point objective)?",
+  "correct": [
+   "The most data loss, measured in time, that's acceptable"
+  ],
+  "wrong": [
+   "The longest time allowed to restore service",
+   "The number of backup copies that are kept",
+   "How long backups are retained before deletion"
+  ],
+  "ex": "RPO guides backup frequency."
+ },
+ {
+  "q": "Which of the following describes RTO (recovery time objective)?",
+  "correct": [
+   "The longest time allowed to restore service after an outage"
+  ],
+  "wrong": [
+   "The total amount of storage space used",
+   "The number of backup drives that are used",
+   "The time that a CPU sits idle"
+  ],
+  "ex": "RTO sets how fast recovery must happen."
+ },
+ {
+  "q": "A manager plans recovery goals.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "RPO: data loss",
+   "RTO: downtime"
+  ],
+  "wrong": [
+   "RPO: restore time",
+   "RTO: data loss",
+   "RPO: retention period"
+  ],
+  "ex": "RPO and RTO drive backup design."
+ },
+ {
+  "q": "Which of the following describes a snapshot?",
+  "correct": [
+   "A point-in-time copy"
+  ],
+  "wrong": [
+   "A photo taken with a phone camera",
+   "A printed screenshot",
+   "A deleted file"
+  ],
+  "ex": "Snapshots capture state quickly, often on VMs or storage."
+ },
+ {
+  "q": "Before a risky update, an admin captures the server's state so it can be rolled back.\nWhich feature fits BEST?",
+  "correct": [
+   "A snapshot"
+  ],
+  "wrong": [
+   "A file history log",
+   "A disk cleanup",
+   "A cache clear"
+  ],
+  "ex": "Snapshots allow quick rollback."
+ },
+ {
+  "q": "Which of the following describes versioning in backups?",
+  "correct": [
+   "Keeping old versions"
+  ],
+  "wrong": [
+   "Keeping only the newest version",
+   "Deleting old files automatically",
+   "Printing each version"
+  ],
+  "ex": "Versions let users recover older copies."
+ },
+ {
+  "q": "Ransomware encrypted a user's files yesterday, and today's backup also has encrypted files.\nWhich feature helps MOST?",
+  "correct": [
+   "Restore an older one"
+  ],
+  "wrong": [
+   "Restore today's backup",
+   "Pay the ransom",
+   "Delete all backups"
+  ],
+  "ex": "Older versions predate the infection."
+ },
+ {
+  "q": "A company protects backups from ransomware.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "Offline or immutable backups",
+   "Multiple backup versions"
+  ],
+  "wrong": [
+   "Backups on the same mapped drive",
+   "One copy only",
+   "No passwords"
+  ],
+  "ex": "Isolated and versioned backups resist ransomware."
+ },
+ {
+  "q": "Which of the following describes an immutable backup?",
+  "correct": [
+   "An unchangeable backup"
+  ],
+  "wrong": [
+   "A backup that changes every minute",
+   "A backup with no data",
+   "A printed backup"
+  ],
+  "ex": "Immutable backups resist tampering."
+ },
+ {
+  "q": "A Windows user wants automatic backups of her Documents folder to an external drive.\nWhich built-in tool fits BEST?",
+  "correct": [
+   "File History"
+  ],
+  "wrong": [
+   "Task Manager",
+   "Device Manager",
+   "Disk Cleanup"
+  ],
+  "ex": "File History backs up user files."
+ },
+ {
+  "q": "A Mac user wants hourly automatic backups.\nWhich tool fits BEST?",
+  "correct": [
+   "Time Machine"
+  ],
+  "wrong": [
+   "Activity Monitor",
+   "Disk Utility",
+   "Finder"
+  ],
+  "ex": "Time Machine provides automatic Mac backups."
+ },
+ {
+  "q": "Which of the following is NOT a backup best practice?",
+  "correct": [
+   "Same-drive backups"
+  ],
+  "wrong": [
+   "Testing restores",
+   "Keeping offsite copies",
+   "Using a schedule"
+  ],
+  "ex": "Same-drive backups fail with the drive."
+ },
+ {
+  "q": "A student lists what to back up.\nWhich are high priority? (Choose two.)",
+  "correct": [
+   "Personal documents",
+   "Business databases"
+  ],
+  "wrong": [
+   "Temporary internet files",
+   "Recycle Bin contents",
+   "Cached thumbnails"
+  ],
+  "ex": "Important data matters most."
+ },
+ {
+  "q": "A user's backup failed silently for weeks.\nWhich practice prevents this?",
+  "correct": [
+   "Monitor backup alerts and check that jobs succeed"
+  ],
+  "wrong": [
+   "Turn off all of the backup notifications",
+   "Delete the old backups every single day",
+   "Run the backups less often than before"
+  ],
+  "ex": "Watching backup status catches failures."
+ },
+ {
+  "q": "Which of the following describes encryption of backups?",
+  "correct": [
+   "Protecting backups"
+  ],
+  "wrong": [
+   "Making backups larger",
+   "Making backups faster",
+   "Deleting backups"
+  ],
+  "ex": "Encrypted backups protect data if stolen."
+ },
+ {
+  "q": "A company ships backup drives offsite weekly.\nWhich measure protects data if a drive is lost in transit?",
+  "correct": [
+   "Encrypt the backups"
+  ],
+  "wrong": [
+   "Label them clearly with contents",
+   "Use bigger drives",
+   "Compress the files"
+  ],
+  "ex": "Encryption protects lost media."
+ },
+ {
+  "q": "Which of the following describes bare-metal restore?",
+  "correct": [
+   "Full restore to new HW"
+  ],
+  "wrong": [
+   "Restoring a single document",
+   "Restoring a printer driver only",
+   "Restoring a web page"
+  ],
+  "ex": "Bare-metal restores rebuild a whole system."
+ },
+ {
+  "q": "A server's motherboard fails, and the team rebuilds it on a new machine from a system image.\nWhich process is this?",
+  "correct": [
+   "A bare-metal restore"
+  ],
+  "wrong": [
+   "A file-level restore",
+   "A cache clear",
+   "A driver rollback"
+  ],
+  "ex": "The full system is restored to new hardware."
+ },
+ {
+  "q": "A technician plans backups for a home user.\nWhich steps are reasonable? (Choose two.)",
+  "correct": [
+   "Back up to an external drive",
+   "Also back up to the cloud"
+  ],
+  "wrong": [
+   "Keep files only on one laptop",
+   "Never test restores",
+   "Delete originals after backup"
+  ],
+  "ex": "Local and cloud copies follow 3-2-1."
+ },
+ {
+  "q": "Which of the following BEST summarizes backups?",
+  "correct": [
+   "Copies for recovery"
+  ],
+  "wrong": [
+   "Files that slow down PCs",
+   "Archived deleted files",
+   "Old versions only"
+  ],
+  "ex": "Backups enable recovery."
+ },
+ {
+  "q": "A teacher's laptop is stolen, but she restores her files to a new laptop from cloud backup.\nWhich concept is shown?",
+  "correct": [
+   "Restoring"
+  ],
+  "wrong": [
+   "Deletion",
+   "Compression",
+   "Partitioning"
+  ],
+  "ex": "Backups enabled recovery."
+ },
+ {
+  "q": "Which of the following describes a backup retention policy?",
+  "correct": [
+   "How long backups are kept before deletion"
+  ],
+  "wrong": [
+   "How fast the backups are able to run",
+   "How large the backup drives need to be",
+   "How many printers exist in the office"
+  ],
+  "ex": "Retention balances storage cost and recovery needs."
+ },
+ {
+  "q": "A business must recover files from up to 90 days ago.\nWhich setting should be configured?",
+  "correct": [
+   "90+ day retention"
+  ],
+  "wrong": [
+   "Retention of 1 day",
+   "No retention at all",
+   "Printer retention"
+  ],
+  "ex": "Retention must cover the needed period."
+ },
+ {
+  "q": "Which of the following describes a file-level restore?",
+  "correct": [
+   "Specific files only"
+  ],
+  "wrong": [
+   "Restoring the entire OS",
+   "Bare-metal restore",
+   "Restoring a disk image"
+  ],
+  "ex": "File-level restores are quick and targeted."
+ },
+ {
+  "q": "A user needs one spreadsheet back from a system image backup.\nWhich option is MOST efficient?",
+  "correct": [
+   "Restore just that file"
+  ],
+  "wrong": [
+   "Restore the whole system",
+   "Reinstall Windows",
+   "Buy a new PC"
+  ],
+  "ex": "Many tools allow single-file restores."
+ },
+ {
+  "q": "An admin compares full and incremental backups.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Full backups take more space",
+   "Incremental backups run faster"
+  ],
+  "wrong": [
+   "Incremental backups copy everything",
+   "Full backups need many pieces to restore",
+   "Both take no time"
+  ],
+  "ex": "Full is complete but large; incremental is quick."
+ },
+ {
+  "q": "Which of the following is MOST likely to require a system backup rather than a file backup?",
+  "correct": [
+   "A failed server"
+  ],
+  "wrong": [
+   "Recovering one deleted photo",
+   "Recovering one essay",
+   "Recovering a bookmark"
+  ],
+  "ex": "Whole systems need system images."
+ },
+ {
+  "q": "A school needs nightly backups that finish quickly, and restores can take a bit longer.\nWhich weekday backup type fits BEST?",
+  "correct": [
+   "Incremental"
+  ],
+  "wrong": [
+   "Full nightly",
+   "None",
+   "Printed"
+  ],
+  "ex": "Incrementals are fastest to run."
+ },
+ {
+  "q": "A student lists restore scenarios.\nWhich need a system image? (Choose two.)",
+  "correct": [
+   "A failed boot drive",
+   "A broken OS"
+  ],
+  "wrong": [
+   "Recovering one deleted photo",
+   "Recovering one old email",
+   "Recovering one bookmark"
+  ],
+  "ex": "Whole-system problems need system images."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes plaintext?",
+  "correct": [
+   "Readable data that hasn't been encrypted or scrambled"
+  ],
+  "wrong": [
+   "Data that a cipher algorithm has scrambled",
+   "Data that has been hashed with SHA-256",
+   "Data that is stored only on paper"
+  ],
+  "ex": "Plaintext is unencrypted, readable data."
+ },
+ {
+  "q": "Which of the following BEST describes ciphertext?",
+  "correct": [
+   "Encrypted data"
+  ],
+  "wrong": [
+   "Readable data in a text file",
+   "A one-way hash value",
+   "Base64-encoded text"
+  ],
+  "ex": "Ciphertext is unreadable without the key."
+ },
+ {
+  "q": "Which of the following describes encryption?",
+  "correct": [
+   "Plaintext to ciphertext"
+  ],
+  "wrong": [
+   "Ciphertext back to plaintext",
+   "Compressing files to save space",
+   "Deleting files permanently"
+  ],
+  "ex": "Encryption scrambles data with a key."
+ },
+ {
+  "q": "Which of the following describes decryption?",
+  "correct": [
+   "Ciphertext to plaintext"
+  ],
+  "wrong": [
+   "Plaintext into ciphertext",
+   "Copying files to a backup",
+   "Renaming files on a drive"
+  ],
+  "ex": "Decryption restores readable data with a key."
+ },
+ {
+  "q": "An attacker captures \"8f$kL2#qZ!\" from a network, but can't read the original message.\nWhich BEST describes the captured data?",
+  "correct": [
+   "Ciphertext"
+  ],
+  "wrong": [
+   "Plaintext",
+   "Compressed image",
+   "Test page"
+  ],
+  "ex": "Encrypted data looks random."
+ },
+ {
+  "q": "A user opens a .txt file and reads \"Meeting at 3 p.m.\" with no key.\nWhich BEST describes this data?",
+  "correct": [
+   "Plaintext"
+  ],
+  "wrong": [
+   "Ciphertext",
+   "A hash",
+   "Encrypted volume"
+  ],
+  "ex": "It's readable as-is."
+ },
+ {
+  "q": "A trainer explains encryption terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Encrypt → ciphertext",
+   "Decrypt → plaintext"
+  ],
+  "wrong": [
+   "Encrypt → plaintext",
+   "Decrypt → ciphertext",
+   "Compress → ciphertext"
+  ],
+  "ex": "Encryption outputs ciphertext; decryption outputs plaintext."
+ },
+ {
+  "q": "Which of the following is needed to decrypt ciphertext?",
+  "correct": [
+   "The correct key that matches the encryption used"
+  ],
+  "wrong": [
+   "The original name of the encrypted file",
+   "The hash value of the original plaintext",
+   "Only the public certificate of the site"
+  ],
+  "ex": "Keys unlock encrypted data."
+ },
+ {
+  "q": "Which of the following describes a cipher?",
+  "correct": [
+   "An encryption algorithm"
+  ],
+  "wrong": [
+   "A random hashing salt value",
+   "A digital certificate",
+   "A key exchange record"
+  ],
+  "ex": "AES is a common cipher."
+ },
+ {
+  "q": "Which of the following describes AES?",
+  "correct": [
+   "A symmetric cipher"
+  ],
+  "wrong": [
+   "An asymmetric algorithm",
+   "A hashing algorithm",
+   "A key exchange protocol"
+  ],
+  "ex": "AES is widely used for encryption."
+ },
+ {
+  "q": "Two people share one secret key to encrypt and decrypt messages.\nWhich type of encryption is this?",
+  "correct": [
+   "Symmetric"
+  ],
+  "wrong": [
+   "Asymmetric with key pairs",
+   "Hashing with no key",
+   "Compression with ZIP"
+  ],
+  "ex": "Same key both ways."
+ },
+ {
+  "q": "A sender encrypts with the recipient's public key, and only the recipient's private key decrypts.\nWhich type is this?",
+  "correct": [
+   "Asymmetric"
+  ],
+  "wrong": [
+   "Symmetric with one key",
+   "Hashing with salt",
+   "Plaintext transfer"
+  ],
+  "ex": "Public/private key pairs."
+ },
+ {
+  "q": "A student lists asymmetric key terms.\nWhich are part of asymmetric encryption? (Choose two.)",
+  "correct": [
+   "Public key",
+   "Private key"
+  ],
+  "wrong": [
+   "Shared secret key",
+   "Session token",
+   "Hash salt"
+  ],
+  "ex": "Key pairs are used."
+ },
+ {
+  "q": "Which key in asymmetric encryption must be kept secret?",
+  "correct": [
+   "The private key, which only its owner should hold"
+  ],
+  "wrong": [
+   "The public key, which is shared openly",
+   "Both of the keys, which are published online",
+   "Neither key needs to be kept secret"
+  ],
+  "ex": "The private key must stay private."
+ },
+ {
+  "q": "Which of the following describes hashing vs. encryption?",
+  "correct": [
+   "Hashing is one-way, while encryption can be reversed with a key"
+  ],
+  "wrong": [
+   "Hashing can be reversed easily with any key",
+   "Encryption is one-way and can't be reversed",
+   "They're exactly the same process with different names"
+  ],
+  "ex": "Hashes can't be decrypted."
+ },
+ {
+  "q": "A website stores password hashes, not encrypted passwords.\nWhich BEST describes the benefit?",
+  "correct": [
+   "Hashes can't be reversed to reveal the passwords"
+  ],
+  "wrong": [
+   "Hashes are easy to decrypt later if needed",
+   "Hashes are readable by all of the admins",
+   "Hashes make the database size much smaller"
+  ],
+  "ex": "Hashes are compared, not decrypted."
+ },
+ {
+  "q": "Which of the following describes a key's role?",
+  "correct": [
+   "Unlocks the cipher"
+  ],
+  "wrong": [
+   "Speeds up the display",
+   "Adds disk storage",
+   "Changes file names"
+  ],
+  "ex": "The key controls encryption/decryption."
+ },
+ {
+  "q": "A company loses the only copy of the key for an encrypted archive.\nWhich outcome is MOST likely?",
+  "correct": [
+   "The data can't be recovered without that key"
+  ],
+  "wrong": [
+   "The data will decrypt itself after a while",
+   "The data turns back into plaintext automatically",
+   "The data emails itself back to the owner"
+  ],
+  "ex": "Without the key, strong encryption can't be broken practically."
+ },
+ {
+  "q": "A manager protects encryption keys.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Store keys securely",
+   "Back up recovery keys"
+  ],
+  "wrong": [
+   "Email keys publicly",
+   "Print keys on posters",
+   "Store keys with the data"
+  ],
+  "ex": "Key management is critical."
+ },
+ {
+  "q": "Which of the following describes key length's effect?",
+  "correct": [
+   "Longer is stronger"
+  ],
+  "wrong": [
+   "Shorter is always stronger",
+   "Length has no effect",
+   "Longer means plaintext"
+  ],
+  "ex": "More bits make brute force harder."
+ },
+ {
+  "q": "An admin chooses between 128-bit and 256-bit AES.\nWhich offers MORE resistance to brute force?",
+  "correct": [
+   "256-bit"
+  ],
+  "wrong": [
+   "128-bit",
+   "They're identical",
+   "Neither works"
+  ],
+  "ex": "Longer keys have more combinations."
+ },
+ {
+  "q": "Which of the following describes Base64 encoding?",
+  "correct": [
+   "Not encryption"
+  ],
+  "wrong": [
+   "Strong encryption",
+   "A hashing algorithm",
+   "A secure cipher"
+  ],
+  "ex": "Encoding is reversible without a key."
+ },
+ {
+  "q": "A developer \"protects\" a password by Base64-encoding it.\nWhich BEST describes this?",
+  "correct": [
+   "Easily decoded"
+  ],
+  "wrong": [
+   "Strongly encrypted",
+   "Securely hashed",
+   "Unbreakable"
+  ],
+  "ex": "Anyone can decode Base64."
+ },
+ {
+  "q": "A student lists data that should be ciphertext in storage.\nWhich items? (Choose two.)",
+  "correct": [
+   "Medical records",
+   "Credit card data"
+  ],
+  "wrong": [
+   "Public menu prices",
+   "Published press releases",
+   "A news headline"
+  ],
+  "ex": "Sensitive data should be encrypted."
+ },
+ {
+  "q": "Which of the following describes the risk of plaintext passwords in a database?",
+  "correct": [
+   "Instant exposure"
+  ],
+  "wrong": [
+   "Stronger protection",
+   "Slower logins",
+   "Hash collisions"
+  ],
+  "ex": "Plaintext is readable immediately."
+ },
+ {
+  "q": "A breach reveals a company stored customer passwords in plaintext.\nWhich BEST describes the impact?",
+  "correct": [
+   "All passwords exposed"
+  ],
+  "wrong": [
+   "Passwords stayed safe",
+   "Hashes need cracking",
+   "No data was lost"
+  ],
+  "ex": "Plaintext gives attackers everything."
+ },
+ {
+  "q": "Which of the following describes a Caesar cipher?",
+  "correct": [
+   "Simple letter shift"
+  ],
+  "wrong": [
+   "Modern strong cipher",
+   "A hashing method",
+   "A Wi-Fi protocol"
+  ],
+  "ex": "Shifts letters by a fixed number; easily broken."
+ },
+ {
+  "q": "\"KHOOR\" is \"HELLO\" shifted by three letters.\nWhich cipher is this?",
+  "correct": [
+   "Caesar cipher"
+  ],
+  "wrong": [
+   "AES-256 cipher",
+   "RSA cipher",
+   "SHA-256 hash"
+  ],
+  "ex": "Fixed shift substitution."
+ },
+ {
+  "q": "Which of the following describes RSA?",
+  "correct": [
+   "Asymmetric algorithm"
+  ],
+  "wrong": [
+   "Symmetric cipher",
+   "Compression format",
+   "Display standard"
+  ],
+  "ex": "RSA uses public/private keys."
+ },
+ {
+  "q": "A trainer lists symmetric ciphers.\nWhich are symmetric? (Choose two.)",
+  "correct": [
+   "AES",
+   "3DES"
+  ],
+  "wrong": [
+   "RSA",
+   "ECC",
+   "SHA-256"
+  ],
+  "ex": "AES and 3DES use one shared key."
+ },
+ {
+  "q": "A company must share a symmetric key with a partner securely over the internet.\nWhich approach is BEST?",
+  "correct": [
+   "Asymmetric key exchange"
+  ],
+  "wrong": [
+   "Email the key in plaintext",
+   "Post it on a website",
+   "Text it publicly"
+  ],
+  "ex": "Asymmetric crypto protects key exchange."
+ },
+ {
+  "q": "Which of the following describes why symmetric encryption is used for bulk data?",
+  "correct": [
+   "It's faster"
+  ],
+  "wrong": [
+   "It's asymmetric",
+   "It's unbreakable",
+   "It needs no key"
+  ],
+  "ex": "Symmetric is efficient for large data."
+ },
+ {
+  "q": "HTTPS uses asymmetric crypto to start, then switches to symmetric.\nWhich BEST explains the switch?",
+  "correct": [
+   "Speed"
+  ],
+  "wrong": [
+   "Weaker keys",
+   "No keys needed",
+   "Compression"
+  ],
+  "ex": "Symmetric encryption is faster for the session."
+ },
+ {
+  "q": "Which of the following describes a brute-force attack on encryption?",
+  "correct": [
+   "Trying all keys"
+  ],
+  "wrong": [
+   "Asking for the key",
+   "Reading plaintext",
+   "Guessing file names"
+  ],
+  "ex": "Long keys make it impractical."
+ },
+ {
+  "q": "A student lists encryption benefits.\nWhich apply? (Choose two.)",
+  "correct": [
+   "Confidentiality",
+   "Theft protection"
+  ],
+  "wrong": [
+   "Availability",
+   "Faster transfers",
+   "Smaller files"
+  ],
+  "ex": "Encryption protects data from unauthorized reading."
+ },
+ {
+  "q": "Which of the following does encryption NOT provide by itself?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Data protection if stolen",
+   "Unreadable ciphertext"
+  ],
+  "ex": "Encryption doesn't keep systems up."
+ },
+ {
+  "q": "A file is encrypted, and ransomware deletes it.\nWhich CIA goal did encryption NOT protect?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Secrecy",
+   "Privacy"
+  ],
+  "ex": "Backups protect availability."
+ },
+ {
+  "q": "Which of the following describes a digital signature's use of keys?",
+  "correct": [
+   "The sender's private key creates the signature"
+  ],
+  "wrong": [
+   "The sender's public key creates the signature",
+   "No key is used to create the signature",
+   "The office Wi-Fi key creates the signature"
+  ],
+  "ex": "Others verify with the public key."
+ },
+ {
+  "q": "A recipient verifies a signed document using the sender's public key.\nWhich does this confirm?",
+  "correct": [
+   "Origin, integrity"
+  ],
+  "wrong": [
+   "Only confidentiality",
+   "Only the file size",
+   "Only availability"
+  ],
+  "ex": "Signatures confirm origin and unchanged content."
+ },
+ {
+  "q": "A student matches terms.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Ciphertext needs key",
+   "Plaintext is readable"
+  ],
+  "wrong": [
+   "Ciphertext is readable",
+   "Plaintext needs a key",
+   "Hashes are decrypted"
+  ],
+  "ex": "Basic definitions."
+ },
+ {
+  "q": "Which of the following describes encryption at a high level?",
+  "correct": [
+   "Scrambling with a key"
+  ],
+  "wrong": [
+   "Deleting data forever",
+   "Copying data offsite",
+   "Compressing images"
+  ],
+  "ex": "Math transforms data using keys."
+ },
+ {
+  "q": "A student writes a note using a secret code only her friend can read.\nWhich concept is she using?",
+  "correct": [
+   "Encryption"
+  ],
+  "wrong": [
+   "Compression",
+   "Backup",
+   "Formatting"
+  ],
+  "ex": "A shared code is a simple cipher."
+ },
+ {
+  "q": "Which of the following is MOST likely ciphertext?",
+  "correct": [
+   "U2FsdGVkX1+3"
+  ],
+  "wrong": [
+   "Hello, world!",
+   "Meeting at noon",
+   "Invoice #1234"
+  ],
+  "ex": "Random-looking strings indicate encryption."
+ },
+ {
+  "q": "An email client shows a message as unreadable symbols until a certificate is installed.\nWhich BEST explains this?",
+  "correct": [
+   "It's encrypted"
+  ],
+  "wrong": [
+   "It's compressed",
+   "It's corrupted",
+   "It's printed"
+  ],
+  "ex": "The key is needed to decrypt."
+ },
+ {
+  "q": "An admin evaluates encryption choices.\nWhich are modern, recommended? (Choose two.)",
+  "correct": [
+   "AES-256",
+   "TLS 1.3"
+  ],
+  "wrong": [
+   "DES",
+   "WEP",
+   "Caesar cipher"
+  ],
+  "ex": "Use current standards."
+ },
+ {
+  "q": "Which of the following describes DES today?",
+  "correct": [
+   "Obsolete"
+  ],
+  "wrong": [
+   "Recommended",
+   "Strongest available",
+   "Required for HTTPS"
+  ],
+  "ex": "DES's short key is easily broken."
+ },
+ {
+  "q": "An old app still uses DES encryption.\nWhich action is BEST?",
+  "correct": [
+   "Upgrade to AES"
+  ],
+  "wrong": [
+   "Keep DES",
+   "Remove encryption",
+   "Use Caesar"
+  ],
+  "ex": "Replace weak algorithms."
+ },
+ {
+  "q": "Which of the following BEST summarizes plaintext vs. ciphertext?",
+  "correct": [
+   "Readable vs. scrambled"
+  ],
+  "wrong": [
+   "Scrambled vs. readable",
+   "Both readable",
+   "Both scrambled"
+  ],
+  "ex": "Encryption converts one to the other."
+ },
+ {
+  "q": "A user sends a password in a plain email and a colleague's sniffer reads it.\nWhich BEST describes the email content?",
+  "correct": [
+   "Plaintext"
+  ],
+  "wrong": [
+   "Ciphertext",
+   "Hash",
+   "Signature"
+  ],
+  "ex": "Unencrypted email is readable."
+ },
+ {
+  "q": "Which of the following describes key escrow?",
+  "correct": [
+   "Third party holds"
+  ],
+  "wrong": [
+   "Keys deleted daily",
+   "Keys posted publicly",
+   "Keys printed out"
+  ],
+  "ex": "Escrow allows authorized recovery."
+ }
+]

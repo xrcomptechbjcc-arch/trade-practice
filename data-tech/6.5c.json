@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes an open (unencrypted) wireless network?",
+  "correct": [
+   "A network that sends all traffic without any encryption"
+  ],
+  "wrong": [
+   "A network using WPA3 and a passphrase",
+   "A network using WPA2 with AES encryption",
+   "A network that requires a certificate to join"
+  ],
+  "ex": "Open networks send traffic without Wi-Fi encryption."
+ },
+ {
+  "q": "Which of the following BEST describes a pre-shared key (PSK)?",
+  "correct": [
+   "A passphrase that everyone uses to join the Wi-Fi"
+  ],
+  "wrong": [
+   "A unique certificate issued to each user",
+   "The password for the router's admin page",
+   "The name of the network, or SSID"
+  ],
+  "ex": "Everyone uses the same passphrase in Personal mode."
+ },
+ {
+  "q": "Which wireless security protocol is the MOST secure?",
+  "correct": [
+   "WPA3"
+  ],
+  "wrong": [
+   "WPA2 with TKIP",
+   "Original WPA",
+   "WEP"
+  ],
+  "ex": "WPA3 is the newest standard."
+ },
+ {
+  "q": "Which wireless security protocol is considered obsolete and easily cracked?",
+  "correct": [
+   "WEP"
+  ],
+  "wrong": [
+   "WPA3-Personal",
+   "WPA2 with AES",
+   "WPA3-Enterprise"
+  ],
+  "ex": "WEP can be cracked in minutes."
+ },
+ {
+  "q": "A home router offers WEP, WPA2, and WPA3.\nWhich option is BEST if all devices support it?",
+  "correct": [
+   "WPA3"
+  ],
+  "wrong": [
+   "WEP for compatibility",
+   "Open with no password",
+   "Original WPA"
+  ],
+  "ex": "Choose the strongest supported."
+ },
+ {
+  "q": "A few older devices don't support WPA3.\nWhich option is BEST?",
+  "correct": [
+   "WPA2/WPA3 mixed"
+  ],
+  "wrong": [
+   "WEP for everyone",
+   "Open network",
+   "Disable security"
+  ],
+  "ex": "Transitional mode supports both."
+ },
+ {
+  "q": "A trainer ranks wireless security.\nWhich are recommended today? (Choose two.)",
+  "correct": [
+   "WPA3",
+   "WPA2-AES"
+  ],
+  "wrong": [
+   "WEP",
+   "Open",
+   "WPA-TKIP"
+  ],
+  "ex": "Use WPA2 with AES or WPA3."
+ },
+ {
+  "q": "Which encryption does WPA2 use?",
+  "correct": [
+   "AES (CCMP)"
+  ],
+  "wrong": [
+   "RC4 only",
+   "No encryption",
+   "Caesar cipher"
+  ],
+  "ex": "WPA2 uses AES-based CCMP."
+ },
+ {
+  "q": "Which of the following describes TKIP?",
+  "correct": [
+   "Legacy, weak"
+  ],
+  "wrong": [
+   "Newest, strongest",
+   "WPA3 only",
+   "Required by AES"
+  ],
+  "ex": "TKIP was an interim fix and is deprecated."
+ },
+ {
+  "q": "A router is set to WPA2 with TKIP.\nWhich change is BEST?",
+  "correct": [
+   "Switch to AES"
+  ],
+  "wrong": [
+   "Switch to WEP",
+   "Disable encryption",
+   "Use open mode"
+  ],
+  "ex": "AES is stronger."
+ },
+ {
+  "q": "Which of the following describes WPA3's SAE?",
+  "correct": [
+   "A stronger handshake that resists offline password guessing"
+  ],
+  "wrong": [
+   "An open login with no password required",
+   "A legacy mode borrowed from WEP security",
+   "A protocol that is used by printers"
+  ],
+  "ex": "SAE resists offline guessing."
+ },
+ {
+  "q": "An attacker captures a WPA2-Personal handshake to guess the password offline.\nWhich improvement MOST helps?",
+  "correct": [
+   "WPA3, long key"
+  ],
+  "wrong": [
+   "Hide the SSID",
+   "Use a shorter passphrase",
+   "Switch to WEP"
+  ],
+  "ex": "WPA3 SAE resists offline attacks; long keys help."
+ },
+ {
+  "q": "A coffee shop runs open Wi-Fi.\nWhich risks apply to customers? (Choose two.)",
+  "correct": [
+   "Traffic sniffing",
+   "Evil twin hotspots"
+  ],
+  "wrong": [
+   "Stronger encryption",
+   "Account lockouts",
+   "DHCP conflicts"
+  ],
+  "ex": "Open networks lack link encryption."
+ },
+ {
+  "q": "Which of the following describes WPA3 Enhanced Open (OWE)?",
+  "correct": [
+   "Encrypts open networks"
+  ],
+  "wrong": [
+   "Removes all encryption",
+   "Requires WEP keys",
+   "Uses TKIP only"
+  ],
+  "ex": "Provides encryption without a password."
+ },
+ {
+  "q": "An airport wants passwordless Wi-Fi but encrypted traffic.\nWhich feature fits BEST?",
+  "correct": [
+   "Enhanced Open"
+  ],
+  "wrong": [
+   "WEP",
+   "Open with no protection",
+   "TKIP"
+  ],
+  "ex": "OWE encrypts each connection."
+ },
+ {
+  "q": "Which of the following describes WPA2/WPA3-Enterprise?",
+  "correct": [
+   "Per-user logins"
+  ],
+  "wrong": [
+   "Single shared password",
+   "No authentication",
+   "WEP keys"
+  ],
+  "ex": "Uses 802.1X/RADIUS."
+ },
+ {
+  "q": "A company wants each employee to log in to Wi-Fi with their own credentials.\nWhich mode fits BEST?",
+  "correct": [
+   "Enterprise"
+  ],
+  "wrong": [
+   "Personal (PSK)",
+   "Open",
+   "WEP"
+  ],
+  "ex": "Enterprise uses individual authentication."
+ },
+ {
+  "q": "A student compares Personal and Enterprise.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Personal: shared key",
+   "Enterprise: RADIUS"
+  ],
+  "wrong": [
+   "Personal uses RADIUS",
+   "Enterprise uses no login",
+   "Both use WEP keys"
+  ],
+  "ex": "PSK vs. 802.1X."
+ },
+ {
+  "q": "Which of the following describes a strong Wi-Fi passphrase?",
+  "correct": [
+   "Long, random"
+  ],
+  "wrong": [
+   "The SSID name",
+   "\"password123\"",
+   "8 digits only"
+  ],
+  "ex": "Long passphrases resist cracking."
+ },
+ {
+  "q": "A home Wi-Fi passphrase is \"12345678.\"\nWhich change is BEST?",
+  "correct": [
+   "A long phrase"
+  ],
+  "wrong": [
+   "Hide the SSID",
+   "A shorter key",
+   "WEP mode"
+  ],
+  "ex": "Strength matters."
+ },
+ {
+  "q": "Which of the following describes the minimum WPA2 passphrase length?",
+  "correct": [
+   "8 characters"
+  ],
+  "wrong": [
+   "1 character",
+   "4 characters",
+   "64 characters"
+  ],
+  "ex": "WPA2-PSK requires 8–63 characters."
+ },
+ {
+  "q": "A user tries to set a 6-character WPA2 passphrase and the router rejects it.\nWhich BEST explains this?",
+  "correct": [
+   "Under 8 chars"
+  ],
+  "wrong": [
+   "It's too long",
+   "It needs WEP",
+   "An SSID conflict"
+  ],
+  "ex": "Minimum is 8."
+ },
+ {
+  "q": "An admin secures a small office Wi-Fi.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "WPA3/WPA2-AES",
+   "Strong key"
+  ],
+  "wrong": [
+   "WEP encryption",
+   "An open network",
+   "TKIP only"
+  ],
+  "ex": "Strong protocol and key."
+ },
+ {
+  "q": "Which of the following describes the risk of sharing a PSK widely?",
+  "correct": [
+   "Hard to revoke"
+  ],
+  "wrong": [
+   "Easy to revoke",
+   "Encrypted forever",
+   "No risk"
+  ],
+  "ex": "Everyone must change when one leaves."
+ },
+ {
+  "q": "An employee who knew the office Wi-Fi PSK quits.\nWhich action is BEST?",
+  "correct": [
+   "Change the PSK"
+  ],
+  "wrong": [
+   "Keep it",
+   "Post it",
+   "Disable encryption"
+  ],
+  "ex": "Rotate shared keys."
+ },
+ {
+  "q": "Which of the following describes WEP's main weakness?",
+  "correct": [
+   "It can be cracked in minutes with free tools"
+  ],
+  "wrong": [
+   "It is too strong for older devices",
+   "It is far too slow for modern networks",
+   "It is too new for most routers"
+  ],
+  "ex": "Flawed RC4 use."
+ },
+ {
+  "q": "A store's old barcode scanners only support WEP.\nWhich approach is BEST?",
+  "correct": [
+   "Replace/isolate"
+  ],
+  "wrong": [
+   "Use WEP for all",
+   "Open the network",
+   "Share admin passwords"
+  ],
+  "ex": "Don't let legacy weaken the network."
+ },
+ {
+  "q": "Which of the following describes encryption on open networks with HTTPS?",
+  "correct": [
+   "HTTPS still works"
+  ],
+  "wrong": [
+   "HTTPS doesn't work",
+   "Wi-Fi encrypts everything",
+   "Nothing is encrypted"
+  ],
+  "ex": "Sites using HTTPS stay encrypted."
+ },
+ {
+  "q": "A traveler uses open hotel Wi-Fi.\nWhich step is BEST?",
+  "correct": [
+   "Use a VPN"
+  ],
+  "wrong": [
+   "Use HTTP sites",
+   "Share files",
+   "Disable firewall"
+  ],
+  "ex": "VPN encrypts all traffic."
+ },
+ {
+  "q": "A student lists Wi-Fi security protocols in order from weakest to strongest.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "WEP: weakest",
+   "WPA3: strongest"
+  ],
+  "wrong": [
+   "WPA is strongest",
+   "WEP is strongest",
+   "WPA2 is weakest"
+  ],
+  "ex": "WEP < WPA < WPA2 < WPA3."
+ },
+ {
+  "q": "Which of the following describes a captive portal?",
+  "correct": [
+   "Web login page"
+  ],
+  "wrong": [
+   "Encryption method",
+   "WPA3 handshake",
+   "Router firmware"
+  ],
+  "ex": "Portals don't encrypt traffic by themselves."
+ },
+ {
+  "q": "A hotel Wi-Fi requires accepting terms on a web page but has no password.\nWhich statement is TRUE?",
+  "correct": [
+   "Likely unencrypted"
+  ],
+  "wrong": [
+   "WPA3 protected",
+   "Enterprise encrypted",
+   "Fully private"
+  ],
+  "ex": "Captive portals often sit on open networks."
+ },
+ {
+  "q": "Which of the following describes PMF (Protected Management Frames)?",
+  "correct": [
+   "Stops deauth"
+  ],
+  "wrong": [
+   "Speeds the network",
+   "Removes passwords",
+   "Hides the SSID"
+  ],
+  "ex": "Required in WPA3."
+ },
+ {
+  "q": "An attacker repeatedly disconnects users from Wi-Fi with deauth frames.\nWhich feature helps?",
+  "correct": [
+   "PMF/WPA3"
+  ],
+  "wrong": [
+   "WEP",
+   "Open mode",
+   "TKIP"
+  ],
+  "ex": "PMF protects management frames."
+ },
+ {
+  "q": "A home user sets up Wi-Fi.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Choose WPA3",
+   "Long passphrase"
+  ],
+  "wrong": [
+   "Choose WEP",
+   "Leave it open",
+   "Use \"password\" as key"
+  ],
+  "ex": "Strong protocol and key."
+ },
+ {
+  "q": "Which of the following describes WPA (original)?",
+  "correct": [
+   "It's outdated and has been replaced by WPA2"
+  ],
+  "wrong": [
+   "It's the newest Wi-Fi security standard available",
+   "It's the strongest option on most routers",
+   "It's required before WPA3 can be enabled"
+  ],
+  "ex": "Replaced by WPA2."
+ },
+ {
+  "q": "A router's only options are WEP and original WPA.\nWhich action is BEST?",
+  "correct": [
+   "Replace it"
+  ],
+  "wrong": [
+   "Use WEP",
+   "Use open mode",
+   "Hide the SSID"
+  ],
+  "ex": "Modern hardware supports WPA2/WPA3."
+ },
+ {
+  "q": "Which of the following describes encryption's role on Wi-Fi?",
+  "correct": [
+   "Protects the air"
+  ],
+  "wrong": [
+   "Speeds up downloads",
+   "Changes the SSID",
+   "Adds devices"
+  ],
+  "ex": "Prevents eavesdropping on the wireless link."
+ },
+ {
+  "q": "A neighbor can see a user's unencrypted Wi-Fi traffic with a sniffer.\nWhich change is BEST?",
+  "correct": [
+   "Enable WPA3"
+  ],
+  "wrong": [
+   "Rename SSID",
+   "Hide SSID",
+   "MAC filtering"
+  ],
+  "ex": "Encryption stops sniffing."
+ },
+ {
+  "q": "A trainer compares Wi-Fi modes.\nWhich are unencrypted? (Choose two.)",
+  "correct": [
+   "Open",
+   "Portal only"
+  ],
+  "wrong": [
+   "WPA3-Personal",
+   "WPA2-Enterprise",
+   "WPA2-AES"
+  ],
+  "ex": "No link encryption."
+ },
+ {
+  "q": "Which of the following describes a guest network's encryption?",
+  "correct": [
+   "Encrypt it too"
+  ],
+  "wrong": [
+   "Must be open",
+   "Must use WEP",
+   "Can't be encrypted"
+  ],
+  "ex": "Protect guest traffic too."
+ },
+ {
+  "q": "A dental office offers an open guest network.\nWhich change is BEST?",
+  "correct": [
+   "Encrypt it"
+  ],
+  "wrong": [
+   "Use WEP",
+   "Share the staff key",
+   "Disable the firewall"
+  ],
+  "ex": "Use WPA2/WPA3 or OWE."
+ },
+ {
+  "q": "Which of the following BEST summarizes wireless encryption choice?",
+  "correct": [
+   "WPA3/WPA2-AES"
+  ],
+  "wrong": [
+   "WEP everywhere",
+   "Open is fine",
+   "TKIP is best"
+  ],
+  "ex": "Use the strongest supported."
+ },
+ {
+  "q": "A school's Wi-Fi uses WPA2-Personal with a key known by 500 students.\nWhich improvement is BEST?",
+  "correct": [
+   "Enterprise"
+  ],
+  "wrong": [
+   "WEP mode",
+   "Open mode",
+   "A shorter key"
+  ],
+  "ex": "Individual logins scale better."
+ },
+ {
+  "q": "An auditor reviews Wi-Fi.\nWhich findings are risks? (Choose two.)",
+  "correct": [
+   "WEP in use",
+   "Weak PSK"
+  ],
+  "wrong": [
+   "WPA3 enabled",
+   "PMF turned on",
+   "Enterprise auth"
+  ],
+  "ex": "Weak protocols and keys."
+ },
+ {
+  "q": "Which of the following describes WPS's effect on encrypted networks?",
+  "correct": [
+   "Bypasses keys"
+  ],
+  "wrong": [
+   "Strengthens keys",
+   "Encrypts the SSID",
+   "Hides the network"
+  ],
+  "ex": "WPS PIN attacks reveal the PSK."
+ },
+ {
+  "q": "A strong WPA2 key was cracked through the router's WPS PIN.\nWhich action is BEST?",
+  "correct": [
+   "Disable WPS"
+  ],
+  "wrong": [
+   "Keep WPS",
+   "Use WEP",
+   "Shorten key"
+  ],
+  "ex": "WPS undermines security."
+ },
+ {
+  "q": "Which of the following describes 802.1X?",
+  "correct": [
+   "Port-based authentication that checks users before granting access"
+  ],
+  "wrong": [
+   "A channel used by Wi-Fi access points",
+   "A type of cable used for Ethernet",
+   "A setting that's found on network printers"
+  ],
+  "ex": "Used by Enterprise Wi-Fi."
+ },
+ {
+  "q": "A user wonders why Wi-Fi asks for a username and password instead of just a key.\nWhich mode is MOST likely in use?",
+  "correct": [
+   "Enterprise"
+  ],
+  "wrong": [
+   "Personal mode",
+   "Open mode",
+   "WEP mode"
+  ],
+  "ex": "Enterprise prompts for credentials."
+ },
+ {
+  "q": "Which of the following BEST describes an encrypted wireless network?",
+  "correct": [
+   "Traffic is protected as it travels over the air"
+  ],
+  "wrong": [
+   "The network is visible only to its owner",
+   "The network is hidden from Wi-Fi scanners",
+   "The network doesn't use any passwords at all"
+  ],
+  "ex": "Encryption scrambles traffic between devices and the access point."
+ }
+]

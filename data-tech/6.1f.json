@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes a log file?",
+  "correct": [
+   "A record of events that happened on a system"
+  ],
+  "wrong": [
+   "A list of passwords for all of the users",
+   "A backup copy of the operating system files",
+   "A copy of the Windows registry settings"
+  ],
+  "ex": "Logs record system and user activity."
+ },
+ {
+  "q": "Which Windows tool is used to view system and security logs?",
+  "correct": [
+   "Event Viewer"
+  ],
+  "wrong": [
+   "Disk Cleanup utility",
+   "Task Scheduler app",
+   "Resource Monitor"
+  ],
+  "ex": "Event Viewer shows Windows logs."
+ },
+ {
+  "q": "An admin wants to see failed sign-ins on a Windows server.\nWhich log should the admin check?",
+  "correct": [
+   "Security log"
+  ],
+  "wrong": [
+   "Application install log",
+   "Printer spooler log",
+   "Setup recovery log"
+  ],
+  "ex": "Logon events are in the Security log."
+ },
+ {
+  "q": "A browser shows every site a user visited yesterday.\nWhich accounting source is this?",
+  "correct": [
+   "Browser history"
+  ],
+  "wrong": [
+   "Device firmware",
+   "The BIOS settings",
+   "The power plan"
+  ],
+  "ex": "History records visited sites."
+ },
+ {
+  "q": "A trainer lists accounting sources.\nWhich are accounting sources? (Choose two.)",
+  "correct": [
+   "Event logs",
+   "Browser history"
+  ],
+  "wrong": [
+   "Password hints",
+   "Firewall exceptions",
+   "Group memberships"
+  ],
+  "ex": "Both record activity."
+ },
+ {
+  "q": "Which of the following describes location tracking?",
+  "correct": [
+   "Logging device places"
+  ],
+  "wrong": [
+   "Recording keystrokes",
+   "Recording disk usage",
+   "Recording app installs"
+  ],
+  "ex": "GPS and network data track location."
+ },
+ {
+  "q": "A company tracks the GPS location of its delivery trucks during shifts.\nWhich AAA function does this support?",
+  "correct": [
+   "Accounting"
+  ],
+  "wrong": [
+   "Authentication",
+   "Authorization",
+   "Encryption"
+  ],
+  "ex": "Tracking records activity."
+ },
+ {
+  "q": "A parent can see where a child's phone is using a family app.\nWhich feature is this?",
+  "correct": [
+   "Location tracking"
+  ],
+  "wrong": [
+   "Full-disk encryption",
+   "Password history",
+   "Router port forwarding"
+  ],
+  "ex": "Device location services show position."
+ },
+ {
+  "q": "Which of the following is a privacy concern with location tracking?",
+  "correct": [
+   "Revealing routines"
+  ],
+  "wrong": [
+   "Weaker Wi-Fi encryption",
+   "Shorter passwords",
+   "More account lockouts"
+  ],
+  "ex": "Location history reveals habits and home."
+ },
+ {
+  "q": "Which of the following describes private/incognito browsing?",
+  "correct": [
+   "No local history saved"
+  ],
+  "wrong": [
+   "Completely anonymous online",
+   "Hidden from employers' networks",
+   "Immune to all tracking"
+  ],
+  "ex": "Sites and networks can still see activity."
+ },
+ {
+  "q": "A student uses incognito mode at school and assumes IT can't see sites visited.\nWhich statement is TRUE?",
+  "correct": [
+   "The network can still log it"
+  ],
+  "wrong": [
+   "Nothing is ever recorded anywhere",
+   "Incognito encrypts all traffic",
+   "Incognito hides the IP address"
+  ],
+  "ex": "Incognito only avoids local history."
+ },
+ {
+  "q": "An employee asks about incognito mode.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "No local history",
+   "Sites still track"
+  ],
+  "wrong": [
+   "ISPs can't see traffic",
+   "It's fully anonymous",
+   "It blocks all malware"
+  ],
+  "ex": "Incognito is limited privacy."
+ },
+ {
+  "q": "Which of the following describes clearing browser history?",
+  "correct": [
+   "Wiping local data"
+  ],
+  "wrong": [
+   "Deleting server logs",
+   "Erasing ISP records",
+   "Removing all malware"
+  ],
+  "ex": "It only affects the local device."
+ },
+ {
+  "q": "A user clears history on a shared library PC.\nWhich benefit does this provide?",
+  "correct": [
+   "Local privacy"
+  ],
+  "wrong": [
+   "ISP-level privacy",
+   "Network anonymity",
+   "Virus removal"
+  ],
+  "ex": "The next user can't see the history."
+ },
+ {
+  "q": "Which of the following describes log retention?",
+  "correct": [
+   "How long logs must be kept before they're deleted"
+  ],
+  "wrong": [
+   "How log files are encrypted at rest",
+   "How fast the log files can be printed",
+   "Which users are allowed to read the logs"
+  ],
+  "ex": "Retention policies set storage duration."
+ },
+ {
+  "q": "An investigator needs login data from 6 months ago, but logs are kept only 30 days.\nWhich change is BEST for the future?",
+  "correct": [
+   "Longer retention"
+  ],
+  "wrong": [
+   "Shorter retention",
+   "Disable logging",
+   "Delete old logs"
+  ],
+  "ex": "Retention must meet investigation needs."
+ },
+ {
+  "q": "Which of the following describes a SIEM?",
+  "correct": [
+   "A system that collects and analyzes logs from many sources"
+  ],
+  "wrong": [
+   "A model of wireless router used in homes",
+   "A device driver installed for a printer",
+   "An external drive used to store backups"
+  ],
+  "ex": "SIEMs collect and correlate logs."
+ },
+ {
+  "q": "A company wants logs from all servers collected and analyzed in one place.\nWhich tool fits BEST?",
+  "correct": [
+   "A SIEM"
+  ],
+  "wrong": [
+   "A spreadsheet",
+   "A printer",
+   "A webcam"
+  ],
+  "ex": "SIEMs centralize logs."
+ },
+ {
+  "q": "An admin protects logs.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Limit log access",
+   "Central log copies"
+  ],
+  "wrong": [
+   "Let anyone delete logs",
+   "Store logs on public shares",
+   "Turn logging off"
+  ],
+  "ex": "Protect logs from tampering."
+ },
+ {
+  "q": "An attacker deletes local logs to hide his actions.\nWhich control would preserve evidence?",
+  "correct": [
+   "Remote log copies"
+  ],
+  "wrong": [
+   "Larger local disks",
+   "Local log rotation",
+   "Shorter retention"
+  ],
+  "ex": "Central logging keeps copies off the host."
+ },
+ {
+  "q": "Which of the following describes web proxy logs?",
+  "correct": [
+   "Records of each website request that passed through the proxy"
+  ],
+  "wrong": [
+   "Records of print jobs sent to the printers",
+   "Records of file edits made on the server",
+   "Records of user logins and nothing else"
+  ],
+  "ex": "Proxies log sites users visit."
+ },
+ {
+  "q": "A school wants to know which websites students visited on lab PCs.\nWhich source is MOST reliable?",
+  "correct": [
+   "Proxy/firewall logs"
+  ],
+  "wrong": [
+   "Local incognito tabs",
+   "Local browser history",
+   "Desktop shortcuts"
+  ],
+  "ex": "Network logs are harder to erase."
+ },
+ {
+  "q": "Which of the following describes a privacy risk of browser history?",
+  "correct": [
+   "Exposes activity"
+  ],
+  "wrong": [
+   "Speeds up browsing",
+   "Blocks tracking",
+   "Improves security"
+  ],
+  "ex": "Others may view history on shared devices."
+ },
+ {
+  "q": "A user shares a laptop and wants others not to see her shopping sites.\nWhich action is BEST?",
+  "correct": [
+   "Use private mode"
+  ],
+  "wrong": [
+   "Clear the DNS cache",
+   "Disable the firewall",
+   "Turn off updates"
+  ],
+  "ex": "Private mode avoids local history."
+ },
+ {
+  "q": "Which of the following describes \"Find My Device\"?",
+  "correct": [
+   "Locate a lost device"
+  ],
+  "wrong": [
+   "Find lost passwords",
+   "Find lost files only",
+   "Find nearby Wi-Fi"
+  ],
+  "ex": "Location services help recover devices."
+ },
+ {
+  "q": "A user reviews phone location settings.\nWhich reduce tracking? (Choose two.)",
+  "correct": [
+   "Limit app access",
+   "Stop location history"
+  ],
+  "wrong": [
+   "Allow all apps always",
+   "Share location publicly",
+   "Post public check-ins"
+  ],
+  "ex": "Restrict location data."
+ },
+ {
+  "q": "A flashlight app requests constant location access.\nWhich action is BEST?",
+  "correct": [
+   "Deny it"
+  ],
+  "wrong": [
+   "Allow always",
+   "Share it",
+   "Ignore forever"
+  ],
+  "ex": "Apps should get only needed permissions."
+ },
+ {
+  "q": "Which of the following describes audit trails?",
+  "correct": [
+   "Activity records"
+  ],
+  "wrong": [
+   "Backup schedules",
+   "Firewall rules",
+   "Password policies"
+  ],
+  "ex": "Audit trails show who did what, when."
+ },
+ {
+  "q": "An auditor reconstructs how a file was changed over a week.\nWhich source is BEST?",
+  "correct": [
+   "Audit trail"
+  ],
+  "wrong": [
+   "Browser cache",
+   "Recycle Bin",
+   "Print queue"
+  ],
+  "ex": "Audit trails track changes."
+ },
+ {
+  "q": "Which of the following BEST explains why logs need integrity protection?",
+  "correct": [
+   "So the logs can be trusted as evidence later"
+  ],
+  "wrong": [
+   "So the logs take up less disk space",
+   "So searches through the logs run faster",
+   "So user names are hidden from reviewers"
+  ],
+  "ex": "Tampered logs are unreliable."
+ },
+ {
+  "q": "A company must prove in court who accessed a record.\nWhich logs are MOST useful?",
+  "correct": [
+   "Tamper-protected logs"
+  ],
+  "wrong": [
+   "Previously deleted logs",
+   "Manually edited logs",
+   "No logs at all kept"
+  ],
+  "ex": "Protected logs support evidence."
+ },
+ {
+  "q": "A student lists Windows Event Viewer logs.\nWhich are standard logs? (Choose two.)",
+  "correct": [
+   "System",
+   "Application"
+  ],
+  "wrong": [
+   "Network Traffic",
+   "Browser Activity",
+   "Antivirus Scans"
+  ],
+  "ex": "System, Application, Security are core logs."
+ },
+ {
+  "q": "Which of the following describes the System log in Event Viewer?",
+  "correct": [
+   "OS and driver events"
+  ],
+  "wrong": [
+   "Website visits only",
+   "Failed logins only",
+   "Program crashes only"
+  ],
+  "ex": "System logs record OS components."
+ },
+ {
+  "q": "A PC keeps rebooting, and the tech wants driver errors.\nWhich log is BEST?",
+  "correct": [
+   "System log"
+  ],
+  "wrong": [
+   "Browser history",
+   "Security log only",
+   "Cookie list"
+  ],
+  "ex": "Drivers and services log to System."
+ },
+ {
+  "q": "Which of the following describes the Application log?",
+  "correct": [
+   "Program events"
+  ],
+  "wrong": [
+   "Logon audit events",
+   "Boot settings",
+   "DNS lookups"
+  ],
+  "ex": "Apps write errors and info there."
+ },
+ {
+  "q": "Excel crashes repeatedly; the tech wants error details.\nWhich log should be checked?",
+  "correct": [
+   "Application"
+  ],
+  "wrong": [
+   "Security",
+   "Setup",
+   "Forwarded Events"
+  ],
+  "ex": "Application crashes appear here."
+ },
+ {
+  "q": "Which of the following describes cookies as tracking data?",
+  "correct": [
+   "Small site-stored files"
+  ],
+  "wrong": [
+   "Large program installers",
+   "Printer drivers",
+   "Firmware updates"
+  ],
+  "ex": "Cookies store state and tracking IDs."
+ },
+ {
+  "q": "A privacy-minded user browses the web.\nWhich reduce tracking? (Choose two.)",
+  "correct": [
+   "Block 3rd-party cookies",
+   "Tracker blockers"
+  ],
+  "wrong": [
+   "Accept all cookies",
+   "Disable browser updates",
+   "Reuse passwords everywhere"
+  ],
+  "ex": "Blocking trackers limits accounting by sites."
+ },
+ {
+  "q": "An employer reviews web logs of a company laptop.\nWhich statement is generally TRUE?",
+  "correct": [
+   "Company-owned devices can generally be monitored by the employer"
+  ],
+  "wrong": [
+   "Employers can never see any activity on laptops",
+   "Incognito mode hides browsing from the employer",
+   "Monitoring of work devices is always illegal"
+  ],
+  "ex": "Organizations often monitor their devices per policy."
+ },
+ {
+  "q": "Which of the following describes an acceptable use policy (AUP)?",
+  "correct": [
+   "Rules for how users may use company systems"
+  ],
+  "wrong": [
+   "A manual explaining how to set up a router",
+   "A warranty card that comes with a product",
+   "A user guide that ships with a printer"
+  ],
+  "ex": "AUPs explain allowed use and monitoring."
+ },
+ {
+  "q": "New employees sign a form saying devices may be monitored.\nWhich document is this?",
+  "correct": [
+   "An AUP"
+  ],
+  "wrong": [
+   "A warranty",
+   "A receipt",
+   "A driver"
+  ],
+  "ex": "AUPs set expectations."
+ },
+ {
+  "q": "Which of the following describes timestamp importance in accounting?",
+  "correct": [
+   "Event timing"
+  ],
+  "wrong": [
+   "Shows file sizes",
+   "Shows user roles",
+   "Shows disk usage"
+  ],
+  "ex": "Time is key to investigations."
+ },
+ {
+  "q": "Logs from two servers disagree by 10 minutes.\nWhich fix is BEST?",
+  "correct": [
+   "Use NTP"
+  ],
+  "wrong": [
+   "Delete logs",
+   "Add RAM",
+   "Use Wi-Fi"
+  ],
+  "ex": "Time sync aligns logs."
+ },
+ {
+  "q": "A manager reviews accounting data.\nWhich questions can logs answer? (Choose two.)",
+  "correct": [
+   "Who logged in?",
+   "When was a file changed?"
+  ],
+  "wrong": [
+   "What was the password?",
+   "What is in the file?",
+   "What is the encryption key?"
+  ],
+  "ex": "Logs answer who, what, when."
+ },
+ {
+  "q": "Which of the following describes the risk of disabled logging?",
+  "correct": [
+   "No activity evidence"
+  ],
+  "wrong": [
+   "Faster user logins",
+   "Better overall security",
+   "More disk storage used"
+  ],
+  "ex": "Without logs, incidents can't be traced."
+ },
+ {
+  "q": "After a breach, IT finds logging was turned off months ago.\nWhich problem results?",
+  "correct": [
+   "No evidence trail"
+  ],
+  "wrong": [
+   "Better system performance",
+   "Stronger user passwords",
+   "More backup copies"
+  ],
+  "ex": "Investigators lack evidence."
+ },
+ {
+  "q": "Which of the following describes DNS logs?",
+  "correct": [
+   "Records of name lookups"
+  ],
+  "wrong": [
+   "Records of printer jobs",
+   "Records of file access",
+   "Records of logins"
+  ],
+  "ex": "DNS logs show domains requested."
+ },
+ {
+  "q": "A security analyst wants to see if a PC contacted a known malicious domain.\nWhich log is MOST useful?",
+  "correct": [
+   "DNS logs"
+  ],
+  "wrong": [
+   "Print logs",
+   "Setup logs",
+   "Application logs"
+  ],
+  "ex": "DNS queries reveal domains."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of accounting?",
+  "correct": [
+   "Tracking usage"
+  ],
+  "wrong": [
+   "Granting access",
+   "Proving identity",
+   "Hiding files"
+  ],
+  "ex": "Accounting records activity for review."
+ },
+ {
+  "q": "A manager suspects an employee is logging in after hours from home.\nWhich source would confirm this BEST?",
+  "correct": [
+   "VPN logs"
+  ],
+  "wrong": [
+   "Printer job logs",
+   "Local browser history",
+   "Desktop event alerts"
+  ],
+  "ex": "VPN logs record remote login times and sources."
+ }
+]

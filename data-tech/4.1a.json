@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes an interpreted language?",
+  "correct": [
+   "Code that is run line by line by an interpreter"
+  ],
+  "wrong": [
+   "Code compiled into a standalone .exe before it runs",
+   "Code written in binary ones and zeros by hand",
+   "Code that can only run inside a database server"
+  ],
+  "ex": "An interpreter reads and runs code at runtime instead of compiling it first."
+ },
+ {
+  "q": "Which of the following is MOST likely a scripting language?",
+  "correct": [
+   "Python"
+  ],
+  "wrong": [
+   "C++",
+   "Assembly",
+   "SQL"
+  ],
+  "ex": "Python, JavaScript, and PowerShell are common scripting languages."
+ },
+ {
+  "q": "Which of the following is a markup language?",
+  "correct": [
+   "HTML"
+  ],
+  "wrong": [
+   "Python",
+   "C",
+   "SQL"
+  ],
+  "ex": "HTML marks up the structure of web pages. It isn't a programming language."
+ },
+ {
+  "q": "A web designer needs to define the headings, paragraphs, and links on a web page.\nWhich language should she use?",
+  "correct": [
+   "HTML"
+  ],
+  "wrong": [
+   "SQL",
+   "Assembly",
+   "C"
+  ],
+  "ex": "HTML structures web content."
+ },
+ {
+  "q": "A student lists scripting languages.\nWhich are scripting languages? (Choose two.)",
+  "correct": [
+   "JavaScript",
+   "PowerShell"
+  ],
+  "wrong": [
+   "HTML markup",
+   "XML markup",
+   "x86 assembly"
+  ],
+  "ex": "JavaScript and PowerShell are scripting languages. HTML and XML are markup languages."
+ },
+ {
+  "q": "An admin wants to automate creating 200 user accounts on Windows servers.\nWhich language is MOST appropriate?",
+  "correct": [
+   "PowerShell"
+  ],
+  "wrong": [
+   "HTML",
+   "CSS",
+   "XML"
+  ],
+  "ex": "PowerShell automates Windows administration tasks."
+ },
+ {
+  "q": "Which of the following describes markup languages?",
+  "correct": [
+   "They label the structure and meaning of content"
+  ],
+  "wrong": [
+   "They compile directly into fast machine code",
+   "They query rows stored in relational tables",
+   "They give direct control of CPU registers"
+  ],
+  "ex": "Markup languages use tags to describe structure and meaning."
+ },
+ {
+  "q": "Which of the following is MOST likely XML used for?",
+  "correct": [
+   "Storing structured data"
+  ],
+  "wrong": [
+   "Compiling desktop applications",
+   "Running CPU instructions directly",
+   "Querying relational databases"
+  ],
+  "ex": "XML marks up data in a structured, readable format."
+ },
+ {
+  "q": "A developer uses tags like <student><name>Ana</name></student> to store data in a text file.\nWhich language is this?",
+  "correct": [
+   "XML"
+  ],
+  "wrong": [
+   "SQL",
+   "C",
+   "Assembly"
+  ],
+  "ex": "XML uses custom tags to describe data."
+ },
+ {
+  "q": "Which of the following describes JavaScript's common use?",
+  "correct": [
+   "Making web pages interactive"
+  ],
+  "wrong": [
+   "Formatting hard drives at boot time",
+   "Writing firmware for routers only",
+   "Querying databases on mainframes"
+  ],
+  "ex": "JavaScript runs in browsers to add interactivity."
+ },
+ {
+  "q": "A student compares interpreted and compiled languages.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Interpreted code runs without a separate compile step",
+   "Interpreted code can be easier to test quickly"
+  ],
+  "wrong": [
+   "Interpreted code always runs faster than compiled code",
+   "Interpreted code can't run on any operating system",
+   "Interpreted code must be written in binary"
+  ],
+  "ex": "Interpreters run code directly, which speeds testing but can be slower at runtime."
+ },
+ {
+  "q": "Which of the following is a disadvantage of interpreted languages?",
+  "correct": [
+   "They often run more slowly than compiled code"
+  ],
+  "wrong": [
+   "They can't run on any computer at all",
+   "They require writing raw binary code by hand",
+   "They can only build web page layouts"
+  ],
+  "ex": "Interpreting at runtime adds overhead compared with compiled code."
+ },
+ {
+  "q": "A teacher wants students to see results immediately after typing a line of code.\nWhich type of language is BEST?",
+  "correct": [
+   "An interpreted language that runs code right away"
+  ],
+  "wrong": [
+   "A compiled-only language with long build times",
+   "A low-level assembly language for the CPU",
+   "A markup language that has no logic"
+  ],
+  "ex": "Interpreted languages let users run code right away."
+ },
+ {
+  "q": "Which of the following describes a script?",
+  "correct": [
+   "A file of commands that automates tasks"
+  ],
+  "wrong": [
+   "A compiled binary file that runs directly",
+   "A markup document that is used for pages",
+   "A definition for a table in a database"
+  ],
+  "ex": "Scripts automate repetitive tasks."
+ },
+ {
+  "q": "A technician writes a file that backs up a folder every night when scheduled.\nWhich BEST describes the file?",
+  "correct": [
+   "A backup script"
+  ],
+  "wrong": [
+   "A markup document",
+   "A compiled driver",
+   "A database table"
+  ],
+  "ex": "Scripts automate tasks like backups."
+ },
+ {
+  "q": "Which of the following file extensions is MOST likely a Python script?",
+  "correct": [
+   ".py"
+  ],
+  "wrong": [
+   ".html",
+   ".sql",
+   ".exe"
+  ],
+  "ex": "Python scripts use .py."
+ },
+ {
+  "q": "Which of the following file extensions is MOST likely a PowerShell script?",
+  "correct": [
+   ".ps1"
+  ],
+  "wrong": [
+   ".html",
+   ".css",
+   ".xml"
+  ],
+  "ex": "PowerShell scripts use .ps1."
+ },
+ {
+  "q": "A student matches file extensions to languages.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   ".js: JavaScript",
+   ".html: HTML"
+  ],
+  "wrong": [
+   ".py: PowerShell script",
+   ".ps1: Python script",
+   ".sql: HTML document"
+  ],
+  "ex": ".js is JavaScript, and .html is HTML."
+ },
+ {
+  "q": "A Linux admin writes commands in a .sh file to automate server updates.\nWhich type of script is this?",
+  "correct": [
+   "A shell script"
+  ],
+  "wrong": [
+   "A markup document",
+   "A compiled binary file",
+   "A spreadsheet macro"
+  ],
+  "ex": ".sh files are shell scripts, often Bash."
+ },
+ {
+  "q": "Which of the following describes Bash?",
+  "correct": [
+   "A command shell and scripting language for Linux"
+  ],
+  "wrong": [
+   "A markup language used for web pages",
+   "A query language used for big databases",
+   "A compiled language used for writing drivers"
+  ],
+  "ex": "Bash runs commands and scripts on Linux and macOS."
+ },
+ {
+  "q": "Which of the following describes CSS?",
+  "correct": [
+   "A language for styling web pages"
+  ],
+  "wrong": [
+   "A language for querying databases",
+   "A language for compiling apps",
+   "A language for CPU instructions"
+  ],
+  "ex": "CSS controls colors, fonts, and layout of HTML pages."
+ },
+ {
+  "q": "A web page's structure is correct, but the designer wants to change its fonts and colors.\nWhich language should she edit?",
+  "correct": [
+   "CSS"
+  ],
+  "wrong": [
+   "SQL",
+   "Assembly",
+   "C"
+  ],
+  "ex": "CSS handles visual styling."
+ },
+ {
+  "q": "A web developer builds a simple site.\nWhich languages are MOST likely used? (Choose two.)",
+  "correct": [
+   "HTML for structure",
+   "CSS for styling"
+  ],
+  "wrong": [
+   "Assembly for page headings",
+   "SQL for paragraph fonts",
+   "C for text colors"
+  ],
+  "ex": "HTML structures and CSS styles web pages."
+ },
+ {
+  "q": "Which of the following is NOT a scripting language?",
+  "correct": [
+   "HTML"
+  ],
+  "wrong": [
+   "Python",
+   "JavaScript",
+   "PowerShell"
+  ],
+  "ex": "HTML is a markup language."
+ },
+ {
+  "q": "A student says HTML is a programming language because web pages run on it.\nWhich is the BEST correction?",
+  "correct": [
+   "HTML is markup, not programming"
+  ],
+  "wrong": [
+   "HTML is compiled to machine code",
+   "HTML is a database query language",
+   "HTML is an assembly language"
+  ],
+  "ex": "HTML describes structure. It doesn't have programming logic like loops."
+ },
+ {
+  "q": "Which of the following describes an interpreter?",
+  "correct": [
+   "A program that runs source code directly"
+  ],
+  "wrong": [
+   "A person who translates spoken languages only",
+   "A device that converts power for a PC",
+   "A tool that formats hard drives"
+  ],
+  "ex": "Interpreters execute code without producing a separate executable."
+ },
+ {
+  "q": "A Python program runs on Windows, macOS, and Linux without changes.\nWhich BEST explains this?",
+  "correct": [
+   "Each OS has an interpreter"
+  ],
+  "wrong": [
+   "Python compiles to one .exe for all",
+   "Python runs only inside browsers",
+   "Python is a markup language"
+  ],
+  "ex": "The interpreter on each OS runs the same source code."
+ },
+ {
+  "q": "Which of the following describes JSON?",
+  "correct": [
+   "A structured data format"
+  ],
+  "wrong": [
+   "A compiled language for apps",
+   "A low-level assembly language",
+   "A database server program"
+  ],
+  "ex": "JSON stores data as key/value pairs and arrays."
+ },
+ {
+  "q": "A student lists data/markup formats.\nWhich are used to structure data or content? (Choose two.)",
+  "correct": [
+   "XML",
+   "JSON"
+  ],
+  "wrong": [
+   "x86 assembly",
+   "C++ source",
+   "Machine code"
+  ],
+  "ex": "XML and JSON structure data."
+ },
+ {
+  "q": "A web app sends data to a server as {\"name\":\"Ana\",\"age\":17}.\nWhich format is this?",
+  "correct": [
+   "JSON"
+  ],
+  "wrong": [
+   "HTML",
+   "CSS",
+   "Assembly"
+  ],
+  "ex": "JSON uses braces with key/value pairs."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of a scripting language in IT?",
+  "correct": [
+   "Automating repetitive tasks so they run without manual work"
+  ],
+  "wrong": [
+   "Designing circuit boards by hand in a lab",
+   "Replacing all of the compiled software used",
+   "Storing data inside rows of database tables"
+  ],
+  "ex": "Scripts save time on repeated admin tasks."
+ },
+ {
+  "q": "A help desk tech wants a quick script to clear temp files on lab PCs.\nWhich choice is MOST practical?",
+  "correct": [
+   "A PowerShell script"
+  ],
+  "wrong": [
+   "A new compiled C++ app",
+   "An HTML web page",
+   "A CSS style sheet"
+  ],
+  "ex": "Scripts are fast to write for admin tasks."
+ },
+ {
+  "q": "Which of the following describes a batch file?",
+  "correct": [
+   "A Windows script of commands"
+  ],
+  "wrong": [
+   "A compressed archive of photos",
+   "A spreadsheet of numbers",
+   "A web page layout file"
+  ],
+  "ex": "Batch files (.bat) run Command Prompt commands."
+ },
+ {
+  "q": "Which file extension is MOST likely a Windows batch file?",
+  "correct": [
+   ".bat"
+  ],
+  "wrong": [
+   ".html",
+   ".py",
+   ".css"
+  ],
+  "ex": ".bat files contain batch commands."
+ },
+ {
+  "q": "A technician compares markup and scripting.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Markup describes content",
+   "Scripts perform actions"
+  ],
+  "wrong": [
+   "Markup runs loops and logic",
+   "Scripts only describe page layout",
+   "Both compile to machine code"
+  ],
+  "ex": "Markup structures content; scripts execute logic."
+ },
+ {
+  "q": "A web page needs a button that shows a message when clicked.\nWhich language adds this behavior?",
+  "correct": [
+   "JavaScript"
+  ],
+  "wrong": [
+   "HTML",
+   "CSS",
+   "XML"
+  ],
+  "ex": "JavaScript handles interactive behavior."
+ },
+ {
+  "q": "Which of the following describes a tag in HTML?",
+  "correct": [
+   "A label in angle brackets"
+  ],
+  "wrong": [
+   "A price sticker on a product",
+   "A security badge for staff",
+   "A cable label in a closet"
+  ],
+  "ex": "Tags like <p> and <h1> mark up content."
+ },
+ {
+  "q": "A page shows a heading using <h1>Welcome</h1>.\nWhich BEST describes <h1>?",
+  "correct": [
+   "An HTML tag"
+  ],
+  "wrong": [
+   "A SQL command",
+   "An assembly opcode",
+   "A C function"
+  ],
+  "ex": "<h1> marks a top-level heading."
+ },
+ {
+  "q": "Which of the following describes Ruby, PHP, and Python?",
+  "correct": [
+   "Interpreted scripting languages"
+  ],
+  "wrong": [
+   "Markup languages for page layout",
+   "Assembly languages for CPUs",
+   "Database query languages only"
+  ],
+  "ex": "These are commonly interpreted languages."
+ },
+ {
+  "q": "A school's website runs PHP code on its web server to build pages.\nWhich type of language is PHP?",
+  "correct": [
+   "Server-side scripting"
+  ],
+  "wrong": [
+   "A markup language for layout",
+   "A CPU assembly language",
+   "A database storage engine"
+  ],
+  "ex": "PHP is a server-side scripting language."
+ },
+ {
+  "q": "Which of the following BEST describes client-side scripting?",
+  "correct": [
+   "Code that runs in the user's web browser"
+  ],
+  "wrong": [
+   "Code that runs only on the server",
+   "Code that runs only in the BIOS",
+   "Code that runs only in a printer"
+  ],
+  "ex": "JavaScript commonly runs client-side."
+ },
+ {
+  "q": "A student lists where scripts run.\nWhich are common places? (Choose two.)",
+  "correct": [
+   "In web browsers",
+   "In OS command shells"
+  ],
+  "wrong": [
+   "Inside BIOS firmware",
+   "Inside GPU drivers",
+   "Inside compiled binaries"
+  ],
+  "ex": "Scripts run in browsers and shells."
+ },
+ {
+  "q": "A developer edits a Python script and runs it again immediately with no build step.\nWhich feature of interpreted languages does this show?",
+  "correct": [
+   "No compile step needed"
+  ],
+  "wrong": [
+   "Required long compile times",
+   "Binary-only source code",
+   "Hardware-specific code"
+  ],
+  "ex": "Interpreted languages run directly."
+ },
+ {
+  "q": "Which of the following describes the relationship between HTML and CSS?",
+  "correct": [
+   "HTML structures; CSS styles"
+  ],
+  "wrong": [
+   "CSS structures; HTML styles",
+   "Both query databases",
+   "Both compile to binary"
+  ],
+  "ex": "They work together for web pages."
+ },
+ {
+  "q": "A student's web page displays plain text with no colors, though its CSS file exists.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The CSS isn't linked"
+  ],
+  "wrong": [
+   "The HTML is compiled",
+   "The SQL query failed",
+   "The CPU lacks assembly"
+  ],
+  "ex": "Pages must link CSS to apply styles."
+ },
+ {
+  "q": "Which of the following BEST describes Markdown?",
+  "correct": [
+   "Simple formatting markup"
+  ],
+  "wrong": [
+   "A compiled language for drivers",
+   "A query language for databases",
+   "A CPU instruction set"
+  ],
+  "ex": "Markdown uses symbols like # and * for formatting text."
+ },
+ {
+  "q": "A README file uses # for headings and ** for bold text.\nWhich language is used?",
+  "correct": [
+   "Markdown"
+  ],
+  "wrong": [
+   "SQL",
+   "Assembly",
+   "C"
+  ],
+  "ex": "Markdown is a lightweight markup language."
+ },
+ {
+  "q": "Which of the following describes a scripting language's typical execution?",
+  "correct": [
+   "Runs through an interpreter"
+  ],
+  "wrong": [
+   "Runs only after compiling to .exe",
+   "Runs only as CPU opcodes",
+   "Runs only inside SQL"
+  ],
+  "ex": "Scripts are usually interpreted."
+ },
+ {
+  "q": "A technician picks a language for automating Linux servers.\nWhich are good choices? (Choose two.)",
+  "correct": [
+   "Bash",
+   "Python"
+  ],
+  "wrong": [
+   "HTML markup",
+   "CSS styles",
+   "XML data"
+  ],
+  "ex": "Bash and Python automate Linux tasks."
+ },
+ {
+  "q": "A data analyst writes short scripts to clean spreadsheets quickly.\nWhich language is a common choice?",
+  "correct": [
+   "Python"
+  ],
+  "wrong": [
+   "HTML",
+   "CSS",
+   "Assembly"
+  ],
+  "ex": "Python is popular for data tasks."
+ }
+]

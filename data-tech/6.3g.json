@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes password privacy?",
+  "correct": [
+   "Keeping your passwords secret and never sharing them with anyone"
+  ],
+  "wrong": [
+   "Sharing your passwords with a few trusted coworkers",
+   "Posting your passwords online as a backup",
+   "Emailing your passwords to yourself for safekeeping"
+  ],
+  "ex": "Passwords should be known only to the owner."
+ },
+ {
+  "q": "A coworker asks to borrow a user's login \"just for five minutes.\"\nWhich response is BEST?",
+  "correct": [
+   "Politely refuse"
+  ],
+  "wrong": [
+   "Share the password quickly",
+   "Write it on a sticky note",
+   "Text it to the coworker"
+  ],
+  "ex": "Sharing breaks accountability and security."
+ },
+ {
+  "q": "An IT technician calls and asks for a user's password to fix an issue.\nWhich response is BEST?",
+  "correct": [
+   "Refuse and verify the caller through official channels"
+  ],
+  "wrong": [
+   "Give the password right away to be helpful",
+   "Email the password to the IT department",
+   "Change it to \"1234\" first, then share"
+  ],
+  "ex": "Legitimate IT never needs your password."
+ },
+ {
+  "q": "A trainer lists password privacy rules.\nWhich are correct? (Choose two.)",
+  "correct": [
+   "Never share them",
+   "Keep them hidden"
+  ],
+  "wrong": [
+   "Share with your manager",
+   "Post them on the wall",
+   "Email them for backup"
+  ],
+  "ex": "Keep passwords private and hidden."
+ },
+ {
+  "q": "Which of the following is a privacy risk of writing passwords on sticky notes?",
+  "correct": [
+   "Others can see them"
+  ],
+  "wrong": [
+   "They expire too quickly",
+   "They become too long",
+   "They encrypt themselves"
+  ],
+  "ex": "Visible notes expose passwords."
+ },
+ {
+  "q": "A user keeps her password under the keyboard.\nWhich BEST describes this?",
+  "correct": [
+   "Insecure storage"
+  ],
+  "wrong": [
+   "Best practice storage",
+   "Encrypted storage",
+   "Required by IT"
+  ],
+  "ex": "Common hiding spots are checked first."
+ },
+ {
+  "q": "Which of the following BEST protects passwords typed in public?",
+  "correct": [
+   "Shield the screen and keyboard from people nearby"
+  ],
+  "wrong": [
+   "Say each character out loud while typing",
+   "Type the password very slowly and carefully",
+   "Show the screen to others for help"
+  ],
+  "ex": "Prevent shoulder surfing."
+ },
+ {
+  "q": "A user types a password in a café while someone watches over her shoulder.\nWhich attack is this?",
+  "correct": [
+   "Shoulder surfing"
+  ],
+  "wrong": [
+   "Credential stuffing",
+   "Password spraying",
+   "Dumpster diving"
+  ],
+  "ex": "Observing input steals passwords."
+ },
+ {
+  "q": "Which of the following describes \"show password\" risk?",
+  "correct": [
+   "Visible to onlookers"
+  ],
+  "wrong": [
+   "Makes it stronger",
+   "Encrypts the field",
+   "Shortens the password"
+  ],
+  "ex": "Revealed passwords can be seen."
+ },
+ {
+  "q": "A user works in a shared office.\nWhich habits protect password privacy? (Choose two.)",
+  "correct": [
+   "Use a privacy screen",
+   "Lock the PC when away"
+  ],
+  "wrong": [
+   "Read passwords aloud",
+   "Share login with interns",
+   "Leave notes on the desk"
+  ],
+  "ex": "Limit visibility and access."
+ },
+ {
+  "q": "Which of the following describes sharing a streaming password with friends?",
+  "correct": [
+   "Privacy and security risk"
+  ],
+  "wrong": [
+   "Required by the provider",
+   "Improves account security",
+   "Encrypts the account"
+  ],
+  "ex": "Shared passwords spread risk."
+ },
+ {
+  "q": "A student shares her school portal password with a friend to \"check grades.\"\nWhich risks apply MOST?",
+  "correct": [
+   "Misuse"
+  ],
+  "wrong": [
+   "Lockout",
+   "Expiry",
+   "Weaker encryption"
+  ],
+  "ex": "Actions can't be traced to the right person."
+ },
+ {
+  "q": "Which of the following describes sending passwords by email?",
+  "correct": [
+   "Risky exposure"
+  ],
+  "wrong": [
+   "Recommended practice",
+   "Encrypted by default",
+   "Required by law"
+  ],
+  "ex": "Email can be intercepted or forwarded."
+ },
+ {
+  "q": "A manager needs to give a contractor temporary access to a system.\nWhich approach is BEST?",
+  "correct": [
+   "Create a separate account for the contractor"
+  ],
+  "wrong": [
+   "Share the manager's own password with them",
+   "Email the admin password to the contractor",
+   "Post the login in a team chat group"
+  ],
+  "ex": "Separate accounts keep accountability."
+ },
+ {
+  "q": "A company shares team credentials.\nWhich methods are BEST? (Choose two.)",
+  "correct": [
+   "Controlled vault",
+   "Own accounts"
+  ],
+  "wrong": [
+   "Group email with passwords",
+   "Printed sheet in the break room",
+   "Whiteboard in the office"
+  ],
+  "ex": "Controlled sharing or individual accounts."
+ },
+ {
+  "q": "Which of the following describes password hints' privacy risk?",
+  "correct": [
+   "May reveal the password"
+  ],
+  "wrong": [
+   "Make passwords stronger",
+   "Encrypt the password",
+   "Hide the username"
+  ],
+  "ex": "Obvious hints help attackers."
+ },
+ {
+  "q": "A password hint says \"my dog's name.\"\nWhich risk applies?",
+  "correct": [
+   "The answer is easy for others to guess"
+  ],
+  "wrong": [
+   "It's too complex for the user to recall",
+   "It's too random for the user to type",
+   "It's too long to fit in the field"
+  ],
+  "ex": "Pet names are often public."
+ },
+ {
+  "q": "Which of the following describes a keylogger?",
+  "correct": [
+   "Records keystrokes"
+  ],
+  "wrong": [
+   "Locks the keyboard",
+   "Encrypts keystrokes",
+   "Blocks password entry"
+  ],
+  "ex": "Keyloggers steal typed passwords."
+ },
+ {
+  "q": "A public library PC may have a hidden keylogger.\nWhich practice is BEST?",
+  "correct": [
+   "No sensitive logins"
+  ],
+  "wrong": [
+   "Log in to your bank",
+   "Save passwords there",
+   "Disable antivirus"
+  ],
+  "ex": "Shared PCs may be compromised."
+ },
+ {
+  "q": "A student lists ways passwords leak.\nWhich are leak paths? (Choose two.)",
+  "correct": [
+   "Keyloggers",
+   "Phishing pages"
+  ],
+  "wrong": [
+   "Strong encryption",
+   "Password managers",
+   "MFA prompts"
+  ],
+  "ex": "Malware and phishing capture passwords."
+ },
+ {
+  "q": "Which of the following describes password privacy with family?",
+  "correct": [
+   "Keep your passwords private, even from family members"
+  ],
+  "wrong": [
+   "Share every password with the whole family",
+   "Write all passwords on the family calendar",
+   "Use one shared password for the whole family"
+  ],
+  "ex": "Use family sharing features instead."
+ },
+ {
+  "q": "A family wants shared access to a streaming service.\nWhich approach is BEST?",
+  "correct": [
+   "Use family plans"
+  ],
+  "wrong": [
+   "Share email passwords",
+   "Post passwords online",
+   "Use one account for all"
+  ],
+  "ex": "Official sharing avoids credential exposure."
+ },
+ {
+  "q": "Which of the following describes \"password over the phone\" risk?",
+  "correct": [
+   "Overheard or vished"
+  ],
+  "wrong": [
+   "Account lockout",
+   "Expired passwords",
+   "Weaker password hashing"
+  ],
+  "ex": "Phone sharing invites social engineering."
+ },
+ {
+  "q": "A user reads her password aloud on a speakerphone call.\nWhich risk applies?",
+  "correct": [
+   "Eavesdropping"
+  ],
+  "wrong": [
+   "Lockout",
+   "Expiry",
+   "Weak hashing"
+  ],
+  "ex": "Others may hear it."
+ },
+ {
+  "q": "A help desk sets rules.\nWhich are BEST? (Choose two.)",
+  "correct": [
+   "Never ask for passwords",
+   "Verify identity for resets"
+  ],
+  "wrong": [
+   "Ask users to email passwords",
+   "Keep a list of user passwords",
+   "Share passwords in tickets"
+  ],
+  "ex": "Protect password privacy."
+ },
+ {
+  "q": "Which of the following describes storing passwords in browser on a shared PC?",
+  "correct": [
+   "Other people using the PC can sign in as you"
+  ],
+  "wrong": [
+   "IT staff require it on all shared PCs",
+   "Saved passwords are encrypted for every user",
+   "Saved passwords expire after a single use"
+  ],
+  "ex": "Shared PCs expose saved logins."
+ },
+ {
+  "q": "A user finds saved passwords for someone else on a shared laptop.\nWhich action is BEST?",
+  "correct": [
+   "Report it"
+  ],
+  "wrong": [
+   "Use them",
+   "Share them",
+   "Print them"
+  ],
+  "ex": "Report and don't use."
+ },
+ {
+  "q": "Which of the following describes screen recording risk during logins?",
+  "correct": [
+   "Captures typed info"
+  ],
+  "wrong": [
+   "Blocks typing",
+   "Encrypts the screen",
+   "Triggers lockouts"
+  ],
+  "ex": "Avoid showing passwords on recordings."
+ },
+ {
+  "q": "A teacher shares her screen during class while logging in to a portal.\nWhich risk is MOST relevant?",
+  "correct": [
+   "Students see it"
+  ],
+  "wrong": [
+   "Account lockout",
+   "Session timeout",
+   "Password expiry"
+  ],
+  "ex": "Pause sharing before typing passwords."
+ },
+ {
+  "q": "A presenter prepares to share a screen.\nWhich steps protect privacy? (Choose two.)",
+  "correct": [
+   "Log in first",
+   "Close vaults"
+  ],
+  "wrong": [
+   "Type passwords while sharing",
+   "Show saved passwords",
+   "Turn off screen lock"
+  ],
+  "ex": "Avoid exposure on shared screens."
+ },
+ {
+  "q": "Which of the following describes \"masking\" in password fields?",
+  "correct": [
+   "Hides input"
+  ],
+  "wrong": [
+   "Reveals characters",
+   "Shortens passwords",
+   "Saves passwords"
+  ],
+  "ex": "Dots or asterisks hide input."
+ },
+ {
+  "q": "A website shows typed passwords in plain view by default.\nWhich risk applies?",
+  "correct": [
+   "Shoulder surfing"
+  ],
+  "wrong": [
+   "Credential stuffing",
+   "Spraying",
+   "Pharming"
+  ],
+  "ex": "Unmasked passwords are visible."
+ },
+ {
+  "q": "Which of the following BEST describes the risk of saving passwords in chat apps?",
+  "correct": [
+   "Searchable exposure"
+  ],
+  "wrong": [
+   "Encryption guaranteed",
+   "Better security",
+   "Auto-expiring links"
+  ],
+  "ex": "Chat history can be searched or leaked."
+ },
+ {
+  "q": "A team posts a server password in a group chat.\nWhich action is BEST NEXT?",
+  "correct": [
+   "Rotate it"
+  ],
+  "wrong": [
+   "Leave it",
+   "Post more",
+   "Pin it"
+  ],
+  "ex": "Rotate the exposed password."
+ },
+ {
+  "q": "A student lists privacy-friendly storage.\nWhich are BEST? (Choose two.)",
+  "correct": [
+   "Encrypted manager",
+   "Memorized phrase"
+  ],
+  "wrong": [
+   "Sticky note on screen",
+   "Text file on desktop",
+   "A group chat post"
+  ],
+  "ex": "Encrypted or memorized."
+ },
+ {
+  "q": "Which of the following describes accountability when passwords are shared?",
+  "correct": [
+   "Lost accountability"
+  ],
+  "wrong": [
+   "Improved accountability",
+   "No change",
+   "Encrypted accountability"
+  ],
+  "ex": "Actions can't be tied to one person."
+ },
+ {
+  "q": "Three people use one admin password, and a server was misconfigured.\nWhich problem arises?",
+  "correct": [
+   "No attribution"
+  ],
+  "wrong": [
+   "Faster fixes",
+   "Better audit logs",
+   "Account lockout"
+  ],
+  "ex": "Shared credentials prevent attribution."
+ },
+ {
+  "q": "Which of the following describes password privacy policy?",
+  "correct": [
+   "Rules against sharing"
+  ],
+  "wrong": [
+   "Rules for complexity",
+   "Rules for expiry dates",
+   "Rules for lockout limits"
+  ],
+  "ex": "Policies prohibit sharing passwords."
+ },
+ {
+  "q": "A new employee signs an agreement not to share credentials.\nWhich document is this MOST likely?",
+  "correct": [
+   "The AUP"
+  ],
+  "wrong": [
+   "Warranty card",
+   "Privacy policy",
+   "Service agreement"
+  ],
+  "ex": "AUPs cover credential use."
+ },
+ {
+  "q": "A user's password was seen by a coworker.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Change it",
+   "Report it"
+  ],
+  "wrong": [
+   "Ignore it completely",
+   "Share it further",
+   "Write it down"
+  ],
+  "ex": "Rotate exposed passwords."
+ },
+ {
+  "q": "Which of the following describes a password exposed in a screenshot?",
+  "correct": [
+   "Compromised"
+  ],
+  "wrong": [
+   "Safe forever",
+   "Encrypted",
+   "Expired"
+  ],
+  "ex": "Treat exposed passwords as compromised."
+ },
+ {
+  "q": "A user accidentally posts a screenshot showing her password field revealed.\nWhich action is BEST?",
+  "correct": [
+   "Change it now"
+  ],
+  "wrong": [
+   "Delete nothing",
+   "Share again",
+   "Wait a year"
+  ],
+  "ex": "Rotate immediately."
+ },
+ {
+  "q": "Which of the following is MOST private?",
+  "correct": [
+   "Memorized"
+  ],
+  "wrong": [
+   "A sticky note",
+   "An email draft",
+   "A group chat post"
+  ],
+  "ex": "Only the owner knows it."
+ },
+ {
+  "q": "A manager writes all staff passwords in a notebook \"for emergencies.\"\nWhich concern is MOST significant?",
+  "correct": [
+   "Exposure"
+  ],
+  "wrong": [
+   "Faster recovery",
+   "Better security",
+   "Fewer lockouts"
+  ],
+  "ex": "Use proper admin resets instead."
+ },
+ {
+  "q": "An admin needs access to a user's files while she is away.\nWhich approaches are BEST? (Choose two.)",
+  "correct": [
+   "Admin rights",
+   "Delegation"
+  ],
+  "wrong": [
+   "Ask for her password",
+   "Guess her password",
+   "Read her sticky note"
+  ],
+  "ex": "Avoid using others' passwords."
+ },
+ {
+  "q": "Which of the following BEST summarizes password privacy?",
+  "correct": [
+   "Never share or expose"
+  ],
+  "wrong": [
+   "Share with trusted coworkers",
+   "Post for backup",
+   "Email to IT"
+  ],
+  "ex": "Passwords are personal secrets."
+ },
+ {
+  "q": "A user wants to back up a passphrase securely in case she forgets it.\nWhich option is BEST?",
+  "correct": [
+   "A vault"
+  ],
+  "wrong": [
+   "A sticky note",
+   "An email draft",
+   "A social post"
+  ],
+  "ex": "Encrypted storage protects it."
+ },
+ {
+  "q": "Which of the following describes a \"clean desk\" policy's password benefit?",
+  "correct": [
+   "No notes out"
+  ],
+  "wrong": [
+   "Stronger passwords",
+   "Fewer lockouts",
+   "Faster logins"
+  ],
+  "ex": "Removes visible passwords."
+ },
+ {
+  "q": "An auditor finds passwords written on whiteboards.\nWhich policy addresses this?",
+  "correct": [
+   "Clean desk"
+  ],
+  "wrong": [
+   "Password history",
+   "Lockout policy",
+   "Complexity rules"
+  ],
+  "ex": "Keep sensitive info out of view."
+ },
+ {
+  "q": "Which of the following describes the risk of entering passwords on unknown Wi-Fi?",
+  "correct": [
+   "Interception"
+  ],
+  "wrong": [
+   "Account lockout",
+   "Weaker hashing",
+   "Expired passwords"
+  ],
+  "ex": "Use HTTPS or VPN."
+ }
+]

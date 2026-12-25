@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which Windows utility shows running apps, CPU use, and memory use?",
+  "correct": [
+   "Task Manager"
+  ],
+  "wrong": [
+   "Disk Management",
+   "Event Viewer",
+   "Device Manager"
+  ],
+  "ex": "Task Manager shows processes, performance, and startup apps."
+ },
+ {
+  "q": "Which macOS utility is similar to Windows Task Manager?",
+  "correct": [
+   "Activity Monitor"
+  ],
+  "wrong": [
+   "Finder",
+   "Disk Utility",
+   "Time Machine"
+  ],
+  "ex": "Activity Monitor shows processes and resource use on macOS."
+ },
+ {
+  "q": "A user's PC is suddenly slow, and she wants to see which app is using the most memory.\nWhich tool should she open FIRST?",
+  "correct": [
+   "Task Manager, to see which apps use resources"
+  ],
+  "wrong": [
+   "Disk Cleanup utility",
+   "Device Manager console",
+   "Windows Defender Firewall"
+  ],
+  "ex": "Task Manager lists memory and CPU use by app."
+ },
+ {
+  "q": "Which Windows utility shows hardware devices and their drivers?",
+  "correct": [
+   "Device Manager"
+  ],
+  "wrong": [
+   "Task Manager",
+   "File Explorer",
+   "Disk Cleanup"
+  ],
+  "ex": "Device Manager lists hardware, driver status, and errors."
+ },
+ {
+  "q": "A newly installed webcam shows a yellow warning icon in Windows.\nWhich tool shows the icon and lets the technician update the driver?",
+  "correct": [
+   "Device Manager, where the driver can be updated"
+  ],
+  "wrong": [
+   "Task Manager startup tab",
+   "Event Viewer system log",
+   "Disk Management console"
+  ],
+  "ex": "Device Manager flags problem devices and manages drivers."
+ },
+ {
+  "q": "Which Windows tool is used to create, format, and resize partitions?",
+  "correct": [
+   "Disk Management"
+  ],
+  "wrong": [
+   "Device Manager",
+   "Task Manager",
+   "Control Panel"
+  ],
+  "ex": "Disk Management handles partitions and volumes."
+ },
+ {
+  "q": "A technician installs a new, blank second hard drive, but it doesn't appear in File Explorer.\nWhich tool should she use to set it up?",
+  "correct": [
+   "Disk Management, to initialize and format it"
+  ],
+  "wrong": [
+   "Task Manager processes",
+   "Device Manager drivers",
+   "Event Viewer application logs"
+  ],
+  "ex": "New drives must be initialized, partitioned, and formatted in Disk Management."
+ },
+ {
+  "q": "Which Windows tool records system, security, and application events?",
+  "correct": [
+   "Event Viewer"
+  ],
+  "wrong": [
+   "Task Manager",
+   "Disk Cleanup",
+   "File Explorer"
+  ],
+  "ex": "Event Viewer logs errors, warnings, and security events."
+ },
+ {
+  "q": "A server restarted unexpectedly overnight, and the admin wants to know what happened.\nWhich tool is BEST to check?",
+  "correct": [
+   "Event Viewer"
+  ],
+  "wrong": [
+   "Disk Cleanup utility",
+   "Device Manager",
+   "File Explorer search"
+  ],
+  "ex": "Event Viewer logs show errors and shutdown events."
+ },
+ {
+  "q": "A user's drive is nearly full of temporary files and old update files.\nWhich Windows tool removes them to free space?",
+  "correct": [
+   "Disk Cleanup"
+  ],
+  "wrong": [
+   "Device Manager",
+   "Event Viewer",
+   "Registry Editor"
+  ],
+  "ex": "Disk Cleanup deletes temporary and unneeded files."
+ },
+ {
+  "q": "A technician is listing Windows system utilities.\nWhich are built-in system utilities? (Choose two.)",
+  "correct": [
+   "Task Manager",
+   "Device Manager"
+  ],
+  "wrong": [
+   "A web browser",
+   "A photo editing app",
+   "A music streaming app"
+  ],
+  "ex": "Task Manager and Device Manager are built-in Windows utilities."
+ },
+ {
+  "q": "Which of the following BEST describes a system utility?",
+  "correct": [
+   "A tool used to maintain and manage the system"
+  ],
+  "wrong": [
+   "An app for writing school reports and essays",
+   "A game installed from an app store",
+   "A website for streaming videos and music"
+  ],
+  "ex": "Utilities manage, maintain, and troubleshoot the system."
+ },
+ {
+  "q": "A user's laptop takes a long time to start, and she suspects too many apps launch at startup.\nWhich tool lets her disable startup apps?",
+  "correct": [
+   "Task Manager, using its Startup apps tab"
+  ],
+  "wrong": [
+   "Disk Management console",
+   "Device Manager drivers list",
+   "Event Viewer security log"
+  ],
+  "ex": "Task Manager's Startup tab enables and disables startup apps."
+ },
+ {
+  "q": "Which Windows tool provides a central place to change many system settings?",
+  "correct": [
+   "Settings or Control Panel"
+  ],
+  "wrong": [
+   "Task Manager process list",
+   "Event Viewer application log",
+   "Device Manager driver tab"
+  ],
+  "ex": "Settings and Control Panel manage system configuration."
+ },
+ {
+  "q": "Which Windows utility is used to back up files to another drive?",
+  "correct": [
+   "File History"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "Task Manager",
+   "Device Manager"
+  ],
+  "ex": "File History backs up files in user folders."
+ },
+ {
+  "q": "Which macOS utility backs up files automatically?",
+  "correct": [
+   "Time Machine"
+  ],
+  "wrong": [
+   "Activity Monitor",
+   "Spotlight search",
+   "Finder sidebar"
+  ],
+  "ex": "Time Machine provides automatic backups on macOS."
+ },
+ {
+  "q": "A Mac user wants hourly backups to an external drive without manual copying.\nWhich utility is BEST?",
+  "correct": [
+   "Time Machine"
+  ],
+  "wrong": [
+   "Activity Monitor processes",
+   "Disk Utility partition tool",
+   "Spotlight search index"
+  ],
+  "ex": "Time Machine backs up automatically to an external drive."
+ },
+ {
+  "q": "A technician is matching utilities to operating systems.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Activity Monitor: macOS",
+   "Task Manager: Windows"
+  ],
+  "wrong": [
+   "Time Machine: Windows",
+   "Device Manager: macOS",
+   "Disk Cleanup: Linux only"
+  ],
+  "ex": "Activity Monitor is on macOS, and Task Manager is on Windows."
+ },
+ {
+  "q": "Which macOS utility can repair disk errors and erase drives?",
+  "correct": [
+   "Disk Utility"
+  ],
+  "wrong": [
+   "Activity Monitor",
+   "Time Machine backups",
+   "Finder sidebar"
+  ],
+  "ex": "Disk Utility manages and repairs drives on macOS."
+ },
+ {
+  "q": "A user's app froze and won't respond to clicks.\nWhich is the BEST way to close it on Windows?",
+  "correct": [
+   "End the frozen task using Task Manager"
+  ],
+  "wrong": [
+   "Format the system drive to fix it",
+   "Uninstall Windows and reinstall it from scratch",
+   "Disable the network card in the device"
+  ],
+  "ex": "Task Manager can end unresponsive apps."
+ },
+ {
+  "q": "Which macOS feature closes an unresponsive app?",
+  "correct": [
+   "Force Quit"
+  ],
+  "wrong": [
+   "Time Machine restore",
+   "Disk Utility First Aid",
+   "Spotlight indexing"
+  ],
+  "ex": "Force Quit (Command+Option+Esc) closes frozen apps."
+ },
+ {
+  "q": "Which Windows tool shows detailed hardware and system information?",
+  "correct": [
+   "System Information"
+  ],
+  "wrong": [
+   "Disk Cleanup temporary files",
+   "Device Manager driver tab",
+   "Windows Event Viewer logs"
+  ],
+  "ex": "System Information lists hardware, components, and software details."
+ },
+ {
+  "q": "A technician needs to know the exact CPU model and installed RAM of a PC without opening it.\nWhich tool is BEST?",
+  "correct": [
+   "msinfo32"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "File History",
+   "Task Scheduler"
+  ],
+  "ex": "System Information shows the processor and memory."
+ },
+ {
+  "q": "A user's disk is almost full.\nWhich built-in tools can help free space? (Choose two.)",
+  "correct": [
+   "Disk Cleanup",
+   "Storage Sense"
+  ],
+  "wrong": [
+   "Device Manager",
+   "Event Viewer",
+   "Task Manager's Performance tab"
+  ],
+  "ex": "Disk Cleanup and Storage Sense remove unneeded files."
+ },
+ {
+  "q": "Which of the following describes Storage Sense in Windows?",
+  "correct": [
+   "It automatically frees disk space by removing temporary files"
+  ],
+  "wrong": [
+   "A tool that encrypts the whole drive",
+   "A tool that updates all device drivers",
+   "A tool that shows the network traffic"
+  ],
+  "ex": "Storage Sense automatically removes temp files and old Recycle Bin items."
+ },
+ {
+  "q": "Which Windows tool optimizes hard disk drives by reorganizing files?",
+  "correct": [
+   "Optimize Drives"
+  ],
+  "wrong": [
+   "Device Manager hardware tool",
+   "Event Viewer system log",
+   "Task Manager startup tab"
+  ],
+  "ex": "Optimize Drives defragments HDDs and trims SSDs."
+ },
+ {
+  "q": "A technician notices an old HDD is heavily fragmented and slow to open files.\nWhich utility should she run?",
+  "correct": [
+   "Optimize Drives"
+  ],
+  "wrong": [
+   "Event Viewer",
+   "Device Manager",
+   "Disk Cleanup utility"
+  ],
+  "ex": "Defragmenting reorganizes file pieces for faster HDD access."
+ },
+ {
+  "q": "Which of the following describes why SSDs don't need traditional defragmenting?",
+  "correct": [
+   "They have no moving parts, so access time is equal"
+  ],
+  "wrong": [
+   "They store their data on spinning platters",
+   "They use magnetic tape for their storage",
+   "They can't store any files in fragments"
+  ],
+  "ex": "SSDs access all locations quickly. Windows uses TRIM instead."
+ },
+ {
+  "q": "A technician is troubleshooting a crashing app.\nWhich tools give useful information? (Choose two.)",
+  "correct": [
+   "Event Viewer",
+   "Reliability Monitor"
+  ],
+  "wrong": [
+   "Disk Cleanup utility",
+   "Character Map tool",
+   "Snipping Tool app"
+  ],
+  "ex": "Event Viewer and Reliability Monitor show error history."
+ },
+ {
+  "q": "Which Windows tool shows a timeline of system stability and app failures?",
+  "correct": [
+   "Reliability Monitor"
+  ],
+  "wrong": [
+   "Disk Cleanup tool",
+   "Task Scheduler library",
+   "Character Map"
+  ],
+  "ex": "Reliability Monitor graphs stability and lists failures by date."
+ },
+ {
+  "q": "A user says her PC \"started acting up last week,\" and the technician wants to see what changed by date.\nWhich tool is BEST?",
+  "correct": [
+   "Reliability Monitor"
+  ],
+  "wrong": [
+   "Disk Cleanup utility",
+   "Task Scheduler",
+   "Snipping Tool"
+  ],
+  "ex": "Reliability Monitor shows updates, installs, and failures over time."
+ },
+ {
+  "q": "Which Windows feature returns system files and settings to an earlier point?",
+  "correct": [
+   "System Restore"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "File History",
+   "Windows Defender"
+  ],
+  "ex": "System Restore rolls back system changes without affecting personal files."
+ },
+ {
+  "q": "After a driver update, a PC became unstable. The user's documents must not be lost.\nWhich tool is BEST to undo the change?",
+  "correct": [
+   "System Restore"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "A disk format",
+   "The Recycle Bin"
+  ],
+  "ex": "System Restore reverts system changes but keeps personal files."
+ },
+ {
+  "q": "Which of the following BEST describes antivirus software?",
+  "correct": [
+   "Software that detects and removes malicious software"
+  ],
+  "wrong": [
+   "Software that blocks network ports on routers",
+   "Software that backs up every user file",
+   "Software that manages updates for the OS"
+  ],
+  "ex": "Antivirus software scans for and removes malicious software."
+ },
+ {
+  "q": "Which Windows built-in security app includes antivirus protection?",
+  "correct": [
+   "Windows Security"
+  ],
+  "wrong": [
+   "Windows Media Player",
+   "Windows Disk Cleanup",
+   "Windows Task Scheduler"
+  ],
+  "ex": "Microsoft Defender in Windows Security provides malware protection."
+ },
+ {
+  "q": "A technician is setting up a new Windows PC.\nWhich utilities should be checked? (Choose two.)",
+  "correct": [
+   "Windows Update",
+   "Windows Security"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "Task Scheduler",
+   "Event Viewer log"
+  ],
+  "ex": "Updates and security protection should be active on new PCs."
+ },
+ {
+  "q": "Which Windows tool lets users connect to another PC's desktop?",
+  "correct": [
+   "Remote Desktop"
+  ],
+  "wrong": [
+   "Disk Management console",
+   "Task Manager startup tab",
+   "Character Map tool"
+  ],
+  "ex": "Remote Desktop Connection opens remote desktop sessions."
+ },
+ {
+  "q": "A user wants to see how much of her CPU is in use while a video renders.\nWhich tab in Task Manager should she open?",
+  "correct": [
+   "Performance"
+  ],
+  "wrong": [
+   "Startup apps",
+   "Users list",
+   "App history"
+  ],
+  "ex": "The Performance tab shows CPU, memory, disk, and network graphs."
+ },
+ {
+  "q": "Which of the following describes the Windows Registry?",
+  "correct": [
+   "A database that stores Windows and app settings"
+  ],
+  "wrong": [
+   "A folder that holds the user's photos",
+   "A list of websites the user has visited",
+   "A backup copy of the entire hard drive"
+  ],
+  "ex": "The Registry stores configuration for Windows and apps."
+ },
+ {
+  "q": "A user asks whether she should edit the Registry to speed up her PC after watching a video.\nWhich is the BEST advice?",
+  "correct": [
+   "Avoid editing it without proper training and a backup"
+  ],
+  "wrong": [
+   "Delete keys at random to save space",
+   "Edit it every day for the best performance",
+   "Share the Registry file with friends online"
+  ],
+  "ex": "Incorrect Registry changes can break Windows."
+ },
+ {
+  "q": "Which tool is used to edit the Windows Registry?",
+  "correct": [
+   "regedit"
+  ],
+  "wrong": [
+   "msinfo32",
+   "notepad",
+   "calc"
+  ],
+  "ex": "Registry Editor (regedit) edits the Registry."
+ },
+ {
+  "q": "A technician is checking a slow PC.\nWhich tools are useful? (Choose two.)",
+  "correct": [
+   "Task Manager",
+   "Resource Monitor"
+  ],
+  "wrong": [
+   "Snipping Tool app",
+   "Character Map tool",
+   "Sticky Notes"
+  ],
+  "ex": "Task Manager and Resource Monitor show resource use."
+ },
+ {
+  "q": "Which Windows tool shows detailed per-process disk and network activity?",
+  "correct": [
+   "Resource Monitor"
+  ],
+  "wrong": [
+   "Snipping Tool app",
+   "Task Scheduler",
+   "Disk Cleanup"
+  ],
+  "ex": "Resource Monitor gives more detail than Task Manager."
+ },
+ {
+  "q": "A user wants to capture an image of an error message to send to IT.\nWhich built-in tool is BEST?",
+  "correct": [
+   "Snipping Tool"
+  ],
+  "wrong": [
+   "Disk Management",
+   "Device Manager",
+   "Event Viewer"
+  ],
+  "ex": "The Snipping Tool captures screenshots."
+ },
+ {
+  "q": "Which Linux command shows running processes and resource use?",
+  "correct": [
+   "top"
+  ],
+  "wrong": [
+   "ls",
+   "cd",
+   "pwd"
+  ],
+  "ex": "top shows live process and resource use."
+ },
+ {
+  "q": "A technician prefers the command line to check a Windows drive for file system errors.\nWhich utility should she run?",
+  "correct": [
+   "chkdsk"
+  ],
+  "wrong": [
+   "ipconfig",
+   "ping",
+   "tracert"
+  ],
+  "ex": "chkdsk checks and repairs file system errors."
+ },
+ {
+  "q": "A PC shows file errors after an improper shutdown, and the technician wants to check the drive.\nWhich command is BEST?",
+  "correct": [
+   "chkdsk"
+  ],
+  "wrong": [
+   "ping",
+   "ipconfig",
+   "hostname"
+  ],
+  "ex": "chkdsk scans for and fixes file system problems."
+ },
+ {
+  "q": "Several built-in Windows apps crash, and a technician suspects corrupted system files.\nWhich command checks and repairs them?",
+  "correct": [
+   "sfc /scannow"
+  ],
+  "wrong": [
+   "ping /all",
+   "ipconfig /release",
+   "cd /system"
+  ],
+  "ex": "System File Checker repairs corrupted Windows system files."
+ },
+ {
+  "q": "Which of the following is NOT a system utility?",
+  "correct": [
+   "Word processor"
+  ],
+  "wrong": [
+   "Task Manager",
+   "Disk Cleanup",
+   "Device Manager"
+  ],
+  "ex": "Word processors are productivity software, not system utilities."
+ },
+ {
+  "q": "A technician wants to know why a PC keeps showing a blue screen.\nWhich tools can help find the cause? (Choose two.)",
+  "correct": [
+   "Event Viewer",
+   "Reliability Monitor"
+  ],
+  "wrong": [
+   "Disk Cleanup utility",
+   "Snipping Tool app",
+   "Character Map tool"
+  ],
+  "ex": "Event Viewer and Reliability Monitor record crash details and timing."
+ }
+]

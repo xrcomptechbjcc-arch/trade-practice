@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes data at rest?",
+  "correct": [
+   "Data that's stored on a disk, drive, or other media"
+  ],
+  "wrong": [
+   "Data that is moving across a network link",
+   "Data that is loaded into RAM for processing",
+   "Data that is sent in an email message"
+  ],
+  "ex": "Data at rest sits on disks, drives, or devices."
+ },
+ {
+  "q": "Which of the following describes file-level encryption?",
+  "correct": [
+   "Encrypting only the specific files or folders a user chooses"
+  ],
+  "wrong": [
+   "Encrypting the entire drive when the PC boots",
+   "Encrypting only the traffic sent over the network",
+   "Encrypting only the pages sent to the printer"
+  ],
+  "ex": "Individual files or folders are encrypted."
+ },
+ {
+  "q": "Which of the following describes full-disk encryption?",
+  "correct": [
+   "Encrypting everything on the drive, including the OS and temp files"
+  ],
+  "wrong": [
+   "Encrypting just a single document on the drive",
+   "Encrypting only the email messages a user sends",
+   "Encrypting only the web traffic from a browser"
+  ],
+  "ex": "Everything on the disk is protected."
+ },
+ {
+  "q": "A laptop with full-disk encryption is stolen while powered off.\nWhich BEST describes the data?",
+  "correct": [
+   "It stays protected because the drive can't be read without the key"
+  ],
+  "wrong": [
+   "It's readable by anyone who boots the laptop",
+   "It's automatically emailed to the IT department",
+   "It's instantly deleted when the thief opens it"
+  ],
+  "ex": "Without the key, the disk is unreadable."
+ },
+ {
+  "q": "A user wants to encrypt only one folder of tax files on a shared PC.\nWhich option fits BEST?",
+  "correct": [
+   "File-level encryption applied to just that folder"
+  ],
+  "wrong": [
+   "Full-disk encryption of every drive in the PC",
+   "A VPN connection back to the office network",
+   "HTTPS for every website the user visits"
+  ],
+  "ex": "Target specific files."
+ },
+ {
+  "q": "Which Windows feature provides full-disk encryption?",
+  "correct": [
+   "BitLocker"
+  ],
+  "wrong": [
+   "Windows Defender Firewall",
+   "Disk Cleanup utility",
+   "Task Manager"
+  ],
+  "ex": "BitLocker encrypts volumes."
+ },
+ {
+  "q": "Which Windows feature encrypts individual files on NTFS?",
+  "correct": [
+   "EFS"
+  ],
+  "wrong": [
+   "BitLocker",
+   "Windows Update",
+   "Event Viewer"
+  ],
+  "ex": "Encrypting File System works per file."
+ },
+ {
+  "q": "Which macOS feature provides full-disk encryption?",
+  "correct": [
+   "FileVault"
+  ],
+  "wrong": [
+   "Time Machine",
+   "Spotlight",
+   "Finder"
+  ],
+  "ex": "FileVault encrypts the Mac's disk."
+ },
+ {
+  "q": "A trainer lists full-disk encryption tools.\nWhich are full-disk tools? (Choose two.)",
+  "correct": [
+   "BitLocker",
+   "FileVault"
+  ],
+  "wrong": [
+   "EFS",
+   "Windows Defender",
+   "Time Machine"
+  ],
+  "ex": "Both encrypt entire volumes."
+ },
+ {
+  "q": "Which of the following describes BitLocker To Go?",
+  "correct": [
+   "USB encryption"
+  ],
+  "wrong": [
+   "Encrypts phone calls",
+   "Encrypts web pages",
+   "Encrypts printers"
+  ],
+  "ex": "It protects USB drives."
+ },
+ {
+  "q": "An employee carries client files on a USB flash drive.\nWhich protection is BEST?",
+  "correct": [
+   "BitLocker To Go"
+  ],
+  "wrong": [
+   "Rename the drive",
+   "Zip the files",
+   "Hide the folder"
+  ],
+  "ex": "Encrypt removable media."
+ },
+ {
+  "q": "Which of the following describes mobile device encryption?",
+  "correct": [
+   "Protects phone storage"
+  ],
+  "wrong": [
+   "Encrypts phone calls only",
+   "Protects Wi-Fi traffic",
+   "Blocks app installs"
+  ],
+  "ex": "Modern phones encrypt storage when locked."
+ },
+ {
+  "q": "A company phone is lost, and it has a strong passcode with device encryption.\nWhich BEST describes the data risk?",
+  "correct": [
+   "Low"
+  ],
+  "wrong": [
+   "Very high",
+   "Auto-posted online",
+   "Plaintext"
+  ],
+  "ex": "Encryption plus passcode protects data."
+ },
+ {
+  "q": "A phone user ensures encryption is effective.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Set a strong passcode",
+   "Keep the OS updated"
+  ],
+  "wrong": [
+   "Disable the lock screen",
+   "Use \"0000\" as passcode",
+   "Root the device"
+  ],
+  "ex": "Encryption relies on the passcode and patches."
+ },
+ {
+  "q": "Which of the following describes a TPM's role with BitLocker?",
+  "correct": [
+   "Stores keys securely"
+  ],
+  "wrong": [
+   "Hashes user passwords",
+   "Encrypts network traffic",
+   "Prints recovery keys"
+  ],
+  "ex": "The TPM chip protects encryption keys."
+ },
+ {
+  "q": "BitLocker asks for a recovery key after a motherboard replacement.\nWhich BEST explains this?",
+  "correct": [
+   "TPM change detected"
+  ],
+  "wrong": [
+   "The disk is empty now",
+   "Wi-Fi is disconnected",
+   "The screen is broken"
+  ],
+  "ex": "Hardware changes trigger recovery."
+ },
+ {
+  "q": "Which of the following describes a BitLocker recovery key?",
+  "correct": [
+   "Backup unlock key"
+  ],
+  "wrong": [
+   "A Wi-Fi password",
+   "An email password",
+   "A license key"
+  ],
+  "ex": "Used when normal unlock fails."
+ },
+ {
+  "q": "A user can't find her BitLocker recovery key after a BIOS update.\nWhich outcome is MOST likely?",
+  "correct": [
+   "Data may be lost"
+  ],
+  "wrong": [
+   "Data decrypts itself",
+   "Windows ignores it",
+   "IT emails plaintext"
+  ],
+  "ex": "Store recovery keys safely."
+ },
+ {
+  "q": "An admin manages BitLocker.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Back up recovery keys",
+   "Use TPM with PIN"
+  ],
+  "wrong": [
+   "Print keys on laptops",
+   "Disable encryption",
+   "Share keys by text"
+  ],
+  "ex": "Key backup and strong unlock."
+ },
+ {
+  "q": "Which of the following describes encryption of data at rest in databases?",
+  "correct": [
+   "Encrypted stored records"
+  ],
+  "wrong": [
+   "Encrypted network traffic",
+   "Encrypted query results",
+   "Encrypted user sessions"
+  ],
+  "ex": "Databases can encrypt stored data."
+ },
+ {
+  "q": "A database backup tape is lost in transit to storage.\nWhich control MOST protects the data?",
+  "correct": [
+   "Encryption"
+  ],
+  "wrong": [
+   "Tamper labels",
+   "Locked containers",
+   "Logging"
+  ],
+  "ex": "Encrypt backups at rest."
+ },
+ {
+  "q": "Which of the following describes self-encrypting drives (SEDs)?",
+  "correct": [
+   "Hardware encryption"
+  ],
+  "wrong": [
+   "Software-only firewalls",
+   "Printer drivers",
+   "Wi-Fi adapters"
+  ],
+  "ex": "The drive encrypts data itself."
+ },
+ {
+  "q": "A company buys drives that encrypt data automatically in hardware.\nWhich type are they?",
+  "correct": [
+   "SEDs"
+  ],
+  "wrong": [
+   "Optical discs",
+   "Floppies",
+   "Tape drives"
+  ],
+  "ex": "Self-encrypting drives."
+ },
+ {
+  "q": "Which of the following BEST describes the main threat at-rest encryption addresses?",
+  "correct": [
+   "Physical theft"
+  ],
+  "wrong": [
+   "Slow networks",
+   "Bright screens",
+   "Loud fans"
+  ],
+  "ex": "Stolen devices stay unreadable."
+ },
+ {
+  "q": "A student lists data-at-rest examples.\nWhich are at rest? (Choose two.)",
+  "correct": [
+   "Hard drive files",
+   "Phone photos"
+  ],
+  "wrong": [
+   "Email in transit",
+   "A video call stream",
+   "A web request"
+  ],
+  "ex": "Stored data is at rest."
+ },
+ {
+  "q": "A laptop is stolen while logged in and unlocked.\nWhich limitation of disk encryption applies?",
+  "correct": [
+   "It's readable"
+  ],
+  "wrong": [
+   "Stays encrypted",
+   "Thief needs key",
+   "Self-destructs"
+  ],
+  "ex": "Encryption protects locked or powered-off devices."
+ },
+ {
+  "q": "Which of the following describes cloud storage encryption at rest?",
+  "correct": [
+   "The provider encrypts data on its servers automatically"
+  ],
+  "wrong": [
+   "The data travels across the internet unencrypted",
+   "The data is printed out at the data center",
+   "The data is compressed but never encrypted"
+  ],
+  "ex": "Providers encrypt data on their disks."
+ },
+ {
+  "q": "A user wants cloud files encrypted so the provider can't read them.\nWhich option fits BEST?",
+  "correct": [
+   "Client-side"
+  ],
+  "wrong": [
+   "Provider default",
+   "Public links",
+   "Plaintext"
+  ],
+  "ex": "Encrypt before uploading."
+ },
+ {
+  "q": "Which of the following describes password-protected ZIP with AES?",
+  "correct": [
+   "File-level"
+  ],
+  "wrong": [
+   "Full-disk",
+   "Network",
+   "None"
+  ],
+  "ex": "Archives can be encrypted."
+ },
+ {
+  "q": "An accountant sends a client an AES-encrypted ZIP file.\nWhich type of protection is this?",
+  "correct": [
+   "File-level"
+  ],
+  "wrong": [
+   "Disk-level",
+   "Network-level",
+   "Screen-level"
+  ],
+  "ex": "The file itself is encrypted."
+ },
+ {
+  "q": "A school protects stored student data.\nWhich controls apply? (Choose two.)",
+  "correct": [
+   "Laptop FDE",
+   "Encrypted backups"
+  ],
+  "wrong": [
+   "Plaintext USB drives",
+   "Unlocked phones",
+   "Shared passwords"
+  ],
+  "ex": "Encrypt storage and backups."
+ },
+ {
+  "q": "Which of the following describes encryption on Android/iOS by default?",
+  "correct": [
+   "On with passcode"
+  ],
+  "wrong": [
+   "Disabled always",
+   "Optional with no lock",
+   "Only for photos"
+  ],
+  "ex": "Setting a passcode enables encryption."
+ },
+ {
+  "q": "An old phone has no passcode set.\nWhich BEST describes its encryption?",
+  "correct": [
+   "Ineffective"
+  ],
+  "wrong": [
+   "Strongest",
+   "Hardware-locked",
+   "Fully protected"
+  ],
+  "ex": "The passcode protects the keys."
+ },
+ {
+  "q": "Which of the following describes crypto-erase?",
+  "correct": [
+   "Key destruction"
+  ],
+  "wrong": [
+   "Shredding paper",
+   "Formatting slowly",
+   "Defragmenting"
+  ],
+  "ex": "Without the key, data is unreadable."
+ },
+ {
+  "q": "A company retires SEDs by deleting their encryption keys.\nWhich method is this?",
+  "correct": [
+   "Crypto-erase"
+  ],
+  "wrong": [
+   "Degaussing drives",
+   "Shredding drives",
+   "Burning drives"
+  ],
+  "ex": "Key destruction sanitizes data."
+ },
+ {
+  "q": "A student compares file vs. disk encryption.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Disk: all files",
+   "File: chosen files"
+  ],
+  "wrong": [
+   "File covers the boot drive",
+   "Disk covers only one file",
+   "Neither uses keys"
+  ],
+  "ex": "Scope differs."
+ },
+ {
+  "q": "Which of the following is a benefit of full-disk over file-level encryption?",
+  "correct": [
+   "Nothing missed"
+  ],
+  "wrong": [
+   "Smaller scope",
+   "No key needed",
+   "Per-file sharing"
+  ],
+  "ex": "Temp files and swap are covered."
+ },
+ {
+  "q": "Sensitive data leaks from temporary files on an unencrypted part of the disk.\nWhich control would have prevented this?",
+  "correct": [
+   "Full-disk"
+  ],
+  "wrong": [
+   "File-level",
+   "HTTPS",
+   "VPN"
+  ],
+  "ex": "FDE covers all data."
+ },
+ {
+  "q": "Which of the following describes encrypted external hard drives?",
+  "correct": [
+   "Protected drives"
+  ],
+  "wrong": [
+   "Unprotected storage",
+   "Network devices",
+   "Printer devices"
+  ],
+  "ex": "Encrypt external backups too."
+ },
+ {
+  "q": "An external backup drive is left at a coffee shop.\nWhich protection would MOST reduce risk?",
+  "correct": [
+   "Encryption"
+  ],
+  "wrong": [
+   "A cable lock",
+   "Write protection",
+   "A drive label"
+  ],
+  "ex": "Encryption protects lost drives."
+ },
+ {
+  "q": "A user secures a Mac.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "Turn on FileVault",
+   "Strong password"
+  ],
+  "wrong": [
+   "Enable auto-login",
+   "Disable the firewall",
+   "Share the admin account"
+  ],
+  "ex": "Encryption plus authentication."
+ },
+ {
+  "q": "Which of the following describes encryption key storage on mobile devices?",
+  "correct": [
+   "A secure enclave or hardware chip that protects keys"
+  ],
+  "wrong": [
+   "A plain text file stored in the phone's memory",
+   "An email draft saved in the mail app",
+   "A sticky note kept inside the phone case"
+  ],
+  "ex": "Phones protect keys in hardware."
+ },
+ {
+  "q": "A user enables BitLocker without a TPM.\nWhich unlock method is MOST likely required?",
+  "correct": [
+   "USB key or PIN"
+  ],
+  "wrong": [
+   "No unlock at all",
+   "Wi-Fi password",
+   "Email login"
+  ],
+  "ex": "Without TPM, a startup key or password is used."
+ },
+ {
+  "q": "Which of the following BEST summarizes data at rest encryption?",
+  "correct": [
+   "Protects stored data"
+  ],
+  "wrong": [
+   "Protects data in transit",
+   "Speeds up disks",
+   "Removes passwords"
+  ],
+  "ex": "Focus on storage."
+ },
+ {
+  "q": "A hospital encrypts laptops, phones, and backups.\nWhich data state is it protecting?",
+  "correct": [
+   "Data at rest"
+  ],
+  "wrong": [
+   "Data in transit",
+   "Data in use",
+   "Data in motion"
+  ],
+  "ex": "Stored data."
+ },
+ {
+  "q": "Which of the following describes VeraCrypt?",
+  "correct": [
+   "Encryption tool"
+  ],
+  "wrong": [
+   "VPN client",
+   "Backup tool",
+   "Password manager"
+  ],
+  "ex": "It creates encrypted volumes."
+ },
+ {
+  "q": "An auditor checks laptops.\nWhich findings are risks? (Choose two.)",
+  "correct": [
+   "BitLocker off",
+   "No key backup"
+  ],
+  "wrong": [
+   "FileVault on",
+   "TPM enabled",
+   "Strong passcodes"
+  ],
+  "ex": "Missing encryption or recovery is risky."
+ },
+ {
+  "q": "An employee asks why her laptop must use BitLocker if she never leaves the office.\nWhich answer is BEST?",
+  "correct": [
+   "Theft still happens"
+  ],
+  "wrong": [
+   "It's not needed",
+   "It slows hackers' Wi-Fi",
+   "It's for printing"
+  ],
+  "ex": "Devices can be stolen anywhere."
+ },
+ {
+  "q": "Which of the following describes SD card encryption on Android?",
+  "correct": [
+   "Protects card data"
+  ],
+  "wrong": [
+   "Speeds the card",
+   "Increases capacity",
+   "Changes format"
+  ],
+  "ex": "Encrypted cards can't be read elsewhere."
+ },
+ {
+  "q": "A phone's encrypted SD card is moved to another phone.\nWhich result is MOST likely?",
+  "correct": [
+   "Unreadable"
+  ],
+  "wrong": [
+   "Readable",
+   "Readable after reboot",
+   "Read-only"
+  ],
+  "ex": "Keys stay with the original device."
+ }
+]

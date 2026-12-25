@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following is a mobile operating system?",
+  "correct": [
+   "Android"
+  ],
+  "wrong": [
+   "Windows Server 2022",
+   "Ubuntu Server LTS",
+   "macOS Sonoma desktop"
+  ],
+  "ex": "Android and iOS are mobile operating systems."
+ },
+ {
+  "q": "Which of the following is a desktop/workstation operating system?",
+  "correct": [
+   "Windows 11"
+  ],
+  "wrong": [
+   "iOS on an iPhone",
+   "Android on a phone",
+   "Firmware in a thermostat"
+  ],
+  "ex": "Windows 11, macOS, and desktop Linux run on PCs and workstations."
+ },
+ {
+  "q": "Which of the following is MOST likely a server operating system?",
+  "correct": [
+   "Windows Server"
+  ],
+  "wrong": [
+   "iPadOS on a tablet",
+   "watchOS on a watch",
+   "Android on a phone"
+  ],
+  "ex": "Server OSs are built to host services for many users."
+ },
+ {
+  "q": "A company needs an OS to host shared files, user accounts, and a website for 300 employees.\nWhich type of OS is BEST?",
+  "correct": [
+   "A server OS"
+  ],
+  "wrong": [
+   "A mobile OS",
+   "An embedded OS",
+   "A game console OS"
+  ],
+  "ex": "Server OSs provide services to many clients and support roles like directory services."
+ },
+ {
+  "q": "Which of the following BEST describes an embedded operating system?",
+  "correct": [
+   "An OS built into a dedicated, single-purpose device"
+  ],
+  "wrong": [
+   "An OS that runs only on gaming PCs",
+   "An OS that users install from DVDs",
+   "An OS that hosts large websites for users"
+  ],
+  "ex": "Embedded OSs run in devices like routers, smart TVs, and medical devices."
+ },
+ {
+  "q": "A smart thermostat runs simple software that controls heating and can't run other apps.\nWhich type of OS does it MOST likely use?",
+  "correct": [
+   "An embedded OS"
+  ],
+  "wrong": [
+   "A server OS",
+   "A desktop OS",
+   "A workstation OS"
+  ],
+  "ex": "Dedicated devices use embedded OSs."
+ },
+ {
+  "q": "A student lists examples of embedded systems.\nWhich devices MOST likely use embedded OSs? (Choose two.)",
+  "correct": [
+   "Smart TV",
+   "Network router"
+  ],
+  "wrong": [
+   "Gaming desktop PC",
+   "Office laptop",
+   "Data center server"
+  ],
+  "ex": "Smart TVs and routers run embedded OSs."
+ },
+ {
+  "q": "Which mobile OS is made by Apple for iPhones?",
+  "correct": [
+   "iOS"
+  ],
+  "wrong": [
+   "Android",
+   "Windows",
+   "Linux Mint"
+  ],
+  "ex": "iOS runs on iPhones."
+ },
+ {
+  "q": "Which OS is based on the Linux kernel and used on many phones?",
+  "correct": [
+   "Android"
+  ],
+  "wrong": [
+   "iOS",
+   "Windows 11",
+   "macOS"
+  ],
+  "ex": "Android uses the Linux kernel."
+ },
+ {
+  "q": "A technician compares desktop OSs.\nWhich are desktop operating systems? (Choose two.)",
+  "correct": [
+   "macOS",
+   "Ubuntu"
+  ],
+  "wrong": [
+   "Android",
+   "iOS",
+   "watchOS"
+  ],
+  "ex": "macOS and Ubuntu Desktop run on PCs and laptops."
+ },
+ {
+  "q": "A graphic designer needs an OS for a powerful workstation that runs professional design apps.\nWhich type of OS is BEST?",
+  "correct": [
+   "A workstation OS"
+  ],
+  "wrong": [
+   "An embedded OS",
+   "A smartwatch OS",
+   "A home router OS"
+  ],
+  "ex": "Workstation OSs run demanding desktop applications."
+ },
+ {
+  "q": "Which of the following is a feature MOST associated with server OSs?",
+  "correct": [
+   "Network services for many"
+  ],
+  "wrong": [
+   "Touch-first app launchers",
+   "Built-in phone dialers",
+   "Single-purpose device firmware"
+  ],
+  "ex": "Server OSs focus on network services, roles, and reliability."
+ },
+ {
+  "q": "A school's server runs without a monitor and is managed remotely.\nWhich is MOST likely true about its OS?",
+  "correct": [
+   "It may run without a GUI"
+  ],
+  "wrong": [
+   "It must use a touchscreen",
+   "It is a mobile OS",
+   "It is an embedded OS"
+  ],
+  "ex": "Many server OSs run headless with command-line management."
+ },
+ {
+  "q": "Which of the following describes a mobile OS feature?",
+  "correct": [
+   "Touch input and app stores"
+  ],
+  "wrong": [
+   "Hosting domain controllers",
+   "Running factory robots only",
+   "Booting from floppy disks"
+  ],
+  "ex": "Mobile OSs are touch-focused with app store distribution."
+ },
+ {
+  "q": "A student lists mobile OS characteristics.\nWhich are typical? (Choose two.)",
+  "correct": [
+   "Touch-based interface",
+   "Battery-saving features"
+  ],
+  "wrong": [
+   "Rack-mount hardware",
+   "Domain controller roles",
+   "No app store"
+  ],
+  "ex": "Mobile OSs focus on touch and power efficiency."
+ },
+ {
+  "q": "A delivery company gives drivers rugged handheld devices for scanning packages and getting directions.\nWhich OS type is MOST likely used?",
+  "correct": [
+   "A mobile OS"
+  ],
+  "wrong": [
+   "A server OS",
+   "A mainframe OS",
+   "A desktop OS"
+  ],
+  "ex": "Handheld devices usually run mobile OSs like Android."
+ },
+ {
+  "q": "Which of the following describes Linux distributions?",
+  "correct": [
+   "Packaged Linux versions"
+  ],
+  "wrong": [
+   "Different versions of iOS",
+   "Different brands of routers",
+   "Different types of cables"
+  ],
+  "ex": "Distros like Ubuntu, Fedora, and Debian package the Linux kernel with tools."
+ },
+ {
+  "q": "Which of the following BEST describes ChromeOS?",
+  "correct": [
+   "A browser-focused desktop OS"
+  ],
+  "wrong": [
+   "A server OS for data centers",
+   "An OS only for smartwatches",
+   "An OS for game consoles"
+  ],
+  "ex": "ChromeOS is a lightweight OS built around the Chrome browser and web apps."
+ },
+ {
+  "q": "A school wants low-cost laptops that mainly use web apps and are easy to manage.\nWhich OS is a common choice?",
+  "correct": [
+   "ChromeOS"
+  ],
+  "wrong": [
+   "Windows Server",
+   "An embedded router OS",
+   "A mainframe OS"
+  ],
+  "ex": "Chromebooks are popular in schools for web-based work."
+ },
+ {
+  "q": "A technician matches OSs to device types.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "iPadOS: tablet",
+   "Linux: server"
+  ],
+  "wrong": [
+   "Android: mainframe",
+   "iOS: network router",
+   "watchOS: server"
+  ],
+  "ex": "iPadOS runs on tablets, and Windows Server runs on servers."
+ },
+ {
+  "q": "Which of the following describes an open-source OS?",
+  "correct": [
+   "Linux"
+  ],
+  "wrong": [
+   "Windows 11",
+   "macOS",
+   "iOS"
+  ],
+  "ex": "Linux's source code is publicly available."
+ },
+ {
+  "q": "A startup wants a free server OS it can customize.\nWhich option is BEST?",
+  "correct": [
+   "Linux"
+  ],
+  "wrong": [
+   "iOS",
+   "watchOS",
+   "An embedded car OS"
+  ],
+  "ex": "Linux server distributions are free and customizable."
+ },
+ {
+  "q": "Which of the following is MOST likely true of embedded OSs?",
+  "correct": [
+   "They do one specific job inside a device"
+  ],
+  "wrong": [
+   "They run many different apps for users",
+   "They host websites for many outside users",
+   "They need very large amounts of RAM"
+  ],
+  "ex": "Embedded OSs are built for dedicated tasks."
+ },
+ {
+  "q": "A hospital's infusion pump runs software that must never be changed by users.\nWhich OS type is it MOST likely using?",
+  "correct": [
+   "Embedded"
+  ],
+  "wrong": [
+   "Desktop",
+   "Mobile",
+   "Workstation"
+  ],
+  "ex": "Medical devices use locked-down embedded OSs."
+ },
+ {
+  "q": "A student lists server OS roles.\nWhich are common server roles? (Choose two.)",
+  "correct": [
+   "File server",
+   "Web server"
+  ],
+  "wrong": [
+   "Smartwatch",
+   "Game controller",
+   "Smart thermostat"
+  ],
+  "ex": "Servers host files, websites, email, and more."
+ },
+ {
+  "q": "Which of the following describes a real-time operating system (RTOS)?",
+  "correct": [
+   "An OS that guarantees fast, predictable response times"
+  ],
+  "wrong": [
+   "An OS that runs only at night",
+   "An OS used mainly for editing photos",
+   "An OS made for social media apps"
+  ],
+  "ex": "RTOSs respond within strict time limits, used in machines and vehicles."
+ },
+ {
+  "q": "A car's anti-lock braking system must react within milliseconds.\nWhich OS type is MOST appropriate?",
+  "correct": [
+   "A real-time OS"
+  ],
+  "wrong": [
+   "A desktop OS",
+   "A server OS",
+   "A mobile phone OS"
+  ],
+  "ex": "Safety systems need guaranteed timing."
+ },
+ {
+  "q": "Which of the following describes a workstation compared to a basic desktop?",
+  "correct": [
+   "Stronger, pro hardware"
+  ],
+  "wrong": [
+   "Less memory and slower storage",
+   "A phone with a large screen",
+   "A server with no network"
+  ],
+  "ex": "Workstations run demanding tasks like CAD and video editing."
+ },
+ {
+  "q": "A technician must choose an OS for a kiosk that only shows a check-in app.\nWhich approach is BEST?",
+  "correct": [
+   "A locked-down or embedded OS that runs only the kiosk app"
+  ],
+  "wrong": [
+   "A full server OS with all roles",
+   "A mobile OS with all of its apps",
+   "A desktop OS with full admin access"
+  ],
+  "ex": "Kiosks benefit from limited, locked-down OSs."
+ },
+ {
+  "q": "A student compares mobile and desktop OSs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Mobile focuses on touch",
+   "Desktop uses keyboards"
+  ],
+  "wrong": [
+   "Mobile OSs can't run apps",
+   "Desktop OSs can't use the internet",
+   "They are always identical"
+  ],
+  "ex": "Each OS type is designed for its main input methods."
+ },
+ {
+  "q": "Which of the following is NOT a mobile operating system?",
+  "correct": [
+   "Windows Server"
+  ],
+  "wrong": [
+   "Android",
+   "iOS",
+   "iPadOS on tablets"
+  ],
+  "ex": "Windows Server is a server OS."
+ },
+ {
+  "q": "An IT team must manage company phones and tablets running iOS and Android.\nWhich tool category fits BEST?",
+  "correct": [
+   "MDM"
+  ],
+  "wrong": [
+   "Disk partitioning",
+   "File compression",
+   "RAID controllers"
+  ],
+  "ex": "MDM manages mobile devices and their settings."
+ },
+ {
+  "q": "Which of the following describes an OS used in smartwatches?",
+  "correct": [
+   "A wearable OS"
+  ],
+  "wrong": [
+   "A server OS",
+   "A mainframe OS",
+   "A router OS"
+  ],
+  "ex": "Smartwatches run wearable OSs like watchOS or Wear OS."
+ },
+ {
+  "q": "A user wants her laptop and phone to share files and messages easily.\nWhich choice BEST supports this?",
+  "correct": [
+   "Using devices that share one OS ecosystem"
+  ],
+  "wrong": [
+   "A server OS installed on her phone",
+   "An embedded OS installed on her laptop",
+   "A router OS installed on her watch"
+  ],
+  "ex": "Ecosystems like Apple or Google integrate across devices."
+ },
+ {
+  "q": "A technician lists embedded and IoT devices.\nWhich MOST likely use embedded OSs? (Choose two.)",
+  "correct": [
+   "Smart doorbell",
+   "Printer"
+  ],
+  "wrong": [
+   "Gaming laptop",
+   "Office desktop",
+   "Database server"
+  ],
+  "ex": "Doorbells and printers run embedded firmware OSs."
+ },
+ {
+  "q": "Which of the following describes the update process for many embedded devices?",
+  "correct": [
+   "Firmware updates from the maker"
+  ],
+  "wrong": [
+   "App updates from a phone store",
+   "Updates through Office menus",
+   "Updates only by reinstalling Windows"
+  ],
+  "ex": "Embedded devices often get firmware updates."
+ },
+ {
+  "q": "A security alert says a home router's OS has a flaw.\nWhich action is BEST?",
+  "correct": [
+   "Update the router's firmware"
+  ],
+  "wrong": [
+   "Reinstall Windows on a PC",
+   "Update the phone's OS",
+   "Reset the PC's BIOS settings"
+  ],
+  "ex": "Router OSs are updated through firmware."
+ },
+ {
+  "q": "Which of the following describes a server OS's support for many users?",
+  "correct": [
+   "It handles many clients"
+  ],
+  "wrong": [
+   "It allows only one user per day",
+   "It runs only on tablets",
+   "It requires a touchscreen"
+  ],
+  "ex": "Servers serve many clients simultaneously."
+ },
+ {
+  "q": "A student lists OS families.\nWhich are OS families? (Choose two.)",
+  "correct": [
+   "Windows",
+   "Linux"
+  ],
+  "wrong": [
+   "Chrome browser",
+   "Microsoft Word",
+   "Zoom"
+  ],
+  "ex": "Windows and Linux are OS families."
+ },
+ {
+  "q": "A video game console runs a custom OS that only runs approved games and media apps.\nWhich BEST describes it?",
+  "correct": [
+   "A specialized OS"
+  ],
+  "wrong": [
+   "A general server OS",
+   "A Linux desktop distro",
+   "A mobile phone OS"
+  ],
+  "ex": "Consoles run specialized, locked-down OSs."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to choose macOS?",
+  "correct": [
+   "Running Mac-only creative apps"
+  ],
+  "wrong": [
+   "Hosting a large Windows domain",
+   "Running a router's firmware",
+   "Running a thermostat"
+  ],
+  "ex": "Some creative apps run only on macOS."
+ },
+ {
+  "q": "A business wants desktop PCs that run its Windows-only accounting software.\nWhich OS is required?",
+  "correct": [
+   "Windows"
+  ],
+  "wrong": [
+   "iOS",
+   "Android",
+   "An embedded OS"
+  ],
+  "ex": "Windows-only apps need Windows."
+ },
+ {
+  "q": "Which of the following BEST describes the main difference between server and desktop OSs?",
+  "correct": [
+   "Servers provide services; desktops serve one user"
+  ],
+  "wrong": [
+   "Desktops provide services; servers serve one user",
+   "Servers can't connect to any networks at all",
+   "Desktops can't run any applications at all"
+  ],
+  "ex": "Server OSs focus on network services for many users."
+ },
+ {
+  "q": "A technician picks OS types for new devices.\nWhich pairings are appropriate? (Choose two.)",
+  "correct": [
+   "Laptop: desktop OS",
+   "Smart TV: embedded OS"
+  ],
+  "wrong": [
+   "Data center: mobile OS",
+   "Thermostat: server OS",
+   "Phone: mainframe OS"
+  ],
+  "ex": "Match the OS to the device's purpose."
+ },
+ {
+  "q": "An IT student wants to practice server administration at home for free.\nWhich option is BEST?",
+  "correct": [
+   "Install a free Linux server OS in a VM"
+  ],
+  "wrong": [
+   "Install iOS on an older Windows laptop",
+   "Install watchOS on a spare desktop PC",
+   "Install a router OS on a phone"
+  ],
+  "ex": "Free Linux server distros are good for practice."
+ },
+ {
+  "q": "Which of the following describes iPadOS?",
+  "correct": [
+   "Apple's OS for tablets"
+  ],
+  "wrong": [
+   "Apple's OS for servers",
+   "Google's OS for phones",
+   "Microsoft's OS for routers"
+  ],
+  "ex": "iPadOS runs on iPads."
+ },
+ {
+  "q": "A retail store's point-of-sale terminals run one sales app and nothing else.\nWhich OS type BEST fits?",
+  "correct": [
+   "An embedded or locked-down OS"
+  ],
+  "wrong": [
+   "A full workstation OS for designers",
+   "A large server OS",
+   "A smartwatch OS"
+  ],
+  "ex": "Single-purpose terminals use locked-down OSs."
+ },
+ {
+  "q": "Which of the following is MOST likely an example of an embedded OS?",
+  "correct": [
+   "A smart fridge's OS"
+  ],
+  "wrong": [
+   "Windows 11 on a laptop",
+   "macOS on an iMac",
+   "Windows Server on a rack"
+  ],
+  "ex": "Appliances run embedded OSs."
+ },
+ {
+  "q": "A user's tablet runs the same OS family as her phone, and apps from the phone's store install on it.\nWhich OS type does the tablet run?",
+  "correct": [
+   "A mobile OS"
+  ],
+  "wrong": [
+   "A server OS",
+   "An embedded OS",
+   "A mainframe OS"
+  ],
+  "ex": "Tablets usually run mobile OSs like Android or iPadOS."
+ },
+ {
+  "q": "Which of the following is a server version of Linux?",
+  "correct": [
+   "Ubuntu Server"
+  ],
+  "wrong": [
+   "iPadOS",
+   "watchOS",
+   "Android TV OS"
+  ],
+  "ex": "Ubuntu Server is a Linux server OS."
+ }
+]

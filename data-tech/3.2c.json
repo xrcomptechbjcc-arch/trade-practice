@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes task and process management by the OS?",
+  "correct": [
+   "Controlling running programs"
+  ],
+  "wrong": [
+   "Designing new software programs",
+   "Writing reports for the user",
+   "Charging connected devices"
+  ],
+  "ex": "The OS starts, schedules, and stops processes and shares resources among them."
+ },
+ {
+  "q": "Which of the following describes CPU scheduling?",
+  "correct": [
+   "Deciding which process gets to run next on the CPU"
+  ],
+  "wrong": [
+   "Deciding which apps to buy for users next",
+   "Deciding the user's work schedule each day",
+   "Deciding which cable to plug in next"
+  ],
+  "ex": "The scheduler gives each process slices of CPU time."
+ },
+ {
+  "q": "A user runs a video call, a browser, and a spreadsheet at once, and all stay responsive.\nWhich OS function makes this possible?",
+  "correct": [
+   "Process scheduling"
+  ],
+  "wrong": [
+   "Disk formatting tools",
+   "File compression tools",
+   "Drive encryption tools"
+  ],
+  "ex": "The scheduler shares CPU time among running processes."
+ },
+ {
+  "q": "Which of the following describes preemptive multitasking?",
+  "correct": [
+   "The OS can pause any task to run another"
+  ],
+  "wrong": [
+   "Apps decide when to give up the CPU",
+   "Only one app runs at any time",
+   "Tasks run only after the system shuts down"
+  ],
+  "ex": "Modern OSs can interrupt tasks to keep the system responsive."
+ },
+ {
+  "q": "A technician explains what the OS tracks for each process.\nWhich details are tracked? (Choose two.)",
+  "correct": [
+   "Memory used",
+   "Priority"
+  ],
+  "wrong": [
+   "Its icon file",
+   "Its window size",
+   "Its install date"
+  ],
+  "ex": "The OS tracks memory, priority, state, and other process details."
+ },
+ {
+  "q": "A frozen app won't close, and the user can't click anything inside it.\nWhich OS tool should she use?",
+  "correct": [
+   "Task Manager"
+  ],
+  "wrong": [
+   "Disk Management",
+   "Character Map",
+   "Device Manager"
+  ],
+  "ex": "Task Manager can end unresponsive tasks."
+ },
+ {
+  "q": "Which keyboard shortcut opens Task Manager directly in Windows?",
+  "correct": [
+   "Ctrl+Shift+Esc"
+  ],
+  "wrong": [
+   "Ctrl+Alt+P",
+   "Alt+F4+Enter",
+   "Windows+Shift+S"
+  ],
+  "ex": "Ctrl+Shift+Esc opens Task Manager."
+ },
+ {
+  "q": "Which macOS keyboard shortcut opens Force Quit?",
+  "correct": [
+   "Cmd+Option+Esc"
+  ],
+  "wrong": [
+   "Command+C",
+   "Command+Tab+Q",
+   "Option+Shift+Delete"
+  ],
+  "ex": "Command+Option+Esc opens the Force Quit window."
+ },
+ {
+  "q": "A Mac app shows a spinning wheel and doesn't respond for several minutes.\nWhich is the BEST action?",
+  "correct": [
+   "Force Quit the app"
+  ],
+  "wrong": [
+   "Erase the startup disk",
+   "Unplug the display",
+   "Reinstall macOS"
+  ],
+  "ex": "Force Quit ends the unresponsive app."
+ },
+ {
+  "q": "A technician needs to stop a frozen Linux program.\nWhich commands can help? (Choose two.)",
+  "correct": [
+   "kill",
+   "pkill"
+  ],
+  "wrong": [
+   "mkdir",
+   "cd",
+   "pwd"
+  ],
+  "ex": "kill and pkill end processes by ID or name."
+ },
+ {
+  "q": "Which of the following describes task priority?",
+  "correct": [
+   "How much CPU time a task gets"
+  ],
+  "wrong": [
+   "How old the app's installer is",
+   "How many icons the app has",
+   "How bright the app's window is"
+  ],
+  "ex": "Higher priority means more CPU time."
+ },
+ {
+  "q": "A background antivirus scan makes a lab PC sluggish during class.\nWhich change is BEST?",
+  "correct": [
+   "Scan after hours"
+  ],
+  "wrong": [
+   "Disable antivirus forever",
+   "Remove some of the PC's RAM",
+   "Scan more often"
+  ],
+  "ex": "Scheduling heavy tasks for off-hours avoids slowdowns."
+ },
+ {
+  "q": "Which Windows tool runs tasks at set times automatically?",
+  "correct": [
+   "Task Scheduler"
+  ],
+  "wrong": [
+   "Task Manager",
+   "Character Map",
+   "Snipping Tool app"
+  ],
+  "ex": "Task Scheduler automates tasks on a schedule or trigger."
+ },
+ {
+  "q": "An admin wants a cleanup script to run every Friday at 6 p.m. on a Windows server.\nWhich tool is BEST?",
+  "correct": [
+   "Task Scheduler"
+  ],
+  "wrong": [
+   "Device Manager",
+   "Event Viewer",
+   "Disk Management"
+  ],
+  "ex": "Task Scheduler runs programs at set times."
+ },
+ {
+  "q": "Which Linux tool schedules recurring tasks?",
+  "correct": [
+   "cron"
+  ],
+  "wrong": [
+   "ls",
+   "cp",
+   "chmod"
+  ],
+  "ex": "cron runs commands on a schedule."
+ },
+ {
+  "q": "A student compares scheduling tools.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Windows: Task Scheduler",
+   "Linux: cron"
+  ],
+  "wrong": [
+   "macOS: Device Manager",
+   "Windows: cron only",
+   "Linux: Task Manager app"
+  ],
+  "ex": "Windows uses Task Scheduler. Linux uses cron."
+ },
+ {
+  "q": "Which of the following describes a deadlock?",
+  "correct": [
+   "Tasks each waiting on the other to release a resource"
+  ],
+  "wrong": [
+   "A lock on a classroom's front door",
+   "A password that has expired earlier today",
+   "A drive that has no free space left"
+  ],
+  "ex": "In a deadlock, processes hold resources the others need, so none can continue."
+ },
+ {
+  "q": "Two apps freeze. Each is waiting for a file the other has locked.\nWhich problem is this?",
+  "correct": [
+   "Deadlock"
+  ],
+  "wrong": [
+   "Memory leak",
+   "Bad sector",
+   "Driver rollback"
+  ],
+  "ex": "Mutual waiting on locked resources is a deadlock."
+ },
+ {
+  "q": "Which of the following describes the \"Startup apps\" list in Task Manager?",
+  "correct": [
+   "Apps that launch at login"
+  ],
+  "wrong": [
+   "Apps that were uninstalled",
+   "Apps that have crashed",
+   "Apps for printing only"
+  ],
+  "ex": "Startup apps run automatically after sign-in."
+ },
+ {
+  "q": "A laptop takes five minutes to become usable after login.\nWhich is the BEST first step?",
+  "correct": [
+   "Disable unneeded startup apps"
+  ],
+  "wrong": [
+   "Add a second user account",
+   "Reinstall the keyboard driver",
+   "Defragment the SSD"
+  ],
+  "ex": "Fewer startup apps reduce load after login."
+ },
+ {
+  "q": "A technician reviews Task Manager's Performance tab.\nWhich resources does it show? (Choose two.)",
+  "correct": [
+   "CPU usage",
+   "Memory usage"
+  ],
+  "wrong": [
+   "File permissions",
+   "Wi-Fi password",
+   "Drive letters"
+  ],
+  "ex": "The Performance tab shows CPU, memory, disk, network, and GPU."
+ },
+ {
+  "q": "Which of the following describes a process that's \"Suspended\"?",
+  "correct": [
+   "Paused and not currently using any CPU time"
+  ],
+  "wrong": [
+   "Deleted from the drive by the OS",
+   "Encrypted by the operating system for safety",
+   "Running at the very top priority level"
+  ],
+  "ex": "Suspended processes are paused, often to save power."
+ },
+ {
+  "q": "A phone pauses apps in the background to save battery.\nWhich OS function is this?",
+  "correct": [
+   "Process management"
+  ],
+  "wrong": [
+   "Disk partitioning",
+   "File compression",
+   "Driver signing checks"
+  ],
+  "ex": "Mobile OSs suspend background apps to save resources."
+ },
+ {
+  "q": "Which of the following describes a \"Not Responding\" label in Windows?",
+  "correct": [
+   "It isn't handling input"
+  ],
+  "wrong": [
+   "The app has been uninstalled",
+   "The app has been updated",
+   "The app is printing a file"
+  ],
+  "ex": "The app's process is busy or stuck."
+ },
+ {
+  "q": "An app shows \"Not Responding\" for a few seconds while saving a large file, then recovers.\nWhich is the BEST action?",
+  "correct": [
+   "Wait briefly before ending it"
+  ],
+  "wrong": [
+   "End it immediately every time",
+   "Reinstall Windows right away",
+   "Unplug the computer"
+  ],
+  "ex": "Apps doing heavy work may recover. Ending them may lose data."
+ },
+ {
+  "q": "A technician explains why the OS manages tasks.\nWhich reasons are valid? (Choose two.)",
+  "correct": [
+   "Share limited CPU time",
+   "Keep the system responsive"
+  ],
+  "wrong": [
+   "Encrypt each process",
+   "Assign file permissions to users",
+   "Assign drive letters"
+  ],
+  "ex": "Task management shares resources and keeps the system responsive."
+ },
+ {
+  "q": "Which of the following BEST describes a batch job?",
+  "correct": [
+   "An unattended task run"
+  ],
+  "wrong": [
+   "A process waiting for input",
+   "A file of photos in a folder",
+   "A foreground app window"
+  ],
+  "ex": "Batch jobs run automatically, often on a schedule."
+ },
+ {
+  "q": "A payroll system processes all timesheets automatically at midnight.\nWhich BEST describes this?",
+  "correct": [
+   "A scheduled batch job"
+  ],
+  "wrong": [
+   "A manual login process",
+   "A device driver",
+   "A file extension"
+  ],
+  "ex": "Scheduled batch jobs run without user interaction."
+ },
+ {
+  "q": "Which of the following describes resource contention?",
+  "correct": [
+   "Tasks competing for the same limited resource"
+  ],
+  "wrong": [
+   "Several users who share the same password",
+   "Two files that have the same name",
+   "Two processes that have the same PID"
+  ],
+  "ex": "When tasks compete, the OS must share or queue access."
+ },
+ {
+  "q": "Two heavy apps both read from an old HDD, and everything slows down.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Disk contention"
+  ],
+  "wrong": [
+   "Too little RAM",
+   "A driver conflict",
+   "Network latency"
+  ],
+  "ex": "Competing disk access causes slowdowns, especially on HDDs."
+ },
+ {
+  "q": "Which Linux command shows processes in a static list?",
+  "correct": [
+   "ps"
+  ],
+  "wrong": [
+   "top -n live",
+   "cron",
+   "ls"
+  ],
+  "ex": "ps lists processes once. top updates continuously."
+ },
+ {
+  "q": "A Linux admin is managing processes.\nWhich commands are useful? (Choose two.)",
+  "correct": [
+   "top",
+   "ps"
+  ],
+  "wrong": [
+   "mkdir",
+   "touch",
+   "cp"
+  ],
+  "ex": "top and ps show running processes."
+ },
+ {
+  "q": "A Windows admin wants to list processes from the command line.\nWhich command is BEST?",
+  "correct": [
+   "tasklist"
+  ],
+  "wrong": [
+   "dir",
+   "copy",
+   "chkdsk /f"
+  ],
+  "ex": "tasklist lists running processes."
+ },
+ {
+  "q": "Which Windows command ends a process from the command line?",
+  "correct": [
+   "taskkill"
+  ],
+  "wrong": [
+   "tasklist",
+   "dir",
+   "cls"
+  ],
+  "ex": "taskkill ends processes by name or PID."
+ },
+ {
+  "q": "A stuck process \"app.exe\" must be closed by a script on many PCs.\nWhich command fits BEST?",
+  "correct": [
+   "taskkill /im app.exe"
+  ],
+  "wrong": [
+   "dir app.exe /s /b /a",
+   "copy app.exe d:\\apps",
+   "attrib app.exe /s"
+  ],
+  "ex": "taskkill can end a process by image name."
+ },
+ {
+  "q": "Which of the following describes a foreground task?",
+  "correct": [
+   "The app that the user is actively using"
+  ],
+  "wrong": [
+   "A service that runs with no window",
+   "A scheduled job that runs every night",
+   "A hidden system process in the background"
+  ],
+  "ex": "The foreground app receives user input."
+ },
+ {
+  "q": "An OS gives slightly more responsiveness to the window a user is typing in.\nWhich BEST explains this?",
+  "correct": [
+   "Foreground gets priority"
+  ],
+  "wrong": [
+   "Background apps are deleted",
+   "All other apps stop running",
+   "The driver runs the app"
+  ],
+  "ex": "Many OSs boost foreground tasks for responsiveness."
+ },
+ {
+  "q": "A student lists ways to reduce background tasks.\nWhich are effective? (Choose two.)",
+  "correct": [
+   "Disable startup apps",
+   "Close unused programs"
+  ],
+  "wrong": [
+   "Open more browser tabs",
+   "Add more desktop icons",
+   "Enable more services"
+  ],
+  "ex": "Fewer startup and open apps reduce background load."
+ },
+ {
+  "q": "Which of the following describes a background task?",
+  "correct": [
+   "Work with no window"
+  ],
+  "wrong": [
+   "A task shown full-screen",
+   "A task that uses no memory",
+   "A task that runs on printers"
+  ],
+  "ex": "Background tasks run without user interaction."
+ },
+ {
+  "q": "A cloud sync app uploads files while the user writes an essay.\nWhich BEST describes the sync app?",
+  "correct": [
+   "A background task"
+  ],
+  "wrong": [
+   "A foreground task",
+   "A device driver",
+   "A file system"
+  ],
+  "ex": "It works without user interaction."
+ },
+ {
+  "q": "Which of the following is NOT part of OS task management?",
+  "correct": [
+   "Picking a font"
+  ],
+  "wrong": [
+   "Starting processes",
+   "Scheduling CPU time",
+   "Ending processes"
+  ],
+  "ex": "Font choice is done inside an app."
+ },
+ {
+  "q": "A teacher's PC fan runs constantly, and Task Manager shows 100% CPU from one app.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Close or update it"
+  ],
+  "wrong": [
+   "Replace the CPU at once",
+   "Delete Windows files",
+   "Unplug the fan"
+  ],
+  "ex": "A runaway app often needs closing or updating."
+ },
+ {
+  "q": "Which of the following describes the OS's job when a process ends?",
+  "correct": [
+   "Freeing its resources"
+  ],
+  "wrong": [
+   "Deleting the user's documents",
+   "Uninstalling the program",
+   "Formatting the drive"
+  ],
+  "ex": "The OS reclaims memory and other resources."
+ },
+ {
+  "q": "A technician checks why a PC is slow.\nWhich Task Manager tabs help MOST? (Choose two.)",
+  "correct": [
+   "Processes",
+   "Performance"
+  ],
+  "wrong": [
+   "App history only",
+   "Users only",
+   "Services only"
+  ],
+  "ex": "Processes and Performance show what's using resources."
+ },
+ {
+  "q": "A laptop runs slowly only while a scheduled backup runs each afternoon.\nWhich change is BEST?",
+  "correct": [
+   "Back up after hours"
+  ],
+  "wrong": [
+   "Cancel all backups forever",
+   "Replace the hard drive",
+   "Lower the volume"
+  ],
+  "ex": "Rescheduling heavy tasks avoids work-hour slowdowns."
+ },
+ {
+  "q": "Which of the following BEST describes a thread?",
+  "correct": [
+   "A path within a process"
+  ],
+  "wrong": [
+   "A program stored on disk",
+   "A folder that stores logs",
+   "A scheduled task"
+  ],
+  "ex": "Threads let a process do several things at once."
+ },
+ {
+  "q": "A video converter uses all eight CPU cores at once.\nWhich feature MOST likely allows this?",
+  "correct": [
+   "Multithreading"
+  ],
+  "wrong": [
+   "File compression",
+   "Drive letters",
+   "Virtual memory"
+  ],
+  "ex": "Multithreaded apps split work across cores."
+ },
+ {
+  "q": "Which of the following BEST describes how the OS handles more processes than CPU cores?",
+  "correct": [
+   "It rapidly switches between them many times per second"
+  ],
+  "wrong": [
+   "It refuses to run any extra processes",
+   "It deletes the oldest processes that are running",
+   "It runs them only after a shutdown"
+  ],
+  "ex": "Time slicing gives the illusion of running all processes at once."
+ },
+ {
+  "q": "A school wants lab PCs to install updates only at 2 a.m. so classes aren't interrupted.\nWhich OS capability supports this?",
+  "correct": [
+   "Scheduled tasks"
+  ],
+  "wrong": [
+   "File extensions",
+   "Drive letters",
+   "Virtual memory"
+  ],
+  "ex": "Scheduling runs maintenance tasks at set times."
+ },
+ {
+  "q": "Which of the following describes ending a process tree?",
+  "correct": [
+   "Closing a parent and children"
+  ],
+  "wrong": [
+   "Deleting all folders on a drive",
+   "Removing all users from a PC",
+   "Formatting every partition"
+  ],
+  "ex": "Ending a process tree stops the parent and all child processes."
+ }
+]

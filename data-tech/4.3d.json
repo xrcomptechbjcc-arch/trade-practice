@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes an object in programming?",
+  "correct": [
+   "A bundle of data and behavior"
+  ],
+  "wrong": [
+   "A single number with no decimals",
+   "A comment that explains a program",
+   "A file that stores only images"
+  ],
+  "ex": "Objects combine properties (data) with methods (actions)."
+ },
+ {
+  "q": "Which of the following describes a property or attribute of an object?",
+  "correct": [
+   "Data that describes some characteristic of the object"
+  ],
+  "wrong": [
+   "An action that the object can perform",
+   "A loop that runs inside the object's code",
+   "A printer that is attached to the object"
+  ],
+  "ex": "A car object might have color and speed properties."
+ },
+ {
+  "q": "Which of the following describes a method of an object?",
+  "correct": [
+   "An action the object can perform"
+  ],
+  "wrong": [
+   "A value that describes the object",
+   "A file the object is saved in",
+   "A comment written about the object"
+  ],
+  "ex": "A car object might have start() and stop() methods."
+ },
+ {
+  "q": "A program has a Dog object with name and breed, plus a bark() action.\nWhich is a method?",
+  "correct": [
+   "bark()"
+  ],
+  "wrong": [
+   "name",
+   "breed",
+   "Dog class"
+  ],
+  "ex": "bark() is an action, so it's a method."
+ },
+ {
+  "q": "A Student object stores name, gradeLevel, and GPA.\nWhich BEST describes name, gradeLevel, and GPA?",
+  "correct": [
+   "Properties"
+  ],
+  "wrong": [
+   "Methods",
+   "Loop counters",
+   "Comments"
+  ],
+  "ex": "They describe the object, so they're properties."
+ },
+ {
+  "q": "A student designs a Car object.\nWhich are likely properties? (Choose two.)",
+  "correct": [
+   "color",
+   "model"
+  ],
+  "wrong": [
+   "accelerate()",
+   "brake()",
+   "honk()"
+  ],
+  "ex": "Color and model describe the car. Actions are methods."
+ },
+ {
+  "q": "A student designs a BankAccount object.\nWhich are likely methods? (Choose two.)",
+  "correct": [
+   "deposit()",
+   "withdraw()"
+  ],
+  "wrong": [
+   "balance",
+   "accountNumber",
+   "ownerName"
+  ],
+  "ex": "Deposit and withdraw are actions."
+ },
+ {
+  "q": "Which of the following describes a class?",
+  "correct": [
+   "A blueprint used to create objects of one type"
+  ],
+  "wrong": [
+   "A room where students go to learn",
+   "A single object that has no data",
+   "A loop that repeats a block of code"
+  ],
+  "ex": "Classes define the properties and methods objects will have."
+ },
+ {
+  "q": "A program uses one Employee class to create objects for 200 workers.\nWhich BEST describes each worker's object?",
+  "correct": [
+   "An instance of the class"
+  ],
+  "wrong": [
+   "A copy of the compiler",
+   "A comment in the code",
+   "A separate programming language"
+  ],
+  "ex": "Each object is an instance of the class."
+ },
+ {
+  "q": "Which of the following describes an instance?",
+  "correct": [
+   "One object of a class"
+  ],
+  "wrong": [
+   "A brief moment in time only",
+   "A type of loop counter",
+   "A file extension"
+  ],
+  "ex": "Each instance has its own property values."
+ },
+ {
+  "q": "Which of the following describes dot notation?",
+  "correct": [
+   "Accessing members like car.color"
+  ],
+  "wrong": [
+   "Writing numbers with decimals only",
+   "Ending sentences in comments",
+   "Separating file names from folders"
+  ],
+  "ex": "The dot accesses an object's properties and methods."
+ },
+ {
+  "q": "A program uses student.name to read a student's name.\nWhich feature is used?",
+  "correct": [
+   "Dot notation"
+  ],
+  "wrong": [
+   "A while loop",
+   "A constant",
+   "An array index"
+  ],
+  "ex": "Dot notation accesses the name property."
+ },
+ {
+  "q": "Which of the following describes encapsulation?",
+  "correct": [
+   "Bundling data with methods and hiding the internal details"
+  ],
+  "wrong": [
+   "Encrypting every file stored on a drive",
+   "Putting the code into a capsule file",
+   "Removing all of the methods from objects"
+  ],
+  "ex": "Encapsulation protects an object's internal data."
+ },
+ {
+  "q": "A BankAccount object lets code change its balance only through deposit() and withdraw().\nWhich principle does this show?",
+  "correct": [
+   "Encapsulation"
+  ],
+  "wrong": [
+   "Recursion",
+   "Overflow",
+   "Concatenation"
+  ],
+  "ex": "Data is protected behind methods."
+ },
+ {
+  "q": "Which of the following describes inheritance?",
+  "correct": [
+   "A class reusing the code of a parent class"
+  ],
+  "wrong": [
+   "Copying files over to a new drive",
+   "Passing money down to relatives in a will",
+   "Deleting a parent class from the code"
+  ],
+  "ex": "Child classes inherit from parent classes."
+ },
+ {
+  "q": "A Truck class reuses everything from a Vehicle class and adds a cargoCapacity property.\nWhich concept is this?",
+  "correct": [
+   "Inheritance"
+  ],
+  "wrong": [
+   "Encryption",
+   "Iteration",
+   "Compilation"
+  ],
+  "ex": "Truck inherits from Vehicle."
+ },
+ {
+  "q": "A student lists object-oriented concepts.\nWhich are OOP concepts? (Choose two.)",
+  "correct": [
+   "Inheritance",
+   "Encapsulation"
+  ],
+  "wrong": [
+   "Defragmentation",
+   "Partitioning",
+   "Overclocking"
+  ],
+  "ex": "Inheritance and encapsulation are core OOP ideas."
+ },
+ {
+  "q": "Which of the following describes polymorphism?",
+  "correct": [
+   "Same call, varied behavior"
+  ],
+  "wrong": [
+   "One class per file",
+   "Hiding data in a class",
+   "Copying code between classes"
+  ],
+  "ex": "Different objects can respond to the same method in their own way."
+ },
+ {
+  "q": "Dog and Cat objects both have speak(), but one barks and one meows.\nWhich concept is this?",
+  "correct": [
+   "Polymorphism"
+  ],
+  "wrong": [
+   "Encapsulation only",
+   "Overflow",
+   "Casting"
+  ],
+  "ex": "The same method name behaves differently."
+ },
+ {
+  "q": "Which of the following describes a constructor?",
+  "correct": [
+   "A special method that sets up each new object"
+  ],
+  "wrong": [
+   "A worker who builds houses for a living",
+   "A function that deletes objects from memory",
+   "A comment at the top of a file"
+  ],
+  "ex": "Constructors initialize properties when objects are created."
+ },
+ {
+  "q": "Creating new Student(\"Ana\", 10) sets the name and grade immediately.\nWhich method handles this?",
+  "correct": [
+   "The constructor"
+  ],
+  "wrong": [
+   "The destructor method",
+   "A for loop",
+   "A named constant"
+  ],
+  "ex": "Constructors set initial values."
+ },
+ {
+  "q": "Which of the following describes a parent (base) class?",
+  "correct": [
+   "A class that other classes inherit from and extend"
+  ],
+  "wrong": [
+   "A class that is meant for parents only",
+   "A class that has no properties at all",
+   "A class that can't be used anywhere"
+  ],
+  "ex": "Base classes provide shared features."
+ },
+ {
+  "q": "A student compares classes and objects.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "A class is a blueprint",
+   "An object is an instance"
+  ],
+  "wrong": [
+   "An object is a blueprint",
+   "A class is always one object",
+   "They are unrelated"
+  ],
+  "ex": "Classes define; objects are created from them."
+ },
+ {
+  "q": "Which of the following describes a getter method?",
+  "correct": [
+   "A method that returns a property"
+  ],
+  "wrong": [
+   "A method that deletes a property",
+   "A method that prints the class",
+   "A method that renames files"
+  ],
+  "ex": "Getters read values, like getName()."
+ },
+ {
+  "q": "Which of the following describes a setter method?",
+  "correct": [
+   "A method that changes a property"
+  ],
+  "wrong": [
+   "A method that reads a property only",
+   "A method that compiles code",
+   "A method that formats drives"
+  ],
+  "ex": "Setters update values, often with validation."
+ },
+ {
+  "q": "A setter rejects a negative value for an age property.\nWhich benefit does this show?",
+  "correct": [
+   "Data validation"
+  ],
+  "wrong": [
+   "Faster compiling",
+   "Inheritance",
+   "Polymorphism"
+  ],
+  "ex": "Setters can protect data from bad values."
+ },
+ {
+  "q": "Which of the following describes object-oriented programming (OOP)?",
+  "correct": [
+   "Organizing code around objects"
+  ],
+  "wrong": [
+   "Organizing code into one long file",
+   "Writing code with no structure",
+   "Using only global variables"
+  ],
+  "ex": "OOP models programs as interacting objects."
+ },
+ {
+  "q": "A game models players, enemies, and items as separate classes with their own data and actions.\nWhich approach is this?",
+  "correct": [
+   "OOP"
+  ],
+  "wrong": [
+   "Assembly",
+   "Markup",
+   "Queries"
+  ],
+  "ex": "The program is organized around objects."
+ },
+ {
+  "q": "A student lists OOP languages.\nWhich commonly support OOP? (Choose two.)",
+  "correct": [
+   "Java",
+   "C#"
+  ],
+  "wrong": [
+   "HTML",
+   "CSS",
+   "SQL"
+  ],
+  "ex": "Java and C# are object-oriented."
+ },
+ {
+  "q": "Which of the following describes an object's state?",
+  "correct": [
+   "Its current values"
+  ],
+  "wrong": [
+   "The state it was made in",
+   "The OS it runs on",
+   "The printer it uses"
+  ],
+  "ex": "State is the data an object holds now."
+ },
+ {
+  "q": "A Light object's isOn property changes from false to true when turnOn() runs.\nWhat changed?",
+  "correct": [
+   "The object's state"
+  ],
+  "wrong": [
+   "The object's class",
+   "The language",
+   "The compiler"
+  ],
+  "ex": "Methods can change state."
+ },
+ {
+  "q": "Which of the following describes private members?",
+  "correct": [
+   "Hidden properties"
+  ],
+  "wrong": [
+   "Properties visible to everyone",
+   "Properties stored on paper",
+   "Properties printed in reports"
+  ],
+  "ex": "Private members support encapsulation."
+ },
+ {
+  "q": "Outside code can't directly change an object's password property.\nWhich access level is MOST likely used?",
+  "correct": [
+   "Private"
+  ],
+  "wrong": [
+   "Public",
+   "Global",
+   "Static only"
+  ],
+  "ex": "Private hides the property."
+ },
+ {
+  "q": "Which of the following is NOT typically part of an object?",
+  "correct": [
+   "A cable"
+  ],
+  "wrong": [
+   "Properties",
+   "Methods",
+   "State"
+  ],
+  "ex": "Objects are software constructs."
+ },
+ {
+  "q": "A student designs a Book class.\nWhich are reasonable properties? (Choose two.)",
+  "correct": [
+   "title",
+   "author"
+  ],
+  "wrong": [
+   "borrow()",
+   "returnBook()",
+   "renew()"
+  ],
+  "ex": "Title and author describe the book."
+ },
+ {
+  "q": "A Book class has borrow(), returnBook(), and renew().\nWhich BEST describes these?",
+  "correct": [
+   "Methods"
+  ],
+  "wrong": [
+   "Properties",
+   "Constants",
+   "Arrays"
+  ],
+  "ex": "They are actions."
+ },
+ {
+  "q": "Which of the following describes an attribute compared to a method?",
+  "correct": [
+   "Attribute is data; method is action"
+  ],
+  "wrong": [
+   "Attribute is action; method is data",
+   "Both are comments",
+   "Both are files"
+  ],
+  "ex": "Attributes describe; methods do."
+ },
+ {
+  "q": "A developer adds a new subclass that changes how a parent's draw() method works.\nWhich technique is this?",
+  "correct": [
+   "Method overriding"
+  ],
+  "wrong": [
+   "Variable overflow",
+   "String concatenation",
+   "Disk partitioning"
+  ],
+  "ex": "Overriding replaces inherited behavior."
+ },
+ {
+  "q": "Which of the following describes a JSON object?",
+  "correct": [
+   "Key/value pairs"
+  ],
+  "wrong": [
+   "A compiled program file",
+   "A CPU instruction",
+   "A printer setting"
+  ],
+  "ex": "JSON objects look like {\"name\":\"Ana\"}."
+ },
+ {
+  "q": "An API returns {\"city\":\"Dallas\",\"temp\":72}.\nWhich BEST describes \"city\" and \"temp\"?",
+  "correct": [
+   "Properties"
+  ],
+  "wrong": [
+   "Methods",
+   "Loop counters",
+   "Comments"
+  ],
+  "ex": "They are keys holding property values."
+ },
+ {
+  "q": "A student explains why OOP helps large projects.\nWhich reasons are valid? (Choose two.)",
+  "correct": [
+   "Reuse by inheritance",
+   "Clear organization"
+  ],
+  "wrong": [
+   "No need for testing",
+   "No need for variables",
+   "Programs run without a CPU"
+  ],
+  "ex": "OOP improves reuse and organization."
+ },
+ {
+  "q": "Which of the following describes \"this\" or \"self\" in OOP?",
+  "correct": [
+   "A reference to the current object inside a method"
+  ],
+  "wrong": [
+   "A reference to the computer it runs on",
+   "A reference to the user of the program",
+   "A reference to the printer that is used"
+  ],
+  "ex": "this/self refers to the object running the method."
+ },
+ {
+  "q": "Inside a method, self.balance is updated.\nWhose balance changes?",
+  "correct": [
+   "This object's"
+  ],
+  "wrong": [
+   "Every object's",
+   "No object's",
+   "The class file's"
+  ],
+  "ex": "self refers to the current instance."
+ },
+ {
+  "q": "Which of the following BEST summarizes objects?",
+  "correct": [
+   "Data plus actions"
+  ],
+  "wrong": [
+   "Only numbers",
+   "Only text",
+   "Only true/false values"
+  ],
+  "ex": "Objects combine properties and methods."
+ },
+ {
+  "q": "A smart thermostat app models the device with properties like targetTemp and methods like setTemp().\nWhich approach is used?",
+  "correct": [
+   "Object modeling"
+  ],
+  "wrong": [
+   "Assembly coding",
+   "Markup",
+   "Query writing"
+  ],
+  "ex": "The device is represented as an object."
+ },
+ {
+  "q": "Which of the following describes a static property?",
+  "correct": [
+   "Shared by a class"
+  ],
+  "wrong": [
+   "Unique to one object only",
+   "Changed by a printer",
+   "Stored in a comment"
+  ],
+  "ex": "Static members belong to the class."
+ },
+ {
+  "q": "A class tracks how many Student objects have been created in total.\nWhich property type fits BEST?",
+  "correct": [
+   "A static (class) property"
+  ],
+  "wrong": [
+   "A private instance property",
+   "A local loop variable",
+   "A comment"
+  ],
+  "ex": "A shared counter belongs to the class."
+ },
+ {
+  "q": "A student matches OOP terms.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Class: blueprint",
+   "Method: action"
+  ],
+  "wrong": [
+   "Property: action",
+   "Object: comment",
+   "Method: data only"
+  ],
+  "ex": "Classes are blueprints; methods are actions."
+ },
+ {
+  "q": "Which of the following describes creating an object?",
+  "correct": [
+   "Instantiation"
+  ],
+  "wrong": [
+   "Compiling",
+   "Formatting",
+   "Printing"
+  ],
+  "ex": "Instantiation creates a new object."
+ },
+ {
+  "q": "A school app has a Course class. The app creates separate objects for Biology and Algebra.\nWhich BEST describes Biology and Algebra?",
+  "correct": [
+   "Instances"
+  ],
+  "wrong": [
+   "Methods",
+   "Constants",
+   "Loops"
+  ],
+  "ex": "Each course object is an instance of Course."
+ }
+]

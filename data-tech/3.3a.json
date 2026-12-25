@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which type of software is BEST for writing a formatted letter or report?",
+  "correct": [
+   "Word processor"
+  ],
+  "wrong": [
+   "Spreadsheet application",
+   "Presentation software",
+   "Diagramming software"
+  ],
+  "ex": "Word processors like Word or Google Docs create formatted text documents."
+ },
+ {
+  "q": "Which type of software is BEST for calculating budgets with formulas?",
+  "correct": [
+   "Spreadsheet"
+  ],
+  "wrong": [
+   "Word processor app",
+   "Presentation slideshow app",
+   "Video conferencing app"
+  ],
+  "ex": "Spreadsheets organize numbers in cells and calculate with formulas."
+ },
+ {
+  "q": "Which type of software is BEST for creating slides for a class talk?",
+  "correct": [
+   "Presentation software"
+  ],
+  "wrong": [
+   "Spreadsheet software",
+   "Database server software",
+   "Disk management software"
+  ],
+  "ex": "Presentation apps like PowerPoint or Google Slides create slide decks."
+ },
+ {
+  "q": "Which type of software is BEST for drawing a network diagram or flowchart?",
+  "correct": [
+   "Visual diagramming software"
+  ],
+  "wrong": [
+   "A spreadsheet without charts",
+   "A plain-text editor only",
+   "An email client program"
+  ],
+  "ex": "Diagramming tools like Visio or draw.io create flowcharts and network maps."
+ },
+ {
+  "q": "A teacher needs to track 30 students' test scores and calculate class averages automatically.\nWhich software is BEST?",
+  "correct": [
+   "A spreadsheet"
+  ],
+  "wrong": [
+   "A word processor",
+   "A presentation app",
+   "A diagramming tool"
+  ],
+  "ex": "Spreadsheet formulas such as AVERAGE calculate results automatically."
+ },
+ {
+  "q": "A technician must show how data moves through a network to a manager using shapes and arrows.\nWhich software is BEST?",
+  "correct": [
+   "A diagram tool"
+  ],
+  "wrong": [
+   "A spreadsheet",
+   "A web browser",
+   "An email client"
+  ],
+  "ex": "Diagramming tools create clear visual flows."
+ },
+ {
+  "q": "A student lists productivity software types.\nWhich are productivity applications? (Choose two.)",
+  "correct": [
+   "Word processor",
+   "Spreadsheet"
+  ],
+  "wrong": [
+   "Device driver",
+   "Firmware update",
+   "BIOS setup"
+  ],
+  "ex": "Word processors and spreadsheets are productivity software."
+ },
+ {
+  "q": "Which file extension is MOST likely a word processing document?",
+  "correct": [
+   ".docx"
+  ],
+  "wrong": [
+   ".xlsx",
+   ".pptx",
+   ".vsdx"
+  ],
+  "ex": ".docx is a Word document. .xlsx is Excel, .pptx is PowerPoint, and .vsdx is Visio."
+ },
+ {
+  "q": "Which of the following is a spreadsheet formula that adds a range of cells?",
+  "correct": [
+   "=SUM(A1:A10)"
+  ],
+  "wrong": [
+   "=PRINT(A1:A10)",
+   "=SAVE(A1:A10)",
+   "=COPY(A1:A10)"
+  ],
+  "ex": "SUM adds the values in a range."
+ },
+ {
+  "q": "A spreadsheet total is wrong because one cell contains a number typed as text.\nWhich is the BEST fix?",
+  "correct": [
+   "Convert the cell to a number"
+  ],
+  "wrong": [
+   "Change the font color to red",
+   "Make the column wider",
+   "Apply bold formatting"
+  ],
+  "ex": "Numbers stored as text aren't included in calculations."
+ },
+ {
+  "q": "Which of the following describes a spreadsheet cell reference like B4?",
+  "correct": [
+   "Column B and row 4 in the sheet"
+  ],
+  "wrong": [
+   "Row B and column 4 in the sheet",
+   "Slide B and page 4 in the deck",
+   "Page B and line 4 in the document"
+  ],
+  "ex": "Cells are named by column letter and row number."
+ },
+ {
+  "q": "A student uses a word processor.\nWhich features are typical? (Choose two.)",
+  "correct": [
+   "Spell check",
+   "Page styles"
+  ],
+  "wrong": [
+   "Pivot tables",
+   "Slide transitions",
+   "Formula auditing"
+  ],
+  "ex": "Word processors offer spell check, styles, and page layout."
+ },
+ {
+  "q": "A manager wants a chart of monthly sales that updates automatically when numbers change.\nWhich software is BEST?",
+  "correct": [
+   "A spreadsheet"
+  ],
+  "wrong": [
+   "A word processor",
+   "A diagramming tool",
+   "An email client"
+  ],
+  "ex": "Spreadsheet charts update when their data changes."
+ },
+ {
+  "q": "Which of the following BEST describes a template?",
+  "correct": [
+   "A pre-made file used as a starting point"
+  ],
+  "wrong": [
+   "A backup copy of an older document",
+   "A virus that hides inside a file",
+   "A driver used by an office printer"
+  ],
+  "ex": "Templates provide layouts and formatting to reuse."
+ },
+ {
+  "q": "A school sends the same certificate design to 200 students with different names.\nWhich feature is BEST?",
+  "correct": [
+   "Mail merge"
+  ],
+  "wrong": [
+   "Slide transitions",
+   "Pivot tables",
+   "Spell check"
+  ],
+  "ex": "Mail merge combines a template with a list of names."
+ },
+ {
+  "q": "Which of the following describes a slide master in presentation software?",
+  "correct": [
+   "A layout that controls the look of all slides"
+  ],
+  "wrong": [
+   "The first slide in every presentation deck",
+   "The speaker's private notes for each slide",
+   "An animation applied to just one slide"
+  ],
+  "ex": "The slide master sets common layout, fonts, and colors."
+ },
+ {
+  "q": "A presenter wants the school logo on every slide without adding it 40 times.\nWhich feature is BEST?",
+  "correct": [
+   "Slide master"
+  ],
+  "wrong": [
+   "Speaker notes",
+   "Spell check",
+   "Mail merge"
+  ],
+  "ex": "Adding the logo to the master places it on all slides."
+ },
+ {
+  "q": "A presenter prepares a talk.\nWhich presentation features help? (Choose two.)",
+  "correct": [
+   "Speaker notes",
+   "Presenter view"
+  ],
+  "wrong": [
+   "Pivot tables",
+   "Mail merge fields",
+   "Formula bar"
+  ],
+  "ex": "Speaker notes and presenter view support delivery."
+ },
+ {
+  "q": "Which of the following describes speaker notes?",
+  "correct": [
+   "Notes only the presenter sees"
+  ],
+  "wrong": [
+   "Text shown in large font to all",
+   "Comments from the audience",
+   "Slide transition settings"
+  ],
+  "ex": "Speaker notes help presenters without showing on the main screen."
+ },
+ {
+  "q": "Which of the following BEST describes visual diagramming software?",
+  "correct": [
+   "Tools for drawing flowcharts and network diagrams"
+  ],
+  "wrong": [
+   "Software for writing long essays and reports",
+   "Software used to calculate the weekly payroll",
+   "Software used for sending and receiving emails"
+  ],
+  "ex": "Diagramming software draws flowcharts, org charts, and network maps."
+ },
+ {
+  "q": "A technician lists visual diagramming tools.\nWhich are diagramming tools? (Choose two.)",
+  "correct": [
+   "Microsoft Visio",
+   "draw.io"
+  ],
+  "wrong": [
+   "Microsoft Excel only",
+   "Outlook",
+   "Notepad"
+  ],
+  "ex": "Visio and draw.io are diagramming tools."
+ },
+ {
+  "q": "A team must document the steps for handling help desk tickets as a flowchart.\nWhich software is BEST?",
+  "correct": [
+   "A diagram app"
+  ],
+  "wrong": [
+   "A spreadsheet",
+   "An email client",
+   "A word processor"
+  ],
+  "ex": "Flowcharts are made in diagramming tools."
+ },
+ {
+  "q": "Which of the following is MOST likely saved as .pptx?",
+  "correct": [
+   "A slide deck"
+  ],
+  "wrong": [
+   "A spreadsheet",
+   "A letter",
+   "A flowchart"
+  ],
+  "ex": ".pptx is the PowerPoint format."
+ },
+ {
+  "q": "Which of the following describes \"Track Changes\" in a word processor?",
+  "correct": [
+   "Recording edits for review"
+  ],
+  "wrong": [
+   "Deleting all old versions",
+   "Changing all fonts at once",
+   "Locking the document"
+  ],
+  "ex": "Track Changes shows edits so others can accept or reject them."
+ },
+ {
+  "q": "A teacher wants to see exactly what a student editor changed in her essay.\nWhich feature should be turned on?",
+  "correct": [
+   "Track Changes"
+  ],
+  "wrong": [
+   "Mail merge",
+   "Slide master view",
+   "Pivot tables"
+  ],
+  "ex": "Track Changes marks every edit."
+ },
+ {
+  "q": "A student builds a budget spreadsheet.\nWhich features help? (Choose two.)",
+  "correct": [
+   "Formulas",
+   "Charts"
+  ],
+  "wrong": [
+   "Slide transitions",
+   "Speaker notes",
+   "Mail merge envelopes"
+  ],
+  "ex": "Formulas calculate totals, and charts show trends."
+ },
+ {
+  "q": "Which of the following describes a function like AVERAGE in a spreadsheet?",
+  "correct": [
+   "A built-in calculation"
+  ],
+  "wrong": [
+   "A cell formatting style",
+   "A data validation rule",
+   "A chart type"
+  ],
+  "ex": "Functions are built-in formulas such as SUM, AVERAGE, and COUNT."
+ },
+ {
+  "q": "A user copies a formula from C2 down to C3, and the cell references change automatically.\nWhich BEST explains this?",
+  "correct": [
+   "Relative references"
+  ],
+  "wrong": [
+   "Absolute references",
+   "Mail merge fields",
+   "Slide masters"
+  ],
+  "ex": "Relative references adjust when copied."
+ },
+ {
+  "q": "Which reference stays the same when a formula is copied?",
+  "correct": [
+   "$A$1"
+  ],
+  "wrong": [
+   "A1",
+   "#A#1",
+   "@A@1"
+  ],
+  "ex": "Dollar signs make an absolute reference."
+ },
+ {
+  "q": "A tax rate is in cell F1, and every row's formula must use it after copying.\nWhich reference should the formula use?",
+  "correct": [
+   "$F$1"
+  ],
+  "wrong": [
+   "F1",
+   "#F#1",
+   "@F@1"
+  ],
+  "ex": "An absolute reference keeps pointing to F1."
+ },
+ {
+  "q": "Which of the following describes sorting in a spreadsheet?",
+  "correct": [
+   "Ordering rows by a column"
+  ],
+  "wrong": [
+   "Deleting every other row",
+   "Merging all cells together",
+   "Printing only one column"
+  ],
+  "ex": "Sorting arranges data alphabetically or numerically."
+ },
+ {
+  "q": "Which of the following describes filtering in a spreadsheet?",
+  "correct": [
+   "Showing only the rows that match chosen criteria"
+  ],
+  "wrong": [
+   "Deleting every blank row in the sheet",
+   "Sorting the rows from A to Z",
+   "Saving the whole file as a PDF"
+  ],
+  "ex": "Filters hide rows that don't meet criteria."
+ },
+ {
+  "q": "A manager reviews a large sales list.\nWhich spreadsheet tools help analyze it? (Choose two.)",
+  "correct": [
+   "Filters",
+   "Pivot tables"
+  ],
+  "wrong": [
+   "Speaker notes",
+   "Slide transitions",
+   "Spell check only"
+  ],
+  "ex": "Filters and pivot tables summarize and narrow data."
+ },
+ {
+  "q": "A user wants to send a report that looks the same on any device and can't be easily edited.\nWhich format is BEST?",
+  "correct": [
+   "PDF"
+  ],
+  "wrong": [
+   "DOCX",
+   "TXT",
+   "CSV"
+  ],
+  "ex": "PDFs keep layout consistent and aren't easily edited."
+ },
+ {
+  "q": "Which of the following describes a CSV file?",
+  "correct": [
+   "A plain-text file with comma-separated values"
+  ],
+  "wrong": [
+   "A slide deck with animations",
+   "A compressed archive file",
+   "A spreadsheet with macros"
+  ],
+  "ex": "CSV files store table data as plain text."
+ },
+ {
+  "q": "A teacher exports grades from one system to import into another.\nWhich file format is MOST commonly used for this?",
+  "correct": [
+   "CSV"
+  ],
+  "wrong": [
+   "PPTX",
+   "MP3",
+   "PNG"
+  ],
+  "ex": "CSV is a simple, widely supported data exchange format."
+ },
+ {
+  "q": "Which of the following describes a productivity suite?",
+  "correct": [
+   "A bundle of office apps sold or licensed together"
+  ],
+  "wrong": [
+   "A single game app for mobile phones",
+   "A set of device drivers for printers",
+   "A cloud storage plan for one user"
+  ],
+  "ex": "Suites like Microsoft 365 or Google Workspace bundle office apps."
+ },
+ {
+  "q": "A student lists productivity suites.\nWhich are productivity suites? (Choose two.)",
+  "correct": [
+   "Microsoft 365",
+   "Google Workspace"
+  ],
+  "wrong": [
+   "Windows Defender",
+   "Task Manager",
+   "Device Manager"
+  ],
+  "ex": "Microsoft 365 and Google Workspace are office suites."
+ },
+ {
+  "q": "A nonprofit needs free office software to write letters and make spreadsheets.\nWhich option is BEST?",
+  "correct": [
+   "LibreOffice"
+  ],
+  "wrong": [
+   "Windows Server",
+   "Task Scheduler",
+   "Device Manager"
+  ],
+  "ex": "LibreOffice is a free, open-source office suite."
+ },
+ {
+  "q": "Which of the following describes autosave?",
+  "correct": [
+   "Saving work automatically"
+  ],
+  "wrong": [
+   "Deleting work automatically",
+   "Printing work automatically",
+   "Emailing work automatically"
+  ],
+  "ex": "Autosave reduces lost work if an app crashes."
+ },
+ {
+  "q": "A user's laptop crashed, and she lost two hours of work in a document.\nWhich feature would BEST prevent this next time?",
+  "correct": [
+   "Autosave"
+  ],
+  "wrong": [
+   "Mail merge",
+   "Slide master",
+   "Pivot table"
+  ],
+  "ex": "Autosave keeps recent changes saved."
+ },
+ {
+  "q": "Which of the following describes word wrap?",
+  "correct": [
+   "Text flowing to a new line"
+  ],
+  "wrong": [
+   "Text wrapping around a gift",
+   "Text deleted at line ends",
+   "Text printed on both sides"
+  ],
+  "ex": "Word wrap flows text to the next line."
+ },
+ {
+  "q": "A student formats a research paper.\nWhich word processor features help? (Choose two.)",
+  "correct": [
+   "Heading styles",
+   "Table of contents"
+  ],
+  "wrong": [
+   "Pivot tables",
+   "Slide transitions",
+   "Formula bar"
+  ],
+  "ex": "Styles and a table of contents organize long documents."
+ },
+ {
+  "q": "A report needs a table of contents that updates when headings change.\nWhich should be used for headings?",
+  "correct": [
+   "Heading styles"
+  ],
+  "wrong": [
+   "Bold text only",
+   "Larger font only",
+   "Different colors only"
+  ],
+  "ex": "Tables of contents are built from heading styles."
+ },
+ {
+  "q": "Which of the following is NOT typically a productivity application?",
+  "correct": [
+   "A device driver"
+  ],
+  "wrong": [
+   "A word processor",
+   "A spreadsheet",
+   "A presentation app"
+  ],
+  "ex": "Drivers are system software."
+ },
+ {
+  "q": "A presenter wants smooth movement between slides.\nWhich feature should she add?",
+  "correct": [
+   "Transitions"
+  ],
+  "wrong": [
+   "Formulas",
+   "Data filters",
+   "Mail merge"
+  ],
+  "ex": "Transitions animate the change between slides."
+ },
+ {
+  "q": "Which of the following describes an animation in presentation software?",
+  "correct": [
+   "Motion effects added to an object on a slide"
+  ],
+  "wrong": [
+   "A change to the formulas in a spreadsheet",
+   "A new paragraph style in a document",
+   "A tracked change in a word document"
+  ],
+  "ex": "Animations move or reveal objects on slides."
+ },
+ {
+  "q": "A student's slides have so many animations that the audience gets distracted.\nWhich is the BEST advice?",
+  "correct": [
+   "Use fewer animations"
+  ],
+  "wrong": [
+   "Add more sound effects",
+   "Use more fonts",
+   "Add more colors"
+  ],
+  "ex": "Simple, purposeful animations keep focus on the content."
+ },
+ {
+  "q": "Which of the following file formats is MOST likely a diagram file?",
+  "correct": [
+   ".vsdx"
+  ],
+  "wrong": [
+   ".xlsx",
+   ".docx",
+   ".mp3"
+  ],
+  "ex": ".vsdx is a Visio diagram format."
+ },
+ {
+  "q": "A teacher wants students to compare two sets of lab data side by side in rows and columns and graph the results.\nWhich software is BEST?",
+  "correct": [
+   "A spreadsheet"
+  ],
+  "wrong": [
+   "A diagram tool",
+   "A word processor",
+   "A web browser"
+  ],
+  "ex": "Spreadsheets organize data in tables and create charts."
+ }
+]

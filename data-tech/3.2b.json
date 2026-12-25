@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes disk management by the OS?",
+  "correct": [
+   "Organizing storage space"
+  ],
+  "wrong": [
+   "Organizing the desktop icons",
+   "Managing running processes",
+   "Allocating RAM to apps"
+  ],
+  "ex": "The OS manages partitions, volumes, file systems, and space on drives."
+ },
+ {
+  "q": "Which of the following describes a partition in OS disk management?",
+  "correct": [
+   "A section of a physical drive treated as separate"
+  ],
+  "wrong": [
+   "A folder that sits on the desktop",
+   "A file that sits in the Recycle Bin",
+   "A whole physical disk drive by itself"
+  ],
+  "ex": "Partitions divide a physical drive into separate areas that can each have a file system."
+ },
+ {
+  "q": "A technician installs a new blank SSD. It shows in Disk Management as \"Unallocated\" and doesn't appear in File Explorer.\nWhich steps are needed?",
+  "correct": [
+   "Create and format a volume"
+  ],
+  "wrong": [
+   "Defragment the empty drive",
+   "Install a driver",
+   "Run Disk Cleanup"
+  ],
+  "ex": "The drive needs a partition/volume and a file system before use."
+ },
+ {
+  "q": "Which of the following describes formatting a drive?",
+  "correct": [
+   "Setting up a file system on the drive"
+  ],
+  "wrong": [
+   "Copying every file over to the cloud",
+   "Cleaning the dust off the drive's case",
+   "Adding more storage capacity to the drive"
+  ],
+  "ex": "Formatting prepares a partition with a file system and erases its existing file index."
+ },
+ {
+  "q": "A user wants to format a USB drive that holds old class files.\nWhat will MOST likely happen to the files?",
+  "correct": [
+   "They'll be erased"
+  ],
+  "wrong": [
+   "They'll be compressed",
+   "They'll be encrypted",
+   "They'll be backed up automatically"
+  ],
+  "ex": "Formatting erases the file system's record of files. Back up first."
+ },
+ {
+  "q": "A technician is using Windows Disk Management.\nWhich tasks can it perform? (Choose two.)",
+  "correct": [
+   "Create partitions",
+   "Assign drive letters"
+  ],
+  "wrong": [
+   "Update graphics drivers",
+   "Edit file permissions",
+   "Run disk cleanup"
+  ],
+  "ex": "Disk Management creates, formats, resizes, and assigns letters to volumes."
+ },
+ {
+  "q": "Which of the following describes a drive letter?",
+  "correct": [
+   "A label like C: for a volume"
+  ],
+  "wrong": [
+   "The brand name of the drive",
+   "The drive's file system type",
+   "The drive's serial number"
+  ],
+  "ex": "Windows assigns letters such as C: and D: to volumes."
+ },
+ {
+  "q": "An external drive keeps getting a different letter each time, breaking a backup script.\nWhich is the BEST fix?",
+  "correct": [
+   "Assign the external drive a fixed drive letter"
+  ],
+  "wrong": [
+   "Reformat the external drive once every week",
+   "Use a different USB cable for the drive",
+   "Disable the backup script on the PC"
+  ],
+  "ex": "Assigning a specific letter in Disk Management keeps it consistent."
+ },
+ {
+  "q": "Which partition style supports drives larger than 2 TB and many partitions?",
+  "correct": [
+   "GPT"
+  ],
+  "wrong": [
+   "MBR",
+   "FAT",
+   "CDFS"
+  ],
+  "ex": "GPT supports very large drives and up to 128 partitions in Windows. MBR is limited to 2 TB."
+ },
+ {
+  "q": "Which of the following is a limit of MBR partitioning?",
+  "correct": [
+   "About 2 TB maximum drive size"
+  ],
+  "wrong": [
+   "No support for any partitions",
+   "Works only on macOS computers",
+   "Requires a fiber connection"
+  ],
+  "ex": "MBR supports up to about 2 TB and four primary partitions."
+ },
+ {
+  "q": "A technician installs a 4 TB drive, but only 2 TB is usable with MBR.\nWhich change is BEST?",
+  "correct": [
+   "Convert to GPT"
+  ],
+  "wrong": [
+   "Use FAT32",
+   "Add a partition",
+   "Defragment it"
+  ],
+  "ex": "GPT supports drives larger than 2 TB."
+ },
+ {
+  "q": "A student is comparing MBR and GPT.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "GPT supports larger drives",
+   "MBR is the older style"
+  ],
+  "wrong": [
+   "MBR supports 128 partitions",
+   "GPT is limited to 2 TB",
+   "MBR is newer than GPT"
+  ],
+  "ex": "GPT is newer and supports bigger drives and more partitions."
+ },
+ {
+  "q": "Which of the following describes extending a volume?",
+  "correct": [
+   "Making a partition larger"
+  ],
+  "wrong": [
+   "Making a network cable longer",
+   "Making a single file smaller",
+   "Making a folder hidden"
+  ],
+  "ex": "Extending adds unallocated space to an existing volume."
+ },
+ {
+  "q": "The C: drive is almost full, and there is unallocated space right after it on the same disk.\nWhich action is BEST?",
+  "correct": [
+   "Extend the C: volume"
+  ],
+  "wrong": [
+   "Format the C: volume",
+   "Delete the C: volume",
+   "Hide the C: volume"
+  ],
+  "ex": "Extending uses the free space without losing data."
+ },
+ {
+  "q": "Which of the following describes shrinking a volume?",
+  "correct": [
+   "Freeing partition space"
+  ],
+  "wrong": [
+   "Compressing every file",
+   "Deleting all user files",
+   "Lowering screen resolution"
+  ],
+  "ex": "Shrinking makes a partition smaller to create unallocated space."
+ },
+ {
+  "q": "A user wants a separate partition for backups on her only drive.\nWhich is the FIRST step?",
+  "correct": [
+   "Shrink the volume"
+  ],
+  "wrong": [
+   "Format the whole drive",
+   "Delete the OS partition",
+   "Replace the drive's data cable"
+  ],
+  "ex": "Shrinking frees space for a new partition."
+ },
+ {
+  "q": "Which macOS tool manages disks and partitions?",
+  "correct": [
+   "Disk Utility"
+  ],
+  "wrong": [
+   "Activity Monitor",
+   "Finder sidebar",
+   "Time Machine"
+  ],
+  "ex": "Disk Utility formats, partitions, and repairs drives on macOS."
+ },
+ {
+  "q": "A technician is preparing a drive for use.\nWhich steps are typical? (Choose two.)",
+  "correct": [
+   "Partition it",
+   "Format it"
+  ],
+  "wrong": [
+   "Install a web browser",
+   "Defragment it",
+   "Delete user accounts"
+  ],
+  "ex": "Drives must be partitioned and formatted."
+ },
+ {
+  "q": "Which of the following describes a quick format?",
+  "correct": [
+   "A fast format that skips the full sector scan"
+  ],
+  "wrong": [
+   "Scanning every sector of the drive for errors",
+   "Encrypting every file on the whole drive",
+   "Copying all files to another drive first"
+  ],
+  "ex": "A quick format is fast but doesn't check for bad sectors."
+ },
+ {
+  "q": "A technician suspects a used drive has bad sectors before reusing it.\nWhich format type is BEST?",
+  "correct": [
+   "A full format"
+  ],
+  "wrong": [
+   "A quick format",
+   "No format at all",
+   "A partial rename"
+  ],
+  "ex": "A full format checks for bad sectors."
+ },
+ {
+  "q": "Which of the following describes disk space monitoring?",
+  "correct": [
+   "Tracking used storage"
+  ],
+  "wrong": [
+   "Tracking CPU usage",
+   "Checking file permissions",
+   "Measuring disk speed"
+  ],
+  "ex": "The OS shows used and free space to prevent full drives."
+ },
+ {
+  "q": "A laptop shows a \"Low disk space\" warning, and the user can't save files.\nWhich action helps FIRST?",
+  "correct": [
+   "Remove unneeded files"
+  ],
+  "wrong": [
+   "Defragment the drive",
+   "Add more RAM",
+   "Disable virtual memory"
+  ],
+  "ex": "Freeing space lets the user save again."
+ },
+ {
+  "q": "A user's drive is nearly full.\nWhich actions free space? (Choose two.)",
+  "correct": [
+   "Run Disk Cleanup",
+   "Move files elsewhere"
+  ],
+  "wrong": [
+   "Add more RAM",
+   "Increase screen resolution",
+   "Install more apps"
+  ],
+  "ex": "Cleanup and moving files free storage space."
+ },
+ {
+  "q": "Which of the following describes defragmentation?",
+  "correct": [
+   "Regrouping HDD file pieces"
+  ],
+  "wrong": [
+   "Encrypting files on an SSD",
+   "Splitting a drive into partitions",
+   "Backing up files to the cloud"
+  ],
+  "ex": "Defragmentation places file pieces together on hard disk drives for faster access."
+ },
+ {
+  "q": "Which of the following describes TRIM for SSDs?",
+  "correct": [
+   "Marking unused SSD blocks"
+  ],
+  "wrong": [
+   "Defragmenting the SSD",
+   "Removing files from the desktop",
+   "Shrinking the partition size"
+  ],
+  "ex": "TRIM helps SSDs manage space and keep performance."
+ },
+ {
+  "q": "A user asks whether to defragment her new SSD weekly.\nWhich is the BEST advice?",
+  "correct": [
+   "No; SSDs use TRIM"
+  ],
+  "wrong": [
+   "Yes; defragment it every day",
+   "Yes; format it weekly instead",
+   "No; delete the drive's partitions"
+  ],
+  "ex": "SSDs don't need traditional defragmenting."
+ },
+ {
+  "q": "Which of the following describes a volume?",
+  "correct": [
+   "A formatted storage area"
+  ],
+  "wrong": [
+   "A raw physical disk drive",
+   "A folder of files",
+   "A file system type"
+  ],
+  "ex": "A volume is a usable storage area, usually a formatted partition."
+ },
+ {
+  "q": "A technician wants to check a drive for file system errors.\nWhich Windows tool is BEST?",
+  "correct": [
+   "chkdsk"
+  ],
+  "wrong": [
+   "ping",
+   "ipconfig",
+   "tracert"
+  ],
+  "ex": "chkdsk checks and repairs file system errors."
+ },
+ {
+  "q": "Which of the following describes mounting a drive?",
+  "correct": [
+   "Making it usable by the OS"
+  ],
+  "wrong": [
+   "Formatting it with NTFS",
+   "Partitioning the whole drive",
+   "Defragmenting the drive"
+  ],
+  "ex": "Mounting makes a drive's file system accessible."
+ },
+ {
+  "q": "A Linux admin is adding a new disk.\nWhich tasks are needed? (Choose two.)",
+  "correct": [
+   "Create a file system",
+   "Mount it to a directory"
+  ],
+  "wrong": [
+   "Assign it a drive letter like D:",
+   "Defragment it daily",
+   "Rename the root folder"
+  ],
+  "ex": "Linux mounts formatted disks to directories instead of using letters."
+ },
+ {
+  "q": "A user wants to safely unplug a USB drive while files are copying.\nWhich is the BEST practice?",
+  "correct": [
+   "Wait, then eject it first"
+  ],
+  "wrong": [
+   "Pull it out immediately",
+   "Restart during the copy",
+   "Format it before unplugging"
+  ],
+  "ex": "Ejecting ensures writes finish and prevents corruption."
+ },
+ {
+  "q": "Which of the following describes a RAID 1 setup?",
+  "correct": [
+   "Mirroring the same data on two drives"
+  ],
+  "wrong": [
+   "Splitting data with no redundancy at all",
+   "Storing all of the data on one drive",
+   "Compressing the data on a single drive"
+  ],
+  "ex": "RAID 1 copies data to two drives so one can fail without data loss."
+ },
+ {
+  "q": "A small office wants a server to keep running if one of its two drives fails.\nWhich setup is BEST?",
+  "correct": [
+   "RAID 1"
+  ],
+  "wrong": [
+   "RAID 0",
+   "A single drive",
+   "A quick format"
+  ],
+  "ex": "RAID 1 mirrors data for redundancy."
+ },
+ {
+  "q": "Which of the following BEST describes a RAID 0 volume?",
+  "correct": [
+   "Striping, no redundancy"
+  ],
+  "wrong": [
+   "Mirroring for safety",
+   "Backing up to the cloud",
+   "Encrypting all drives"
+  ],
+  "ex": "RAID 0 is fast but loses all data if any drive fails."
+ },
+ {
+  "q": "A student is comparing RAID levels.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "RAID 1 survives a failure",
+   "RAID 0 adds speed"
+  ],
+  "wrong": [
+   "RAID 0 provides redundancy",
+   "RAID 1 needs only one drive",
+   "RAID replaces backups"
+  ],
+  "ex": "RAID 1 mirrors and RAID 0 stripes. RAID isn't a substitute for backups."
+ },
+ {
+  "q": "A manager says RAID 1 means the office doesn't need backups.\nWhich is the BEST response?",
+  "correct": [
+   "RAID doesn't replace backups"
+  ],
+  "wrong": [
+   "RAID 1 backs up to the cloud",
+   "RAID 1 prevents all data loss",
+   "RAID 1 blocks all malware"
+  ],
+  "ex": "RAID protects against drive failure, not deletion, malware, or disasters."
+ },
+ {
+  "q": "Which of the following describes a storage space or storage pool?",
+  "correct": [
+   "Drives combined as one"
+  ],
+  "wrong": [
+   "A cloud folder for photos",
+   "A cable for external drives",
+   "A screen for drive status"
+  ],
+  "ex": "Pools combine drives into a flexible storage area."
+ },
+ {
+  "q": "A disk shows as \"Offline\" in Disk Management after being moved from another PC.\nWhich is the BEST action?",
+  "correct": [
+   "Bring the disk online"
+  ],
+  "wrong": [
+   "Format the disk immediately",
+   "Delete all its partitions",
+   "Replace the disk cable"
+  ],
+  "ex": "Bringing it online makes its volumes available."
+ },
+ {
+  "q": "Which of the following describes the system partition?",
+  "correct": [
+   "The OS boot partition"
+  ],
+  "wrong": [
+   "A partition for user data only",
+   "A recovery tools partition",
+   "A swap partition"
+  ],
+  "ex": "The system (EFI) partition holds boot files."
+ },
+ {
+  "q": "A technician sees several partitions on a new laptop's drive.\nWhich are common? (Choose two.)",
+  "correct": [
+   "EFI partition",
+   "Recovery partition"
+  ],
+  "wrong": [
+   "Swap file partition",
+   "Temp partition",
+   "Cache partition"
+  ],
+  "ex": "EFI and recovery partitions are common on modern PCs."
+ },
+ {
+  "q": "Which of the following describes a recovery partition?",
+  "correct": [
+   "OS restore tools"
+  ],
+  "wrong": [
+   "A section for page files",
+   "A section that stores the Recycle Bin",
+   "A section for user photos only"
+  ],
+  "ex": "Recovery partitions hold tools or images to repair or reset the system."
+ },
+ {
+  "q": "A user wants to delete her laptop's recovery partition to gain 20 GB.\nWhich is the BEST advice?",
+  "correct": [
+   "Make recovery media first"
+  ],
+  "wrong": [
+   "Delete it without any backup",
+   "Format the whole drive instead",
+   "Rename it to hide it"
+  ],
+  "ex": "Without recovery media, she may lose an easy way to restore the OS."
+ },
+ {
+  "q": "Which of the following is NOT a disk management task?",
+  "correct": [
+   "Adjusting brightness"
+  ],
+  "wrong": [
+   "Creating partitions",
+   "Formatting volumes",
+   "Assigning drive letters"
+  ],
+  "ex": "Screen brightness is a display setting."
+ },
+ {
+  "q": "A teacher's PC has two drives: a fast SSD and a large HDD.\nWhich use is BEST?",
+  "correct": [
+   "Put the OS on the SSD and files on the HDD"
+  ],
+  "wrong": [
+   "Put the OS on the HDD and files on the SSD",
+   "Leave the SSD completely empty and unused",
+   "Use only the large HDD for everything"
+  ],
+  "ex": "The OS and apps benefit from the SSD's speed, while the HDD stores bulk files."
+ },
+ {
+  "q": "Which of the following describes disk quotas?",
+  "correct": [
+   "Limits on user storage use"
+  ],
+  "wrong": [
+   "Limits on file size",
+   "Limits on file count per folder",
+   "Limits on partition count"
+  ],
+  "ex": "Quotas limit how much space each user can use."
+ },
+ {
+  "q": "A school's file server fills up because a few students store large videos.\nWhich feature helps prevent this?",
+  "correct": [
+   "Disk quotas"
+  ],
+  "wrong": [
+   "File extensions",
+   "Drive letters",
+   "Disk Cleanup"
+  ],
+  "ex": "Quotas cap each user's storage."
+ },
+ {
+  "q": "A technician manages a shared server's storage.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Monitor free space",
+   "Set user quotas"
+  ],
+  "wrong": [
+   "Ignore low-space alerts",
+   "Remove all backups",
+   "Store temp files forever"
+  ],
+  "ex": "Monitoring and quotas prevent full drives."
+ },
+ {
+  "q": "Which of the following describes \"Unallocated\" space?",
+  "correct": [
+   "Space on a disk that isn't in any partition"
+  ],
+  "wrong": [
+   "Space that is used by the system files",
+   "Space that is inside the Recycle Bin",
+   "Space that is used by the page file"
+  ],
+  "ex": "Unallocated space has no partition and can't store files until set up."
+ },
+ {
+  "q": "A technician wants to erase a drive that will be donated.\nWhich approach is BEST?",
+  "correct": [
+   "Securely wipe the drive"
+  ],
+  "wrong": [
+   "Quick format only",
+   "Delete the desktop shortcut",
+   "Empty the Recycle Bin"
+  ],
+  "ex": "Secure wiping prevents data recovery."
+ },
+ {
+  "q": "A video editor needs a large, fast scratch drive and doesn't care if its data is lost because the projects are backed up elsewhere.\nWhich setup fits BEST?",
+  "correct": [
+   "RAID 0"
+  ],
+  "wrong": [
+   "RAID 1",
+   "A floppy disk",
+   "A DVD-R"
+  ],
+  "ex": "RAID 0 gives speed without redundancy, which is acceptable for scratch data that is backed up elsewhere."
+ }
+]

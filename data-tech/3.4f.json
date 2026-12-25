@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes browser profile synchronization?",
+  "correct": [
+   "Copying bookmarks, passwords, and settings across devices"
+  ],
+  "wrong": [
+   "Copying the hard drive to a USB stick",
+   "Copying printer settings over to a server",
+   "Copying the OS to a new computer"
+  ],
+  "ex": "Sync keeps bookmarks, passwords, history, and settings the same on all signed-in devices."
+ },
+ {
+  "q": "A teacher saves bookmarks on her school laptop and wants them on her home PC automatically.\nWhich feature is BEST?",
+  "correct": [
+   "Browser sync"
+  ],
+  "wrong": [
+   "Private browsing mode",
+   "Pop-up blocker exceptions",
+   "Clearing the browser cache"
+  ],
+  "ex": "Signing in with sync shares bookmarks across devices."
+ },
+ {
+  "q": "A user turns on browser sync.\nWhich data can typically sync? (Choose two.)",
+  "correct": [
+   "Bookmarks",
+   "Saved passwords"
+  ],
+  "wrong": [
+   "Device drivers",
+   "BIOS settings",
+   "Printer firmware"
+  ],
+  "ex": "Sync covers bookmarks, passwords, history, extensions, and settings."
+ },
+ {
+  "q": "Which of the following is required for browser sync?",
+  "correct": [
+   "Signing in to an account"
+  ],
+  "wrong": [
+   "Installing a second hard drive",
+   "Using private browsing",
+   "Enabling pop-ups"
+  ],
+  "ex": "Sync uses an account like a Google, Microsoft, or Firefox account."
+ },
+ {
+  "q": "A user signs in to Chrome on her new phone, and her laptop's open tabs appear.\nWhich feature caused this?",
+  "correct": [
+   "Tab sync"
+  ],
+  "wrong": [
+   "Private browsing",
+   "Hard refresh",
+   "Pop-up blocking"
+  ],
+  "ex": "Sync can share open tabs between devices."
+ },
+ {
+  "q": "Which of the following describes a browser profile?",
+  "correct": [
+   "A separate set of browser data for one user"
+  ],
+  "wrong": [
+   "A printed copy of the user's résumé",
+   "A picture of the user for the account",
+   "A list of the PC's device drivers"
+  ],
+  "ex": "Profiles keep bookmarks, history, and settings separate."
+ },
+ {
+  "q": "An employee wants work and personal bookmarks kept separate in the same browser.\nWhich approach is BEST?",
+  "correct": [
+   "Use two profiles"
+  ],
+  "wrong": [
+   "Use one shared profile",
+   "Clear history daily",
+   "Disable bookmarks"
+  ],
+  "ex": "Separate profiles keep data apart."
+ },
+ {
+  "q": "A technician explains sync risks.\nWhich are valid concerns? (Choose two.)",
+  "correct": [
+   "Shared-PC exposure",
+   "Account breaches"
+  ],
+  "wrong": [
+   "Sync makes pages slower",
+   "Sync deletes the OS",
+   "Sync disables extensions"
+  ],
+  "ex": "Syncing to shared devices or a breached account can expose data."
+ },
+ {
+  "q": "A user signed in to her browser with sync on a library computer and forgot to sign out.\nWhich risk does this create?",
+  "correct": [
+   "Other library users may see her synced data"
+  ],
+  "wrong": [
+   "The library PC will get much faster",
+   "All of her bookmarks will be deleted",
+   "Her phone will stop syncing with the browser"
+  ],
+  "ex": "Synced passwords and history could be accessed."
+ },
+ {
+  "q": "Which of the following is BEST to do after using sync on a shared device?",
+  "correct": [
+   "Sign out, remove it"
+  ],
+  "wrong": [
+   "Leave it signed in",
+   "Share the password",
+   "Disable the screen lock"
+  ],
+  "ex": "Signing out removes access to synced data."
+ },
+ {
+  "q": "A user wants passwords to sync but not her browsing history.\nWhich setting should she change?",
+  "correct": [
+   "Choose what to sync"
+  ],
+  "wrong": [
+   "Turn off all sync",
+   "Delete the profile",
+   "Use private mode only"
+  ],
+  "ex": "Sync settings let users pick data types."
+ },
+ {
+  "q": "Which of the following describes sync encryption with a passphrase?",
+  "correct": [
+   "Extra protection for synced data using a passphrase"
+  ],
+  "wrong": [
+   "A password for joining the Wi-Fi network",
+   "A key for the hard drive only",
+   "A code used to unlock the printer"
+  ],
+  "ex": "A sync passphrase encrypts data so the provider can't read it."
+ },
+ {
+  "q": "A user secures her browser sync account.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Enable MFA on the account",
+   "Use a strong, unique password"
+  ],
+  "wrong": [
+   "Share the password with friends",
+   "Use the same password everywhere",
+   "Disable the screen lock"
+  ],
+  "ex": "MFA and strong passwords protect synced data."
+ },
+ {
+  "q": "A user's laptop was stolen, and she had browser sync on.\nWhich action is BEST?",
+  "correct": [
+   "Change her password"
+  ],
+  "wrong": [
+   "Do nothing; it's safe",
+   "Turn off her home Wi-Fi",
+   "Delete her bookmarks"
+  ],
+  "ex": "Changing the password and removing sessions protects synced data."
+ },
+ {
+  "q": "Which of the following describes \"Sync is paused\"?",
+  "correct": [
+   "Sync stopped until sign-in"
+  ],
+  "wrong": [
+   "Sync deleted all data",
+   "Sync works without an account",
+   "Sync encrypts the OS"
+  ],
+  "ex": "Paused sync usually needs the user to sign in again."
+ },
+ {
+  "q": "Bookmarks added on a laptop aren't showing on the user's desktop.\nWhich should be checked FIRST?",
+  "correct": [
+   "Sync status"
+  ],
+  "wrong": [
+   "The browser cache",
+   "The printer queue",
+   "The extensions list"
+  ],
+  "ex": "Sync may be off or paused on one device."
+ },
+ {
+  "q": "Which of the following describes syncing extensions?",
+  "correct": [
+   "Your installed add-ons follow you to other devices"
+  ],
+  "wrong": [
+   "Every extension is removed from all devices",
+   "Extensions run only while you are offline",
+   "Extensions update the BIOS on each PC"
+  ],
+  "ex": "Synced extensions install on other devices."
+ },
+ {
+  "q": "A school sets up managed browser profiles.\nWhich benefits result? (Choose two.)",
+  "correct": [
+   "Same bookmarks",
+   "Settings follow them"
+  ],
+  "wrong": [
+   "Students can't use the internet",
+   "PCs never need updates",
+   "Caches are shared"
+  ],
+  "ex": "Managed sync gives consistent settings."
+ },
+ {
+  "q": "A student logs in to any lab PC and her school bookmarks appear.\nWhich feature makes this happen?",
+  "correct": [
+   "Profile sync"
+  ],
+  "wrong": [
+   "Disk partitioning",
+   "RAID mirroring",
+   "A pop-up blocker"
+  ],
+  "ex": "Signing in syncs her profile."
+ },
+ {
+  "q": "Which of the following is NOT typically synced?",
+  "correct": [
+   "Drivers"
+  ],
+  "wrong": [
+   "Bookmarks",
+   "Saved passwords",
+   "Browsing history"
+  ],
+  "ex": "Drivers are OS-level, not browser data."
+ },
+ {
+  "q": "A user deleted a bookmark on her phone, and it disappeared on her laptop too.\nWhich BEST explains this?",
+  "correct": [
+   "Sync mirrors deletions to all connected devices"
+  ],
+  "wrong": [
+   "The laptop was hacked",
+   "The bookmark had expired",
+   "The laptop is offline"
+  ],
+  "ex": "Sync mirrors changes across devices."
+ },
+ {
+  "q": "Which of the following describes a guest profile compared to a synced profile?",
+  "correct": [
+   "Guest profiles don't keep data after closing"
+  ],
+  "wrong": [
+   "Guest profiles sync everything to the cloud",
+   "Guest profiles need an admin to open",
+   "Guest profiles store all of your passwords"
+  ],
+  "ex": "Guest profiles are temporary and don't sync."
+ },
+ {
+  "q": "A user signs out of browser sync on a work PC she's returning.\nWhich actions are appropriate? (Choose two.)",
+  "correct": [
+   "Remove her browser profile",
+   "Clear local browsing data"
+  ],
+  "wrong": [
+   "Leave passwords saved",
+   "Keep the profile signed in",
+   "Share the profile with IT"
+  ],
+  "ex": "Removing the profile and clearing data protects her account."
+ },
+ {
+  "q": "A company wants employees' work browser data synced only to company accounts.\nWhich approach is BEST?",
+  "correct": [
+   "Managed browser policies"
+  ],
+  "wrong": [
+   "Personal accounts for sync",
+   "Turning off all passwords",
+   "Disabling updates"
+  ],
+  "ex": "Policies can restrict sync to work accounts."
+ },
+ {
+  "q": "Which of the following describes sync conflicts?",
+  "correct": [
+   "Mismatched edits"
+  ],
+  "wrong": [
+   "Two tabs on one site",
+   "Two profiles on one PC",
+   "Two browsers installed"
+  ],
+  "ex": "Conflicts happen when devices change data differently while offline."
+ },
+ {
+  "q": "A user edits bookmarks on two offline devices, and after reconnecting, some changes look odd.\nWhich BEST explains this?",
+  "correct": [
+   "A conflict"
+  ],
+  "wrong": [
+   "A driver error",
+   "A disk error",
+   "A BIOS error"
+  ],
+  "ex": "Offline edits can conflict when syncing."
+ },
+ {
+  "q": "Which of the following BEST describes cross-device browsing?",
+  "correct": [
+   "Resuming on another device"
+  ],
+  "wrong": [
+   "Using two browsers at once",
+   "Opening two windows",
+   "Using two monitors"
+  ],
+  "ex": "Sync lets users pick up where they left off."
+ },
+ {
+  "q": "A student compares sign-in options.\nWhich accounts can sync browsers? (Choose two.)",
+  "correct": [
+   "Google for Chrome",
+   "Microsoft for Edge"
+  ],
+  "wrong": [
+   "A printer vendor account",
+   "A router admin account",
+   "A BIOS password account"
+  ],
+  "ex": "Browsers sync with their maker's accounts."
+ },
+ {
+  "q": "A user wants Firefox bookmarks on her phone.\nWhich is needed?",
+  "correct": [
+   "A Firefox account"
+  ],
+  "wrong": [
+   "A Microsoft account",
+   "A printer account",
+   "A brand-new phone"
+  ],
+  "ex": "Firefox syncs through a Firefox (Mozilla) account."
+ },
+ {
+  "q": "Which of the following describes \"Turn off sync and clear data\"?",
+  "correct": [
+   "Stop sync, clear data"
+  ],
+  "wrong": [
+   "Deleting the browser program",
+   "Formatting the hard drive",
+   "Resetting the router"
+  ],
+  "ex": "It removes the account's data from that device."
+ },
+ {
+  "q": "A teacher lends her laptop to a substitute and wants her synced passwords hidden.\nWhich approach is BEST?",
+  "correct": [
+   "A separate profile"
+  ],
+  "wrong": [
+   "Share her profile",
+   "Turn off the screen",
+   "Disable Wi-Fi"
+  ],
+  "ex": "A separate profile keeps her data private."
+ },
+ {
+  "q": "Which of the following is MOST likely a benefit of password sync?",
+  "correct": [
+   "Logins available on all devices"
+  ],
+  "wrong": [
+   "Passwords printed automatically",
+   "Passwords shared with friends",
+   "Passwords stored in the BIOS"
+  ],
+  "ex": "Synced passwords are available wherever the user signs in."
+ },
+ {
+  "q": "A user notices unfamiliar history entries on her synced devices.\nWhich actions are BEST? (Choose two.)",
+  "correct": [
+   "Change her password",
+   "Review devices"
+  ],
+  "wrong": [
+   "Ignore the entries",
+   "Turn off her firewall",
+   "Share her password"
+  ],
+  "ex": "Unknown activity may mean someone else is signed in."
+ },
+ {
+  "q": "An admin needs to stop browser sync on all school devices.\nWhich approach is BEST?",
+  "correct": [
+   "A sync policy"
+  ],
+  "wrong": [
+   "Ask each student",
+   "Unplug the routers",
+   "Replace the browsers"
+  ],
+  "ex": "Policies apply settings centrally."
+ },
+ {
+  "q": "Which of the following describes where sync data is stored?",
+  "correct": [
+   "In the cloud, tied to the user's account"
+  ],
+  "wrong": [
+   "On a USB drive",
+   "In the browser cache",
+   "In the Recycle Bin"
+  ],
+  "ex": "Synced data is kept in the provider's cloud account."
+ },
+ {
+  "q": "A user resets her laptop, signs in to her browser, and her settings return.\nWhich feature restored them?",
+  "correct": [
+   "Browser sync"
+  ],
+  "wrong": [
+   "System Restore",
+   "File History",
+   "Disk Cleanup"
+  ],
+  "ex": "Sync restores browser data from the cloud."
+ },
+ {
+  "q": "Which of the following is MOST likely to stop sync from working?",
+  "correct": [
+   "Being signed out"
+  ],
+  "wrong": [
+   "Using a larger monitor",
+   "Clearing the cache",
+   "Changing the theme"
+  ],
+  "ex": "Sync requires being signed in."
+ },
+ {
+  "q": "A technician explains profile sync benefits.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Same bookmarks",
+   "Easy new setup"
+  ],
+  "wrong": [
+   "Faster CPU speeds",
+   "More RAM installed",
+   "No sign-in needed"
+  ],
+  "ex": "Sync saves time on new devices."
+ },
+ {
+  "q": "A user wants her open tabs from home available at work in the same browser.\nWhich feature helps MOST?",
+  "correct": [
+   "Tab sync"
+  ],
+  "wrong": [
+   "Pop-up blocking",
+   "Private mode",
+   "Cache clearing"
+  ],
+  "ex": "Tab sync shows tabs from other devices."
+ },
+ {
+  "q": "Which of the following describes signing out of a browser profile?",
+  "correct": [
+   "Ending its sync access"
+  ],
+  "wrong": [
+   "Deleting the browser app",
+   "Uninstalling the OS",
+   "Resetting the PC"
+  ],
+  "ex": "Signing out disconnects the profile from sync."
+ },
+ {
+  "q": "An employee leaves the company, and IT wants to remove her synced data from a work PC.\nWhich is the BEST step?",
+  "correct": [
+   "Remove her profile"
+  ],
+  "wrong": [
+   "Leave it for the next user",
+   "Copy her passwords",
+   "Disable antivirus"
+  ],
+  "ex": "Removing the profile deletes her local data."
+ },
+ {
+  "q": "Which of the following describes a browser \"account\" icon?",
+  "correct": [
+   "Shows the profile"
+  ],
+  "wrong": [
+   "Shows the battery level",
+   "Shows download progress",
+   "Shows disk space"
+  ],
+  "ex": "The account icon shows which profile is in use."
+ },
+ {
+  "q": "A user keeps school and personal browsing separate.\nWhich tools help? (Choose two.)",
+  "correct": [
+   "Separate profiles",
+   "Separate accounts"
+  ],
+  "wrong": [
+   "One shared password",
+   "One shared profile",
+   "Disabled sign-in"
+  ],
+  "ex": "Separate profiles and accounts keep data apart."
+ },
+ {
+  "q": "A parent wants to see which devices are signed in to a child's browser account.\nWhere should she check?",
+  "correct": [
+   "Account security"
+  ],
+  "wrong": [
+   "The browser cache",
+   "The printer menu",
+   "The extensions page"
+  ],
+  "ex": "Account settings list signed-in devices."
+ },
+ {
+  "q": "Which of the following BEST summarizes profile sync?",
+  "correct": [
+   "Your data follows you"
+  ],
+  "wrong": [
+   "Your PC hardware follows you",
+   "Your printer follows you",
+   "Your router follows you"
+  ],
+  "ex": "Sync makes browser data portable."
+ },
+ {
+  "q": "A user turned off sync, and new bookmarks no longer appear on other devices.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Sync is off"
+  ],
+  "wrong": [
+   "The bookmarks are encrypted",
+   "The PC is slow",
+   "The cache is full"
+  ],
+  "ex": "Changes only sync when sync is on."
+ },
+ {
+  "q": "Which of the following is a privacy trade-off of sync?",
+  "correct": [
+   "The provider stores your synced data on its servers"
+  ],
+  "wrong": [
+   "The data is printed out on paper",
+   "The data is deleted every single day",
+   "The data is stored only in the RAM"
+  ],
+  "ex": "Synced data lives in the provider's cloud."
+ },
+ {
+  "q": "A user's synced browser on her tablet still has an old home page after she changed it on her laptop.\nWhich should she check FIRST?",
+  "correct": [
+   "Settings sync is on"
+  ],
+  "wrong": [
+   "The tablet's storage",
+   "The laptop's battery",
+   "The router's firmware"
+  ],
+  "ex": "Settings must be included in sync."
+ },
+ {
+  "q": "Which of the following describes syncing history?",
+  "correct": [
+   "Shared visited pages"
+  ],
+  "wrong": [
+   "History printed automatically",
+   "History deleted on each device",
+   "History stored in the BIOS"
+  ],
+  "ex": "History sync shows visited pages on all devices."
+ },
+ {
+  "q": "A user wants to stop her phone from receiving work bookmarks but keep them on her laptop.\nWhich is the BEST action?",
+  "correct": [
+   "Sign out on the phone"
+  ],
+  "wrong": [
+   "Delete the laptop profile",
+   "Reset the home router",
+   "Turn off the laptop"
+  ],
+  "ex": "Signing out on one device stops sync there."
+ }
+]

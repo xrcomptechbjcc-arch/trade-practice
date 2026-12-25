@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST explains why default passwords should be changed?",
+  "correct": [
+   "Default passwords are publicly listed in manuals and online"
+  ],
+  "wrong": [
+   "They are too long for most users to type",
+   "They expire within one hour of setup",
+   "They slow down the device's overall performance"
+  ],
+  "ex": "Defaults are published in manuals and online lists."
+ },
+ {
+  "q": "A new home router's admin login is still \"admin / admin.\"\nWhich action is BEST?",
+  "correct": [
+   "Change both the default username and the password"
+  ],
+  "wrong": [
+   "Leave them as they are for convenience",
+   "Write them on a label on the router",
+   "Share them with the neighbors next door"
+  ],
+  "ex": "Change default usernames and passwords."
+ },
+ {
+  "q": "Which of the following describes a default username?",
+  "correct": [
+   "A preset login name that ships with a device or app"
+  ],
+  "wrong": [
+   "A user's real full name from HR records",
+   "A randomly generated key used for encryption",
+   "The broadcast name of a Wi-Fi network"
+  ],
+  "ex": "e.g., \"admin\" or \"root.\""
+ },
+ {
+  "q": "An attacker logs in to a security camera using credentials found in its manual.\nWhich weakness was exploited?",
+  "correct": [
+   "Default credentials"
+  ],
+  "wrong": [
+   "Strong encryption settings",
+   "Firmware auto-updates",
+   "A long passphrase"
+  ],
+  "ex": "Unchanged defaults are easy targets."
+ },
+ {
+  "q": "A technician sets up a new network printer.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Change admin password",
+   "Update firmware"
+  ],
+  "wrong": [
+   "Keep \"admin/1234\" as is",
+   "Post the password on it",
+   "Disable all logging"
+  ],
+  "ex": "Secure defaults and patch."
+ },
+ {
+  "q": "Which of the following describes IoT botnets like Mirai?",
+  "correct": [
+   "Abused default logins"
+  ],
+  "wrong": [
+   "Used strong passphrases",
+   "Required MFA for devices",
+   "Encrypted every camera"
+  ],
+  "ex": "Mirai spread using default credentials."
+ },
+ {
+  "q": "Thousands of smart cameras are hijacked into a botnet.\nWhich practice would have prevented MOST infections?",
+  "correct": [
+   "Changing defaults"
+  ],
+  "wrong": [
+   "Stronger Wi-Fi encryption",
+   "Disabling UPnP only",
+   "Larger memory cards"
+  ],
+  "ex": "Default credentials let malware in."
+ },
+ {
+  "q": "Which of the following devices commonly ship with default credentials?",
+  "correct": [
+   "Routers and IoT"
+  ],
+  "wrong": [
+   "Password managers",
+   "Hardware keys",
+   "Encrypted laptops"
+  ],
+  "ex": "Network devices often have defaults."
+ },
+ {
+  "q": "A smart thermostat app never asked the owner to set a password.\nWhich step is BEST?",
+  "correct": [
+   "Set one now"
+  ],
+  "wrong": [
+   "Leave it open",
+   "Share the app",
+   "Remove Wi-Fi security"
+  ],
+  "ex": "Enable and set unique credentials."
+ },
+ {
+  "q": "A student lists common default usernames.\nWhich are common defaults? (Choose two.)",
+  "correct": [
+   "admin",
+   "root"
+  ],
+  "wrong": [
+   "jsmith2026",
+   "a7#kQ9!z",
+   "purple-otter-lamp"
+  ],
+  "ex": "Generic names are well known."
+ },
+ {
+  "q": "Which of the following describes renaming the default admin account?",
+  "correct": [
+   "Harder to guess"
+  ],
+  "wrong": [
+   "Unbreakable account",
+   "Removes the password",
+   "Disables logging"
+  ],
+  "ex": "Attackers must guess both name and password."
+ },
+ {
+  "q": "An admin renames the \"Administrator\" account and sets a strong password.\nWhich benefit is MOST likely?",
+  "correct": [
+   "Harder guessing"
+  ],
+  "wrong": [
+   "Faster user logins",
+   "No password needed",
+   "Better audit logs"
+  ],
+  "ex": "Attackers can't assume the username."
+ },
+ {
+  "q": "Which of the following BEST describes \"default deny\" vs. \"default credentials\"?",
+  "correct": [
+   "Different concepts"
+  ],
+  "wrong": [
+   "The same setting",
+   "Both are passwords",
+   "Both are firewalls"
+  ],
+  "ex": "One is access policy; the other is preset logins."
+ },
+ {
+  "q": "A new database server ships with a blank root password.\nWhich action is BEST FIRST?",
+  "correct": [
+   "Set a strong password"
+  ],
+  "wrong": [
+   "Open it to the internet",
+   "Share it with users",
+   "Leave it blank"
+  ],
+  "ex": "Blank defaults are critical risks."
+ },
+ {
+  "q": "Which of the following describes a unique per-device default password?",
+  "correct": [
+   "It's safer than one password shared by every device"
+  ],
+  "wrong": [
+   "It's weaker than using \"admin\" as the password",
+   "It's identical on every device the vendor ships",
+   "It's always left blank until a user sets it"
+  ],
+  "ex": "Unique labels reduce mass attacks."
+ },
+ {
+  "q": "A router sticker shows a unique random admin password.\nWhich statement is TRUE?",
+  "correct": [
+   "Change it anyway"
+  ],
+  "wrong": [
+   "Never change it",
+   "Post it online",
+   "Share it publicly"
+  ],
+  "ex": "Anyone with physical access can read the sticker."
+ },
+ {
+  "q": "An admin hardens a new switch.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Change defaults",
+   "Disable extras"
+  ],
+  "wrong": [
+   "Keep Telnet with defaults",
+   "Share the admin login",
+   "Skip firmware updates"
+  ],
+  "ex": "Harden on deployment."
+ },
+ {
+  "q": "Which of the following describes \"default SNMP community strings\"?",
+  "correct": [
+   "\"public\" defaults"
+  ],
+  "wrong": [
+   "Random secure keys",
+   "User passwords",
+   "Wi-Fi network names"
+  ],
+  "ex": "\"public/private\" should be changed."
+ },
+ {
+  "q": "A network scan finds devices using \"public\" as SNMP community string.\nWhich action is BEST?",
+  "correct": [
+   "Change them"
+  ],
+  "wrong": [
+   "Leave them",
+   "Publish them",
+   "Add more devices"
+  ],
+  "ex": "Default strings leak device info."
+ },
+ {
+  "q": "Which of the following describes a default Wi-Fi password risk?",
+  "correct": [
+   "Easily found"
+  ],
+  "wrong": [
+   "Always strong",
+   "Encrypted forever",
+   "Never shared"
+  ],
+  "ex": "Some defaults follow patterns."
+ },
+ {
+  "q": "A coffee shop never changed its router's admin password from the label.\nWhich risk is MOST likely?",
+  "correct": [
+   "Router takeover"
+  ],
+  "wrong": [
+   "Slower Wi-Fi speeds",
+   "Expired certificates",
+   "Lost customer data only"
+  ],
+  "ex": "Attackers can reconfigure the router."
+ },
+ {
+  "q": "A trainer explains default risks.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Lists are online",
+   "Bots scan for them"
+  ],
+  "wrong": [
+   "Defaults are secret",
+   "Defaults are random",
+   "Defaults change daily"
+  ],
+  "ex": "Defaults are widely known."
+ },
+ {
+  "q": "Which of the following BEST describes when to change defaults?",
+  "correct": [
+   "During initial setup, before the device goes into use"
+  ],
+  "wrong": [
+   "Only after a breach has already happened",
+   "Never, because the defaults are safe enough",
+   "Only after the device has run one year"
+  ],
+  "ex": "Change before connecting to networks."
+ },
+ {
+  "q": "A school deploys 50 new IP cameras.\nWhich step should be done BEFORE connecting them to the network?",
+  "correct": [
+   "Change defaults"
+  ],
+  "wrong": [
+   "Post the passwords",
+   "Disable encryption",
+   "Share admin access"
+  ],
+  "ex": "Secure first."
+ },
+ {
+  "q": "Which of the following describes a default admin account on Windows?",
+  "correct": [
+   "Administrator"
+  ],
+  "wrong": [
+   "The Guest account",
+   "DefaultAccount",
+   "WDAGUtilityAccount"
+  ],
+  "ex": "Often disabled or renamed for security."
+ },
+ {
+  "q": "A Windows PC has the built-in Administrator enabled with no password.\nWhich action is BEST?",
+  "correct": [
+   "Disable or secure"
+  ],
+  "wrong": [
+   "Leave it enabled",
+   "Share it with staff",
+   "Rename the PC only"
+  ],
+  "ex": "Unprotected admin accounts are dangerous."
+ },
+ {
+  "q": "A home user secures smart devices.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Change defaults",
+   "Update firmware"
+  ],
+  "wrong": [
+   "Keep the defaults",
+   "Disable router security",
+   "Share the app login"
+  ],
+  "ex": "Credentials and updates."
+ },
+ {
+  "q": "Which of the following describes vendor backdoor accounts?",
+  "correct": [
+   "Hidden built-in logins that the vendor can use"
+  ],
+  "wrong": [
+   "Email addresses used by customer support teams",
+   "Printed manuals that ship with each device",
+   "User guides posted on the vendor's website"
+  ],
+  "ex": "Hard-coded accounts are dangerous."
+ },
+ {
+  "q": "A security advisory reveals a hard-coded password in a camera's firmware.\nWhich action is BEST?",
+  "correct": [
+   "Patch it"
+  ],
+  "wrong": [
+   "Ignore the advisory",
+   "Share the password",
+   "Disable updates"
+  ],
+  "ex": "Patches remove hard-coded credentials."
+ },
+ {
+  "q": "Which of the following describes default credentials in software installs?",
+  "correct": [
+   "Preset admin logins"
+  ],
+  "wrong": [
+   "Software license keys",
+   "Installer checksums",
+   "Update channels"
+  ],
+  "ex": "Many apps create a default admin."
+ },
+ {
+  "q": "A new web app's setup guide says the default login is \"admin / changeme.\"\nWhich action is BEST?",
+  "correct": [
+   "Change it"
+  ],
+  "wrong": [
+   "Keep \"changeme\"",
+   "Email it to users",
+   "Post it online"
+  ],
+  "ex": "Even the name says to change it."
+ },
+ {
+  "q": "A student lists default credential sources attackers use.\nWhich are sources? (Choose two.)",
+  "correct": [
+   "Manuals",
+   "Default lists"
+  ],
+  "wrong": [
+   "Random guesses only",
+   "Encrypted vaults",
+   "Hardware keys"
+  ],
+  "ex": "Defaults are documented publicly."
+ },
+ {
+  "q": "Which of the following describes Shodan-style search engines' risk?",
+  "correct": [
+   "Find devices"
+  ],
+  "wrong": [
+   "Clean malware",
+   "Speed up browsing",
+   "Encrypt camera feeds"
+  ],
+  "ex": "Attackers find devices with defaults."
+ },
+ {
+  "q": "A researcher finds thousands of exposed routers with default logins online.\nWhich practice would protect them MOST?",
+  "correct": [
+   "New creds"
+  ],
+  "wrong": [
+   "Hiding the SSID",
+   "Disabling IPv6",
+   "Turning off DHCP"
+  ],
+  "ex": "Unique credentials block easy access."
+ },
+ {
+  "q": "Which of the following describes a \"first-boot password\" requirement?",
+  "correct": [
+   "Forces a new one"
+  ],
+  "wrong": [
+   "Keeps vendor defaults",
+   "Removes all passwords",
+   "Disables admin access"
+  ],
+  "ex": "Modern devices require setting one."
+ },
+ {
+  "q": "A new router forces the user to create an admin password on first setup.\nWhich benefit is MOST likely?",
+  "correct": [
+   "No default left"
+  ],
+  "wrong": [
+   "Slower setup",
+   "Weaker security",
+   "Shared access"
+  ],
+  "ex": "Removes default exposure."
+ },
+ {
+  "q": "An admin audits network devices.\nWhich findings are risks? (Choose two.)",
+  "correct": [
+   "Admin/admin on a switch",
+   "Blank root password"
+  ],
+  "wrong": [
+   "Unique strong passwords",
+   "MFA on management",
+   "Updated firmware"
+  ],
+  "ex": "Defaults and blanks are risks."
+ },
+ {
+  "q": "Which of the following is NOT a reason to change defaults?",
+  "correct": [
+   "Defaults are secret"
+  ],
+  "wrong": [
+   "Defaults are published",
+   "Bots scan for them",
+   "Attackers use lists"
+  ],
+  "ex": "Defaults are public, not secret."
+ },
+ {
+  "q": "A user says no one will guess \"admin/admin\" on his router.\nWhich response is BEST?",
+  "correct": [
+   "Bots try it"
+  ],
+  "wrong": [
+   "He's correct",
+   "It's encrypted",
+   "It's random"
+  ],
+  "ex": "Automated tools test defaults."
+ },
+ {
+  "q": "Which of the following describes default PINs on voicemail?",
+  "correct": [
+   "0000 or 1234"
+  ],
+  "wrong": [
+   "Always random",
+   "Always very long",
+   "Never used at all"
+  ],
+  "ex": "Change voicemail PINs."
+ },
+ {
+  "q": "A user never set a voicemail PIN, and messages were accessed remotely.\nWhich step prevents this?",
+  "correct": [
+   "Set a PIN"
+  ],
+  "wrong": [
+   "Delete voicemail",
+   "Block the caller",
+   "Change carrier"
+  ],
+  "ex": "Default or blank PINs are weak."
+ },
+ {
+  "q": "A technician documents secure setup.\nWhich items belong? (Choose two.)",
+  "correct": [
+   "Change defaults",
+   "Vault new ones"
+  ],
+  "wrong": [
+   "Keep vendor defaults",
+   "Post passwords on devices",
+   "Share via email"
+  ],
+  "ex": "Change and store securely."
+ },
+ {
+  "q": "Which of the following describes default accounts that aren't needed?",
+  "correct": [
+   "Disable them"
+  ],
+  "wrong": [
+   "Keep them active",
+   "Share them",
+   "Print them"
+  ],
+  "ex": "Remove unnecessary accounts."
+ },
+ {
+  "q": "An app includes a \"demo\" user with password \"demo.\"\nWhich action is BEST in production?",
+  "correct": [
+   "Remove it"
+  ],
+  "wrong": [
+   "Keep it active",
+   "Make it admin",
+   "Share it widely"
+  ],
+  "ex": "Demo accounts are risky."
+ },
+ {
+  "q": "Which of the following BEST summarizes default credential practice?",
+  "correct": [
+   "Change at setup"
+  ],
+  "wrong": [
+   "Keep for support",
+   "Share with users",
+   "Post on device"
+  ],
+  "ex": "Always replace defaults."
+ },
+ {
+  "q": "An admin changes a router password but leaves the username \"admin.\"\nWhich further improvement helps?",
+  "correct": [
+   "Change the username"
+  ],
+  "wrong": [
+   "Shorter password",
+   "Remove the password",
+   "Share it"
+  ],
+  "ex": "Both name and password should change if possible."
+ },
+ {
+  "q": "A student evaluates a smart TV setup.\nWhich steps protect it? (Choose two.)",
+  "correct": [
+   "Strong password",
+   "Updates"
+  ],
+  "wrong": [
+   "Keep the default PIN",
+   "Disable updates",
+   "Share the account"
+  ],
+  "ex": "Credentials and patches."
+ },
+ {
+  "q": "Which of the following describes default credentials in cloud services?",
+  "correct": [
+   "Keys to rotate"
+  ],
+  "wrong": [
+   "Permanent keys",
+   "Public keys only",
+   "Never needed at all"
+  ],
+  "ex": "Rotate initial credentials."
+ },
+ {
+  "q": "A cloud service emailed an initial admin password to a new customer.\nWhich step is BEST?",
+  "correct": [
+   "Change + MFA"
+  ],
+  "wrong": [
+   "Keep it forever",
+   "Forward the email",
+   "Post it online"
+  ],
+  "ex": "Replace and protect."
+ },
+ {
+  "q": "Which of the following describes physical access to default reset buttons?",
+  "correct": [
+   "Pressing it can restore the factory default credentials"
+  ],
+  "wrong": [
+   "Pressing it can't affect any of the settings",
+   "Pressing it encrypts all data on the device",
+   "Pressing it makes the device run much faster"
+  ],
+  "ex": "Secure devices physically too."
+ }
+]

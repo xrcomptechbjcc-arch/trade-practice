@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes social engineering?",
+  "correct": [
+   "Manipulating people into giving up information or access"
+  ],
+  "wrong": [
+   "Repairing damaged network cables in a building",
+   "Upgrading the RAM inside a desktop computer",
+   "Installing a new printer for a department"
+  ],
+  "ex": "Attackers trick people into revealing info or acting."
+ },
+ {
+  "q": "Which of the following BEST describes phishing?",
+  "correct": [
+   "Fraudulent messages that trick users into revealing information"
+  ],
+  "wrong": [
+   "Unsolicited advertising emails sent out in bulk",
+   "Malware that copies itself to other computers",
+   "Flooding a web server with fake traffic"
+  ],
+  "ex": "Phishing uses fake messages to steal data."
+ },
+ {
+  "q": "An email claiming to be from a bank says, \"Your account is locked. Click here within 1 hour.\"\nWhich red flag is MOST obvious?",
+  "correct": [
+   "Urgency"
+  ],
+  "wrong": [
+   "Grammar",
+   "Known sender",
+   "Short subject"
+  ],
+  "ex": "Pressure to act fast is a classic phishing sign."
+ },
+ {
+  "q": "A user hovers over a link labeled \"paypal.com\" and sees \"paypa1-secure.xyz.\"\nWhich BEST describes this?",
+  "correct": [
+   "A spoofed link"
+  ],
+  "wrong": [
+   "A URL shortener",
+   "A CDN mirror",
+   "A safe redirect"
+  ],
+  "ex": "Mismatched URLs signal phishing."
+ },
+ {
+  "q": "A trainer lists phishing red flags.\nWhich are red flags? (Choose two.)",
+  "correct": [
+   "Mismatched sender domain",
+   "Unexpected attachment"
+  ],
+  "wrong": [
+   "Message from a coworker you expected",
+   "A correct company logo",
+   "A digitally signed email"
+  ],
+  "ex": "Odd senders and surprise files are warning signs."
+ },
+ {
+  "q": "Which of the following describes spear phishing?",
+  "correct": [
+   "Phishing that targets a specific person or small group"
+  ],
+  "wrong": [
+   "Random spam sent to millions of email addresses",
+   "A scam that offers fake phone repair services",
+   "A virus that spreads using USB flash drives"
+  ],
+  "ex": "Spear phishing targets specific people."
+ },
+ {
+  "q": "Which of the following describes whaling?",
+  "correct": [
+   "Phishing aimed at executives and other high-value targets"
+  ],
+  "wrong": [
+   "Phishing sent to all students at once",
+   "Phishing that arrives in a text message",
+   "Phishing that's done over a phone call"
+  ],
+  "ex": "Whaling targets high-level people."
+ },
+ {
+  "q": "Which of the following describes vishing?",
+  "correct": [
+   "Voice phishing"
+  ],
+  "wrong": [
+   "Video phishing",
+   "Visual spoofing",
+   "VPN hijacking"
+  ],
+  "ex": "Vishing uses phone calls."
+ },
+ {
+  "q": "Which of the following describes smishing?",
+  "correct": [
+   "SMS phishing"
+  ],
+  "wrong": [
+   "Smart TV repair",
+   "Smoke alarms",
+   "Small servers"
+  ],
+  "ex": "Smishing uses text messages."
+ },
+ {
+  "q": "A text says, \"Your package is delayed. Pay $1.99 at this link.\"\nWhich attack is this?",
+  "correct": [
+   "Smishing"
+  ],
+  "wrong": [
+   "Whaling",
+   "Tailgating",
+   "Shoulder surfing"
+  ],
+  "ex": "Texted scam links are smishing."
+ },
+ {
+  "q": "A caller claims to be from IT and asks for a user's password to \"fix email.\"\nWhich response is BEST?",
+  "correct": [
+   "Refuse and report"
+  ],
+  "wrong": [
+   "Give the password",
+   "Change it to \"1234\"",
+   "Email the password"
+  ],
+  "ex": "IT never needs your password."
+ },
+ {
+  "q": "The CFO receives a tailored email appearing to come from the CEO requesting an urgent wire transfer.\nWhich attack is this?",
+  "correct": [
+   "Whaling"
+  ],
+  "wrong": [
+   "Smishing",
+   "Tailgating",
+   "Spam"
+  ],
+  "ex": "Targeting executives with tailored lures is whaling."
+ },
+ {
+  "q": "A student lists social engineering attacks.\nWhich are social engineering? (Choose two.)",
+  "correct": [
+   "Tailgating",
+   "Pretexting"
+  ],
+  "wrong": [
+   "Defragmenting",
+   "Overclocking",
+   "Formatting"
+  ],
+  "ex": "Both manipulate people."
+ },
+ {
+  "q": "Which of the following describes tailgating?",
+  "correct": [
+   "Following someone in"
+  ],
+  "wrong": [
+   "Driving too close",
+   "Copying a hard drive",
+   "Scanning a network"
+  ],
+  "ex": "An unauthorized person follows an authorized one through a door."
+ },
+ {
+  "q": "Someone carrying boxes asks an employee to hold a badge-access door open.\nWhich response is BEST?",
+  "correct": [
+   "Check badges"
+  ],
+  "wrong": [
+   "Hold the door open",
+   "Lend them your badge",
+   "Prop the door open"
+  ],
+  "ex": "Prevent tailgating politely."
+ },
+ {
+  "q": "Which of the following describes shoulder surfing?",
+  "correct": [
+   "Watching someone enter a PIN or password nearby"
+  ],
+  "wrong": [
+   "Listening in on someone's private phone call nearby",
+   "Browsing through someone's web history without asking",
+   "Reading papers that someone threw in the trash"
+  ],
+  "ex": "Attackers observe input."
+ },
+ {
+  "q": "A user types her PIN at an ATM while a stranger stands close behind.\nWhich action is BEST?",
+  "correct": [
+   "Shield the keypad"
+  ],
+  "wrong": [
+   "Type faster",
+   "Use drive-up",
+   "Leave the card"
+  ],
+  "ex": "Block the view to prevent shoulder surfing."
+ },
+ {
+  "q": "Which of the following describes dumpster diving?",
+  "correct": [
+   "Searching trash for info"
+  ],
+  "wrong": [
+   "Cleaning the server room",
+   "Recycling old laptops",
+   "Diving for sport"
+  ],
+  "ex": "Discarded papers can leak data."
+ },
+ {
+  "q": "An office throws printed customer lists in the regular trash.\nWhich practice is BEST?",
+  "correct": [
+   "Shred them"
+  ],
+  "wrong": [
+   "Fold them",
+   "Staple them",
+   "Recycle them whole"
+  ],
+  "ex": "Shredding prevents dumpster diving."
+ },
+ {
+  "q": "Which of the following describes pretexting?",
+  "correct": [
+   "A made-up scenario"
+  ],
+  "wrong": [
+   "A text message only",
+   "A pre-installed app",
+   "A printed form"
+  ],
+  "ex": "Attackers invent a story to gain trust."
+ },
+ {
+  "q": "An employee gets a suspicious email.\nWhich actions are BEST? (Choose two.)",
+  "correct": [
+   "Report it to IT",
+   "Don't click links"
+  ],
+  "wrong": [
+   "Forward it to everyone",
+   "Reply with your password",
+   "Open the attachment"
+  ],
+  "ex": "Report and avoid interaction."
+ },
+ {
+  "q": "Which of the following describes malicious content?",
+  "correct": [
+   "Harmful links"
+  ],
+  "wrong": [
+   "Long PDF documents",
+   "Large image files",
+   "Old spreadsheets"
+  ],
+  "ex": "Malicious content delivers malware or scams."
+ },
+ {
+  "q": "An email from an unknown sender includes \"Invoice.pdf.exe.\"\nWhich BEST describes the attachment?",
+  "correct": [
+   "Malware"
+  ],
+  "wrong": [
+   "A safe PDF",
+   "An image",
+   "A text file"
+  ],
+  "ex": "Double extensions hide executables."
+ },
+ {
+  "q": "Which of the following describes a compromised website?",
+  "correct": [
+   "A hacked legit site"
+  ],
+  "wrong": [
+   "A brand-new website",
+   "A slow website",
+   "A site with ads"
+  ],
+  "ex": "Trusted sites can be altered to spread malware."
+ },
+ {
+  "q": "A familiar news site suddenly prompts users to download a \"required video codec.\"\nWhich BEST explains this?",
+  "correct": [
+   "It's likely compromised"
+  ],
+  "wrong": [
+   "A normal update",
+   "A browser feature",
+   "An OS patch"
+  ],
+  "ex": "Unexpected download prompts are suspicious."
+ },
+ {
+  "q": "Which of the following describes baiting?",
+  "correct": [
+   "Planted media"
+  ],
+  "wrong": [
+   "Spam texts",
+   "Tailgating",
+   "Fake calls"
+  ],
+  "ex": "Curiosity leads victims to plug in devices."
+ },
+ {
+  "q": "An employee finds a USB drive labeled \"Salaries 2026\" in the parking lot.\nWhich action is BEST?",
+  "correct": [
+   "Give it to IT"
+  ],
+  "wrong": [
+   "Plug it in to check",
+   "Take it home",
+   "Share it with friends"
+  ],
+  "ex": "Unknown drives may carry malware."
+ },
+ {
+  "q": "A school trains staff on security awareness.\nWhich topics belong? (Choose two.)",
+  "correct": [
+   "Phishing signs",
+   "Reporting"
+  ],
+  "wrong": [
+   "Overclocking CPUs",
+   "Building patch cables",
+   "Gaming tips"
+  ],
+  "ex": "Awareness reduces human risk."
+ },
+ {
+  "q": "Which of the following describes impersonation?",
+  "correct": [
+   "Posing as others"
+  ],
+  "wrong": [
+   "Copying a shared file",
+   "Updating the software",
+   "Restarting the PC"
+  ],
+  "ex": "Attackers pose as trusted people."
+ },
+ {
+  "q": "A visitor wearing a vest claims to be from the power company and asks to enter the server room.\nWhich response is BEST?",
+  "correct": [
+   "Verify first"
+  ],
+  "wrong": [
+   "Let him in",
+   "Give him a key",
+   "Ignore him"
+  ],
+  "ex": "Confirm identity before granting access."
+ },
+ {
+  "q": "Which of the following describes a watering hole attack?",
+  "correct": [
+   "Trapping known sites"
+  ],
+  "wrong": [
+   "Flooding a data center",
+   "Spilling water on PCs",
+   "Cutting network cables"
+  ],
+  "ex": "Attackers compromise sites a group often visits."
+ },
+ {
+  "q": "Attackers infect a forum that many engineers at one firm visit.\nWhich attack is this?",
+  "correct": [
+   "Watering hole"
+  ],
+  "wrong": [
+   "Smishing attack",
+   "Tailgating attack",
+   "Vishing attack"
+  ],
+  "ex": "The trap waits where victims gather."
+ },
+ {
+  "q": "Which of the following describes a business email compromise (BEC)?",
+  "correct": [
+   "An attacker poses as an executive to request payments"
+  ],
+  "wrong": [
+   "A mail server that has stopped working properly today",
+   "An inbox that's full and can't receive mail",
+   "A spam filter that blocks unwanted email messages"
+  ],
+  "ex": "BEC tricks staff into payments or data release."
+ },
+ {
+  "q": "Accounting gets an email from a \"vendor\" saying their bank details changed.\nWhich step is BEST?",
+  "correct": [
+   "Call to verify"
+  ],
+  "wrong": [
+   "Update right away",
+   "Reply with data",
+   "Forward to all"
+  ],
+  "ex": "Verify with a known number."
+ },
+ {
+  "q": "A user checks an email's legitimacy.\nWhich checks help? (Choose two.)",
+  "correct": [
+   "Hover over links",
+   "Check sender address"
+  ],
+  "wrong": [
+   "Trust the logo",
+   "Trust urgent tone",
+   "Open attachments first"
+  ],
+  "ex": "Inspect links and senders."
+ },
+ {
+  "q": "Which of the following describes pharming?",
+  "correct": [
+   "Fake-site redirects"
+  ],
+  "wrong": [
+   "Online farming",
+   "Spam texts",
+   "Unwanted calls"
+  ],
+  "ex": "Pharming alters DNS or hosts to redirect users."
+ },
+ {
+  "q": "A user types the correct bank URL but lands on a fake site.\nWhich attack is MOST likely?",
+  "correct": [
+   "Pharming"
+  ],
+  "wrong": [
+   "Whaling",
+   "Tailgating",
+   "Baiting"
+  ],
+  "ex": "Redirection despite correct URL suggests pharming."
+ },
+ {
+  "q": "Which of the following describes a hoax?",
+  "correct": [
+   "A false warning"
+  ],
+  "wrong": [
+   "A software patch",
+   "A firewall rule",
+   "A backup job"
+  ],
+  "ex": "Hoaxes spread fake alerts."
+ },
+ {
+  "q": "A chain email says, \"Delete this system file now; it's a virus!\"\nWhich BEST describes this?",
+  "correct": [
+   "A hoax"
+  ],
+  "wrong": [
+   "A real patch",
+   "An IT notice",
+   "A backup alert"
+  ],
+  "ex": "Deleting system files on request is a hoax trick."
+ },
+ {
+  "q": "Which of the following describes a fake tech support pop-up?",
+  "correct": [
+   "A scam warning"
+  ],
+  "wrong": [
+   "A real Windows alert",
+   "A printer message",
+   "A BIOS beep"
+  ],
+  "ex": "Scams urge calling fake support."
+ },
+ {
+  "q": "A browser pop-up says \"Your PC is infected! Call this number now!\"\nWhich action is BEST?",
+  "correct": [
+   "Close the browser"
+  ],
+  "wrong": [
+   "Call the number",
+   "Pay the fee",
+   "Give remote access"
+  ],
+  "ex": "Legit companies don't do this."
+ },
+ {
+  "q": "A manager lists phone scam signs.\nWhich are red flags? (Choose two.)",
+  "correct": [
+   "Gift card payment requests",
+   "Threats of arrest"
+  ],
+  "wrong": [
+   "A known coworker calling back",
+   "A scheduled meeting call",
+   "A call you initiated"
+  ],
+  "ex": "Odd payments and threats are scam tactics."
+ },
+ {
+  "q": "Which of the following is the BEST defense against social engineering?",
+  "correct": [
+   "User training"
+  ],
+  "wrong": [
+   "Spam filters only",
+   "Stronger firewalls",
+   "Longer passwords"
+  ],
+  "ex": "People are the target."
+ },
+ {
+  "q": "An employee accidentally clicked a phishing link.\nWhich action is BEST NEXT?",
+  "correct": [
+   "Report it"
+  ],
+  "wrong": [
+   "Hide it",
+   "Wait a week",
+   "Click more"
+  ],
+  "ex": "Fast reporting limits damage."
+ },
+ {
+  "q": "Which of the following describes QR code phishing?",
+  "correct": [
+   "Malicious QR links"
+  ],
+  "wrong": [
+   "Printing barcodes",
+   "Scanning documents",
+   "Photo editing"
+  ],
+  "ex": "QR codes can hide bad URLs."
+ },
+ {
+  "q": "A parking meter has a sticker QR code that leads to a payment page.\nWhich risk applies?",
+  "correct": [
+   "Quishing"
+  ],
+  "wrong": [
+   "Tailgating",
+   "Whaling",
+   "Pharming only"
+  ],
+  "ex": "Fake QR stickers steal payments."
+ },
+ {
+  "q": "Which of the following describes an AI deepfake used in scams?",
+  "correct": [
+   "Fake audio or video made to impersonate a real person"
+  ],
+  "wrong": [
+   "A virus scanner that checks every downloaded file",
+   "A firewall log that records blocked connections",
+   "A backup copy of a user's video files"
+  ],
+  "ex": "Deepfakes impersonate voices and faces."
+ },
+ {
+  "q": "A finance clerk hears the CEO's voice on a call asking for an urgent transfer, but it seems odd.\nWhich step is BEST?",
+  "correct": [
+   "Verify separately"
+  ],
+  "wrong": [
+   "Send money now",
+   "Skip approvals",
+   "Share passwords"
+  ],
+  "ex": "Confirm through a separate trusted channel."
+ },
+ {
+  "q": "A trainer discusses malicious content.\nWhich are risky? (Choose two.)",
+  "correct": [
+   "Macro-enabled documents",
+   "Cracked software"
+  ],
+  "wrong": [
+   "Vendor-signed updates",
+   "Official app store apps",
+   "OS patches from Microsoft"
+  ],
+  "ex": "Macros and cracked software often carry malware."
+ },
+ {
+  "q": "Which of the following describes a \"too good to be true\" offer?",
+  "correct": [
+   "A scam lure"
+  ],
+  "wrong": [
+   "A real discount",
+   "A software update",
+   "A system log"
+  ],
+  "ex": "Free prizes lure victims."
+ }
+]

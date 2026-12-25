@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes password complexity?",
+  "correct": [
+   "Using a mix of uppercase, lowercase, numbers, and symbols"
+  ],
+  "wrong": [
+   "Using only lowercase letters in every password",
+   "Using only your first name as the password",
+   "Using only repeated digits such as 111111"
+  ],
+  "ex": "Complexity mixes upper, lower, numbers, symbols."
+ },
+ {
+  "q": "A policy defines complexity.\nWhich character types count? (Choose two.)",
+  "correct": [
+   "Uppercase",
+   "Symbols"
+  ],
+  "wrong": [
+   "Repeated characters",
+   "Dictionary words",
+   "Keyboard patterns"
+  ],
+  "ex": "Upper, lower, digits, symbols."
+ },
+ {
+  "q": "A password \"sunflower\" fails a site's complexity rule.\nWhich change satisfies MOST complexity rules?",
+  "correct": [
+   "Add mixed types"
+  ],
+  "wrong": [
+   "Remove a letter",
+   "Use all lowercase",
+   "Repeat the word twice"
+  ],
+  "ex": "e.g., \"Sunfl0wer!\" mixes types."
+ },
+ {
+  "q": "Which of the following passwords is MOST complex?",
+  "correct": [
+   "T7#qL!9z"
+  ],
+  "wrong": [
+   "password",
+   "12345678",
+   "aaaaaaaa"
+  ],
+  "ex": "It mixes all four character types."
+ },
+ {
+  "q": "A user changes \"Password\" to \"P@ssw0rd.\"\nWhich BEST describes this change?",
+  "correct": [
+   "Predictable"
+  ],
+  "wrong": [
+   "Truly random now",
+   "Unbreakable now",
+   "Maximum strength"
+  ],
+  "ex": "Attackers expect common substitutions."
+ },
+ {
+  "q": "Which of the following describes character set size's effect?",
+  "correct": [
+   "More possibilities"
+  ],
+  "wrong": [
+   "Fewer possibilities",
+   "No change at all",
+   "Faster hashing only"
+  ],
+  "ex": "Bigger sets raise combinations per character."
+ },
+ {
+  "q": "A password uses 94 printable characters instead of 26 lowercase.\nWhich BEST describes the effect per character?",
+  "correct": [
+   "More options"
+  ],
+  "wrong": [
+   "Fewer options",
+   "Same options",
+   "No options"
+  ],
+  "ex": "94 vs. 26 choices per position."
+ },
+ {
+  "q": "A trainer explains complexity limits.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Length often matters more",
+   "Patterns weaken complexity"
+  ],
+  "wrong": [
+   "Symbols make any password safe",
+   "Complexity replaces MFA",
+   "Short complex is always best"
+  ],
+  "ex": "Complexity helps but length and randomness matter more."
+ },
+ {
+  "q": "Which of the following is a downside of strict complexity rules?",
+  "correct": [
+   "Users make predictable substitutions like @ for a"
+  ],
+  "wrong": [
+   "Users remember their passwords much more easily",
+   "The help desk gets fewer reset calls",
+   "Users reuse their passwords a lot less"
+  ],
+  "ex": "Users often add \"1!\" to the end."
+ },
+ {
+  "q": "Many users satisfy complexity by capitalizing the first letter and adding \"1!\" at the end.\nWhich problem does this create?",
+  "correct": [
+   "Patterns"
+  ],
+  "wrong": [
+   "More randomness",
+   "Longer lockout times",
+   "Less password reuse"
+  ],
+  "ex": "Attackers try these patterns first."
+ },
+ {
+  "q": "Which of the following describes Windows \"password must meet complexity requirements\"?",
+  "correct": [
+   "3 of 4 types"
+  ],
+  "wrong": [
+   "Only numbers",
+   "Only symbols",
+   "No rules"
+  ],
+  "ex": "Requires characters from three of four categories."
+ },
+ {
+  "q": "An admin enables the Windows complexity policy.\nWhich password would be accepted?",
+  "correct": [
+   "Blue7Sky"
+  ],
+  "wrong": [
+   "bluesky",
+   "12345678",
+   "BLUESKY7"
+  ],
+  "ex": "Upper, lower, and digit meet 3 of 4."
+ },
+ {
+  "q": "Which of the following BEST describes a special character?",
+  "correct": [
+   "A symbol such as !, @, or # in a password"
+  ],
+  "wrong": [
+   "A capital letter used anywhere in the password",
+   "A number digit from zero through nine",
+   "Only the space bar typed between words"
+  ],
+  "ex": "Symbols are special characters."
+ },
+ {
+  "q": "A student lists complex passwords.\nWhich meet four-type complexity? (Choose two.)",
+  "correct": [
+   "R!ver9Mn",
+   "4Tr$Lake"
+  ],
+  "wrong": [
+   "rivermoon",
+   "RIVER9MOON",
+   "12345678"
+  ],
+  "ex": "Both include upper, lower, digit, symbol."
+ },
+ {
+  "q": "A user writes \"Qw3rty!\" thinking it's strong.\nWhich weakness applies?",
+  "correct": [
+   "It follows a simple keyboard pattern attackers know"
+  ],
+  "wrong": [
+   "It's far too random for anyone to guess",
+   "It's too long for most systems to accept",
+   "It contains no letters of any kind"
+  ],
+  "ex": "Keyboard walks are in attack lists."
+ },
+ {
+  "q": "Which of the following describes a keyboard walk?",
+  "correct": [
+   "Adjacent keys"
+  ],
+  "wrong": [
+   "Random symbols",
+   "A long passphrase",
+   "A strong PIN"
+  ],
+  "ex": "e.g., \"qwerty\" or \"asdf.\""
+ },
+ {
+  "q": "Two passwords: \"Tr0ub4dor&3\" and \"correct horse battery staple.\"\nWhich is generally easier to remember yet strong?",
+  "correct": [
+   "The passphrase"
+  ],
+  "wrong": [
+   "The short complex one",
+   "Neither works",
+   "Both are weak"
+  ],
+  "ex": "Passphrases are long and memorable."
+ },
+ {
+  "q": "Which of the following BEST combines length and complexity?",
+  "correct": [
+   "Long mixed phrase"
+  ],
+  "wrong": [
+   "Short single word",
+   "Repeated digits",
+   "Your birthday"
+  ],
+  "ex": "Combine both for strength."
+ },
+ {
+  "q": "An admin reviews modern guidance.\nWhich practices are recommended? (Choose two.)",
+  "correct": [
+   "Block common ones",
+   "Allow any character"
+  ],
+  "wrong": [
+   "Ban all spaces",
+   "Ban all symbols",
+   "Force an 8-character max"
+  ],
+  "ex": "Check against breached lists; allow any characters."
+ },
+ {
+  "q": "A site rejects spaces and symbols in passwords.\nWhich BEST describes this policy?",
+  "correct": [
+   "Weakens passwords"
+  ],
+  "wrong": [
+   "Strengthens passwords",
+   "Best practice",
+   "Required by NIST"
+  ],
+  "ex": "Restricting characters reduces strength."
+ },
+ {
+  "q": "Which of the following describes a breached-password check?",
+  "correct": [
+   "Blocks leaked ones"
+  ],
+  "wrong": [
+   "Blocks long passwords",
+   "Blocks all symbols",
+   "Blocks all numbers"
+  ],
+  "ex": "Passwords from breaches are rejected."
+ },
+ {
+  "q": "A user's new password \"Summer2026!\" is rejected as \"found in breaches.\"\nWhich BEST explains this?",
+  "correct": [
+   "It's a common password found in breach lists"
+  ],
+  "wrong": [
+   "It's too random for the system to accept",
+   "It's far too long for the password field",
+   "It's totally unique and never seen before"
+  ],
+  "ex": "Common patterns appear in leaks."
+ },
+ {
+  "q": "Which of the following is MOST predictable?",
+  "correct": [
+   "Season + year + !"
+  ],
+  "wrong": [
+   "Random 5 words",
+   "Random 16 characters",
+   "Generated by a manager"
+  ],
+  "ex": "Seasonal patterns are common."
+ },
+ {
+  "q": "A password must include a digit; a user always puts \"1\" at the end.\nWhich BEST describes this habit?",
+  "correct": [
+   "Predictable"
+  ],
+  "wrong": [
+   "Truly random",
+   "Ideal practice",
+   "Not allowed"
+  ],
+  "ex": "Predictable placements reduce benefit."
+ },
+ {
+  "q": "A student lists predictable substitutions.\nWhich are common? (Choose two.)",
+  "correct": [
+   "@ for a",
+   "0 for o"
+  ],
+  "wrong": [
+   "Q for 7",
+   "Z for M",
+   "K for #"
+  ],
+  "ex": "Attack tools try these swaps."
+ },
+ {
+  "q": "Which of the following describes randomness in passwords?",
+  "correct": [
+   "No patterns"
+  ],
+  "wrong": [
+   "Repetition",
+   "Personal facts",
+   "Common words"
+  ],
+  "ex": "Random passwords resist guessing."
+ },
+ {
+  "q": "A password manager generates \"k9#Vt2!pQz7&Lm4w.\"\nWhich BEST describes it?",
+  "correct": [
+   "Random and complex"
+  ],
+  "wrong": [
+   "Weak and short",
+   "A passphrase of words",
+   "A PIN"
+  ],
+  "ex": "Generated passwords are strong."
+ },
+ {
+  "q": "Which of the following is a personal-info weakness?",
+  "correct": [
+   "Guessable facts"
+  ],
+  "wrong": [
+   "Uses random words",
+   "Uses symbols",
+   "Uses long length"
+  ],
+  "ex": "Names and birthdays are easy to find."
+ },
+ {
+  "q": "A user's password is her dog's name plus birth year.\nWhich risk applies?",
+  "correct": [
+   "It's guessable from her social media posts"
+  ],
+  "wrong": [
+   "It's too hard for her to type quickly",
+   "It's too complex for the policy to allow",
+   "It's too random for her to remember"
+  ],
+  "ex": "Personal facts are often public."
+ },
+ {
+  "q": "A school updates its policy.\nWhich changes improve complexity? (Choose two.)",
+  "correct": [
+   "Allow all symbols",
+   "Reject common"
+  ],
+  "wrong": [
+   "Require only digits",
+   "Limit to 6 characters",
+   "Allow \"password\""
+  ],
+  "ex": "More characters and blocking weak choices help."
+ },
+ {
+  "q": "Which of the following is NOT a complexity factor?",
+  "correct": [
+   "Font style"
+  ],
+  "wrong": [
+   "Uppercase letters",
+   "Digits",
+   "Symbols"
+  ],
+  "ex": "Fonts don't affect passwords."
+ },
+ {
+  "q": "A user asks if \"AAAAAAAAAAAA1!\" is strong because it's long and complex.\nWhich answer is BEST?",
+  "correct": [
+   "No, it's repetitive"
+  ],
+  "wrong": [
+   "Yes, it's perfect",
+   "Yes, symbols fix it",
+   "Yes, length fixes it"
+  ],
+  "ex": "Repetition reduces real randomness."
+ },
+ {
+  "q": "Which of the following describes case sensitivity?",
+  "correct": [
+   "Upper ≠ lower"
+  ],
+  "wrong": [
+   "Upper = lower",
+   "Only numbers matter",
+   "Only symbols matter"
+  ],
+  "ex": "\"A\" and \"a\" are different."
+ },
+ {
+  "q": "A user types \"bluesky\" but the password is \"BlueSky.\"\nWhy does login fail?",
+  "correct": [
+   "Case mismatch"
+  ],
+  "wrong": [
+   "Expired account",
+   "Locked account",
+   "Wrong username"
+  ],
+  "ex": "Passwords are case-sensitive."
+ },
+ {
+  "q": "Which of the following BEST describes \"complexity without length\"?",
+  "correct": [
+   "Still weak"
+  ],
+  "wrong": [
+   "Always strong",
+   "Unbreakable",
+   "Recommended"
+  ],
+  "ex": "Short complex passwords can be brute-forced."
+ },
+ {
+  "q": "A trainer compares options.\nWhich are strong choices? (Choose two.)",
+  "correct": [
+   "Random phrase",
+   "Random string"
+  ],
+  "wrong": [
+   "Pet name + 1",
+   "Birthday only",
+   "qwerty123 pattern"
+  ],
+  "ex": "Randomness and length win."
+ },
+ {
+  "q": "A policy requires symbols, so users pick \"!\" every time.\nWhich improves real strength MORE?",
+  "correct": [
+   "Longer passwords"
+  ],
+  "wrong": [
+   "Requiring two \"!\"",
+   "Shorter passwords",
+   "Banning letters"
+  ],
+  "ex": "Length adds more than forced symbols."
+ },
+ {
+  "q": "Which of the following describes Unicode in passwords?",
+  "correct": [
+   "Extra character options"
+  ],
+  "wrong": [
+   "Removes all symbols",
+   "Makes passwords shorter",
+   "Disables login"
+  ],
+  "ex": "Some systems allow wider character sets."
+ },
+ {
+  "q": "A user wants to know if \"Tr0ub4dor\" is complex.\nWhich types does it include?",
+  "correct": [
+   "Up, low, digit"
+  ],
+  "wrong": [
+   "Only lowercase",
+   "Only symbols",
+   "All four types"
+  ],
+  "ex": "No symbol is included."
+ },
+ {
+  "q": "Which of the following describes a password meeting complexity but on a breach list?",
+  "correct": [
+   "Should be rejected"
+  ],
+  "wrong": [
+   "Should be accepted",
+   "Is perfect",
+   "Is random"
+  ],
+  "ex": "Breached passwords are unsafe."
+ },
+ {
+  "q": "A student evaluates \"P@ssw0rd123!\"\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Meets complexity",
+   "Is breached"
+  ],
+  "wrong": [
+   "It's random",
+   "It's unique",
+   "It's a passphrase"
+  ],
+  "ex": "Complex but common."
+ },
+ {
+  "q": "An admin must choose between 8-character complex and 16-character lowercase passphrases.\nWhich is generally STRONGER?",
+  "correct": [
+   "16-char phrase"
+  ],
+  "wrong": [
+   "8-character complex",
+   "They're identical",
+   "Neither works"
+  ],
+  "ex": "26^16 far exceeds 94^8."
+ },
+ {
+  "q": "Which of the following describes complexity's main purpose?",
+  "correct": [
+   "More options"
+  ],
+  "wrong": [
+   "Easier recall",
+   "Prevent reuse",
+   "Shorter length"
+  ],
+  "ex": "More types per character."
+ },
+ {
+  "q": "A user adds one symbol to a 10-character lowercase password.\nWhich BEST describes the change?",
+  "correct": [
+   "It's slightly stronger, but length would help much more"
+  ],
+  "wrong": [
+   "It has no effect at all on strength",
+   "It makes the password weaker than before",
+   "It makes the password perfect and uncrackable"
+  ],
+  "ex": "It helps, but length matters more."
+ },
+ {
+  "q": "Which of the following BEST summarizes complexity?",
+  "correct": [
+   "Helps, not enough"
+  ],
+  "wrong": [
+   "Useless entirely",
+   "Replaces all length",
+   "Replaces MFA fully"
+  ],
+  "ex": "Combine with length, uniqueness, MFA."
+ },
+ {
+  "q": "A user builds a strong password.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Use random words",
+   "Add mixed types"
+  ],
+  "wrong": [
+   "Use her name",
+   "Use a keyboard walk",
+   "Reuse an old one"
+  ],
+  "ex": "Randomness plus variety."
+ },
+ {
+  "q": "An app shows \"Weak\" for \"Ab1!\" and \"Strong\" for \"Ab1!river-lamp-otter.\"\nWhich factor changed MOST?",
+  "correct": [
+   "Length"
+  ],
+  "wrong": [
+   "Complexity",
+   "Case",
+   "Character set"
+  ],
+  "ex": "Same types; more length."
+ },
+ {
+  "q": "Which of the following describes \"must not contain username\"?",
+  "correct": [
+   "Blocks easy guesses"
+  ],
+  "wrong": [
+   "Blocks long passwords",
+   "Blocks symbols",
+   "Blocks numbers"
+  ],
+  "ex": "Usernames are known to attackers."
+ },
+ {
+  "q": "User \"jsmith\" sets password \"jsmith2026!\"\nWhich policy should reject it?",
+  "correct": [
+   "Username ban"
+  ],
+  "wrong": [
+   "Minimum password age",
+   "Password history",
+   "Account lockout"
+  ],
+  "ex": "Containing the username is weak."
+ },
+ {
+  "q": "Which of the following is a STRONG password example?",
+  "correct": [
+   "v8!Kd#2qL"
+  ],
+  "wrong": [
+   "Jessica1990",
+   "Password1",
+   "11111111"
+  ],
+  "ex": "Random and mixed."
+ }
+]

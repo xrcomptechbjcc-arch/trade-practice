@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes device management by the OS?",
+  "correct": [
+   "Controlling connected hardware"
+  ],
+  "wrong": [
+   "Ordering new devices from vendors",
+   "Managing user accounts",
+   "Writing device firmware"
+  ],
+  "ex": "The OS detects devices, loads drivers, and controls how apps use them."
+ },
+ {
+  "q": "A user connects a second monitor, and Windows extends the desktop across both screens.\nWhich OS role does this show?",
+  "correct": [
+   "Device management"
+  ],
+  "wrong": [
+   "File compression tools",
+   "Disk partitioning tools",
+   "Password management"
+  ],
+  "ex": "The OS detects and configures connected display hardware."
+ },
+ {
+  "q": "Which Windows Settings area manages connected printers, mice, and Bluetooth devices?",
+  "correct": [
+   "Bluetooth & devices"
+  ],
+  "wrong": [
+   "Personalization themes",
+   "Time & language",
+   "Gaming mode settings"
+  ],
+  "ex": "Bluetooth & devices manages peripherals in Windows Settings."
+ },
+ {
+  "q": "A technician lists OS device management tasks.\nWhich are device management tasks? (Choose two.)",
+  "correct": [
+   "Loading drivers",
+   "Detecting new hardware"
+  ],
+  "wrong": [
+   "Writing essays",
+   "Managing user accounts",
+   "Editing photos"
+  ],
+  "ex": "The OS detects hardware and loads drivers."
+ },
+ {
+  "q": "Bluetooth headphones won't connect to a laptop that previously used them.\nWhich is the BEST first step?",
+  "correct": [
+   "Remove and re-pair them"
+  ],
+  "wrong": [
+   "Reinstall the audio app",
+   "Reformat the hard drive",
+   "Disable Windows Update"
+  ],
+  "ex": "Re-pairing often fixes Bluetooth connection problems."
+ },
+ {
+  "q": "Which of the following describes pairing in Bluetooth?",
+  "correct": [
+   "Linking two devices so they trust each other"
+  ],
+  "wrong": [
+   "Splitting a drive into two separate partitions",
+   "Connecting two devices with a USB cable",
+   "Copying files from one drive to another"
+  ],
+  "ex": "Pairing creates a trusted connection between devices."
+ },
+ {
+  "q": "Which of the following describes a peripheral?",
+  "correct": [
+   "An external device that is added to a PC"
+  ],
+  "wrong": [
+   "A program that runs inside the operating system",
+   "A folder that sits on the system drive",
+   "A setting found in the BIOS menu"
+  ],
+  "ex": "Peripherals include keyboards, mice, printers, and webcams."
+ },
+ {
+  "q": "A USB webcam shows in Device Manager with a yellow warning, and apps can't find it.\nWhich is the BEST NEXT step?",
+  "correct": [
+   "Update its driver"
+  ],
+  "wrong": [
+   "Replace the device",
+   "Clear the browser cache",
+   "Run Disk Cleanup"
+  ],
+  "ex": "The warning shows a driver problem."
+ },
+ {
+  "q": "Which of the following describes \"Safely Remove Hardware\"?",
+  "correct": [
+   "Preparing a device so it can be unplugged safely"
+  ],
+  "wrong": [
+   "Deleting a device's drivers permanently from Windows",
+   "Formatting a USB drive quickly before removal",
+   "Turning off the whole computer at once"
+  ],
+  "ex": "It ensures data writes finish before removal."
+ },
+ {
+  "q": "A user pulls out a USB drive during a copy, and the copied file is corrupted.\nWhich habit would have prevented this?",
+  "correct": [
+   "Ejecting it first"
+  ],
+  "wrong": [
+   "Using a USB 3.0 port",
+   "Turning off Wi-Fi",
+   "Closing the browser"
+  ],
+  "ex": "Ejecting makes sure writes complete."
+ },
+ {
+  "q": "A technician is setting up a printer.\nWhich steps does the OS help with? (Choose two.)",
+  "correct": [
+   "The driver",
+   "Adding the printer"
+  ],
+  "wrong": [
+   "Refilling the toner",
+   "Loading the paper",
+   "Fixing a paper jam"
+  ],
+  "ex": "The OS handles drivers and printer configuration."
+ },
+ {
+  "q": "Which of the following describes a default printer?",
+  "correct": [
+   "The printer that jobs are sent to by default"
+  ],
+  "wrong": [
+   "The only printer allowed on a network",
+   "The printer that has the most paper",
+   "The newest printer in the whole office"
+  ],
+  "ex": "Print jobs go to the default printer automatically."
+ },
+ {
+  "q": "Documents keep printing to a printer on another floor.\nWhich setting should be changed?",
+  "correct": [
+   "The default printer"
+  ],
+  "wrong": [
+   "The default browser",
+   "The keyboard layout",
+   "The drive letter"
+  ],
+  "ex": "Setting the nearby printer as default fixes this."
+ },
+ {
+  "q": "Which of the following describes display settings managed by the OS?",
+  "correct": [
+   "Resolution and scaling"
+  ],
+  "wrong": [
+   "Printer paper size and margins",
+   "Keyboard layout and language",
+   "Mouse speed and buttons"
+  ],
+  "ex": "The OS controls how displays are configured."
+ },
+ {
+  "q": "Text on a new 4K laptop screen is tiny and hard to read.\nWhich setting is BEST to change?",
+  "correct": [
+   "Display scaling"
+  ],
+  "wrong": [
+   "Disk partitioning",
+   "Power plan only",
+   "Refresh rate"
+  ],
+  "ex": "Scaling enlarges text and interface elements."
+ },
+ {
+  "q": "A user wants two monitors to show different content.\nWhich settings apply? (Choose two.)",
+  "correct": [
+   "Extend these displays",
+   "Arrange display positions"
+  ],
+  "wrong": [
+   "Duplicate these displays only",
+   "Show only on 1",
+   "Lower the refresh rate"
+  ],
+  "ex": "Extending and arranging displays creates one large desktop."
+ },
+ {
+  "q": "Which of the following describes device power management?",
+  "correct": [
+   "Managing device power"
+  ],
+  "wrong": [
+   "Managing user sign-ins",
+   "Managing driver signing",
+   "Managing device updates"
+  ],
+  "ex": "The OS can sleep devices to save power."
+ },
+ {
+  "q": "A laptop's Wi-Fi drops after sleeping, and the adapter may be powered off to save energy.\nWhich setting should be checked?",
+  "correct": [
+   "Adapter power settings"
+  ],
+  "wrong": [
+   "The driver's date",
+   "The keyboard backlight",
+   "The printer queue"
+  ],
+  "ex": "Allowing the OS to turn off the adapter can cause drops."
+ },
+ {
+  "q": "Which of the following BEST describes the OS Plug and Play feature?",
+  "correct": [
+   "Automatic device detection"
+  ],
+  "wrong": [
+   "Manual jumper configuration",
+   "Printing without drivers",
+   "Charging without cables"
+  ],
+  "ex": "Plug and Play detects and sets up devices automatically."
+ },
+ {
+  "q": "A teacher plugs a USB keyboard into a lab PC, and it works immediately.\nWhich OS feature made this possible?",
+  "correct": [
+   "Plug and Play"
+  ],
+  "wrong": [
+   "System Restore",
+   "Disk Cleanup",
+   "File History"
+  ],
+  "ex": "The OS detected the keyboard and loaded a driver."
+ },
+ {
+  "q": "A technician troubleshoots a device that stopped working.\nWhich OS tools help? (Choose two.)",
+  "correct": [
+   "Device Manager",
+   "Event Viewer"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "Task Scheduler",
+   "File Explorer"
+  ],
+  "ex": "Device Manager shows status, and Event Viewer logs errors."
+ },
+ {
+  "q": "Which of the following describes disabling a device in the OS?",
+  "correct": [
+   "Turning it off without removing it"
+  ],
+  "wrong": [
+   "Physically removing it from the PC",
+   "Deleting all its files",
+   "Replacing its cable"
+  ],
+  "ex": "Disabled devices remain installed but inactive."
+ },
+ {
+  "q": "A company wants to block USB storage on PCs while still allowing USB keyboards.\nWhich approach is BEST?",
+  "correct": [
+   "A USB storage policy"
+  ],
+  "wrong": [
+   "Remove all USB drivers",
+   "Disable all USB ports",
+   "Ask users nicely"
+  ],
+  "ex": "OS policies can block specific device classes."
+ },
+ {
+  "q": "Which of the following describes audio device settings?",
+  "correct": [
+   "Picking audio devices"
+  ],
+  "wrong": [
+   "Choosing printer paper type",
+   "Choosing drive file systems",
+   "Choosing router passwords"
+  ],
+  "ex": "The OS selects which speakers or microphones to use."
+ },
+ {
+  "q": "A user's headset is connected, but sound still plays from the laptop speakers.\nWhich is the BEST fix?",
+  "correct": [
+   "Select the headset"
+  ],
+  "wrong": [
+   "Reinstall the meeting app",
+   "Replace the speakers",
+   "Update the BIOS"
+  ],
+  "ex": "Choosing the correct output device routes audio properly."
+ },
+ {
+  "q": "A user's microphone isn't heard in video calls.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "Mic permissions",
+   "Input device"
+  ],
+  "wrong": [
+   "Screen resolution",
+   "Printer queue status",
+   "Speaker volume"
+  ],
+  "ex": "Permissions and input selection commonly cause mic issues."
+ },
+ {
+  "q": "Which of the following describes device privacy settings?",
+  "correct": [
+   "Which apps use hardware"
+  ],
+  "wrong": [
+   "Hiding devices from Device Manager",
+   "Locking devices in a drawer",
+   "Encrypting device cables"
+  ],
+  "ex": "Privacy settings control app access to camera, mic, and location."
+ },
+ {
+  "q": "A video call app can't see the camera, though the camera works in other apps.\nWhich should be checked FIRST?",
+  "correct": [
+   "The app's camera access"
+  ],
+  "wrong": [
+   "The camera's driver date",
+   "The USB port speed",
+   "The OS version"
+  ],
+  "ex": "The app may be denied camera access."
+ },
+ {
+  "q": "Which of the following describes a mobile OS managing sensors?",
+  "correct": [
+   "Managing GPS and sensors"
+  ],
+  "wrong": [
+   "Controlling printer toner levels",
+   "Managing cloud backups",
+   "Controlling router firmware"
+  ],
+  "ex": "Mobile OSs manage sensors and app access to them."
+ },
+ {
+  "q": "A phone's map app can't find the user's location.\nWhich setting should be checked?",
+  "correct": [
+   "Location services"
+  ],
+  "wrong": [
+   "Bluetooth",
+   "Do Not Disturb",
+   "Battery saver mode"
+  ],
+  "ex": "Location services must be on for GPS-based apps."
+ },
+ {
+  "q": "A technician manages devices on a new laptop.\nWhich tasks are done in the OS? (Choose two.)",
+  "correct": [
+   "Pairing a mouse",
+   "Setting a printer"
+  ],
+  "wrong": [
+   "Replacing the screen",
+   "Swapping the battery",
+   "Cleaning the keyboard"
+  ],
+  "ex": "Pairing and printer settings are OS tasks."
+ },
+ {
+  "q": "Which of the following describes driver updates for devices?",
+  "correct": [
+   "Hardware support fixes"
+  ],
+  "wrong": [
+   "New firmware for the OS",
+   "New apps for devices",
+   "New BIOS settings"
+  ],
+  "ex": "Driver updates improve hardware compatibility and stability."
+ },
+ {
+  "q": "A graphics card's new driver adds support for a new game feature.\nWhich OS role is involved?",
+  "correct": [
+   "Device control"
+  ],
+  "wrong": [
+   "File management",
+   "Task scheduling",
+   "Password storage"
+  ],
+  "ex": "Managing drivers is part of device management."
+ },
+ {
+  "q": "Which of the following describes a device conflict?",
+  "correct": [
+   "Devices clashing"
+  ],
+  "wrong": [
+   "Two users sharing a computer",
+   "Two files with the same name",
+   "Two apps with the same icon"
+  ],
+  "ex": "Conflicts prevent one or both devices from working."
+ },
+ {
+  "q": "A device stops working right after another similar device is installed.\nWhich is the MOST likely issue?",
+  "correct": [
+   "A conflict"
+  ],
+  "wrong": [
+   "A full Recycle Bin",
+   "A missing driver",
+   "A failed update"
+  ],
+  "ex": "New devices can conflict with existing ones."
+ },
+ {
+  "q": "A student lists input devices the OS manages.\nWhich are input devices? (Choose two.)",
+  "correct": [
+   "Keyboard",
+   "Microphone"
+  ],
+  "wrong": [
+   "Speakers",
+   "Monitor",
+   "Laser printer"
+  ],
+  "ex": "Keyboards and microphones send input to the computer."
+ },
+ {
+  "q": "Which of the following describes an output device?",
+  "correct": [
+   "A device that presents results to the user"
+  ],
+  "wrong": [
+   "A device that only stores the files",
+   "A device that only sends input data",
+   "A device used to charge spare batteries"
+  ],
+  "ex": "Output devices include monitors, speakers, and printers."
+ },
+ {
+  "q": "A Mac user wants to connect a new printer.\nWhere should she go?",
+  "correct": [
+   "Printers & Scanners"
+  ],
+  "wrong": [
+   "Activity Monitor",
+   "Disk Utility",
+   "Time Machine backup"
+  ],
+  "ex": "macOS manages printers in System Settings."
+ },
+ {
+  "q": "Which of the following describes hot-swapping?",
+  "correct": [
+   "Adding or removing devices while the power is on"
+  ],
+  "wrong": [
+   "Swapping devices only when the power is off",
+   "Installing all of the device drivers manually",
+   "Replacing failed internal parts of a PC"
+  ],
+  "ex": "USB devices can be connected and removed while the computer is on."
+ },
+ {
+  "q": "A technician needs to replace an internal SATA drive in a desktop without hot-swap support.\nWhich step is required FIRST?",
+  "correct": [
+   "Shut down the computer"
+  ],
+  "wrong": [
+   "Keep the PC running",
+   "Update the SATA driver",
+   "Eject the drive in Windows"
+  ],
+  "ex": "Internal drives without hot-swap support require power-off."
+ },
+ {
+  "q": "A technician manages printers for an office.\nWhich OS tasks apply? (Choose two.)",
+  "correct": [
+   "Manage the queue",
+   "Install drivers"
+  ],
+  "wrong": [
+   "Replace the drum",
+   "Refill paper trays",
+   "Clear jams by hand"
+  ],
+  "ex": "The OS manages queues and drivers."
+ },
+ {
+  "q": "Which of the following describes the print queue?",
+  "correct": [
+   "A list of print jobs that are waiting"
+  ],
+  "wrong": [
+   "A line of people at a printer",
+   "A folder that holds all printed photos",
+   "A stack of blank paper by the printer"
+  ],
+  "ex": "The queue holds jobs until the printer processes them."
+ },
+ {
+  "q": "A large print job is stuck and blocks all other jobs.\nWhich is the BEST action?",
+  "correct": [
+   "Cancel the stuck job"
+  ],
+  "wrong": [
+   "Restart the PC",
+   "Reinstall the driver",
+   "Replace the network switch"
+  ],
+  "ex": "Removing the stuck job lets others print."
+ },
+ {
+  "q": "Which of the following is NOT a device management task?",
+  "correct": [
+   "Writing a lab report"
+  ],
+  "wrong": [
+   "Installing drivers",
+   "Configuring displays",
+   "Pairing Bluetooth devices"
+  ],
+  "ex": "Writing reports is done in apps."
+ },
+ {
+  "q": "A school wants lab PCs to ignore personal USB drives but allow mice and keyboards.\nWhich OS capability supports this?",
+  "correct": [
+   "Device policies"
+  ],
+  "wrong": [
+   "Disk quotas",
+   "Screen savers",
+   "File extensions"
+  ],
+  "ex": "Policies can block storage classes while allowing input devices."
+ },
+ {
+  "q": "Which of the following BEST describes why the OS uses drivers for devices?",
+  "correct": [
+   "To control each device"
+  ],
+  "wrong": [
+   "To make devices look newer",
+   "To store device data",
+   "To slow devices down"
+  ],
+  "ex": "Drivers translate OS requests for specific hardware."
+ },
+ {
+  "q": "A user connects a game controller.\nWhich OS actions are likely? (Choose two.)",
+  "correct": [
+   "Detect the device",
+   "Load a driver"
+  ],
+  "wrong": [
+   "Delete game files",
+   "Format the drive",
+   "Restart the PC"
+  ],
+  "ex": "The OS detects the controller and loads a driver."
+ },
+ {
+  "q": "A tablet automatically rotates the screen when turned sideways.\nWhich OS-managed hardware makes this work?",
+  "correct": [
+   "Motion sensors"
+  ],
+  "wrong": [
+   "The power supply",
+   "The SSD storage",
+   "The GPS antenna"
+  ],
+  "ex": "The OS reads motion sensors to rotate the display."
+ },
+ {
+  "q": "A presenter connects a laptop to a projector, but the projector shows only a blank screen.\nWhich is the BEST first step?",
+  "correct": [
+   "Change the display mode"
+  ],
+  "wrong": [
+   "Reinstall the OS",
+   "Replace the laptop's SSD",
+   "Disable the Wi-Fi adapter"
+  ],
+  "ex": "The OS may need to duplicate or extend to the projector (Windows+P)."
+ },
+ {
+  "q": "Which Windows shortcut quickly switches between display modes like Duplicate and Extend?",
+  "correct": [
+   "Windows+P"
+  ],
+  "wrong": [
+   "Windows+L",
+   "Ctrl+Alt+Del",
+   "Alt+Tab"
+  ],
+  "ex": "Windows+P opens the projection options."
+ }
+]

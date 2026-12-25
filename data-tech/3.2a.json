@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes the main purpose of an operating system?",
+  "correct": [
+   "Managing the hardware and resources that apps need"
+  ],
+  "wrong": [
+   "Creating documents and spreadsheets for its users",
+   "Browsing websites and streaming many online videos",
+   "Protecting the PC from power surges and spikes"
+  ],
+  "ex": "The OS sits between apps and hardware, managing resources so apps can run."
+ },
+ {
+  "q": "A word processor needs to save a file to an SSD. The app doesn't know how to control the drive directly.\nWhich component handles this for the app?",
+  "correct": [
+   "The operating system"
+  ],
+  "wrong": [
+   "The app's own firmware",
+   "The BIOS settings",
+   "The power supply unit"
+  ],
+  "ex": "The OS (with drivers) handles storage access on behalf of apps."
+ },
+ {
+  "q": "Which part of the OS directly manages CPU, memory, and devices?",
+  "correct": [
+   "The kernel"
+  ],
+  "wrong": [
+   "The shell",
+   "The file system",
+   "The GUI"
+  ],
+  "ex": "The kernel is the core of the OS that controls hardware and resources."
+ },
+ {
+  "q": "A technician explains what the OS does for applications.\nWhich tasks does the OS perform? (Choose two.)",
+  "correct": [
+   "Allocates memory to apps",
+   "Schedules CPU time"
+  ],
+  "wrong": [
+   "Writes the user's essays",
+   "Designs web pages",
+   "Edits photos automatically"
+  ],
+  "ex": "The OS manages memory and CPU scheduling so apps can share hardware."
+ },
+ {
+  "q": "Which of the following describes an API?",
+  "correct": [
+   "A way apps request services"
+  ],
+  "wrong": [
+   "A device driver for hardware",
+   "A file system format",
+   "A type of computer virus"
+  ],
+  "ex": "Application programming interfaces let apps ask the OS for services like file access or printing."
+ },
+ {
+  "q": "A developer's app prints documents on any printer without containing code for each printer model.\nWhich BEST explains this?",
+  "correct": [
+   "The OS and its printer drivers handle printing"
+  ],
+  "wrong": [
+   "The app includes every single printer's firmware",
+   "The printer reads the app's code directly",
+   "The app talks to the printer's port"
+  ],
+  "ex": "Apps send print requests to the OS, which uses the printer's driver."
+ },
+ {
+  "q": "Which of the following describes hardware abstraction?",
+  "correct": [
+   "Hiding hardware details from apps"
+  ],
+  "wrong": [
+   "Removing hardware from a computer",
+   "Emulating a whole computer",
+   "Encrypting hardware access"
+  ],
+  "ex": "Abstraction lets apps work the same way on different hardware."
+ },
+ {
+  "q": "The same spreadsheet app runs on laptops with different brands of SSDs and graphics cards.\nWhich OS role makes this possible?",
+  "correct": [
+   "Hardware abstraction"
+  ],
+  "wrong": [
+   "File compression only",
+   "Virtual memory",
+   "Multitasking"
+  ],
+  "ex": "The OS hides hardware differences so apps don't need special code for each device."
+ },
+ {
+  "q": "Which of the following BEST describes a system call?",
+  "correct": [
+   "An app's request for a service from the OS"
+  ],
+  "wrong": [
+   "A phone call made to tech support",
+   "A message that is sent by email",
+   "A pop-up ad shown in a browser"
+  ],
+  "ex": "Apps use system calls to ask the OS to do things like open files."
+ },
+ {
+  "q": "A student lists examples of apps relying on the OS.\nWhich are examples? (Choose two.)",
+  "correct": [
+   "Opening a file from disk",
+   "Sending data over the network"
+  ],
+  "wrong": [
+   "Choosing a font color in a document",
+   "Typing words in a sentence",
+   "Picking a slide background"
+  ],
+  "ex": "File and network access go through the OS. Formatting choices stay within the app."
+ },
+ {
+  "q": "Two apps try to use the same printer at the same time.\nWhich component manages the requests?",
+  "correct": [
+   "The print spooler"
+  ],
+  "wrong": [
+   "The print driver",
+   "The printer's firmware",
+   "The app itself"
+  ],
+  "ex": "The OS queues print jobs so devices are shared fairly."
+ },
+ {
+  "q": "Which of the following describes why apps are built for a specific OS?",
+  "correct": [
+   "They use that OS's interfaces"
+  ],
+  "wrong": [
+   "They need a certain CPU speed",
+   "They require one RAM type",
+   "They only run on SSDs"
+  ],
+  "ex": "Apps rely on OS-specific APIs, so a Windows app won't run on macOS without a version for it."
+ },
+ {
+  "q": "A user tries to install a Windows-only .exe app on her Mac, and it won't run.\nWhich BEST explains this?",
+  "correct": [
+   "It's built for Windows"
+  ],
+  "wrong": [
+   "Her Mac's CPU is too slow",
+   "Her Mac lacks the drivers",
+   "Her Mac has too little RAM"
+  ],
+  "ex": "Apps are built for specific OS interfaces."
+ },
+ {
+  "q": "Which of the following BEST describes the OS's role with input devices?",
+  "correct": [
+   "It passes input to the right app"
+  ],
+  "wrong": [
+   "It rewrites each device's firmware",
+   "It stores every keystroke",
+   "It encrypts input devices"
+  ],
+  "ex": "The OS receives input and sends it to the active app."
+ },
+ {
+  "q": "A technician explains layers of a computer system.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Apps run on top of the OS",
+   "The OS runs on top of hardware"
+  ],
+  "wrong": [
+   "Hardware runs on top of the apps",
+   "Apps control hardware without the OS",
+   "The OS runs inside the user's apps"
+  ],
+  "ex": "The layers are hardware, then OS, then apps."
+ },
+ {
+  "q": "Which of the following describes kernel mode?",
+  "correct": [
+   "Full access to hardware"
+  ],
+  "wrong": [
+   "Limited access for apps",
+   "A mode for screen savers",
+   "A mode for printing only"
+  ],
+  "ex": "The kernel runs with full privileges. Apps run in user mode with limited access."
+ },
+ {
+  "q": "Which of the following describes user mode?",
+  "correct": [
+   "Limited access for apps"
+  ],
+  "wrong": [
+   "Full access to all hardware",
+   "A mode with no memory use",
+   "A mode used only by printers"
+  ],
+  "ex": "User mode keeps apps from directly accessing hardware, improving stability."
+ },
+ {
+  "q": "A buggy app crashes, but the rest of the system keeps running.\nWhich OS design MOST likely protected the system?",
+  "correct": [
+   "Running apps in user mode"
+  ],
+  "wrong": [
+   "Running apps in kernel mode",
+   "Running apps with no memory",
+   "Running apps in the BIOS"
+  ],
+  "ex": "User mode isolates apps so their crashes don't take down the OS."
+ },
+ {
+  "q": "Which of the following is MOST likely to crash the whole OS if it fails?",
+  "correct": [
+   "A kernel-mode driver"
+  ],
+  "wrong": [
+   "A user-mode text editor",
+   "A web page with an error",
+   "A paused music player"
+  ],
+  "ex": "Kernel-mode code has full access, so bugs can crash the system."
+ },
+ {
+  "q": "A game needs the graphics card for 3D rendering.\nHow does it MOST likely reach the GPU?",
+  "correct": [
+   "Through OS graphics APIs"
+  ],
+  "wrong": [
+   "By writing directly to the screen glass",
+   "By sending email to the GPU",
+   "By using the printer driver"
+  ],
+  "ex": "Games use OS and graphics APIs like DirectX, Metal, or Vulkan."
+ },
+ {
+  "q": "A student lists graphics APIs used by apps.\nWhich are graphics APIs? (Choose two.)",
+  "correct": [
+   "DirectX",
+   "Vulkan"
+  ],
+  "wrong": [
+   "NTFS",
+   "HTTPS",
+   "SMTP/IMAP"
+  ],
+  "ex": "DirectX and Vulkan are graphics APIs. NTFS and FAT32 are file systems."
+ },
+ {
+  "q": "Which of the following describes memory protection?",
+  "correct": [
+   "Isolating each app's memory"
+  ],
+  "wrong": [
+   "Protecting RAM from physical damage",
+   "Covering RAM chips with plastic",
+   "Encrypting the whole hard drive"
+  ],
+  "ex": "The OS prevents apps from reading or writing another app's memory."
+ },
+ {
+  "q": "A malicious app tries to read the password manager's memory, but the OS blocks it.\nWhich OS feature helped?",
+  "correct": [
+   "Memory protection"
+  ],
+  "wrong": [
+   "File compression",
+   "Multitasking",
+   "Virtual memory paging"
+  ],
+  "ex": "Memory protection isolates processes."
+ },
+ {
+  "q": "Which of the following BEST describes how the OS uses virtual memory?",
+  "correct": [
+   "Using disk space as extra RAM when memory is full"
+  ],
+  "wrong": [
+   "RAM that exists only in the cloud",
+   "Memory that is stored in the CPU cache",
+   "Memory that is reserved for video only"
+  ],
+  "ex": "The OS uses a page file or swap space when RAM runs low."
+ },
+ {
+  "q": "A PC with 8 GB of RAM runs apps that need 10 GB. It slows down but keeps working.\nWhich OS feature allows this?",
+  "correct": [
+   "Virtual memory"
+  ],
+  "wrong": [
+   "File compression",
+   "Drive encryption",
+   "Screen scaling"
+  ],
+  "ex": "Virtual memory uses disk space to extend RAM, at slower speed."
+ },
+ {
+  "q": "Which of the following describes a page file in Windows?",
+  "correct": [
+   "Disk used as extra RAM"
+  ],
+  "wrong": [
+   "A file listing all web pages",
+   "A document with page numbers",
+   "A printer's page counter"
+  ],
+  "ex": "pagefile.sys stores memory pages moved out of RAM."
+ },
+ {
+  "q": "A technician explains why apps don't need hardware-specific code.\nWhich components help? (Choose two.)",
+  "correct": [
+   "Device drivers",
+   "OS APIs"
+  ],
+  "wrong": [
+   "File compression",
+   "Screen savers",
+   "Background services"
+  ],
+  "ex": "Drivers and APIs provide a standard way to reach hardware."
+ },
+ {
+  "q": "A new webcam model works in a video app without any app update.\nWhich BEST explains this?",
+  "correct": [
+   "The OS and its driver handle the new webcam"
+  ],
+  "wrong": [
+   "The app contains code for every webcam",
+   "The webcam rewrites the app by itself",
+   "The app reads raw USB data directly"
+  ],
+  "ex": "The app uses the OS camera interface, not the specific device."
+ },
+ {
+  "q": "Which of the following BEST describes the boot process role of the OS?",
+  "correct": [
+   "It readies the hardware"
+  ],
+  "wrong": [
+   "It designs the motherboard",
+   "It tests the RAM chips",
+   "It updates the firmware"
+  ],
+  "ex": "The OS loads after firmware and initializes devices and services."
+ },
+ {
+  "q": "Which of the following loads the OS when a computer starts?",
+  "correct": [
+   "A boot loader"
+  ],
+  "wrong": [
+   "A word processor",
+   "A web browser",
+   "A spreadsheet"
+  ],
+  "ex": "Firmware starts the boot loader, which loads the OS kernel."
+ },
+ {
+  "q": "A PC shows \"No bootable device\" right after the firmware screen.\nWhich is the MOST likely issue?",
+  "correct": [
+   "The OS can't be found"
+  ],
+  "wrong": [
+   "The RAM is failing",
+   "The CPU is overheating",
+   "The GPU driver crashed"
+  ],
+  "ex": "The firmware can't find a boot loader or OS on any drive."
+ },
+ {
+  "q": "A student lists OS responsibilities.\nWhich are OS responsibilities? (Choose two.)",
+  "correct": [
+   "Managing files",
+   "Managing devices"
+  ],
+  "wrong": [
+   "Writing class reports",
+   "Designing logos",
+   "Editing videos"
+  ],
+  "ex": "The OS manages files and devices. Apps do user tasks."
+ },
+ {
+  "q": "Which of the following describes the difference between an OS and an application?",
+  "correct": [
+   "The OS manages; apps do user tasks"
+  ],
+  "wrong": [
+   "Apps manage; the OS does user tasks",
+   "Both are exactly the same kind of thing",
+   "Neither of them uses any computer hardware"
+  ],
+  "ex": "The OS manages resources, while apps perform specific tasks."
+ },
+ {
+  "q": "A user asks whether a web browser is an operating system.\nWhich is the BEST answer?",
+  "correct": [
+   "No, it's an app"
+  ],
+  "wrong": [
+   "Yes, it manages all hardware",
+   "Yes, it replaces the kernel",
+   "No, it's a device driver"
+  ],
+  "ex": "Browsers are applications."
+ },
+ {
+  "q": "Which of the following is MOST likely an operating system?",
+  "correct": [
+   "Linux"
+  ],
+  "wrong": [
+   "Excel",
+   "Chrome",
+   "Zoom"
+  ],
+  "ex": "Linux is an OS. The others are applications."
+ },
+ {
+  "q": "A technician lists common operating systems.\nWhich are operating systems? (Choose two.)",
+  "correct": [
+   "Windows",
+   "macOS"
+  ],
+  "wrong": [
+   "Microsoft Word",
+   "Google Chrome",
+   "Adobe Reader"
+  ],
+  "ex": "Windows and macOS are operating systems."
+ },
+ {
+  "q": "An app freezes, but the mouse still moves and other apps still work.\nWhich BEST explains this?",
+  "correct": [
+   "The OS isolates apps"
+  ],
+  "wrong": [
+   "The CPU stops the app",
+   "The app has its own RAM",
+   "The driver isolates it"
+  ],
+  "ex": "The OS isolates apps and keeps managing the system."
+ },
+ {
+  "q": "Which of the following describes interrupts?",
+  "correct": [
+   "Signals to the CPU"
+  ],
+  "wrong": [
+   "Errors that delete files",
+   "Pop-ups that show ads",
+   "Cables that connect drives"
+  ],
+  "ex": "Devices send interrupts so the OS can handle input and events promptly."
+ },
+ {
+  "q": "A user presses a key, and the letter appears instantly even while a video plays.\nWhich mechanism lets the OS respond right away?",
+  "correct": [
+   "Interrupts"
+  ],
+  "wrong": [
+   "File compression",
+   "Disk formatting",
+   "Drive encryption"
+  ],
+  "ex": "The keyboard signals the CPU with an interrupt."
+ },
+ {
+  "q": "Which of the following is NOT a role of an operating system?",
+  "correct": [
+   "Writing the user's emails"
+  ],
+  "wrong": [
+   "Managing memory",
+   "Managing devices",
+   "Providing a user interface"
+  ],
+  "ex": "Writing emails is done by the user with an app."
+ },
+ {
+  "q": "A student explains the OS's role with storage.\nWhich tasks does the OS do? (Choose two.)",
+  "correct": [
+   "Organizes files",
+   "Controls file access"
+  ],
+  "wrong": [
+   "Decides the user's file names",
+   "Writes each file's content",
+   "Chooses file formats"
+  ],
+  "ex": "The OS manages the file system and access to storage."
+ },
+ {
+  "q": "A teacher wants students to understand why the same app looks slightly different on Windows and macOS.\nWhich BEST explains this?",
+  "correct": [
+   "Each OS provides its own set of interfaces for apps"
+  ],
+  "wrong": [
+   "Each CPU includes its own set of apps",
+   "Each app has its own separate driver",
+   "Each OS uses the same API set"
+  ],
+  "ex": "Apps follow each OS's interface conventions."
+ },
+ {
+  "q": "Which of the following describes a 64-bit operating system?",
+  "correct": [
+   "It can use over 4 GB RAM"
+  ],
+  "wrong": [
+   "It can use only 4 GB of RAM",
+   "It runs only 16-bit apps",
+   "It needs a 64-bit GPU"
+  ],
+  "ex": "64-bit OSs can address far more memory than 32-bit."
+ },
+ {
+  "q": "A PC has 16 GB of RAM installed, but a 32-bit OS only uses about 4 GB.\nWhich is the BEST fix?",
+  "correct": [
+   "Install a 64-bit OS"
+  ],
+  "wrong": [
+   "Add more RAM",
+   "Install new drivers",
+   "Upgrade the CPU"
+  ],
+  "ex": "32-bit OSs can only address about 4 GB of RAM."
+ },
+ {
+  "q": "Which of the following BEST describes firmware compared to an OS?",
+  "correct": [
+   "It starts hardware first"
+  ],
+  "wrong": [
+   "Firmware replaces the OS entirely",
+   "Firmware is an app for photos",
+   "Firmware is a web browser"
+  ],
+  "ex": "Firmware (UEFI/BIOS) initializes hardware and starts the boot loader."
+ },
+ {
+  "q": "A technician explains why apps need the OS.\nWhich reasons are valid? (Choose two.)",
+  "correct": [
+   "Shared hardware access",
+   "Common services"
+  ],
+  "wrong": [
+   "Apps can't display any text",
+   "Apps can't use any memory",
+   "The OS writes the app's code"
+  ],
+  "ex": "The OS provides shared hardware access and common services."
+ },
+ {
+  "q": "A developer wants her app to work on many brands of PCs.\nWhich approach is BEST?",
+  "correct": [
+   "Use standard OS APIs"
+  ],
+  "wrong": [
+   "Write code for each motherboard",
+   "Require one model of CPU",
+   "Talk to hardware directly"
+  ],
+  "ex": "Standard APIs work across hardware."
+ },
+ {
+  "q": "Which of the following BEST describes the OS kernel?",
+  "correct": [
+   "The system's core"
+  ],
+  "wrong": [
+   "A desktop app for notes",
+   "A command shell",
+   "The graphical interface"
+  ],
+  "ex": "The kernel manages processes, memory, and devices."
+ },
+ {
+  "q": "A music app plays sound through USB headphones without knowing the headphone model.\nWhich handles the audio hardware for the app?",
+  "correct": [
+   "The OS and its driver"
+  ],
+  "wrong": [
+   "The app's own firmware",
+   "The BIOS",
+   "The sound card alone"
+  ],
+  "ex": "The OS audio system and driver route sound to the device."
+ },
+ {
+  "q": "Which of the following describes resource management by the OS?",
+  "correct": [
+   "Sharing CPU, RAM, and devices"
+  ],
+  "wrong": [
+   "Buying new hardware for users",
+   "Writing documents for users",
+   "Designing app icons for users"
+  ],
+  "ex": "The OS divides resources among running apps."
+ }
+]

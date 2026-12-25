@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes browser compatibility?",
+  "correct": [
+   "Whether a site works in a browser"
+  ],
+  "wrong": [
+   "Whether a printer works with a PC",
+   "Whether a site uses HTTPS for security",
+   "Whether the browser has been updated recently"
+  ],
+  "ex": "Some web apps only support certain browsers or versions."
+ },
+ {
+  "q": "A company's HR web app shows a message: \"This browser is not supported. Please use Chrome or Edge.\"\nWhich is the BEST action?",
+  "correct": [
+   "Use a supported browser"
+  ],
+  "wrong": [
+   "Reinstall the operating system",
+   "Clear the computer's Recycle Bin",
+   "Replace the network adapter"
+  ],
+  "ex": "Using a supported browser avoids errors."
+ },
+ {
+  "q": "Which of the following is MOST likely a sign of a browser compatibility problem?",
+  "correct": [
+   "Broken page features"
+  ],
+  "wrong": [
+   "A certificate warning",
+   "A slow download",
+   "A blocked pop-up"
+  ],
+  "ex": "Broken layouts or features often signal compatibility issues."
+ },
+ {
+  "q": "A technician checks whether a browser will work with a web app.\nWhich details matter? (Choose two.)",
+  "correct": [
+   "Browser name",
+   "Browser version"
+  ],
+  "wrong": [
+   "The OS edition",
+   "Screen resolution",
+   "Installed fonts"
+  ],
+  "ex": "Apps list supported browsers and versions."
+ },
+ {
+  "q": "An old intranet site was built only for Internet Explorer, which is retired.\nWhich option is BEST in Microsoft Edge?",
+  "correct": [
+   "IE mode"
+  ],
+  "wrong": [
+   "Private mode",
+   "Reader view",
+   "Full-screen mode"
+  ],
+  "ex": "Edge's IE mode runs legacy sites that need Internet Explorer."
+ },
+ {
+  "q": "Which of the following describes Internet Explorer's current status?",
+  "correct": [
+   "Retired and unsupported"
+  ],
+  "wrong": [
+   "The newest Windows browser",
+   "The default macOS browser",
+   "A Linux-only browser"
+  ],
+  "ex": "Microsoft retired Internet Explorer. Edge replaced it."
+ },
+ {
+  "q": "A user's browser is two years out of date, and a banking site refuses to load.\nWhich is the MOST likely fix?",
+  "correct": [
+   "Update the browser"
+  ],
+  "wrong": [
+   "Clear the cache",
+   "Buy a new router",
+   "Disable extensions"
+  ],
+  "ex": "Many sites require current browsers for security features."
+ },
+ {
+  "q": "Which of the following describes checking a browser's version?",
+  "correct": [
+   "Viewing its About page"
+  ],
+  "wrong": [
+   "Opening the History page",
+   "Opening Disk Management",
+   "Checking Settings > Privacy"
+  ],
+  "ex": "The browser's About or Help menu shows its version."
+ },
+ {
+  "q": "A web app works in Chrome but not Firefox.\nWhich steps are reasonable? (Choose two.)",
+  "correct": [
+   "Use Chrome for it",
+   "Check supported list"
+  ],
+  "wrong": [
+   "Uninstall the operating system",
+   "Replace the hard drive",
+   "Disable all security"
+  ],
+  "ex": "Use a supported browser and check the requirements."
+ },
+ {
+  "q": "A school's testing platform requires a locked-down browser during exams.\nWhich BEST describes this requirement?",
+  "correct": [
+   "A required secure browser"
+  ],
+  "wrong": [
+   "An optional browser theme",
+   "A browser extension",
+   "A pop-up allowance"
+  ],
+  "ex": "Some apps require specific browsers for security."
+ },
+ {
+  "q": "Which of the following describes a browser's user agent?",
+  "correct": [
+   "A browser ID string"
+  ],
+  "wrong": [
+   "A person who helps users browse",
+   "A list of saved passwords",
+   "A tool that blocks pop-ups"
+  ],
+  "ex": "Sites read the user agent to detect browser and version."
+ },
+ {
+  "q": "A video conferencing web app says screen sharing isn't supported in the user's browser.\nWhich is the BEST action?",
+  "correct": [
+   "Use a supported browser"
+  ],
+  "wrong": [
+   "Turn off the camera",
+   "Clear the browser history",
+   "Change the keyboard layout"
+  ],
+  "ex": "Features like screen sharing may require specific browsers."
+ },
+ {
+  "q": "Which of the following describes a web standard?",
+  "correct": [
+   "Shared web page rules"
+  ],
+  "wrong": [
+   "A rule for monitor sizes",
+   "A browser brand",
+   "A type of web server"
+  ],
+  "ex": "Standards help pages work across browsers."
+ },
+ {
+  "q": "A developer wants a site to work on most browsers.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Follow web standards",
+   "Test in several browsers"
+  ],
+  "wrong": [
+   "Test in only one browser",
+   "Use retired plug-ins",
+   "Require Internet Explorer"
+  ],
+  "ex": "Standards and cross-browser testing improve compatibility."
+ },
+ {
+  "q": "A user's phone browser shows a desktop site that's hard to read.\nWhich option might help?",
+  "correct": [
+   "Request the mobile site"
+  ],
+  "wrong": [
+   "Turn off the phone",
+   "Clear the phone's photos",
+   "Switch to Wi-Fi"
+  ],
+  "ex": "Many sites offer mobile versions."
+ },
+ {
+  "q": "Which of the following describes a responsive website?",
+  "correct": [
+   "A site that resizes its layout to fit any screen"
+  ],
+  "wrong": [
+   "A site that replies to all emails",
+   "A site that loads only on PCs",
+   "A site that has no images at all"
+  ],
+  "ex": "Responsive sites resize layouts for phones, tablets, and desktops."
+ },
+ {
+  "q": "An employee's company app works in Edge at work but not in Safari on her home Mac.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Safari isn't supported"
+  ],
+  "wrong": [
+   "Her Mac's RAM is too low",
+   "Her home Wi-Fi is too slow",
+   "Her cache is full"
+  ],
+  "ex": "Apps may not support all browsers."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause a compatibility issue?",
+  "correct": [
+   "An outdated browser"
+  ],
+  "wrong": [
+   "A new browser update",
+   "A freshly cleared cache",
+   "A brand-new browser profile"
+  ],
+  "ex": "Older versions may lack required features."
+ },
+ {
+  "q": "A technician documents browser requirements for staff.\nWhich information should be included? (Choose two.)",
+  "correct": [
+   "Supported browsers",
+   "Minimum versions"
+  ],
+  "wrong": [
+   "Preferred desk layouts",
+   "Screen sizes allowed",
+   "Internet speed tiers"
+  ],
+  "ex": "Supported browsers and versions help users stay compatible."
+ },
+ {
+  "q": "A web app requires JavaScript, and a user disabled it in her browser.\nWhat will MOST likely happen?",
+  "correct": [
+   "The app won't work correctly without JavaScript"
+  ],
+  "wrong": [
+   "The app will run much faster without it",
+   "The app becomes encrypted and then locked",
+   "The app updates itself to a new version"
+  ],
+  "ex": "Many web apps need JavaScript to function."
+ },
+ {
+  "q": "Which of the following describes JavaScript in browsers?",
+  "correct": [
+   "Code that makes web pages interactive in the browser"
+  ],
+  "wrong": [
+   "A file format used for storing photos",
+   "A type of internet cable for offices",
+   "A program that is used for spreadsheets"
+  ],
+  "ex": "JavaScript powers interactive features."
+ },
+ {
+  "q": "A site's buttons don't respond, and the user finds a setting blocking scripts for that site.\nWhich is the BEST fix?",
+  "correct": [
+   "Allow its scripts"
+  ],
+  "wrong": [
+   "Block scripts for all sites",
+   "Reinstall the OS",
+   "Clear the cache"
+  ],
+  "ex": "Allowing scripts for trusted sites restores features."
+ },
+ {
+  "q": "Which of the following describes cross-browser testing?",
+  "correct": [
+   "Testing in many browsers"
+  ],
+  "wrong": [
+   "Checking a PC for viruses",
+   "Checking a site's certificate",
+   "Checking page load speed"
+  ],
+  "ex": "Testing in several browsers finds compatibility problems."
+ },
+ {
+  "q": "A school chooses a browser for lab PCs.\nWhich factors matter? (Choose two.)",
+  "correct": [
+   "Works with school web apps",
+   "Can be centrally managed"
+  ],
+  "wrong": [
+   "Has the most colorful logo",
+   "Has the most extensions",
+   "Has animated icons"
+  ],
+  "ex": "Compatibility and manageability matter most."
+ },
+ {
+  "q": "A teacher's gradebook app only works in Chrome, but she prefers Firefox.\nWhich is the BEST approach?",
+  "correct": [
+   "Use Chrome for the gradebook"
+  ],
+  "wrong": [
+   "Uninstall Chrome",
+   "Disable the gradebook",
+   "Use Firefox and ignore errors"
+  ],
+  "ex": "Using the supported browser for that app keeps it working."
+ },
+ {
+  "q": "Which of the following describes browser engines and compatibility?",
+  "correct": [
+   "Different engines can display the same page differently"
+  ],
+  "wrong": [
+   "All of the engines display pages identically",
+   "Engines only affect printing, not page display",
+   "Engines only matter on mobile phone browsers"
+  ],
+  "ex": "Blink, Gecko, and WebKit can render pages slightly differently."
+ },
+ {
+  "q": "Two browsers built on the same engine show a site the same way, while a third doesn't.\nWhich BEST explains this?",
+  "correct": [
+   "The third browser uses a different rendering engine"
+  ],
+  "wrong": [
+   "The third has a much larger window",
+   "The third is on a faster PC",
+   "The third browser has more saved bookmarks"
+  ],
+  "ex": "Different engines can render differently."
+ },
+ {
+  "q": "Which of the following describes setting a default browser for compatibility?",
+  "correct": [
+   "Links open in it"
+  ],
+  "wrong": [
+   "The browser becomes the OS",
+   "Other browsers are deleted",
+   "Pop-ups are disabled"
+  ],
+  "ex": "The default browser opens links from other apps."
+ },
+ {
+  "q": "Links in the company's ticketing emails open in an unsupported browser.\nWhich change is BEST?",
+  "correct": [
+   "Change the default"
+  ],
+  "wrong": [
+   "Delete all emails",
+   "Reinstall the mail app",
+   "Turn off notifications"
+  ],
+  "ex": "Changing the default browser fixes which app opens links."
+ },
+ {
+  "q": "A web app looks broken after a browser update.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Update the app",
+   "Clear the cache"
+  ],
+  "wrong": [
+   "Disable the firewall",
+   "Reformat the drive",
+   "Reinstall Windows"
+  ],
+  "ex": "App updates and cache clearing often fix issues."
+ },
+ {
+  "q": "Which of the following describes compatibility mode in Edge?",
+  "correct": [
+   "Running IE-only sites"
+  ],
+  "wrong": [
+   "Running Android apps on PC",
+   "Running sites in mobile view",
+   "Running extensions offline"
+  ],
+  "ex": "Edge's IE mode supports older business sites."
+ },
+ {
+  "q": "A business must use a decades-old web form that only worked in Internet Explorer.\nWhich is the BEST approach?",
+  "correct": [
+   "Use Edge's IE mode"
+  ],
+  "wrong": [
+   "Install IE from an old CD",
+   "Disable all security",
+   "Replace every PC"
+  ],
+  "ex": "IE mode provides compatibility without using retired IE."
+ },
+ {
+  "q": "Which of the following is NOT a browser compatibility factor?",
+  "correct": [
+   "The color of the desk"
+  ],
+  "wrong": [
+   "The browser's engine",
+   "The browser's version",
+   "Enabled features like JavaScript"
+  ],
+  "ex": "Desk color doesn't affect compatibility."
+ },
+ {
+  "q": "A user's web app warns that cookies must be enabled to log in.\nWhich is the BEST action?",
+  "correct": [
+   "Allow cookies for that site"
+  ],
+  "wrong": [
+   "Block cookies for all sites",
+   "Turn off the firewall",
+   "Replace the router"
+  ],
+  "ex": "Logins often need cookies."
+ },
+ {
+  "q": "Which of the following describes browser support for mobile web apps?",
+  "correct": [
+   "Mobile browsers may have limits"
+  ],
+  "wrong": [
+   "Mobile browsers support every feature",
+   "Mobile browsers can't load pages",
+   "Mobile browsers only show text"
+  ],
+  "ex": "Some features differ on mobile browsers."
+ },
+ {
+  "q": "A help desk tech troubleshoots a web app issue.\nWhich questions are useful? (Choose two.)",
+  "correct": [
+   "Which browser?",
+   "Which version?"
+  ],
+  "wrong": [
+   "Which ISP?",
+   "How much RAM?",
+   "Which monitor?"
+  ],
+  "ex": "Browser and version help identify compatibility problems."
+ },
+ {
+  "q": "A user says a site worked yesterday but not today after her browser auto-updated.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The update"
+  ],
+  "wrong": [
+   "A new monitor",
+   "Cleared cookies",
+   "A new homepage"
+  ],
+  "ex": "Updates can change behavior."
+ },
+ {
+  "q": "Which of the following BEST describes a \"supported browsers\" list?",
+  "correct": [
+   "Vendor-tested browsers"
+  ],
+  "wrong": [
+   "Browsers banned on the internet",
+   "Browsers that cost money",
+   "Browsers for printers only"
+  ],
+  "ex": "Vendors list browsers they've tested."
+ },
+ {
+  "q": "A vendor says it only supports the two most recent versions of major browsers.\nWhich practice helps users stay compatible?",
+  "correct": [
+   "Keep browsers updated"
+  ],
+  "wrong": [
+   "Freeze browser versions forever",
+   "Use retired browsers",
+   "Disable updates"
+  ],
+  "ex": "Updated browsers meet vendor requirements."
+ },
+ {
+  "q": "Which of the following describes a browser feature flag?",
+  "correct": [
+   "An experimental setting"
+  ],
+  "wrong": [
+   "A national flag icon",
+   "A printer warning light",
+   "A disk error message"
+  ],
+  "ex": "Flags enable experimental features and can affect compatibility."
+ },
+ {
+  "q": "A user turned on experimental browser flags, and several sites stopped working.\nWhich is the BEST fix?",
+  "correct": [
+   "Reset the flags"
+  ],
+  "wrong": [
+   "Replace the PC",
+   "Reinstall the printer",
+   "Change the Wi-Fi channel"
+  ],
+  "ex": "Experimental settings can break sites."
+ },
+ {
+  "q": "A company standardizes on one browser.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Consistent compatibility",
+   "Easier support"
+  ],
+  "wrong": [
+   "More pop-ups overall",
+   "Slower security updates",
+   "Fewer browser security options"
+  ],
+  "ex": "Standardizing simplifies support and compatibility."
+ },
+ {
+  "q": "Which of the following describes an extension affecting compatibility?",
+  "correct": [
+   "An extension can change pages and break site features"
+  ],
+  "wrong": [
+   "It always fixes every site it touches",
+   "It makes the CPU run much faster",
+   "It changes the size of the cache"
+  ],
+  "ex": "Extensions can interfere with site scripts."
+ },
+ {
+  "q": "A site works in a private window but not in a normal window.\nWhich is the MOST likely cause?",
+  "correct": [
+   "An extension that only runs in normal windows"
+  ],
+  "wrong": [
+   "Old cached files",
+   "The keyboard driver",
+   "The printer settings"
+  ],
+  "ex": "Private windows usually lack extensions and cached data."
+ },
+ {
+  "q": "Which of the following describes WebAssembly or HTML5 support?",
+  "correct": [
+   "Modern web features"
+  ],
+  "wrong": [
+   "Old plug-ins like Flash",
+   "Printer drivers for web pages",
+   "Firmware for routers"
+  ],
+  "ex": "Modern features replace retired plug-ins."
+ },
+ {
+  "q": "An old training site requires Java applets, which modern browsers block.\nWhich is the BEST long-term solution?",
+  "correct": [
+   "Replace the site with modern tech"
+  ],
+  "wrong": [
+   "Force users to install old browsers",
+   "Disable browser security",
+   "Use IE on all PCs"
+  ],
+  "ex": "Retired plug-ins are unsafe; update the app instead."
+ },
+ {
+  "q": "Which of the following is MOST likely to help a site work across devices?",
+  "correct": [
+   "A responsive design"
+  ],
+  "wrong": [
+   "A fixed desktop layout",
+   "A Flash plug-in",
+   "A Java applet"
+  ],
+  "ex": "Responsive design adapts to screen sizes."
+ },
+ {
+  "q": "A student's Chromebook can't run a Windows-only browser plug-in for a class site.\nWhich is the BEST response?",
+  "correct": [
+   "Ask for an alternative"
+  ],
+  "wrong": [
+   "Install Windows on the Chromebook",
+   "Disable Chromebook updates",
+   "Use a hacked plug-in"
+  ],
+  "ex": "The site needs a supported alternative."
+ },
+ {
+  "q": "A school's library catalog loads in Firefox but its search button does nothing in an older browser.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Incompatibility"
+  ],
+  "wrong": [
+   "Old cached files",
+   "A full hard drive",
+   "A weak Wi-Fi signal"
+  ],
+  "ex": "The older browser may not support the site's features."
+ },
+ {
+  "q": "Which Edge feature lets IT list legacy sites that should open in IE mode?",
+  "correct": [
+   "A site list"
+  ],
+  "wrong": [
+   "The Recycle Bin folder",
+   "The Downloads list page",
+   "The Favorites bar menu"
+  ],
+  "ex": "The site list tells Edge which sites to open in IE mode."
+ }
+]

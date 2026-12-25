@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes an integer?",
+  "correct": [
+   "A whole number that has no decimal part"
+  ],
+  "wrong": [
+   "A number that always has a decimal point",
+   "A sequence of letters, digits, and symbols",
+   "A value that is only true or false"
+  ],
+  "ex": "Integers are whole numbers like -3, 0, and 42."
+ },
+ {
+  "q": "Which of the following BEST describes a float?",
+  "correct": [
+   "A number that has a decimal part"
+  ],
+  "wrong": [
+   "A whole number with no fraction part",
+   "A single character such as a letter",
+   "A value that is only true or false"
+  ],
+  "ex": "Floats (floating-point numbers) store values like 3.14 or -0.5."
+ },
+ {
+  "q": "A program counts how many students are in a class.\nWhich data type fits BEST?",
+  "correct": [
+   "Integer"
+  ],
+  "wrong": [
+   "Float",
+   "String",
+   "Boolean"
+  ],
+  "ex": "Counts are whole numbers."
+ },
+ {
+  "q": "A program stores a product's price, like 19.99.\nWhich data type fits BEST?",
+  "correct": [
+   "Decimal"
+  ],
+  "wrong": [
+   "Integer",
+   "Char",
+   "Boolean"
+  ],
+  "ex": "Prices need decimal places."
+ },
+ {
+  "q": "A student lists integer values.\nWhich are integers? (Choose two.)",
+  "correct": [
+   "-12",
+   "0"
+  ],
+  "wrong": [
+   "2.5",
+   "\"12\"",
+   "true"
+  ],
+  "ex": "Integers are whole numbers, including negatives and zero."
+ },
+ {
+  "q": "A student lists float values.\nWhich are floats? (Choose two.)",
+  "correct": [
+   "98.6",
+   "-0.25"
+  ],
+  "wrong": [
+   "7",
+   "'A'",
+   "\"3.0\""
+  ],
+  "ex": "Floats include decimal values. \"3.0\" in quotes is a string."
+ },
+ {
+  "q": "Which data type is BEST for a person's age in whole years?",
+  "correct": [
+   "Integer"
+  ],
+  "wrong": [
+   "Float",
+   "String",
+   "Boolean"
+  ],
+  "ex": "Ages in whole years are integers."
+ },
+ {
+  "q": "A weather app records temperatures like 72.4 degrees.\nWhich data type fits BEST?",
+  "correct": [
+   "Float"
+  ],
+  "wrong": [
+   "Integer",
+   "Boolean",
+   "Char"
+  ],
+  "ex": "Decimal measurements need floats."
+ },
+ {
+  "q": "Which of the following describes integer division in many languages?",
+  "correct": [
+   "It drops the remainder and keeps the whole number"
+  ],
+  "wrong": [
+   "It always adds decimal places to results",
+   "It converts the answer into a text string",
+   "It returns a value of true or false"
+  ],
+  "ex": "For example, 7 // 2 equals 3 in Python."
+ },
+ {
+  "q": "A program calculates 7 / 2 using integer division and gets 3.\nWhich BEST explains the result?",
+  "correct": [
+   "The decimal was dropped"
+  ],
+  "wrong": [
+   "The CPU made a math error",
+   "It rounded up to 4",
+   "It overflowed the int"
+  ],
+  "ex": "Integer division discards the fraction."
+ },
+ {
+  "q": "Which operator commonly returns the remainder of division?",
+  "correct": [
+   "% (modulus)"
+  ],
+  "wrong": [
+   "+ (plus) sign",
+   "* (multiply) sign",
+   "= (equals) sign"
+  ],
+  "ex": "7 % 2 equals 1."
+ },
+ {
+  "q": "A program checks whether a number is even.\nWhich test is MOST common?",
+  "correct": [
+   "number % 2 == 0"
+  ],
+  "wrong": [
+   "number + 2 == 0",
+   "number * 2 == 0",
+   "number = \"even\""
+  ],
+  "ex": "Even numbers have no remainder when divided by 2."
+ },
+ {
+  "q": "Which of the following describes floating-point precision issues?",
+  "correct": [
+   "Some decimal values can't be stored exactly"
+  ],
+  "wrong": [
+   "Floats can't store any decimal values at all",
+   "Floats only store whole numbers in memory",
+   "Floats are always perfectly exact in memory"
+  ],
+  "ex": "0.1 + 0.2 may show 0.30000000000000004."
+ },
+ {
+  "q": "A program adds 0.1 and 0.2 and shows 0.30000000000000004.\nWhich BEST explains this?",
+  "correct": [
+   "Float precision limits"
+  ],
+  "wrong": [
+   "Integer overflow",
+   "A syntax error",
+   "A string conversion bug"
+  ],
+  "ex": "Binary floats can't exactly represent some decimals."
+ },
+ {
+  "q": "Which data type is BEST for exact money calculations in many business apps?",
+  "correct": [
+   "A decimal type"
+  ],
+  "wrong": [
+   "A float type",
+   "A Boolean type",
+   "A char type"
+  ],
+  "ex": "Decimal types avoid float rounding errors in currency."
+ },
+ {
+  "q": "A developer handles money values.\nWhich practices help accuracy? (Choose two.)",
+  "correct": [
+   "Use a decimal type",
+   "Store cents as integers"
+  ],
+  "wrong": [
+   "Use Booleans for prices",
+   "Use chars for totals",
+   "Ignore rounding"
+  ],
+  "ex": "Decimal types or integer cents avoid float errors."
+ },
+ {
+  "q": "Which of the following describes integer overflow?",
+  "correct": [
+   "A value too large"
+  ],
+  "wrong": [
+   "Too many decimal places",
+   "A string that's too long",
+   "A divide-by-zero error"
+  ],
+  "ex": "Exceeding the type's maximum can wrap or error."
+ },
+ {
+  "q": "A counter stored in a small integer type suddenly becomes a large negative number after passing its maximum.\nWhich problem occurred?",
+  "correct": [
+   "Integer overflow"
+  ],
+  "wrong": [
+   "String concatenation",
+   "Boolean toggling",
+   "Char encoding"
+  ],
+  "ex": "Overflow happens when values exceed the type's range."
+ },
+ {
+  "q": "Which of the following describes a signed integer?",
+  "correct": [
+   "It allows negatives"
+  ],
+  "wrong": [
+   "It can only be positive",
+   "It can only be zero",
+   "It can only hold text"
+  ],
+  "ex": "Signed types include negative values."
+ },
+ {
+  "q": "Which of the following describes an unsigned integer?",
+  "correct": [
+   "No negatives"
+  ],
+  "wrong": [
+   "It holds only negatives",
+   "It holds only decimals",
+   "It holds only letters"
+  ],
+  "ex": "Unsigned types can't store negatives."
+ },
+ {
+  "q": "A program stores the number of items in a cart, which can never be negative.\nWhich type is a good fit?",
+  "correct": [
+   "Unsigned integer"
+  ],
+  "wrong": [
+   "A signed float",
+   "A Boolean flag",
+   "A single char value"
+  ],
+  "ex": "Unsigned integers fit non-negative counts."
+ },
+ {
+  "q": "A student compares integers and floats.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Integers have no fractions",
+   "Floats can store decimals"
+  ],
+  "wrong": [
+   "Integers can store 2.5 exactly",
+   "Floats can't be negative",
+   "Both are text types"
+  ],
+  "ex": "Integers are whole; floats handle decimals."
+ },
+ {
+  "q": "Which of the following describes casting a float to an integer?",
+  "correct": [
+   "Converting the value and dropping its decimal portion entirely"
+  ],
+  "wrong": [
+   "Converting it to a string of letters",
+   "Converting it to a true or false value",
+   "Converting it into a single char value"
+  ],
+  "ex": "Casting 9.8 to int often gives 9."
+ },
+ {
+  "q": "A program casts 4.99 to an integer.\nWhich result is MOST likely?",
+  "correct": [
+   "4"
+  ],
+  "wrong": [
+   "5",
+   "4.99",
+   "\"4.99\""
+  ],
+  "ex": "Casting usually truncates, not rounds."
+ },
+ {
+  "q": "Which of the following describes rounding?",
+  "correct": [
+   "Going to the nearest"
+  ],
+  "wrong": [
+   "Removing all digits",
+   "Converting to text",
+   "Converting to Boolean"
+  ],
+  "ex": "Rounding 4.6 gives 5."
+ },
+ {
+  "q": "A grade program must show averages with two decimal places, like 87.45.\nWhich approach is BEST?",
+  "correct": [
+   "Round to two places"
+  ],
+  "wrong": [
+   "Convert it to a Boolean",
+   "Store it as a char",
+   "Drop all decimals"
+  ],
+  "ex": "Rounding controls displayed decimals."
+ },
+ {
+  "q": "Which of the following BEST describes a double?",
+  "correct": [
+   "A floating-point type with more precision than float"
+  ],
+  "wrong": [
+   "Two separate integers that are stored together",
+   "Two text strings that are joined together",
+   "Two Boolean values stored side by side"
+  ],
+  "ex": "Doubles use more bits than floats for higher precision."
+ },
+ {
+  "q": "A science app needs very precise decimal measurements.\nWhich type is BEST?",
+  "correct": [
+   "Double"
+  ],
+  "wrong": [
+   "Char",
+   "Boolean",
+   "Short integer"
+  ],
+  "ex": "Doubles offer more precision."
+ },
+ {
+  "q": "A developer chooses types for a fitness app.\nWhich fields fit integers? (Choose two.)",
+  "correct": [
+   "Step count",
+   "Number of workouts"
+  ],
+  "wrong": [
+   "Distance like 3.7 km",
+   "Body temperature like 98.6",
+   "Display name"
+  ],
+  "ex": "Counts are whole numbers."
+ },
+ {
+  "q": "Which of the following is NOT a numeric type?",
+  "correct": [
+   "String"
+  ],
+  "wrong": [
+   "Integer",
+   "Float",
+   "Double"
+  ],
+  "ex": "Strings hold text."
+ },
+ {
+  "q": "A spreadsheet export stores quantities as \"12\" with quotes, and totals fail.\nWhich is the MOST likely fix?",
+  "correct": [
+   "Convert to numbers"
+  ],
+  "wrong": [
+   "Convert to Booleans",
+   "Convert to chars",
+   "Delete the totals"
+  ],
+  "ex": "Text numbers must be converted to numeric types."
+ },
+ {
+  "q": "Which of the following describes scientific notation for floats?",
+  "correct": [
+   "Writing numbers like 6.02e23"
+  ],
+  "wrong": [
+   "Writing numbers in Roman numerals",
+   "Writing numbers as words",
+   "Writing numbers in binary only"
+  ],
+  "ex": "Floats can be written with exponents."
+ },
+ {
+  "q": "A program displays 1.5e3.\nWhich value is this?",
+  "correct": [
+   "1500"
+  ],
+  "wrong": [
+   "15",
+   "150",
+   "15,000"
+  ],
+  "ex": "1.5 × 10³ = 1500."
+ },
+ {
+  "q": "Which of the following describes the range of an integer type?",
+  "correct": [
+   "Its min and max"
+  ],
+  "wrong": [
+   "Its decimal precision",
+   "Its variable name",
+   "Its storage location"
+  ],
+  "ex": "Each integer type has limits."
+ },
+ {
+  "q": "A student lists math operators used with numbers.\nWhich are arithmetic operators? (Choose two.)",
+  "correct": [
+   "*",
+   "/"
+  ],
+  "wrong": [
+   "&&",
+   "==",
+   "!"
+  ],
+  "ex": "* multiplies and / divides."
+ },
+ {
+  "q": "A program calculates the total of 3 items at $4 each.\nWhich expression is correct?",
+  "correct": [
+   "3 * 4"
+  ],
+  "wrong": [
+   "3 + \"4\"",
+   "3 == 4",
+   "3 && 4"
+  ],
+  "ex": "Multiplication gives 12."
+ },
+ {
+  "q": "Which of the following describes order of operations?",
+  "correct": [
+   "Math priority rules"
+  ],
+  "wrong": [
+   "Rules for sorting files",
+   "Rules for naming folders",
+   "Rules for printing pages"
+  ],
+  "ex": "Multiplication and division happen before addition and subtraction."
+ },
+ {
+  "q": "A program evaluates 2 + 3 * 4.\nWhich result is correct?",
+  "correct": [
+   "14"
+  ],
+  "wrong": [
+   "20",
+   "24",
+   "9"
+  ],
+  "ex": "3 * 4 = 12, then 2 + 12 = 14."
+ },
+ {
+  "q": "Which of the following describes using parentheses in expressions?",
+  "correct": [
+   "Forcing an order"
+  ],
+  "wrong": [
+   "Commenting out code",
+   "Making text bold",
+   "Ending a program"
+  ],
+  "ex": "(2 + 3) * 4 = 20."
+ },
+ {
+  "q": "A developer validates numeric input.\nWhich checks are useful? (Choose two.)",
+  "correct": [
+   "Is it a number?",
+   "Is it in range?"
+  ],
+  "wrong": [
+   "Is it a string?",
+   "Is it uppercase?",
+   "Is it a Boolean?"
+  ],
+  "ex": "Type and range checks prevent bad input."
+ },
+ {
+  "q": "A user enters \"abc\" in an age box, and the program crashes.\nWhich fix is BEST?",
+  "correct": [
+   "Validate the input before using it as a number"
+  ],
+  "wrong": [
+   "Use a float type for the age",
+   "Use a string type for the age",
+   "Ignore the error message when it appears"
+  ],
+  "ex": "Validation handles non-numeric input."
+ },
+ {
+  "q": "Which of the following describes a negative integer?",
+  "correct": [
+   "A whole number < 0"
+  ],
+  "wrong": [
+   "A decimal above one",
+   "A string with a dash",
+   "A false Boolean"
+  ],
+  "ex": "-5 is a negative integer."
+ },
+ {
+  "q": "A bank app shows an overdraft as -25.\nWhich numeric property does this use?",
+  "correct": [
+   "Negative"
+  ],
+  "wrong": [
+   "Boolean",
+   "Char",
+   "String"
+  ],
+  "ex": "Negative numbers represent amounts below zero."
+ },
+ {
+  "q": "Which of the following BEST summarizes integers vs. floats?",
+  "correct": [
+   "Whole vs. decimal"
+  ],
+  "wrong": [
+   "Letters vs. numbers",
+   "True vs. false",
+   "Files vs. folders"
+  ],
+  "ex": "The key difference is the fractional part."
+ },
+ {
+  "q": "A school tracks the number of absences for each student.\nWhich type fits BEST?",
+  "correct": [
+   "Integer"
+  ],
+  "wrong": [
+   "Float",
+   "Char",
+   "Boolean"
+  ],
+  "ex": "Absences are whole counts."
+ },
+ {
+  "q": "Which of the following describes a float's typical use?",
+  "correct": [
+   "Precise measurements"
+  ],
+  "wrong": [
+   "Counting students",
+   "Storing names",
+   "Yes/no answers"
+  ],
+  "ex": "Measurements often need decimals."
+ },
+ {
+  "q": "A gas station app stores gallons pumped, like 12.347.\nWhich type fits BEST?",
+  "correct": [
+   "Float"
+  ],
+  "wrong": [
+   "Integer",
+   "Boolean",
+   "Char"
+  ],
+  "ex": "Fractional quantities need floats."
+ },
+ {
+  "q": "A student lists data that should NOT use floats.\nWhich fit integers better? (Choose two.)",
+  "correct": [
+   "Number of pets",
+   "Page count"
+  ],
+  "wrong": [
+   "Height in meters",
+   "Average score",
+   "Price per pound"
+  ],
+  "ex": "Whole counts use integers."
+ },
+ {
+  "q": "Which of the following describes 7 % 3?",
+  "correct": [
+   "1"
+  ],
+  "wrong": [
+   "2",
+   "3",
+   "0"
+  ],
+  "ex": "7 divided by 3 leaves a remainder of 1."
+ },
+ {
+  "q": "A recipe app scales \"1.5 cups\" of flour by 2 for a double batch.\nWhich data type should store the cup amount?",
+  "correct": [
+   "Float"
+  ],
+  "wrong": [
+   "Integer",
+   "Char",
+   "Boolean"
+  ],
+  "ex": "Fractional amounts need a float."
+ }
+]

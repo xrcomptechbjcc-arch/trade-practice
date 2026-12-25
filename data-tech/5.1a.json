@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes data as an asset?",
+  "correct": [
+   "Information that has real value to the business"
+  ],
+  "wrong": [
+   "Hardware that sits in a server rack",
+   "Office furniture that is listed in inventory",
+   "A cable that connects two separate buildings"
+  ],
+  "ex": "Organizations treat data as valuable, like money or equipment."
+ },
+ {
+  "q": "Which of the following BEST describes critical data?",
+  "correct": [
+   "Data the business can't run without for long"
+  ],
+  "wrong": [
+   "Data that is never used by anyone",
+   "Data that is easy to recreate anytime",
+   "Data that is stored only on printed paper"
+  ],
+  "ex": "Critical data, such as customer records or payroll, is essential to operations."
+ },
+ {
+  "q": "Which of the following BEST describes non-critical data?",
+  "correct": [
+   "Data whose loss causes little harm"
+  ],
+  "wrong": [
+   "Data the business can't function without",
+   "Data protected by law in every case",
+   "Data that must be backed up hourly"
+  ],
+  "ex": "Non-critical data, like old drafts, has low impact if lost."
+ },
+ {
+  "q": "A hospital's patient records system goes down, and doctors can't see medication histories.\nWhich type of data is affected?",
+  "correct": [
+   "Critical data"
+  ],
+  "wrong": [
+   "Non-critical data",
+   "Temporary cache data",
+   "Decorative image data"
+  ],
+  "ex": "Patient records are essential to operations and safety."
+ },
+ {
+  "q": "A company loses a folder of old holiday party photos.\nWhich BEST describes this data?",
+  "correct": [
+   "Minor"
+  ],
+  "wrong": [
+   "Critical",
+   "Regulated",
+   "Financial"
+  ],
+  "ex": "Losing party photos has little business impact."
+ },
+ {
+  "q": "A manager classifies company data.\nWhich are MOST likely critical? (Choose two.)",
+  "correct": [
+   "Customer orders",
+   "Payroll records"
+  ],
+  "wrong": [
+   "Cached web files",
+   "Temporary install files",
+   "Duplicate downloads"
+  ],
+  "ex": "Orders and payroll keep the business running."
+ },
+ {
+  "q": "Which of the following describes data classification?",
+  "correct": [
+   "Labeling data by value"
+  ],
+  "wrong": [
+   "Encrypting all data equally",
+   "Compressing data by size",
+   "Deleting data by age"
+  ],
+  "ex": "Classification guides how data is protected."
+ },
+ {
+  "q": "A company labels files as Public, Internal, and Confidential.\nWhich practice is this?",
+  "correct": [
+   "Classification"
+  ],
+  "wrong": [
+   "Data compression",
+   "Disk partitioning",
+   "Driver signing"
+  ],
+  "ex": "Labels guide handling and protection."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to protect critical data more strongly?",
+  "correct": [
+   "Its loss would hurt operations"
+  ],
+  "wrong": [
+   "It is always the smallest data",
+   "It never needs backups",
+   "It is always public"
+  ],
+  "ex": "Higher impact means stronger protection."
+ },
+ {
+  "q": "A company protects critical data.\nWhich measures are appropriate? (Choose two.)",
+  "correct": [
+   "Frequent backups",
+   "Strict access controls"
+  ],
+  "wrong": [
+   "Public sharing links",
+   "No passwords",
+   "Storing it on personal USB drives"
+  ],
+  "ex": "Backups and access controls protect important data."
+ },
+ {
+  "q": "A small business has limited backup storage.\nWhich data should be backed up FIRST?",
+  "correct": [
+   "Critical records"
+  ],
+  "wrong": [
+   "Cached thumbnails",
+   "Duplicate downloads",
+   "Temporary files"
+  ],
+  "ex": "Prioritize data the business needs to operate."
+ },
+ {
+  "q": "Which of the following describes the value of data?",
+  "correct": [
+   "It drives decisions, operations, and revenue for the business"
+  ],
+  "wrong": [
+   "It only fills up the disk space",
+   "It has no real business purpose at all",
+   "It only matters to the IT staff"
+  ],
+  "ex": "Data helps organizations serve customers and plan."
+ },
+ {
+  "q": "A store uses past sales data to decide how much stock to order for winter.\nWhich BEST describes the data's role?",
+  "correct": [
+   "A business asset"
+  ],
+  "wrong": [
+   "A hardware cost",
+   "An IT expense only",
+   "A useless record"
+  ],
+  "ex": "Data informs decisions."
+ },
+ {
+  "q": "Which of the following describes data loss impact?",
+  "correct": [
+   "The harm a business suffers when data is lost"
+  ],
+  "wrong": [
+   "The speed of the network links in use",
+   "The cost of the storage media used",
+   "The size of the most recent backup set"
+  ],
+  "ex": "Impact depends on how critical the data is."
+ },
+ {
+  "q": "A ransomware attack encrypts a company's billing database, and invoices can't be sent.\nWhich BEST describes the impact?",
+  "correct": [
+   "Critical data loss"
+  ],
+  "wrong": [
+   "Minor loss of unused data",
+   "A cosmetic issue only",
+   "A printer problem"
+  ],
+  "ex": "Billing data is critical to revenue."
+ },
+ {
+  "q": "A student lists examples of non-critical data.\nWhich are non-critical? (Choose two.)",
+  "correct": [
+   "Cached web images",
+   "Old draft notes"
+  ],
+  "wrong": [
+   "Financial ledgers",
+   "Customer contracts",
+   "Employee tax records"
+  ],
+  "ex": "Caches and drafts can be lost with little impact."
+ },
+ {
+  "q": "Which of the following describes sensitive data?",
+  "correct": [
+   "Data that could cause harm if it were exposed"
+  ],
+  "wrong": [
+   "Data that is printed out on paper",
+   "Data that is easy to find online",
+   "Data that has no value to anyone"
+  ],
+  "ex": "Sensitive data includes PII, health, and financial records."
+ },
+ {
+  "q": "A school stores student Social Security numbers.\nWhich BEST describes this data?",
+  "correct": [
+   "Sensitive, critical data"
+  ],
+  "wrong": [
+   "Public, non-critical data",
+   "Temporary cache data",
+   "Decorative data"
+  ],
+  "ex": "SSNs are highly sensitive."
+ },
+ {
+  "q": "Which of the following describes data ownership?",
+  "correct": [
+   "Who is responsible for it"
+  ],
+  "wrong": [
+   "Who sold the hard drive",
+   "Who repairs the printer",
+   "Who sits near the server"
+  ],
+  "ex": "Owners decide how data is used and protected."
+ },
+ {
+  "q": "A sales manager decides who may access the sales database.\nWhich role does she play?",
+  "correct": [
+   "Data owner"
+  ],
+  "wrong": [
+   "Data custodian",
+   "Database administrator",
+   "Data processor"
+  ],
+  "ex": "Data owners make access decisions."
+ },
+ {
+  "q": "Which of the following describes data retention?",
+  "correct": [
+   "How long data is kept"
+  ],
+  "wrong": [
+   "How fast data loads",
+   "How big a disk is",
+   "How bright a screen is"
+  ],
+  "ex": "Retention policies set keep-and-delete rules."
+ },
+ {
+  "q": "A company must keep tax records for seven years.\nWhich policy covers this?",
+  "correct": [
+   "Data retention"
+  ],
+  "wrong": [
+   "Data compression",
+   "Data encryption only",
+   "Data deduplication"
+  ],
+  "ex": "Retention policies define how long records are kept."
+ },
+ {
+  "q": "A business reviews its data assets.\nWhich questions are useful? (Choose two.)",
+  "correct": [
+   "How critical is this data?",
+   "Who needs access to it?"
+  ],
+  "wrong": [
+   "What file format is used?",
+   "How big is the server rack?",
+   "Which OS does IT prefer?"
+  ],
+  "ex": "Criticality and access needs guide protection."
+ },
+ {
+  "q": "Which of the following describes intellectual property as a data asset?",
+  "correct": [
+   "Valuable ideas and IP"
+  ],
+  "wrong": [
+   "Office furniture and fixtures",
+   "Network cables and switches",
+   "General office supplies"
+  ],
+  "ex": "Designs, code, and formulas are valuable IP."
+ },
+ {
+  "q": "A company's secret product formula is stored in a database.\nWhich BEST describes this data?",
+  "correct": [
+   "Critical IP"
+  ],
+  "wrong": [
+   "Non-critical cache data",
+   "Public marketing data",
+   "Temporary log data"
+  ],
+  "ex": "Trade secrets are critical assets."
+ },
+ {
+  "q": "Which of the following describes data inventory?",
+  "correct": [
+   "A list of data held"
+  ],
+  "wrong": [
+   "A count of devices in stock",
+   "A list of software licenses",
+   "A backup schedule"
+  ],
+  "ex": "Inventories help identify and protect data."
+ },
+ {
+  "q": "A new IT manager doesn't know where sensitive data is stored.\nWhich step is BEST first?",
+  "correct": [
+   "Inventory the data"
+  ],
+  "wrong": [
+   "Delete all old files",
+   "Buy more storage",
+   "Encrypt every file"
+  ],
+  "ex": "You can't protect what you don't know you have."
+ },
+ {
+  "q": "Which of the following is MOST likely critical data for an online store?",
+  "correct": [
+   "Orders and payments"
+  ],
+  "wrong": [
+   "Old banner images",
+   "Test files",
+   "Duplicate thumbnails"
+  ],
+  "ex": "Orders and payments drive the business."
+ },
+ {
+  "q": "A school decides data handling rules.\nWhich data needs the MOST protection? (Choose two.)",
+  "correct": [
+   "Medical records",
+   "Grades"
+  ],
+  "wrong": [
+   "Cafeteria menus",
+   "Public event calendars",
+   "Lobby photos"
+  ],
+  "ex": "Health and academic records are sensitive."
+ },
+ {
+  "q": "A team stores both critical and non-critical data on one server with the same protection.\nWhich improvement is BEST?",
+  "correct": [
+   "Protect by criticality"
+  ],
+  "wrong": [
+   "Remove all protection",
+   "Delete the critical data",
+   "Make all data public"
+  ],
+  "ex": "Protection should match value and sensitivity."
+ },
+ {
+  "q": "Which of the following describes business continuity in relation to data?",
+  "correct": [
+   "Staying operational"
+  ],
+  "wrong": [
+   "Upgrading hardware",
+   "Changing formats",
+   "Moving to cloud"
+  ],
+  "ex": "Protecting critical data supports continuity."
+ },
+ {
+  "q": "A bank wants to keep serving customers even if its main data center fails.\nWhich data practice is MOST important?",
+  "correct": [
+   "Replicate offsite"
+  ],
+  "wrong": [
+   "Delete records",
+   "Print data",
+   "Disable backups"
+  ],
+  "ex": "Offsite copies keep critical data available."
+ },
+ {
+  "q": "Which of the following describes data quality?",
+  "correct": [
+   "How accurate, complete, and up to date the data is"
+  ],
+  "wrong": [
+   "How large the whole data set is",
+   "How fast the database queries can run",
+   "How the data is encrypted at rest"
+  ],
+  "ex": "High-quality data is more valuable."
+ },
+ {
+  "q": "A customer database has many duplicate and outdated addresses.\nWhich problem does this show?",
+  "correct": [
+   "Poor data quality"
+  ],
+  "wrong": [
+   "Strong data security",
+   "Data redundancy",
+   "Too much storage"
+  ],
+  "ex": "Inaccurate data reduces value."
+ },
+ {
+  "q": "A company improves data quality.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Remove duplicates",
+   "Validate input"
+  ],
+  "wrong": [
+   "Allow any format",
+   "Ignore errors",
+   "Disable all checks"
+  ],
+  "ex": "Cleaning and validation improve accuracy."
+ },
+ {
+  "q": "Which of the following is NOT a typical data asset?",
+  "correct": [
+   "A chair"
+  ],
+  "wrong": [
+   "Customer lists",
+   "Sales history",
+   "Product designs"
+  ],
+  "ex": "Furniture is a physical asset, not data."
+ },
+ {
+  "q": "An employee wants to email the customer list to a personal account to work from home.\nWhich concern is MOST important?",
+  "correct": [
+   "Data protection"
+  ],
+  "wrong": [
+   "Storage costs",
+   "Report formatting",
+   "Query speed"
+  ],
+  "ex": "Customer lists are valuable and sensitive."
+ },
+ {
+  "q": "Which of the following BEST summarizes critical vs. non-critical data?",
+  "correct": [
+   "Essential vs. minor"
+  ],
+  "wrong": [
+   "Large vs. small files",
+   "New vs. old files",
+   "Local vs. cloud files"
+  ],
+  "ex": "Criticality is about business impact."
+ },
+ {
+  "q": "An IT team plans backup frequency.\nWhich data should get the MOST frequent backups?",
+  "correct": [
+   "Critical data"
+  ],
+  "wrong": [
+   "Rarely used old drafts",
+   "Temporary cache files",
+   "Unused images"
+  ],
+  "ex": "Frequent backups protect important, changing data."
+ },
+ {
+  "q": "Which of the following describes data governance?",
+  "correct": [
+   "Policies for managing data"
+  ],
+  "wrong": [
+   "Plans for server placement",
+   "Rules for file naming only",
+   "Backup hardware choices"
+  ],
+  "ex": "Governance covers quality, security, and use of data."
+ },
+ {
+  "q": "A student lists reasons data is valuable.\nWhich are reasons? (Choose two.)",
+  "correct": [
+   "It guides decisions",
+   "It aids service"
+  ],
+  "wrong": [
+   "It replaces all employees",
+   "It needs no protection",
+   "It has no cost"
+  ],
+  "ex": "Data helps decisions and service."
+ },
+ {
+  "q": "A company sells its anonymized shopping trends to partners.\nWhich BEST describes the data's role?",
+  "correct": [
+   "Revenue source"
+  ],
+  "wrong": [
+   "Useless byproduct",
+   "Hardware part",
+   "Printer setting"
+  ],
+  "ex": "Data can be monetized."
+ },
+ {
+  "q": "Which of the following describes the impact of data on reputation?",
+  "correct": [
+   "Data breaches can damage customer trust in the company"
+  ],
+  "wrong": [
+   "Data only affects the cost of storage",
+   "Data loss is always invisible to customers",
+   "Breaches only affect the IT staff members"
+  ],
+  "ex": "Losing sensitive data harms reputation."
+ },
+ {
+  "q": "A retailer's customer card data is stolen in a breach.\nWhich impact is MOST likely besides financial loss?",
+  "correct": [
+   "Loss of customer trust"
+  ],
+  "wrong": [
+   "Faster checkout times",
+   "Lower storage costs",
+   "Better data quality scores"
+  ],
+  "ex": "Breaches damage reputation."
+ },
+ {
+  "q": "Which of the following is a reason to delete non-critical data you don't need?",
+  "correct": [
+   "Less cost and risk"
+  ],
+  "wrong": [
+   "Faster CPUs automatically",
+   "Better data quality",
+   "Stronger encryption"
+  ],
+  "ex": "Keeping less data reduces cost and exposure."
+ },
+ {
+  "q": "An IT team reviews old data.\nWhich actions are appropriate? (Choose two.)",
+  "correct": [
+   "Archive as required",
+   "Delete the rest"
+  ],
+  "wrong": [
+   "Keep every file forever",
+   "Share old data publicly",
+   "Ignore retention rules"
+  ],
+  "ex": "Follow retention rules and remove unneeded data."
+ },
+ {
+  "q": "A company's email archive grows huge and costly to store.\nWhich policy helps MOST?",
+  "correct": [
+   "Retention rules"
+  ],
+  "wrong": [
+   "Naming rules",
+   "Password rules",
+   "Encryption rules"
+  ],
+  "ex": "Retention policies control growth."
+ },
+ {
+  "q": "Which of the following describes regulated data?",
+  "correct": [
+   "Data governed by laws or rules"
+  ],
+  "wrong": [
+   "Data stored on a regulator device",
+   "Data that's always public",
+   "Data with no rules"
+  ],
+  "ex": "Health and financial data often have legal requirements."
+ },
+ {
+  "q": "A clinic must protect patient records under health privacy laws.\nWhich BEST describes these records?",
+  "correct": [
+   "Regulated, critical data"
+  ],
+  "wrong": [
+   "Public, non-critical data",
+   "Temporary data",
+   "Cache data"
+  ],
+  "ex": "Laws require protection of health data."
+ },
+ {
+  "q": "A store's point-of-sale data goes offline, and cashiers can't process sales.\nWhich BEST describes the sales data?",
+  "correct": [
+   "Critical"
+  ],
+  "wrong": [
+   "Non-critical",
+   "Decorative",
+   "Optional"
+  ],
+  "ex": "Operations stop without it."
+ }
+]

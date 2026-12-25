@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes browser accessibility features?",
+  "correct": [
+   "Aids that help users with disabilities use the web"
+  ],
+  "wrong": [
+   "Tools that make every page load faster",
+   "Tools that block every ad on a website",
+   "Tools that sync all of your bookmarks"
+  ],
+  "ex": "Accessibility features support users with vision, hearing, motor, or reading needs."
+ },
+ {
+  "q": "A user with low vision finds web text too small to read.\nWhich browser feature is quickest to help?",
+  "correct": [
+   "Zoom"
+  ],
+  "wrong": [
+   "Private mode",
+   "Cache clearing",
+   "Pop-up blocker"
+  ],
+  "ex": "Zoom (Ctrl and +) enlarges page content."
+ },
+ {
+  "q": "Which keyboard shortcut zooms in on a web page in most browsers?",
+  "correct": [
+   "Ctrl and +"
+  ],
+  "wrong": [
+   "Ctrl and P",
+   "Ctrl and D",
+   "Ctrl and H"
+  ],
+  "ex": "Ctrl and + zooms in, and Ctrl and – zooms out. Ctrl+0 resets."
+ },
+ {
+  "q": "Which shortcut resets browser zoom to 100%?",
+  "correct": [
+   "Ctrl+0"
+  ],
+  "wrong": [
+   "Ctrl+9",
+   "Ctrl+5",
+   "Ctrl+L"
+  ],
+  "ex": "Ctrl+0 restores the default zoom."
+ },
+ {
+  "q": "A technician lists browser accessibility features.\nWhich are accessibility features? (Choose two.)",
+  "correct": [
+   "Page zoom",
+   "Read aloud"
+  ],
+  "wrong": [
+   "Pop-up blocking",
+   "Cache clearing",
+   "Password saving"
+  ],
+  "ex": "Zoom and read-aloud features help users with vision or reading needs."
+ },
+ {
+  "q": "A student with dyslexia wants web articles read to her.\nWhich feature is BEST?",
+  "correct": [
+   "Read aloud"
+  ],
+  "wrong": [
+   "Incognito mode",
+   "Bookmarks bar",
+   "Tab sync"
+  ],
+  "ex": "Read aloud (text-to-speech) speaks page content."
+ },
+ {
+  "q": "Which of the following describes a screen reader?",
+  "correct": [
+   "Software that speaks text"
+  ],
+  "wrong": [
+   "A magnifier for the screen",
+   "A camera that reads documents",
+   "A captioning tool"
+  ],
+  "ex": "Screen readers like Narrator, NVDA, JAWS, and VoiceOver read content aloud."
+ },
+ {
+  "q": "A blind user navigates websites using only the keyboard and audio.\nWhich tool is she MOST likely using?",
+  "correct": [
+   "A screen reader"
+  ],
+  "wrong": [
+   "A pop-up blocker",
+   "A cache cleaner",
+   "A search engine"
+  ],
+  "ex": "Screen readers provide audio navigation."
+ },
+ {
+  "q": "Which of the following describes Reader view or Immersive Reader?",
+  "correct": [
+   "A clutter-free view that shows mainly the text"
+  ],
+  "wrong": [
+   "A view that adds even more ads",
+   "A view that is for developers only",
+   "A view that disables the page's text"
+  ],
+  "ex": "Reader views remove ads and clutter, often with read-aloud options."
+ },
+ {
+  "q": "A user finds pages with ads and sidebars distracting and hard to follow.\nWhich feature helps MOST?",
+  "correct": [
+   "Reader view"
+  ],
+  "wrong": [
+   "Developer tools",
+   "Private mode",
+   "Pop-up exceptions"
+  ],
+  "ex": "Reader view shows only the main content."
+ },
+ {
+  "q": "A user with low vision adjusts her browser.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "Larger fonts",
+   "High contrast"
+  ],
+  "wrong": [
+   "Smaller page zoom",
+   "Lighter gray text",
+   "Hidden scroll bars"
+  ],
+  "ex": "Larger text and high contrast improve readability."
+ },
+ {
+  "q": "Which of the following describes high contrast mode?",
+  "correct": [
+   "Strong text contrast"
+  ],
+  "wrong": [
+   "Dimmer colors to save battery",
+   "Random colors for decoration",
+   "Dark mode only"
+  ],
+  "ex": "High contrast makes text stand out from the background."
+ },
+ {
+  "q": "A user with color blindness can't distinguish red and green indicators on web pages.\nWhich approach helps?",
+  "correct": [
+   "Color filters"
+  ],
+  "wrong": [
+   "A screen reader",
+   "Larger fonts only",
+   "Keyboard shortcuts"
+  ],
+  "ex": "Color filters and contrast settings improve visibility."
+ },
+ {
+  "q": "Which of the following describes keyboard navigation in browsers?",
+  "correct": [
+   "Tab and Enter, no mouse"
+  ],
+  "wrong": [
+   "Typing passwords on a keyboard",
+   "Using keyboard macros",
+   "Using an on-screen keyboard"
+  ],
+  "ex": "Tab moves between links and controls; Enter activates them."
+ },
+ {
+  "q": "A user who can't use a mouse wants to move between links on a page.\nWhich key is MOST useful?",
+  "correct": [
+   "Tab"
+  ],
+  "wrong": [
+   "F12",
+   "Print Screen",
+   "Caps Lock"
+  ],
+  "ex": "Tab moves focus between interactive elements."
+ },
+ {
+  "q": "A web designer improves site accessibility.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Add alt text to images",
+   "Support keyboard navigation"
+  ],
+  "wrong": [
+   "Use tiny gray text",
+   "Remove all headings",
+   "Use only color to show meaning"
+  ],
+  "ex": "Alt text and keyboard support help users with disabilities."
+ },
+ {
+  "q": "Which of the following describes alt text?",
+  "correct": [
+   "Text that describes an image for screen readers"
+  ],
+  "wrong": [
+   "A different font used for the headings",
+   "An alternate web address for the page",
+   "The title tag shown on the tab"
+  ],
+  "ex": "Screen readers read alt text aloud."
+ },
+ {
+  "q": "A screen reader user hears \"image\" with no description on a chart.\nWhich is MOST likely missing?",
+  "correct": [
+   "Alt text"
+  ],
+  "wrong": [
+   "A cookie",
+   "A cache file",
+   "A bookmark"
+  ],
+  "ex": "Missing alt text leaves images undescribed."
+ },
+ {
+  "q": "Which of the following describes captions?",
+  "correct": [
+   "Text of spoken audio"
+  ],
+  "wrong": [
+   "Titles of browser tabs",
+   "Labels on bookmarks",
+   "Names of downloads"
+  ],
+  "ex": "Captions help deaf or hard-of-hearing users."
+ },
+ {
+  "q": "A deaf student watches a lecture video in the browser.\nWhich feature is MOST important?",
+  "correct": [
+   "Captions"
+  ],
+  "wrong": [
+   "Autoplay",
+   "Zoom",
+   "Bookmarks"
+  ],
+  "ex": "Captions show the spoken words."
+ },
+ {
+  "q": "A school checks videos for accessibility.\nWhich features help? (Choose two.)",
+  "correct": [
+   "Captions",
+   "Transcripts"
+  ],
+  "wrong": [
+   "Autoplay with sound",
+   "Flashing effects",
+   "Tiny video players"
+  ],
+  "ex": "Captions and transcripts make videos accessible."
+ },
+ {
+  "q": "Which of the following describes live captions?",
+  "correct": [
+   "Real-time captions"
+  ],
+  "wrong": [
+   "Captions printed on paper",
+   "Captions for photos only",
+   "Captions stored in the BIOS"
+  ],
+  "ex": "Some browsers and OSs generate captions in real time."
+ },
+ {
+  "q": "A user wants captions for a video call in the browser that doesn't provide them.\nWhich feature can help?",
+  "correct": [
+   "Live captions"
+  ],
+  "wrong": [
+   "Private mode",
+   "Cache clearing",
+   "Tab sync"
+  ],
+  "ex": "Live captions transcribe audio in real time."
+ },
+ {
+  "q": "Which of the following describes setting a minimum font size?",
+  "correct": [
+   "Keeping page text from getting too small to read"
+  ],
+  "wrong": [
+   "Making all of the page text bold",
+   "Making all text on the page red",
+   "Hiding all of the small text on pages"
+  ],
+  "ex": "A minimum size keeps text readable."
+ },
+ {
+  "q": "Some sites use tiny text that zoom doesn't fully fix for a user.\nWhich setting helps?",
+  "correct": [
+   "Minimum font size"
+  ],
+  "wrong": [
+   "Pop-up blocking",
+   "Search engine",
+   "Download location"
+  ],
+  "ex": "Minimum font size enforces readable text."
+ },
+ {
+  "q": "A user needs help with motor challenges.\nWhich features help? (Choose two.)",
+  "correct": [
+   "Keyboard navigation",
+   "Voice control"
+  ],
+  "wrong": [
+   "Tiny click targets",
+   "Fast double-click only",
+   "Drag-only menus"
+  ],
+  "ex": "Keyboard and voice control reduce precise mouse use."
+ },
+ {
+  "q": "Which of the following describes caret browsing?",
+  "correct": [
+   "A keyboard text cursor"
+  ],
+  "wrong": [
+   "Browsing with carrots on screen",
+   "Browsing only images",
+   "Browsing without text"
+  ],
+  "ex": "Caret browsing (F7) lets users select text with the keyboard."
+ },
+ {
+  "q": "A keyboard-only user wants to select text on a web page.\nWhich feature helps?",
+  "correct": [
+   "Caret browsing"
+  ],
+  "wrong": [
+   "Pop-up blocker",
+   "Private mode",
+   "Profile sync"
+  ],
+  "ex": "Caret browsing places a movable cursor in pages."
+ },
+ {
+  "q": "Which key turns on caret browsing in many browsers?",
+  "correct": [
+   "F7"
+  ],
+  "wrong": [
+   "F1",
+   "F5",
+   "F11"
+  ],
+  "ex": "F7 toggles caret browsing."
+ },
+ {
+  "q": "A user with migraines is bothered by animations and autoplay videos.\nWhich settings help?",
+  "correct": [
+   "Reduce motion"
+  ],
+  "wrong": [
+   "Increase brightness",
+   "Allow all pop-ups",
+   "Enable autoplay"
+  ],
+  "ex": "Reducing motion and blocking autoplay limit triggers."
+ },
+ {
+  "q": "Which of the following describes autoplay settings?",
+  "correct": [
+   "Stopping auto-start media"
+  ],
+  "wrong": [
+   "Controlling the printer's speed",
+   "Controlling disk partitions",
+   "Controlling router channels"
+  ],
+  "ex": "Browsers can block media autoplay."
+ },
+ {
+  "q": "A teacher sets up a browser for a student with low vision.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Increase zoom level",
+   "Enable a high-contrast theme"
+  ],
+  "wrong": [
+   "Lower screen brightness to minimum",
+   "Use the smallest font",
+   "Disable the screen reader"
+  ],
+  "ex": "Zoom and high contrast improve visibility."
+ },
+ {
+  "q": "Which of the following describes a dark theme as an accessibility aid?",
+  "correct": [
+   "Light text on dark"
+  ],
+  "wrong": [
+   "Dark text on dark background",
+   "Larger text only",
+   "High zoom only"
+  ],
+  "ex": "Some users find dark themes easier on their eyes."
+ },
+ {
+  "q": "A user finds bright white pages tiring at night.\nWhich option helps?",
+  "correct": [
+   "Dark theme"
+  ],
+  "wrong": [
+   "More pop-ups",
+   "Smaller text",
+   "Private mode"
+  ],
+  "ex": "Dark themes reduce glare."
+ },
+ {
+  "q": "Which of the following is NOT an accessibility feature?",
+  "correct": [
+   "Cache clearing"
+  ],
+  "wrong": [
+   "Screen readers",
+   "Captions",
+   "Page zoom"
+  ],
+  "ex": "Cache clearing is maintenance, not accessibility."
+ },
+ {
+  "q": "A student uses a translation feature to read a page in her native language.\nWhich need does this address?",
+  "correct": [
+   "Language"
+  ],
+  "wrong": [
+   "Disk space",
+   "Printer setup",
+   "Router security"
+  ],
+  "ex": "Translation helps non-native readers."
+ },
+ {
+  "q": "Which of the following describes built-in page translation?",
+  "correct": [
+   "Converting a page into another language automatically"
+  ],
+  "wrong": [
+   "Converting a page into a PDF file",
+   "Converting a page into an image file",
+   "Converting a page to audio files only"
+  ],
+  "ex": "Browsers can translate pages automatically."
+ },
+ {
+  "q": "A technician checks a site for keyboard accessibility.\nWhich signs are good? (Choose two.)",
+  "correct": [
+   "Visible focus",
+   "Full Tab access"
+  ],
+  "wrong": [
+   "Mouse-only menus",
+   "Hidden focus outlines",
+   "Traps that stop Tab"
+  ],
+  "ex": "Visible focus and full keyboard reach are essential."
+ },
+ {
+  "q": "Which of the following describes a focus indicator?",
+  "correct": [
+   "An outline on the item"
+  ],
+  "wrong": [
+   "A spotlight on the monitor",
+   "A camera's autofocus",
+   "A cursor blink rate"
+  ],
+  "ex": "Focus indicators show where keyboard input will go."
+ },
+ {
+  "q": "A keyboard user can't tell which link is selected on a page.\nWhich is MOST likely missing?",
+  "correct": [
+   "Focus outline"
+  ],
+  "wrong": [
+   "A cookie",
+   "A bookmark",
+   "A password field"
+  ],
+  "ex": "Without visible focus, keyboard users get lost."
+ },
+ {
+  "q": "Which of the following describes ARIA labels?",
+  "correct": [
+   "Screen reader labels"
+  ],
+  "wrong": [
+   "Labels on printer trays",
+   "Labels on network cables",
+   "Labels on disk drives"
+  ],
+  "ex": "ARIA attributes describe elements to assistive tech."
+ },
+ {
+  "q": "A screen reader announces \"button\" with no name for a search icon.\nWhich fix helps MOST?",
+  "correct": [
+   "Add a label"
+  ],
+  "wrong": [
+   "Make the icon larger",
+   "Change its color",
+   "Add an animation"
+  ],
+  "ex": "Labels tell screen readers what the button does."
+ },
+ {
+  "q": "A student lists OS screen readers.\nWhich are screen readers? (Choose two.)",
+  "correct": [
+   "Narrator",
+   "VoiceOver"
+  ],
+  "wrong": [
+   "Notepad",
+   "Magnifier",
+   "Task Manager"
+  ],
+  "ex": "Narrator (Windows) and VoiceOver (Apple) are screen readers."
+ },
+ {
+  "q": "Which of the following describes text-to-speech?",
+  "correct": [
+   "Reading the text on a page aloud"
+  ],
+  "wrong": [
+   "Turning spoken words into images on screen",
+   "Turning images into files on the drive",
+   "Turning files into drivers for the devices"
+  ],
+  "ex": "Text-to-speech reads content aloud."
+ },
+ {
+  "q": "A user with arthritis has trouble typing long URLs.\nWhich feature helps MOST?",
+  "correct": [
+   "Voice input"
+  ],
+  "wrong": [
+   "Smaller keys",
+   "Sticky Keys",
+   "Pop-up blocking"
+  ],
+  "ex": "Voice input reduces typing."
+ },
+ {
+  "q": "Which of the following BEST summarizes browser accessibility?",
+  "correct": [
+   "Making the web usable for everyone, including disabled users"
+  ],
+  "wrong": [
+   "Making the web faster for everyone everywhere",
+   "Making the web cheaper for everyone to use",
+   "Making the web more private for users"
+  ],
+  "ex": "Accessibility removes barriers for users with disabilities."
+ },
+ {
+  "q": "A company must make its website usable for screen reader users.\nWhich step is MOST important?",
+  "correct": [
+   "Follow WCAG"
+  ],
+  "wrong": [
+   "Use more images without text",
+   "Use only color cues",
+   "Disable keyboard navigation"
+  ],
+  "ex": "Guidelines like WCAG help sites support assistive tech."
+ },
+ {
+  "q": "Which of the following describes WCAG?",
+  "correct": [
+   "Web accessibility guidelines"
+  ],
+  "wrong": [
+   "A wireless security standard",
+   "A file system standard",
+   "A video codec"
+  ],
+  "ex": "WCAG are the Web Content Accessibility Guidelines."
+ },
+ {
+  "q": "A user wants web pages magnified only in one browser without changing the whole OS display.\nWhich option is BEST?",
+  "correct": [
+   "Browser zoom"
+  ],
+  "wrong": [
+   "OS display scaling",
+   "A new monitor",
+   "Screen reader mode"
+  ],
+  "ex": "Browser zoom affects only web pages."
+ },
+ {
+  "q": "Which of the following describes voice control?",
+  "correct": [
+   "Controlling by speech"
+  ],
+  "wrong": [
+   "Recording audio to a file",
+   "Reading text aloud",
+   "Transcribing videos"
+  ],
+  "ex": "Voice control lets users navigate and type by speaking."
+ }
+]

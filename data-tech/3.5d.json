@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following BEST describes AI predictions and suggestions?",
+  "correct": [
+   "Guesses made by AI from patterns in data"
+  ],
+  "wrong": [
+   "Random guesses with no data at all",
+   "Fixed rules set by a human programmer",
+   "Settings that are stored by the OS"
+  ],
+  "ex": "AI uses patterns in data to predict what users want or what may happen."
+ },
+ {
+  "q": "A streaming service recommends shows similar to ones a user watched last week.\nWhich AI use is this?",
+  "correct": [
+   "A recommender system that suggests similar content"
+  ],
+  "wrong": [
+   "A disk defragmenter",
+   "A pop-up blocker tool",
+   "A screen reader app"
+  ],
+  "ex": "Recommendation engines suggest items based on past behavior."
+ },
+ {
+  "q": "A student lists everyday AI suggestions.\nWhich are examples? (Choose two.)",
+  "correct": [
+   "Predictive text",
+   "Recommendations"
+  ],
+  "wrong": [
+   "Spell-check dictionary lists",
+   "A printer's paper tray",
+   "Manual file sorting"
+  ],
+  "ex": "Predictive text and recommendations use AI."
+ },
+ {
+  "q": "Which of the following describes predictive text?",
+  "correct": [
+   "Suggestions for the next word as you type"
+  ],
+  "wrong": [
+   "Text that is printed by a printer",
+   "Text that is hidden by a pop-up",
+   "Text that is stored in the BIOS"
+  ],
+  "ex": "Predictive text suggests words or phrases."
+ },
+ {
+  "q": "While typing an email, a user sees a suggested phrase she can accept with Tab.\nWhich feature is this?",
+  "correct": [
+   "Smart compose"
+  ],
+  "wrong": [
+   "Disk cleanup",
+   "Driver rollback",
+   "File compression"
+  ],
+  "ex": "Smart compose predicts phrases to speed writing."
+ },
+ {
+  "q": "Which of the following describes autocorrect?",
+  "correct": [
+   "Auto-fixing typos"
+  ],
+  "wrong": [
+   "Deleting files",
+   "Updating drivers",
+   "Formatting drives"
+  ],
+  "ex": "Autocorrect predicts intended words."
+ },
+ {
+  "q": "Autocorrect keeps changing a student's correctly spelled technical term.\nWhich is the BEST fix?",
+  "correct": [
+   "Add it to the dictionary"
+  ],
+  "wrong": [
+   "Turn off the keyboard",
+   "Reinstall the whole OS image",
+   "Disable spell check"
+  ],
+  "ex": "Custom dictionary entries stop unwanted corrections."
+ },
+ {
+  "q": "A technician explains how AI makes predictions.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "It learns from data",
+   "It can be wrong"
+  ],
+  "wrong": [
+   "It is always correct",
+   "It needs no data",
+   "It only works offline"
+  ],
+  "ex": "Predictions come from patterns and can be mistaken."
+ },
+ {
+  "q": "Which of the following describes spam filtering with AI?",
+  "correct": [
+   "Predicting junk mail"
+  ],
+  "wrong": [
+   "Printing all emails",
+   "Deleting all emails",
+   "Encrypting the inbox"
+  ],
+  "ex": "AI spam filters predict which messages are junk."
+ },
+ {
+  "q": "An important email from a new client landed in the spam folder.\nWhich is the BEST action?",
+  "correct": [
+   "Mark it as not spam"
+  ],
+  "wrong": [
+   "Delete the spam folder",
+   "Turn off email",
+   "Block the sender"
+  ],
+  "ex": "Feedback helps the filter learn."
+ },
+ {
+  "q": "Which of the following describes fraud detection with AI?",
+  "correct": [
+   "Flagging odd charges"
+  ],
+  "wrong": [
+   "Printing bank statements",
+   "Charging card fees",
+   "Opening bank accounts"
+  ],
+  "ex": "AI spots unusual patterns that may be fraud."
+ },
+ {
+  "q": "A bank texts a user about a purchase in another country she didn't make.\nWhich AI use triggered this?",
+  "correct": [
+   "Fraud detection"
+  ],
+  "wrong": [
+   "Image generation",
+   "Text translation",
+   "Speech-to-text"
+  ],
+  "ex": "Fraud systems flag unusual activity."
+ },
+ {
+  "q": "A business uses AI predictions.\nWhich are common uses? (Choose two.)",
+  "correct": [
+   "Sales forecasts",
+   "Failure predictions"
+  ],
+  "wrong": [
+   "Replacing all managers",
+   "Printing paychecks by hand",
+   "Cleaning office floors"
+  ],
+  "ex": "AI helps forecast demand and maintenance needs."
+ },
+ {
+  "q": "Which of the following describes predictive maintenance?",
+  "correct": [
+   "Predicting when equipment will fail before it happens"
+  ],
+  "wrong": [
+   "Repairing devices only after they have failed",
+   "Buying brand new devices every single month",
+   "Cleaning every one of the devices daily"
+  ],
+  "ex": "Sensors and AI warn before equipment fails."
+ },
+ {
+  "q": "A data center's AI warns that a drive will likely fail within weeks based on its health data.\nWhich is the BEST action?",
+  "correct": [
+   "Replace it early"
+  ],
+  "wrong": [
+   "Ignore the warning",
+   "Turn off backups",
+   "Delete the data"
+  ],
+  "ex": "Acting on predictions prevents downtime."
+ },
+ {
+  "q": "Which of the following describes navigation app predictions?",
+  "correct": [
+   "Arrival times predicted from live traffic patterns"
+  ],
+  "wrong": [
+   "Printed paper maps kept in the glovebox",
+   "Fixed speed limits posted on the road",
+   "Limits on the car's battery charge level"
+  ],
+  "ex": "Map apps predict travel time from traffic data."
+ },
+ {
+  "q": "A map app suggests a different route because of a crash ahead.\nWhich AI use is this?",
+  "correct": [
+   "Traffic prediction"
+  ],
+  "wrong": [
+   "Image generation",
+   "Code generation",
+   "Speech recognition"
+  ],
+  "ex": "Apps predict delays and suggest routes."
+ },
+ {
+  "q": "A student lists risks of AI suggestions.\nWhich are risks? (Choose two.)",
+  "correct": [
+   "Filter bubbles",
+   "Bias"
+  ],
+  "wrong": [
+   "Faster typing",
+   "Easier navigation",
+   "Fewer typos"
+  ],
+  "ex": "Recommendations can narrow views or reflect bias."
+ },
+ {
+  "q": "Which of the following describes a filter bubble?",
+  "correct": [
+   "Only similar content"
+  ],
+  "wrong": [
+   "A firewall rule set",
+   "A spam filter setting",
+   "A content blocklist"
+  ],
+  "ex": "Recommendation systems may show only content like what you've seen."
+ },
+ {
+  "q": "A student notices her news feed only shows one viewpoint.\nWhich BEST explains this?",
+  "correct": [
+   "A filter bubble"
+  ],
+  "wrong": [
+   "A full cache",
+   "A slow router",
+   "A bad extension"
+  ],
+  "ex": "Algorithms may reinforce existing interests."
+ },
+ {
+  "q": "Which of the following describes personalization?",
+  "correct": [
+   "Tailored content"
+  ],
+  "wrong": [
+   "Default settings for all",
+   "Random content",
+   "Manual sorting"
+  ],
+  "ex": "AI personalizes feeds, ads, and suggestions."
+ },
+ {
+  "q": "A user wants fewer personalized ads.\nWhich setting helps?",
+  "correct": [
+   "Ad settings"
+  ],
+  "wrong": [
+   "Screen brightness",
+   "Printer settings",
+   "Pop-up blocker"
+  ],
+  "ex": "Many services let users limit ad personalization."
+ },
+ {
+  "q": "A user controls AI suggestions.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Clear history",
+   "\"Not interested\""
+  ],
+  "wrong": [
+   "Share her account",
+   "Turn off device locks",
+   "Ignore privacy settings"
+  ],
+  "ex": "History and feedback shape suggestions."
+ },
+ {
+  "q": "Which of the following describes AI suggestions in coding tools?",
+  "correct": [
+   "Code completions"
+  ],
+  "wrong": [
+   "Printed code listings",
+   "Code stored in the BIOS",
+   "Code on a DVD"
+  ],
+  "ex": "Code tools predict the next lines."
+ },
+ {
+  "q": "A developer's editor suggests the rest of a function as she types.\nWhich BEST describes this?",
+  "correct": [
+   "Code completion"
+  ],
+  "wrong": [
+   "Pop-up blocking",
+   "Disk cleanup",
+   "Firewall rules"
+  ],
+  "ex": "AI predicts likely code."
+ },
+ {
+  "q": "Which of the following describes smart replies?",
+  "correct": [
+   "Suggested replies"
+  ],
+  "wrong": [
+   "Automatic email deletion",
+   "Encrypted messages",
+   "Printed messages"
+  ],
+  "ex": "Smart replies suggest quick answers."
+ },
+ {
+  "q": "A phone suggests replies like \"Sounds good!\" to a text message.\nWhich feature is this?",
+  "correct": [
+   "Smart replies"
+  ],
+  "wrong": [
+   "Disk cleanup",
+   "RAID mirroring",
+   "DHCP leasing"
+  ],
+  "ex": "AI predicts likely replies."
+ },
+ {
+  "q": "A school evaluates AI tutoring suggestions.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Teacher review",
+   "Real learning"
+  ],
+  "wrong": [
+   "Use answers without thinking",
+   "Skip all review",
+   "Hide AI use"
+  ],
+  "ex": "Review and real learning matter."
+ },
+ {
+  "q": "Which of the following is MOST likely an AI prediction?",
+  "correct": [
+   "A rain forecast"
+  ],
+  "wrong": [
+   "A light switch turning on",
+   "A printer's page count",
+   "A saved file"
+  ],
+  "ex": "Forecasts use predictive models."
+ },
+ {
+  "q": "A shopping site shows \"Customers also bought\" items.\nWhich AI use is this?",
+  "correct": [
+   "Suggestions"
+  ],
+  "wrong": [
+   "Encryption",
+   "Partitioning",
+   "Spam printing"
+  ],
+  "ex": "Recommendation systems suggest related items."
+ },
+ {
+  "q": "Which of the following describes confidence in predictions?",
+  "correct": [
+   "How sure the model is that its guess is right"
+  ],
+  "wrong": [
+   "How bright the display screen is right now",
+   "How fast the CPU is able to run",
+   "How large the disk drive is overall"
+  ],
+  "ex": "Models may give a probability or confidence score."
+ },
+ {
+  "q": "A medical AI tool flags a scan with a 60% chance of a problem.\nWhich is the BEST practice?",
+  "correct": [
+   "A doctor reviews the result"
+  ],
+  "wrong": [
+   "Treat it as a final diagnosis",
+   "Ignore the result",
+   "Delete the scan"
+  ],
+  "ex": "Predictions support, not replace, expert judgment."
+ },
+ {
+  "q": "A student compares AI suggestions and human decisions.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "AI supports decisions",
+   "Humans review"
+  ],
+  "wrong": [
+   "AI should decide everything",
+   "Humans never make mistakes",
+   "AI is never biased"
+  ],
+  "ex": "AI assists while humans stay accountable."
+ },
+ {
+  "q": "Which of the following describes anomaly detection?",
+  "correct": [
+   "Finding unusual patterns"
+  ],
+  "wrong": [
+   "Finding printers on a network",
+   "Sorting files by date",
+   "Finding duplicate files"
+  ],
+  "ex": "Anomaly detection flags outliers, such as security threats."
+ },
+ {
+  "q": "A security tool alerts that a user logged in from two countries within minutes.\nWhich AI use is this?",
+  "correct": [
+   "Anomaly alerts"
+  ],
+  "wrong": [
+   "Image generation",
+   "Text-to-speech",
+   "Smart compose"
+  ],
+  "ex": "Unusual login patterns are flagged."
+ },
+ {
+  "q": "Which of the following is NOT an AI prediction or suggestion?",
+  "correct": [
+   "A light switch"
+  ],
+  "wrong": [
+   "Predictive text",
+   "Movie recommendations",
+   "Spam filtering"
+  ],
+  "ex": "A switch is a simple circuit, not AI."
+ },
+ {
+  "q": "A teacher worries students rely too much on autocomplete when writing.\nWhich approach is BEST?",
+  "correct": [
+   "Teach revising"
+  ],
+  "wrong": [
+   "Ban all computers",
+   "Ban AI tools entirely",
+   "Ignore it"
+  ],
+  "ex": "Students should review suggestions critically."
+ },
+ {
+  "q": "A user wants better music recommendations.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Like songs",
+   "Skip songs"
+  ],
+  "wrong": [
+   "Share her password",
+   "Turn off Wi-Fi forever",
+   "Delete her account"
+  ],
+  "ex": "Feedback improves recommendations."
+ },
+ {
+  "q": "Which of the following describes how recommendation systems learn?",
+  "correct": [
+   "From behavior"
+  ],
+  "wrong": [
+   "From printer settings",
+   "From disk partitions",
+   "From BIOS clocks"
+  ],
+  "ex": "Clicks, likes, and history train recommendations."
+ },
+ {
+  "q": "A user's video app starts recommending cooking videos after she watched a few recipes.\nWhich BEST explains this?",
+  "correct": [
+   "Her viewing history"
+  ],
+  "wrong": [
+   "Her browser settings",
+   "Her router changed channels",
+   "Random selection"
+  ],
+  "ex": "Recent behavior shapes recommendations."
+ },
+ {
+  "q": "Which of the following describes AI suggestions in photo apps?",
+  "correct": [
+   "Automatic enhancements"
+  ],
+  "wrong": [
+   "Automatic printing",
+   "Deleting photos",
+   "Encrypting photos"
+  ],
+  "ex": "Photo apps suggest edits and group faces or places."
+ },
+ {
+  "q": "A photo app groups pictures by the people in them.\nWhich AI feature is used?",
+  "correct": [
+   "Image recognition"
+  ],
+  "wrong": [
+   "Disk cleanup",
+   "RAID 1 mirroring",
+   "DHCP address leasing"
+  ],
+  "ex": "AI recognizes faces and objects."
+ },
+ {
+  "q": "A company uses AI suggestions for customer service.\nWhich benefits are likely? (Choose two.)",
+  "correct": [
+   "Faster replies",
+   "Consistent answers"
+  ],
+  "wrong": [
+   "No need for training",
+   "Perfect accuracy",
+   "No need for privacy"
+  ],
+  "ex": "Suggested replies speed support."
+ },
+ {
+  "q": "Which of the following BEST summarizes AI predictions and suggestions?",
+  "correct": [
+   "Helpful guesses that still need human judgment"
+  ],
+  "wrong": [
+   "Perfect answers that you should follow blindly",
+   "Random choices made with no data at all",
+   "Steps for repairing hardware on a PC"
+  ],
+  "ex": "Predictions help but can be wrong."
+ },
+ {
+  "q": "An email app suggests deleting old newsletters to free space.\nWhich BEST describes this?",
+  "correct": [
+   "An AI suggestion"
+  ],
+  "wrong": [
+   "A hardware failure",
+   "A virus alert",
+   "A BIOS warning"
+  ],
+  "ex": "Apps suggest actions based on patterns."
+ },
+ {
+  "q": "Which of the following describes the training data's effect on predictions?",
+  "correct": [
+   "Poor or biased data leads to poor predictions"
+  ],
+  "wrong": [
+   "Data never affects any of the predictions",
+   "More bias in data makes predictions fair",
+   "Predictions don't need any data at all"
+  ],
+  "ex": "Quality data leads to better predictions."
+ },
+ {
+  "q": "A loan-approval AI trained on biased past decisions continues unfair approvals.\nWhich is the BEST response?",
+  "correct": [
+   "Audit the model"
+  ],
+  "wrong": [
+   "Ignore the results",
+   "Use it with no review",
+   "Delete all records"
+  ],
+  "ex": "Biased models need auditing and correction."
+ },
+ {
+  "q": "Which of the following describes search autocomplete?",
+  "correct": [
+   "Predicted queries"
+  ],
+  "wrong": [
+   "Printed search results",
+   "Deleted search results",
+   "Encrypted search pages"
+  ],
+  "ex": "Search boxes suggest queries as you type."
+ },
+ {
+  "q": "A school's learning app suggests extra practice on fractions after a student misses several fraction questions.\nWhich AI use is this?",
+  "correct": [
+   "Adaptive suggestions"
+  ],
+  "wrong": [
+   "Disk cleanup tasks",
+   "Driver rollback steps",
+   "Full-disk encryption"
+  ],
+  "ex": "Adaptive learning predicts what a student needs next."
+ },
+ {
+  "q": "A teacher reviews AI suggestions in a gradebook app.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Check suggested grades",
+   "Override when needed"
+  ],
+  "wrong": [
+   "Accept all automatically",
+   "Hide changes from students",
+   "Skip any review"
+  ],
+  "ex": "Human judgment should confirm AI suggestions."
+ }
+]

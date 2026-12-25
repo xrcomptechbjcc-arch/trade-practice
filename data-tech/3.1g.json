@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a GUI?",
+  "correct": [
+   "Windows, icons, and menus"
+  ],
+  "wrong": [
+   "Typed text commands at a prompt",
+   "Voice-only commands",
+   "A file system for flash drives"
+  ],
+  "ex": "A graphical user interface uses visual elements and a pointer."
+ },
+ {
+  "q": "Which of the following BEST describes a command-line interface (CLI)?",
+  "correct": [
+   "Typing text commands at a command prompt"
+  ],
+  "wrong": [
+   "Clicking icons and menus with a mouse",
+   "Speaking commands to a smart speaker aloud",
+   "Touching tiles on a phone's home screen"
+  ],
+  "ex": "A CLI accepts typed commands, like Command Prompt, PowerShell, or Terminal."
+ },
+ {
+  "q": "An admin must rename 500 files with a pattern. Doing it by clicking would take hours.\nWhich interface is BEST for this task?",
+  "correct": [
+   "The command line"
+  ],
+  "wrong": [
+   "File Explorer",
+   "The Settings app",
+   "Control Panel"
+  ],
+  "ex": "Command-line tools and scripts automate repetitive tasks."
+ },
+ {
+  "q": "A technician is listing Windows command-line tools.\nWhich are command-line interfaces? (Choose two.)",
+  "correct": [
+   "Command Prompt",
+   "PowerShell"
+  ],
+  "wrong": [
+   "File Explorer",
+   "Microsoft Paint",
+   "Settings app window"
+  ],
+  "ex": "Command Prompt and PowerShell are Windows CLIs."
+ },
+ {
+  "q": "Which macOS app provides a command-line interface?",
+  "correct": [
+   "Terminal"
+  ],
+  "wrong": [
+   "Finder windows",
+   "Preview viewer",
+   "Photos library"
+  ],
+  "ex": "Terminal opens a shell on macOS."
+ },
+ {
+  "q": "A new user finds typed commands confusing and wants to manage files by dragging and dropping.\nWhich interface fits BEST?",
+  "correct": [
+   "GUI"
+  ],
+  "wrong": [
+   "CLI",
+   "BIOS screen",
+   "Bash scripts"
+  ],
+  "ex": "A GUI is easier for users who prefer visual navigation."
+ },
+ {
+  "q": "Which of the following is an advantage of a CLI?",
+  "correct": [
+   "Tasks can be scripted and repeated very easily"
+  ],
+  "wrong": [
+   "It's much easier for beginners to learn",
+   "It needs a mouse in order to work",
+   "It always displays pictures and icons too"
+  ],
+  "ex": "CLIs make it easy to automate and repeat tasks."
+ },
+ {
+  "q": "Which of the following is an advantage of a GUI?",
+  "correct": [
+   "It's easy to learn by pointing and clicking"
+  ],
+  "wrong": [
+   "It's always much faster for expert users",
+   "It works only by running typed scripts",
+   "It needs no display screen at all"
+  ],
+  "ex": "GUIs are intuitive for most users."
+ },
+ {
+  "q": "A Linux server has no desktop installed, and an admin connects remotely to manage it.\nWhich interface will she MOST likely use?",
+  "correct": [
+   "A command-line shell"
+  ],
+  "wrong": [
+   "A touchscreen launcher",
+   "A graphical file manager",
+   "A desktop photo editor"
+  ],
+  "ex": "Servers often run without a GUI to save resources and are managed by CLI."
+ },
+ {
+  "q": "Which of the following describes file attributes?",
+  "correct": [
+   "Flags like read-only"
+  ],
+  "wrong": [
+   "A file's size and dates",
+   "A file's extension",
+   "A file's owner"
+  ],
+  "ex": "Attributes are settings such as read-only, hidden, archive, and system."
+ },
+ {
+  "q": "A technician is reviewing a file's attributes in Windows.\nWhich are file attributes? (Choose two.)",
+  "correct": [
+   "Read-only",
+   "Hidden"
+  ],
+  "wrong": [
+   "File size",
+   "Owner's email",
+   "Extension"
+  ],
+  "ex": "Read-only and hidden are common file attributes."
+ },
+ {
+  "q": "A user wants to see a file's size, creation date, and location in Windows.\nWhich option is BEST?",
+  "correct": [
+   "Open its Properties"
+  ],
+  "wrong": [
+   "Open Task Manager",
+   "Open Device Manager",
+   "Restart the PC first"
+  ],
+  "ex": "The Properties window shows size, dates, location, and attributes."
+ },
+ {
+  "q": "Which macOS option shows a file's size and details?",
+  "correct": [
+   "Get Info"
+  ],
+  "wrong": [
+   "Force Quit",
+   "Time Machine",
+   "Activity Monitor"
+  ],
+  "ex": "Get Info shows file details on macOS."
+ },
+ {
+  "q": "A teacher wants to prevent accidental changes to a shared answer key file.\nWhich attribute should she set?",
+  "correct": [
+   "Read-only"
+  ],
+  "wrong": [
+   "Hidden",
+   "Archive",
+   "Compressed"
+  ],
+  "ex": "Read-only prevents changes to the file."
+ },
+ {
+  "q": "Which Windows command lists files in the current folder?",
+  "correct": [
+   "dir"
+  ],
+  "wrong": [
+   "ls -la /home",
+   "cat file.txt",
+   "ping 8.8.8.8"
+  ],
+  "ex": "dir lists folder contents in Command Prompt."
+ },
+ {
+  "q": "Which Linux and macOS command lists files in the current directory?",
+  "correct": [
+   "ls"
+  ],
+  "wrong": [
+   "dir /w",
+   "ipconfig",
+   "chkdsk"
+  ],
+  "ex": "ls lists directory contents."
+ },
+ {
+  "q": "Which command changes the current directory in both Windows and Linux?",
+  "correct": [
+   "cd"
+  ],
+  "wrong": [
+   "ls",
+   "dir",
+   "rm"
+  ],
+  "ex": "cd (change directory) moves between folders."
+ },
+ {
+  "q": "A student is matching commands to their purpose.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "cd: change folder",
+   "mkdir: make folder"
+  ],
+  "wrong": [
+   "ls: delete all files",
+   "cd: copy files",
+   "mkdir: move a file"
+  ],
+  "ex": "cd changes directories, and mkdir creates them."
+ },
+ {
+  "q": "A technician in Linux needs to create a folder named \"backups.\"\nWhich command should she use?",
+  "correct": [
+   "mkdir backups"
+  ],
+  "wrong": [
+   "cd backups",
+   "ls backups",
+   "rmdir backups"
+  ],
+  "ex": "mkdir creates a new directory."
+ },
+ {
+  "q": "Which Linux command shows the current working directory?",
+  "correct": [
+   "pwd"
+  ],
+  "wrong": [
+   "cd",
+   "rm",
+   "chmod"
+  ],
+  "ex": "pwd prints the current directory path."
+ },
+ {
+  "q": "Which Linux command copies files?",
+  "correct": [
+   "cp"
+  ],
+  "wrong": [
+   "mv",
+   "rm",
+   "ls"
+  ],
+  "ex": "cp copies files. mv moves or renames them."
+ },
+ {
+  "q": "A Linux user wants to rename \"draft.txt\" to \"final.txt.\"\nWhich command is BEST?",
+  "correct": [
+   "mv draft.txt final.txt"
+  ],
+  "wrong": [
+   "cp draft.txt final.txt",
+   "rm draft.txt final.txt",
+   "ls draft.txt final.txt"
+  ],
+  "ex": "mv renames or moves files."
+ },
+ {
+  "q": "Which Linux command deletes a file?",
+  "correct": [
+   "rm"
+  ],
+  "wrong": [
+   "ls",
+   "cd",
+   "pwd"
+  ],
+  "ex": "rm removes files. It doesn't use a recycle bin, so use it carefully."
+ },
+ {
+  "q": "A user runs \"rm report.txt\" on Linux and then wants it back.\nWhich is the MOST likely outcome?",
+  "correct": [
+   "It's permanently gone unless it was backed up"
+  ],
+  "wrong": [
+   "It's waiting in the Linux Recycle Bin",
+   "It moved into the Downloads folder instead",
+   "It was compressed into a .zip file"
+  ],
+  "ex": "rm deletes immediately with no trash folder."
+ },
+ {
+  "q": "A technician compares CLI and GUI.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "CLIs use fewer resources",
+   "GUIs suit beginners"
+  ],
+  "wrong": [
+   "GUIs can't manage any files",
+   "CLIs require a mouse",
+   "CLIs can't be scripted"
+  ],
+  "ex": "CLIs are lightweight and scriptable. GUIs are easier to learn."
+ },
+ {
+  "q": "Which of the following describes a shell?",
+  "correct": [
+   "A program that interprets the commands you type"
+  ],
+  "wrong": [
+   "A hard case that protects a laptop",
+   "A folder that holds the system logs",
+   "A tool that edits photos and images"
+  ],
+  "ex": "Shells such as Bash, Zsh, and PowerShell interpret commands."
+ },
+ {
+  "q": "Which of the following is a common Linux shell?",
+  "correct": [
+   "Bash"
+  ],
+  "wrong": [
+   "Paint",
+   "Excel",
+   "Finder"
+  ],
+  "ex": "Bash is a widely used Linux shell."
+ },
+ {
+  "q": "An admin types \"help\" in Command Prompt to see a list of commands.\nWhich interface is she using?",
+  "correct": [
+   "CLI"
+  ],
+  "wrong": [
+   "GUI",
+   "BIOS",
+   "Touch UI"
+  ],
+  "ex": "Command Prompt is a command-line interface."
+ },
+ {
+  "q": "Which of the following describes the archive attribute?",
+  "correct": [
+   "A needs-backup flag"
+  ],
+  "wrong": [
+   "A flag that hides the file",
+   "A flag that encrypts the file",
+   "A flag that deletes the file"
+  ],
+  "ex": "The archive attribute marks files changed since the last backup."
+ },
+ {
+  "q": "A backup program copies only files that have changed since the last backup.\nWhich file attribute can it use?",
+  "correct": [
+   "Archive"
+  ],
+  "wrong": [
+   "Hidden",
+   "Read-only",
+   "System"
+  ],
+  "ex": "Backup tools can use the archive bit to find changed files."
+ },
+ {
+  "q": "Which of the following describes the system attribute in Windows?",
+  "correct": [
+   "It marks OS files"
+  ],
+  "wrong": [
+   "It marks music files",
+   "It marks photo files",
+   "It marks spreadsheets"
+  ],
+  "ex": "System files are important OS files, usually also hidden."
+ },
+ {
+  "q": "A user needs to see hidden files in File Explorer.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Turn on Hidden items",
+   "Change view options"
+  ],
+  "wrong": [
+   "Format the drive",
+   "Disable the GPU driver",
+   "Uninstall File Explorer"
+  ],
+  "ex": "View settings in File Explorer show hidden items."
+ },
+ {
+  "q": "A technician uses Windows Search to find files modified this week.\nWhich interface is she using?",
+  "correct": [
+   "GUI"
+  ],
+  "wrong": [
+   "CLI",
+   "BIOS",
+   "Firmware"
+  ],
+  "ex": "Windows Search in File Explorer is part of the GUI."
+ },
+ {
+  "q": "Which of the following describes a touch interface?",
+  "correct": [
+   "Control by tapping and swiping on a screen"
+  ],
+  "wrong": [
+   "Control by typed commands only, at a prompt",
+   "Control by filling out printed paper forms",
+   "Control by requests sent through the mail"
+  ],
+  "ex": "Phones and tablets use touch interfaces."
+ },
+ {
+  "q": "Which Windows command clears the Command Prompt screen?",
+  "correct": [
+   "cls"
+  ],
+  "wrong": [
+   "clear all",
+   "del screen",
+   "format"
+  ],
+  "ex": "cls clears the screen in Command Prompt. clear does the same in Linux."
+ },
+ {
+  "q": "A student wants to learn what a Linux command does and its options.\nWhich command shows its manual?",
+  "correct": [
+   "man"
+  ],
+  "wrong": [
+   "rm",
+   "cd",
+   "chmod"
+  ],
+  "ex": "man displays manual pages."
+ },
+ {
+  "q": "Which of the following describes a file's properties?",
+  "correct": [
+   "Size, type, and dates"
+  ],
+  "wrong": [
+   "The app's installer settings",
+   "The folder's share settings",
+   "The drive's partition style"
+  ],
+  "ex": "Properties include size, type, location, dates, and attributes."
+ },
+ {
+  "q": "A technician is viewing a file's Properties window in Windows.\nWhich information is shown? (Choose two.)",
+  "correct": [
+   "File size",
+   "Date modified"
+  ],
+  "wrong": [
+   "File owner's password",
+   "CPU temperature",
+   "Wi-Fi password"
+  ],
+  "ex": "Properties show size, dates, and attributes."
+ },
+ {
+  "q": "An admin needs a command to run every night that cleans a temp folder.\nWhich interface makes this easiest?",
+  "correct": [
+   "A scheduled script"
+  ],
+  "wrong": [
+   "A desktop shortcut",
+   "A manual copy",
+   "A pinned folder"
+  ],
+  "ex": "CLI scripts can be scheduled to run automatically."
+ },
+ {
+  "q": "Which Windows command copies files?",
+  "correct": [
+   "copy"
+  ],
+  "wrong": [
+   "move dir",
+   "del /all",
+   "cls /c"
+  ],
+  "ex": "copy duplicates files in Command Prompt."
+ },
+ {
+  "q": "Which Windows command deletes files?",
+  "correct": [
+   "del"
+  ],
+  "wrong": [
+   "dir",
+   "cd",
+   "cls"
+  ],
+  "ex": "del deletes files."
+ },
+ {
+  "q": "A user runs \"dir\" in Command Prompt and sees a list of names with dates and sizes.\nWhat did the command do?",
+  "correct": [
+   "Listed the folder's contents"
+  ],
+  "wrong": [
+   "Deleted the folder's contents",
+   "Compressed the folder",
+   "Encrypted the folder"
+  ],
+  "ex": "dir lists files and folders."
+ },
+ {
+  "q": "A student is learning Linux file commands.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "cp: copy",
+   "rm: remove"
+  ],
+  "wrong": [
+   "mv: list",
+   "ls: delete",
+   "pwd: move"
+  ],
+  "ex": "cp copies and rm removes."
+ },
+ {
+  "q": "Which of the following describes a prompt in a CLI?",
+  "correct": [
+   "Text that shows the CLI is waiting for a command"
+  ],
+  "wrong": [
+   "A window that asks for a printer",
+   "A pop-up ad that appears in a browser",
+   "A file that holds the system settings"
+  ],
+  "ex": "The prompt, such as C:\\> or $, waits for input."
+ },
+ {
+  "q": "A technician wants to change a file to read-only from the Windows command line.\nWhich command is BEST?",
+  "correct": [
+   "attrib +r"
+  ],
+  "wrong": [
+   "dir /r +r",
+   "cls +r",
+   "copy +r"
+  ],
+  "ex": "attrib changes file attributes."
+ },
+ {
+  "q": "Which of the following BEST describes the trade-off between CLI and GUI?",
+  "correct": [
+   "Power vs. ease of use"
+  ],
+  "wrong": [
+   "Security vs. user privacy",
+   "Online vs. offline working",
+   "Free vs. paid licensing"
+  ],
+  "ex": "CLIs are powerful and fast for experts. GUIs are easier to learn."
+ },
+ {
+  "q": "A help desk tech walks a non-technical user through finding a file over the phone.\nWhich interface is BEST for the user?",
+  "correct": [
+   "The GUI"
+  ],
+  "wrong": [
+   "The CLI",
+   "The BIOS",
+   "A shell script"
+  ],
+  "ex": "GUIs are easier to describe and use for non-technical users."
+ },
+ {
+  "q": "Which of the following is NOT a file attribute?",
+  "correct": [
+   "Volume"
+  ],
+  "wrong": [
+   "Hidden",
+   "Read-only",
+   "Archive"
+  ],
+  "ex": "Brightness isn't a file attribute."
+ },
+ {
+  "q": "A technician is working in PowerShell.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "It's a shell",
+   "It runs scripts"
+  ],
+  "wrong": [
+   "It's a photo editor",
+   "It's only for macOS",
+   "It can't manage files"
+  ],
+  "ex": "PowerShell is a scriptable Windows shell."
+ },
+ {
+  "q": "A file won't save because it's marked read-only.\nWhere can a user remove the attribute in Windows?",
+  "correct": [
+   "Its Properties"
+  ],
+  "wrong": [
+   "The Task Manager",
+   "The Device Manager",
+   "Disk Management"
+  ],
+  "ex": "Unchecking Read-only in Properties allows changes."
+ }
+]

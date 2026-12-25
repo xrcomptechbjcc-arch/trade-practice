@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes a web browser?",
+  "correct": [
+   "An app for viewing websites"
+  ],
+  "wrong": [
+   "A server that hosts web pages for others",
+   "A device that routes internet traffic",
+   "A program that edits spreadsheets offline"
+  ],
+  "ex": "Browsers request and display web pages from servers."
+ },
+ {
+  "q": "A student lists common web browsers.\nWhich are web browsers? (Choose two.)",
+  "correct": [
+   "Google Chrome",
+   "Mozilla Firefox"
+  ],
+  "wrong": [
+   "Microsoft Outlook mail client",
+   "Windows File Explorer",
+   "Adobe Acrobat Reader"
+  ],
+  "ex": "Chrome and Firefox are web browsers. Edge and Safari are others."
+ },
+ {
+  "q": "Which browser is built into macOS and iOS by default?",
+  "correct": [
+   "Safari"
+  ],
+  "wrong": [
+   "Microsoft Edge on Windows",
+   "Internet Explorer 6",
+   "Google Chrome only"
+  ],
+  "ex": "Safari is Apple's default browser."
+ },
+ {
+  "q": "Which browser is the default in Windows 11?",
+  "correct": [
+   "Microsoft Edge"
+  ],
+  "wrong": [
+   "Apple Safari for Mac",
+   "Mozilla Thunderbird mail",
+   "Internet Explorer 11 only"
+  ],
+  "ex": "Edge is Windows' default browser."
+ },
+ {
+  "q": "Which of the following BEST describes a URL?",
+  "correct": [
+   "A web address"
+  ],
+  "wrong": [
+   "A wireless router's password",
+   "A type of computer virus file",
+   "A cable used for networking"
+  ],
+  "ex": "A URL like https://www.example.com/page identifies a web resource."
+ },
+ {
+  "q": "A user types \"https://www.example.com/help\" into the browser.\nWhich part identifies the website's domain?",
+  "correct": [
+   "www.example.com"
+  ],
+  "wrong": [
+   "https:// at the beginning only",
+   "/help at the end of the address",
+   "The browser's tab title"
+  ],
+  "ex": "The domain names the site. /help is the path."
+ },
+ {
+  "q": "Which of the following describes a search engine?",
+  "correct": [
+   "A site that finds web pages"
+  ],
+  "wrong": [
+   "A program that installs browsers",
+   "A server that stores email",
+   "A tool that removes malware"
+  ],
+  "ex": "Search engines like Google or Bing index and find web pages."
+ },
+ {
+  "q": "A user types a question into the address bar instead of a web address.\nWhat will MOST likely happen?",
+  "correct": [
+   "The browser searches for it"
+  ],
+  "wrong": [
+   "The computer restarts immediately",
+   "The browser deletes its history",
+   "The router changes its password"
+  ],
+  "ex": "Modern address bars send non-URLs to the default search engine."
+ },
+ {
+  "q": "A technician explains why browsers matter for work.\nWhich tasks MOST likely use a browser? (Choose two.)",
+  "correct": [
+   "Using web-based email",
+   "Opening cloud apps"
+  ],
+  "wrong": [
+   "Updating BIOS firmware offline",
+   "Formatting a hard drive",
+   "Changing device drivers"
+  ],
+  "ex": "Web email and cloud apps run in browsers."
+ },
+ {
+  "q": "Which of the following describes a browser tab?",
+  "correct": [
+   "A page within one window"
+  ],
+  "wrong": [
+   "A separate browser profile",
+   "A folder of bookmarks",
+   "A browser extension"
+  ],
+  "ex": "Tabs let users open many pages in one window."
+ },
+ {
+  "q": "A student keeps 40 tabs open, and her laptop becomes slow.\nWhich is the BEST advice?",
+  "correct": [
+   "Close tabs she isn't using"
+  ],
+  "wrong": [
+   "Open more tabs to balance it",
+   "Clear her cookies",
+   "Turn off the laptop's Wi-Fi"
+  ],
+  "ex": "Each tab uses memory and CPU."
+ },
+ {
+  "q": "Which of the following describes a browser's rendering engine?",
+  "correct": [
+   "Code that interprets and draws web pages on screen"
+  ],
+  "wrong": [
+   "A small motor inside the computer case",
+   "A tool that compresses images for websites",
+   "A program that blocks all of the ads"
+  ],
+  "ex": "Engines like Blink, Gecko, and WebKit render HTML and CSS."
+ },
+ {
+  "q": "A web app works in Chrome but displays incorrectly in an outdated browser.\nWhich is the BEST action?",
+  "correct": [
+   "Use a current browser"
+  ],
+  "wrong": [
+   "Reinstall the operating system",
+   "Clear the browser cache",
+   "Clear the Recycle Bin twice"
+  ],
+  "ex": "Apps often require modern, supported browsers."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to keep a browser updated?",
+  "correct": [
+   "Security fixes"
+  ],
+  "wrong": [
+   "To add more bookmarks",
+   "To increase hard drive capacity",
+   "To change the homepage"
+  ],
+  "ex": "Browser updates patch vulnerabilities."
+ },
+ {
+  "q": "A user wants to browse more safely.\nWhich habits help? (Choose two.)",
+  "correct": [
+   "Keep the browser updated",
+   "Check for HTTPS on logins"
+  ],
+  "wrong": [
+   "Ignore certificate warnings",
+   "Install unknown extensions",
+   "Reuse one password everywhere"
+  ],
+  "ex": "Updates and HTTPS checks reduce risk."
+ },
+ {
+  "q": "Which of the following describes HTML?",
+  "correct": [
+   "The markup language used to build web pages"
+  ],
+  "wrong": [
+   "A protocol used for sending email messages",
+   "A file system used for flash drives",
+   "A type of security for wireless networks"
+  ],
+  "ex": "HTML structures web page content."
+ },
+ {
+  "q": "Which of the following describes HTTP?",
+  "correct": [
+   "The protocol used to transfer web pages"
+  ],
+  "wrong": [
+   "A file format used for saving spreadsheets",
+   "A tool that is used for managing drivers",
+   "A command that lists all of the folders"
+  ],
+  "ex": "HTTP transfers web pages between servers and browsers. HTTPS adds encryption."
+ },
+ {
+  "q": "A user wants to return to a page she visited yesterday but can't remember the address.\nWhich browser feature is BEST?",
+  "correct": [
+   "Browsing history"
+  ],
+  "wrong": [
+   "Pop-up blocker settings",
+   "Private browsing window",
+   "Developer tools console"
+  ],
+  "ex": "History lists recently visited pages."
+ },
+ {
+  "q": "Which of the following describes the browser's Back button?",
+  "correct": [
+   "Returns to the previous page"
+  ],
+  "wrong": [
+   "Deletes the current web page",
+   "Closes the whole browser app",
+   "Sends the page to a printer"
+  ],
+  "ex": "Back navigates to the previously viewed page."
+ },
+ {
+  "q": "Which of the following describes refreshing a page?",
+  "correct": [
+   "Reloading the current page"
+  ],
+  "wrong": [
+   "Deleting the browser's history",
+   "Installing a new extension",
+   "Changing the default search"
+  ],
+  "ex": "Refresh (F5) reloads the page."
+ },
+ {
+  "q": "A live sports score page hasn't changed in several minutes.\nWhich is the quickest step?",
+  "correct": [
+   "Refresh the page"
+  ],
+  "wrong": [
+   "Reinstall the browser",
+   "Restart the router",
+   "Clear all cookies"
+  ],
+  "ex": "Refreshing loads the newest content."
+ },
+ {
+  "q": "A teacher shows students how to read a URL.\nWhich parts can a URL include? (Choose two.)",
+  "correct": [
+   "Protocol",
+   "Domain name"
+  ],
+  "wrong": [
+   "File system type",
+   "IP subnet mask",
+   "MAC address"
+  ],
+  "ex": "URLs include a protocol, domain, and often a path."
+ },
+ {
+  "q": "Which of the following describes a hyperlink?",
+  "correct": [
+   "Clickable text or images that open another page"
+  ],
+  "wrong": [
+   "A cable that links two computers together",
+   "A password that links two separate accounts",
+   "A driver that links two hardware devices"
+  ],
+  "ex": "Hyperlinks connect pages and resources."
+ },
+ {
+  "q": "A user wants to see where a link goes before clicking it.\nWhich is the BEST method?",
+  "correct": [
+   "Hover over the link"
+  ],
+  "wrong": [
+   "Click it three times quickly",
+   "Copy it into a spreadsheet",
+   "Print the web page first"
+  ],
+  "ex": "Hovering shows the destination URL."
+ },
+ {
+  "q": "Which of the following describes a web page's address bar?",
+  "correct": [
+   "Where URLs are typed and shown"
+  ],
+  "wrong": [
+   "A bar showing open tabs only",
+   "A toolbar for printing settings",
+   "A menu for saved passwords"
+  ],
+  "ex": "The address bar shows and accepts URLs."
+ },
+ {
+  "q": "A company's internal web app only supports Edge and Chrome.\nWhich is the BEST approach for staff?",
+  "correct": [
+   "Use a supported browser for it"
+  ],
+  "wrong": [
+   "Use any browser and ignore errors",
+   "Disable all browser security",
+   "Use an email client instead"
+  ],
+  "ex": "Using supported browsers avoids compatibility problems."
+ },
+ {
+  "q": "Which of the following BEST describes a browser-based web app?",
+  "correct": [
+   "Software that runs in a browser"
+  ],
+  "wrong": [
+   "Software that runs only on servers",
+   "Software stored on a DVD only",
+   "Software built into the BIOS"
+  ],
+  "ex": "Web apps like Google Docs run in browsers."
+ },
+ {
+  "q": "A student lists web apps.\nWhich are web apps? (Choose two.)",
+  "correct": [
+   "Google Docs",
+   "Outlook on the web"
+  ],
+  "wrong": [
+   "Windows Device Manager",
+   "Disk Management console",
+   "Command Prompt window"
+  ],
+  "ex": "Google Docs and Outlook on the web run in browsers."
+ },
+ {
+  "q": "Which of the following describes bookmarking?",
+  "correct": [
+   "Saving a link for later"
+  ],
+  "wrong": [
+   "Printing a page for reading",
+   "Deleting a page from history",
+   "Blocking a site's pop-ups"
+  ],
+  "ex": "Bookmarks save frequently used sites."
+ },
+ {
+  "q": "A teacher visits the same grading site every day.\nWhich feature saves her time?",
+  "correct": [
+   "A bookmark"
+  ],
+  "wrong": [
+   "A pop-up blocker",
+   "A private window",
+   "A cache clear"
+  ],
+  "ex": "Bookmarks provide quick access."
+ },
+ {
+  "q": "Which of the following describes downloading?",
+  "correct": [
+   "Saving a file from the web to your device"
+  ],
+  "wrong": [
+   "Sending a file up to a server",
+   "Printing a copy of a file on paper",
+   "Deleting a file from the local PC"
+  ],
+  "ex": "Downloads copy files from the internet to the device."
+ },
+ {
+  "q": "Which of the following describes uploading?",
+  "correct": [
+   "Sending a file from your device to a server"
+  ],
+  "wrong": [
+   "Saving a file that's on a website",
+   "Opening a file in a web browser",
+   "Deleting a file stored in the cloud"
+  ],
+  "ex": "Uploading sends files from the device to a server."
+ },
+ {
+  "q": "A student submits an assignment by attaching it on a school website.\nWhich action is she performing?",
+  "correct": [
+   "Uploading"
+  ],
+  "wrong": [
+   "Downloading",
+   "Streaming",
+   "Bookmarking"
+  ],
+  "ex": "Sending a file to a website is uploading."
+ },
+ {
+  "q": "A user compares browsers for work.\nWhich factors matter? (Choose two.)",
+  "correct": [
+   "Compatibility with work apps",
+   "Security and updates"
+  ],
+  "wrong": [
+   "The color of the browser icon",
+   "The default homepage",
+   "The browser's mascot"
+  ],
+  "ex": "Compatibility and security matter most."
+ },
+ {
+  "q": "Which of the following describes streaming in a browser?",
+  "correct": [
+   "Playing media while it is still downloading"
+  ],
+  "wrong": [
+   "Saving the full file before it plays",
+   "Printing a video one frame at a time",
+   "Uploading files to a server for storage"
+  ],
+  "ex": "Streaming plays content without downloading it first."
+ },
+ {
+  "q": "A video keeps buffering in the browser while other sites load fine.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Limited bandwidth"
+  ],
+  "wrong": [
+   "Too many saved bookmarks",
+   "A full Recycle Bin folder",
+   "An outdated printer driver"
+  ],
+  "ex": "Streaming video needs steady bandwidth."
+ },
+ {
+  "q": "Which of the following describes a browser's developer tools?",
+  "correct": [
+   "Tools to inspect web pages"
+  ],
+  "wrong": [
+   "Tools to repair the browser",
+   "Tools to format a hard drive",
+   "Tools to block all ads"
+  ],
+  "ex": "Developer tools show page code and network activity."
+ },
+ {
+  "q": "A user wants to read a page in a larger font without changing system settings.\nWhich browser feature is BEST?",
+  "correct": [
+   "Zoom in"
+  ],
+  "wrong": [
+   "Clear cookies",
+   "Private window",
+   "Developer tools"
+  ],
+  "ex": "Browser zoom (Ctrl and +) enlarges content."
+ },
+ {
+  "q": "Which of the following is NOT a web browser?",
+  "correct": [
+   "Microsoft Word"
+  ],
+  "wrong": [
+   "Microsoft Edge",
+   "Mozilla Firefox",
+   "Apple Safari"
+  ],
+  "ex": "Word is a word processor."
+ },
+ {
+  "q": "A user opens a PDF link, and it displays inside the browser.\nWhich BEST explains this?",
+  "correct": [
+   "The browser has a PDF viewer"
+  ],
+  "wrong": [
+   "The PDF became a web page",
+   "The PDF was converted to .exe",
+   "The PDF was deleted"
+  ],
+  "ex": "Modern browsers include built-in PDF viewers."
+ },
+ {
+  "q": "A student lists browser navigation controls.\nWhich are navigation controls? (Choose two.)",
+  "correct": [
+   "Back",
+   "Refresh"
+  ],
+  "wrong": [
+   "Defragment",
+   "Format",
+   "Partition"
+  ],
+  "ex": "Back and Refresh are navigation controls."
+ },
+ {
+  "q": "Which of the following describes a home page in a browser?",
+  "correct": [
+   "The page shown when it opens"
+  ],
+  "wrong": [
+   "The page with the user's address",
+   "The page that stores passwords",
+   "The page for printer settings"
+  ],
+  "ex": "The home page opens at startup or with the Home button."
+ },
+ {
+  "q": "A user's browser home page changed to an unknown search site.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A browser hijacker"
+  ],
+  "wrong": [
+   "A corrupt browser cache",
+   "A full hard drive",
+   "An expired certificate"
+  ],
+  "ex": "Unexpected home page changes suggest hijackers."
+ },
+ {
+  "q": "Which of the following describes a browser's download folder?",
+  "correct": [
+   "Where downloads are saved"
+  ],
+  "wrong": [
+   "Where web pages are hosted",
+   "Where passwords are encrypted",
+   "Where drivers are installed"
+  ],
+  "ex": "Downloads usually go to a Downloads folder."
+ },
+ {
+  "q": "A user can't find a file she just downloaded.\nWhere should she check FIRST?",
+  "correct": [
+   "The downloads list"
+  ],
+  "wrong": [
+   "The Recycle Bin",
+   "The System32 folder",
+   "The browser history"
+  ],
+  "ex": "The downloads list shows recent files and locations."
+ },
+ {
+  "q": "Which of the following describes a full-screen mode in a browser?",
+  "correct": [
+   "Hiding the toolbars"
+  ],
+  "wrong": [
+   "Zooming the page to 200%",
+   "Opening a private window",
+   "Opening reader mode"
+  ],
+  "ex": "Full-screen mode (F11) maximizes the viewing area."
+ },
+ {
+  "q": "A presenter wants a web page to fill the projector screen without toolbars.\nWhich key is BEST in most browsers?",
+  "correct": [
+   "F11"
+  ],
+  "wrong": [
+   "F1",
+   "F2",
+   "F12"
+  ],
+  "ex": "F11 toggles full-screen mode."
+ },
+ {
+  "q": "Which of the following describes a browser's find feature?",
+  "correct": [
+   "Finding words on a page"
+  ],
+  "wrong": [
+   "Searching the whole internet",
+   "Searching files on the drive",
+   "Searching for printers"
+  ],
+  "ex": "Ctrl+F finds text on the current page."
+ },
+ {
+  "q": "A new employee doesn't know which app to open to reach the company's web-based timesheet site.\nWhich app should she use?",
+  "correct": [
+   "A web browser"
+  ],
+  "wrong": [
+   "An email client",
+   "A spreadsheet app",
+   "A file manager"
+  ],
+  "ex": "Web-based sites are opened in a browser."
+ },
+ {
+  "q": "A user wants to search a long policy page for the word \"vacation.\"\nWhich shortcut is BEST?",
+  "correct": [
+   "Ctrl+F"
+  ],
+  "wrong": [
+   "Ctrl+P",
+   "Ctrl+S",
+   "Ctrl+N"
+  ],
+  "ex": "Ctrl+F opens the find bar."
+ }
+]

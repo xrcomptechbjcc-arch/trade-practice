@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a browser password manager?",
+  "correct": [
+   "A built-in tool that saves and fills in logins"
+  ],
+  "wrong": [
+   "A tool that blocks all pop-up windows",
+   "A setting that clears the browser cache",
+   "A feature that syncs all your bookmarks"
+  ],
+  "ex": "Browsers can save, fill, and sync passwords."
+ },
+ {
+  "q": "A browser asks \"Save password?\" after a user logs in on her personal laptop.\nWhich is generally safe?",
+  "correct": [
+   "Save it on her own device"
+  ],
+  "wrong": [
+   "Save it on a library PC",
+   "Save it on a friend's phone",
+   "Save it on a shared kiosk"
+  ],
+  "ex": "Saving passwords on a personal, locked device is reasonable. Avoid shared devices."
+ },
+ {
+  "q": "A user is asked to save her bank password on a hotel business center PC.\nWhich is the BEST choice?",
+  "correct": [
+   "Choose \"Never\""
+  ],
+  "wrong": [
+   "Choose \"Save\"",
+   "Save and leave signed in",
+   "Save to the bookmarks bar"
+  ],
+  "ex": "Never save passwords on public computers."
+ },
+ {
+  "q": "A technician explains password manager benefits.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Unique passwords per site",
+   "Autofill of saved logins"
+  ],
+  "wrong": [
+   "Passwords printed daily",
+   "Shared passwords for all users",
+   "No need for any account security"
+  ],
+  "ex": "Managers make unique passwords practical and fill them automatically."
+ },
+ {
+  "q": "Which of the following describes a password generator?",
+  "correct": [
+   "A tool that creates strong, random passwords for you"
+  ],
+  "wrong": [
+   "A tool that prints out your passwords",
+   "A tool that shares passwords with friends",
+   "A tool that deletes all old passwords"
+  ],
+  "ex": "Generators create long, random passwords."
+ },
+ {
+  "q": "A user signs up for a new site and the browser suggests \"kT9#vQ2!pL7x@Wr4.\"\nWhich feature is this?",
+  "correct": [
+   "A password generator"
+  ],
+  "wrong": [
+   "A pop-up blocker",
+   "A search engine",
+   "A cache cleaner"
+  ],
+  "ex": "Browsers suggest strong passwords for new accounts."
+ },
+ {
+  "q": "Which of the following describes a breach alert?",
+  "correct": [
+   "An alert that a saved password appeared in a data breach"
+  ],
+  "wrong": [
+   "A warning that a printer is jammed",
+   "A warning that the disk is full",
+   "A warning that the Wi-Fi is slow"
+  ],
+  "ex": "Browsers warn when saved passwords appear in known data breaches."
+ },
+ {
+  "q": "A browser warns that a saved password was found in a data breach.\nWhich is the BEST action?",
+  "correct": [
+   "Change that password now"
+  ],
+  "wrong": [
+   "Ignore the warning",
+   "Share the password",
+   "Write it on a sticky note"
+  ],
+  "ex": "Leaked passwords should be changed promptly."
+ },
+ {
+  "q": "Which of the following is a risk of reusing passwords?",
+  "correct": [
+   "One leak, many accounts"
+  ],
+  "wrong": [
+   "Passwords become too long",
+   "Logins become too fast",
+   "Websites stop loading"
+  ],
+  "ex": "Attackers try leaked passwords on other sites."
+ },
+ {
+  "q": "A user secures saved passwords.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "A strong device lock",
+   "MFA on sync"
+  ],
+  "wrong": [
+   "Share the device unlocked",
+   "Use one password everywhere",
+   "Turn off the screen lock"
+  ],
+  "ex": "Device locks and MFA protect saved passwords."
+ },
+ {
+  "q": "Which of the following describes a dedicated password manager app?",
+  "correct": [
+   "A separate vault app"
+  ],
+  "wrong": [
+   "A browser's pop-up blocker",
+   "A tool for clearing cache",
+   "A printer management app"
+  ],
+  "ex": "Standalone managers work across browsers and devices."
+ },
+ {
+  "q": "A user uses Chrome, Firefox, and Safari and wants one place for all passwords.\nWhich option is BEST?",
+  "correct": [
+   "A cross-platform app"
+  ],
+  "wrong": [
+   "Each browser separately",
+   "A paper notebook",
+   "A desktop text file"
+  ],
+  "ex": "Cross-platform managers work in all browsers."
+ },
+ {
+  "q": "Which of the following describes a master password?",
+  "correct": [
+   "The one password that unlocks the whole vault"
+  ],
+  "wrong": [
+   "The same password used for every website",
+   "The password for the office Wi-Fi network",
+   "The BIOS setup password on the PC"
+  ],
+  "ex": "One strong master password protects the vault."
+ },
+ {
+  "q": "A user wants her password vault protected even if her master password is stolen.\nWhich feature is BEST?",
+  "correct": [
+   "MFA on the vault"
+  ],
+  "wrong": [
+   "A shorter master password",
+   "A shared vault",
+   "Saving it in a text file"
+  ],
+  "ex": "MFA adds another layer."
+ },
+ {
+  "q": "A student lists unsafe password storage habits.\nWhich are unsafe? (Choose two.)",
+  "correct": [
+   "Monitor sticky notes",
+   "A plain text file"
+  ],
+  "wrong": [
+   "An encrypted password manager",
+   "A locked phone with MFA",
+   "A generated unique password"
+  ],
+  "ex": "Unencrypted notes and files are easy to steal."
+ },
+ {
+  "q": "Which of the following describes autofill for passwords?",
+  "correct": [
+   "Entering saved logins automatically"
+  ],
+  "wrong": [
+   "Creating new accounts automatically",
+   "Deleting logins automatically",
+   "Printing logins automatically"
+  ],
+  "ex": "Autofill fills username and password fields."
+ },
+ {
+  "q": "A browser won't autofill a password on a site that looks like the user's bank.\nWhich is the MOST likely reason?",
+  "correct": [
+   "A domain mismatch"
+  ],
+  "wrong": [
+   "The password expired",
+   "The browser is broken",
+   "The cache is full"
+  ],
+  "ex": "Autofill matches domains, which helps spot fake sites."
+ },
+ {
+  "q": "Which of the following describes viewing saved passwords in a browser?",
+  "correct": [
+   "It may ask for a PIN"
+  ],
+  "wrong": [
+   "It needs no verification at all",
+   "It requires a printer",
+   "It requires a new account"
+  ],
+  "ex": "Browsers often require OS authentication to show passwords."
+ },
+ {
+  "q": "A coworker asks to see a user's saved passwords \"to borrow a login.\"\nWhich is the BEST response?",
+  "correct": [
+   "Decline to share"
+  ],
+  "wrong": [
+   "Show all passwords",
+   "Export them to email",
+   "Print them out"
+  ],
+  "ex": "Never share credentials."
+ },
+ {
+  "q": "A user leaves her job and returns a work laptop.\nWhich steps protect her personal logins? (Choose two.)",
+  "correct": [
+   "Remove her passwords",
+   "Sign out"
+  ],
+  "wrong": [
+   "Leave everything saved",
+   "Share her master password",
+   "Keep sync on"
+  ],
+  "ex": "Removing data and signing out protects her accounts."
+ },
+ {
+  "q": "Which of the following describes exporting passwords?",
+  "correct": [
+   "Saving them to a file"
+  ],
+  "wrong": [
+   "Deleting them permanently",
+   "Encrypting them in the BIOS",
+   "Sending them to a printer"
+  ],
+  "ex": "Exported files are often unencrypted and must be protected."
+ },
+ {
+  "q": "A user exports passwords to move them to a new manager.\nWhich is the BEST practice afterward?",
+  "correct": [
+   "Securely delete the exported password file afterward"
+  ],
+  "wrong": [
+   "Email the file to herself for safekeeping",
+   "Keep the file saved on her desktop",
+   "Upload the file to a public website"
+  ],
+  "ex": "Plain-text exports are risky."
+ },
+ {
+  "q": "Which of the following describes passkeys?",
+  "correct": [
+   "Device-based sign-in"
+  ],
+  "wrong": [
+   "Physical keys for a building",
+   "One-time SMS codes",
+   "Saved browser passwords"
+  ],
+  "ex": "Passkeys use device-based cryptography instead of passwords."
+ },
+ {
+  "q": "A website offers sign-in with a passkey using the phone's fingerprint.\nWhich BEST describes this?",
+  "correct": [
+   "Passwordless sign-in"
+  ],
+  "wrong": [
+   "Shared passwords",
+   "Weak authentication",
+   "Printer access"
+  ],
+  "ex": "Passkeys replace passwords with device-based authentication."
+ },
+ {
+  "q": "A technician compares password storage options.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Managers encrypt them",
+   "Generated ones are strong"
+  ],
+  "wrong": [
+   "Sticky notes are encrypted",
+   "Reuse improves security",
+   "Short passwords are safest"
+  ],
+  "ex": "Encrypted managers and generated passwords improve security."
+ },
+ {
+  "q": "Which of the following describes a password checkup tool?",
+  "correct": [
+   "Finding weak passwords"
+  ],
+  "wrong": [
+   "Finding printers on the network",
+   "Finding drivers to update",
+   "Finding disk errors"
+  ],
+  "ex": "Checkup tools flag weak, reused, or leaked passwords."
+ },
+ {
+  "q": "A password checkup shows 12 reused passwords.\nWhich is the BEST action?",
+  "correct": [
+   "Make them unique"
+  ],
+  "wrong": [
+   "Ignore the results",
+   "Reuse them more",
+   "Share them"
+  ],
+  "ex": "Each account should have a unique password."
+ },
+ {
+  "q": "Which of the following describes \"Offer to save passwords\" being turned off?",
+  "correct": [
+   "The browser won't prompt to save"
+  ],
+  "wrong": [
+   "The browser deletes all passwords",
+   "The browser blocks logins",
+   "The browser stops working"
+  ],
+  "ex": "Turning it off stops save prompts."
+ },
+ {
+  "q": "A school disables password saving on shared lab PCs.\nWhich is the MOST likely reason?",
+  "correct": [
+   "To protect users"
+  ],
+  "wrong": [
+   "To speed up the CPU",
+   "To save disk space",
+   "To reduce pop-ups"
+  ],
+  "ex": "Shared PCs shouldn't store personal logins."
+ },
+ {
+  "q": "Which of the following is MOST likely the strongest password?",
+  "correct": [
+   "A random passphrase"
+  ],
+  "wrong": [
+   "The user's birthday",
+   "The word \"password1\"",
+   "The user's pet's name"
+  ],
+  "ex": "Length and randomness add strength."
+ },
+ {
+  "q": "A user creates a strong password.\nWhich features help? (Choose two.)",
+  "correct": [
+   "14+ characters",
+   "Mixed characters"
+  ],
+  "wrong": [
+   "Her birth year",
+   "Her account username",
+   "A common dictionary word"
+  ],
+  "ex": "Long, varied passwords resist guessing."
+ },
+ {
+  "q": "A user's saved passwords appear on her new phone after signing in to her browser.\nWhich feature caused this?",
+  "correct": [
+   "Password sync"
+  ],
+  "wrong": [
+   "Private mode",
+   "Pop-up blocking",
+   "Cache clearing"
+  ],
+  "ex": "Synced passwords follow the account."
+ },
+ {
+  "q": "Which of the following describes a phishing site and password autofill?",
+  "correct": [
+   "It skips fake domains"
+  ],
+  "wrong": [
+   "Autofill always fills fake sites",
+   "Autofill deletes passwords",
+   "Autofill prints passwords"
+  ],
+  "ex": "Domain-matched autofill resists phishing."
+ },
+ {
+  "q": "A user is asked to type her password into a pop-up claiming to be her email provider.\nWhich is the BEST response?",
+  "correct": [
+   "Go to the real site"
+  ],
+  "wrong": [
+   "Type the password in it",
+   "Share it in a chat",
+   "Save it in a phone note"
+  ],
+  "ex": "Go directly to the real site to log in."
+ },
+ {
+  "q": "Which of the following is NOT a good password practice?",
+  "correct": [
+   "Reusing passwords"
+  ],
+  "wrong": [
+   "Using a password manager",
+   "Enabling MFA",
+   "Using long passphrases"
+  ],
+  "ex": "Reuse is dangerous."
+ },
+ {
+  "q": "A user forgets her password manager's master password and has no recovery option.\nWhich outcome is MOST likely?",
+  "correct": [
+   "Lost vault access"
+  ],
+  "wrong": [
+   "The vault opens anyway",
+   "The browser resets it",
+   "The printer recovers it"
+  ],
+  "ex": "Many vaults can't be recovered without the master password."
+ },
+ {
+  "q": "A user sets up a new password manager.\nWhich steps are important? (Choose two.)",
+  "correct": [
+   "Strong master password",
+   "Save recovery kit"
+  ],
+  "wrong": [
+   "Share the master password",
+   "Turn off MFA",
+   "Store it on a sticky note"
+  ],
+  "ex": "A strong master password and secure recovery are essential."
+ },
+ {
+  "q": "Which of the following describes \"Never save\" for a site?",
+  "correct": [
+   "The site is excluded from password saving"
+  ],
+  "wrong": [
+   "The site is blocked from loading at all",
+   "The site's cookies are deleted right away",
+   "The site's cache is cleared each time"
+  ],
+  "ex": "The browser won't offer to save for that site."
+ },
+ {
+  "q": "A user accidentally clicked \"Never\" for her school portal and now wants to save it.\nWhere should she look?",
+  "correct": [
+   "The never-saved list"
+  ],
+  "wrong": [
+   "The Recycle Bin",
+   "The browser history",
+   "The BIOS setup screen"
+  ],
+  "ex": "Remove the site from the never-saved list."
+ },
+ {
+  "q": "Which of the following describes a security key for MFA?",
+  "correct": [
+   "A login device"
+  ],
+  "wrong": [
+   "A key for a door lock",
+   "A key on a keyboard",
+   "A one-time SMS code"
+  ],
+  "ex": "Security keys plug in or tap to confirm identity."
+ },
+ {
+  "q": "A user's email account was taken over, and she reused that password on her bank.\nWhich is the MOST urgent action?",
+  "correct": [
+   "Change bank password"
+  ],
+  "wrong": [
+   "Change her wallpaper",
+   "Clear her browser cache",
+   "Disable autofill"
+  ],
+  "ex": "Reused passwords put other accounts at risk."
+ },
+ {
+  "q": "A company sets password policies.\nWhich help security? (Choose two.)",
+  "correct": [
+   "Require MFA",
+   "Encourage managers"
+  ],
+  "wrong": [
+   "Require sharing passwords",
+   "Require short passwords",
+   "Ban all managers"
+  ],
+  "ex": "MFA and managers improve security."
+ },
+ {
+  "q": "Which of the following describes where browser passwords are stored?",
+  "correct": [
+   "In an encrypted store on the local device"
+  ],
+  "wrong": [
+   "In plain text on the user's desktop",
+   "Inside the browser's cache of web pages",
+   "In a cookie file saved by websites"
+  ],
+  "ex": "Browsers encrypt saved passwords on the device."
+ },
+ {
+  "q": "A user lends her unlocked laptop to a friend who opens the browser's password page.\nWhich risk exists?",
+  "correct": [
+   "Passwords exposed"
+  ],
+  "wrong": [
+   "The laptop gets faster",
+   "The passwords disappear",
+   "Sync stops working"
+  ],
+  "ex": "Unlocked devices expose saved data."
+ },
+ {
+  "q": "Which of the following BEST summarizes browser password management?",
+  "correct": [
+   "Unique, saved securely"
+  ],
+  "wrong": [
+   "Save everywhere, reuse logins",
+   "Never use passwords",
+   "Print all passwords"
+  ],
+  "ex": "Unique passwords saved securely are best."
+ },
+ {
+  "q": "An employee keeps passwords in a spreadsheet on her desktop.\nWhich is a safer option?",
+  "correct": [
+   "A password manager"
+  ],
+  "wrong": [
+   "A sticky note",
+   "An email draft",
+   "A text file"
+  ],
+  "ex": "Managers encrypt and protect passwords."
+ },
+ {
+  "q": "Which of the following describes password autofill on mobile devices?",
+  "correct": [
+   "Filling saved logins"
+  ],
+  "wrong": [
+   "Filling printer trays with paper",
+   "Filling disks with data",
+   "Filling screens with ads"
+  ],
+  "ex": "Mobile OSs can autofill saved logins."
+ },
+ {
+  "q": "A browser offers to update a saved password after the user changes it on a site.\nWhich is the BEST response?",
+  "correct": [
+   "Update the saved password"
+  ],
+  "wrong": [
+   "Keep the old password saved",
+   "Delete all passwords",
+   "Turn off the browser"
+  ],
+  "ex": "Updating keeps saved logins correct."
+ },
+ {
+  "q": "A user's browser offers to save a new password for her personal email on her home PC, which only she uses and which has a strong lock.\nWhich choice is reasonable?",
+  "correct": [
+   "Save it there"
+  ],
+  "wrong": [
+   "Never save anything",
+   "Write it on paper",
+   "Text it to a friend"
+  ],
+  "ex": "On a private, secured device, saving is a convenient and reasonable choice."
+ },
+ {
+  "q": "Which of the following describes MFA for a password manager?",
+  "correct": [
+   "A second step to unlock"
+  ],
+  "wrong": [
+   "A second master password copy",
+   "A second browser",
+   "A second printer"
+  ],
+  "ex": "MFA requires another factor beyond the master password."
+ }
+]

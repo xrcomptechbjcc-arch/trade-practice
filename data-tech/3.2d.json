@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes application management by the OS?",
+  "correct": [
+   "Installing, running, and removing apps"
+  ],
+  "wrong": [
+   "Writing the code inside each application",
+   "Designing icons for each new application",
+   "Selling applications in online stores"
+  ],
+  "ex": "The OS handles app installation, launching, updates, and removal."
+ },
+ {
+  "q": "A user no longer needs a photo editor and wants to free its disk space on Windows.\nWhich is the BEST way to remove it?",
+  "correct": [
+   "Uninstall it in Settings"
+  ],
+  "wrong": [
+   "Delete its desktop shortcut only",
+   "Move its folder to the Recycle Bin",
+   "Rename its program folder"
+  ],
+  "ex": "Uninstalling through Settings or Control Panel removes the program properly."
+ },
+ {
+  "q": "Which of the following is MOST likely to remove an app completely and cleanly on Windows?",
+  "correct": [
+   "Its uninstaller"
+  ],
+  "wrong": [
+   "Deleting its shortcut",
+   "Emptying the Recycle Bin",
+   "Restarting the PC"
+  ],
+  "ex": "The uninstaller removes files, settings, and registry entries."
+ },
+ {
+  "q": "A user deletes a program's desktop shortcut and thinks the program is gone.\nWhich BEST describes what happened?",
+  "correct": [
+   "The program is still installed"
+  ],
+  "wrong": [
+   "The program was fully uninstalled",
+   "The program's files were encrypted",
+   "The program was moved to the cloud"
+  ],
+  "ex": "Shortcuts point to programs. Deleting one doesn't uninstall anything."
+ },
+ {
+  "q": "A technician lists ways to install apps on Windows.\nWhich are common methods? (Choose two.)",
+  "correct": [
+   "Microsoft Store",
+   "A vendor's installer file"
+  ],
+  "wrong": [
+   "Renaming a .txt file to .exe",
+   "Copying a desktop shortcut",
+   "Running Disk Cleanup"
+  ],
+  "ex": "Apps are installed from the Store or trusted installers."
+ },
+ {
+  "q": "Which of the following describes an app store?",
+  "correct": [
+   "A vetted source of apps"
+  ],
+  "wrong": [
+   "A physical shop that repairs PCs",
+   "A folder for deleted applications",
+   "A tool for formatting drives"
+  ],
+  "ex": "App stores provide vetted apps and updates."
+ },
+ {
+  "q": "A school wants students to install only approved apps on tablets.\nWhich approach is BEST?",
+  "correct": [
+   "Use a managed app store"
+  ],
+  "wrong": [
+   "Allow any website downloads",
+   "Share the admin password",
+   "Turn off all updates"
+  ],
+  "ex": "Managed stores limit installs to approved apps."
+ },
+ {
+  "q": "Which of the following BEST describes software updates?",
+  "correct": [
+   "Fixes and improvements to apps"
+  ],
+  "wrong": [
+   "New hardware for the computer",
+   "Changes to the user's password",
+   "Copies of files in the cloud"
+  ],
+  "ex": "Updates fix bugs, close security holes, and add features."
+ },
+ {
+  "q": "A browser shows an \"Update available\" notice that fixes a security flaw.\nWhich is the BEST action?",
+  "correct": [
+   "Install it soon"
+  ],
+  "wrong": [
+   "Ignore it for a full year",
+   "Uninstall the browser",
+   "Disable all updates"
+  ],
+  "ex": "Security updates should be installed promptly."
+ },
+ {
+  "q": "A technician explains why updates matter.\nWhich reasons are valid? (Choose two.)",
+  "correct": [
+   "They patch flaws",
+   "They fix bugs"
+  ],
+  "wrong": [
+   "They always add RAM",
+   "They change file formats",
+   "They remove all users"
+  ],
+  "ex": "Updates improve security and stability."
+ },
+ {
+  "q": "Which of the following describes system requirements for an app?",
+  "correct": [
+   "The minimum hardware and OS specs an app needs"
+  ],
+  "wrong": [
+   "The app's price listed in the store",
+   "The user's favorite settings for the app",
+   "The date the app was first released"
+  ],
+  "ex": "Requirements list CPU, RAM, storage, and OS needed."
+ },
+ {
+  "q": "A video editor requires 16 GB of RAM, and a user's laptop has 8 GB.\nWhat will MOST likely happen?",
+  "correct": [
+   "It may run poorly or fail to start"
+  ],
+  "wrong": [
+   "It will run faster than it usually does",
+   "It will add more RAM to the laptop",
+   "It will run only while on Wi-Fi"
+  ],
+  "ex": "Not meeting requirements can cause poor performance or failure."
+ },
+ {
+  "q": "Which of the following describes app permissions on mobile devices?",
+  "correct": [
+   "What an app is allowed to access on the device"
+  ],
+  "wrong": [
+   "The price of the app in the store",
+   "The size of the app's install file",
+   "The schedule on which the app updates"
+  ],
+  "ex": "Permissions control access to the camera, location, contacts, and more."
+ },
+ {
+  "q": "A flashlight app asks for access to contacts and location.\nWhich is the BEST response?",
+  "correct": [
+   "Deny the permissions the flashlight doesn't need"
+  ],
+  "wrong": [
+   "Allow everything that the app asks for",
+   "Share the contacts list with the developer",
+   "Disable the phone's lock screen for it"
+  ],
+  "ex": "Apps should only get permissions they need."
+ },
+ {
+  "q": "A user reviews app permissions on her phone.\nWhich permissions are sensitive? (Choose two.)",
+  "correct": [
+   "Location",
+   "Microphone"
+  ],
+  "wrong": [
+   "Vibration",
+   "Wallpaper",
+   "Alarm clock"
+  ],
+  "ex": "Location and microphone access can expose private data."
+ },
+ {
+  "q": "Which of the following describes a portable app?",
+  "correct": [
+   "An app that runs without being installed"
+  ],
+  "wrong": [
+   "An app that only runs on phones",
+   "An app that requires a server to run",
+   "An app that can't ever be updated"
+  ],
+  "ex": "Portable apps run from a folder or USB drive without installation."
+ },
+ {
+  "q": "A technician wants a tool she can run from a USB drive on any PC without installing it.\nWhich type of app is BEST?",
+  "correct": [
+   "A portable app"
+  ],
+  "wrong": [
+   "A server app",
+   "A device driver",
+   "A system service"
+  ],
+  "ex": "Portable apps don't need installation."
+ },
+ {
+  "q": "Which of the following describes default apps?",
+  "correct": [
+   "Apps that open file types"
+  ],
+  "wrong": [
+   "Apps that can't be removed ever",
+   "Apps that run only at startup",
+   "Apps that install drivers"
+  ],
+  "ex": "Default apps open files and links of certain types."
+ },
+ {
+  "q": "Links in emails open in a browser the user doesn't like.\nWhich setting should be changed?",
+  "correct": [
+   "The default browser"
+  ],
+  "wrong": [
+   "The default printer",
+   "The keyboard layout",
+   "The drive letter"
+  ],
+  "ex": "Setting a default browser changes which app opens links."
+ },
+ {
+  "q": "A technician is removing unwanted preinstalled apps from a new laptop.\nWhich approaches are appropriate? (Choose two.)",
+  "correct": [
+   "Uninstall them",
+   "Disable at startup"
+  ],
+  "wrong": [
+   "Delete System32 files",
+   "Format the drive weekly",
+   "Rename the app folders"
+  ],
+  "ex": "Uninstalling or disabling startup entries reduces bloat safely."
+ },
+ {
+  "q": "Which of the following describes bloatware?",
+  "correct": [
+   "Unwanted apps that come preinstalled on a device"
+  ],
+  "wrong": [
+   "Software that saves battery",
+   "Software that updates drivers",
+   "Software that blocks malware"
+  ],
+  "ex": "Bloatware wastes space and can slow the system."
+ },
+ {
+  "q": "A new laptop comes with many trial apps that run at startup and slow it down.\nWhich is the BEST action?",
+  "correct": [
+   "Remove the trial apps"
+  ],
+  "wrong": [
+   "Replace the processor",
+   "Disable Windows Security",
+   "Defragment the SSD"
+  ],
+  "ex": "Removing bloatware improves performance."
+ },
+ {
+  "q": "Which of the following describes app compatibility mode in Windows?",
+  "correct": [
+   "Older-Windows emulation"
+  ],
+  "wrong": [
+   "Running apps only on macOS",
+   "Running apps from the cloud only",
+   "Running apps with no memory"
+  ],
+  "ex": "Compatibility mode helps older apps run on newer Windows."
+ },
+ {
+  "q": "An old program designed for Windows 7 crashes on Windows 11.\nWhich setting should be tried FIRST?",
+  "correct": [
+   "Compatibility"
+  ],
+  "wrong": [
+   "Disk partitioning",
+   "Drive encryption",
+   "File compression"
+  ],
+  "ex": "Compatibility settings emulate older Windows behavior."
+ },
+ {
+  "q": "A student lists sources for safe software.\nWhich are trusted sources? (Choose two.)",
+  "correct": [
+   "Official vendor websites",
+   "The OS's app store"
+  ],
+  "wrong": [
+   "Pop-up ads offering downloads",
+   "Unknown file-sharing sites",
+   "Links in spam emails"
+  ],
+  "ex": "Official sites and app stores reduce malware risk."
+ },
+ {
+  "q": "Which of the following describes an app's license?",
+  "correct": [
+   "Terms for using the software"
+  ],
+  "wrong": [
+   "The app's installation folder",
+   "The app's file extension",
+   "The app's icon design"
+  ],
+  "ex": "Licenses define how software may be used."
+ },
+ {
+  "q": "A school bought 30 licenses for an app but installed it on 45 PCs.\nWhich problem does this create?",
+  "correct": [
+   "License violation"
+  ],
+  "wrong": [
+   "Driver conflict",
+   "Disk fragmentation",
+   "DNS failure"
+  ],
+  "ex": "Installing beyond purchased licenses violates the agreement."
+ },
+ {
+  "q": "Which of the following describes open-source software?",
+  "correct": [
+   "Software with public source code"
+  ],
+  "wrong": [
+   "Software that costs the most",
+   "Software that never updates",
+   "Software that only runs on servers"
+  ],
+  "ex": "Open-source code can be viewed and often modified."
+ },
+ {
+  "q": "Which of the following describes proprietary software?",
+  "correct": [
+   "Software with closed, owned code"
+  ],
+  "wrong": [
+   "Software anyone can change freely",
+   "Software with no license at all",
+   "Software that runs only on Linux"
+  ],
+  "ex": "Proprietary software is owned and its code isn't public."
+ },
+ {
+  "q": "A technician compares license types.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Open-source is viewable",
+   "Proprietary is closed"
+  ],
+  "wrong": [
+   "Open-source is always paid",
+   "Proprietary code is always free",
+   "Licenses don't matter"
+  ],
+  "ex": "Open-source code is public. Proprietary code is not."
+ },
+ {
+  "q": "A user installs an app, and Windows asks for administrator approval.\nWhich feature is this?",
+  "correct": [
+   "UAC"
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "Task Scheduler",
+   "File History"
+  ],
+  "ex": "UAC prompts for approval before system changes."
+ },
+ {
+  "q": "Which of the following describes why standard users can't install some apps?",
+  "correct": [
+   "Installing many apps requires administrator rights"
+  ],
+  "wrong": [
+   "Standard users can't run apps",
+   "Apps only install on Fridays",
+   "Apps install only from DVDs"
+  ],
+  "ex": "Many installs change system files and need administrator approval."
+ },
+ {
+  "q": "A company wants to stop employees from installing unapproved software.\nWhich approach is BEST?",
+  "correct": [
+   "Use standard user accounts"
+  ],
+  "wrong": [
+   "Give everyone admin rights",
+   "Share the admin password",
+   "Disable antivirus"
+  ],
+  "ex": "Standard accounts can't install system-wide software without approval."
+ },
+ {
+  "q": "Which of the following describes an app update channel like \"beta\"?",
+  "correct": [
+   "Early builds that are less tested"
+  ],
+  "wrong": [
+   "The most stable release",
+   "An app that gets no updates",
+   "A paid app subscription"
+  ],
+  "ex": "Beta versions get features early but may be less stable."
+ },
+ {
+  "q": "A school uses a key app for exams and wants maximum stability.\nWhich update channel is BEST?",
+  "correct": [
+   "The stable release"
+  ],
+  "wrong": [
+   "The nightly build",
+   "The beta channel",
+   "The developer preview"
+  ],
+  "ex": "Stable releases are best tested."
+ },
+ {
+  "q": "An admin manages apps on 200 PCs.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Deploy centrally",
+   "Test updates first"
+  ],
+  "wrong": [
+   "Let users install anything",
+   "Skip all updates",
+   "Use pirated software"
+  ],
+  "ex": "Central deployment and testing keep systems consistent and stable."
+ },
+ {
+  "q": "Which of the following describes repairing an installed app?",
+  "correct": [
+   "Fixing its files"
+  ],
+  "wrong": [
+   "Changing the app's price",
+   "Moving the app's icon",
+   "Renaming the app"
+  ],
+  "ex": "Repair reinstalls or fixes app components without removing settings."
+ },
+ {
+  "q": "An office app crashes on start after a power outage.\nWhich is the BEST first step?",
+  "correct": [
+   "Run its repair"
+  ],
+  "wrong": [
+   "Reformat the hard drive",
+   "Reinstall Windows",
+   "Delete user documents"
+  ],
+  "ex": "Repair can fix damaged program files."
+ },
+ {
+  "q": "Which of the following describes a package manager on Linux?",
+  "correct": [
+   "A tool that installs and updates software"
+  ],
+  "wrong": [
+   "A tool used to mail physical packages",
+   "A tool used to compress video files",
+   "A tool used for editing digital photos"
+  ],
+  "ex": "Package managers like apt or dnf install, update, and remove software."
+ },
+ {
+  "q": "A Linux user wants to install an app from the official repositories.\nWhich tool should she use?",
+  "correct": [
+   "apt or dnf"
+  ],
+  "wrong": [
+   "The Recycle Bin",
+   "The BIOS setup",
+   "Task Manager"
+  ],
+  "ex": "Package managers install software from trusted repositories."
+ },
+ {
+  "q": "A student lists package managers.\nWhich are package managers? (Choose two.)",
+  "correct": [
+   "apt",
+   "winget"
+  ],
+  "wrong": [
+   "chkdsk",
+   "ipconfig",
+   "tracert"
+  ],
+  "ex": "apt (Linux) and winget (Windows) manage software packages."
+ },
+ {
+  "q": "Which of the following BEST describes uninstalling an app on macOS?",
+  "correct": [
+   "Moving it to the Trash"
+  ],
+  "wrong": [
+   "Renaming its icon in the Dock",
+   "Formatting the startup disk",
+   "Disabling Wi-Fi"
+  ],
+  "ex": "Most Mac apps are removed by moving them to the Trash."
+ },
+ {
+  "q": "A user's laptop is low on storage and has many apps she hasn't opened in a year.\nWhich is the BEST action?",
+  "correct": [
+   "Uninstall unused apps"
+  ],
+  "wrong": [
+   "Add more desktop icons",
+   "Turn off Wi-Fi",
+   "Disable updates"
+  ],
+  "ex": "Removing unused apps frees space."
+ },
+ {
+  "q": "Which of the following describes a dependency in software?",
+  "correct": [
+   "A needed component"
+  ],
+  "wrong": [
+   "A shortcut on the desktop",
+   "A user's password",
+   "A file association"
+  ],
+  "ex": "Apps may need runtimes or libraries to work."
+ },
+ {
+  "q": "An app won't start and says a required runtime is missing.\nWhich is the BEST fix?",
+  "correct": [
+   "Install the runtime"
+  ],
+  "wrong": [
+   "Run Disk Cleanup",
+   "Delete the app's data",
+   "Change the default app"
+  ],
+  "ex": "Installing the missing dependency allows the app to run."
+ },
+ {
+  "q": "Which of the following is NOT an application management task?",
+  "correct": [
+   "Changing brightness"
+  ],
+  "wrong": [
+   "Installing new apps",
+   "Updating apps",
+   "Uninstalling old apps"
+  ],
+  "ex": "Brightness is a display setting."
+ },
+ {
+  "q": "A technician is installing a new app.\nWhich checks should be done first? (Choose two.)",
+  "correct": [
+   "Check requirements",
+   "Verify the source"
+  ],
+  "wrong": [
+   "Disable all security tools",
+   "Delete older documents",
+   "Turn off backups"
+  ],
+  "ex": "Requirements and source checks prevent problems."
+ },
+ {
+  "q": "A user wants an app to start automatically at login.\nWhich is the BEST approach?",
+  "correct": [
+   "Enable it as a startup app"
+  ],
+  "wrong": [
+   "Copy it to the Recycle Bin",
+   "Rename it to .txt",
+   "Disable the app"
+  ],
+  "ex": "Startup settings launch apps at login."
+ },
+ {
+  "q": "Which of the following describes a web app?",
+  "correct": [
+   "An app that is used inside a web browser"
+  ],
+  "wrong": [
+   "An app that is installed on a printer",
+   "An app that is burned to a DVD",
+   "An app that is stored in the BIOS"
+  ],
+  "ex": "Web apps run in the browser without local installation."
+ },
+ {
+  "q": "A teacher installed a free PDF tool that came bundled with an unwanted browser toolbar.\nWhich is the BEST way to avoid this next time?",
+  "correct": [
+   "Use custom install options"
+  ],
+  "wrong": [
+   "Click Next on every screen",
+   "Disable the antivirus first",
+   "Install as administrator always"
+  ],
+  "ex": "Custom install options often let users decline bundled extras."
+ }
+]
