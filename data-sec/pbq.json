@@ -1,0 +1,1090 @@
+[
+ {
+  "unit": 1,
+  "obj": "1.1",
+  "type": "match",
+  "title": "Control categories",
+  "q": "You are classifying controls for an audit. Match each control to its category.",
+  "items": [
+   [
+    "Firewall rules blocking inbound traffic",
+    "Technical"
+   ],
+   [
+    "Security awareness training policy",
+    "Managerial"
+   ],
+   [
+    "Guards checking badges at the door",
+    "Operational"
+   ],
+   [
+    "Fence around the data center",
+    "Physical"
+   ],
+   [
+    "Antivirus on every workstation",
+    "Technical"
+   ],
+   [
+    "Annual risk assessment",
+    "Managerial"
+   ]
+  ],
+  "choices": [
+   "Technical",
+   "Managerial",
+   "Operational",
+   "Physical"
+  ],
+  "ex": "Technical controls are implemented in systems, managerial controls are policies and plans, operational controls are carried out by people, and physical controls protect spaces.",
+  "id": "SEC-01"
+ },
+ {
+  "unit": 1,
+  "obj": "1.1",
+  "type": "match",
+  "title": "Control types",
+  "q": "Match each control to its type.",
+  "items": [
+   [
+    "Door lock",
+    "Preventive"
+   ],
+   [
+    "Warning sign about cameras",
+    "Deterrent"
+   ],
+   [
+    "Log review that spots a breach",
+    "Detective"
+   ],
+   [
+    "Restoring files from backup after ransomware",
+    "Corrective"
+   ],
+   [
+    "Manual sign-off when a system can't enforce a rule",
+    "Compensating"
+   ],
+   [
+    "Acceptable use policy",
+    "Directive"
+   ]
+  ],
+  "choices": [
+   "Preventive",
+   "Deterrent",
+   "Detective",
+   "Corrective",
+   "Compensating",
+   "Directive"
+  ],
+  "ex": "Preventive stops events, deterrent discourages, detective finds, corrective fixes, compensating substitutes, and directive tells people what to do.",
+  "id": "SEC-02"
+ },
+ {
+  "unit": 1,
+  "obj": "1.2",
+  "type": "match",
+  "title": "Zero trust and AAA",
+  "q": "Match each description to the concept.",
+  "items": [
+   [
+    "Proving who you are with a password and token",
+    "Authentication"
+   ],
+   [
+    "Deciding what a user may access",
+    "Authorization"
+   ],
+   [
+    "Logging what the user did",
+    "Accounting"
+   ],
+   [
+    "Decides whether access is granted in zero trust",
+    "Policy engine"
+   ],
+   [
+    "Enforces the access decision at the resource",
+    "Policy enforcement point"
+   ],
+   [
+    "Proof a sender cannot deny sending",
+    "Non-repudiation"
+   ]
+  ],
+  "choices": [
+   "Authentication",
+   "Authorization",
+   "Accounting",
+   "Policy engine",
+   "Policy enforcement point",
+   "Non-repudiation",
+   "Gap analysis"
+  ],
+  "ex": "AAA covers identity, permissions, and logging. In zero trust the policy engine decides and the enforcement point applies the decision. Digital signatures provide non-repudiation.",
+  "id": "SEC-03"
+ },
+ {
+  "unit": 1,
+  "obj": "1.3",
+  "type": "order",
+  "title": "Change management",
+  "q": "A firewall rule change is needed on a production network. Put the change management steps in order.",
+  "steps": [
+   "Submit the change request with business justification",
+   "Complete an impact analysis and test results",
+   "Obtain approval from the change advisory board",
+   "Schedule the change in a maintenance window",
+   "Implement the change with a backout plan ready",
+   "Update documentation and diagrams"
+  ],
+  "ex": "Changes are requested, analyzed and tested, approved, scheduled, implemented with a backout plan, and documented.",
+  "id": "SEC-04"
+ },
+ {
+  "unit": 1,
+  "obj": "1.4",
+  "type": "match",
+  "title": "Cryptographic solutions",
+  "q": "Match each need to the cryptographic tool that fits BEST.",
+  "items": [
+   [
+    "Verify a downloaded file was not altered",
+    "Hashing"
+   ],
+   [
+    "Prove an email came from the sender",
+    "Digital signature"
+   ],
+   [
+    "Store passwords so they can't be reversed",
+    "Salted hashing"
+   ],
+   [
+    "Encrypt a full laptop drive",
+    "Full-disk encryption"
+   ],
+   [
+    "Protect keys in tamper-resistant hardware",
+    "HSM or TPM"
+   ],
+   [
+    "Bind a public key to an identity",
+    "Digital certificate"
+   ]
+  ],
+  "choices": [
+   "Hashing",
+   "Digital signature",
+   "Salted hashing",
+   "Full-disk encryption",
+   "HSM or TPM",
+   "Digital certificate",
+   "Steganography"
+  ],
+  "ex": "Hashes verify integrity, signatures prove origin, salted hashes protect stored passwords, FDE protects drives, HSMs and TPMs protect keys, and certificates bind keys to identities.",
+  "id": "SEC-05"
+ },
+ {
+  "unit": 1,
+  "obj": "1.4",
+  "type": "cfg",
+  "title": "Symmetric and asymmetric",
+  "q": "Choose the correct answer for each cryptography question.",
+  "fields": [
+   {
+    "label": "Algorithm type that uses one shared key",
+    "answer": "Symmetric",
+    "opts": [
+     "Symmetric",
+     "Asymmetric",
+     "Hashing"
+    ]
+   },
+   {
+    "label": "Example of a symmetric algorithm",
+    "answer": "AES",
+    "opts": [
+     "AES",
+     "RSA",
+     "SHA-256",
+     "ECC"
+    ]
+   },
+   {
+    "label": "Key used to encrypt a message for a recipient",
+    "answer": "Recipient's public key",
+    "opts": [
+     "Recipient's public key",
+     "Recipient's private key",
+     "Sender's public key"
+    ]
+   },
+   {
+    "label": "Key used to create a digital signature",
+    "answer": "Sender's private key",
+    "opts": [
+     "Sender's private key",
+     "Sender's public key",
+     "Recipient's public key"
+    ]
+   },
+   {
+    "label": "Example of a hashing algorithm",
+    "answer": "SHA-256",
+    "opts": [
+     "SHA-256",
+     "AES",
+     "RSA",
+     "3DES"
+    ]
+   }
+  ],
+  "ex": "Symmetric uses one key (AES). Asymmetric encrypts with the recipient's public key and signs with the sender's private key. SHA-256 is a hash.",
+  "id": "SEC-06"
+ },
+ {
+  "unit": 2,
+  "obj": "2.1",
+  "type": "match",
+  "title": "Threat actors",
+  "q": "Match each threat actor to the description that fits BEST.",
+  "items": [
+   [
+    "Government-funded group with advanced, long-term attacks",
+    "Nation-state"
+   ],
+   [
+    "Employee who steals data before leaving",
+    "Insider threat"
+   ],
+   [
+    "Group attacking to promote a political cause",
+    "Hacktivist"
+   ],
+   [
+    "Inexperienced attacker using ready-made tools",
+    "Unskilled attacker"
+   ],
+   [
+    "Gang running ransomware for profit",
+    "Organized crime"
+   ],
+   [
+    "Staff using unapproved cloud apps",
+    "Shadow IT"
+   ]
+  ],
+  "choices": [
+   "Nation-state",
+   "Insider threat",
+   "Hacktivist",
+   "Unskilled attacker",
+   "Organized crime",
+   "Shadow IT"
+  ],
+  "ex": "Threat actors differ by resources and motive: nation-states (espionage), insiders (access), hacktivists (cause), unskilled attackers (curiosity), organized crime (money), shadow IT (convenience).",
+  "id": "SEC-07"
+ },
+ {
+  "unit": 2,
+  "obj": "2.2",
+  "type": "match",
+  "title": "Social engineering",
+  "q": "Match each scenario to the attack.",
+  "items": [
+   [
+    "Email claiming the user's account will close unless they log in",
+    "Phishing"
+   ],
+   [
+    "Phone call pretending to be the help desk",
+    "Vishing"
+   ],
+   [
+    "Text message with a fake delivery link",
+    "Smishing"
+   ],
+   [
+    "Fake website using a misspelled domain",
+    "Typosquatting"
+   ],
+   [
+    "Attacker follows an employee through a secure door",
+    "Tailgating"
+   ],
+   [
+    "Compromising a site the targets often visit",
+    "Watering hole"
+   ]
+  ],
+  "choices": [
+   "Phishing",
+   "Vishing",
+   "Smishing",
+   "Typosquatting",
+   "Tailgating",
+   "Watering hole",
+   "Whaling"
+  ],
+  "ex": "Phishing uses email, vishing voice, smishing SMS, typosquatting look-alike domains, tailgating physical entry, and watering holes trusted sites.",
+  "id": "SEC-08"
+ },
+ {
+  "unit": 2,
+  "obj": "2.3",
+  "type": "match",
+  "title": "Vulnerability types",
+  "q": "Match each description to the vulnerability.",
+  "items": [
+   [
+    "Input such as ' OR 1=1 changes a database query",
+    "SQL injection"
+   ],
+   [
+    "Script stored in a comment runs in other users' browsers",
+    "Cross-site scripting"
+   ],
+   [
+    "Program writes past the end of a memory block",
+    "Buffer overflow"
+   ],
+   [
+    "Attack on a flaw with no patch available yet",
+    "Zero-day"
+   ],
+   [
+    "Admin password left as the factory setting",
+    "Default credentials"
+   ],
+   [
+    "Two processes change a value at the same moment",
+    "Race condition"
+   ]
+  ],
+  "choices": [
+   "SQL injection",
+   "Cross-site scripting",
+   "Buffer overflow",
+   "Zero-day",
+   "Default credentials",
+   "Race condition",
+   "Jailbreaking"
+  ],
+  "ex": "Each vulnerability has a distinct cause: unsanitized input (SQLi, XSS), memory handling (overflow), no patch (zero-day), misconfiguration (defaults), and timing (race condition).",
+  "id": "SEC-09"
+ },
+ {
+  "unit": 2,
+  "obj": "2.4",
+  "type": "match",
+  "title": "Indicators of attacks",
+  "q": "You are reviewing alerts. Match each indicator to the MOST likely attack.",
+  "items": [
+   [
+    "Files renamed with a new extension and a ransom note appears",
+    "Ransomware"
+   ],
+   [
+    "Thousands of failed logins for one account in minutes",
+    "Brute force"
+   ],
+   [
+    "One password tried against hundreds of accounts",
+    "Password spraying"
+   ],
+   [
+    "Huge traffic from many sources takes the site offline",
+    "DDoS"
+   ],
+   [
+    "DNS replies point the bank's name to a wrong IP",
+    "DNS poisoning"
+   ],
+   [
+    "Same session token used from two countries",
+    "Session hijacking"
+   ]
+  ],
+  "choices": [
+   "Ransomware",
+   "Brute force",
+   "Password spraying",
+   "DDoS",
+   "DNS poisoning",
+   "Session hijacking",
+   "Keylogger"
+  ],
+  "ex": "Brute force targets one account with many passwords; spraying tries one password on many accounts. The other indicators match their attacks directly.",
+  "id": "SEC-10"
+ },
+ {
+  "unit": 2,
+  "obj": "2.5",
+  "type": "match",
+  "title": "Mitigation techniques",
+  "q": "Match each mitigation to its description.",
+  "items": [
+   [
+    "Placing IoT devices on their own VLAN",
+    "Segmentation"
+   ],
+   [
+    "Allowing only approved applications to run",
+    "Application allow list"
+   ],
+   [
+    "Giving users only the access they need",
+    "Least privilege"
+   ],
+   [
+    "Removing unneeded services and default accounts",
+    "Hardening"
+   ],
+   [
+    "Applying vendor fixes on a schedule",
+    "Patching"
+   ],
+   [
+    "Moving an infected host to a quarantine network",
+    "Isolation"
+   ]
+  ],
+  "choices": [
+   "Segmentation",
+   "Application allow list",
+   "Least privilege",
+   "Hardening",
+   "Patching",
+   "Isolation",
+   "Encryption"
+  ],
+  "ex": "These mitigations reduce attack surface and limit damage: segmentation, allow lists, least privilege, hardening, patching, and isolation.",
+  "id": "SEC-11"
+ },
+ {
+  "unit": 3,
+  "obj": "3.2",
+  "type": "cfg",
+  "title": "Firewall rules",
+  "q": "A web server at 10.0.5.10 must be reachable from the internet over HTTPS only. Administrators at 10.0.1.0/24 manage it over SSH. Complete the firewall rules (processed top to bottom).",
+  "fields": [
+   {
+    "label": "Rule 1: Any -> 10.0.5.10 port",
+    "answer": "443",
+    "opts": [
+     "443",
+     "80",
+     "22",
+     "3389"
+    ]
+   },
+   {
+    "label": "Rule 1 action",
+    "answer": "Allow",
+    "opts": [
+     "Allow",
+     "Deny"
+    ]
+   },
+   {
+    "label": "Rule 2: 10.0.1.0/24 -> 10.0.5.10 port",
+    "answer": "22",
+    "opts": [
+     "22",
+     "23",
+     "443",
+     "21"
+    ]
+   },
+   {
+    "label": "Rule 2 action",
+    "answer": "Allow",
+    "opts": [
+     "Allow",
+     "Deny"
+    ]
+   },
+   {
+    "label": "Rule 3: Any -> 10.0.5.10 any port",
+    "answer": "Deny",
+    "opts": [
+     "Deny",
+     "Allow"
+    ]
+   }
+  ],
+  "ex": "Allow HTTPS (443) from anywhere, allow SSH (22) only from the admin subnet, and end with an implicit or explicit deny.",
+  "id": "SEC-12"
+ },
+ {
+  "unit": 3,
+  "obj": "3.2",
+  "type": "match",
+  "title": "Network appliances",
+  "q": "Match each need to the security appliance that fits BEST.",
+  "items": [
+   [
+    "Inspect web traffic to protect a web app from SQL injection",
+    "WAF"
+   ],
+   [
+    "Detect and automatically block attacks inline",
+    "IPS"
+   ],
+   [
+    "Alert on suspicious traffic without blocking",
+    "IDS"
+   ],
+   [
+    "Hardened host used to reach servers in a secure zone",
+    "Jump server"
+   ],
+   [
+    "Filters users' outbound web requests by category",
+    "Proxy server"
+   ],
+   [
+    "Spreads traffic across several web servers",
+    "Load balancer"
+   ]
+  ],
+  "choices": [
+   "WAF",
+   "IPS",
+   "IDS",
+   "Jump server",
+   "Proxy server",
+   "Load balancer",
+   "VPN concentrator"
+  ],
+  "ex": "A WAF protects web apps, an IPS blocks inline, an IDS only alerts, a jump server is a controlled entry point, a proxy filters requests, and a load balancer spreads traffic.",
+  "id": "SEC-13"
+ },
+ {
+  "unit": 3,
+  "obj": "3.3",
+  "type": "match",
+  "title": "Data protection methods",
+  "q": "Match each technique to its description.",
+  "items": [
+   [
+    "Replacing a card number with a random value stored in a vault",
+    "Tokenization"
+   ],
+   [
+    "Showing only the last four digits of an SSN",
+    "Masking"
+   ],
+   [
+    "Converting data with a key so only key holders can read it",
+    "Encryption"
+   ],
+   [
+    "Keeping data in the country where it was collected",
+    "Data sovereignty"
+   ],
+   [
+    "Restricting files by region or IP",
+    "Geographic restrictions"
+   ],
+   [
+    "One-way function to check data integrity",
+    "Hashing"
+   ]
+  ],
+  "choices": [
+   "Tokenization",
+   "Masking",
+   "Encryption",
+   "Data sovereignty",
+   "Geographic restrictions",
+   "Hashing",
+   "Obfuscation by steganography"
+  ],
+  "ex": "Tokenization substitutes values, masking hides parts, encryption scrambles with a key, sovereignty keeps data in a jurisdiction, geo restrictions limit access, and hashing checks integrity.",
+  "id": "SEC-14"
+ },
+ {
+  "unit": 3,
+  "obj": "3.4",
+  "type": "cfg",
+  "title": "Recovery sites and RAID",
+  "q": "Choose the BEST answer for each resilience question.",
+  "fields": [
+   {
+    "label": "Site with equipment and current data, ready in minutes",
+    "answer": "Hot site",
+    "opts": [
+     "Hot site",
+     "Warm site",
+     "Cold site"
+    ]
+   },
+   {
+    "label": "Site with space and power only",
+    "answer": "Cold site",
+    "opts": [
+     "Cold site",
+     "Warm site",
+     "Hot site"
+    ]
+   },
+   {
+    "label": "RAID level that mirrors two drives",
+    "answer": "RAID 1",
+    "opts": [
+     "RAID 1",
+     "RAID 0",
+     "RAID 5"
+    ]
+   },
+   {
+    "label": "RAID level with striping and parity across 3+ drives",
+    "answer": "RAID 5",
+    "opts": [
+     "RAID 5",
+     "RAID 1",
+     "RAID 0"
+    ]
+   },
+   {
+    "label": "Device that keeps servers running during a brief outage",
+    "answer": "UPS",
+    "opts": [
+     "UPS",
+     "Generator",
+     "Surge protector"
+    ]
+   }
+  ],
+  "ex": "Hot sites are ready to run, cold sites are just space. RAID 1 mirrors, RAID 5 uses parity. A UPS bridges short outages until a generator starts.",
+  "id": "SEC-15"
+ },
+ {
+  "unit": 4,
+  "obj": "4.1",
+  "type": "match",
+  "title": "Wireless and secure protocols",
+  "q": "Match each need to the secure option.",
+  "items": [
+   [
+    "Encrypt Wi-Fi with the strongest current standard",
+    "WPA3"
+   ],
+   [
+    "Authenticate Wi-Fi users against a central server",
+    "RADIUS with 802.1X"
+   ],
+   [
+    "Replace Telnet for remote management",
+    "SSH"
+   ],
+   [
+    "Replace FTP for file transfers",
+    "SFTP"
+   ],
+   [
+    "Replace HTTP for websites",
+    "HTTPS"
+   ],
+   [
+    "Secure directory lookups",
+    "LDAPS"
+   ]
+  ],
+  "choices": [
+   "WPA3",
+   "RADIUS with 802.1X",
+   "SSH",
+   "SFTP",
+   "HTTPS",
+   "LDAPS",
+   "WEP"
+  ],
+  "ex": "Use WPA3 and 802.1X/RADIUS for wireless, and SSH, SFTP, HTTPS, and LDAPS instead of their insecure versions.",
+  "id": "SEC-16"
+ },
+ {
+  "unit": 4,
+  "obj": "4.3",
+  "type": "order",
+  "title": "Vulnerability management",
+  "q": "Put the vulnerability management activities in order.",
+  "steps": [
+   "Identify assets and scan for vulnerabilities",
+   "Analyze results and confirm findings (remove false positives)",
+   "Prioritize using CVSS scores and asset value",
+   "Remediate by patching or applying compensating controls",
+   "Rescan to validate the fix",
+   "Report results to stakeholders"
+  ],
+  "ex": "Vulnerability management finds, analyzes, prioritizes, remediates, validates, and reports.",
+  "id": "SEC-17"
+ },
+ {
+  "unit": 4,
+  "obj": "4.3",
+  "type": "cfg",
+  "title": "Reading a vulnerability scan",
+  "q": "A scan of a web server reports: CVE-A (CVSS 9.8, remote code execution, patch available); CVE-B (CVSS 5.3, information disclosure); and a finding for an SMB version the server does not run. Answer each question.",
+  "fields": [
+   {
+    "label": "Severity of CVE-A",
+    "answer": "Critical",
+    "opts": [
+     "Critical",
+     "High",
+     "Medium",
+     "Low"
+    ]
+   },
+   {
+    "label": "Severity of CVE-B",
+    "answer": "Medium",
+    "opts": [
+     "Medium",
+     "Critical",
+     "Low",
+     "High"
+    ]
+   },
+   {
+    "label": "Fix first",
+    "answer": "CVE-A",
+    "opts": [
+     "CVE-A",
+     "CVE-B",
+     "The SMB finding"
+    ]
+   },
+   {
+    "label": "The SMB finding is most likely a",
+    "answer": "False positive",
+    "opts": [
+     "False positive",
+     "False negative",
+     "True positive"
+    ]
+   }
+  ],
+  "ex": "CVSS 9.0-10.0 is critical and 4.0-6.9 is medium. Fix the critical RCE first. A finding for software that isn't running is a false positive.",
+  "id": "SEC-18"
+ },
+ {
+  "unit": 4,
+  "obj": "4.4",
+  "type": "match",
+  "title": "Monitoring tools",
+  "q": "Match each need to the tool that fits BEST.",
+  "items": [
+   [
+    "Collect and correlate logs from many systems",
+    "SIEM"
+   ],
+   [
+    "Detect and respond to threats on endpoints",
+    "EDR"
+   ],
+   [
+    "Stop sensitive data from leaving by email",
+    "DLP"
+   ],
+   [
+    "Collect device status with traps and polling",
+    "SNMP"
+   ],
+   [
+    "Summaries of network flows between hosts",
+    "NetFlow"
+   ],
+   [
+    "Run playbooks to respond automatically",
+    "SOAR"
+   ]
+  ],
+  "choices": [
+   "SIEM",
+   "EDR",
+   "DLP",
+   "SNMP",
+   "NetFlow",
+   "SOAR",
+   "MDM"
+  ],
+  "ex": "SIEM correlates logs, EDR protects endpoints, DLP stops data leaks, SNMP monitors devices, NetFlow summarizes traffic, and SOAR automates response.",
+  "id": "SEC-19"
+ },
+ {
+  "unit": 4,
+  "obj": "4.6",
+  "type": "cfg",
+  "title": "Access control models",
+  "q": "Choose the access control model for each situation.",
+  "fields": [
+   {
+    "label": "Permissions assigned by job title (nurse, doctor)",
+    "answer": "Role-based",
+    "opts": [
+     "Role-based",
+     "Mandatory",
+     "Discretionary",
+     "Rule-based"
+    ]
+   },
+   {
+    "label": "File owner decides who can open the file",
+    "answer": "Discretionary",
+    "opts": [
+     "Discretionary",
+     "Mandatory",
+     "Role-based",
+     "Attribute-based"
+    ]
+   },
+   {
+    "label": "Labels such as Secret and Top Secret decide access",
+    "answer": "Mandatory",
+    "opts": [
+     "Mandatory",
+     "Discretionary",
+     "Role-based",
+     "Rule-based"
+    ]
+   },
+   {
+    "label": "Access only from managed devices during business hours",
+    "answer": "Attribute-based",
+    "opts": [
+     "Attribute-based",
+     "Discretionary",
+     "Mandatory",
+     "Role-based"
+    ]
+   }
+  ],
+  "ex": "RBAC uses roles, DAC lets owners decide, MAC uses classification labels, and ABAC evaluates attributes like device and time.",
+  "id": "SEC-20"
+ },
+ {
+  "unit": 4,
+  "obj": "4.8",
+  "type": "order",
+  "title": "Incident response",
+  "q": "A workstation is infected with ransomware. Put the incident response phases in order.",
+  "steps": [
+   "Preparation",
+   "Detection",
+   "Analysis",
+   "Containment",
+   "Eradication",
+   "Recovery",
+   "Lessons learned"
+  ],
+  "ex": "The Security+ incident response process is preparation, detection, analysis, containment, eradication, recovery, and lessons learned.",
+  "id": "SEC-21"
+ },
+ {
+  "unit": 4,
+  "obj": "4.8",
+  "type": "order",
+  "title": "Order of volatility",
+  "q": "You are collecting evidence from a compromised server. Put the sources in order, MOST volatile first.",
+  "steps": [
+   "CPU registers and cache",
+   "RAM",
+   "Swap / page file",
+   "Hard drive",
+   "Remote logs",
+   "Backups and archived media"
+  ],
+  "ex": "Collect the most volatile evidence first because it disappears quickly when power is lost or time passes.",
+  "id": "SEC-22"
+ },
+ {
+  "unit": 5,
+  "obj": "5.2",
+  "type": "cfg",
+  "title": "Quantitative risk analysis",
+  "q": "A server worth $50,000 would lose 40% of its value in a flood. Floods happen once every 10 years. Complete the analysis.",
+  "fields": [
+   {
+    "label": "Exposure factor (EF)",
+    "answer": "40%",
+    "opts": [
+     "40%",
+     "10%",
+     "60%",
+     "100%"
+    ]
+   },
+   {
+    "label": "Single loss expectancy (SLE)",
+    "answer": "$20,000",
+    "opts": [
+     "$20,000",
+     "$50,000",
+     "$5,000",
+     "$2,000"
+    ]
+   },
+   {
+    "label": "Annualized rate of occurrence (ARO)",
+    "answer": "0.1",
+    "opts": [
+     "0.1",
+     "10",
+     "1",
+     "0.4"
+    ]
+   },
+   {
+    "label": "Annualized loss expectancy (ALE)",
+    "answer": "$2,000",
+    "opts": [
+     "$2,000",
+     "$20,000",
+     "$5,000",
+     "$200"
+    ]
+   }
+  ],
+  "ex": "SLE = asset value x EF = 50,000 x 0.40 = 20,000. ARO = 1/10 = 0.1. ALE = SLE x ARO = 2,000.",
+  "id": "SEC-23"
+ },
+ {
+  "unit": 5,
+  "obj": "5.2",
+  "type": "match",
+  "title": "Risk responses and terms",
+  "q": "Match each item to the risk concept.",
+  "items": [
+   [
+    "Buying cyber insurance",
+    "Transfer"
+   ],
+   [
+    "Adding MFA to reduce account takeover",
+    "Mitigate"
+   ],
+   [
+    "Stopping use of a risky legacy app",
+    "Avoid"
+   ],
+   [
+    "Documenting a low risk and taking no action",
+    "Accept"
+   ],
+   [
+    "The amount of risk leadership is willing to take",
+    "Risk appetite"
+   ],
+   [
+    "Risk left over after controls",
+    "Residual risk"
+   ]
+  ],
+  "choices": [
+   "Transfer",
+   "Mitigate",
+   "Avoid",
+   "Accept",
+   "Risk appetite",
+   "Residual risk",
+   "Inherent risk"
+  ],
+  "ex": "Responses are transfer, mitigate, avoid, and accept. Risk appetite is the acceptable level, and residual risk is what remains after controls.",
+  "id": "SEC-24"
+ },
+ {
+  "unit": 5,
+  "obj": "5.3",
+  "type": "match",
+  "title": "Third-party agreements",
+  "q": "Match each need to the agreement.",
+  "items": [
+   [
+    "Defines uptime and response times",
+    "SLA"
+   ],
+   [
+    "Protects confidential information shared with a vendor",
+    "NDA"
+   ],
+   [
+    "Overall terms for ongoing work, with orders added later",
+    "MSA"
+   ],
+   [
+    "Details the tasks and deliverables of one project",
+    "SOW"
+   ],
+   [
+    "Non-binding statement of intent between parties",
+    "MOU"
+   ],
+   [
+    "Defines how partners connect and secure linked systems",
+    "ISA"
+   ]
+  ],
+  "choices": [
+   "SLA",
+   "NDA",
+   "MSA",
+   "SOW",
+   "MOU",
+   "ISA",
+   "BPA"
+  ],
+  "ex": "SLAs set service levels, NDAs protect information, MSAs set master terms, SOWs define work, MOUs state intent, and ISAs cover system interconnection.",
+  "id": "SEC-25"
+ },
+ {
+  "unit": 5,
+  "obj": "5.5",
+  "type": "match",
+  "title": "Penetration testing",
+  "q": "Match each description to the testing term.",
+  "items": [
+   [
+    "Testers get no information about the environment",
+    "Unknown environment"
+   ],
+   [
+    "Testers get full documentation and credentials",
+    "Known environment"
+   ],
+   [
+    "Team that attacks during an exercise",
+    "Red team"
+   ],
+   [
+    "Team that defends during an exercise",
+    "Blue team"
+   ],
+   [
+    "Gathering public information without touching the target",
+    "Passive reconnaissance"
+   ],
+   [
+    "Port scanning the target's systems",
+    "Active reconnaissance"
+   ]
+  ],
+  "choices": [
+   "Unknown environment",
+   "Known environment",
+   "Red team",
+   "Blue team",
+   "Passive reconnaissance",
+   "Active reconnaissance",
+   "Partially known environment"
+  ],
+  "ex": "Unknown, known, and partially known describe how much testers are told. Red attacks, blue defends, and reconnaissance is passive (OSINT) or active (scanning).",
+  "id": "SEC-26"
+ }
+]
