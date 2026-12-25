@@ -4,7 +4,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
 /* Layout: sticky top bar; full-bleed dark "network rack" hero on the splash; one 1080px content column; list-first pages built for quick scanning */
 :root{
@@ -130,6 +130,10 @@ body.practice-mode::before{background:#1e90ff}
 .ds-bar{height:9px;background:var(--surface-2);border-radius:6px;overflow:hidden}.ds-bar i{display:block;height:100%;background:var(--accent)}
 .ds-att{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}
 .ds-att:last-child{border-bottom:none}
+.ds-att-main{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;min-width:0}
+.ds-subs{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--ink)}
+.ds-when{font-family:var(--mono);font-size:12px;color:var(--ink);background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:1px 7px;white-space:nowrap}
+.ds-att{align-items:center}
 .pw-grp{font-weight:800;color:var(--ink);font-size:13px;margin:16px 0 8px}
 .pw-grp:first-child{margin-top:0}
 .pw-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
@@ -265,6 +269,18 @@ body.practice-mode::before{background:#1e90ff}
 .btn-sm{font-size:14px;padding:8px 12px}
 
 /* hero */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.banner{background:var(--hero-bg);color:var(--hero-ink);border-bottom:3px solid var(--hero-line)}
+.banner-img{display:block;width:100%;height:auto;max-width:2048px;margin:0 auto}
+.banner-bar .wrap{padding-block:20px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.banner-tag{display:none;font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:.02em;color:var(--hero-ink)}
+.banner-tag span{color:var(--hero-line);padding:0 4px}
+.banner .sub{flex:1 1 320px;font-size:clamp(16px,1.8vw,19px);color:var(--hero-muted)}
+.banner .cta{display:flex;flex-wrap:wrap;gap:12px}
+.banner .btn-ghost{color:var(--hero-ink);border-color:#41536e}
+.banner .btn-ghost:hover{background:rgba(255,255,255,.06)}
+.banner .btn-primary{background:var(--hero-line);color:#04141a}
+@media (max-width:700px){.banner-tag{display:block;flex-basis:100%}.banner .cta .btn{flex:1 1 auto}}
 .hero{position:relative;background:var(--hero-bg);color:var(--hero-ink);overflow:hidden;border-bottom:3px solid var(--hero-line)}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .hero .wrap{position:relative;padding-block:clamp(56px,10vw,112px) clamp(48px,8vw,88px)}
@@ -309,6 +325,29 @@ body.practice-mode::before{background:#1e90ff}
 .units{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);overflow:hidden}
 .unit-row{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;padding:18px 20px;text-decoration:none;color:var(--ink);border-top:1px solid var(--line)}
 .unit-row:first-child{border-top:0}
+.units.has-ticks .unit-row{grid-template-columns:40px 64px 1fr auto}
+.units.has-ticks .unit-row.u-pass{background:var(--good-soft)}
+.ustat{display:grid;place-items:center;width:36px;height:36px}
+.ustat svg{width:36px;height:36px;display:block}
+.ustat-pill{display:table;margin-top:6px;font-family:var(--mono);font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--surface-2);white-space:nowrap}
+.ustat-pill.pass{color:var(--good);border-color:var(--good);background:var(--good-soft)}
+.ustat-pill.fail{color:var(--warn);border-color:var(--warn);background:var(--warn-soft)}
+.ready-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin-bottom:24px;display:flex;flex-direction:column;gap:12px}
+.ready-card .rh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+.ready-card h2{font-size:21px}
+.ready-card .rs{font-family:var(--mono);font-size:14px;color:var(--muted)}
+.ready-card .rs b{color:var(--ink)}
+.rbar,.rlab{display:flex;gap:4px}
+.rbar{height:16px}
+.rbar i{display:block;background:var(--surface-2);border:1px solid var(--line);box-sizing:border-box}
+.rbar i:first-child{border-radius:4px 0 0 4px}.rbar i:last-child{border-radius:0 4px 4px 0}
+.rbar i.pass{background:var(--good);border-color:var(--good)}
+.rbar i.fail{background:var(--warn-soft);border:1.5px solid var(--warn)}
+.rlab span{font-family:var(--mono);font-size:12px;color:var(--muted);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rlegend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;color:var(--muted)}
+.rlegend span{display:inline-flex;align-items:center;gap:6px}
+.rlegend svg{width:16px;height:16px}
+.unit-row:hover{background:var(--surface-2)}
 .unit-row:hover{background:var(--surface-2)}
 .unit-num{font-family:var(--display);font-weight:700;font-size:30px;color:var(--accent)}
 .unit-row h3{font-size:19px}
@@ -435,6 +474,12 @@ body.exam-mode footer{display:none}
 @media (max-width:560px){
   .unit-row{grid-template-columns:44px 1fr;padding:16px}
   .unit-row .weight{grid-column:2;text-align:left}
+  .units.has-ticks .unit-row{grid-template-columns:32px 40px 1fr}
+  .units.has-ticks .unit-row .weight{grid-column:3}
+  .ustat,.ustat svg{width:28px;height:28px}
+  .units.has-ticks .unit-row > span{min-width:0}
+  .ustat-pill{white-space:normal;border-radius:10px}
+  .rlab .rw{display:none}
   .unit-num{font-size:24px}
   .subs a{grid-template-columns:48px 1fr;padding:10px 14px}
   .subs a .pill{grid-column:2;justify-self:start}
@@ -608,35 +653,371 @@ body.exam-mode footer{display:none}
 .cp-tag.ok{background:var(--accent-soft);color:var(--accent)}
 .cp-tag.bad{background:#fbe3cc;color:#8a4300}
 @media (max-width:520px){.cp-krow{gap:4px}.cp-word{gap:4px}.cp-board{gap:12px 18px;padding:14px 10px}.cp-key{font-size:17px;height:48px}}
+
+/* ---------- Login gate (futuristic) ---------- */
+.gate{position:relative;overflow:hidden;min-height:calc(100vh - 70px);display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:48px 20px;background:#050b1a;color:#e6f6ff;isolation:isolate}
+.gate-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.gate-grid{position:absolute;left:-50%;right:-50%;bottom:-10%;height:70%;background-image:linear-gradient(rgba(34,211,238,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.22) 1px,transparent 1px);background-size:56px 56px;transform:perspective(520px) rotateX(62deg);transform-origin:center top;mask-image:linear-gradient(to top,#000 10%,transparent 85%);-webkit-mask-image:linear-gradient(to top,#000 10%,transparent 85%);animation:gateGrid 6s linear infinite}
+@keyframes gateGrid{from{background-position:0 0}to{background-position:0 56px}}
+.gate-glow{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55}
+.gate-glow.g1{width:520px;height:520px;background:#0ea5e9;top:-180px;left:-120px}
+.gate-glow.g2{width:460px;height:460px;background:#7c3aed;bottom:-200px;right:-120px;opacity:.45}
+.gate-stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff,transparent),radial-gradient(1px 1px at 78% 14%,#bae6fd,transparent),radial-gradient(1.5px 1.5px at 64% 70%,#fff,transparent),radial-gradient(1px 1px at 30% 82%,#c4b5fd,transparent),radial-gradient(1px 1px at 90% 48%,#fff,transparent),radial-gradient(1.5px 1.5px at 46% 36%,#a5f3fc,transparent);opacity:.7}
+.gate-card{position:relative;width:min(640px,100%);padding:38px 36px 30px;border-radius:22px;text-align:center;background:linear-gradient(#0b1530e6,#0b1530e6) padding-box,linear-gradient(135deg,#22d3ee,#6366f1 55%,#a855f7) border-box;border:1.5px solid transparent;box-shadow:0 0 0 1px rgba(34,211,238,.08),0 30px 80px rgba(0,0,0,.55),0 0 60px rgba(34,211,238,.18);backdrop-filter:blur(8px)}
+.gate-card:before,.gate-card:after{content:"";position:absolute;width:22px;height:22px;border:2px solid #22d3ee;opacity:.8}
+.gate-card:before{top:12px;left:12px;border-right:0;border-bottom:0;border-radius:6px 0 0 0}
+.gate-card:after{bottom:12px;right:12px;border-left:0;border-top:0;border-radius:0 0 6px 0}
+.gate-badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#67e8f9;border:1px solid rgba(103,232,249,.35);background:rgba(8,47,73,.55);padding:6px 12px;border-radius:999px}
+.gate-badge .dot{width:8px;height:8px;border-radius:50%;background:#22d3ee;box-shadow:0 0 10px #22d3ee;animation:gatePulse 1.6s ease-in-out infinite}
+@keyframes gatePulse{50%{opacity:.35;transform:scale(.8)}}
+.gate-icon{width:92px;height:92px;margin:22px auto 6px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,rgba(34,211,238,.22),rgba(34,211,238,0) 70%)}
+.gate-icon svg{width:64px;height:64px;filter:drop-shadow(0 0 12px rgba(34,211,238,.7))}
+.gate h1{margin:6px 0 10px;font-size:clamp(28px,4.6vw,40px);line-height:1.12;letter-spacing:-.01em;background:linear-gradient(90deg,#ffffff,#a5f3fc 45%,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gate p.lead{margin:0 auto 22px;max-width:480px;color:#b6c8e0;font-size:16px;line-height:1.6}
+.gate-track{margin:0 auto 26px;display:flex;align-items:center;width:100%;max-width:500px}
+.gate-track .n{flex:none;min-width:40px;height:40px;padding:0 6px;border-radius:12px;display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:700;color:#7b8db0;border:1px solid #23345a;background:#0a1328}
+.gate-track .n.on{color:#04212b;background:#22d3ee;border-color:#67e8f9;box-shadow:0 0 18px rgba(34,211,238,.75)}
+.gate-track .bar{flex:1 1 0;min-width:6px;height:2px;margin:0 5px;background:repeating-linear-gradient(90deg,#2a3d66 0 6px,transparent 6px 11px)}
+.gate-track .bar.lit{background:linear-gradient(90deg,#22d3ee,#2a3d66)}
+.gate h1:focus{outline:none}
+.gate-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-width:240px;padding:15px 28px;border-radius:14px;font-weight:700;font-size:17px;letter-spacing:.02em;color:#041018;text-decoration:none;background:linear-gradient(90deg,#22d3ee,#818cf8);box-shadow:0 0 0 1px rgba(255,255,255,.15) inset,0 10px 30px rgba(34,211,238,.35);transition:transform .15s,box-shadow .15s}
+.gate-btn:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 14px 40px rgba(34,211,238,.55)}
+.gate-btn:focus-visible,.gate-back:focus-visible{outline:3px solid #fde047;outline-offset:3px}
+.gate-back{display:inline-block;margin-top:14px;color:#93c5fd;font-size:14px}
+.gate-steps{list-style:none;margin:26px 0 0;padding:18px 0 0;border-top:1px solid rgba(148,163,184,.18);display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:left}
+.gate-steps li{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#a9bbd6;line-height:1.45}
+.gate-steps b{flex:none;width:24px;height:24px;border-radius:7px;display:grid;place-items:center;font-family:var(--mono);font-size:12px;color:#67e8f9;border:1px solid rgba(103,232,249,.45)}
+.lock-pill{display:inline-flex;align-items:center;gap:4px;font-family:var(--mono);font-size:11px;color:var(--muted)}
+@media (max-width:620px){.gate{padding:28px 14px}.gate-card{padding:30px 18px 24px}.gate-steps{grid-template-columns:1fr}.gate-track .n{min-width:30px;height:32px;font-size:10px;padding:0 4px}.gate-track .bar{margin:0 3px}.gate-badge{font-size:11px;letter-spacing:.08em}.gate-btn{min-width:0;width:100%}}
+@media (prefers-reduced-motion:reduce){.gate-grid,.gate-badge .dot{animation:none}.gate-btn{transition:none}}
+
+.q-locked{opacity:.55;background:transparent;font:inherit;color:inherit;text-align:left;width:100%}
+.q-locked .lock-pill{margin-left:auto}
+.gate-note{margin:0 0 18px}
+
+/* ================= Redesign: Concept 1 — Modern Technology Learning Portal =================
+   Navy #101D35 header/footer/anchors · technology blue #1769B2 actions · cyan #20A4D6 accents ·
+   #F2F5F9 page background · white cards with subtle borders · clean sans-serif (Inter / Aptos-like) */
+:root{
+  --navy:#101D35; --navy-2:#16284a; --navy-3:#1d3560; --blue:#1769B2; --blue-2:#125694; --cyan:#20A4D6;
+  --bg:#F2F5F9; --surface:#ffffff; --surface-2:#f5f8fc; --ink:#101D35; --muted:#4f5f78; --line:#dbe3ee;
+  --accent:#1769B2; --accent-ink:#ffffff; --accent-soft:#e4eff9;
+  --hero-bg:#101D35; --hero-line:#20A4D6;
+  --display:"Inter","Aptos Display","Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;
+  --body:"Inter","Aptos","Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;
+  --r:12px; --shadow:0 1px 2px rgba(16,29,53,.06),0 4px 14px rgba(16,29,53,.06);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0b1324; --surface:#121d33; --surface-2:#172440; --ink:#e6edf7; --muted:#9db0c9; --line:#26375a;
+  --accent:#4ea6ec; --accent-ink:#06121f; --accent-soft:#14304f; --shadow:none;}}
+:root[data-theme="dark"]{--bg:#0b1324; --surface:#121d33; --surface-2:#172440; --ink:#e6edf7; --muted:#9db0c9; --line:#26375a;
+  --accent:#4ea6ec; --accent-ink:#06121f; --accent-soft:#14304f; --shadow:none;}
+body{font-size:16px;line-height:1.6;margin:0}
+.phero-in{width:100%}
+h1,h2,h3{letter-spacing:-.01em}
+.wrap{max-width:1200px}
+.eyebrow{font-family:var(--body);font-weight:700;font-size:12px;letter-spacing:.09em;color:var(--blue)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .eyebrow{color:var(--cyan)}}
+
+/* ---- global header ---- */
+body::before{background:var(--navy)}
+.topbar{background:var(--navy);border-bottom:0;box-shadow:0 2px 0 var(--cyan) inset,0 2px 12px rgba(0,0,0,.18)}
+.topbar .tb{display:flex;align-items:center;gap:10px 18px;padding-block:10px;flex-wrap:nowrap}
+.brand{color:#fff;margin-right:0;gap:12px;font-family:var(--body);flex:none}
+.brand-ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-txt b{font-size:17px;font-weight:800;letter-spacing:.005em}
+.brand-txt small{font-size:12px;font-weight:500;color:#a9bbd6;letter-spacing:.02em}
+.nav{display:flex;align-items:center;gap:2px;margin-left:auto;flex-wrap:nowrap}
+.nav .nav-top{font-family:var(--body);font-weight:600;font-size:15px;color:#d5e0f0;background:none;border:0;padding:9px 13px;border-radius:8px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.nav .nav-top:hover{background:rgba(255,255,255,.08);color:#fff}
+.nav .nav-top[aria-current="page"],.nav .dd.on > .nav-top{background:var(--blue);color:#fff}
+.nav-top .chev{width:10px;height:10px;transition:transform .15s}
+.dd{position:relative}
+.dd-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.dd-menu{position:absolute;top:calc(100% + 8px);left:0;min-width:250px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 34px rgba(16,29,53,.22);padding:8px;display:none;z-index:40}
+.dd-btn[aria-expanded="true"] + .dd-menu{display:block}
+.dd-menu a{display:flex;flex-direction:column;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.dd-menu a small{font-weight:400;font-size:12.5px;color:var(--muted)}
+.dd-menu a:hover,.dd-menu a[aria-current="page"]{background:var(--accent-soft)}
+.dd-menu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
+.tb-tools{display:flex;align-items:center;gap:8px;flex:none}
+.tb-search{width:40px;height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#fff;display:grid;place-items:center;cursor:pointer}
+.tb-search:hover{background:rgba(255,255,255,.12)}
+#navAuth{margin-left:0;gap:8px}
+#navAuth a,#navAuth button{font-family:var(--body);font-weight:700;font-size:14px;text-decoration:none;padding:9px 16px;border-radius:9px;background:var(--blue);color:#fff;border:0;cursor:pointer;white-space:nowrap}
+#navAuth a:hover,#navAuth button:hover{background:#1d7cd0;color:#fff}
+#navAuth .who{color:#cfe0f5;font-size:13px;font-weight:600;white-space:nowrap;max-width:160px;overflow:hidden;text-overflow:ellipsis}
+#navAuth a.out{background:transparent;border:1px solid rgba(255,255,255,.25)}
+.nav-toggle{display:none;margin-left:auto;align-items:center;gap:8px;background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:8px 12px;font:600 15px var(--body);cursor:pointer}
+body.exam-mode .tb-tools,body.exam-mode .nav-toggle{display:none}
+@media (max-width:1060px){
+  .topbar .tb{flex-wrap:wrap}
+  .nav-toggle{display:inline-flex}
+  .nav{display:none;order:5;flex-basis:100%;flex-direction:column;align-items:stretch;gap:2px;padding:6px 0 4px;border-top:1px solid rgba(255,255,255,.12)}
+  .topbar.open .nav{display:flex}
+  .nav .nav-top{width:100%;justify-content:space-between;padding:12px}
+  .dd-menu{position:static;box-shadow:none;margin:2px 0 6px;min-width:0}
+  .tb-tools{order:2}
+}
+@media (max-width:520px){.brand-txt small{display:none}.brand-txt b{font-size:15px}#navAuth .who{display:none}.brand-ic{width:36px;height:36px}}
+
+/* ---- footer ---- */
+footer.sitefoot{background:var(--navy);color:#c4d2e8;border-top:3px solid var(--cyan);padding-block:0;margin-top:24px}
+.sf{display:flex;align-items:center;justify-content:space-between;gap:14px 30px;flex-wrap:wrap;padding-block:24px 18px}
+.sf-brand{display:flex;align-items:center;gap:12px;font-weight:700;color:#fff;font-size:16px;flex-wrap:wrap}
+.sf-brand .bar{width:1px;height:20px;background:#3b5582}
+.sf-motto{font-style:italic;font-weight:800;font-size:clamp(17px,2vw,21px);color:#fff;letter-spacing:.01em}
+.sf-motto span{color:var(--cyan)}
+.sf-note{border-top:1px solid #243a62;padding-block:14px 22px;font-size:13px;color:#93a6c4}
+.sf-note a{color:#9fd8f2}
+
+/* ---- buttons & cards ---- */
+.btn{font-family:var(--body);font-weight:700;border-radius:10px}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:var(--blue-2);filter:none}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-light:hover{background:#e8f1fb}
+.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-outline-light:hover{background:rgba(255,255,255,.1)}
+.card,.tile,.units,.obj,.mode,.gcard,.ds-card,.ds-tile,.statbox{box-shadow:var(--shadow);border-radius:var(--r)}
+.exam-card{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--blue);box-shadow:var(--shadow);border-radius:var(--r)}
+.exam-card.quest-card{border-left-color:var(--cyan)}
+.exam-card.hl{outline:3px solid var(--cyan);outline-offset:3px;transition:outline-color .6s}
+.pagehead h1{font-weight:800}
+.crumbs{font-size:13.5px}
+.crumbs a{color:var(--blue);text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.unit-num{color:var(--blue)}
+.obj-head{background:var(--surface-2)}
+.section-title{font-weight:800}
+.pill.ready{background:var(--accent-soft);color:var(--blue);border-color:transparent}
+
+/* ---- page hero band (catalog, practice, learning, quest, progress) ---- */
+.pband{position:relative;overflow:hidden;background:radial-gradient(900px 300px at 85% 0%,rgba(32,164,214,.35),transparent 60%),linear-gradient(120deg,var(--navy) 0%,var(--navy-3) 100%);color:#fff}
+.pband::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(90deg,transparent,#000 55%);pointer-events:none}
+.pband .wrap{position:relative;z-index:1;display:flex;align-items:center;gap:20px;padding-block:30px 32px}
+.pband-ic{width:66px;height:66px;border-radius:16px;display:grid;place-items:center;background:rgba(32,164,214,.18);border:1px solid rgba(32,164,214,.45);flex:none}
+.pband h1{font-size:clamp(28px,4vw,40px);font-weight:800;color:#fff}
+.pband p{color:#c9d7ec;margin-top:6px;max-width:70ch}
+.pband .crumbs{margin-bottom:6px}.pband .crumbs a{color:#9fd8f2}.pband .crumbs span{color:#8aa0c2}
+@media (max-width:560px){.pband-ic{display:none}}
+
+/* ---- home ---- */
+.phero{position:relative;overflow:hidden;background:var(--navy);color:#fff;min-height:420px;display:flex;align-items:center}
+.hero-img{position:absolute;inset:0 0 0 34%;background:url(img/hero-lab-1400.webp) center/cover no-repeat}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,rgba(16,29,53,.85) 22%,rgba(16,29,53,.25) 60%,rgba(16,29,53,.1) 100%)}
+.phero::before{content:"";position:absolute;left:30%;top:-20%;width:18%;height:140%;background:linear-gradient(180deg,rgba(32,164,214,0),rgba(32,164,214,.35),rgba(32,164,214,0));transform:skewX(-18deg);z-index:1;pointer-events:none}
+.phero-in{position:relative;z-index:2;padding-block:54px 58px;max-width:1200px}
+.phero-in .eyebrow{color:var(--cyan)}
+.phero h1{font-size:clamp(34px,5.4vw,58px);font-weight:800;line-height:1.05;margin:10px 0 14px;max-width:15ch;color:#fff}
+.phero .lead{font-size:clamp(18px,2.2vw,23px);font-weight:700;color:#fff}
+.phero .lead span{color:var(--cyan)}
+.phero .sub{color:#c9d7ec;max-width:46ch;margin-top:8px}
+.phero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.phero .cta .btn{padding:13px 22px}
+@media (max-width:760px){.hero-img{inset:0;opacity:.35}.phero::before{display:none}.phero{min-height:0}}
+.cont{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--cyan);border-radius:var(--r);padding:16px 20px;box-shadow:var(--shadow);margin-bottom:28px}
+.cont .txt{flex:1 1 260px;min-width:0}
+.cont h2{font-size:19px;margin-top:2px}
+.cont p{color:var(--muted);font-size:14.5px}
+.dtitle{display:flex;align-items:center;gap:14px;font-size:22px;font-weight:800;margin:8px 0 18px}
+.dtitle::before,.dtitle::after{content:"";flex:1;height:1px;background:var(--line)}
+.paths{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:980px){.paths{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:540px){.paths{grid-template-columns:1fr}}
+.path{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:24px 18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s}
+.path:hover{transform:translateY(-2px);border-color:var(--blue)}
+.path .ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--blue)}
+.path h3{font-size:19px;font-weight:800}
+.path p{color:var(--muted);font-size:14.5px;flex:1}
+.path .go{margin-top:6px;display:inline-flex;align-items:center;gap:6px;background:var(--blue);color:#fff;font-weight:700;font-size:14px;padding:8px 16px;border-radius:9px}
+.qlinks{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.qlinks a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:14.5px;text-decoration:none}
+.qlinks a:hover{border-color:var(--blue);color:var(--blue)}
+.qlinks .lab{font-weight:800;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em;align-self:center;margin-right:4px}
+.motto{margin-top:34px;border-radius:14px;background:linear-gradient(90deg,var(--navy),var(--navy-3));color:#fff;padding:18px 22px;display:flex;align-items:center;justify-content:center;gap:14px;font-style:italic;font-weight:800;font-size:clamp(18px,2.4vw,24px)}
+.motto span{color:var(--cyan)}
+
+/* ---- certification cards (catalog + home strip) ---- */
+.cat-tools{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin-bottom:20px}
+.cat-search{flex:1 1 280px;position:relative}
+.cat-search input{width:100%;padding:12px 14px 12px 42px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;box-shadow:var(--shadow)}
+.cat-search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 15px;font:600 14px var(--body);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.certgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.cert{display:flex;flex-direction:column;gap:10px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);min-width:0}
+.cert .top{display:flex;gap:16px;align-items:flex-start}
+.cert .ic{width:64px;height:64px;border-radius:14px;display:grid;place-items:center;background:var(--accent-soft);color:var(--blue);flex:none}
+.cert .org{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#c0392b}
+.cert h3{font-size:21px;font-weight:800;margin:2px 0 4px}
+.cert p{color:var(--muted);font-size:14.5px}
+.cert .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.cert .meta span{font-size:12.5px;font-weight:600;color:var(--muted);background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.cert .cact{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.cert.promo{background:linear-gradient(135deg,var(--navy),var(--navy-3));color:#fff;border-color:var(--navy);display:flex;flex-direction:column;justify-content:center}
+.cert.promo h3{color:#fff;font-size:26px;line-height:1.15}.cert.promo p{color:#c9d7ec}
+.empty{padding:20px;color:var(--muted);text-align:center;border:1px dashed var(--line);border-radius:12px}
+
+/* ---- shared certification template ---- */
+.cshell{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;align-items:start;padding-block:24px 56px}
+.cshell > .cmain > .page{padding-block:4px 0}
+.cside{position:sticky;top:84px;background:var(--navy);color:#dbe6f5;border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.cside-head{display:flex;align-items:center;gap:12px;padding:18px 18px 14px;background:linear-gradient(135deg,var(--navy-2),var(--navy-3));border-bottom:1px solid #2a4372;text-decoration:none;color:#fff}
+.cside-head .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(32,164,214,.2);color:#7fd3f3;flex:none}
+.cside-head b{display:block;font-size:19px;font-weight:800}
+.cside-head small{color:#9fb5d6;font-size:12.5px}
+.cside details > summary{list-style:none;cursor:pointer;padding:12px 18px;font-weight:800;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#8fa7cb;display:flex;justify-content:space-between}
+.cside details > summary::-webkit-details-marker{display:none}
+.cside details > summary::after{content:"▾";transition:transform .15s}
+.cside details:not([open]) > summary::after{transform:rotate(-90deg)}
+.cside nav{display:flex;flex-direction:column;padding:0 8px 10px}
+.cside nav a{display:grid;grid-template-columns:34px 1fr;gap:6px;align-items:baseline;padding:9px 10px;border-radius:9px;color:#dbe6f5;text-decoration:none;font-size:14.5px;font-weight:600;line-height:1.3}
+.cside nav a .n{font-family:var(--mono);font-size:12px;color:#7fd3f3}
+.cside nav a:hover{background:rgba(255,255,255,.07)}
+.cside nav a.on{background:var(--blue);color:#fff}
+.cside nav a.on .n{color:#fff}
+.cside nav a .done{color:#5fe39a;margin-left:4px}
+.cside-prog{border-top:1px solid #2a4372;padding:14px 18px 18px}
+.cside-prog b{font-size:13px;color:#fff}
+.cside-prog .bar{height:9px;border-radius:6px;background:#2a4372;margin:8px 0 6px;overflow:hidden}
+.cside-prog .bar i{display:block;height:100%;background:linear-gradient(90deg,#3fd47d,var(--cyan))}
+.cside-prog small{color:#9fb5d6;font-size:12.5px;line-height:1.4;display:block}
+.acts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 24px}
+.act{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:16px 10px;border-radius:12px;background:var(--blue);color:#fff;text-decoration:none;font-weight:800;font-size:15px;border:0;cursor:pointer;font-family:var(--body);box-shadow:var(--shadow)}
+.act small{font-weight:500;font-size:12.5px;color:#d4e6f8}
+.act:hover{background:var(--blue-2)}
+.act.dark{background:var(--navy)}
+.act.dark:hover{background:var(--navy-3)}
+@media (max-width:980px){.cshell{grid-template-columns:1fr;gap:16px}.cside{position:static}.acts{grid-template-columns:repeat(2,1fr)}}
+
+/* ---- practice hub ---- */
+.hub{display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px;align-items:start}
+.hub-nav{display:flex;flex-direction:column;gap:6px;position:sticky;top:84px}
+.hub-nav a{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none}
+.hub-nav a .ic{color:var(--blue);display:grid}
+.hub-nav a[aria-current="page"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.hub-nav a[aria-current="page"] .ic{color:#fff}
+.hub-panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:var(--shadow);min-width:0}
+.hub-panel h2{font-size:24px;font-weight:800}
+.hub-panel > p{color:var(--muted);margin:4px 0 18px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.tag.prac{background:var(--accent-soft);color:var(--blue)}
+.tag.rec{background:var(--warn-soft);color:var(--warn)}
+.selrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.selrow label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:14px}
+.selrow label{min-width:0}
+.selrow select{width:100%;min-width:0;max-width:100%;text-overflow:ellipsis;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit}
+.why{margin-top:22px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.why ul{margin:6px 0 0;padding-left:20px;color:var(--muted)}
+.xgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.xcard{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--surface)}
+.xcard h3{font-size:18px;font-weight:800}
+.xcard p,.xcard li{color:var(--muted);font-size:14px}
+.xcard ul{margin:0;padding-left:18px}
+.xcard .btn{align-self:flex-start;margin-top:auto}
+.ulinks{display:flex;flex-wrap:wrap;gap:6px}
+.ulinks a{font-size:13.5px;font-weight:700;padding:6px 10px;border-radius:8px;background:var(--accent-soft);color:var(--blue);text-decoration:none}
+.ulinks a:hover{background:var(--blue);color:#fff}
+@media (max-width:860px){.hub{grid-template-columns:1fr}.hub-nav{position:static;flex-direction:row;flex-wrap:wrap}.hub-nav a{flex:1 1 180px}.selrow{grid-template-columns:1fr}}
+
+/* ---- knowledge quest tiles ---- */
+.qtiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:0 0 8px}
+.qtile{border-radius:12px;padding:16px;color:#fff;display:flex;flex-direction:column;gap:4px;min-height:96px}
+.qtile b{font-size:16px}.qtile span{font-size:13px;opacity:.92}
+.qt1{background:#1769B2}.qt2{background:#1f8a4c}.qt3{background:#6a3fb5}.qt4{background:#c26a0a}.qt5{background:#0e7c99}
+
+/* ---- my progress ---- */
+.welcome{display:flex;align-items:center;gap:18px}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);border:2px solid var(--cyan);font-size:24px;font-weight:800;flex:none}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:18px}
+@media (max-width:900px){.pgrid{grid-template-columns:1fr}}
+.pcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);min-width:0}
+.pcard h2{font-size:17px;font-weight:800;margin-bottom:10px}
+.cbar{display:grid;grid-template-columns:90px 1fr 74px;gap:10px;align-items:center;font-size:14px;padding:5px 0}
+.cbar .t{height:10px;border-radius:6px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden}
+.cbar .t i{display:block;height:100%;background:var(--blue)}
+.cbar .v{text-align:right;color:var(--muted);font-size:13px}
+.ring{width:120px;height:120px;margin:4px auto 8px;display:block}
+.act-list{list-style:none;margin:0;padding:0}
+.act-list li{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.act-list li:last-child{border-bottom:0}
+.act-list .w{color:var(--muted);font-size:12.5px;white-space:nowrap}
+.act-list .sc{font-weight:800}
+.act-list .sc.ok{color:var(--good)}.act-list .sc.no{color:var(--bad)}
+
+/* ---- search dialog ---- */
+.sdlg{border:0;padding:0;border-radius:16px;width:min(640px,94vw);max-height:80vh;box-shadow:0 30px 80px rgba(0,0,0,.4);background:var(--surface);color:var(--ink)}
+.sdlg::backdrop{background:rgba(8,15,30,.55)}
+.sdlg .sbox{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.sdlg input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:500 18px var(--body)}
+.sdlg .sres{list-style:none;margin:0;padding:8px;max-height:60vh;overflow:auto}
+.sdlg .sres a{display:flex;flex-direction:column;padding:10px 12px;border-radius:10px;text-decoration:none;color:var(--ink)}
+.sdlg .sres a:hover,.sdlg .sres a:focus{background:var(--accent-soft);outline:none}
+.sdlg .sres small{color:var(--muted);font-size:12.5px}
+.sdlg .shint{padding:10px 16px 14px;color:var(--muted);font-size:13px}
+.sdlg .sclose{border:1px solid var(--line);background:var(--surface-2);color:var(--muted);border-radius:8px;padding:4px 8px;font:600 12px var(--body);cursor:pointer}
+
+.unit-row .weight .bar{display:block;margin-left:auto}
+@media (max-width:520px){.topbar .tb{gap:8px}.brand{margin-right:auto;gap:8px}.brand-txt b{font-size:14px;line-height:1.15;max-width:130px;white-space:normal}
+  .nav-toggle{order:3;margin-left:0;padding:8px 10px}.nav-toggle .lbl{display:none}.tb-tools{order:2;gap:6px}#navAuth a,#navAuth button{padding:8px 12px}}
+.cont .ic{color:var(--blue);display:grid}
 </style>
 <!--/HEAD-->
 
 <header class="topbar">
-  <div class="wrap">
-    <a class="brand" href="#home" aria-label="Computer Technology Trade home">
-      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="7" width="24" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 7V4h10v3" fill="none" stroke="currentColor" stroke-width="2"/><g fill="var(--accent)"><rect x="8" y="12" width="2" height="6"/><rect x="11.5" y="12" width="2" height="6"/><rect x="15" y="12" width="2" height="6"/><rect x="18.5" y="12" width="2" height="6"/></g></svg>
-      <span>CTT · Computer Tech</span>
+  <div class="wrap tb">
+    <a class="brand" href="#home" aria-label="Computer Technology Trade, Bamberg Job Corps Center: home">
+      <span class="brand-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M8 20h8M12 16v4"/><path d="M7 8.5h2M7 11.5h5" stroke="#bff0ff"/></svg></span>
+      <span class="brand-txt"><b>Computer Technology Trade</b><small>Bamberg Job Corps Center</small></span>
     </a>
-    <nav class="nav" aria-label="Main">
-      <a href="#home" data-nav="home">Home</a>
-      <a href="#netplus" data-nav="netplus">Network+</a>
-      <a href="#techplus" data-nav="techplus">Tech+</a>
-      <a href="#secplus" data-nav="secplus">Security+</a>
-      <a href="#aplus1" data-nav="aplus1">A+ Core 1</a>
-      <a href="#aplus2" data-nav="aplus2">A+ Core 2</a>
-      <a href="#quest" data-nav="quest">Knowledge Quest</a>
-      <a href="#videos" data-nav="videos">Video Lessons</a>
-      <a href="#other" data-nav="other">Other Certifications</a>
-      <a href="#resources" data-nav="resources">Resources</a>
-      <span id="navAuth"></span>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span class="lbl">Menu</span></button>
+    <nav class="nav" id="mainNav" aria-label="Main">
+      <a class="nav-top" href="#home" data-nav="home">Home</a>
+      <div class="dd" data-nav="certs"><button class="nav-top dd-btn" type="button" aria-expanded="false">Certifications <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="dd-menu">
+          <a href="#certs">Certification Catalog<small>Browse and search all programs</small></a><hr>
+          <a href="#techplus">Tech+<small>FC0-U71</small></a>
+          <a href="#netplus">Network+<small>N10-009</small></a>
+          <a href="#secplus">Security+<small>SY0-701</small></a>
+          <a href="#aplus">A+<small>Core 1 (220-1201) and Core 2 (220-1202)</small></a>
+          <a href="#projplus">Project+<small>PK0-005</small></a><hr>
+          <a href="#other">Other Certifications<small>The certification pathway</small></a>
+        </div></div>
+      <div class="dd" data-nav="practice"><button class="nav-top dd-btn" type="button" aria-expanded="false">Practice <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="dd-menu">
+          <a href="#practice-quick">Quick Practice<small>Pick a unit, get instant feedback</small></a>
+          <a href="#quest">Knowledge Quest<small>Interactive, ungraded activities</small></a>
+          <a href="#practice-assess">Unit Assessments<small>Graded tests · recorded</small></a>
+          <a href="#practice-exams">Full Practice Exams<small>Timed · recorded</small></a>
+          <a href="#practice-pbq">Performance-Based Questions<small>Hands-on tasks</small></a>
+        </div></div>
+      <div class="dd" data-nav="learning"><button class="nav-top dd-btn" type="button" aria-expanded="false">Learning <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="dd-menu">
+          <a href="#learning">Learning Center<small>Everything in one place</small></a><hr>
+          <a href="#videos">Video Lessons</a>
+          <a href="#resources">Reference Materials<small>Ports, protocols, OSI model</small></a>
+          <a href="#learning">External Resources<small>Trusted free study sites</small></a>
+        </div></div>
+      <a class="nav-top" href="#progress" data-nav="progress">My Progress</a>
     </nav>
+    <div class="tb-tools">
+      <button class="tb-search" type="button" aria-label="Search the site (press /)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg></button>
+      <span id="navAuth"></span>
+    </div>
   </div>
 </header>
 
 <main id="app"><div class="wrap loading">Loading…</div></main>
 
-<footer>
-  <div class="wrap">Computer Technology Trade. Practice questions on this site are original and written to the CompTIA Network+ (N10-009), Tech+ (FC0-U71), A+ (220-1201 and 220-1202), and Security+ (SY0-701) objectives. They are not actual CompTIA exam questions. · <a href="#dashboard">Instructor</a></div>
+<footer class="sitefoot">
+  <div class="wrap sf">
+    <div class="sf-brand"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#20A4D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>Bamberg Job Corps Center<span class="bar" aria-hidden="true"></span>Computer Technology Trade</div>
+    <div class="sf-motto">Dream IT. <span>Believe IT.</span> Achieve IT.</div>
+  </div>
+  <div class="wrap sf-note">Practice questions on this site are original and written to the CompTIA Network+ (N10-009), Tech+ (FC0-U71), A+ (220-1201 and 220-1202), Security+ (SY0-701), and Project+ (PK0-005) objectives. They are not actual CompTIA exam questions. · <a href="#dashboard">Instructor dashboard</a></div>
 </footer>
 
 <script>
@@ -672,33 +1053,32 @@ const UNITS = [
    ["1.3a","Network functions virtualization (NFV)"],["1.3b","Virtual private cloud (VPC)"],["1.3c","Network security groups"],["1.3d","Network security lists"],
    ["1.3e","Cloud gateways: internet gateway, network address translation (NAT) gateway"],["1.3f","Cloud connectivity options: VPN, Direct Connect"],
    ["1.3g","Deployment models: public, private, hybrid"],["1.3h","Service models: SaaS, IaaS, PaaS"],["1.3i","Scalability vs. elasticity"],["1.3j","Multitenancy"]]],
-  ["1.4","Explain common networking ports and protocols.",[
+  ["1.4","Explain common networking ports, protocols, services, and traffic types.",[
    ["1.4a","File Transfer Protocol (FTP) · ports 20/21"],["1.4b","Secure File Transfer Protocol (SFTP) · port 22"],["1.4c","Secure Shell (SSH) · port 22"],["1.4d","Telnet · port 23"],
    ["1.4e","Simple Mail Transfer Protocol (SMTP) · port 25"],["1.4f","Domain Name System (DNS) · port 53"],["1.4g","Dynamic Host Configuration Protocol (DHCP) · ports 67/68"],
    ["1.4h","Trivial File Transfer Protocol (TFTP) · port 69"],["1.4i","Hypertext Transfer Protocol (HTTP) · port 80"],["1.4j","Network Time Protocol (NTP) · port 123"],
    ["1.4k","Simple Network Management Protocol (SNMP) · ports 161/162"],["1.4l","Lightweight Directory Access Protocol (LDAP) · port 389"],
    ["1.4m","Hypertext Transfer Protocol Secure (HTTPS) · port 443"],["1.4n","Server Message Block (SMB) · port 445"],["1.4o","Syslog · port 514"],
    ["1.4p","Simple Mail Transfer Protocol Secure (SMTPS) · port 587"],["1.4q","LDAP over SSL (LDAPS) · port 636"],["1.4r","Structured Query Language (SQL) Server · port 1433"],
-   ["1.4s","Remote Desktop Protocol (RDP) · port 3389"],["1.4t","Session Initiation Protocol (SIP) · ports 5060/5061"]]],
-  ["1.5","Explain common networking protocols and traffic types.",[
-   ["1.5a","Internet Protocol (IP) types: ICMP, TCP, UDP, GRE, IPSec (AH, ESP, IKE)"],["1.5b","Traffic types: unicast, multicast, anycast, broadcast"]]],
-  ["1.6","Compare and contrast transmission media and transceivers.",[
-   ["1.6a","Wireless: 802.11 standards, cellular, satellite"],
-   ["1.6b","Wired: 802.3 standards, cable speeds, single-mode vs. multimode fiber, DAC, coaxial, twinaxial, plenum vs. non-plenum"],
-   ["1.6c","Transceivers: Ethernet, Fibre Channel (FC), SFP, QSFP"],["1.6d","Connector types: SC, LC, ST, MPO, RJ11, RJ45, F-type, BNC"]]],
-  ["1.7","Compare and contrast network topologies, architectures, and types.",[
-   ["1.7a","Topologies: mesh, hybrid, star/hub and spoke, spine and leaf, point to point"],
-   ["1.7b","Architectures: three-tier hierarchical model (core, distribution, access), collapsed core"],["1.7c","Traffic flows: north-south, east-west"]]],
-  ["1.8","Given a scenario, use appropriate IPv4 network addressing.",[
-   ["1.8a","IPv4 address classes (A, B, C, D, E)"],["1.8b","Public vs. private"],["1.8c","RFC 1918: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16"],
-   ["1.8d","Automatic Private IP Addressing (APIPA)"],["1.8e","Loopback/localhost"],["1.8f","Subnetting: CIDR, VLSM"]]],
-  ["1.9","Summarize evolving use cases for modern network environments.",[
-   ["1.9a","SDN and SD-WAN: application aware, zero-touch provisioning, transport agnostic, central policy management"],
-   ["1.9b","Virtual Extensible LAN (VXLAN): data center interconnect (DCI), Layer 2 encapsulation"],
-   ["1.9c","Zero trust architecture (ZTA): policy-based authentication, authorization, least privilege access"],
-   ["1.9d","Secure Access Service Edge (SASE) / Security Service Edge (SSE)"],
-   ["1.9e","Infrastructure as code (IaC): automation and source control"],
-   ["1.9f","IPv6 addressing: mitigating address exhaustion, compatibility (tunneling, dual stack, NAT64)"]]]
+   ["1.4s","Remote Desktop Protocol (RDP) · port 3389"],["1.4t","Session Initiation Protocol (SIP) · ports 5060/5061"],
+   ["1.4u","Internet Protocol (IP) types: ICMP, TCP, UDP, GRE, IPSec (AH, ESP, IKE)"],["1.4v","Traffic types: unicast, multicast, anycast, broadcast"]]],
+  ["1.5","Compare and contrast transmission media and transceivers.",[
+   ["1.5a","Wireless: 802.11 standards, cellular, satellite"],
+   ["1.5b","Wired: 802.3 standards, cable speeds, single-mode vs. multimode fiber, DAC, coaxial, twinaxial, plenum vs. non-plenum"],
+   ["1.5c","Transceivers: Ethernet, Fibre Channel (FC), SFP, QSFP"],["1.5d","Connector types: SC, LC, ST, MPO, RJ11, RJ45, F-type, BNC"]]],
+  ["1.6","Compare and contrast network topologies, architectures, and types.",[
+   ["1.6a","Topologies: mesh, hybrid, star/hub and spoke, spine and leaf, point to point"],
+   ["1.6b","Architectures: three-tier hierarchical model (core, distribution, access), collapsed core"],["1.6c","Traffic flows: north-south, east-west"]]],
+  ["1.7","Given a scenario, use appropriate IPv4 network addressing.",[
+   ["1.7a","IPv4 address classes (A, B, C, D, E)"],["1.7b","Public vs. private"],["1.7c","RFC 1918: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16"],
+   ["1.7d","Automatic Private IP Addressing (APIPA)"],["1.7e","Loopback/localhost"],["1.7f","Subnetting: CIDR, VLSM"]]],
+  ["1.8","Summarize evolving use cases for modern network environments.",[
+   ["1.8a","SDN and SD-WAN: application aware, zero-touch provisioning, transport agnostic, central policy management"],
+   ["1.8b","Virtual Extensible LAN (VXLAN): data center interconnect (DCI), Layer 2 encapsulation"],
+   ["1.8c","Zero trust architecture (ZTA): policy-based authentication, authorization, least privilege access"],
+   ["1.8d","Secure Access Service Edge (SASE) / Security Service Edge (SSE)"],
+   ["1.8e","Infrastructure as code (IaC): automation and source control"],
+   ["1.8f","IPv6 addressing: mitigating address exhaustion, compatibility (tunneling, dual stack, NAT64)"]]]
  ]},
  {n:2,title:"Network Implementation",weight:20,objs:[
   ["2.1","Explain characteristics of routing technologies.",[
@@ -938,6 +1318,136 @@ TECH_UNITS.forEach(u => u.objs.forEach(([oid, ot, subs]) => {
 const techUnitIds = u => u.objs.flatMap(([oid,,subs]) => [oid, ...subs.map(s=>s[0])]);
 const toHashT = id => "tps-" + id.replace(/\./g,"-");
 const fromHashT = h => h.slice(4).replace(/-/, ".");
+
+/* ---------- CompTIA Project+ (PK0-005) ----------
+   Official PK0-005 objectives (4 domains, 24 objectives), split into sub-units of 50 questions each. */
+const PROJ_UNITS = [
+ {n:1,title:"Project Management Concepts",weight:33,objs:[
+  ["1.1","Explain the basic characteristics of a project and various methodologies and frameworks used in IT projects.",[
+   ["1.1a","Project characteristics: start and finish, unique, reason/purpose; projects vs. operations; project as part of a program or portfolio"],
+   ["1.1b","Predictive approaches: SDLC, Waterfall, and PRINCE2 (processes, stages, tolerances, management by exception)"],
+   ["1.1c","Agile frameworks: Agile, Scrum, Kanban, Scaled Agile Framework (SAFe), and Extreme Programming (XP)"],
+   ["1.1d","DevOps and DevSecOps; predictive, adaptive, hybrid, iterative, and incremental approaches"]]],
+  ["1.2","Compare and contrast Agile vs. Waterfall concepts.",[
+   ["1.2a","Agile concepts: iterations/sprints, user stories, product backlog, backlog refinement, MVP, adaptive planning"],
+   ["1.2b","Scrum roles, events, and artifacts: product owner, Scrum master, team; planning, stand-up, review, retrospective"],
+   ["1.2c","Waterfall concepts: sequential phases, upfront requirements, documentation, phase gates, formal change control"],
+   ["1.2d","Comparing Agile and Waterfall: selection criteria, team composition, flexibility, customer involvement, and communication"]]],
+  ["1.3","Given a scenario, apply the change control process throughout the project life cycle.",[
+   ["1.3a","Change requests and the change log: identifying, documenting, and tracking requested changes"],
+   ["1.3b","Impact assessment and approval: scope, schedule, cost, quality, and risk analysis; change control board decisions"],
+   ["1.3c","Implementing, validating, and communicating approved changes; updating the baseline and project documents"],
+   ["1.3d","Scope creep, gold plating, and product change vs. project change; emergency changes"]]],
+  ["1.4","Given a scenario, perform risk management activities.",[
+   ["1.4a","Risk identification: brainstorming, expert judgment, SWOT, assumptions; the risk register and risk owners"],
+   ["1.4b","Risk analysis: qualitative probability/impact matrix and quantitative methods such as expected monetary value"],
+   ["1.4c","Negative risk responses: avoid, mitigate, transfer, accept, escalate; contingency and fallback plans"],
+   ["1.4d","Positive risks, triggers, reserves, secondary and residual risks, and ongoing risk monitoring"]]],
+  ["1.5","Given a scenario, perform issue management activities.",[
+   ["1.5a","Issues vs. risks; identifying, logging, and assigning issues in the issue log"],
+   ["1.5b","Prioritizing issues, setting due dates, and escalating through the escalation path"],
+   ["1.5c","Root cause analysis, resolution plans, and closing and documenting issues"]]],
+  ["1.6","Compare and contrast quality management concepts and performance management concepts.",[
+   ["1.6a","KPIs, OKRs, and SLAs: measuring and reporting project and service performance"],
+   ["1.6b","Cost and schedule performance: earned value (PV, EV, AC, SV, CV, SPI, CPI, EAC, ETC)"],
+   ["1.6c","Verification vs. validation, audits, inspections, test plans, and testing cycles (unit, integration, UAT, regression)"],
+   ["1.6d","Sprint reviews, retrospectives, lessons learned, and post-implementation support/warranty periods"]]],
+  ["1.7","Compare and contrast communication management concepts.",[
+   ["1.7a","The communication plan: stakeholder needs, frequency, method, format, and communication channels"],
+   ["1.7b","Communication methods and modes: push, pull, interactive; formal vs. informal; synchronous vs. asynchronous"],
+   ["1.7c","Communication challenges: time zones, language, culture, remote teams, sensitive information, and escalation"]]],
+  ["1.8","Given a scenario, apply schedule development and management activities and techniques.",[
+   ["1.8a","Activities, milestones, and estimating: story points, analogous, parametric, three-point/PERT, bottom-up"],
+   ["1.8b","Sequencing and dependencies: FS, SS, FF, SF; mandatory, discretionary, internal, external; leads and lags"],
+   ["1.8c","Critical path, float/slack, and the critical path method"],
+   ["1.8d","Schedule compression, resource loading and leveling, baselining, and revising vs. rebaselining"]]],
+  ["1.9","Given a scenario, apply effective meeting management techniques.",[
+   ["1.9a","Meeting types: kickoff, stand-up, status, review, retrospective, CCB, workshops, focus groups, brainstorming"],
+   ["1.9b","Running effective meetings: agendas, timeboxing, facilitator and scribe roles, ground rules, parking lot"],
+   ["1.9c","Meeting minutes, action items, follow-ups, and distributing meeting outcomes"]]],
+  ["1.10","Given a scenario, perform basic activities related to team and resource management.",[
+   ["1.10a","Organizational structures: functional, weak/balanced/strong matrix, projectized; PMO types"],
+   ["1.10b","Project roles and responsibilities: sponsor, stakeholders, PM, coordinator, scheduler, SMEs, product owner"],
+   ["1.10c","Resource planning and life cycle: acquiring, onboarding, shared resources, shortages, overallocation, release"],
+   ["1.10d","Team development and performance: Tuckman stages, motivation, training, conflict, and personnel management"]]],
+  ["1.11","Explain important project procurement and vendor selection concepts.",[
+   ["1.11a","Procurement methods: build vs. buy vs. lease, make-or-buy analysis, preferred and qualified vendors"],
+   ["1.11b","Exploratory documents: RFI, RFQ, RFP, RFB; bidder conferences; NDA"],
+   ["1.11c","Vendor evaluation and selection: weighted scoring, references, proof of concept, sole source"],
+   ["1.11d","Contracts and agreements: fixed price, time and materials, cost-reimbursable; SOW, MSA, MOU, PO, SLA"]]]
+ ]},
+ {n:2,title:"Project Life Cycle Phases",weight:30,objs:[
+  ["2.1","Explain the value of artifacts in the discovery/concept preparation phase for a project.",[
+   ["2.1a","The business case: problem or opportunity, alternatives, benefits, and recommendation"],
+   ["2.1b","Financial justification: ROI, NPV, IRR, payback period, and benefit-cost ratio"],
+   ["2.1c","Discovery inputs: current vs. future state, gap analysis, feasibility, existing contracts and vendor agreements"]]],
+  ["2.2","Given a scenario, perform activities during the project initiation phase.",[
+   ["2.2a","The project charter: purpose, high-level scope, authority of the PM, sponsor approval"],
+   ["2.2b","Objectives and success criteria (SMART), assumptions, constraints, and high-level risks"],
+   ["2.2c","Stakeholder identification and analysis: stakeholder register, power/interest grid, engagement"],
+   ["2.2d","Responsibility assignment, access requirements, and the kickoff meeting"]]],
+  ["2.3","Given a scenario, perform activities during the project planning phase.",[
+   ["2.3a","Scope definition: scope statement, WBS, WBS dictionary, work packages, and the backlog"],
+   ["2.3b","Schedule and resource planning: activity lists, RACI, resource calendars, and cadences"],
+   ["2.3c","Budgeting: cost estimates, cost baseline, CapEx vs. OpEx, contingency and management reserves"],
+   ["2.3d","Subsidiary plans: communication, quality, risk, procurement, and transition/release plans"]]],
+  ["2.4","Given a scenario, perform activities during the project execution phase.",[
+   ["2.4a","Directing work: executing tasks, monitoring progress, status meetings, and tracking/reporting"],
+   ["2.4b","Managing vendors and updating the budget and timeline during execution"],
+   ["2.4c","Conflict management: collaborating, compromising, smoothing, forcing, avoiding"],
+   ["2.4d","Phase-gate reviews and organizational change management (training, adoption, readiness)"]]],
+  ["2.5","Explain the importance of activities performed during the closing phase.",[
+   ["2.5a","Deliverable validation, customer acceptance, and project sign-off"],
+   ["2.5b","Contract closure, access removal, resource release, and budget reconciliation"],
+   ["2.5c","Closure meeting, closeout report, lessons learned, stakeholder feedback, archival, and celebration"]]]
+ ]},
+ {n:3,title:"Tools and Documentation",weight:19,objs:[
+  ["3.1","Given a scenario, use the appropriate tools throughout the project life cycle.",[
+   ["3.1a","Scheduling charts: Gantt charts, PERT charts, milestone charts, and network diagrams"],
+   ["3.1b","Logs and registers: risk register, issue log, change log, decision log, action items, defect log"],
+   ["3.1c","Dashboards, status reports, and RACI/responsibility charts"],
+   ["3.1d","Task boards and Kanban boards: columns, WIP limits, and visual workflow management"]]],
+  ["3.2","Compare and contrast various project management productivity tools.",[
+   ["3.2a","Communication tools: email, chat/instant messaging, video conferencing, calendaring"],
+   ["3.2b","Collaboration and document tools: file sharing, wikis, real-time co-editing, version control"],
+   ["3.2c","Scheduling, ticketing, and project management software; cloud vs. on-premises tools"]]],
+  ["3.3","Given a scenario, analyze quality and performance charts to inform project decisions.",[
+   ["3.3a","Pareto charts and histograms: frequency, the 80/20 rule, and prioritizing defects"],
+   ["3.3b","Fishbone (Ishikawa) diagrams, scatter diagrams, and flowcharts"],
+   ["3.3c","Control charts and run charts: control limits, trends, and out-of-control signals"],
+   ["3.3d","Burndown, burnup, and velocity charts; decision trees"]]]
+ ]},
+ {n:4,title:"Basics of IT and Governance",weight:18,objs:[
+  ["4.1","Summarize basic environmental, social, and governance (ESG) factors related to project management activities.",[
+   ["4.1a","Environmental factors: sustainability, energy use, e-waste, green IT"],
+   ["4.1b","Social factors: community impact, workforce, accessibility; company vision, mission, and values"],
+   ["4.1c","Governance factors: ethics, transparency, regulations, and brand reputation"]]],
+  ["4.2","Explain relevant compliance and privacy considerations impacting project management.",[
+   ["4.2a","Privacy regulations: PII, PHI, GDPR, HIPAA, CCPA; consent and data subject rights"],
+   ["4.2b","Industry and corporate compliance: PCI DSS, SOX, legal holds, corporate IT policies, branding restrictions"],
+   ["4.2c","Records management: data retention, data sovereignty, confidentiality, and secure disposal"]]],
+  ["4.3","Explain relevant information security concepts impacting project management concepts.",[
+   ["4.3a","Physical and operational security: badges, locks, cameras; background checks, least privilege, separation of duties"],
+   ["4.3b","Digital security: MFA, encryption, firewalls, patching, secure remote access"],
+   ["4.3c","Data security: classification, DLP, backups, and protecting sensitive project data"]]],
+  ["4.4","Explain operational change-control processes during an IT project.",[
+   ["4.4a","IT infrastructure change control: change advisory board, maintenance windows, change freezes, rollback plans"],
+   ["4.4b","Software change control: version control, environments (development, test, staging, production), tiered architecture"],
+   ["4.4c","CI/CD pipelines, release management, deployment approvals, and customer notifications"]]],
+  ["4.5","Summarize basic IT concepts relevant to IT project management.",[
+   ["4.5a","Infrastructure: servers, networks, storage, virtualization, and data centers"],
+   ["4.5b","Cloud service models (IaaS, PaaS, SaaS) and deployment models (public, private, hybrid)"],
+   ["4.5c","Software basics: operating systems, applications, databases, APIs, integration, and licensing"]]]
+ ]}
+];
+const PROJ_NODE = {};
+PROJ_UNITS.forEach(u => u.objs.forEach(([oid, ot, subs]) => {
+  PROJ_NODE[oid] = {id:oid, title:ot, unit:u, isObj:true, subs:subs.map(s=>s[0])};
+  subs.forEach(([sid, st]) => { PROJ_NODE[sid] = {id:sid, title:st, unit:u, obj:oid, isObj:false}; });
+}));
+const projUnitIds = u => u.objs.flatMap(([oid,,subs]) => subs.map(s=>s[0]));
+const toHashP = id => "pjs-" + id.replace(/\./g,"-");
+const fromHashP = h => h.slice(4).replace(/-/, ".");
 
 /* ---------- CompTIA Security+ (SY0-701) ---------- */
 const SECPLUS_UNITS = [
@@ -1595,7 +2105,7 @@ async function viewAplusCore(core){
         <p>Build fun, ungraded activities from any ${C.label} objectives you choose. Nothing is sent to your instructor.</p>
         <div class="specs"><span>Matching</span><span>Drop-down</span><span>Fill in the blank</span><span>Crossword</span><span>Crack the Phrase</span></div></div>
       <a class="btn btn-primary" href="#quest-${C.ds}">Start a quest</a>
-    </div>
+    </div>${pbqCard(C.ds, 25, "Each domain exam starts with one PBQ and the full practice exam starts with three, like the real exam.")}
     <h2 class="section-title">Domains</h2>
     <div class="units">
       ${units.map(u => { const ids = apUnitIds(u); const rdy = ids.filter(id=>idx[id]).length; return `
@@ -1606,9 +2116,10 @@ async function viewAplusCore(core){
       </a>`; }).join("")}
     </div>
   </section>`;
+  addUnitTicks(APLUS_UNITS[C.core], u => C.lockPre + "-" + u.n, C.label);
   const fb = document.getElementById("apFullBtn");
   if (fb) fb.onclick = () => startExamForm({kind:"full", lock:C.lockPre+"-full", dataset:C.ds, nav:C.nav, title:`Full Practice ${C.label} Exam`,
-    ids:allIds, n:APLUS_SIZES.full, minutes:APLUS_SIZES.fullMinutes, back:"#"+C.hash, picker:(ids,n)=>pickAplusFull(core,n)});
+    ids:allIds, n:APLUS_SIZES.full, minutes:APLUS_SIZES.fullMinutes, back:"#"+C.hash, picker:pbqExamPicker(C.ds, APLUS_UNITS[core].map(u => u.n), 3, (ids,n)=>pickAplusFull(core,n))});
 }
 async function viewAplusUnit(core, n){
   const C = APLUS_CORE[core]; setNav(C.nav);
@@ -1633,7 +2144,7 @@ async function viewAplusUnit(core, n){
   </section>`;
   const ub = document.getElementById("apUnitBtn");
   if (ub) ub.onclick = () => startExamForm({kind:"unit", lock:`${C.lockPre}-unit-${n}`, dataset:C.ds, nav:C.nav, title:`${C.label} · Practice Domain ${n} Exam: ${u.title}`,
-    ids, n:APLUS_SIZES.unit, minutes:APLUS_SIZES.unitMinutes, back:`#${C.lockPre}-${n}`, balanced:true});
+    ids, n:APLUS_SIZES.unit, minutes:APLUS_SIZES.unitMinutes, back:`#${C.lockPre}-${n}`, balanced:true, picker:pbqExamPicker(C.ds, [n], 1, pickBalanced)});
 }
 async function viewAplusSub(id){
   const node = APLUS_NODE[id], C = APLUS_CORE[node.core], u = node.unit; setNav(C.nav);
@@ -1755,6 +2266,7 @@ function gradePbq(q, a){
 function areaInfo(src, ds){
   if (APLUS_NODE[src] && (ds === "ap1" || ds === "ap2")){ const n = APLUS_NODE[src]; return {code:`${APLUS_CORE[n.core].label} ${n.code}`, title:n.title, href:"#"+toHashA(src)}; }
   if (ds === "sec" && SEC_NODE[src]) return {code:src, title:SEC_NODE[src].title, href:"#"+toHashS(src)};
+  if (ds === "proj" && PROJ_NODE[src]) return {code:src, title:PROJ_NODE[src].title, href:"#"+toHashP(src)};
   if (ds === "tech" && TECH_NODE[src]) return {code:src, title:TECH_NODE[src].title, href:"#"+toHashT(src)};
   if (NODE[src]) return {code:src, title:NODE[src].title, href:"#"+toHash(src)};
   return {code:src, title:"", href:""};
@@ -1766,12 +2278,22 @@ const $app = document.getElementById("app");
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shuffle = a => { for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
 const LETTERS = "ABCDEFGH";
+/* Date and time of an attempt, always in the class's time zone (Eastern) */
+function fmtWhen(ts){
+  const d = new Date(ts); if (isNaN(d)) return String(ts);
+  const day = d.toLocaleDateString("en-US",{timeZone:"America/New_York", weekday:"short", month:"short", day:"numeric", year:"numeric"});
+  const time = d.toLocaleTimeString("en-US",{timeZone:"America/New_York", hour:"numeric", minute:"2-digit"});
+  return day + " · " + time;
+}
 const fmtTime = s => { s=Math.max(0,Math.round(s)); const h=Math.floor(s/3600), m=Math.floor(s%3600/60), x=s%60; return (h? h+":"+String(m).padStart(2,"0") : String(m)) + ":" + String(x).padStart(2,"0"); };
 
-let INDEX = null, TECH_INDEX = null, SEC_INDEX = null, APLUS_INDEX = null;
+let INDEX = null, TECH_INDEX = null, SEC_INDEX = null, APLUS_INDEX = null, PROJ_INDEX = null;
 const bankCache = {};
-const DSDIR = { net:"data", tech:"data-tech", sec:"data-sec", ap1:"data-aplus", ap2:"data-aplus" };
+const DSDIR = { net:"data", tech:"data-tech", sec:"data-sec", ap1:"data-aplus", ap2:"data-aplus", proj:"data-proj" };
 async function loadIndexFor(ds){
+  if (ds === "proj"){ if (PROJ_INDEX) return PROJ_INDEX;
+    try { const r = await fetch("data-proj/index.json", {cache:"no-cache"}); PROJ_INDEX = r.ok ? await r.json() : {}; } catch(e){ PROJ_INDEX = {}; }
+    return PROJ_INDEX; }
   if (ds === "tech"){ if (TECH_INDEX) return TECH_INDEX;
     try { const r = await fetch("data-tech/index.json", {cache:"no-cache"}); TECH_INDEX = r.ok ? await r.json() : {}; } catch(e){ TECH_INDEX = {}; }
     return TECH_INDEX; }
@@ -1789,6 +2311,7 @@ async function loadIndex(){ return loadIndexFor("net"); }
 async function loadBank(id, ds){
   ds = ds || "net"; const key = ds + ":" + id;
   if (bankCache[key]) return bankCache[key];
+  if (AUTH === false && !isPublicId(id)){ viewLoginGate(location.hash.slice(1)); throw new Error("login required"); }
   const r = await fetch(DSDIR[ds] + "/" + id + ".json");
   if (!r.ok) throw new Error("bank " + id);
   const rows = await r.json();
@@ -1819,7 +2342,9 @@ function makeQuestion(item){
   if (raw && !Array.isArray(raw) && typeof raw === "object"){
     const opts = (raw.correct||[]).map(t=>({t,ok:true})).concat((raw.wrong||[]).map(t=>({t,ok:false})));
     shuffle(opts);
-    return {q:raw.q, opts:opts.map(o=>o.t), ansSet:opts.map((o,i)=>o.ok?i:-1).filter(i=>i>=0), multi:true, src:item.src};
+    const e = raw.e || raw.ex || "";
+    if ((raw.correct||[]).length === 1) return {q:raw.q, opts:opts.map(o=>o.t), ans:opts.findIndex(o=>o.ok), multi:false, src:item.src, e};
+    return {q:raw.q, opts:opts.map(o=>o.t), ansSet:opts.map((o,i)=>o.ok?i:-1).filter(i=>i>=0), multi:true, need:raw.correct.length, src:item.src, e};
   }
   // Single-answer question: [question, correct, wrong, wrong, wrong]
   const opts = raw.slice(1).map((t,i) => ({t, ok:i===0}));
@@ -1860,25 +2385,128 @@ async function pickBalanced(ids, n, ds){
   return shuffle(final).slice(0, n).map(makeQuestion);
 }
 
+
+/* ---------- Login gate: signed-out visitors get Unit 1.1 only ----------
+   Cloudflare Access locks every file except the Unit 1.1 files (see DEPLOY.md).
+   signin/check.json is locked, so fetching it tells us whether this browser has
+   an Access session. Off Cloudflare (GitHub Pages, local testing) the file just
+   loads, so the site behaves as before. */
+let AUTH = null;
+async function checkAuth(){
+  if (AUTH !== null) return AUTH;
+  try {
+    const r = await fetch("signin/check.json", {redirect:"manual", cache:"no-store"});
+    AUTH = !(r.type === "opaqueredirect" || r.status === 0 || r.status === 401 || r.status === 403);
+  } catch(e){ AUTH = true; }
+  return AUTH;
+}
+const isPublicId = id => id === "1.1" || /^c[12]-1-1$/.test(id || "");
+const GATE_OPEN = ["", "home", "signin", "progress", "dashboard", "netplus", "techplus", "secplus", "aplus1", "aplus2",
+  "quest", "quest-net", "quest-tech", "quest-sec", "quest-ap1", "quest-ap2", "other", "resources", "videos",
+  "unit-1", "tech-1", "sec-1", "ap1-1", "ap2-1", "projplus", "quest-proj", "prj-1", "certs", "aplus", "learning"];
+function isPublicRoute(h){
+  if (GATE_OPEN.includes(h) || /^practice/.test(h)) return true;
+  if (h.startsWith("su-")) return isPublicId(fromHash(h));
+  if (h.startsWith("tps-")) return isPublicId(fromHashT(h));
+  if (h.startsWith("scs-")) return isPublicId(fromHashS(h));
+  if (h.startsWith("apq-")) return isPublicId(fromHashA(h));
+  if (h.startsWith("pjs-")) return isPublicId(fromHashP(h));
+  return false;
+}
+/* Which certification a page belongs to, for the nav highlight and the "back" link */
+function gateCert(h){
+  h = h || "";
+  if (/^(tech|tps-|techplus|quest-tech)/.test(h)) return {nav:"techplus", back:"#tech-1"};
+  if (/^(sec|scs-|secplus|quest-sec)/.test(h)) return {nav:"secplus", back:"#sec-1"};
+  if (/^(prj-|pjs-|projplus|quest-proj)/.test(h)) return {nav:"projplus", back:"#prj-1"};
+  if (/^(ap2|aplus2|quest-ap2)/.test(h)) return {nav:"aplus2", back:"#ap2-1"};
+  if (/^(ap1|apq-|aplus1|quest-ap1)/.test(h)) return {nav:"aplus1", back:"#ap1-1"};
+  if (/^quest/.test(h)) return {nav:"quest", back:"#unit-1"};
+  return {nav:"netplus", back:"#unit-1"};
+}
+/* Knowledge Quest while signed out: only Unit 1.1 banks can be picked */
+function lockQuestScope(){
+  const scope = $app.querySelector(".quest-scope"); if (!scope) return;
+  scope.querySelectorAll("input.qsub").forEach(inp => {
+    if (isPublicId(inp.value)) return;
+    const lab = inp.closest(".qsub-item"); if (!lab) return;
+    const b = document.createElement("button");
+    b.type = "button"; b.className = lab.className + " q-locked";
+    inp.remove(); b.innerHTML = lab.innerHTML + `<span class="lock-pill" aria-hidden="true">🔒</span>`;
+    b.setAttribute("aria-label", (lab.textContent || "").trim() + " (log in to unlock)");
+    b.onclick = () => viewLoginGate(location.hash.slice(1));
+    lab.replaceWith(b);
+  });
+  scope.querySelectorAll(".qunit").forEach(u => {
+    if (!u.querySelector("input.qsub")){ const all = u.querySelector(".qunit-all"); if (all){ all.disabled = true; all.setAttribute("aria-label","Locked: log in to unlock"); } }
+  });
+  const note = document.createElement("div");
+  note.className = "notice gate-note";
+  note.innerHTML = `Free preview: Unit 1.1 activities are open to everyone. <a href="#" id="gateNoteLink">Log in</a> to unlock every unit.`;
+  const build = $app.querySelector(".qbuild"); if (build) build.parentNode.insertBefore(note, build);
+  const l = document.getElementById("gateNoteLink"); if (l) l.onclick = (e) => { e.preventDefault(); viewLoginGate(location.hash.slice(1)); };
+}
+function viewLoginGate(h){
+  const gc = gateCert(h);
+  setNav(gc.nav);
+  const back = gc.back;
+  const next = encodeURIComponent("#" + (h || "home"));
+  const nodes = ["1.1","1.2","1.3","1.4","1.5","Exam"];
+  $app.innerHTML = `
+  <section class="gate" aria-labelledby="gateTitle">
+    <div class="gate-bg" aria-hidden="true"><span class="gate-stars"></span><span class="gate-glow g1"></span><span class="gate-glow g2"></span><span class="gate-grid"></span></div>
+    <div class="gate-card">
+      <span class="gate-badge"><span class="dot" aria-hidden="true"></span>Free preview: Unit 1.1</span>
+      <div class="gate-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 5 9 14v15c0 15 10 25 23 30 13-5 23-15 23-30V14L32 5Z"/><rect x="22" y="29" width="20" height="15" rx="3"/><path d="M26 29v-5a6 6 0 0 1 12 0v5"/><circle cx="32" cy="36" r="2"/><path d="M32 38v3"/></svg></div>
+      <h1 id="gateTitle">Ready for the next mission?</h1>
+      <p class="lead">Unit 1.1 is open to everyone. Sign in with your authorized email to unlock every unit, practice exam, PBQ and Knowledge Quest, and to save your progress.</p>
+      <div class="gate-track" role="img" aria-label="Your journey: Unit 1.1 open, later units and exams locked">
+        ${nodes.map((n,i) => `<span class="n${i===0?" on":""}">${n==="Exam" ? "EXAM" : n}</span>${i < nodes.length-1 ? `<span class="bar${i===0?" lit":""}"></span>` : ""}`).join("")}
+      </div>
+      <a class="gate-btn" href="signin/?next=${next}">Log in <span aria-hidden="true">→</span></a><br>
+      <a class="gate-back" href="${back}">Back to Unit 1.1 practice</a>
+      <ul class="gate-steps" aria-label="How to log in">
+        <li><b>1</b><span>Enter your authorized email.</span></li>
+        <li><b>2</b><span>Type the PIN we email you.</span></li>
+        <li><b>3</b><span>Pick up right where you left off.</span></li>
+      </ul>
+    </div>
+  </section>`;
+  const t = document.getElementById("gateTitle"); if (t){ t.setAttribute("tabindex","-1"); t.focus({preventScroll:true}); }
+}
+
 /* ---------- router ---------- */
 let quiz = null;
 window.addEventListener("hashchange", route);
-function setNav(key){
-  document.querySelectorAll(".nav a").forEach(a => { if (a.dataset.nav === key) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
-}
 async function route(){
+  await routeView();
+  const h = (location.hash || "#home").slice(1);
+  if (!quiz){ try { decorateCertPage(h); } catch(e){ console.error(e); } }
+  updateNavAuth();
+}
+async function routeView(){
   stopQuiz();
   const h = (location.hash || "#home").slice(1);
   window.scrollTo(0,0);
   await loadIndex();
   updateNavAuth();
+  await checkAuth();
+  if (AUTH === false && !isPublicRoute(h)) return viewLoginGate(h);
   if (h === "home" || h === "") return viewHome();
+  if (h === "certs") return viewCatalog();
+  if (h === "aplus") return viewAplusLanding();
+  if (h === "learning") return viewLearning();
+  { const pm = h.match(/^practice(?:-(quick|quest|assess|exams|pbq))?(?:-(net|tech|sec|ap1|ap2|proj))?$/); if (pm) return viewPractice(pm[1], pm[2]); }
   if (h === "signin") return viewSignIn();
   if (h === "progress") return viewProgress();
   if (h === "dashboard") return viewInstructor();
   if (h === "netplus") return viewNetplus();
   if (h === "techplus") return viewTechplus();
   if (h === "secplus") return viewSecplus();
+  if (h === "projplus") return viewProjplus();
+  if (h === "quest-proj") return viewQuest("proj");
+  { const pm = h.match(/^prj-([1-4])$/); if (pm) return viewProjUnit(+pm[1]); }
+  if (h.startsWith("pjs-") && PROJ_NODE[fromHashP(h)]) return viewProjSub(fromHashP(h));
   if (h === "aplus1") return viewAplusCore("c1");
   if (h === "aplus2") return viewAplusCore("c2");
   if (h === "quest-ap1") return viewQuest("ap1");
@@ -1923,16 +2551,6 @@ const Student = {
   set(v){ try { sessionStorage.setItem("ctt_student", JSON.stringify(v)); } catch(e){} },
   clear(){ try { sessionStorage.removeItem("ctt_student"); } catch(e){} }
 };
-function updateNavAuth(){
-  const el = document.getElementById("navAuth"); if (!el) return;
-  const s = Student.get();
-  if (!CONFIG.apiEndpoint){ el.innerHTML = ""; return; }
-  el.innerHTML = s
-    ? `<a href="#progress" data-nav="progress">My Progress</a><a href="#" id="signoutLink">Sign out</a>`
-    : `<a href="#signin" data-nav="signin">Student sign in</a>`;
-  const so = document.getElementById("signoutLink");
-  if (so) so.onclick = (e) => { e.preventDefault(); Student.clear(); updateNavAuth(); location.hash = "#home"; };
-}
 function viewSignIn(intent){
   setNav("signin");
   const back = intent || "#progress";
@@ -1993,38 +2611,6 @@ function viewFirstLogin(back, msg){
     if (r.ok){ Student.set({token:r.token, id:r.id, name:r.name}); updateNavAuth(); location.hash = (back && back !== "#signin") ? back : "#progress"; }
     else note(r.error || "Could not set up your PIN.");
   });
-}
-async function viewProgress(){
-  setNav("progress");
-  const s = Student.get();
-  if (!s) return viewSignIn("#progress");
-  $app.innerHTML = `<section class="wrap page"><div class="pagehead"><span class="eyebrow">Your progress</span><h1>${esc(s.name || "My progress")}</h1><p>Loading your results…</p></div></section>`;
-  const r = await api("progress", {token:s.token});
-  if (!r.ok){
-    if (r.error === "notset"){ $app.querySelector(".pagehead p").textContent = "The accounts backend is not connected yet."; return; }
-    Student.clear(); updateNavAuth(); return viewSignIn("#progress");
-  }
-  const p = r.progress, ov = p.overall;
-  const rows = p.units.map(u => {
-    const pct = u.subTotal ? Math.round(u.subPassed / u.subTotal * 100) : 0;
-    return `<div class="prow"><div class="pmeta"><b>Unit ${esc(u.unit)}</b><span>${esc(u.title)}</span></div>
-      <div class="pbar"><i style="width:${pct}%"></i></div>
-      <div class="pnum"><b>${u.subPassed}</b><span>/${u.subTotal} passed</span></div></div>`;
-  }).join("");
-  $app.innerHTML = `
-  <section class="wrap page">
-    <div class="pagehead"><span class="eyebrow">Your progress</span><h1>${esc(s.name || "My progress")}</h1><p>Student ID ${esc(s.id)}</p></div>
-    <div class="pstats">
-      <div class="statbox"><span class="snum">${ov.avgGraded}%</span><span class="slab">Graded average</span></div>
-      <div class="statbox"><span class="snum">${ov.subPassed}<small>/${ov.subTotal}</small></span><span class="slab">Sub-units passed</span></div>
-      <div class="statbox"><span class="snum">${ov.gradedAttempts}</span><span class="slab">Graded tests taken</span></div>
-      <div class="statbox"><span class="snum">${fmtMin(r.weekMinutes||0)}</span><span class="slab">Time this week</span></div>
-    </div>
-    <div class="card" style="padding:4px 18px">${rows}</div>
-    ${(r.week && r.week.length) ? `<h2 class="units-h">Time on site this week</h2>
-      <div class="card" style="padding:14px 18px 16px">${colChart(r.week)}</div>` : ""}
-    <div class="row" style="margin-top:18px"><a class="btn btn-primary" href="#netplus">Go to practice</a></div>
-  </section>`;
 }
 async function saveToBackend(z){
   const s = Student.get(); if (!s) return "notset";
@@ -2238,6 +2824,7 @@ async function renderDashboard(){
     {title:"Tech+ · FC0-U71", keys:[["tech-unit-1","Unit 1"],["tech-unit-2","Unit 2"],["tech-unit-3","Unit 3"],["tech-unit-4","Unit 4"],["tech-unit-5","Unit 5"],["tech-unit-6","Unit 6"],["tech-full","Full exam"]]},
     {title:"Security+ · SY0-701", keys:[["sec-unit-1","Domain 1"],["sec-unit-2","Domain 2"],["sec-unit-3","Domain 3"],["sec-unit-4","Domain 4"],["sec-unit-5","Domain 5"],["sec-full","Full exam"]]},
     {title:"A+ Core 1 · 220-1201", keys:[["ap1-unit-1","Domain 1"],["ap1-unit-2","Domain 2"],["ap1-unit-3","Domain 3"],["ap1-unit-4","Domain 4"],["ap1-unit-5","Domain 5"],["ap1-full","Full exam"]]},
+    {title:"Project+ · PK0-005", keys:[["proj-unit-1","Domain 1"],["proj-unit-2","Domain 2"],["proj-unit-3","Domain 3"],["proj-unit-4","Domain 4"],["proj-full","Full exam"]]},
     {title:"A+ Core 2 · 220-1202", keys:[["ap2-unit-1","Domain 1"],["ap2-unit-2","Domain 2"],["ap2-unit-3","Domain 3"],["ap2-unit-4","Domain 4"],["ap2-full","Full exam"]]}
   ];
   function genPw(){ const w=["lan","dns","arp","tcp","osi","acl","poe","vpn","nat","mac","cpu","ram","bit","sql","dev","app","usb","ssd","key","sys"], sy="!@#$%&*?"; const r=a=>a[Math.floor(Math.random()*a.length)]; let p=r(w); for(let i=0;i<3;i++) p+=Math.floor(Math.random()*10); return p+r(sy); }
@@ -2290,7 +2877,13 @@ async function renderDashboard(){
     const pr = r.progress, ov = pr.overall;
     const bars = pr.units.map(u => { const pc = u.subTotal ? Math.round(u.subPassed/u.subTotal*100) : 0;
       return `<div class="ds-urow"><div><b>Unit ${esc(u.unit)}</b></div><div class="ds-bar"><i style="width:${pc}%"></i></div><div style="text-align:right"><b>${u.subPassed}</b><span class="ds-mini">/${u.subTotal}</span></div></div>`; }).join("");
-    const recent = (r.recent||[]).map(a => `<div class="ds-att"><span>${esc(a.title || a.subunit || a.kind)}</span><span style="display:flex;align-items:center;gap:10px"><span class="ds-pill ${a.passed?'good':'low'}" style="font-size:11px">${a.percent}% ${a.passed?'Pass':'Retake'}</span>${a.attemptId ? `<button class="btn btn-ghost btn-sm" data-report="${esc(a.attemptId)}">View / PDF</button>` : ''}</span></div>`).join("") || '<div class="ds-mini">No attempts yet.</div>';
+    const subsOf = a => a.subunit ? String(a.subunit).split("+").join(", ") : "";
+    const recent = (r.recent||[]).map((a, ix) => {
+      const ts = a.ts || a.finished || a.timestamp || a.date || "";
+      const subs = subsOf(a);
+      const name = (a.kind === "graded" && subs) ? "Graded test" : (a.title || subs || a.kind);
+      const showSubs = (a.kind === "graded" && subs) ? `<span class="ds-subs">${esc(subs)}</span>` : "";
+      return `<div class="ds-att"><span class="ds-att-main"><span>${esc(name)}</span>${showSubs}<span class="ds-when" id="dsWhen${ix}">${ts ? esc(fmtWhen(ts)) : (a.attemptId ? "…" : "Date not recorded")}</span></span><span style="display:flex;align-items:center;gap:10px"><span class="ds-pill ${a.passed?'good':'low'}" style="font-size:11px">${a.percent}% ${a.passed?'Pass':'Retake'}</span>${a.attemptId ? `<button class="btn btn-ghost btn-sm" data-report="${esc(a.attemptId)}">View / PDF</button>` : ''}</span></div>`; }).join("") || '<div class="ds-mini">No attempts yet.</div>';
     d.innerHTML = `<div class="ds-dstats">
       <div><div class="ds-mini">Graded avg</div><div style="font-size:22px;font-weight:800">${ov.avgGraded}%</div></div>
       <div><div class="ds-mini">Sub-units passed</div><div style="font-size:22px;font-weight:800">${ov.subPassed}<span class="ds-mini">/${ov.subTotal}</span></div></div>
@@ -2300,6 +2893,16 @@ async function renderDashboard(){
         <div class="ds-card" style="padding:12px 14px 14px">${colChart(r.daily)}</div>` : ""}
       <h3 style="font-size:15px;margin:16px 0 6px">Recent attempts</h3>${recent}`;
     d.querySelectorAll("[data-report]").forEach(b => b.onclick = () => openAttemptReport(b.getAttribute("data-report")));
+    // Older backends don't send a date with each recent attempt: look it up from the attempt's saved report
+    const want = pick.value;
+    (r.recent||[]).forEach((a, ix) => {
+      if (a.ts || a.finished || a.timestamp || a.date || !a.attemptId) return;
+      api("attemptReport", {token: it.token, attemptId: a.attemptId}).then(rr => {
+        if (pick.value !== want) return;
+        const el = document.getElementById("dsWhen" + ix); if (!el) return;
+        el.textContent = (rr && rr.ok && rr.summary && rr.summary.ts) ? fmtWhen(rr.summary.ts) : "Date not recorded";
+      }).catch(() => { const el = document.getElementById("dsWhen" + ix); if (el) el.textContent = "Date not recorded"; });
+    });
   }
   pick.onchange = loadDetail; if (studs.length) loadDetail();
 }
@@ -2375,7 +2978,7 @@ function dsExportCsv(studs){
       uv[1]||"0/0", uv[2]||"0/0", uv[3]||"0/0", uv[4]||"0/0", uv[5]||"0/0", s.weekMinutes||0].map(csvCell).join(","));
   });
   const stamp = new Date().toISOString().slice(0,10);
-  const blob = new Blob(["﻿"+lines.join("\r\n")], {type:"text/csv;charset=utf-8"});
+  const blob = new Blob([""+lines.join("\r\n")], {type:"text/csv;charset=utf-8"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
   a.download = "CTT_Class_Progress_"+stamp+".csv"; document.body.appendChild(a); a.click();
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
@@ -2416,30 +3019,85 @@ function printClassReport(studs, meta){
 }
 
 /* ---------- views ---------- */
-function viewHome(){
-  setNav("home");
-  $app.innerHTML = `
-  <section class="hero" aria-labelledby="hero-title">
-    <canvas id="net" aria-hidden="true"></canvas>
-    <div class="wrap">
-      <div class="status"><span><i class="led"></i>LINK UP · 1000 Mbps · FULL DUPLEX</span><span><i class="led amber"></i>ACT</span><span>BAMBERG JOB CORPS CENTER</span></div>
-      <h1 id="hero-title">Computer Technology <span>Trade Program</span></h1>
-      <p class="sub">Practice for your CompTIA certification exams, one objective at a time.</p>
-      <div class="cta"><a class="btn btn-primary" href="#netplus">Start Network+</a><a class="btn btn-primary" href="#techplus">Start Tech+</a><a class="btn btn-primary" href="#aplus1">Start A+</a><a class="btn btn-ghost" href="#resources">Study resources</a></div>
-    </div>
-  </section>
-  <section class="wrap page">
-    <div class="home-grid">
-      <a class="tile" href="#netplus"><span class="eyebrow">N10-009</span><h3>Network+ Certification</h3><p>Practice by unit and sub-unit, take graded tests, and sit timed unit and full practice exams.</p><span class="go">Open Network+ →</span></a>
-      <a class="tile" href="#techplus"><span class="eyebrow">FC0-U71</span><h3>Tech+ Certification</h3><p>Practice by unit and sub-unit, take graded tests, and sit timed unit and full practice exams.</p><span class="go">Open Tech+ →</span></a>
-      <a class="tile" href="#aplus1"><span class="eyebrow">220-1201</span><h3>A+ Core 1</h3><p>Hardware, mobile devices, networking, cloud, and troubleshooting — with picture questions and performance-based tasks.</p><span class="go">Open A+ Core 1 →</span></a>
-      <a class="tile" href="#aplus2"><span class="eyebrow">220-1202</span><h3>A+ Core 2</h3><p>Operating systems, security, software troubleshooting, and operational procedures.</p><span class="go">Open A+ Core 2 →</span></a>
-      <a class="tile" href="#secplus"><span class="eyebrow">SY0-701</span><h3>Security+ Certification</h3><p>Practice each objective and sit timed domain and full practice exams.</p><span class="go">Open Security+ →</span></a>
-      <a class="tile" href="#other"><span class="eyebrow">Pathway</span><h3>Other Certifications</h3><p>How Tech+, A+, Network+, and Security+ fit together along the CompTIA pathway.</p><span class="go">See certifications →</span></a>
-      <a class="tile" href="#resources"><span class="eyebrow">Reference</span><h3>Resources</h3><p>Port and protocol table, OSI model reference, and trusted free study sites.</p><span class="go">Open resources →</span></a>
-    </div>
-  </section>`;
-  startNetCanvas();
+
+/* ---------- Unit exam ticks + exam readiness (signed-in students) ----------
+   Needs the backend's "progress" reply to include progress.unitExams:
+   [{unit:"1" (Network+), "tech-1" (Tech+), "sec-1" (Security+), "ap1-1" / "ap2-1" (A+ Core 1 / Core 2), best:86, passed:true, ts:"..."}, ...] */
+const TICK_SVG = {
+  pass: '<svg viewBox="0 0 40 40" role="img" aria-label="Unit exam passed"><circle cx="20" cy="20" r="19" fill="var(--good)"/><path d="M12 20.5l5.5 5.5L28.5 15" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  fail: '<svg viewBox="0 0 40 40" role="img" aria-label="Unit exam taken, not passed yet"><circle cx="20" cy="20" r="17.5" fill="var(--warn-soft)" stroke="var(--warn)" stroke-width="3"/><path d="M20 12v10" stroke="var(--warn)" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="28" r="2.2" fill="var(--warn)"/></svg>',
+  none: '<svg viewBox="0 0 40 40" role="img" aria-label="Unit exam not taken yet"><circle cx="20" cy="20" r="17.5" fill="none" stroke="var(--muted)" stroke-width="3" stroke-dasharray="5 4"/></svg>'
+};
+const NUM_WORD = ["zero","one","two","three","four","five","six","seven","eight"];
+async function addUnitTicks(units, keyOf, certName){
+  const stu = Student.get();
+  if (!stu || !CONFIG.apiEndpoint) return;
+  const box = $app.querySelector(".units"); if (!box) return;
+  const r = await api("progress", {token: stu.token});
+  if (!r.ok || !r.progress || !Array.isArray(r.progress.unitExams)) return;   // backend not updated yet: show nothing
+  if (!$app.contains(box)) return;                                            // student moved to another page
+  const byKey = {}; r.progress.unitExams.forEach(e => { byKey[String(e.unit)] = e; });
+  const st = units.map(u => { const e = byKey[keyOf(u)]; return {u, e, s: !e ? "none" : (e.passed ? "pass" : "fail")}; });
+  box.classList.add("has-ticks");
+  box.querySelectorAll(".unit-row").forEach((row, i) => {
+    const x = st[i]; if (!x) return;
+    row.classList.toggle("u-pass", x.s === "pass");
+    const ic = document.createElement("span"); ic.className = "ustat"; ic.innerHTML = TICK_SVG[x.s];
+    row.insertBefore(ic, row.firstChild);
+    const pill = document.createElement("span");
+    pill.className = "ustat-pill" + (x.s === "none" ? "" : " " + x.s);
+    pill.textContent = x.s === "none" ? "Unit exam not taken yet"
+      : (x.s === "pass" ? "Passed" : "Not passed yet") + " · best " + x.e.best + "%" + (x.e.ts ? " · " + fmtWhen(x.e.ts).split(" · ")[0].replace(/^\w+, /, "") : "");
+    const meta = row.querySelector(".unit-meta"); if (meta) meta.parentNode.appendChild(pill);
+  });
+  const n = units.length, passed = st.filter(x => x.s === "pass").length;
+  const cov = st.filter(x => x.s === "pass").reduce((a, x) => a + x.u.weight, 0);
+  const left = n - passed;
+  const card = document.createElement("section");
+  card.className = "ready-card"; card.setAttribute("aria-label", "Exam readiness");
+  card.innerHTML = `<div class="rh"><h2>Your exam readiness</h2><span class="rs"><b>${passed} of ${n}</b> unit exams passed · <b>${cov}%</b> of ${esc(certName)} exam content covered</span></div>
+    <div class="rbar" role="img" aria-label="${esc(st.map(x => "Unit " + x.u.n + " " + (x.s === "pass" ? "passed" : x.s === "fail" ? "not passed yet" : "not taken yet")).join("; "))}. Each part is sized by its share of the exam.">${st.map(x => `<i class="${x.s}" style="flex:${x.u.weight} 1 0"></i>`).join("")}</div>
+    <div class="rlab" aria-hidden="true">${st.map(x => `<span style="flex:${x.u.weight} 1 0">${x.u.n}.0<span class="rw"> · ${x.u.weight}%</span></span>`).join("")}</div>
+    <p class="mini" style="margin:0;color:var(--muted)">${left ? `Pass all ${NUM_WORD[n] || n} unit exams before taking the full practice exam — ${left} to go.` : `All unit exams passed — you're ready for the full practice exam.`}</p>
+    <div class="rlegend" aria-hidden="true"><span>${TICK_SVG.pass} Unit exam passed</span><span>${TICK_SVG.fail} Taken, not passed yet</span><span>${TICK_SVG.none} Not taken yet</span></div>`;
+  const head = $app.querySelector(".pagehead"); if (head) head.after(card);
+}
+
+/* ---------- Network+ performance-based questions (data/pbq.json) ----------
+   Matching items use the "cat" PBQ type and ordering items use "order", the same engine as A+. */
+let NET_PBQS = null;
+async function loadNetPBQs(){
+  if (NET_PBQS) return NET_PBQS;
+  try { const r = await fetch("data/pbq.json", {cache:"no-cache"}); NET_PBQS = r.ok ? await r.json() : []; } catch(e){ NET_PBQS = []; }
+  return NET_PBQS;
+}
+function netPbqQuestion(p){
+  const raw = p.type === "match" ? {t:"cat", q:p.q, buckets:p.choices, pairs:p.items, e:p.ex || ""}
+                                 : {t:"order", q:p.q, items:p.steps, e:p.ex || ""};
+  return makeQuestion({raw, src:p.obj});
+}
+/* Pick k PBQs, at most one per unit first, from the given units */
+async function pickNetPBQs(units, k){
+  const pool = shuffle((await loadNetPBQs()).filter(p => units.includes(p.unit)));
+  const out = [], used = new Set();
+  shuffle(units.slice()).forEach(u => { if (out.length >= k) return; const p = pool.find(x => x.unit === u && !used.has(x)); if (p){ out.push(p); used.add(p); } });
+  pool.forEach(p => { if (out.length < k && !used.has(p)){ out.push(p); used.add(p); } });
+  return out.map(netPbqQuestion);
+}
+/* Exam picker: PBQs open the exam (as on the real test), then regular questions */
+function netExamPicker(units, k, balanced){
+  return async (ids, n, ds) => {
+    let p = []; try { p = await pickNetPBQs(units, k); } catch(e){}
+    const qs = await (balanced ? pickBalanced : pickQuestions)(ids, n - p.length, ds);
+    return p.concat(qs);
+  };
+}
+async function startNetPbqPractice(){
+  if (AUTH === false) return viewLoginGate(location.hash.slice(1));
+  const all = await loadNetPBQs();
+  if (!all.length) return;
+  const qs = shuffle(all.slice()).slice(0, 5).map(netPbqQuestion);
+  beginQuiz({kind:"practice", title:"Network+ PBQ practice (5 tasks)", qs, back:"#netplus"});
 }
 
 function viewNetplus(){
@@ -2460,6 +3118,11 @@ function viewNetplus(){
         <div class="specs"><span>Matching</span><span>Drop-down</span><span>Fill in the blank</span><span>Crossword</span><span>Crack the Phrase</span></div></div>
       <a class="btn btn-primary" href="#quest-net">Start a quest</a>
     </div>
+    <div class="exam-card">
+      <div class="txt"><h2>Performance-based questions (PBQs)</h2><p>Hands-on matching and ordering tasks like the ones that open the real exam. Each unit exam starts with one PBQ and the full practice exam starts with three.</p>
+        <div class="specs"><span>27 PBQs</span><span>Matching and ordering</span><span>Ungraded practice</span></div></div>
+      <button class="btn btn-ghost" id="pbqBtn">Practice PBQs</button>
+    </div>
     <h2 class="section-title">Units</h2>
     <div class="units">
       ${UNITS.map(u => { const ids = unitIds(u); const ready = ids.filter(id=>INDEX[id]).length; return `
@@ -2470,7 +3133,9 @@ function viewNetplus(){
       </a>`; }).join("")}
     </div>
   </section>`;
-  document.getElementById("fullBtn").onclick = () => startExamForm({kind:"full", lock:"full", title:"Practice Network+ Exam", ids:UNITS.flatMap(unitIds), n:SIZES.full, minutes:SIZES.fullMinutes, back:"#netplus"});
+  addUnitTicks(UNITS, u => String(u.n), "Network+");
+  document.getElementById("fullBtn").onclick = () => startExamForm({kind:"full", lock:"full", title:"Practice Network+ Exam", ids:UNITS.flatMap(unitIds), n:SIZES.full, minutes:SIZES.fullMinutes, back:"#netplus", picker:netExamPicker([1,2,3,4,5], 3, false)});
+  document.getElementById("pbqBtn").onclick = startNetPbqPractice;
 }
 
 function viewUnit(n){
@@ -2506,7 +3171,7 @@ function viewUnit(n){
       <ul class="subs">${subs.map(([sid, st]) => `<li><a href="#${toHash(sid)}"><span class="code">${sid}</span><span class="t">${esc(st)}</span>${pill(sid)}</a></li>`).join("")}</ul>
     </div>`).join("")}
   </section>`;
-  document.getElementById("unitBtn").onclick = () => startExamForm({kind:"unit", lock:"unit-"+n, title:`Practice Unit ${n} Exam: ${u.title}`, ids, n:SIZES.unit, minutes:SIZES.unitMinutes, back:"#unit-"+n});
+  document.getElementById("unitBtn").onclick = () => startExamForm({kind:"unit", lock:"unit-"+n, title:`Practice Unit ${n} Exam: ${u.title}`, ids, n:SIZES.unit, minutes:SIZES.unitMinutes, back:"#unit-"+n, picker:netExamPicker([n], 1, false)});
   const boxes = Array.from($app.querySelectorAll(".gpick-item input"));
   const startBtn = document.getElementById("gradedBtn"), cnt = document.getElementById("gpickCount");
   let passedSet = new Set();
@@ -2571,9 +3236,9 @@ async function viewTechplus(){
   setNav("techplus");
   await loadIndexFor("tech");
   const idx = TECH_INDEX || {};
-  const total = Object.values(idx).reduce((a,b)=>a+b,0);
+  const total = bankTotal(idx, TECH_NODE);
   const allIds = TECH_UNITS.flatMap(techUnitIds);
-  const ready = allIds.filter(id => idx[id]).length;
+  const ready = allIds.filter(id => objCount(TECH_NODE, idx, id)).length;
   $app.innerHTML = `
   <section class="wrap page">
     <div class="pagehead"><span class="eyebrow">CompTIA Tech+ · FC0-U71</span><h1>Tech+ Certification</h1>
@@ -2588,7 +3253,7 @@ async function viewTechplus(){
         <p>Build fun, ungraded activities from any objectives or sub-units you choose. Nothing is sent to your instructor.</p>
         <div class="specs"><span>Matching</span><span>Drop-down</span><span>Fill in the blank</span><span>Crossword</span><span>Crack the Phrase</span></div></div>
       <a class="btn btn-primary" href="#quest-tech">Start a quest</a>
-    </div>
+    </div>${pbqCard("tech", 26, "The real Tech+ exam is multiple-choice only, so these are extra practice and are not added to Tech+ exams.")}
     <h2 class="section-title">Units</h2>
     <div class="units">
       ${TECH_UNITS.map(u => { const ids = techUnitIds(u); const rdy = ids.filter(id=>idx[id]).length; const nsub = u.objs.reduce((a,o)=>a+o[2].length,0); return `
@@ -2599,16 +3264,27 @@ async function viewTechplus(){
       </a>`; }).join("")}
     </div>
   </section>`;
+  addUnitTicks(TECH_UNITS, u => "tech-" + u.n, "Tech+");
   const fb = document.getElementById("techFullBtn");
   if (fb) fb.onclick = () => startExamForm({kind:"full", lock:"tech-full", dataset:"tech", title:"Full Practice Tech+ Exam", ids:allIds, n:SIZES.full, minutes:SIZES.fullMinutes, back:"#techplus"});
 }
+/* Objective review: own bank if it has one, otherwise mixed from its sub-units */
+const objCount = (NM, idx, id) => { if (idx[id]) return idx[id]; const nd = NM[id]; return nd && nd.isObj ? nd.subs.reduce((a, x) => a + (idx[x] || 0), 0) : 0; };
+async function pickObjOrSub(NM, idx, id, ds){
+  const nd = NM[id];
+  if (idx[id] || !nd || !nd.isObj) return pickQuestions([id], SIZES.subunit, ds);
+  return pickBalanced(nd.subs.filter(x => idx[x]), SIZES.subunit, ds);
+}
+/* Question totals: the 1.1 review banks of Tech+, Security+ and Project+ repeat sub-unit questions */
+const bankTotal = (idx, NM) => Object.entries(idx).reduce((a, [k, v]) => a + ((NM && NM[k] && NM[k].isObj) ? 0 : v), 0);
+
 async function viewTechUnit(n){
   setNav("techplus");
   await loadIndexFor("tech");
   const idx = TECH_INDEX || {};
-  const u = TECH_UNITS[n-1], ids = techUnitIds(u), ready = ids.filter(id=>idx[id]).length;
+  const u = TECH_UNITS[n-1], ids = techUnitIds(u), ready = ids.filter(id=>objCount(TECH_NODE, idx, id)).length;
   const nsub = u.objs.reduce((a,o)=>a+o[2].length,0);
-  const pill = id => idx[id] ? `<span class="pill ready">${idx[id]} Qs</span>` : `<span class="pill">Coming soon</span>`;
+  const pill = id => { const c = objCount(TECH_NODE, idx, id); return c ? `<span class="pill ready">${c} Qs</span>` : `<span class="pill">Coming soon</span>`; };
   $app.innerHTML = `
   <section class="wrap page">
     <div class="pagehead"><nav class="crumbs" aria-label="Breadcrumb"><a href="#techplus">Tech+</a><span>/</span><span>Unit ${n}</span></nav>
@@ -2631,13 +3307,13 @@ async function viewTechUnit(n){
 async function viewTechSub(id){
   setNav("techplus");
   await loadIndexFor("tech");
-  const node = TECH_NODE[id], u = node.unit, count = (TECH_INDEX || {})[id] || 0;
+  const node = TECH_NODE[id], u = node.unit, count = objCount(TECH_NODE, TECH_INDEX || {}, id), mixed = node.isObj && !(TECH_INDEX || {})[id];
   const label = `${id} ${node.title}`;
   $app.innerHTML = `
   <section class="wrap page">
     <div class="pagehead"><nav class="crumbs" aria-label="Breadcrumb"><a href="#techplus">Tech+</a><span>/</span><a href="#tech-${u.n}">Unit ${u.n}</a><span>/</span><span>${id}</span></nav>
       <span class="code">${id}</span><h1>${esc(node.title)}</h1>
-      <p>${count ? `${count} questions in this bank. Each attempt serves ${SIZES.subunit} at random, with answer order shuffled.` : ""}</p></div>
+      <p>${count ? (mixed ? `Mixed questions from all ${node.subs.length} sub-units of ${id} (${count} questions). Each attempt serves ${SIZES.subunit} at random.` : `${count} questions in this bank. Each attempt serves ${SIZES.subunit} at random, with answer order shuffled.`) : ""}</p></div>
     ${count ? `
     <div class="modes single">
       <div class="mode"><span class="eyebrow">Practice</span><h2>Practice set</h2>
@@ -2649,7 +3325,7 @@ async function viewTechSub(id){
   </section>`;
   if (!count) return;
   document.getElementById("practiceBtn").onclick = async () => {
-    const qs = await pickQuestions([id], SIZES.subunit, "tech");
+    const qs = await pickObjOrSub(TECH_NODE, TECH_INDEX || {}, id, "tech");
     beginQuiz({kind:"practice", title:label, qs, back:"#"+toHashT(id), ids:[id], dataset:"tech"});
   };
 }
@@ -2663,6 +3339,7 @@ if(!window.__questNavWired){ window.__questNavWired=true;
 function qCfg(ds){
   if (ds==="tech") return {ds:"tech", label:"Tech+", back:"#techplus", units:TECH_UNITS, idx:(TECH_INDEX||{}), nav:"techplus"};
   if (ds==="sec") return {ds:"sec", label:"Security+", back:"#secplus", units:SECPLUS_UNITS, idx:(SEC_INDEX||{}), nav:"secplus"};
+  if (ds==="proj") return {ds:"proj", label:"Project+", back:"#projplus", units:PROJ_UNITS, idx:(PROJ_INDEX||{}), nav:"projplus", unitWord:"Domain"};
   if (ds==="ap1" || ds==="ap2"){ const C = apCoreOfDs(ds);
     return {ds, label:C.label, back:"#"+C.hash, idx:(APLUS_INDEX||{}), nav:C.nav, unitWord:"Domain", codeOf:id => (APLUS_NODE[id]||{}).code || id,
       units:APLUS_UNITS[C.core].map(u => ({n:u.n, title:u.title, objs:u.objs.map(([id,,title]) => [id, title, []])}))}; }
@@ -2673,12 +3350,13 @@ function trimClue(s){ s=String(s); return s.length>120 ? s.slice(0,117)+"…" : 
 /* Global Knowledge Quest hub: choose a certification, then units/sub-units + activity */
 async function viewQuestHub(){
   setNav("quest");
-  await Promise.all([loadIndexFor("net"), loadIndexFor("tech"), loadIndexFor("sec"), loadIndexFor("ap1")]);
+  await Promise.all([loadIndexFor("net"), loadIndexFor("tech"), loadIndexFor("sec"), loadIndexFor("ap1"), loadIndexFor("proj")]);
   const apCount = core => Object.fromEntries(Object.entries(APLUS_INDEX||{}).filter(([k]) => k.startsWith(core+"-")));
   const certs = [
     {label:"Network+", code:"N10-009", href:"#quest-net", idx:(INDEX||{})},
     {label:"Tech+", code:"FC0-U71", href:"#quest-tech", idx:(TECH_INDEX||{})},
     {label:"Security+", code:"SY0-701", href:"#quest-sec", idx:(SEC_INDEX||{})},
+    {label:"Project+", code:"PK0-005", href:"#quest-proj", idx:(PROJ_INDEX||{})},
     {label:"A+ Core 1", code:"220-1201", href:"#quest-ap1", idx:apCount("c1")},
     {label:"A+ Core 2", code:"220-1202", href:"#quest-ap2", idx:apCount("c2")}
   ];
@@ -2688,9 +3366,10 @@ async function viewQuestHub(){
       <p>${rdy ? `${ready} question bank${ready>1?"s":""} ready to play.` : "Question banks coming soon."}</p>
       ${rdy ? `<a class="more" href="${c.href}">Choose units &amp; play →</a>` : `<span class="pill">Coming soon</span>`}</div>`;
   };
-  $app.innerHTML = `
+  $app.innerHTML = pband("brain", "Knowledge Quest", "Interactive learning activities. Test your knowledge with engaging, ungraded activities.", crumb([["Home","#home"],["Practice & Assessments","#practice"],["Knowledge Quest"]])) + `
   <section class="wrap page">
-    <div class="pagehead"><span class="eyebrow">Ungraded · just for learning</span><h1>Knowledge Quest</h1>
+    <h2 class="section-title" style="margin-top:0">Choose an activity type inside any certification</h2>${questTiles()}
+    <div class="pagehead" style="margin-top:22px"><span class="eyebrow">Ungraded · just for learning</span><h2 style="font-size:22px">How it works</h2>
       <p>Practice the key terms with matching, drop-down, fill-in-the-blank, crossword, and Crack the Phrase activities. Pick a certification, then choose the units or sub-units you want and an activity. Nothing here is graded — it is just for learning.</p></div>
     <h2 class="section-title">Choose a certification</h2>
     <div class="cards">${certs.map(card).join("")}</div>
@@ -2750,6 +3429,7 @@ async function viewQuest(ds){
     </div>` : `<div class="notice">No ${c.label} question banks are ready yet. Once banks are added, Knowledge Quest fills in automatically.</div>`}
     <p style="margin-top:24px"><a href="${c.back}">← Back to ${c.label}</a></p>
   </section>`;
+  if (AUTH === false) lockQuestScope();
   if(!anyReady) return;
   const subBoxes = Array.from($app.querySelectorAll(".qsub"));
   const unitBoxes = Array.from($app.querySelectorAll(".qunit-all"));
@@ -2782,7 +3462,7 @@ async function questPool(ids, ds){
     else return;
     if(!q || !answer) return;
     if(seen.has(q)) return; seen.add(q);
-    out.push({q:String(q), answer:String(answer), distractors:(distractors||[]).map(String), src:it.src, e:(raw && raw.e) ? String(raw.e) : ""});
+    out.push({q:String(q), answer:String(answer), distractors:(distractors||[]).map(String), src:it.src, e:(raw && (raw.e || raw.ex)) ? String(raw.e || raw.ex) : ""});
   });
   return out;
 }
@@ -3156,9 +3836,9 @@ async function viewSecplus(){
   setNav("secplus");
   await loadIndexFor("sec");
   const idx = SEC_INDEX || {};
-  const total = Object.values(idx).reduce((a,b)=>a+b,0);
+  const total = bankTotal(idx, SEC_NODE);
   const allIds = SECPLUS_UNITS.flatMap(secUnitIds);
-  const ready = allIds.filter(id => idx[id]).length;
+  const ready = allIds.filter(id => objCount(SEC_NODE, idx, id)).length;
   $app.innerHTML = `
   <section class="wrap page">
     <div class="pagehead"><span class="eyebrow">CompTIA Security+ · SY0-701</span><h1>Security+ Certification</h1>
@@ -3173,7 +3853,7 @@ async function viewSecplus(){
         <p>Build fun, ungraded activities from any domains or sub-units you choose. Nothing is sent to your instructor.</p>
         <div class="specs"><span>Matching</span><span>Drop-down</span><span>Fill in the blank</span><span>Crossword</span><span>Crack the Phrase</span></div></div>
       <a class="btn btn-primary" href="#quest-sec">Start a quest</a>
-    </div>
+    </div>${pbqCard("sec", 26, "Each domain exam starts with one PBQ and the full practice exam starts with three, like the real exam.")}
     <h2 class="section-title">Domains</h2>
     <div class="units">
       ${SECPLUS_UNITS.map(u => { const ids = secUnitIds(u); const rdy = ids.filter(id=>idx[id]).length; const nsub = u.objs.reduce((a,o)=>a+o[2].length,0); return `
@@ -3184,16 +3864,17 @@ async function viewSecplus(){
       </a>`; }).join("")}
     </div>
   </section>`;
+  addUnitTicks(SECPLUS_UNITS, u => "sec-" + u.n, "Security+");
   const fb = document.getElementById("secFullBtn");
-  if (fb) fb.onclick = () => startExamForm({kind:"full", lock:"sec-full", dataset:"sec", title:"Full Practice Security+ Exam", ids:allIds, n:SIZES.full, minutes:SIZES.fullMinutes, back:"#secplus"});
+  if (fb) fb.onclick = () => startExamForm({kind:"full", lock:"sec-full", dataset:"sec", title:"Full Practice Security+ Exam", ids:allIds, picker:pbqExamPicker("sec", [1,2,3,4,5], 3, pickQuestions), n:SIZES.full, minutes:SIZES.fullMinutes, back:"#secplus"});
 }
 async function viewSecUnit(n){
   setNav("secplus");
   await loadIndexFor("sec");
   const idx = SEC_INDEX || {};
-  const u = SECPLUS_UNITS[n-1], ids = secUnitIds(u), ready = ids.filter(id=>idx[id]).length;
+  const u = SECPLUS_UNITS[n-1], ids = secUnitIds(u), ready = ids.filter(id=>objCount(SEC_NODE, idx, id)).length;
   const nsub = u.objs.reduce((a,o)=>a+o[2].length,0);
-  const pill = id => idx[id] ? `<span class="pill ready">${idx[id]} Qs</span>` : `<span class="pill">Coming soon</span>`;
+  const pill = id => { const c = objCount(SEC_NODE, idx, id); return c ? `<span class="pill ready">${c} Qs</span>` : `<span class="pill">Coming soon</span>`; };
   $app.innerHTML = `
   <section class="wrap page">
     <div class="pagehead"><nav class="crumbs" aria-label="Breadcrumb"><a href="#secplus">Security+</a><span>/</span><span>Domain ${n}</span></nav>
@@ -3211,18 +3892,18 @@ async function viewSecUnit(n){
     </div>`).join("")}
   </section>`;
   const ub = document.getElementById("secUnitBtn");
-  if (ub) ub.onclick = () => startExamForm({kind:"unit", lock:"sec-unit-"+n, dataset:"sec", title:`Practice Domain ${n} Exam: ${u.title}`, ids, n:SIZES.unit, minutes:SIZES.unitMinutes, back:"#sec-"+n});
+  if (ub) ub.onclick = () => startExamForm({kind:"unit", lock:"sec-unit-"+n, dataset:"sec", title:`Practice Domain ${n} Exam: ${u.title}`, ids, picker:pbqExamPicker("sec", [n], 1, pickQuestions), n:SIZES.unit, minutes:SIZES.unitMinutes, back:"#sec-"+n});
 }
 async function viewSecSub(id){
   setNav("secplus");
   await loadIndexFor("sec");
-  const node = SEC_NODE[id], u = node.unit, count = (SEC_INDEX || {})[id] || 0;
+  const node = SEC_NODE[id], u = node.unit, count = objCount(SEC_NODE, SEC_INDEX || {}, id), mixed = node.isObj && !(SEC_INDEX || {})[id];
   const label = `${id} ${node.title}`;
   $app.innerHTML = `
   <section class="wrap page">
     <div class="pagehead"><nav class="crumbs" aria-label="Breadcrumb"><a href="#secplus">Security+</a><span>/</span><a href="#sec-${u.n}">Domain ${u.n}</a><span>/</span><span>${id}</span></nav>
       <span class="code">${id}${node.isObj? " · Objective review":""}</span><h1>${esc(node.title)}</h1>
-      <p>${count ? `${count} questions in this bank. Each attempt serves ${SIZES.subunit} at random, with answer order shuffled.` : ""}</p></div>
+      <p>${count ? (mixed ? `Mixed questions from all ${node.subs.length} sub-units of ${id} (${count} questions). Each attempt serves ${SIZES.subunit} at random.` : `${count} questions in this bank. Each attempt serves ${SIZES.subunit} at random, with answer order shuffled.`) : ""}</p></div>
     ${count ? `
     <div class="modes single">
       <div class="mode"><span class="eyebrow">Practice</span><h2>Practice set</h2>
@@ -3234,9 +3915,677 @@ async function viewSecSub(id){
   </section>`;
   if (!count) return;
   document.getElementById("practiceBtn").onclick = async () => {
-    const qs = await pickQuestions([id], SIZES.subunit, "sec");
+    const qs = await pickObjOrSub(SEC_NODE, SEC_INDEX || {}, id, "sec");
     beginQuiz({kind:"practice", title:label, qs, back:"#"+toHashS(id), ids:[id], dataset:"sec"});
   };
+}
+
+/* ---------- Project+ views ---------- */
+/* Full exam: questions per domain follow the exam weights (33/30/19/18), spread evenly across each domain's banks */
+async function projWeightedPicker(ids, n, ds){
+  const idx = await loadIndexFor("proj");
+  const doms = PROJ_UNITS.map(u => ({ids:projUnitIds(u).filter(id => idx[id]), w:u.weight})).filter(d => d.ids.length);
+  const wsum = doms.reduce((a,d)=>a+d.w,0); let left = n;
+  const counts = doms.map((d,i) => { const c = i === doms.length-1 ? left : Math.round(n*d.w/wsum); left -= c; return c; });
+  const parts = await Promise.all(doms.map((d,i) => pickBalanced(d.ids, counts[i], "proj")));
+  return shuffle(parts.flat()).slice(0, n);
+}
+const projCount = (idx, id) => { const nd = PROJ_NODE[id]; return nd && nd.isObj ? nd.subs.reduce((a,s)=>a+(idx[s]||0),0) : (idx[id]||0); };
+/* ---------- Project+ performance-based questions (data-proj/pbq.json) ----------
+   match -> "cat" (drag to categories), order -> "order", cfg -> drop-down fields. */
+let PROJ_PBQS = null;
+async function loadProjPBQs(){
+  if (PROJ_PBQS) return PROJ_PBQS;
+  try { const r = await fetch("data-proj/pbq.json", {cache:"no-cache"}); PROJ_PBQS = r.ok ? await r.json() : []; } catch(e){ PROJ_PBQS = []; }
+  return PROJ_PBQS;
+}
+function projPbqQuestion(p){
+  let raw;
+  if (p.type === "match") raw = {t:"cat", q:p.q, buckets:p.choices, pairs:p.items, e:p.ex || ""};
+  else if (p.type === "cfg") raw = {t:"cfg", q:p.q, fields:p.fields.map(f => ({label:f.label, answer:f.answer, opts:shuffle(f.opts.slice())})), e:p.ex || ""};
+  else raw = {t:"order", q:p.q, items:p.steps, e:p.ex || ""};
+  return makeQuestion({raw, src:p.obj});
+}
+async function pickProjPBQs(units, k){
+  const pool = shuffle((await loadProjPBQs()).filter(p => units.includes(p.unit)));
+  const out = [], used = new Set();
+  shuffle(units.slice()).forEach(u => { if (out.length >= k) return; const p = pool.find(x => x.unit === u && !used.has(x)); if (p){ out.push(p); used.add(p); } });
+  pool.forEach(p => { if (out.length < k && !used.has(p)){ out.push(p); used.add(p); } });
+  return out.map(projPbqQuestion);
+}
+/* PBQs open the exam (as on the real test), then the regular questions */
+function projExamPicker(units, k, base){
+  return async (ids, n, ds) => {
+    let p = []; try { p = await pickProjPBQs(units, k); } catch(e){}
+    const qs = await base(ids, n - p.length, ds);
+    return p.concat(qs);
+  };
+}
+async function startProjPbqPractice(){
+  if (AUTH === false) return viewLoginGate(location.hash.slice(1));
+  const all = await loadProjPBQs();
+  if (!all.length) return;
+  const qs = shuffle(all.slice()).slice(0, 5).map(projPbqQuestion);
+  beginQuiz({kind:"practice", title:"Project+ PBQ practice (5 tasks)", qs, back:"#projplus", dataset:"proj"});
+}
+
+/* ---------- PBQs for Tech+, Security+, A+ Core 1 and Core 2 (same engine as Network+ and Project+) ---------- */
+const PBQ_FILE = {tech:"data-tech/pbq.json", sec:"data-sec/pbq.json", ap1:"data-aplus/pbq-c1.json", ap2:"data-aplus/pbq-c2.json"};
+const PBQ_NAME = {tech:"Tech+", sec:"Security+", ap1:"A+ Core 1", ap2:"A+ Core 2"};
+const PBQ_HOME = {tech:"#techplus", sec:"#secplus", ap1:"#aplus1", ap2:"#aplus2"};
+const PBQ_CACHE = {};
+async function loadPBQs(ds){
+  if (PBQ_CACHE[ds]) return PBQ_CACHE[ds];
+  try { const r = await fetch(PBQ_FILE[ds], {cache:"no-cache"}); PBQ_CACHE[ds] = r.ok ? await r.json() : []; } catch(e){ PBQ_CACHE[ds] = []; }
+  return PBQ_CACHE[ds];
+}
+function pbqToQuestion(p){
+  let raw;
+  if (p.type === "match") raw = {t:"cat", q:p.q, buckets:p.choices, pairs:p.items, e:p.ex || ""};
+  else if (p.type === "cfg") raw = {t:"cfg", q:p.q, fields:p.fields.map(f => ({label:f.label, answer:f.answer, opts:shuffle(f.opts.slice())})), e:p.ex || ""};
+  else raw = {t:"order", q:p.q, items:p.steps, e:p.ex || ""};
+  return makeQuestion({raw, src:p.obj});
+}
+async function pickPBQs(ds, units, k){
+  const pool = shuffle((await loadPBQs(ds)).filter(p => units.includes(p.unit)));
+  const out = [], used = new Set();
+  shuffle(units.slice()).forEach(u => { if (out.length >= k) return; const p = pool.find(x => x.unit === u && !used.has(x)); if (p){ out.push(p); used.add(p); } });
+  pool.forEach(p => { if (out.length < k && !used.has(p)){ out.push(p); used.add(p); } });
+  return out.map(pbqToQuestion);
+}
+/* PBQs open the exam, as on the real test, then the regular questions fill the rest */
+function pbqExamPicker(ds, units, k, base){
+  return async (ids, n, dsx) => {
+    let p = []; try { p = await pickPBQs(ds, units, k); } catch(e){}
+    const qs = await base(ids, n - p.length, dsx);
+    return p.concat(qs);
+  };
+}
+async function startPbqPractice(ds){
+  if (AUTH === false) return viewLoginGate(location.hash.slice(1));
+  const all = await loadPBQs(ds);
+  if (!all.length) return;
+  const qs = shuffle(all.slice()).slice(0, 5).map(pbqToQuestion);
+  beginQuiz({kind:"practice", title:`${PBQ_NAME[ds]} PBQ practice (5 tasks)`, qs, back:PBQ_HOME[ds], dataset:ds});
+}
+const pbqCard = (ds, n, examNote) => `
+    <div class="exam-card">
+      <div class="txt"><h2>Performance-based questions (PBQs)</h2><p>Hands-on tasks: match items to categories, put steps in order, and choose settings from drop-down menus. ${examNote}</p>
+        <div class="specs"><span>${n} PBQs</span><span>Matching, ordering, drop-down</span><span>Ungraded practice</span></div></div>
+      <button class="btn btn-ghost" type="button" onclick="startPbqPractice('${ds}')">Practice PBQs</button>
+    </div>`;
+
+async function viewProjplus(){
+  setNav("projplus");
+  await loadIndexFor("proj");
+  const idx = PROJ_INDEX || {};
+  const total = bankTotal(idx, PROJ_NODE);
+  const allIds = PROJ_UNITS.flatMap(projUnitIds);
+  const ready = allIds.filter(id => idx[id]).length;
+  $app.innerHTML = `
+  <section class="wrap page">
+    <div class="pagehead"><span class="eyebrow">CompTIA Project+ · PK0-005</span><h1>Project+ Certification</h1>
+      <p>IT project management: concepts, life cycle phases, tools and documentation, and IT governance. Practice each sub-unit freely, or take a password-protected domain exam or the full practice exam. Passing score is ${PASS_MARK}% on domain and full exams.</p></div>
+    <div class="exam-card">
+      <div class="txt"><h2>Full Practice Project+ Exam</h2><p>${SIZES.full} questions drawn from every domain, weighted like the real exam (33% / 30% / 19% / 18%). Password required.</p>
+        <div class="specs"><span>${SIZES.full} questions</span><span>${SIZES.fullMinutes} minutes</span><span>Pass ${PASS_MARK}%</span><span>${total.toLocaleString()} questions in the banks</span></div></div>
+      <button class="btn btn-primary" id="projFullBtn" ${ready? "":"disabled"}>Start practice exam</button>
+    </div>
+    <div class="exam-card quest-card">
+      <div class="txt"><span class="eyebrow">Ungraded · just for learning</span><h2>Knowledge Quest</h2>
+        <p>Build fun, ungraded activities from any domains or sub-units you choose. Nothing is sent to your instructor.</p>
+        <div class="specs"><span>Matching</span><span>Drop-down</span><span>Fill in the blank</span><span>Crossword</span><span>Crack the Phrase</span></div></div>
+      <a class="btn btn-primary" href="#quest-proj">Start a quest</a>
+    </div>
+    <div class="exam-card">
+      <div class="txt"><h2>Performance-based questions (PBQs)</h2><p>Hands-on tasks like the ones that open the real exam: match items to categories, put process steps in order, and complete calculations and charts from drop-down menus. Each domain exam starts with one PBQ and the full practice exam starts with three.</p>
+        <div class="specs"><span>30 PBQs</span><span>Matching, ordering, drop-down</span><span>Ungraded practice</span></div></div>
+      <button class="btn btn-ghost" id="projPbqBtn">Practice PBQs</button>
+    </div>
+    <h2 class="section-title">Domains</h2>
+    <div class="units">
+      ${PROJ_UNITS.map(u => { const ids = projUnitIds(u); const rdy = ids.filter(id=>idx[id]).length; return `
+      <a class="unit-row" href="#prj-${u.n}">
+        <span class="unit-num">${u.n}.0</span>
+        <span><h3>${esc(u.title)}</h3><span class="unit-meta">${u.objs.length} objectives · ${ids.length} sub-units · ${rdy} banks ready</span></span>
+        <span class="weight">${u.weight}% of exam<span class="bar"><i style="width:${u.weight*3}%"></i></span></span>
+      </a>`; }).join("")}
+    </div>
+  </section>`;
+  addUnitTicks(PROJ_UNITS, u => "proj-" + u.n, "Project+");
+  const fb = document.getElementById("projFullBtn");
+  const pb = document.getElementById("projPbqBtn"); if (pb) pb.onclick = startProjPbqPractice;
+  if (fb) fb.onclick = () => startExamForm({kind:"full", lock:"proj-full", dataset:"proj", title:"Full Practice Project+ Exam", ids:allIds, picker:projExamPicker([1,2,3,4], 3, projWeightedPicker), n:SIZES.full, minutes:SIZES.fullMinutes, back:"#projplus"});
+}
+async function viewProjUnit(n){
+  setNav("projplus");
+  await loadIndexFor("proj");
+  const idx = PROJ_INDEX || {};
+  const u = PROJ_UNITS[n-1], ids = projUnitIds(u), ready = ids.filter(id=>idx[id]).length;
+  const pill = id => { const c = projCount(idx, id); return c ? `<span class="pill ready">${c} Qs</span>` : `<span class="pill">Coming soon</span>`; };
+  $app.innerHTML = `
+  <section class="wrap page">
+    <div class="pagehead"><nav class="crumbs" aria-label="Breadcrumb"><a href="#projplus">Project+</a><span>/</span><span>Domain ${n}</span></nav>
+      <h1>Domain ${n}: ${esc(u.title)}</h1><p>${u.objs.length} objectives · ${ids.length} sub-units · ${u.weight}% of the exam. Open any sub-unit to practice, or take the password-protected domain exam.</p></div>
+    <div class="exam-card">
+      <div class="txt"><h2>Practice Domain ${n} Exam</h2><p>${SIZES.unit} questions drawn from every bank in this domain. Timed, and password required.</p>
+        <div class="specs"><span>${SIZES.unit} questions</span><span>${SIZES.unitMinutes} minutes</span><span>Pass ${PASS_MARK}%</span><span>${ready} of ${ids.length} banks ready</span></div></div>
+      <button class="btn btn-primary" id="projUnitBtn" ${ready? "":"disabled"}>Start domain exam</button>
+    </div>
+    <h3 class="units-h">Objectives &amp; sub-units — open to practice</h3>
+    ${u.objs.map(([oid, ot, subs]) => `
+    <div class="obj">
+      <a class="obj-head" href="#${toHashP(oid)}"><span class="code">${oid}</span><span class="t">${esc(ot)}<small>Objective review: mixed questions on all of ${oid}</small></span>${pill(oid)}</a>
+      <ul class="subs">${subs.map(([sid, st]) => `<li><a href="#${toHashP(sid)}"><span class="code">${sid}</span><span class="t">${esc(st)}</span>${pill(sid)}</a></li>`).join("")}</ul>
+    </div>`).join("")}
+  </section>`;
+  const ub = document.getElementById("projUnitBtn");
+  if (ub) ub.onclick = () => startExamForm({kind:"unit", lock:"proj-unit-"+n, dataset:"proj", title:`Practice Domain ${n} Exam: ${u.title}`, ids, balanced:true, picker:projExamPicker([n], 1, pickBalanced), n:SIZES.unit, minutes:SIZES.unitMinutes, back:"#prj-"+n});
+}
+async function viewProjSub(id){
+  setNav("projplus");
+  await loadIndexFor("proj");
+  const idx = PROJ_INDEX || {};
+  const node = PROJ_NODE[id], u = node.unit, count = projCount(idx, id);
+  const ids = node.isObj ? (idx[id] ? [id] : node.subs.filter(s => idx[s])) : [id];
+  const label = `${id} ${node.isObj ? "Objective review" : node.title}`;
+  $app.innerHTML = `
+  <section class="wrap page">
+    <div class="pagehead"><nav class="crumbs" aria-label="Breadcrumb"><a href="#projplus">Project+</a><span>/</span><a href="#prj-${u.n}">Domain ${u.n}</a><span>/</span><span>${id}</span></nav>
+      <span class="code">${id}${node.isObj? " · Objective review":""}</span><h1>${esc(node.title)}</h1>
+      <p>${count ? (node.isObj ? `Mixed questions from all ${node.subs.length} sub-units of ${id} (${count} questions). Each attempt serves ${SIZES.subunit} at random.` : `${count} questions in this bank. Each attempt serves ${SIZES.subunit} at random, with answer order shuffled.`) : ""}</p></div>
+    ${count ? `
+    <div class="modes single">
+      <div class="mode"><span class="eyebrow">Practice</span><h2>Practice set</h2>
+        <ul><li>${SIZES.subunit} random questions</li><li>Not graded — nothing is sent to your instructor</li><li>Full review of right and wrong answers at the end</li></ul>
+        <button class="btn btn-primary" id="practiceBtn">Start practice</button></div>
+    </div>
+    <p class="gnote">Ready for the <b>domain exam</b>? Go to the <a href="#prj-${u.n}">Domain ${u.n}</a> page (password required).</p>` : `<div class="notice">This question bank is still being built. Check back soon, or practice another objective in Domain ${u.n}.</div>`}
+    <p style="margin-top:28px"><a href="#prj-${u.n}">← Back to Domain ${u.n}</a></p>
+  </section>`;
+  if (!count) return;
+  document.getElementById("practiceBtn").onclick = async () => {
+    const qs = ids.length > 1 ? await pickBalanced(ids, SIZES.subunit, "proj") : await pickQuestions(ids, SIZES.subunit, "proj");
+    beginQuiz({kind:"practice", title:label, qs, back:"#"+toHashP(id), ids, dataset:"proj"});
+  };
+}
+
+/* ================= Redesign: shared portal pieces ================= */
+const ICON = (() => {
+  const s = (d, w) => `<svg width="${w||26}" height="${w||26}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const P = {
+    network:'<circle cx="12" cy="12" r="2.6"/><circle cx="12" cy="3.5" r="1.8"/><circle cx="12" cy="20.5" r="1.8"/><circle cx="3.8" cy="8" r="1.8"/><circle cx="20.2" cy="8" r="1.8"/><circle cx="3.8" cy="16" r="1.8"/><circle cx="20.2" cy="16" r="1.8"/><path d="M12 5.3v4.1M12 14.6v4.1M5.4 8.9l4.3 2M14.3 13.1l4.3 2M5.4 15.1l4.3-2M14.3 10.9l4.3-2"/>',
+    laptop:'<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/>',
+    shield:'<path d="M12 3 4.5 6v6c0 4.6 3.2 7.9 7.5 9 4.3-1.1 7.5-4.4 7.5-9V6L12 3Z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10.2 11V9.5a1.8 1.8 0 0 1 3.6 0V11"/>',
+    aplus:'<path d="M3.5 19 8 5h1.6l4.5 14M5 14.5h7.6"/><path d="M18 8v7M14.5 11.5h7"/>',
+    project:'<rect x="4" y="4" width="16" height="17" rx="2"/><path d="M9 3h6v3H9zM8 11h2M12 11h4M8 15h2M12 15h4"/>',
+    star:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/>',
+    cap:'<path d="M2 9l10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/>',
+    check:'<path d="M9 11.5 11.5 14 16 9"/><rect x="4" y="3.5" width="16" height="17" rx="2"/>',
+    brain:'<path d="M9 4.5a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 5 1.5V5.5A3 3 0 0 0 9 4.5ZM15 4.5a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-5 1.5"/><path d="M13 5.5v13.5"/>',
+    book:'<path d="M3 5.5c3-1.3 6-1.3 9 .8 3-2.1 6-2.1 9-.8V19c-3-1.3-6-1.3-9 .8-3-2.1-6-2.1-9-.8V5.5Z"/><path d="M12 6.3v13.5"/>',
+    chart:'<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>',
+    trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0V4ZM8 6H4.5a3 3 0 0 0 3.5 4M16 6h3.5a3 3 0 0 1-3.5 4M12 13v4M8.5 20.5h7M9.5 17h5v3.5h-5z"/>',
+    bolt:'<path d="M13 2 4.5 13.5H12L11 22l8.5-11.5H12L13 2Z"/>',
+    play:'<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m10 9 5 3-5 3V9Z"/>',
+    puzzle:'<path d="M9 4h3.5a1.8 1.8 0 1 1 3.5 0H19v4.5a1.8 1.8 0 1 1 0 3.5V16h-3.5a1.8 1.8 0 1 0-3.5 0H8.5v-4a1.8 1.8 0 1 0 0-3.5V4H9Z"/>',
+    clip:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM8.5 11h7M8.5 15h4.5"/>',
+    timer:'<circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/>',
+    search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/>',
+    arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+    user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'
+  };
+  const f = (name, w) => s(P[name] || P.star, w);
+  return f;
+})();
+const ARROW = ICON("arrow", 16);
+
+/* ---- certification registry: one place drives the catalog, template, search and practice hub ---- */
+const CERTS = [
+  {key:"tech", name:"Tech+", code:"FC0-U71", home:"#techplus", quest:"#quest-tech", ds:"tech", icon:"laptop", cat:"Foundations",
+   blurb:"Computing basics, infrastructure, software development, databases, and security fundamentals.",
+   units:() => TECH_UNITS, unitHash:n => "#tech-"+n, subHash:toHashT, ids:techUnitIds, unitWord:"Unit"},
+  {key:"net", name:"Network+", code:"N10-009", home:"#netplus", quest:"#quest-net", ds:"net", icon:"network", cat:"Networking",
+   blurb:"Networking concepts, implementation, operations, security, and troubleshooting.",
+   units:() => UNITS, unitHash:n => "#unit-"+n, subHash:toHash, ids:unitIds, unitWord:"Unit", pbq:"net"},
+  {key:"sec", name:"Security+", code:"SY0-701", home:"#secplus", quest:"#quest-sec", ds:"sec", icon:"shield", cat:"Cybersecurity",
+   blurb:"Threats and vulnerabilities, security architecture, operations, and governance.",
+   units:() => SECPLUS_UNITS, unitHash:n => "#sec-"+n, subHash:toHashS, ids:secUnitIds, unitWord:"Domain", pbq:"sec"},
+  {key:"ap1", name:"A+ Core 1", code:"220-1201", home:"#aplus1", quest:"#quest-ap1", ds:"ap1", icon:"aplus", cat:"Hardware", aplus:"c1",
+   blurb:"Mobile devices, networking, hardware, virtualization and cloud, and troubleshooting.",
+   units:() => APLUS_UNITS.c1, unitHash:n => "#ap1-"+n, subHash:toHashA, ids:apUnitIds, unitWord:"Domain", pbq:"ap1"},
+  {key:"ap2", name:"A+ Core 2", code:"220-1202", home:"#aplus2", quest:"#quest-ap2", ds:"ap2", icon:"aplus", cat:"Hardware", aplus:"c2",
+   blurb:"Operating systems, security, software troubleshooting, and operational procedures.",
+   units:() => APLUS_UNITS.c2, unitHash:n => "#ap2-"+n, subHash:toHashA, ids:apUnitIds, unitWord:"Domain", pbq:"ap2"},
+  {key:"proj", name:"Project+", code:"PK0-005", home:"#projplus", quest:"#quest-proj", ds:"proj", icon:"project", cat:"Project Management",
+   blurb:"IT project management: concepts, life cycle phases, tools and documentation, and IT governance.",
+   units:() => PROJ_UNITS, unitHash:n => "#prj-"+n, subHash:toHashP, ids:projUnitIds, unitWord:"Domain", pbq:"proj"}
+];
+const certByKey = k => CERTS.find(c => c.key === k);
+const certIdx = c => (c.ds === "net" ? INDEX : c.ds === "tech" ? TECH_INDEX : c.ds === "sec" ? SEC_INDEX : c.ds === "proj" ? PROJ_INDEX : APLUS_INDEX) || {};
+async function loadAllIndexes(){ await Promise.all(["net","tech","sec","ap1","proj"].map(loadIndexFor)); }
+/* Practiceable sub-units in a unit: [id, label] */
+function certSubs(c, u){
+  if (c.aplus) return u.objs.map(o => [o[0], o[1] + " " + o[2]]);
+  return u.objs.flatMap(([oid,,subs]) => subs.map(([sid, st]) => [sid, sid + " " + st]));
+}
+/* Which certification (and unit) a route belongs to */
+function certOfHash(h){
+  let m;
+  if (h === "netplus") return {c:certByKey("net")};
+  if (h === "techplus") return {c:certByKey("tech")};
+  if (h === "secplus") return {c:certByKey("sec")};
+  if (h === "projplus") return {c:certByKey("proj")};
+  if (h === "aplus1") return {c:certByKey("ap1")};
+  if (h === "aplus2") return {c:certByKey("ap2")};
+  if ((m = h.match(/^unit-(\d)$/))) return {c:certByKey("net"), n:+m[1]};
+  if ((m = h.match(/^tech-(\d)$/))) return {c:certByKey("tech"), n:+m[1]};
+  if ((m = h.match(/^sec-(\d)$/))) return {c:certByKey("sec"), n:+m[1]};
+  if ((m = h.match(/^prj-(\d)$/))) return {c:certByKey("proj"), n:+m[1]};
+  if ((m = h.match(/^ap([12])-(\d)$/))) return {c:certByKey("ap"+m[1]), n:+m[2]};
+  if (h.startsWith("su-") && NODE[fromHash(h)]) return {c:certByKey("net"), n:NODE[fromHash(h)].unit.n, sub:fromHash(h)};
+  if (h.startsWith("tps-") && TECH_NODE[fromHashT(h)]) return {c:certByKey("tech"), n:TECH_NODE[fromHashT(h)].unit.n, sub:fromHashT(h)};
+  if (h.startsWith("scs-") && SEC_NODE[fromHashS(h)]) return {c:certByKey("sec"), n:SEC_NODE[fromHashS(h)].unit.n, sub:fromHashS(h)};
+  if (h.startsWith("pjs-") && PROJ_NODE[fromHashP(h)]) return {c:certByKey("proj"), n:PROJ_NODE[fromHashP(h)].unit.n, sub:fromHashP(h)};
+  if (h.startsWith("apq-") && APLUS_NODE[fromHashA(h)]){ const nd = APLUS_NODE[fromHashA(h)]; return {c:certByKey(nd.core === "c1" ? "ap1" : "ap2"), n:nd.unit.n, sub:nd.id}; }
+  return null;
+}
+
+/* ---- this student's activity: kept per signed-in student on this device, or for this visit only ---- */
+const Activity = {
+  store(){ const s = Student.get(); return s ? {st:localStorage, key:"ctt_act_" + s.id} : {st:sessionStorage, key:"ctt_act_guest"}; },
+  get(){ try { const {st, key} = this.store(); return JSON.parse(st.getItem(key) || "{}"); } catch(e){ return {}; } },
+  put(v){ try { const {st, key} = this.store(); st.setItem(key, JSON.stringify(v)); } catch(e){} },
+  log(z){
+    const v = this.get(); v.log = v.log || []; v.done = v.done || {};
+    const back = String(z.back || ""); const co = certOfHash(back.replace(/^#/, ""));
+    const ds = z.dataset || (co ? co.c.ds : "net");
+    const ids = Array.from(new Set((z.qs || []).filter((q, i) => z.answers && isAnswered(z.answers[i])).map(q => q.src).filter(Boolean)));
+    v.log.unshift({t:z.title, k:z.kind, p:z.percent, ok:!!z.passed, ts:Date.now(), back, ds});
+    v.log = v.log.slice(0, 25);
+    v.done[ds] = Array.from(new Set((v.done[ds] || []).concat(ids))).slice(-800);
+    this.put(v);
+  },
+  last(h, label, cert){ const v = this.get(); v.last = {h, label, cert, ts:Date.now()}; this.put(v); }
+};
+/* Share of a certification's banks this student has practiced */
+function certCoverage(c){
+  const idx = certIdx(c), all = c.units().flatMap(u => certSubs(c, u).map(s => s[0])).filter(id => idx[id]);
+  const done = new Set(Activity.get().done?.[c.ds] || []);
+  const hit = all.filter(id => done.has(id)).length;
+  return {hit, total:all.length, pct: all.length ? Math.round(hit / all.length * 100) : 0};
+}
+
+/* ---- header: dropdowns, mobile menu, active section ---- */
+const NAV_SECTION = {home:"home", certs:"certs", netplus:"certs", techplus:"certs", secplus:"certs", projplus:"certs", aplus:"certs", aplus1:"certs", aplus2:"certs", other:"certs",
+  practice:"practice", quest:"practice", learning:"learning", videos:"learning", resources:"learning", progress:"progress", signin:"progress"};
+function setNav(key){
+  const sec = NAV_SECTION[key] || "";
+  document.querySelectorAll(".nav [data-nav]").forEach(el => {
+    const on = el.dataset.nav === sec;
+    if (el.classList.contains("dd")) el.classList.toggle("on", on);
+    else if (on) el.setAttribute("aria-current", "page"); else el.removeAttribute("aria-current");
+  });
+  const h = location.hash || "#home";
+  document.querySelectorAll(".dd-menu a").forEach(a => { if (a.getAttribute("href") === h) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+}
+function closeMenus(except){
+  document.querySelectorAll(".dd-btn[aria-expanded='true']").forEach(b => { if (b !== except) b.setAttribute("aria-expanded", "false"); });
+}
+(function wireHeader(){
+  const tb = document.querySelector(".topbar");
+  document.querySelectorAll(".dd-btn").forEach(b => b.addEventListener("click", e => {
+    e.stopPropagation(); const open = b.getAttribute("aria-expanded") === "true"; closeMenus(b); b.setAttribute("aria-expanded", open ? "false" : "true");
+  }));
+  document.addEventListener("click", e => { if (!e.target.closest(".dd")) closeMenus(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape"){ const open = document.querySelector(".dd-btn[aria-expanded='true']"); closeMenus(); if (open) open.focus(); } });
+  const tg = document.querySelector(".nav-toggle");
+  if (tg) tg.onclick = () => { const o = tb.classList.toggle("open"); tg.setAttribute("aria-expanded", o ? "true" : "false"); };
+  window.addEventListener("hashchange", () => { closeMenus(); tb.classList.remove("open"); if (tg) tg.setAttribute("aria-expanded", "false"); });
+  const sb = document.querySelector(".tb-search"); if (sb) sb.onclick = openSearch;
+  document.addEventListener("keydown", e => { if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && !document.body.classList.contains("exam-mode")){ e.preventDefault(); openSearch(); } });
+})();
+function updateNavAuth(){
+  const el = document.getElementById("navAuth"); if (!el) return;
+  if (AUTH === false){ el.innerHTML = `<a href="signin/?next=${encodeURIComponent(location.hash || "#home")}">Log in</a>`; return; }
+  const s = Student.get();
+  if (!CONFIG.apiEndpoint){ el.innerHTML = ""; return; }
+  el.innerHTML = s
+    ? `<span class="who" title="${esc(s.name || s.id)}">${esc(s.name || s.id)}</span><a href="#" id="signoutLink" class="out">Sign out</a>`
+    : `<a href="#signin">Sign in</a>`;
+  const so = document.getElementById("signoutLink");
+  if (so) so.onclick = (e) => { e.preventDefault(); Student.clear(); updateNavAuth(); location.hash = "#home"; };
+}
+
+/* ---- page hero band ---- */
+function pband(icon, title, sub, crumbs){
+  return `<section class="pband"><div class="wrap"><span class="pband-ic">${ICON(icon, 34).replace('stroke="currentColor"', 'stroke="#7fd3f3"')}</span>
+    <div>${crumbs ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs}</nav>` : ""}<h1>${title}</h1>${sub ? `<p>${sub}</p>` : ""}</div></div></section>`;
+}
+const crumb = (pairs) => pairs.map(([t, h]) => h ? `<a href="${h}">${esc(t)}</a>` : `<span aria-current="page">${esc(t)}</span>`).join("<span>/</span>");
+
+/* ---- Home ---- */
+function viewHome(){
+  setNav("home");
+  const last = Activity.get().last;
+  $app.innerHTML = `
+  <section class="phero" aria-labelledby="hero-title">
+    <div class="hero-img" role="img" aria-label="Students working at computers in the Computer Technology lab"></div>
+    <div class="wrap phero-in">
+      <span class="eyebrow">Computer Technology Trade · Bamberg Job Corps Center</span>
+      <h1 id="hero-title">Build Your Skills. Earn Your Certifications.</h1>
+      <p class="lead">Learn. <span>Practice.</span> Achieve.</p>
+      <p class="sub">Your learning portal for CompTIA certifications: practice questions, hands-on tasks, Knowledge Quest activities, and timed practice exams.</p>
+      <div class="cta"><a class="btn btn-primary" href="#certs">Explore Certifications ${ARROW}</a><a class="btn btn-outline-light" href="#practice-quick">Start Practicing</a></div>
+    </div>
+  </section>
+  <section class="wrap page">
+    ${last ? `<div class="cont"><span class="ic">${ICON("play", 30)}</span><div class="txt"><span class="eyebrow">Continue learning</span><h2>${esc(last.label)}</h2><p>${esc(last.cert || "")} · last opened ${esc(fmtWhen(last.ts))}</p></div><a class="btn btn-primary" href="${esc(last.h)}">Resume ${ARROW}</a></div>` : ""}
+    <h2 class="dtitle">Explore Our Learning Resources</h2>
+    <div class="paths">
+      <a class="path" href="#certs"><span class="ic">${ICON("network", 32)}</span><h3>Certifications</h3><p>Tech+, Network+, Security+, A+ and Project+ practice by unit and objective.</p><span class="go">Explore ${ARROW}</span></a>
+      <a class="path" href="#practice"><span class="ic">${ICON("check", 32)}</span><h3>Practice &amp; Assess</h3><p>Quick practice, graded unit tests, PBQs, and timed practice exams.</p><span class="go">Start now ${ARROW}</span></a>
+      <a class="path" href="#learning"><span class="ic">${ICON("book", 32)}</span><h3>Learning Center</h3><p>Video lessons, quick references, and trusted study sites.</p><span class="go">Learn more ${ARROW}</span></a>
+      <a class="path" href="#progress"><span class="ic">${ICON("chart", 32)}</span><h3>My Progress</h3><p>See what you have practiced, your recent results, and where to pick up.</p><span class="go">View progress ${ARROW}</span></a>
+    </div>
+    <div class="qlinks" aria-label="Quick links"><span class="lab">Quick links</span>
+      <a href="#quest">${ICON("brain", 18)} Knowledge Quest</a><a href="#videos">${ICON("play", 18)} Video Lessons</a>
+      <a href="#practice-exams">${ICON("trophy", 18)} Practice Exams</a><a href="#practice-pbq">${ICON("puzzle", 18)} PBQs</a><a href="#resources">${ICON("book", 18)} Study Resources</a></div>
+    <h2 class="dtitle" style="margin-top:38px">Certification Pathways</h2>
+    <div class="certgrid" id="homeCerts">${CERTS.filter(c => c.key !== "ap2").map(c => certCard(c, true)).join("")}</div>
+    <div class="motto">${ICON("trophy", 28).replace('stroke="currentColor"', 'stroke="#f5c342"')} Dream IT. <span>Believe IT.</span> Achieve IT.</div>
+  </section>`;
+}
+function certCard(c, compact){
+  if (c.key === "ap1") c = {...c, name:"A+", code:"220-1201 · 220-1202", home:"#aplus", blurb:"Two exams, Core 1 and Core 2: hardware, mobile devices, networking, operating systems, security, and troubleshooting."};
+  const idx = certIdx(c.aplus ? certByKey("ap1") : c);
+  const NM = c.ds === "tech" ? TECH_NODE : c.ds === "sec" ? SEC_NODE : c.ds === "proj" ? PROJ_NODE : null;
+  const n = Object.entries(idx).filter(([k]) => (!c.aplus || /^c[12]-/.test(k)) && !(NM && NM[k] && NM[k].isObj)).reduce((a, [, v]) => a + v, 0);
+  return `<div class="cert" data-cat="${esc(c.cat)}" data-q="${esc((c.name + " " + c.code + " " + c.blurb + " " + c.cat).toLowerCase())}">
+    <div class="top"><span class="ic">${ICON(c.icon, 34)}</span><div><span class="org">CompTIA</span><h3>${esc(c.name)}</h3><p>${esc(c.blurb)}</p></div></div>
+    ${compact ? "" : `<div class="meta"><span>${esc(c.code)}</span><span>${esc(c.cat)}</span>${n ? `<span>${n.toLocaleString()} questions</span>` : ""}</div>`}
+    <div class="cact"><a class="btn btn-primary btn-sm" href="${c.home}">Start learning ${ARROW}</a></div></div>`;
+}
+
+/* ---- Certification catalog ---- */
+async function viewCatalog(){
+  setNav("certs");
+  await loadAllIndexes();
+  const cats = ["All", "Foundations", "Networking", "Cybersecurity", "Hardware", "Project Management", "Other"];
+  $app.innerHTML = pband("cap", "Certification Catalog", "Choose a certification to start your learning journey.", crumb([["Home", "#home"], ["Certifications"]])) + `
+  <section class="wrap page">
+    <div class="cat-tools">
+      <div class="cat-search">${ICON("search", 18)}<label class="sr-only" for="catQ">Search certifications</label><input id="catQ" type="search" placeholder="Search certifications and subjects…" autocomplete="off"></div>
+      <div class="chips" role="group" aria-label="Filter by category">${cats.map((c, i) => `<button type="button" class="chip" aria-pressed="${i ? "false" : "true"}" data-cat="${c}">${c}</button>`).join("")}</div>
+    </div>
+    <div class="certgrid" id="catGrid">
+      ${CERTS.filter(c => c.key !== "ap2").map(c => certCard(c)).join("")}
+      <div class="cert" data-cat="Other" data-q="other certifications pathway comptia next steps career">
+        <div class="top"><span class="ic">${ICON("star", 34)}</span><div><span class="org">Pathway</span><h3>Other Certifications</h3><p>How the CompTIA certifications fit together, and where to go next.</p></div></div>
+        <div class="cact"><a class="btn btn-primary btn-sm" href="#other">View more ${ARROW}</a></div></div>
+      <div class="cert promo" data-cat="*" data-q="*"><h3>Prepare.<br>Practice.<br>Pass.</h3><p>Every certification uses the same layout, so once you know one, you know them all.</p></div>
+    </div>
+    <p class="empty" id="catEmpty" hidden>No certifications match your search. Try another word or choose All.</p>
+  </section>`;
+  const q = document.getElementById("catQ"), chips = [...$app.querySelectorAll(".chip")];
+  let cat = "All";
+  const apply = () => {
+    const words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean); let shown = 0;
+    $app.querySelectorAll("#catGrid .cert").forEach(el => {
+      const promo = el.dataset.cat === "*";
+      const ok = promo ? (!words.length && cat === "All") : ((cat === "All" || el.dataset.cat === cat) && words.every(w => el.dataset.q.includes(w)));
+      el.hidden = !ok; if (ok && !promo) shown++;
+    });
+    document.getElementById("catEmpty").hidden = shown > 0;
+  };
+  q.oninput = apply;
+  chips.forEach(b => b.onclick = () => { cat = b.dataset.cat; chips.forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false")); apply(); });
+}
+
+/* ---- A+ landing: one catalog entry, Core 1 and Core 2 inside ---- */
+async function viewAplusLanding(){
+  setNav("aplus");
+  await loadIndexFor("ap1");
+  const core = c => { const cc = certByKey(c), idx = certIdx(cc), units = cc.units();
+    const n = units.flatMap(u => u.objs.map(o => idx[o[0]] || 0)).reduce((a, b) => a + b, 0);
+    return `<div class="cert"><div class="top"><span class="ic">${ICON("aplus", 34)}</span><div><span class="org">CompTIA · ${cc.code}</span><h3>${cc.name}</h3><p>${esc(cc.blurb)}</p></div></div>
+      <div class="meta"><span>${units.length} domains</span><span>${n.toLocaleString()} questions</span><span>Picture questions and PBQs</span></div>
+      <div class="cact"><a class="btn btn-primary btn-sm" href="${cc.home}">Open ${cc.name} ${ARROW}</a><a class="btn btn-ghost btn-sm" href="${cc.quest}">Knowledge Quest</a></div></div>`; };
+  $app.innerHTML = pband("aplus", "CompTIA A+", "A+ is two exams. Pass both Core 1 (220-1201) and Core 2 (220-1202) to earn the certification.", crumb([["Home", "#home"], ["Certifications", "#certs"], ["A+"]])) + `
+  <section class="wrap page"><div class="certgrid">${core("ap1")}${core("ap2")}</div></section>`;
+}
+
+/* ---- Shared certification template: unit side panel, breadcrumbs, action cards, progress ---- */
+function decorateCertPage(h){
+  const co = certOfHash(h); if (!co) return;
+  const sec = $app.querySelector(":scope > section.wrap.page"); if (!sec || $app.querySelector(".cshell")) return;
+  const c = co.c, units = c.units(), idx = certIdx(c);
+  // breadcrumbs: Home > Certifications > (A+ >) Cert > Unit
+  const pre = [["Home", "#home"], ["Certifications", "#certs"]].concat(c.aplus ? [["A+", "#aplus"]] : []);
+  const head = sec.querySelector(".pagehead");
+  const cr = head && head.querySelector(".crumbs");
+  if (cr) cr.insertAdjacentHTML("afterbegin", crumb(pre) + "<span>/</span>");
+  else if (head) head.insertAdjacentHTML("afterbegin", `<nav class="crumbs" aria-label="Breadcrumb">${crumb(pre.concat([[c.name]]))}</nav>`);
+  // action cards on the certification overview
+  if (co.n == null && head){
+    head.insertAdjacentHTML("afterend", `<div class="acts" role="group" aria-label="${esc(c.name)} actions">
+      <a class="act" href="#learning">${ICON("book", 28)}Study Material<small>Videos and references</small></a>
+      <a class="act" href="#practice-quick-${c.key}">${ICON("check", 28)}Practice Questions<small>Not recorded</small></a>
+      <button type="button" class="act" data-go="units">${ICON("clip", 28)}${c.unitWord} Assessment<small>Recorded · pick a ${c.unitWord.toLowerCase()}</small></button>
+      <button type="button" class="act dark" data-go="exam">${ICON("trophy", 28)}Full Practice Exam<small>Timed · recorded</small></button></div>`);
+    sec.querySelector("[data-go=units]").onclick = () => { const u = sec.querySelector(".units"); if (u) u.scrollIntoView({behavior:"smooth", block:"start"}); };
+    sec.querySelector("[data-go=exam]").onclick = () => { const card = [...sec.querySelectorAll(".exam-card")].find(x => /exam/i.test(x.querySelector("h2")?.textContent || "") && !x.classList.contains("quest-card") && !/PBQ/.test(x.textContent.slice(0, 60)));
+      if (card){ card.scrollIntoView({behavior:"smooth", block:"center"}); card.classList.add("hl"); setTimeout(() => card.classList.remove("hl"), 1800); const b = card.querySelector("button"); if (b) b.focus({preventScroll:true}); } };
+  }
+  const cov = certCoverage(c);
+  const wide = window.innerWidth > 980;
+  const shell = document.createElement("div");
+  shell.className = "wrap cshell";
+  shell.innerHTML = `<aside class="cside" aria-label="${esc(c.name)} navigation">
+      <a class="cside-head" href="${c.home}"><span class="ic">${ICON(c.icon, 26)}</span><span><b>${esc(c.name)}</b><small>CompTIA ${esc(c.code)}</small></span></a>
+      <details ${wide ? "open" : ""}><summary>${c.unitWord}s</summary>
+        <nav aria-label="${esc(c.name)} ${c.unitWord.toLowerCase()}s">
+          <a href="${c.home}" class="${co.n == null ? "on" : ""}" ${co.n == null ? 'aria-current="page"' : ""}><span class="n">★</span><span>Overview &amp; exams</span></a>
+          ${units.map(u => `<a href="${c.unitHash(u.n)}" class="${co.n === u.n ? "on" : ""}" ${co.n === u.n ? 'aria-current="true"' : ""}><span class="n">${u.n}.0</span><span>${esc(u.title)}</span></a>`).join("")}
+          <a href="${c.quest}"><span class="n">${ICON("brain", 14)}</span><span>Knowledge Quest</span></a>
+        </nav></details>
+      <div class="cside-prog"><b>Your practice</b><div class="bar" role="img" aria-label="${cov.pct}% of ${esc(c.name)} sub-units practiced"><i style="width:${cov.pct}%"></i></div>
+        <small>${cov.hit} of ${cov.total} sub-units practiced (${cov.pct}%). ${Student.get() ? "Saved for you on this device." : "Sign in to keep this between visits."}</small></div>
+    </aside><div class="cmain"></div>`;
+  sec.classList.remove("wrap");
+  $app.insertBefore(shell, sec);
+  shell.querySelector(".cmain").appendChild(sec);
+  if (co.n != null){
+    const u = units.find(x => x.n === co.n);
+    const label = co.sub ? `${c.name} · ${co.sub} ${(head?.querySelector("h1")?.textContent || "").trim()}` : `${c.name} · ${c.unitWord} ${co.n}: ${u ? u.title : ""}`;
+    Activity.last("#" + h, label, c.name + " · CompTIA " + c.code);
+  }
+}
+
+/* ---- Practice & Assessments hub ---- */
+async function viewPractice(tab, ck){
+  setNav("practice");
+  await loadAllIndexes();
+  tab = tab || "quick";
+  const tabs = [["quick", "Quick Practice", "bolt"], ["quest", "Knowledge Quest", "brain"], ["assess", "Unit Assessments", "clip"], ["exams", "Full Practice Exams", "trophy"], ["pbq", "Performance-Based (PBQs)", "puzzle"]];
+  let panel = "";
+  if (tab === "quick"){
+    panel = `<span class="tag prac">Practice · not recorded</span><h2 style="margin-top:8px">Quick Practice</h2><p>Answer ${SIZES.subunit} practice questions and get a full review with explanations at the end. Nothing is sent to your instructor.</p>
+      <div class="selrow">
+        <label>Certification<select id="qpCert">${CERTS.map(c => `<option value="${c.key}"${c.key === (ck || "net") ? " selected" : ""}>${c.name} (${c.code})</option>`).join("")}</select></label>
+        <label><span id="qpUnitLab">Unit</span><select id="qpUnit"></select></label>
+        <label>Sub-unit<select id="qpSub"></select></label>
+      </div>
+      <button class="btn btn-primary" id="qpGo">Start practice ${ARROW}</button> <span class="mini" id="qpInfo" style="margin-left:10px;color:var(--muted)"></span>
+      <div class="why"><b>Why practice?</b><ul><li>Build confidence before a recorded test.</li><li>Find weak areas: every answer comes with an explanation.</li><li>Prepare for the real exam one objective at a time.</li></ul></div>`;
+  } else if (tab === "quest"){
+    panel = `<span class="tag prac">Ungraded · just for learning</span><h2 style="margin-top:8px">Knowledge Quest</h2><p>Practice key terms with interactive activities. Choose a certification, then the units or sub-units and an activity.</p>
+      ${questTiles()}
+      <div class="xgrid" style="margin-top:16px">${CERTS.map(c => { const n = Object.keys(certIdx(c)).filter(k => !c.aplus || k.startsWith(c.aplus + "-")).length;
+        return `<div class="xcard"><span class="eyebrow">${c.code}</span><h3>${c.name}</h3><p>${n} question banks ready to play.</p><a class="btn btn-primary btn-sm" href="${c.quest}">Choose units &amp; play</a></div>`; }).join("")}</div>`;
+  } else if (tab === "assess"){
+    panel = `<span class="tag rec">Recorded · sent to your instructor</span><h2 style="margin-top:8px">Unit Assessments</h2><p>Timed unit (domain) exams live on each unit page, and Network+ unit pages also offer graded sub-unit tests (${SIZES.subunit} questions, pass ${PASS_MARK_SUBUNIT}%). Open a unit to start. Unit exams need the password from your instructor.</p>
+      <div class="xgrid">${CERTS.map(c => `<div class="xcard"><span class="eyebrow">${c.code}</span><h3>${c.name}</h3><div class="ulinks">${c.units().map(u => `<a href="${c.unitHash(u.n)}" title="${esc(u.title)}">${c.unitWord} ${u.n}</a>`).join("")}</div></div>`).join("")}</div>`;
+  } else if (tab === "exams"){
+    const row = c => { const ap = !!c.aplus, n = ap ? APLUS_SIZES.full : SIZES.full, m = ap ? APLUS_SIZES.fullMinutes : SIZES.fullMinutes;
+      return `<div class="xcard"><span class="eyebrow">${c.code}</span><h3>${c.name}</h3><ul><li>${n} questions · ${m} minutes</li><li>Pass mark ${PASS_MARK}%</li><li>Submits itself when time runs out</li>${c.pbq ? "<li>Opens with performance-based questions</li>" : ""}</ul><a class="btn btn-primary btn-sm" href="${c.home}">Go to the exam</a></div>`; };
+    panel = `<span class="tag rec">Recorded · timed</span><h2 style="margin-top:8px">Full Practice Exams</h2><p>Timed exams drawn from every unit, the closest thing to the real test. Your score is recorded for your instructor, and you can review your answers when you finish. Most full exams need the password from your instructor.</p><div class="xgrid">${CERTS.map(row).join("")}</div>`;
+  } else {
+    panel = `<span class="tag prac">Practice · not recorded</span><h2 style="margin-top:8px">Performance-Based Questions</h2><p>Hands-on tasks like the ones on the real Network+, Security+, A+ and Project+ exams: drag items into categories, put steps in order, and complete settings or calculations from drop-down menus. Each practice set has 5 tasks.</p>
+      <div class="xgrid">
+        <div class="xcard"><span class="eyebrow">N10-009</span><h3>Network+ PBQs</h3><p>27 matching and ordering tasks.</p><button class="btn btn-primary btn-sm" id="pbqNet">Practice 5 PBQs</button></div>
+        <div class="xcard"><span class="eyebrow">PK0-005</span><h3>Project+ PBQs</h3><p>30 matching, ordering, and drop-down calculation tasks.</p><button class="btn btn-primary btn-sm" id="pbqProj">Practice 5 PBQs</button></div>
+        <div class="xcard"><span class="eyebrow">SY0-701</span><h3>Security+ PBQs</h3><p>26 tasks: controls, attacks, firewall rules, incident response, risk math.</p><button class="btn btn-primary btn-sm" data-pbq="sec">Practice 5 PBQs</button></div>
+        <div class="xcard"><span class="eyebrow">220-1201</span><h3>A+ Core 1 PBQs</h3><p>25 tasks: ports, cabling, RAID, printers, troubleshooting.</p><button class="btn btn-primary btn-sm" data-pbq="ap1">Practice 5 PBQs</button></div>
+        <div class="xcard"><span class="eyebrow">220-1202</span><h3>A+ Core 2 PBQs</h3><p>25 tasks: commands, permissions, malware removal, backups.</p><button class="btn btn-primary btn-sm" data-pbq="ap2">Practice 5 PBQs</button></div>
+        <div class="xcard"><span class="eyebrow">FC0-U71</span><h3>Tech+ PBQs</h3><p>26 tasks for extra practice. The real Tech+ exam is multiple-choice only.</p><button class="btn btn-primary btn-sm" data-pbq="tech">Practice 5 PBQs</button></div>
+      </div>`;
+  }
+  $app.innerHTML = pband("bolt", "Practice &amp; Assessments", "Sharpen your skills with practice questions, interactive activities, and recorded tests.", crumb([["Home", "#home"], ["Practice & Assessments"]])) + `
+  <section class="wrap page"><div class="hub">
+    <nav class="hub-nav" aria-label="Practice activities">${tabs.map(([k, t, ic]) => `<a href="#practice-${k}" ${k === tab ? 'aria-current="page"' : ""}><span class="ic">${ICON(ic, 22)}</span>${t}</a>`).join("")}</nav>
+    <div class="hub-panel">${panel}</div></div></section>`;
+  if (tab === "quick") wireQuick();
+  if (tab === "pbq"){ document.getElementById("pbqNet").onclick = startNetPbqPractice; document.getElementById("pbqProj").onclick = startProjPbqPractice; $app.querySelectorAll("[data-pbq]").forEach(b => b.onclick = () => startPbqPractice(b.dataset.pbq)); }
+}
+function questTiles(){
+  return `<div class="qtiles" aria-label="Activities">
+    <div class="qtile qt1"><b>Matching</b><span>Pair each term with its meaning.</span></div>
+    <div class="qtile qt2"><b>Drop-down</b><span>Choose the right term for each statement.</span></div>
+    <div class="qtile qt3"><b>Fill in the blank</b><span>Type the missing key term.</span></div>
+    <div class="qtile qt4"><b>Crossword</b><span>Solve the grid from the clues.</span></div>
+    <div class="qtile qt5"><b>Crack the Phrase</b><span>Guess the term letter by letter.</span></div></div>`;
+}
+function wireQuick(){
+  const cs = document.getElementById("qpCert"), us = document.getElementById("qpUnit"), ss = document.getElementById("qpSub"), info = document.getElementById("qpInfo");
+  const fillUnits = () => { const c = certByKey(cs.value); document.getElementById("qpUnitLab").textContent = c.unitWord;
+    us.innerHTML = c.units().map(u => `<option value="${u.n}">${c.unitWord} ${u.n}: ${esc(u.title)}</option>`).join(""); fillSubs(); };
+  const fillSubs = () => { const c = certByKey(cs.value), u = c.units().find(x => x.n === +us.value), idx = certIdx(c);
+    const subs = certSubs(c, u).filter(s => idx[s[0]]);
+    const opts = c.aplus ? subs : u.objs.flatMap(([oid,, sb]) => (idx[oid] ? [[oid, oid + " · Objective review"]] : []).concat(sb.map(([sid, st]) => [sid, sid + " " + st]).filter(s => idx[s[0]])));
+    const gated = AUTH === false;
+    ss.innerHTML = `<option value="">All sub-units in this ${c.unitWord.toLowerCase()}</option>` + opts.map(s => `<option value="${esc(s[0])}"${gated && isPublicId(s[0]) ? " selected" : ""}>${esc(s[1])}${gated && isPublicId(s[0]) ? " (free preview)" : ""}</option>`).join("");
+    info.textContent = gated ? "Signed out: only objective 1.1 is open. Log in for everything else." : `${subs.length} sub-units ready.`; };
+  cs.onchange = fillUnits; us.onchange = fillSubs; fillUnits();
+  document.getElementById("qpGo").onclick = async () => {
+    const c = certByKey(cs.value), u = c.units().find(x => x.n === +us.value), idx = certIdx(c);
+    const ids = ss.value ? [ss.value] : certSubs(c, u).map(s => s[0]).filter(id => idx[id]);
+    if (!ids.length) return;
+    if (AUTH === false && !ids.every(isPublicId)) return viewLoginGate("practice-quick");
+    const qs = ids.length === 1 ? await pickQuestions(ids, SIZES.subunit, c.ds) : await pickBalanced(ids, SIZES.subunit, c.ds);
+    const title = ss.value ? `${c.name} · ${ss.options[ss.selectedIndex].text}` : `${c.name} · ${c.unitWord} ${u.n}: ${u.title}`;
+    beginQuiz({kind:"practice", title, qs, back:"#practice-quick-" + c.key, ids, dataset:c.ds});
+  };
+}
+
+/* ---- Learning Center ---- */
+function viewLearning(){
+  setNav("learning");
+  $app.innerHTML = pband("book", "Learning Center", "Lessons, quick references, and trusted study resources for every certification.", crumb([["Home", "#home"], ["Learning Center"]])) + `
+  <section class="wrap page">
+    <div class="paths">
+      <a class="path" href="#videos"><span class="ic">${ICON("play", 32)}</span><h3>Video Lessons</h3><p>Lesson videos posted by your instructor for each program unit.</p><span class="go">Watch ${ARROW}</span></a>
+      <a class="path" href="#resources"><span class="ic">${ICON("book", 32)}</span><h3>Reference Materials</h3><p>Common ports and protocols, the OSI model at a glance, and how testing works.</p><span class="go">Open ${ARROW}</span></a>
+      <a class="path" href="#quest"><span class="ic">${ICON("brain", 32)}</span><h3>Knowledge Quest</h3><p>Learn the key terms with matching, crossword, and other activities.</p><span class="go">Play ${ARROW}</span></a>
+      <a class="path" href="#other"><span class="ic">${ICON("star", 32)}</span><h3>Certification Pathway</h3><p>How Tech+, A+, Network+, Security+, and Project+ fit together.</p><span class="go">Explore ${ARROW}</span></a>
+    </div>
+    <h2 class="dtitle" style="margin-top:38px">External Resources</h2>
+    <div class="cards">
+      <div class="card"><h3>Professor Messer</h3><p>Free video courses that follow the CompTIA objectives, plus monthly study group sessions.</p><a class="more" href="https://www.professormesser.com/" target="_blank" rel="noopener">professormesser.com →</a></div>
+      <div class="card"><h3>CompTIA exam objectives</h3><p>The official list of everything each exam can cover. This site's units follow it.</p><a class="more" href="https://www.comptia.org/" target="_blank" rel="noopener">comptia.org →</a></div>
+      <div class="card"><h3>Cisco Packet Tracer</h3><p>Free network simulator. Build topologies, configure VLANs and routing, and test them.</p><a class="more" href="https://www.netacad.com/" target="_blank" rel="noopener">netacad.com →</a></div>
+      <div class="card"><h3>Subnetting practice</h3><p>Unlimited subnetting drills with instant answers.</p><a class="more" href="https://subnettingpractice.com/" target="_blank" rel="noopener">subnettingpractice.com →</a></div>
+    </div>
+  </section>`;
+}
+
+/* ---- My Progress (student dashboard) ---- */
+async function viewProgress(){
+  setNav("progress");
+  await loadAllIndexes();
+  const s = Student.get(), act = Activity.get(), log = act.log || [], last = act.last;
+  const covs = CERTS.map(c => ({c, ...certCoverage(c)}));
+  const hit = covs.reduce((a, x) => a + x.hit, 0), tot = covs.reduce((a, x) => a + x.total, 0), pct = tot ? Math.round(hit / tot * 100) : 0;
+  const recent = log.filter(x => x.k !== "practice");
+  const lastRec = recent[0];
+  const ring = p => { const r = 50, C = 2 * Math.PI * r; return `<svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${p}% of all sub-units practiced"><circle cx="60" cy="60" r="${r}" fill="none" stroke="var(--line)" stroke-width="12"/><circle cx="60" cy="60" r="${r}" fill="none" stroke="var(--blue)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C * p / 100} ${C}" ${p ? "" : 'opacity="0"'} transform="rotate(-90 60 60)"/><text x="60" y="67" text-anchor="middle" font-size="24" font-weight="800" fill="var(--ink)" font-family="Inter,system-ui">${p}%</text></svg>`; };
+  const initials = s ? String(s.name || s.id).split(/\s+/).map(w => w[0]).slice(0, 2).join("").toUpperCase() : "";
+  $app.innerHTML = `<section class="pband"><div class="wrap"><div class="welcome">${s ? `<span class="avatar">${esc(initials)}</span>` : `<span class="pband-ic">${ICON("user", 34).replace('stroke="currentColor"', 'stroke="#7fd3f3"')}</span>`}
+      <div><nav class="crumbs" aria-label="Breadcrumb">${crumb([["Home", "#home"], ["My Progress"]])}</nav><h1>${s ? "Welcome, " + esc(s.name || s.id) + "!" : "My Progress"}</h1>
+      <p>${s ? `Student ID ${esc(s.id)}${last ? " · Last activity " + esc(fmtWhen(last.ts)) : ""}` : "Track what you have practiced and pick up where you left off."}</p></div></div></div></section>
+  <section class="wrap page">
+    ${last ? `<div class="cont"><span class="ic">${ICON("play", 30)}</span><div class="txt"><span class="eyebrow">Continue learning</span><h2>${esc(last.label)}</h2><p>${esc(last.cert || "")}</p></div><a class="btn btn-primary" href="${esc(last.h)}">Resume ${ARROW}</a></div>`
+      : `<div class="cont"><span class="ic">${ICON("bolt", 30)}</span><div class="txt"><span class="eyebrow">Get started</span><h2>Open a certification to begin</h2><p>Your most recent unit will appear here so you can jump straight back in.</p></div><a class="btn btn-primary" href="#certs">Explore certifications ${ARROW}</a></div>`}
+    <div class="pgrid">
+      <div class="pcard"><h2>Overall practice</h2>${ring(pct)}<p style="text-align:center;color:var(--muted);font-size:14px">${hit} of ${tot} sub-units practiced</p></div>
+      <div class="pcard"><h2>Certification progress</h2>${covs.map(x => `<div class="cbar"><span>${esc(x.c.name)}</span><span class="t" role="img" aria-label="${esc(x.c.name)}: ${x.pct}% practiced"><i style="width:${x.pct}%"></i></span><span class="v">${x.hit}/${x.total}</span></div>`).join("")}</div>
+      <div class="pcard"><h2>Recorded tests</h2>${lastRec ? `<p style="font-size:34px;font-weight:800;margin:6px 0 0">${lastRec.p}%</p><p style="color:var(--muted);font-size:14px">Last recorded score: ${esc(lastRec.t)}</p><p style="margin-top:10px"><b>${recent.length}</b> recorded test${recent.length === 1 ? "" : "s"} · <b>${recent.filter(x => x.ok).length}</b> passed</p>` : `<p style="color:var(--muted)">No recorded tests yet. Graded sub-unit tests, unit exams, and full practice exams appear here.</p><p style="margin-top:12px"><a class="btn btn-ghost btn-sm" href="#practice-assess">Find a unit assessment</a></p>`}</div>
+    </div>
+    <div class="pcard"><h2>Recent activity</h2>${log.length ? `<ul class="act-list">${log.slice(0, 10).map(x => `<li><span><span class="tag ${x.k === "practice" ? "prac" : "rec"}" style="margin-right:8px">${x.k === "practice" ? "Practice" : "Recorded"}</span>${esc(x.t)}</span><span><span class="sc ${x.ok ? "ok" : "no"}">${x.p}%</span> <span class="w">${esc(fmtWhen(x.ts))}</span></span></li>`).join("")}</ul>` : `<p style="color:var(--muted)">Nothing yet. Finish a practice set or test and it will show here.</p>`}</div>
+    <p class="mini" style="color:var(--muted);margin-top:12px">${s ? "Your practice history is saved on this device for your account." : "Not signed in: practice history is kept for this visit only."} Recorded scores are also kept by your instructor.</p>
+    <div id="backendProg"></div>
+  </section>`;
+  const box = document.getElementById("backendProg");
+  if (!CONFIG.apiEndpoint) return;
+  if (!s){ box.innerHTML = `<div class="pcard" style="margin-top:18px"><h2>Your recorded results</h2><p style="color:var(--muted)">Sign in with your student ID and PIN to see the results your instructor has on file.</p><p style="margin-top:10px"><a class="btn btn-primary btn-sm" href="#signin">Sign in</a></p></div>`; return; }
+  box.innerHTML = `<p class="mini" style="margin-top:18px">Loading your recorded results…</p>`;
+  const r = await api("progress", {token:s.token});
+  if (!$app.contains(box)) return;
+  if (!r.ok){ if (r.error === "notset"){ box.innerHTML = ""; return; } Student.clear(); updateNavAuth(); box.innerHTML = `<div class="notice" style="margin-top:18px">Your sign-in has expired. <a href="#signin">Sign in again</a> to see your recorded results.</div>`; return; }
+  const p = r.progress, ov = p.overall;
+  const rows = (p.units || []).map(u => { const q = u.subTotal ? Math.round(u.subPassed / u.subTotal * 100) : 0;
+    return `<div class="prow"><div class="pmeta"><b>Unit ${esc(u.unit)}</b><span>${esc(u.title)}</span></div><div class="pbar"><i style="width:${q}%"></i></div><div class="pnum"><b>${u.subPassed}</b><span>/${u.subTotal} passed</span></div></div>`; }).join("");
+  box.innerHTML = `<h2 class="section-title">Recorded results (instructor records)</h2>
+    <div class="pstats">
+      <div class="statbox"><span class="snum">${ov.avgGraded}%</span><span class="slab">Graded average</span></div>
+      <div class="statbox"><span class="snum">${ov.subPassed}<small>/${ov.subTotal}</small></span><span class="slab">Sub-units passed</span></div>
+      <div class="statbox"><span class="snum">${ov.gradedAttempts}</span><span class="slab">Graded tests taken</span></div>
+      <div class="statbox"><span class="snum">${fmtMin(r.weekMinutes || 0)}</span><span class="slab">Time this week</span></div></div>
+    ${rows ? `<div class="card" style="padding:4px 18px">${rows}</div>` : ""}
+    ${(r.week && r.week.length) ? `<h2 class="units-h">Time on site this week</h2><div class="card" style="padding:14px 18px 16px">${colChart(r.week)}</div>` : ""}`;
+}
+
+/* ---- Site search ---- */
+let SEARCH_IDX = null;
+function buildSearch(){
+  const L = [];
+  const pages = [["Home", "#home", "Start page"], ["Certification Catalog", "#certs", "All certifications"], ["CompTIA A+", "#aplus", "Core 1 and Core 2"],
+    ["Quick Practice", "#practice-quick", "Practice & Assessments"], ["Knowledge Quest", "#quest", "Interactive activities"], ["Unit Assessments", "#practice-assess", "Graded tests and unit exams"],
+    ["Full Practice Exams", "#practice-exams", "Timed exams"], ["Performance-based questions (PBQs)", "#practice-pbq", "Hands-on tasks"], ["Learning Center", "#learning", "Lessons and references"],
+    ["Video Lessons", "#videos", "Learning Center"], ["Reference Materials: ports, protocols, OSI model", "#resources", "Learning Center"], ["Other Certifications", "#other", "Certification pathway"], ["My Progress", "#progress", "Your dashboard"]];
+  pages.forEach(([t, h, s]) => L.push({t, h, s}));
+  CERTS.forEach(c => {
+    L.push({t:c.name + " (" + c.code + ")", h:c.home, s:"Certification · " + c.blurb});
+    c.units().forEach(u => {
+      L.push({t:`${c.name} ${c.unitWord} ${u.n}: ${u.title}`, h:c.unitHash(u.n), s:c.name + " · " + c.unitWord});
+      if (c.aplus) u.objs.forEach(o => L.push({t:`${o[1]} ${o[2]}`, h:c.subHash(o[0]), s:`${c.name} · ${c.unitWord} ${u.n}`}));
+      else u.objs.forEach(([oid, ot, subs]) => { L.push({t:`${oid} ${ot}`, h:c.subHash(oid), s:`${c.name} · objective`}); subs.forEach(([sid, st]) => L.push({t:`${sid} ${st}`, h:c.subHash(sid), s:`${c.name} · ${c.unitWord} ${u.n}`})); });
+    });
+  });
+  L.forEach(x => x.k = (x.t + " " + x.s).toLowerCase());
+  return L;
+}
+function openSearch(){
+  let d = document.getElementById("siteSearch");
+  if (!d){
+    d = document.createElement("dialog"); d.id = "siteSearch"; d.className = "sdlg"; d.setAttribute("aria-label", "Search the site");
+    d.innerHTML = `<div class="sbox">${ICON("search", 20)}<label class="sr-only" for="sq">Search</label><input id="sq" type="search" placeholder="Search certifications, units, topics…" autocomplete="off"><button type="button" class="sclose">Esc</button></div><ul class="sres" id="sres"></ul><p class="shint" id="shint">Try "subnetting", "RAID", "risk register", or "1.4".</p>`;
+    document.body.appendChild(d);
+    const inp = d.querySelector("#sq"), res = d.querySelector("#sres"), hint = d.querySelector("#shint");
+    d.querySelector(".sclose").onclick = () => d.close();
+    d.addEventListener("click", e => { if (e.target === d) d.close(); });
+    inp.oninput = () => {
+      SEARCH_IDX = SEARCH_IDX || buildSearch();
+      const w = inp.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      if (!w.length){ res.innerHTML = ""; hint.hidden = false; return; }
+      const hits = SEARCH_IDX.filter(x => w.every(t => x.k.includes(t))).slice(0, 14);
+      hint.hidden = hits.length > 0; if (!hits.length){ hint.hidden = false; hint.textContent = "No matches. Try a shorter word."; }
+      res.innerHTML = hits.map(x => `<li><a href="${x.h}">${esc(x.t)}<small>${esc(x.s)}</small></a></li>`).join("");
+    };
+    inp.onkeydown = e => { if (e.key === "Enter"){ e.preventDefault(); const a = res.querySelector("a"); if (a){ location.hash = a.getAttribute("href"); d.close(); } } };
+    res.addEventListener("click", e => { if (e.target.closest("a")) d.close(); });
+  }
+  d.showModal(); const i = d.querySelector("#sq"); i.select(); i.focus();
 }
 
 function viewOther(){
@@ -3339,7 +4688,8 @@ function examRulesHtml(){
   </div>`;
 }
 function startExamForm(cfg){
-  stopQuiz(); setNav(cfg.nav || (cfg.dataset === "tech" ? "techplus" : cfg.dataset === "sec" ? "secplus" : "netplus"));
+  if (AUTH === false) return viewLoginGate(location.hash.slice(1));
+  stopQuiz(); setNav(cfg.nav || (cfg.dataset === "tech" ? "techplus" : cfg.dataset === "sec" ? "secplus" : cfg.dataset === "proj" ? "projplus" : "netplus"));
   return CONFIG.apiEndpoint ? examFormSignedIn_(cfg) : examFormLegacy_(cfg);
 }
 function examFormSignedIn_(cfg){
@@ -3392,7 +4742,7 @@ function examFormSignedIn_(cfg){
 /* legacy name/email form (used until CONFIG.apiEndpoint is set) */
 function examFormLegacy_(cfg){
   stopQuiz();
-  setNav(cfg.nav || (cfg.dataset === "tech" ? "techplus" : cfg.dataset === "sec" ? "secplus" : "netplus"));
+  setNav(cfg.nav || (cfg.dataset === "tech" ? "techplus" : cfg.dataset === "sec" ? "secplus" : cfg.dataset === "proj" ? "projplus" : "netplus"));
   const pm = passMarkFor(cfg.kind);
   const timed = cfg.minutes ? `${cfg.n} questions · ${cfg.minutes} minutes · pass ${pm}%` : `${cfg.n} questions · pass ${pm}%`;
   $app.innerHTML = `
@@ -3558,6 +4908,7 @@ function finishQuiz(){
   z.passed = z.correct / z.total >= z.passMark/100;
   z.sendStatus = z.kind === "practice" ? null : "sending";
   renderResults();
+  try { Activity.log(z); } catch(e){}
   if (z.kind !== "practice"){
     const saver = (Student.get() && CONFIG.apiEndpoint) ? saveToBackend(z) : sendResults(z);
     Promise.resolve(saver).then(st => { if (quiz === z){ z.sendStatus = st; renderSendStatus(); } });
