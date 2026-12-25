@@ -1,0 +1,610 @@
+[
+ {
+  "q": "An architect needs to send a 3 GB project file to a client, but her email rejects attachments over 25 MB.\nWhich method is BEST?",
+  "correct": [
+   "Share it through a cloud file-sharing link"
+  ],
+  "wrong": [
+   "Split it into many smaller email messages",
+   "Fax the drawings to the client's office",
+   "Print the file and mail it to them"
+  ],
+  "ex": "A file-sharing link lets the client download the large file without email size limits."
+ },
+ {
+  "q": "Which protocol is MOST commonly used to send email from a client to a mail server?",
+  "correct": [
+   "SMTP"
+  ],
+  "wrong": [
+   "FTP",
+   "DNS",
+   "DHCP"
+  ],
+  "ex": "SMTP sends outgoing email. FTP transfers files, DNS resolves names, and DHCP assigns addresses."
+ },
+ {
+  "q": "Which protocols are used to retrieve email from a server?",
+  "correct": [
+   "IMAP and POP3"
+  ],
+  "wrong": [
+   "SMTP and FTP",
+   "DNS and DHCP",
+   "HTTPS and SSH"
+  ],
+  "ex": "IMAP and POP3 retrieve email. SMTP sends it."
+ },
+ {
+  "q": "A user reads her email on a phone, laptop, and tablet and wants her folders and read status to match on all of them.\nWhich protocol should her email accounts use?",
+  "correct": [
+   "IMAP"
+  ],
+  "wrong": [
+   "POP3",
+   "FTP",
+   "SMTP"
+  ],
+  "ex": "IMAP keeps messages on the server and syncs them across devices. POP3 usually downloads and removes them."
+ },
+ {
+  "q": "A student is learning file transfer methods.\nWhich are file transfer protocols? (Choose two.)",
+  "correct": [
+   "FTP",
+   "SFTP"
+  ],
+  "wrong": [
+   "SMTP",
+   "DHCP",
+   "DNS"
+  ],
+  "ex": "FTP and SFTP transfer files. SMTP is for email, DHCP assigns addresses, and DNS resolves names."
+ },
+ {
+  "q": "Which of the following is the MOST secure option for transferring files to a server?",
+  "correct": [
+   "SFTP"
+  ],
+  "wrong": [
+   "FTP",
+   "Telnet",
+   "HTTP"
+  ],
+  "ex": "SFTP encrypts both login credentials and data. FTP, Telnet, and HTTP send data unencrypted."
+ },
+ {
+  "q": "A web developer uploads website files to a server with FTP and is told the password is sent in plain text.\nWhich change would BEST protect the login?",
+  "correct": [
+   "Use SFTP instead"
+  ],
+  "wrong": [
+   "Use a longer FTP cable",
+   "Use FTP with larger files",
+   "Use a different monitor"
+  ],
+  "ex": "SFTP encrypts the session, protecting credentials and files in transit."
+ },
+ {
+  "q": "Which of the following describes POP3?",
+  "correct": [
+   "It downloads email to one device, usually removing it"
+  ],
+  "wrong": [
+   "It sends email onward to other mail servers",
+   "It translates domain names into IP addresses",
+   "It assigns IP addresses to network hosts"
+  ],
+  "ex": "POP3 usually downloads messages to one device and may remove them from the server."
+ },
+ {
+  "q": "A user set up her email with POP3 on her laptop. Now she can't see older messages on her new phone.\nWhich BEST explains this?",
+  "correct": [
+   "POP3 downloaded them and removed them from the server"
+  ],
+  "wrong": [
+   "IMAP deleted every message from the server",
+   "SMTP blocked her phone from accessing mail",
+   "DNS stored the messages on her laptop"
+  ],
+  "ex": "POP3 often deletes messages from the server after downloading them, so other devices can't see them."
+ },
+ {
+  "q": "Which of the following BEST describes email?",
+  "correct": [
+   "Store-and-forward messaging"
+  ],
+  "wrong": [
+   "Real-time voice calling",
+   "Live desktop screen sharing",
+   "Peer-to-peer online gaming"
+  ],
+  "ex": "Email is sent to a server, stored, and delivered when the recipient checks it."
+ },
+ {
+  "q": "A technician is setting up a new email account in a mail app.\nWhich settings are usually needed? (Choose two.)",
+  "correct": [
+   "Incoming mail server",
+   "Outgoing mail server"
+  ],
+  "wrong": [
+   "The printer's IP address",
+   "The monitor's refresh rate",
+   "The keyboard's language"
+  ],
+  "ex": "Mail apps need incoming (IMAP or POP3) and outgoing (SMTP) server settings."
+ },
+ {
+  "q": "A user can receive email but can't send it. Her outgoing server settings were recently changed.\nWhich setting should be checked FIRST?",
+  "correct": [
+   "The SMTP server settings"
+  ],
+  "wrong": [
+   "The IMAP folder settings",
+   "The DNS server address",
+   "The DHCP lease time"
+  ],
+  "ex": "Sending uses SMTP, so the outgoing settings are the likely cause."
+ },
+ {
+  "q": "Which of the following is MOST likely used to share files on a local Windows network?",
+  "correct": [
+   "SMB file sharing"
+  ],
+  "wrong": [
+   "SMTP mail relaying",
+   "DHCP address leasing",
+   "POP3 mail retrieval"
+  ],
+  "ex": "SMB (Server Message Block) is used for Windows file and printer sharing."
+ },
+ {
+  "q": "An office wants employees to share files securely with outside clients through a web browser.\nWhich option is BEST?",
+  "correct": [
+   "A secure file-sharing service"
+  ],
+  "wrong": [
+   "An open FTP server",
+   "Unencrypted email to everyone",
+   "A shared USB drive in the lobby"
+  ],
+  "ex": "Secure file-sharing services use encryption and access controls."
+ },
+ {
+  "q": "Which of the following describes an email attachment?",
+  "correct": [
+   "A file sent with a message"
+  ],
+  "wrong": [
+   "A printed copy of an email",
+   "An email's subject line only",
+   "A setting for mail servers"
+  ],
+  "ex": "Attachments are files sent along with an email message."
+ },
+ {
+  "q": "A manager asks why large files shouldn't be emailed.\nWhich reasons are valid? (Choose two.)",
+  "correct": [
+   "Attachment size limits",
+   "Large emails fill mailboxes"
+  ],
+  "wrong": [
+   "Email can't carry any files",
+   "Attachments always encrypt files",
+   "Email works only on phones"
+  ],
+  "ex": "Attachment limits and full mailboxes make email a poor choice for large files."
+ },
+ {
+  "q": "Which port does SMTP commonly use for mail submission?",
+  "correct": [
+   "587"
+  ],
+  "wrong": [
+   "21",
+   "53",
+   "3389"
+  ],
+  "ex": "Port 587 is commonly used for SMTP submission. Port 25 is used between mail servers."
+ },
+ {
+  "q": "A company's email is being delivered with \"unverified sender\" warnings, and staff use unencrypted connections.\nWhich BEST improves security of email in transit?",
+  "correct": [
+   "Use TLS to encrypt email while it is in transit"
+  ],
+  "wrong": [
+   "Send larger attachments in every message sent",
+   "Use a much longer email signature block",
+   "Switch every email account over to POP3"
+  ],
+  "ex": "TLS encrypts email connections between clients and servers."
+ },
+ {
+  "q": "Which of the following describes peer-to-peer file transfer?",
+  "correct": [
+   "Devices share files directly with each other"
+  ],
+  "wrong": [
+   "Devices send all files to one server",
+   "Files are printed and then scanned again",
+   "Files are faxed to each of the users"
+  ],
+  "ex": "In peer-to-peer transfers, devices share files directly without a central server."
+ },
+ {
+  "q": "A teacher wants to share a 200 MB video with 30 students.\nWhich method is MOST efficient?",
+  "correct": [
+   "Post a link in a shared drive"
+  ],
+  "wrong": [
+   "Email 30 copies one at a time",
+   "Burn 30 DVDs",
+   "Print the video frames"
+  ],
+  "ex": "A shared link lets all students download from one place."
+ },
+ {
+  "q": "Which of the following BEST describes an email client?",
+  "correct": [
+   "An app for sending and reading email messages"
+  ],
+  "wrong": [
+   "A server that stores and hosts websites",
+   "A device that routes network packets around",
+   "A cable that carries network data signals"
+  ],
+  "ex": "Email clients, like desktop or mobile mail apps, connect to mail servers."
+ },
+ {
+  "q": "A technician is comparing FTP and SFTP.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "SFTP encrypts data",
+   "FTP sends plain text"
+  ],
+  "wrong": [
+   "FTP encrypts everything",
+   "SFTP is used only for email",
+   "Both are used for DNS lookups"
+  ],
+  "ex": "SFTP is encrypted, while standard FTP sends credentials and data unencrypted."
+ },
+ {
+  "q": "Which of the following is MOST likely the purpose of a mail server?",
+  "correct": [
+   "Storing and delivering email"
+  ],
+  "wrong": [
+   "Assigning IP addresses to hosts",
+   "Translating domain names to IPs",
+   "Printing documents for users"
+  ],
+  "ex": "Mail servers store mailboxes and deliver messages."
+ },
+ {
+  "q": "A user's mailbox is full, and new messages are bouncing back.\nWhich action is BEST?",
+  "correct": [
+   "Archive or delete old mail"
+  ],
+  "wrong": [
+   "Send larger attachments",
+   "Change the monitor cable",
+   "Disable the antivirus software"
+  ],
+  "ex": "Freeing space in the mailbox lets new messages arrive."
+ },
+ {
+  "q": "Which of the following protocols transfers web pages securely?",
+  "correct": [
+   "HTTPS"
+  ],
+  "wrong": [
+   "HTTP",
+   "FTP",
+   "Telnet"
+  ],
+  "ex": "HTTPS encrypts web traffic. HTTP, FTP, and Telnet don't."
+ },
+ {
+  "q": "A designer uploads files to a client's server, but the transfer keeps timing out on large files.\nWhich is MOST likely helpful?",
+  "correct": [
+   "Resumable uploads"
+  ],
+  "wrong": [
+   "A faster laptop CPU",
+   "A new wired keyboard",
+   "More system RAM"
+  ],
+  "ex": "File transfer tools that resume interrupted transfers help with large files on unstable connections."
+ },
+ {
+  "q": "Which of the following describes a \"bounce-back\" email?",
+  "correct": [
+   "A delivery failure notice"
+  ],
+  "wrong": [
+   "A message sent twice by mistake",
+   "A reply sent automatically",
+   "A message with a large font"
+  ],
+  "ex": "A bounce is a notice that a message couldn't be delivered."
+ },
+ {
+  "q": "A user wants to send sensitive files by email.\nWhich practices help protect them? (Choose two.)",
+  "correct": [
+   "Encrypt the files",
+   "Send the password separately"
+  ],
+  "wrong": [
+   "Put the password in the subject",
+   "Send to all contacts at once",
+   "Use an unencrypted connection"
+  ],
+  "ex": "Encrypting files and sharing the password through another channel protect them."
+ },
+ {
+  "q": "Which of the following describes webmail?",
+  "correct": [
+   "Email accessed in a browser"
+  ],
+  "wrong": [
+   "Email printed on paper",
+   "Email stored on a USB drive",
+   "Email sent by fax"
+  ],
+  "ex": "Webmail lets users read and send email through a web browser."
+ },
+ {
+  "q": "A traveling employee can't use her desktop email app but has a borrowed computer with a browser.\nWhich option lets her check email?",
+  "correct": [
+   "Webmail"
+  ],
+  "wrong": [
+   "POP3 on the borrowed PC",
+   "An FTP client",
+   "A DHCP server"
+  ],
+  "ex": "Webmail works from any browser without setting up an app."
+ },
+ {
+  "q": "Which of the following describes a cloud sync folder?",
+  "correct": [
+   "A folder that stays synced across multiple devices"
+  ],
+  "wrong": [
+   "A folder that exists only in RAM",
+   "A folder that prints out its files",
+   "A folder that blocks all incoming email"
+  ],
+  "ex": "Sync folders automatically keep files updated on all connected devices."
+ },
+ {
+  "q": "A remote team member says files she saves to a shared cloud folder don't appear for coworkers.\nWhich should be checked FIRST?",
+  "correct": [
+   "Whether the sync app runs"
+  ],
+  "wrong": [
+   "Whether her monitor is turned on",
+   "Whether her printer has toner",
+   "Whether her mouse is wired"
+  ],
+  "ex": "If the sync client isn't running or is paused, files won't upload."
+ },
+ {
+  "q": "Which of the following is MOST likely the role of SMTP in email?",
+  "correct": [
+   "Sending messages"
+  ],
+  "wrong": [
+   "Reading messages",
+   "Deleting messages",
+   "Printing messages"
+  ],
+  "ex": "SMTP handles sending and relaying email."
+ },
+ {
+  "q": "A technician is troubleshooting email that won't send.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "Outgoing server address",
+   "Outgoing login settings"
+  ],
+  "wrong": [
+   "Monitor resolution setting",
+   "Incoming spam filter",
+   "Printer queue status"
+  ],
+  "ex": "Incorrect SMTP server or authentication settings commonly prevent sending."
+ },
+ {
+  "q": "An accounting firm needs to receive large tax files from clients securely.\nWhich method is BEST?",
+  "correct": [
+   "A secure upload portal"
+  ],
+  "wrong": [
+   "An open FTP server",
+   "Unencrypted email messages",
+   "Social media direct messages"
+  ],
+  "ex": "Secure portals encrypt uploads and control access."
+ },
+ {
+  "q": "Which of the following describes why FTP is considered insecure?",
+  "correct": [
+   "It sends data unencrypted"
+  ],
+  "wrong": [
+   "It can't transfer files",
+   "It only works offline",
+   "It requires a fiber cable"
+  ],
+  "ex": "Standard FTP sends credentials and files in plain text."
+ },
+ {
+  "q": "A user wants to send a large video to a friend in another country quickly.\nWhich method is MOST practical?",
+  "correct": [
+   "Share a cloud link"
+  ],
+  "wrong": [
+   "Mail a USB drive",
+   "Fax the video file",
+   "Print the video's frames"
+  ],
+  "ex": "A cloud link is quick and doesn't depend on attachment limits."
+ },
+ {
+  "q": "Which of the following describes \"file transfer\" on a network?",
+  "correct": [
+   "Moving files between devices"
+  ],
+  "wrong": [
+   "Translating names to IP addresses",
+   "Assigning addresses to devices",
+   "Encrypting web pages"
+  ],
+  "ex": "File transfer moves files from one device to another over a network."
+ },
+ {
+  "q": "A company wants email that works on any device and keeps messages in sync.\nWhich choices support this? (Choose two.)",
+  "correct": [
+   "IMAP accounts",
+   "Cloud-hosted email"
+  ],
+  "wrong": [
+   "POP3 with delete after download",
+   "Local-only mail files",
+   "Fax-based messages"
+  ],
+  "ex": "IMAP and cloud email keep messages on the server and in sync."
+ },
+ {
+  "q": "A user receives an email with a link to \"download your files,\" but she didn't expect any files.\nWhich is the BEST action?",
+  "correct": [
+   "Verify with the sender"
+  ],
+  "wrong": [
+   "Click the link immediately",
+   "Forward it to all coworkers",
+   "Reply with her password"
+  ],
+  "ex": "Unexpected file links may be phishing. Verify through another channel."
+ },
+ {
+  "q": "Which of the following describes an email's CC field?",
+  "correct": [
+   "Recipients who get a copy"
+  ],
+  "wrong": [
+   "Recipients hidden from others",
+   "The message's subject line",
+   "The email's attachment list"
+  ],
+  "ex": "CC sends a copy to recipients, and other recipients can see who was copied."
+ },
+ {
+  "q": "A manager wants to email a group without everyone seeing each other's addresses.\nWhich field should she use?",
+  "correct": [
+   "BCC"
+  ],
+  "wrong": [
+   "CC",
+   "To",
+   "Subject"
+  ],
+  "ex": "BCC hides recipients' addresses from each other."
+ },
+ {
+  "q": "Which of the following is MOST likely used to transfer files between a phone and a laptop nearby without internet?",
+  "correct": [
+   "Bluetooth or Wi-Fi Direct"
+  ],
+  "wrong": [
+   "An SMTP mail relay server",
+   "A DNS name lookup service",
+   "A DHCP address lease"
+  ],
+  "ex": "Bluetooth and Wi-Fi Direct can transfer files locally."
+ },
+ {
+  "q": "A student is listing email protocols.\nWhich are email protocols? (Choose two.)",
+  "correct": [
+   "IMAP",
+   "SMTP"
+  ],
+  "wrong": [
+   "SFTP",
+   "DHCP",
+   "RDP"
+  ],
+  "ex": "IMAP and SMTP are email protocols."
+ },
+ {
+  "q": "A company wants to make sure files sent between offices aren't changed in transit.\nWhich practice helps?",
+  "correct": [
+   "Use encrypted transfers"
+  ],
+  "wrong": [
+   "Use larger file sizes",
+   "Use compressed files only",
+   "Use wireless keyboards"
+  ],
+  "ex": "Encrypted transfer protocols protect files and help detect tampering."
+ },
+ {
+  "q": "Which of the following describes an \"out of office\" reply?",
+  "correct": [
+   "An automatic response to senders"
+  ],
+  "wrong": [
+   "A message that deletes email",
+   "A filter that blocks attachments",
+   "A setting for printers"
+  ],
+  "ex": "Auto-replies tell senders the person is away."
+ },
+ {
+  "q": "A user can send email from the office but not from home. Her app uses port 25 for sending.\nWhich change is MOST likely to fix it?",
+  "correct": [
+   "Use port 587 with login"
+  ],
+  "wrong": [
+   "Use port 21 for email",
+   "Use port 53 for email",
+   "Use port 3389 for email"
+  ],
+  "ex": "Many home ISPs block port 25. Port 587 with authentication is the standard submission port."
+ },
+ {
+  "q": "Which of the following is NOT an email retrieval protocol?",
+  "correct": [
+   "SMTP"
+  ],
+  "wrong": [
+   "IMAP",
+   "POP3",
+   "IMAPS"
+  ],
+  "ex": "SMTP sends email, while IMAP and POP3 retrieve it."
+ },
+ {
+  "q": "A team uses an online workspace where documents are edited together in real time.\nWhich BEST describes how files are shared?",
+  "correct": [
+   "A cloud collaboration app"
+  ],
+  "wrong": [
+   "Through a POP3 mailbox",
+   "Through a DHCP server lease",
+   "Through a DNS record update"
+  ],
+  "ex": "Cloud collaboration services store and share files for real-time editing."
+ },
+ {
+  "q": "Which of the following describes IMAP?",
+  "correct": [
+   "Email synced on the server"
+  ],
+  "wrong": [
+   "Email sent between mail servers",
+   "Files uploaded with encryption",
+   "Addresses assigned to devices"
+  ],
+  "ex": "IMAP keeps messages on the server so they stay in sync across devices."
+ }
+]

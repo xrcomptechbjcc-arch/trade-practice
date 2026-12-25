@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes a motherboard?",
+  "correct": [
+   "The main board that connects all components"
+  ],
+  "wrong": [
+   "The chip that stores the computer's firmware settings",
+   "The card that sends video to an external monitor",
+   "The drive that stores the operating system files"
+  ],
+  "ex": "The motherboard (system board) is the main circuit board. The CPU, RAM, storage, and expansion cards all connect to it."
+ },
+ {
+  "q": "A technician is building a new desktop and must make sure the CPU she bought will fit the motherboard.\nWhich of the following should she check?",
+  "correct": [
+   "The CPU socket type the motherboard supports"
+  ],
+  "wrong": [
+   "The monitor's refresh rate and screen size",
+   "The keyboard's connector type and key layout",
+   "The case's front panel LED color choices"
+  ],
+  "ex": "The CPU must match the motherboard's socket type and chipset. Monitors, keyboards, and LEDs don't affect CPU compatibility."
+ },
+ {
+  "q": "Which of the following motherboard slots is MOST commonly used for a graphics card?",
+  "correct": [
+   "PCIe x16"
+  ],
+  "wrong": [
+   "DIMM slot",
+   "SATA port",
+   "M.2 Wi-Fi key slot"
+  ],
+  "ex": "Graphics cards usually install in a PCIe x16 slot. DIMM slots hold RAM, and SATA ports connect drives."
+ },
+ {
+  "q": "A user wants to add more memory to her desktop. The technician opens the case to look for free slots.\nWhich of the following motherboard slots should he look for?",
+  "correct": [
+   "DIMM slots"
+  ],
+  "wrong": [
+   "PCIe x1 slots",
+   "SATA data ports",
+   "CPU power headers"
+  ],
+  "ex": "RAM modules install in DIMM slots on the motherboard. PCIe slots hold expansion cards, and SATA ports connect drives."
+ },
+ {
+  "q": "A technician is identifying parts on a motherboard.\nWhich of the following are typically found on a motherboard? (Choose two.)",
+  "correct": [
+   "CPU socket",
+   "RAM slots"
+  ],
+  "wrong": [
+   "Monitor panel",
+   "Keyboard keys",
+   "Printer toner"
+  ],
+  "ex": "Motherboards have a CPU socket and RAM slots. Monitor panels, keyboard keys, and toner are separate devices."
+ },
+ {
+  "q": "Which of the following motherboard connectors is used to attach SATA storage drives?",
+  "correct": [
+   "SATA port"
+  ],
+  "wrong": [
+   "DIMM slot",
+   "CPU socket",
+   "PCIe x16 slot"
+  ],
+  "ex": "SATA ports connect SATA hard drives, SSDs, and optical drives to the motherboard."
+ },
+ {
+  "q": "A computer's date and time reset every time it is unplugged.\nWhich motherboard component is MOST likely failing?",
+  "correct": [
+   "The CMOS battery that keeps the settings"
+  ],
+  "wrong": [
+   "The PCIe x16 slot",
+   "The SATA data port",
+   "The front USB header"
+  ],
+  "ex": "The CMOS (RTC) battery keeps the clock and settings when the computer has no power. A weak battery causes resets."
+ },
+ {
+  "q": "Which of the following describes a motherboard's chipset?",
+  "correct": [
+   "Chips that manage data flow between parts"
+  ],
+  "wrong": [
+   "The plastic case that holds the motherboard",
+   "The fans that cool the processor and memory",
+   "The cables that connect drives to power"
+  ],
+  "ex": "The chipset controls communication between the CPU, memory, storage, and expansion devices."
+ },
+ {
+  "q": "A small office wants to add a second network card to a desktop PC.\nWhich motherboard feature is needed?",
+  "correct": [
+   "A free expansion slot"
+  ],
+  "wrong": [
+   "A second CPU socket",
+   "A larger CMOS battery",
+   "An extra DIMM slot"
+  ],
+  "ex": "Network cards install in PCIe expansion slots, so a free slot is needed."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of a motherboard's form factor, such as ATX?",
+  "correct": [
+   "It defines size and mounting layout"
+  ],
+  "wrong": [
+   "It defines the CPU's clock speed in GHz",
+   "It defines the amount of storage space",
+   "It defines the monitor's screen resolution"
+  ],
+  "ex": "The form factor sets the board's size, mounting holes, and layout so it fits compatible cases and power supplies."
+ },
+ {
+  "q": "A technician is choosing a motherboard for a new office PC.\nWhich of the following must be compatible with the motherboard? (Choose two.)",
+  "correct": [
+   "The CPU",
+   "The RAM type"
+  ],
+  "wrong": [
+   "The PSU's brand",
+   "The monitor's brand",
+   "The case color"
+  ],
+  "ex": "The motherboard must support the CPU socket and chipset and the RAM type, such as DDR4 or DDR5."
+ },
+ {
+  "q": "A desktop won't power on after a technician installed a new motherboard. The fans don't spin at all.\nWhich of the following should the technician check FIRST?",
+  "correct": [
+   "The power supply connectors"
+  ],
+  "wrong": [
+   "The monitor's display cable",
+   "The operating system license",
+   "The keyboard's language setting"
+  ],
+  "ex": "The motherboard needs its main and CPU power connectors attached. Without power, nothing spins."
+ },
+ {
+  "q": "Which of the following connects front-panel USB ports on a case to the motherboard?",
+  "correct": [
+   "USB headers"
+  ],
+  "wrong": [
+   "DIMM memory slots",
+   "SATA data ports",
+   "The CPU power connector"
+  ],
+  "ex": "Front-panel USB ports connect to USB headers on the motherboard."
+ },
+ {
+  "q": "A user's computer has onboard audio, but she wants better sound quality for music production.\nWhich of the following is the BEST option?",
+  "correct": [
+   "Add a sound card or audio interface"
+  ],
+  "wrong": [
+   "Replace the motherboard's CMOS battery",
+   "Add more RAM to the motherboard slots",
+   "Change the motherboard's form factor"
+  ],
+  "ex": "A dedicated sound card or external audio interface provides higher-quality audio than onboard sound."
+ },
+ {
+  "q": "Which of the following describes \"onboard\" components?",
+  "correct": [
+   "Components built directly into the motherboard itself"
+  ],
+  "wrong": [
+   "Components installed in a server rack",
+   "Components that only work over Wi-Fi",
+   "Components stored on an external drive"
+  ],
+  "ex": "Onboard components, such as audio, networking, or graphics, are built into the motherboard."
+ },
+ {
+  "q": "A technician sees swollen, leaking capacitors on an old motherboard. The computer restarts randomly.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Replace the motherboard with a new one"
+  ],
+  "wrong": [
+   "Reinstall the operating system",
+   "Replace the CMOS battery only",
+   "Update all of the device drivers"
+  ],
+  "ex": "Swollen or leaking capacitors are a hardware failure that can cause instability. Software changes or a new CMOS battery won't fix it, so the board usually needs replacing."
+ },
+ {
+  "q": "Which of the following slots holds an M.2 NVMe SSD on a motherboard?",
+  "correct": [
+   "M.2 slot"
+  ],
+  "wrong": [
+   "DIMM slot",
+   "AGP slot",
+   "PS/2 port"
+  ],
+  "ex": "M.2 slots hold compact NVMe or SATA SSDs. DIMM slots are for memory."
+ },
+ {
+  "q": "A technician is installing a motherboard into a case.\nWhich of the following steps are appropriate? (Choose two.)",
+  "correct": [
+   "Use proper ESD precautions",
+   "Install standoffs under mounting holes"
+  ],
+  "wrong": [
+   "Place the board directly on the metal case",
+   "Install it while the PSU is switched on",
+   "Flex the board to fit it into place"
+  ],
+  "ex": "ESD precautions protect parts, and standoffs keep the board from touching the metal case and shorting."
+ },
+ {
+  "q": "A gamer wants to install a second graphics card, but his motherboard has only one PCIe x16 slot.\nWhich of the following is the MOST likely limitation?",
+  "correct": [
+   "No free PCIe slot"
+  ],
+  "wrong": [
+   "The PSU lacks enough wattage",
+   "The keyboard lacks enough keys",
+   "The case lacks front USB ports"
+  ],
+  "ex": "Without a second suitable PCIe slot, the motherboard can't hold another graphics card."
+ },
+ {
+  "q": "Which of the following provides power from the power supply to the motherboard?",
+  "correct": [
+   "24-pin ATX connector"
+  ],
+  "wrong": [
+   "SATA data cable to the drive",
+   "4-pin Molex fan connector",
+   "PCIe x16 riser ribbon cable"
+  ],
+  "ex": "The 24-pin ATX connector carries main power from the PSU to the motherboard. A SATA data cable carries data, Molex powers older devices, and a riser extends a slot."
+ },
+ {
+  "q": "A user wants a small desktop that fits on a crowded desk but still uses standard parts.\nWhich motherboard form factor is MOST likely used?",
+  "correct": [
+   "Mini-ITX"
+  ],
+  "wrong": [
+   "Full ATX",
+   "Extended ATX",
+   "Rack-mount 4U"
+  ],
+  "ex": "Mini-ITX boards are small and fit compact cases. Full and extended ATX are larger."
+ },
+ {
+  "q": "Which of the following is the BEST description of a motherboard's I/O panel?",
+  "correct": [
+   "The rear ports on the motherboard"
+  ],
+  "wrong": [
+   "The firmware settings screen at startup",
+   "The list of installed apps in the OS",
+   "The heat sink that cools the CPU"
+  ],
+  "ex": "The I/O panel holds rear ports such as USB, audio, video, and Ethernet."
+ },
+ {
+  "q": "A technician replaced a motherboard. Now the computer starts, but no network connection works, even though the old board had built-in Ethernet.\nWhich of the following should be checked?",
+  "correct": [
+   "The new board's network driver"
+  ],
+  "wrong": [
+   "The monitor's video cable connection",
+   "The CMOS battery's voltage level",
+   "The RAM modules' speed rating"
+  ],
+  "ex": "The new motherboard's onboard network adapter may need its driver installed. The video cable, CMOS battery, and RAM speed don't affect networking."
+ },
+ {
+  "q": "A student is learning what connects to a motherboard.\nWhich of the following connect DIRECTLY to the motherboard? (Choose two.)",
+  "correct": [
+   "RAM modules",
+   "The CPU"
+  ],
+  "wrong": [
+   "The office printer",
+   "The wall outlet",
+   "The Wi-Fi router"
+  ],
+  "ex": "RAM and the CPU install directly on the motherboard. Printers, outlets, and routers connect elsewhere."
+ },
+ {
+  "q": "Which of the following describes the purpose of motherboard standoffs?",
+  "correct": [
+   "They keep the board off the metal case"
+  ],
+  "wrong": [
+   "They connect the board to the monitor",
+   "They store the board's firmware settings",
+   "They cool the board with moving air"
+  ],
+  "ex": "Standoffs raise the motherboard so its circuits don't touch the metal case and short out."
+ },
+ {
+  "q": "A computer powers on, but the motherboard beeps in a pattern and nothing appears on screen.\nWhich of the following should the technician do?",
+  "correct": [
+   "Look up the beep code meaning"
+  ],
+  "wrong": [
+   "Replace the keyboard immediately",
+   "Reinstall the operating system",
+   "Replace the monitor"
+  ],
+  "ex": "Beep codes report hardware problems found during POST. The motherboard manual explains what each pattern means."
+ },
+ {
+  "q": "Which of the following describes POST?",
+  "correct": [
+   "A hardware self-test that runs at startup"
+  ],
+  "wrong": [
+   "A firmware update downloaded at each startup",
+   "A backup copy of the boot settings",
+   "A network test run by the router"
+  ],
+  "ex": "The power-on self-test (POST) checks basic hardware before the operating system loads."
+ },
+ {
+  "q": "A technician wants to upgrade an older office PC from DDR4 to DDR5 memory.\nWhich of the following is the MOST likely requirement?",
+  "correct": [
+   "A motherboard and CPU that support DDR5 memory"
+  ],
+  "wrong": [
+   "A power supply with more SATA connectors",
+   "A CPU cooler with a larger heat sink",
+   "A graphics card with more video memory"
+  ],
+  "ex": "The RAM type must match what the motherboard supports. DDR4 and DDR5 aren't interchangeable, regardless of the PSU, cooler, or graphics card."
+ },
+ {
+  "q": "Which of the following motherboard features lets you add a graphics card, sound card, or network card?",
+  "correct": [
+   "Expansion slots"
+  ],
+  "wrong": [
+   "CMOS battery holder",
+   "CPU socket and cooler",
+   "DIMM memory slots"
+  ],
+  "ex": "Expansion slots, such as PCIe, hold add-in cards."
+ },
+ {
+  "q": "A technician is diagnosing a motherboard that might have failed.\nWhich of the following symptoms could point to a motherboard problem? (Choose two.)",
+  "correct": [
+   "Random restarts with no cause",
+   "Several onboard ports stop working"
+  ],
+  "wrong": [
+   "Sticky keys on a dirty keyboard",
+   "Faded text on printed pages",
+   "A slow website in one browser only"
+  ],
+  "ex": "Random restarts and multiple failed onboard ports can indicate motherboard failure. Keyboards, printers, and a single slow website point elsewhere."
+ },
+ {
+  "q": "An office PC's motherboard was replaced with a different model. Windows now asks to be activated again.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The hardware change affected activation"
+  ],
+  "wrong": [
+   "The monitor's resolution setting changed",
+   "The keyboard layout was reset to default",
+   "The printer driver was removed by mistake"
+  ],
+  "ex": "Replacing the motherboard is a major hardware change that can require Windows to be reactivated."
+ },
+ {
+  "q": "Which of the following describes a motherboard's role in data movement?",
+  "correct": [
+   "It carries data between components"
+  ],
+  "wrong": [
+   "It stores all user files permanently",
+   "It displays images on the monitor",
+   "It prints documents for users"
+  ],
+  "ex": "The motherboard's circuits and chipset carry data between the CPU, memory, storage, and other devices."
+ },
+ {
+  "q": "A technician is upgrading a PC's storage and wants the fastest option the motherboard supports. It has SATA ports and an M.2 slot with PCIe support.\nWhich drive should she choose?",
+  "correct": [
+   "M.2 NVMe SSD"
+  ],
+  "wrong": [
+   "2.5-inch SATA HDD",
+   "3.5-inch SATA HDD",
+   "DVD-RW drive"
+  ],
+  "ex": "An M.2 NVMe SSD uses PCIe lanes and is much faster than SATA drives."
+ },
+ {
+  "q": "Which of the following is MOST likely to be damaged by electrostatic discharge (ESD) during installation?",
+  "correct": [
+   "Motherboard circuits"
+  ],
+  "wrong": [
+   "The metal computer case",
+   "The plastic monitor stand",
+   "The rubber feet on the case"
+  ],
+  "ex": "Static electricity can damage sensitive circuits on motherboards and other components."
+ },
+ {
+  "q": "A computer's case fan spins, but the CPU fan doesn't. The CPU fan is plugged into a header on the motherboard.\nWhich of the following should be checked?",
+  "correct": [
+   "That the CPU cooler uses the CPU_FAN header"
+  ],
+  "wrong": [
+   "That the CPU cooler is the correct color",
+   "That the case fan uses the same header",
+   "That the PSU fan is spinning faster"
+  ],
+  "ex": "The CPU fan should connect to the CPU_FAN header, which the motherboard monitors and controls."
+ },
+ {
+  "q": "A technician is comparing an ATX and a micro-ATX motherboard.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "ATX boards are usually larger",
+   "Micro-ATX boards have fewer slots"
+  ],
+  "wrong": [
+   "Micro-ATX boards can't hold any CPU",
+   "ATX boards don't have any RAM slots",
+   "Both form factors are only for laptops"
+  ],
+  "ex": "ATX boards are larger and usually have more expansion slots than micro-ATX boards."
+ },
+ {
+  "q": "A user's laptop motherboard failed. A repair shop says replacing it costs nearly as much as a new laptop.\nWhich of the following is MOST likely true?",
+  "correct": [
+   "Laptop boards have many parts built in"
+  ],
+  "wrong": [
+   "Laptop boards are always made of plastic",
+   "Laptop boards have no CPU connection",
+   "Laptop boards can't be replaced ever"
+  ],
+  "ex": "Laptop motherboards often have the CPU, RAM, and other parts soldered on, which makes them expensive to replace."
+ },
+ {
+  "q": "Which of the following BEST describes a motherboard header?",
+  "correct": [
+   "A set of pins for connecting internal cables"
+  ],
+  "wrong": [
+   "A label printed on the front of the case",
+   "A setting found in the operating system",
+   "A title at the top of the BIOS screen"
+  ],
+  "ex": "Headers are pin connectors for front-panel buttons, USB, audio, and fans."
+ },
+ {
+  "q": "A technician presses the power button on a new build, but nothing happens. The PSU switch is on.\nWhich of the following should be checked?",
+  "correct": [
+   "The front-panel power switch wiring"
+  ],
+  "wrong": [
+   "The monitor's input setting",
+   "The CMOS battery's installation date",
+   "The RAM modules' speed rating"
+  ],
+  "ex": "The case's power button connects to front-panel pins on the motherboard. If it isn't connected, pressing it does nothing."
+ },
+ {
+  "q": "Which of the following components is the motherboard's CMOS battery MOST related to?",
+  "correct": [
+   "Firmware settings"
+  ],
+  "wrong": [
+   "Wi-Fi network passwords",
+   "User account passwords",
+   "Saved browser settings"
+  ],
+  "ex": "The CMOS battery keeps the real-time clock and stored firmware settings when the computer is off."
+ },
+ {
+  "q": "A technician is building a PC for video editing and wants to install four RAM modules.\nWhich of the following should be checked?",
+  "correct": [
+   "The number of DIMM slots"
+  ],
+  "wrong": [
+   "The number of USB headers",
+   "The number of fan headers",
+   "The number of SATA cables"
+  ],
+  "ex": "The motherboard must have enough DIMM slots for four modules."
+ },
+ {
+  "q": "A user's computer won't boot after a lightning storm. The power supply was replaced, but it still won't start.\nWhich components could have been damaged? (Choose two.)",
+  "correct": [
+   "The motherboard",
+   "The network adapter"
+  ],
+  "wrong": [
+   "The case's plastic front panel",
+   "The USB mouse's scroll wheel",
+   "The monitor stand's base plate"
+  ],
+  "ex": "Power surges can damage the motherboard and network adapters, especially through power and Ethernet connections."
+ },
+ {
+  "q": "An IT student asks why the CPU and RAM must sit close to each other on the motherboard.\nWhich of the following is the BEST answer?",
+  "correct": [
+   "Short paths make data move faster"
+  ],
+  "wrong": [
+   "Short paths make the case lighter",
+   "Short paths reduce power usage only",
+   "Short paths add more ports"
+  ],
+  "ex": "Short, direct paths on the motherboard help data move quickly between the CPU and memory."
+ },
+ {
+  "q": "Which of the following is NOT part of a motherboard?",
+  "correct": [
+   "The monitor panel"
+  ],
+  "wrong": [
+   "The CPU socket",
+   "The chipset",
+   "The DIMM memory slots"
+  ],
+  "ex": "The monitor is a separate device. The socket, chipset, and DIMM slots are on the motherboard."
+ },
+ {
+  "q": "A technician needs to update a motherboard's firmware to support a newer CPU before installing it.\nWhich of the following BEST describes this situation?",
+  "correct": [
+   "The board needs a BIOS/UEFI update"
+  ],
+  "wrong": [
+   "The board needs a new monitor",
+   "The board needs a new keyboard",
+   "The board needs more printer paper"
+  ],
+  "ex": "Some motherboards need a firmware update before they recognize newer CPUs."
+ },
+ {
+  "q": "Which of the following describes the motherboard's role in a computer?",
+  "correct": [
+   "It ties all components together"
+  ],
+  "wrong": [
+   "It provides the computer's case",
+   "It displays all the images",
+   "It stores all the user's files"
+  ],
+  "ex": "The motherboard connects and lets all components communicate with each other."
+ },
+ {
+  "q": "A technician notices a motherboard has two M.2 slots, and one disables two SATA ports when used.\nWhich of the following should she do?",
+  "correct": [
+   "Check the manual for shared lanes"
+  ],
+  "wrong": [
+   "Assume every port works at once",
+   "Remove the CMOS battery to reset it",
+   "Install a second CPU to add lanes"
+  ],
+  "ex": "Some motherboards share data lanes between M.2 slots and SATA ports. The manual explains which ports are affected."
+ },
+ {
+  "q": "Which of the following is MOST likely the purpose of a motherboard's VRMs?",
+  "correct": [
+   "Supplying steady power to the CPU"
+  ],
+  "wrong": [
+   "Storing firmware settings for startup",
+   "Sending video signals to the monitor",
+   "Connecting the board to the internet"
+  ],
+  "ex": "Voltage regulator modules convert and stabilize power for the CPU."
+ },
+ {
+  "q": "A technician installs RAM in a new motherboard, but the computer only detects half of it. The modules are in two slots next to each other.\nWhich of the following should she check?",
+  "correct": [
+   "The manual's slot order"
+  ],
+  "wrong": [
+   "The monitor's refresh rate setting",
+   "The power supply's fan direction",
+   "The case's front panel LED wiring"
+  ],
+  "ex": "Motherboards often require RAM in specific slots for dual-channel operation and detection. The manual shows the correct order."
+ },
+ {
+  "q": "Which of the following BEST describes the relationship between the motherboard and the case?",
+  "correct": [
+   "The motherboard mounts inside the computer case"
+  ],
+  "wrong": [
+   "The case plugs into the board's DIMM slot",
+   "The board is mounted outside the case",
+   "The case replaces the need for a board"
+  ],
+  "ex": "The motherboard is mounted inside the case on standoffs, and its I/O panel lines up with the case's rear opening."
+ }
+]

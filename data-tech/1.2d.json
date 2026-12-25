@@ -1,0 +1,607 @@
+[
+ {
+  "q": "Which of the following BEST describes the octal number system?",
+  "correct": [
+   "Base 8, using digits 0 through 7"
+  ],
+  "wrong": [
+   "Base 2, using only the digits 0 and 1",
+   "Base 10, using the digits 0 through 9",
+   "Base 16, using 0 through 9 and A–F"
+  ],
+  "ex": "Octal is base 8 and uses the digits 0–7. Base 2 is binary, base 10 is decimal, and base 16 is hexadecimal."
+ },
+ {
+  "q": "A Linux administrator runs the command chmod 755 on a script file.\nWhich number system is used to write the 755 permission value?",
+  "correct": [
+   "Octal"
+  ],
+  "wrong": [
+   "Binary notation",
+   "Hexadecimal notation",
+   "Binary-coded decimal"
+  ],
+  "ex": "Linux file permissions are commonly written in octal. Each digit (0–7) stands for three permission bits: read, write, and execute."
+ },
+ {
+  "q": "How many binary digits does one octal digit represent?",
+  "correct": [
+   "3"
+  ],
+  "wrong": [
+   "2",
+   "4",
+   "8"
+  ],
+  "ex": "Each octal digit stands for exactly 3 bits, because 3 bits can hold 8 values (0–7). Hex digits represent 4 bits."
+ },
+ {
+  "q": "What is the decimal value of octal 12?",
+  "correct": [
+   "10"
+  ],
+  "wrong": [
+   "12",
+   "14",
+   "8"
+  ],
+  "ex": "Octal 12 = (1 × 8) + 2 = 10."
+ },
+ {
+  "q": "A student writes the octal number 19 on a worksheet.\nWhich of the following is TRUE about this number?",
+  "correct": [
+   "It is not valid, because octal has no digit 9"
+  ],
+  "wrong": [
+   "It is valid and equals decimal 15",
+   "It is valid and equals decimal 19",
+   "It is not valid because octal has no 1"
+  ],
+  "ex": "Octal digits run only from 0 to 7, so 19 contains an invalid digit. A 9 can't appear in an octal number."
+ },
+ {
+  "q": "Which of the following is the largest single digit in octal?",
+  "correct": [
+   "7"
+  ],
+  "wrong": [
+   "8",
+   "9",
+   "F"
+  ],
+  "ex": "Octal digits range from 0 to 7. The next value, 8, is written as 10 in octal."
+ },
+ {
+  "q": "A Linux user sees a file with permission 7 for the owner. The permission bits are read (4), write (2), and execute (1).\nWhich permissions does the owner have?",
+  "correct": [
+   "Read, write, and execute"
+  ],
+  "wrong": [
+   "Read and write access only",
+   "Read and execute access only",
+   "Execute only, with no read access"
+  ],
+  "ex": "7 = 4 + 2 + 1, so all three permissions are set. Read and write is 6, read and execute is 5, and execute only is 1."
+ },
+ {
+  "q": "What is the decimal value of octal 777?",
+  "correct": [
+   "511"
+  ],
+  "wrong": [
+   "777",
+   "255",
+   "4,095"
+  ],
+  "ex": "777 = (7 × 64) + (7 × 8) + 7 = 448 + 56 + 7 = 511. It is also nine binary 1s (111111111)."
+ },
+ {
+  "q": "An administrator wants a file to be readable and writable by its owner, and read-only for everyone else. Read is 4, write is 2, and execute is 1.\nWhich octal permission value should be used?",
+  "correct": [
+   "644"
+  ],
+  "wrong": [
+   "755",
+   "777",
+   "600"
+  ],
+  "ex": "The owner needs read + write (4 + 2 = 6), and the group and others need read only (4), so the value is 644. 755 adds execute, 777 gives everyone full access, and 600 gives others no access."
+ },
+ {
+  "q": "What is the octal value of the binary number 111?",
+  "correct": [
+   "7"
+  ],
+  "wrong": [
+   "3",
+   "6",
+   "111"
+  ],
+  "ex": "111 in binary is 4 + 2 + 1 = 7, which is the octal digit 7."
+ },
+ {
+  "q": "A student is checking octal-to-decimal conversions.\nWhich of the following conversions are correct? (Choose two.)",
+  "correct": [
+   "20 = 16",
+   "37 = 31"
+  ],
+  "wrong": [
+   "10 = 10",
+   "17 = 17",
+   "64 = 64"
+  ],
+  "ex": "Octal 20 is (2 × 8) = 16, and octal 37 is (3 × 8) + 7 = 31. Octal 10 is 8, octal 17 is 15, and octal 64 is 52."
+ },
+ {
+  "q": "In the octal system, each place value is how many times greater than the place to its right?",
+  "correct": [
+   "8"
+  ],
+  "wrong": [
+   "2",
+   "10",
+   "16"
+  ],
+  "ex": "Octal is base 8, so place values are 1, 8, 64, 512, and so on."
+ },
+ {
+  "q": "A student converts the binary value 101010 to octal by grouping bits in threes from the right: 101 and 010.\nWhich of the following is the octal result?",
+  "correct": [
+   "52"
+  ],
+  "wrong": [
+   "25",
+   "42",
+   "2A"
+  ],
+  "ex": "101 = 5 and 010 = 2, so 101010 is 52 in octal. It equals 42 in decimal and 2A in hexadecimal."
+ },
+ {
+  "q": "Which of the following is NOT a valid octal number?",
+  "correct": [
+   "128"
+  ],
+  "wrong": [
+   "127",
+   "777",
+   "100"
+  ],
+  "ex": "Octal uses only the digits 0–7, so 128 is invalid because it contains an 8."
+ },
+ {
+  "q": "A teacher asks the class for the octal value of decimal 8.\nWhich of the following is correct?",
+  "correct": [
+   "10"
+  ],
+  "wrong": [
+   "8",
+   "7",
+   "100"
+  ],
+  "ex": "Octal has no digit 8, so decimal 8 fills the 8s place once and is written as 10."
+ },
+ {
+  "q": "What is the decimal value of octal 100?",
+  "correct": [
+   "64"
+  ],
+  "wrong": [
+   "100",
+   "8",
+   "256"
+  ],
+  "ex": "Octal 100 has a 1 in the 64s place (8 × 8), so it equals 64."
+ },
+ {
+  "q": "A server administrator sets permissions on a private key file to 600. Read is 4, write is 2, and execute is 1.\nWhich of the following describes the result?",
+  "correct": [
+   "Only the owner can read the file and write to it"
+  ],
+  "wrong": [
+   "Everyone can read and write the file",
+   "Only the owner can execute the file",
+   "Only the owner can run the file as a program"
+  ],
+  "ex": "The first digit, 6, gives the owner read + write. The 0s give the group and others no permissions, which keeps a private key private."
+ },
+ {
+  "q": "A student is learning about octal in IT.\nWhich of the following statements about octal are TRUE? (Choose two.)",
+  "correct": [
+   "Each digit represents 3 bits",
+   "It is used for Linux permissions"
+  ],
+  "wrong": [
+   "Each digit represents 4 bits",
+   "It uses the letters A through F",
+   "It is used to write MAC addresses"
+  ],
+  "ex": "Each octal digit stands for 3 bits, and octal is commonly used for Linux file permissions. Hex digits represent 4 bits and use A–F, and MAC addresses are written in hex."
+ },
+ {
+  "q": "What is the decimal value of octal 64?",
+  "correct": [
+   "52"
+  ],
+  "wrong": [
+   "64",
+   "48",
+   "100"
+  ],
+  "ex": "Octal 64 = (6 × 8) + 4 = 52."
+ },
+ {
+  "q": "A Linux user runs ls -l and sees rwxr-xr-x for a script. The administrator says this matches a three-digit octal value.\nWhich octal value matches these permissions?",
+  "correct": [
+   "755"
+  ],
+  "wrong": [
+   "644",
+   "777",
+   "711"
+  ],
+  "ex": "rwx = 4 + 2 + 1 = 7, and r-x = 4 + 1 = 5 for both the group and others, so the value is 755."
+ },
+ {
+  "q": "What is the octal value of decimal 15?",
+  "correct": [
+   "17"
+  ],
+  "wrong": [
+   "15",
+   "F",
+   "13"
+  ],
+  "ex": "15 = (1 × 8) + 7, so it is 17 in octal. F is the hexadecimal value."
+ },
+ {
+  "q": "A programming student sees a value written as 0o17 in Python code and is told \"0o\" marks octal.\nWhat is the decimal value?",
+  "correct": [
+   "15"
+  ],
+  "wrong": [
+   "17",
+   "7",
+   "23"
+  ],
+  "ex": "The 0o prefix marks an octal number. Octal 17 = (1 × 8) + 7 = 15."
+ },
+ {
+  "q": "Which of the following octal digits is represented by the binary group 110?",
+  "correct": [
+   "6"
+  ],
+  "wrong": [
+   "3",
+   "5",
+   "7"
+  ],
+  "ex": "110 = 4 + 2 + 0 = 6."
+ },
+ {
+  "q": "An administrator wants everyone to be able to read, write, and execute a shared test folder. Read is 4, write is 2, and execute is 1.\nWhich octal permission value gives full access to all users?",
+  "correct": [
+   "777"
+  ],
+  "wrong": [
+   "755",
+   "700",
+   "666"
+  ],
+  "ex": "7 (4 + 2 + 1) for the owner, group, and others gives everyone full access. This is usually considered insecure for real systems."
+ },
+ {
+  "q": "Which of the following is the octal value of binary 11111111?",
+  "correct": [
+   "377"
+  ],
+  "wrong": [
+   "777",
+   "255",
+   "FF"
+  ],
+  "ex": "Grouping from the right gives 11, 111, 111, which is 3, 7, 7, so 377 in octal. It equals 255 in decimal and FF in hex."
+ },
+ {
+  "q": "A student is checking which values are valid octal numbers.\nWhich of the following are valid octal numbers? (Choose two.)",
+  "correct": [
+   "7055",
+   "1234"
+  ],
+  "wrong": [
+   "9010",
+   "2A71",
+   "1800"
+  ],
+  "ex": "Octal uses only 0–7, so 7055 and 1234 are valid. 9010 has a 9, 2A71 has a letter, and 1800 has an 8."
+ },
+ {
+  "q": "Which of the following is the decimal value of octal 755?",
+  "correct": [
+   "493"
+  ],
+  "wrong": [
+   "755",
+   "511",
+   "485"
+  ],
+  "ex": "755 = (7 × 64) + (5 × 8) + 5 = 448 + 40 + 5 = 493."
+ },
+ {
+  "q": "A student asks why octal is easier than decimal for converting to and from binary.\nWhich of the following is the BEST answer?",
+  "correct": [
+   "Each octal digit maps to 3 bits"
+  ],
+  "wrong": [
+   "Octal uses the same digits as binary",
+   "Octal numbers are always shorter than binary",
+   "Octal is the CPU's native number format"
+  ],
+  "ex": "Since 8 = 2^3, each octal digit maps exactly to three binary digits, making conversion simple. Decimal doesn't line up with bit groups."
+ },
+ {
+  "q": "What is the decimal value of octal 7?",
+  "correct": [
+   "7"
+  ],
+  "wrong": [
+   "8",
+   "1",
+   "111"
+  ],
+  "ex": "Single octal digits 0–7 have the same value in decimal, so octal 7 equals 7."
+ },
+ {
+  "q": "A Linux administrator wants a script that only the owner can read, write, and execute. Read is 4, write is 2, and execute is 1.\nWhich octal permission value should be used?",
+  "correct": [
+   "700"
+  ],
+  "wrong": [
+   "777",
+   "755",
+   "644"
+  ],
+  "ex": "7 gives the owner read, write, and execute, and the 0s give the group and others nothing. 755 and 777 give others access."
+ },
+ {
+  "q": "Which of the following describes how to convert binary to octal?",
+  "correct": [
+   "Group the bits into sets of three from the right"
+  ],
+  "wrong": [
+   "Group the bits in fours from the right",
+   "Add up the 1s in the binary number",
+   "Multiply each bit by 10 and add them up"
+  ],
+  "ex": "Grouping bits in threes from the right and converting each group gives the octal digits. Groups of four are used for hexadecimal."
+ },
+ {
+  "q": "A student converts decimal 42 to octal.\nWhich of the following is correct?",
+  "correct": [
+   "52"
+  ],
+  "wrong": [
+   "42",
+   "25",
+   "50"
+  ],
+  "ex": "42 = (5 × 8) + 2, so it is 52 in octal."
+ },
+ {
+  "q": "Which of the following decimal values equals octal 37?",
+  "correct": [
+   "31"
+  ],
+  "wrong": [
+   "37",
+   "29",
+   "25"
+  ],
+  "ex": "Octal 37 = (3 × 8) + 7 = 31."
+ },
+ {
+  "q": "A technician is told that the group permission digit on a file is 5. Read is 4, write is 2, and execute is 1.\nWhich permissions does the group have?",
+  "correct": [
+   "Read and execute"
+  ],
+  "wrong": [
+   "Read and write",
+   "Write and execute",
+   "Read only"
+  ],
+  "ex": "5 = 4 + 1, which is read and execute. Read and write would be 6, write and execute 3, and read only 4."
+ },
+ {
+  "q": "A student is checking decimal-to-octal conversions.\nWhich of the following conversions are correct? (Choose two.)",
+  "correct": [
+   "64 = 100",
+   "100 = 144"
+  ],
+  "wrong": [
+   "16 = 16",
+   "10 = 10",
+   "200 = 300"
+  ],
+  "ex": "64 is 1 × 64, so octal 100, and 100 = 64 + 32 + 4, so octal 144. Decimal 16 is octal 20, 10 is octal 12, and 200 is octal 310."
+ },
+ {
+  "q": "What is the decimal value of octal 20?",
+  "correct": [
+   "16"
+  ],
+  "wrong": [
+   "20",
+   "10",
+   "24"
+  ],
+  "ex": "Octal 20 = (2 × 8) + 0 = 16."
+ },
+ {
+  "q": "An administrator sees a file with permissions 444. Read is 4, write is 2, and execute is 1.\nWhich of the following describes the file?",
+  "correct": [
+   "Everyone can read it, but no one can change it"
+  ],
+  "wrong": [
+   "Everyone can read and also change the file",
+   "Only the owner of the file can read it",
+   "No one at all can read or change it"
+  ],
+  "ex": "4 is read-only, and it applies to the owner, group, and others, so the file can be read by all but not changed."
+ },
+ {
+  "q": "Which of the following is the octal value of binary 1000?",
+  "correct": [
+   "10"
+  ],
+  "wrong": [
+   "8",
+   "1000",
+   "100"
+  ],
+  "ex": "Binary 1000 is decimal 8, and decimal 8 is written as 10 in octal."
+ },
+ {
+  "q": "A student says octal and hexadecimal both use the letters A–F.\nWhich of the following correctly responds?",
+  "correct": [
+   "Only hexadecimal uses the letters A through F"
+  ],
+  "wrong": [
+   "Both systems use the letters A through F",
+   "Only octal uses the letters A through F",
+   "Neither system uses any letters or digits"
+  ],
+  "ex": "Octal uses only the digits 0–7. Hexadecimal adds A–F for the values 10–15."
+ },
+ {
+  "q": "How many different values can a single octal digit represent?",
+  "correct": [
+   "8"
+  ],
+  "wrong": [
+   "7",
+   "10",
+   "16"
+  ],
+  "ex": "An octal digit can be any of 0–7, which is 8 values. The largest value is 7."
+ },
+ {
+  "q": "An IT student is converting the octal permission 640 to binary.\nWhich of the following is correct?",
+  "correct": [
+   "110 100 000"
+  ],
+  "wrong": [
+   "110 100 100",
+   "111 100 000",
+   "100 110 000"
+  ],
+  "ex": "6 = 110, 4 = 100, and 0 = 000, so 640 in binary is 110 100 000."
+ },
+ {
+  "q": "What is the decimal value of octal 144?",
+  "correct": [
+   "100"
+  ],
+  "wrong": [
+   "144",
+   "96",
+   "112"
+  ],
+  "ex": "Octal 144 = (1 × 64) + (4 × 8) + 4 = 64 + 32 + 4 = 100."
+ },
+ {
+  "q": "A student is comparing number systems.\nWhich of the following number systems use the digit 7? (Choose two.)",
+  "correct": [
+   "Octal",
+   "Decimal"
+  ],
+  "wrong": [
+   "Binary",
+   "Base 3",
+   "Quinary (base 5)"
+  ],
+  "ex": "Octal uses 0–7 and decimal uses 0–9, so both include 7. Binary uses only 0–1, base 3 uses 0–2, and base 5 uses 0–4."
+ },
+ {
+  "q": "Which of the following is the octal value of decimal 63?",
+  "correct": [
+   "77"
+  ],
+  "wrong": [
+   "63",
+   "3F",
+   "70"
+  ],
+  "ex": "63 = (7 × 8) + 7, so it is 77 in octal. 3F is the hexadecimal value."
+ },
+ {
+  "q": "A web hosting control panel asks for file permissions in octal. The user wants the owner to read and write, the group to read, and others to have no access. Read is 4, write is 2, and execute is 1.\nWhich value should the user enter?",
+  "correct": [
+   "640"
+  ],
+  "wrong": [
+   "644",
+   "600",
+   "760"
+  ],
+  "ex": "Owner read + write = 6, group read = 4, and others none = 0, so 640. 644 would let others read the file."
+ },
+ {
+  "q": "Which of the following is TRUE about converting octal 10 to decimal?",
+  "correct": [
+   "It equals 8"
+  ],
+  "wrong": [
+   "It equals 10",
+   "It equals 2",
+   "It equals 16"
+  ],
+  "ex": "Octal 10 has a 1 in the 8s place, so it equals 8. Decimal 16 would be hex 10."
+ },
+ {
+  "q": "A student must decide which number system is MOST likely being used for the value 0644 in a Linux tutorial.\nWhich number system is it?",
+  "correct": [
+   "Octal"
+  ],
+  "wrong": [
+   "Binary",
+   "Hexadecimal",
+   "Binary-coded decimal"
+  ],
+  "ex": "A leading 0 in Linux permissions and many programming languages marks an octal value. 0644 is a common octal file permission."
+ },
+ {
+  "q": "What is the octal value of decimal 31?",
+  "correct": [
+   "37"
+  ],
+  "wrong": [
+   "31",
+   "1F",
+   "36"
+  ],
+  "ex": "31 = (3 × 8) + 7, so it is 37 in octal. 1F is the hexadecimal value."
+ },
+ {
+  "q": "A student lists the octal numbers that come after 7.\nWhich of the following is the correct sequence?",
+  "correct": [
+   "10, 11, 12"
+  ],
+  "wrong": [
+   "8, 9, 10",
+   "8, 10, 11",
+   "17, 18, 19"
+  ],
+  "ex": "Octal has no 8 or 9, so after 7 the count continues 10, 11, 12."
+ },
+ {
+  "q": "A student converts the octal number 52 to binary by replacing each digit with three bits.\nWhich of the following is the correct result?",
+  "correct": [
+   "101 010"
+  ],
+  "wrong": [
+   "010 101",
+   "101 011",
+   "110 010"
+  ],
+  "ex": "5 = 101 and 2 = 010, so octal 52 is 101010 in binary, which is decimal 42."
+ }
+]

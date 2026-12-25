@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A user wants to connect wireless earbuds to her laptop for a video call.\nWhich wireless technology will MOST likely be used?",
+  "correct": [
+   "Bluetooth"
+  ],
+  "wrong": [
+   "NFC tap-to-pair only, with no radio link",
+   "802.11ac Wi-Fi to the office router",
+   "Infrared, like a TV remote control"
+  ],
+  "ex": "Bluetooth connects audio devices like earbuds and headsets over short distances."
+ },
+ {
+  "q": "Which of the following BEST describes NFC?",
+  "correct": [
+   "Very short-range wireless communication between two devices"
+  ],
+  "wrong": [
+   "Long-range cellular data service for mobile phones",
+   "Wired networking that runs over twisted pair",
+   "A video standard used for computer monitors"
+  ],
+  "ex": "Near-field communication works only within a few centimeters, which suits tap-to-pay and quick pairing."
+ },
+ {
+  "q": "A customer pays for coffee by holding her phone near the card reader.\nWhich technology is being used?",
+  "correct": [
+   "NFC"
+  ],
+  "wrong": [
+   "Wi-Fi Direct over 5 GHz",
+   "Bluetooth Low Energy audio",
+   "A wired USB-C connection"
+  ],
+  "ex": "Tap-to-pay uses NFC, which works at very short range."
+ },
+ {
+  "q": "Which of the following describes 802.11?",
+  "correct": [
+   "The family of Wi-Fi standards"
+  ],
+  "wrong": [
+   "The standard for Bluetooth audio",
+   "The standard for NFC payments",
+   "The standard for fiber optics"
+  ],
+  "ex": "IEEE 802.11 defines Wi-Fi standards such as 802.11ac and 802.11ax."
+ },
+ {
+  "q": "A technician is comparing short-range wireless technologies.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "NFC works at only a few centimeters",
+   "Bluetooth is common for wireless headsets"
+  ],
+  "wrong": [
+   "NFC is used to connect buildings miles apart",
+   "Bluetooth requires a fiber cable to work",
+   "Wi-Fi is limited to a few centimeters"
+  ],
+  "ex": "NFC is extremely short-range, and Bluetooth is widely used for headsets, mice, and keyboards."
+ },
+ {
+  "q": "A laptop can't find a Bluetooth mouse. The mouse has fresh batteries.\nWhich should the user check FIRST?",
+  "correct": [
+   "That the mouse is in pairing mode"
+  ],
+  "wrong": [
+   "That the laptop's Ethernet cable is in",
+   "That the router's Wi-Fi channel changed",
+   "That the printer has enough paper"
+  ],
+  "ex": "Bluetooth devices must be in pairing mode to be discovered."
+ },
+ {
+  "q": "Which wireless technology is MOST commonly used to connect a laptop to the internet in an office?",
+  "correct": [
+   "Wi-Fi (802.11)"
+  ],
+  "wrong": [
+   "NFC tap connections",
+   "Infrared (IR) links",
+   "RFID tag readers"
+  ],
+  "ex": "Wi-Fi provides wireless network and internet access in offices and homes."
+ },
+ {
+  "q": "A user wants to quickly pair her phone with a speaker by tapping them together.\nWhich feature makes this possible?",
+  "correct": [
+   "NFC-assisted pairing"
+  ],
+  "wrong": [
+   "Fiber optic patching",
+   "RJ45 auto-detection",
+   "HDMI-CEC control"
+  ],
+  "ex": "Some devices use NFC to start pairing, then connect over Bluetooth."
+ },
+ {
+  "q": "Which of the following is MOST likely the typical range of Bluetooth for common devices?",
+  "correct": [
+   "About 10 meters"
+  ],
+  "wrong": [
+   "About 4 centimeters",
+   "About 10 kilometers",
+   "About 1,000 kilometers"
+  ],
+  "ex": "Common Bluetooth devices work up to about 10 meters, though some reach farther."
+ },
+ {
+  "q": "An office has many wireless keyboards and mice. Some disconnect when a user walks away from the desk.\nWhich is the MOST likely reason?",
+  "correct": [
+   "They are out of Bluetooth range"
+  ],
+  "wrong": [
+   "The office has too much fiber cabling",
+   "The PCs have too much storage space",
+   "The PCs use wired Ethernet"
+  ],
+  "ex": "Bluetooth has limited range, and walls or distance can break the connection."
+ },
+ {
+  "q": "A student is listing uses of wireless technologies.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "NFC: contactless payments",
+   "Wi-Fi: wireless LAN access"
+  ],
+  "wrong": [
+   "Bluetooth: connecting buildings",
+   "NFC: long-distance video calls",
+   "Wi-Fi: tapping a transit card"
+  ],
+  "ex": "NFC suits payments, and Wi-Fi provides wireless network access."
+ },
+ {
+  "q": "Which of the following is NOT a wireless technology?",
+  "correct": [
+   "RJ45 Ethernet"
+  ],
+  "wrong": [
+   "Bluetooth 5.0",
+   "NFC (near-field)",
+   "802.11ax Wi-Fi 6"
+  ],
+  "ex": "RJ45 Ethernet is wired. Bluetooth, NFC, and 802.11ax are wireless."
+ },
+ {
+  "q": "A traveler's phone shares its cellular internet with her laptop over Wi-Fi.\nWhich feature is she using?",
+  "correct": [
+   "A mobile hotspot"
+  ],
+  "wrong": [
+   "NFC payments",
+   "Bluetooth audio",
+   "Screen mirroring"
+  ],
+  "ex": "A mobile hotspot shares cellular data over Wi-Fi (or Bluetooth/USB)."
+ },
+ {
+  "q": "Which of the following describes Bluetooth pairing?",
+  "correct": [
+   "Linking two devices so they trust each other"
+  ],
+  "wrong": [
+   "Connecting a PC to a fiber switch port",
+   "Assigning a static IP address to a printer",
+   "Plugging a monitor into an HDMI port"
+  ],
+  "ex": "Pairing links two Bluetooth devices so they trust and connect to each other."
+ },
+ {
+  "q": "A company badge system lets employees tap ID cards on door readers.\nWhich technology is MOST likely used?",
+  "correct": [
+   "NFC/RFID"
+  ],
+  "wrong": [
+   "802.11 Wi-Fi",
+   "Fiber SFP",
+   "HDMI-CEC"
+  ],
+  "ex": "Badge readers commonly use NFC or RFID at short range."
+ },
+ {
+  "q": "Which wireless standard is commonly called Wi-Fi 6?",
+  "correct": [
+   "802.11ax"
+  ],
+  "wrong": [
+   "802.11b (older)",
+   "802.11g (older)",
+   "802.11n (Wi-Fi 4)"
+  ],
+  "ex": "802.11ax is marketed as Wi-Fi 6 (and Wi-Fi 6E on 6 GHz)."
+ },
+ {
+  "q": "A technician is troubleshooting a Bluetooth headset that won't connect.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Turn Bluetooth on",
+   "Re-pair the headset"
+  ],
+  "wrong": [
+   "Plug in an Ethernet patch cable",
+   "Replace the office's wireless router",
+   "Change the default printer driver"
+  ],
+  "ex": "Making sure Bluetooth is on and re-pairing the device are common fixes."
+ },
+ {
+  "q": "A smart watch syncs fitness data to a phone in a pocket throughout the day.\nWhich technology is MOST likely used?",
+  "correct": [
+   "Bluetooth Low Energy"
+  ],
+  "wrong": [
+   "A 10 Gbps fiber optic link",
+   "An RJ45 Ethernet connection",
+   "A VGA video connection"
+  ],
+  "ex": "Bluetooth Low Energy keeps wearables connected while using little power."
+ },
+ {
+  "q": "Which of the following describes a benefit of Wi-Fi over wired Ethernet?",
+  "correct": [
+   "Mobility for users without any cables"
+  ],
+  "wrong": [
+   "Always higher speeds than fiber",
+   "No interference ever occurs",
+   "No security settings are needed"
+  ],
+  "ex": "Wi-Fi lets devices move around without cables, though it can be affected by interference."
+ },
+ {
+  "q": "A user's laptop sees the office Wi-Fi but can't connect, showing \"incorrect password.\"\nWhich should she do FIRST?",
+  "correct": [
+   "Re-enter the Wi-Fi password"
+  ],
+  "wrong": [
+   "Replace the laptop's Wi-Fi card",
+   "Install a fiber SFP module",
+   "Reset the office firewall"
+  ],
+  "ex": "Questioning the obvious, she should re-enter the password carefully."
+ },
+ {
+  "q": "Which of the following describes why NFC is considered secure for payments?",
+  "correct": [
+   "Its range is only a few centimeters"
+  ],
+  "wrong": [
+   "It works across an entire city at once",
+   "It needs no devices at either end",
+   "It uses fiber optic cables to connect"
+  ],
+  "ex": "NFC's very short range makes it hard to intercept from a distance, and payments add encryption."
+ },
+ {
+  "q": "A school is choosing wireless technologies for classroom tablets.\nWhich are MOST likely needed? (Choose two.)",
+  "correct": [
+   "Wi-Fi for network access",
+   "Bluetooth for keyboards"
+  ],
+  "wrong": [
+   "Fiber SFP for each tablet",
+   "RJ11 phone lines to each tablet",
+   "VGA cables to each tablet"
+  ],
+  "ex": "Tablets use Wi-Fi for the network and Bluetooth for accessories like keyboards."
+ },
+ {
+  "q": "Two laptops need to share a file directly without a router.\nWhich option could work?",
+  "correct": [
+   "Wi-Fi Direct or Bluetooth"
+  ],
+  "wrong": [
+   "An HDMI video splitter",
+   "A VGA display adapter",
+   "A SATA data cable between them"
+  ],
+  "ex": "Wi-Fi Direct and Bluetooth can connect devices directly."
+ },
+ {
+  "q": "Which of the following BEST describes 802.11n?",
+  "correct": [
+   "An older Wi-Fi standard"
+  ],
+  "wrong": [
+   "A Bluetooth audio codec for headsets",
+   "A fiber optic connector type",
+   "An NFC payment standard for phones"
+  ],
+  "ex": "802.11n is Wi-Fi 4, which supports 2.4 GHz and 5 GHz."
+ },
+ {
+  "q": "A user's Bluetooth speaker cuts out when she walks to another room.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The distance and walls weaken the signal"
+  ],
+  "wrong": [
+   "The speaker has too much internal storage",
+   "The speaker is connected using fiber optics",
+   "The speaker's screen is much too dim"
+  ],
+  "ex": "Bluetooth range is limited, and walls reduce the signal."
+ },
+ {
+  "q": "Which of the following describes the typical range of NFC?",
+  "correct": [
+   "A few centimeters"
+  ],
+  "wrong": [
+   "Several kilometers",
+   "About 100 meters",
+   "About 10 meters"
+  ],
+  "ex": "NFC works within about 4 cm."
+ },
+ {
+  "q": "A technician wants a wireless keyboard to work with a desktop that has no Bluetooth.\nWhich option is BEST?",
+  "correct": [
+   "A USB Bluetooth adapter"
+  ],
+  "wrong": [
+   "An RJ45 Ethernet patch cable",
+   "A fiber SFP transceiver module",
+   "An HDMI-to-VGA video adapter"
+  ],
+  "ex": "A USB Bluetooth adapter adds Bluetooth to a desktop."
+ },
+ {
+  "q": "A user is setting up a new phone.\nWhich wireless features does it MOST likely support? (Choose two.)",
+  "correct": [
+   "Wi-Fi",
+   "NFC"
+  ],
+  "wrong": [
+   "Fiber SFP",
+   "RJ45 Ethernet",
+   "VGA output"
+  ],
+  "ex": "Modern phones support Wi-Fi, Bluetooth, and often NFC."
+ },
+ {
+  "q": "Which of the following is MOST likely to interfere with 2.4 GHz Wi-Fi?",
+  "correct": [
+   "A microwave oven"
+  ],
+  "wrong": [
+   "A paper notebook",
+   "A wooden chair",
+   "A wired Ethernet cable"
+  ],
+  "ex": "Microwaves operate near 2.4 GHz and can interfere with Wi-Fi and Bluetooth."
+ },
+ {
+  "q": "An office wants visitors to access the internet without reaching internal devices.\nWhich Wi-Fi setup is BEST?",
+  "correct": [
+   "A separate guest network"
+  ],
+  "wrong": [
+   "One shared network for all",
+   "A fiber link to each guest",
+   "An open admin interface"
+  ],
+  "ex": "A guest network gives internet access while isolating internal devices."
+ },
+ {
+  "q": "Which of the following describes Bluetooth's role for peripherals?",
+  "correct": [
+   "Connecting mice, keyboards, and headsets"
+  ],
+  "wrong": [
+   "Connecting buildings over long distances",
+   "Connecting servers in a data center",
+   "Connecting monitors with HDMI"
+  ],
+  "ex": "Bluetooth commonly connects personal peripherals."
+ },
+ {
+  "q": "A user wants to transfer a contact to a friend's phone by tapping phones together.\nWhich technology is MOST likely used to start the transfer?",
+  "correct": [
+   "NFC"
+  ],
+  "wrong": [
+   "Fiber",
+   "Coax",
+   "VGA"
+  ],
+  "ex": "Some phones use NFC to start quick sharing."
+ },
+ {
+  "q": "A technician is explaining Wi-Fi standards.\nWhich are 802.11 standards? (Choose two.)",
+  "correct": [
+   "802.11ac",
+   "802.11ax"
+  ],
+  "wrong": [
+   "802.3 Ethernet",
+   "Bluetooth 5.0",
+   "USB 3.2"
+  ],
+  "ex": "802.11ac and 802.11ax are Wi-Fi standards. 802.3 is wired Ethernet."
+ },
+ {
+  "q": "Which of the following is MOST likely to require pairing?",
+  "correct": [
+   "A Bluetooth headset"
+  ],
+  "wrong": [
+   "An Ethernet patch cable",
+   "A USB flash drive",
+   "An HDMI cable"
+  ],
+  "ex": "Bluetooth devices must be paired before they connect."
+ },
+ {
+  "q": "A warehouse uses handheld scanners that connect to the inventory system wirelessly across the building.\nWhich technology BEST fits?",
+  "correct": [
+   "Wi-Fi"
+  ],
+  "wrong": [
+   "NFC only",
+   "Infrared only",
+   "RJ11 phone"
+  ],
+  "ex": "Wi-Fi covers the building and connects devices to the network."
+ },
+ {
+  "q": "Which of the following describes \"discoverable\" mode in Bluetooth?",
+  "correct": [
+   "The device can be found for pairing"
+  ],
+  "wrong": [
+   "The device is hidden from all others",
+   "The device is connected by fiber",
+   "The device has no battery power"
+  ],
+  "ex": "Discoverable mode lets other devices find it to pair."
+ },
+ {
+  "q": "A user's phone won't pay at a store terminal, but card tapping works.\nWhich phone setting should she check?",
+  "correct": [
+   "That NFC is turned on"
+  ],
+  "wrong": [
+   "That Ethernet is connected",
+   "That VGA output is enabled",
+   "That the SIM is removed"
+  ],
+  "ex": "Tap-to-pay requires NFC to be enabled."
+ },
+ {
+  "q": "A company is concerned about wireless security.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Use strong Wi-Fi encryption",
+   "Turn off Bluetooth when unused"
+  ],
+  "wrong": [
+   "Leave Bluetooth discoverable always",
+   "Use open Wi-Fi with no password",
+   "Share Wi-Fi passwords publicly"
+  ],
+  "ex": "Strong encryption and disabling unused radios reduce wireless risks."
+ },
+ {
+  "q": "Which of the following describes Wi-Fi's frequency bands?",
+  "correct": [
+   "2.4, 5, and 6 GHz"
+  ],
+  "wrong": [
+   "50 and 60 Hz",
+   "100 and 1,000 Mbps",
+   "700 MB and 4.7 GB"
+  ],
+  "ex": "Wi-Fi uses 2.4 GHz, 5 GHz, and 6 GHz bands."
+ },
+ {
+  "q": "A designer's Bluetooth mouse lags when a USB 3.0 drive is plugged in next to its receiver.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Radio interference from the USB 3.0 drive"
+  ],
+  "wrong": [
+   "The flash drive is too small",
+   "The mouse batteries are new",
+   "The keyboard uses a wired cable"
+  ],
+  "ex": "USB 3.0 ports and devices can cause 2.4 GHz interference. Moving the receiver helps."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason to choose wired over wireless for a server?",
+  "correct": [
+   "Reliability and speed"
+  ],
+  "wrong": [
+   "Mobility around the office",
+   "No cables to manage",
+   "Easier pairing"
+  ],
+  "ex": "Servers benefit from the stable, fast connection wired Ethernet provides."
+ },
+ {
+  "q": "A student wants her laptop to use a wireless printer that isn't connected to Wi-Fi.\nWhich option could work?",
+  "correct": [
+   "Wi-Fi Direct between the laptop and the printer"
+  ],
+  "wrong": [
+   "A fiber optic cable to the printer",
+   "An RJ11 phone cable to the printer",
+   "A VGA video cable to the printer"
+  ],
+  "ex": "Wi-Fi Direct lets devices connect to the printer directly."
+ },
+ {
+  "q": "Which of the following describes Bluetooth Low Energy (BLE)?",
+  "correct": [
+   "A low-power version of Bluetooth for small devices"
+  ],
+  "wrong": [
+   "A fiber standard used in data centers",
+   "A video standard used for 8K displays",
+   "A wired standard used for office printers"
+  ],
+  "ex": "BLE uses little power, which suits wearables and sensors."
+ },
+ {
+  "q": "A technician is planning wireless options for a conference room.\nWhich are appropriate? (Choose two.)",
+  "correct": [
+   "Wi-Fi for laptops",
+   "Bluetooth for speakerphones"
+  ],
+  "wrong": [
+   "NFC for room-wide internet",
+   "Fiber for each guest's phone",
+   "RJ11 for each tablet"
+  ],
+  "ex": "Wi-Fi serves laptops, and Bluetooth connects speakerphones and accessories."
+ },
+ {
+  "q": "A user's laptop shows Wi-Fi \"connected, no internet,\" while other devices are online.\nWhich should be checked?",
+  "correct": [
+   "The laptop's IP address configuration"
+  ],
+  "wrong": [
+   "The laptop's Bluetooth mouse pairing",
+   "The laptop's screen size and resolution",
+   "The laptop's NFC chip settings"
+  ],
+  "ex": "If others work, the laptop's IP settings may be wrong."
+ },
+ {
+  "q": "Which of the following is MOST likely to use NFC?",
+  "correct": [
+   "A transit card reader"
+  ],
+  "wrong": [
+   "A home Wi-Fi router",
+   "A fiber backbone link",
+   "A Bluetooth speaker"
+  ],
+  "ex": "Transit card readers commonly use NFC or RFID."
+ },
+ {
+  "q": "A user wants her laptop to automatically connect to her phone's hotspot when she leaves home.\nWhich feature helps?",
+  "correct": [
+   "Saved Wi-Fi networks"
+  ],
+  "wrong": [
+   "A fiber transceiver module",
+   "An RJ45 network coupler",
+   "A VGA display adapter"
+  ],
+  "ex": "Saving the hotspot as a known network lets the laptop reconnect automatically."
+ },
+ {
+  "q": "Which of the following describes why Bluetooth uses pairing codes?",
+  "correct": [
+   "To confirm that the right devices are connecting"
+  ],
+  "wrong": [
+   "To increase the device's battery life greatly",
+   "To speed up nearby fiber optic links",
+   "To change the screen color of devices"
+  ],
+  "ex": "Pairing codes help ensure the correct devices connect to each other."
+ },
+ {
+  "q": "A user's wireless earbuds connect to her phone but not to her laptop.\nWhich should she do?",
+  "correct": [
+   "Pair them with the laptop"
+  ],
+  "wrong": [
+   "Connect the laptop to fiber",
+   "Plug the earbuds into RJ45",
+   "Replace the phone's SIM card"
+  ],
+  "ex": "Bluetooth devices must be paired with each device they connect to."
+ },
+ {
+  "q": "Which of the following describes Wi-Fi?",
+  "correct": [
+   "Wireless LAN networking"
+  ],
+  "wrong": [
+   "Short-range tap payments",
+   "Wired fiber networking",
+   "Video display output"
+  ],
+  "ex": "Wi-Fi (802.11) provides wireless local area networking."
+ }
+]

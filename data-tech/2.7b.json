@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes cable internet?",
+  "correct": [
+   "Internet over coaxial TV lines"
+  ],
+  "wrong": [
+   "Internet over copper phone lines",
+   "Internet sent as light over glass",
+   "Internet from orbiting satellites"
+  ],
+  "ex": "Cable internet uses the coaxial network originally built for cable TV."
+ },
+ {
+  "q": "A family's internet slows every evening around 8 p.m. They use cable internet, and speeds are fine in the morning.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Neighbors are sharing the cable network's bandwidth at peak times"
+  ],
+  "wrong": [
+   "A damaged fiber strand to the house",
+   "A satellite dish that has been misaligned",
+   "A missing DSL microfilter on the phone"
+  ],
+  "ex": "Cable bandwidth is shared among nearby customers, so it can slow during busy hours."
+ },
+ {
+  "q": "Which device connects a home to a cable internet service?",
+  "correct": [
+   "Cable modem"
+  ],
+  "wrong": [
+   "DSL modem",
+   "ONT",
+   "Satellite dish"
+  ],
+  "ex": "A cable modem connects to the coaxial line and provides internet to the home network."
+ },
+ {
+  "q": "Which standard is used by cable modems?",
+  "correct": [
+   "DOCSIS"
+  ],
+  "wrong": [
+   "802.11ax",
+   "T568B",
+   "HDMI 2.1"
+  ],
+  "ex": "DOCSIS defines how data travels over cable networks."
+ },
+ {
+  "q": "A student is comparing cable and fiber internet.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Cable uses coaxial lines",
+   "Cable uploads are often slower"
+  ],
+  "wrong": [
+   "Cable uses light through glass",
+   "Cable needs a satellite dish",
+   "Cable is always symmetrical"
+  ],
+  "ex": "Cable runs over coax, and upload speeds are typically lower than downloads."
+ },
+ {
+  "q": "A user's cable modem shows a blinking \"online\" light and no internet. Other neighbors on the same provider also have no service.\nWhat should the user do?",
+  "correct": [
+   "Check for a provider outage"
+  ],
+  "wrong": [
+   "Replace her laptop's Wi-Fi card",
+   "Reinstall her web browser",
+   "Buy a new monitor"
+  ],
+  "ex": "Neighbors are also offline, so the provider likely has an outage."
+ },
+ {
+  "q": "Which connector is used on the coaxial cable to a cable modem?",
+  "correct": [
+   "F-type"
+  ],
+  "wrong": [
+   "RJ45 (8P8C)",
+   "RJ11 telephone",
+   "LC fiber"
+  ],
+  "ex": "Coaxial cable for internet and TV uses F-type connectors."
+ },
+ {
+  "q": "A remote worker's cable plan is 500 Mbps down and 20 Mbps up. Uploading large videos is slow.\nWhich BEST explains this?",
+  "correct": [
+   "Cable plans usually have much lower upload speeds"
+  ],
+  "wrong": [
+   "Cable plans usually have lower download speeds",
+   "The coax line uses light signals instead",
+   "The modem is actually a satellite dish"
+  ],
+  "ex": "Cable plans are usually asymmetrical, with much slower uploads."
+ },
+ {
+  "q": "Which of the following is MOST likely an advantage of cable internet?",
+  "correct": [
+   "Widely available, fast downloads"
+  ],
+  "wrong": [
+   "Symmetrical speeds on every plan",
+   "No shared bandwidth ever",
+   "Works with no modem at all"
+  ],
+  "ex": "Cable is widely available in many areas and offers fast download speeds."
+ },
+ {
+  "q": "A technician is setting up cable internet. The modem is connected to the coax outlet, but it won't get online.\nWhich should be checked FIRST?",
+  "correct": [
+   "That the provider activated it"
+  ],
+  "wrong": [
+   "That the DSL filter is installed",
+   "That the satellite is aligned",
+   "That the fiber ONT has power"
+  ],
+  "ex": "New cable modems usually must be activated or registered with the provider."
+ },
+ {
+  "q": "A household is troubleshooting slow cable internet.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Restart the modem/router",
+   "Test on a wired PC"
+  ],
+  "wrong": [
+   "Realign the satellite dish",
+   "Install a DSL microfilter",
+   "Replace the fiber ONT"
+  ],
+  "ex": "Restarting equipment and testing on a wired connection separates modem or line issues from Wi-Fi problems."
+ },
+ {
+  "q": "Which of the following describes a cable \"splitter\"?",
+  "correct": [
+   "A device dividing a coax line"
+  ],
+  "wrong": [
+   "A device for DSL phone jacks",
+   "A device for fiber strands",
+   "A device for satellite dishes"
+  ],
+  "ex": "Splitters divide a coaxial line for multiple outlets. Too many can weaken the signal."
+ },
+ {
+  "q": "After a homeowner adds several coax splitters for TVs, the cable modem keeps losing connection.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The added splitters weakened the cable signal"
+  ],
+  "wrong": [
+   "Too many Ethernet ports on the router",
+   "A DSL microfilter is missing from the line",
+   "There is a fault in the satellite dish"
+  ],
+  "ex": "Each splitter reduces signal strength, which can cause modem dropouts."
+ },
+ {
+  "q": "Which internet type MOST commonly shares the same line with TV service?",
+  "correct": [
+   "Cable"
+  ],
+  "wrong": [
+   "DSL only",
+   "Satellite only",
+   "Dial-up only"
+  ],
+  "ex": "Cable internet often shares the coaxial line with cable TV."
+ },
+ {
+  "q": "A small business is choosing between 300 Mbps cable and 25 Mbps DSL. Both are available.\nWhich offers faster downloads?",
+  "correct": [
+   "Cable"
+  ],
+  "wrong": [
+   "DSL",
+   "They are equal",
+   "Neither works"
+  ],
+  "ex": "The cable plan offers much faster downloads."
+ },
+ {
+  "q": "Which of the following describes a modem/router combo?",
+  "correct": [
+   "A modem and router in one"
+  ],
+  "wrong": [
+   "A modem with no network ports at all",
+   "A router with a built-in satellite dish",
+   "A splitter for TV coax cables"
+  ],
+  "ex": "A gateway combines a modem with a router and often Wi-Fi."
+ },
+ {
+  "q": "A technician is installing cable internet in a home office.\nWhich items are MOST likely needed? (Choose two.)",
+  "correct": [
+   "A cable modem",
+   "A coax cable"
+  ],
+  "wrong": [
+   "A DSL microfilter",
+   "A fiber ONT",
+   "A satellite dish and LNB"
+  ],
+  "ex": "Cable installs need a cable modem connected to the coax outlet."
+ },
+ {
+  "q": "A user's speed test on Wi-Fi shows 80 Mbps, but her cable plan is 400 Mbps. On Ethernet, she gets 390 Mbps.\nWhich is the MOST likely bottleneck?",
+  "correct": [
+   "The Wi-Fi connection"
+  ],
+  "wrong": [
+   "The cable modem",
+   "The coax line",
+   "The provider's network"
+  ],
+  "ex": "Wired speeds match the plan, so Wi-Fi is limiting her speed."
+ },
+ {
+  "q": "Which of the following BEST describes \"asymmetrical\" internet?",
+  "correct": [
+   "Different upload and download speeds"
+  ],
+  "wrong": [
+   "Identical upload and download speeds",
+   "Internet with no upload at all",
+   "Internet that only works at night"
+  ],
+  "ex": "Asymmetrical service has faster downloads than uploads, typical of cable."
+ },
+ {
+  "q": "A gamer's cable internet shows high ping only during evening hours.\nWhich BEST explains this?",
+  "correct": [
+   "Neighborhood congestion"
+  ],
+  "wrong": [
+   "A broken fiber strand to the home",
+   "A misaligned satellite dish",
+   "A missing DSL microfilter"
+  ],
+  "ex": "Shared cable networks can become congested during peak times."
+ },
+ {
+  "q": "Which of the following is MOST likely required to use cable internet?",
+  "correct": [
+   "The provider's coax line"
+  ],
+  "wrong": [
+   "A clear view of the southern sky",
+   "A landline phone number",
+   "A fiber ONT at the home"
+  ],
+  "ex": "Cable internet requires the provider's coaxial line."
+ },
+ {
+  "q": "An ISP replaces a family's old cable modem with a newer DOCSIS model.\nWhich is the MOST likely benefit?",
+  "correct": [
+   "Support for faster speeds"
+  ],
+  "wrong": [
+   "No need for coax cable",
+   "A built-in satellite dish",
+   "Lower latency than fiber"
+  ],
+  "ex": "Newer DOCSIS modems support higher speeds and better performance."
+ },
+ {
+  "q": "A student is listing cable internet characteristics.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Uses a cable modem",
+   "Shares local bandwidth"
+  ],
+  "wrong": [
+   "Uses light through glass",
+   "Always symmetrical speeds",
+   "Requires a landline phone"
+  ],
+  "ex": "Cable uses a modem and shared neighborhood bandwidth."
+ },
+ {
+  "q": "Which of the following is NOT associated with cable internet?",
+  "correct": [
+   "An ONT"
+  ],
+  "wrong": [
+   "A cable modem",
+   "Coaxial cable",
+   "DOCSIS"
+  ],
+  "ex": "ONTs are used with fiber."
+ },
+ {
+  "q": "A user's cable modem has a power light but no \"online\" light after she moved it to another room's coax outlet.\nWhich is the MOST likely cause?",
+  "correct": [
+   "That coax outlet isn't active or connected"
+  ],
+  "wrong": [
+   "The modem needs a DSL filter installed",
+   "The laptop's screen is set too dim",
+   "The router has too many Ethernet ports"
+  ],
+  "ex": "Not every coax outlet may be connected or active."
+ },
+ {
+  "q": "Which of the following describes a common cable internet speed range?",
+  "correct": [
+   "Hundreds of Mbps down"
+  ],
+  "wrong": [
+   "Exactly 56 Kbps, like dial-up",
+   "Under 1 Kbps on every plan",
+   "Several Tbps to each home"
+  ],
+  "ex": "Cable plans commonly offer hundreds of Mbps or more for downloads."
+ },
+ {
+  "q": "A small office's cable internet goes down. The admin wants to keep working with a backup connection.\nWhich option is MOST practical?",
+  "correct": [
+   "A cellular hotspot"
+  ],
+  "wrong": [
+   "A second coax splitter",
+   "A DSL microfilter",
+   "A fiber patch cable"
+  ],
+  "ex": "A cellular hotspot provides a separate backup connection."
+ },
+ {
+  "q": "Which of the following describes the cable modem's role?",
+  "correct": [
+   "Converting the coax signal to Ethernet for the router"
+  ],
+  "wrong": [
+   "Converting light from fiber into radio waves",
+   "Converting telephone signals into fiber light pulses",
+   "Storing all of the household's shared files"
+  ],
+  "ex": "The cable modem translates the provider's signal into a network connection."
+ },
+ {
+  "q": "A user asks whether her cable TV and internet use the same wire into the house.\nWhich is the BEST answer?",
+  "correct": [
+   "Often yes, the same coax"
+  ],
+  "wrong": [
+   "No, cable uses the phone lines",
+   "No, cable uses fiber lines only",
+   "No, cable uses satellites instead"
+  ],
+  "ex": "Cable TV and internet commonly share the coaxial line."
+ },
+ {
+  "q": "A household compares cable and satellite internet.\nWhich are advantages of cable? (Choose two.)",
+  "correct": [
+   "Lower latency",
+   "Not affected by heavy rain"
+  ],
+  "wrong": [
+   "Works anywhere with sky view",
+   "Uses orbiting satellites",
+   "Requires a dish"
+  ],
+  "ex": "Cable has lower latency and isn't affected by weather like satellite can be."
+ },
+ {
+  "q": "Which of the following is MOST likely a disadvantage of cable internet?",
+  "correct": [
+   "Slower uploads"
+  ],
+  "wrong": [
+   "It requires a satellite dish",
+   "It uses old telephone lines",
+   "It always has very high latency"
+  ],
+  "ex": "Cable plans usually have slower uploads."
+ },
+ {
+  "q": "A technician replaces a damaged coax cable between the wall and modem. The connection becomes stable.\nWhich step of troubleshooting did this complete?",
+  "correct": [
+   "Implementing the solution"
+  ],
+  "wrong": [
+   "Identifying the problem",
+   "Establishing a theory of cause",
+   "Documenting the findings"
+  ],
+  "ex": "Replacing the cable implemented the solution, which should then be verified."
+ },
+ {
+  "q": "Which of the following describes a cable provider's \"node\"?",
+  "correct": [
+   "Gear serving a neighborhood"
+  ],
+  "wrong": [
+   "A port on a home router",
+   "A fiber strand inside the house",
+   "The home's Wi-Fi password"
+  ],
+  "ex": "A node serves a group of homes, which share its bandwidth."
+ },
+ {
+  "q": "A user wants to buy her own cable modem instead of renting one.\nWhich should she check FIRST?",
+  "correct": [
+   "That the provider approves it"
+  ],
+  "wrong": [
+   "That it includes a DSL port",
+   "That it includes a satellite dish",
+   "That it supports fiber only"
+  ],
+  "ex": "Providers maintain lists of approved modems."
+ },
+ {
+  "q": "Which of the following is MOST likely to improve upload speed on cable?",
+  "correct": [
+   "A plan with faster uploads"
+  ],
+  "wrong": [
+   "A longer coax splitter chain",
+   "A new Wi-Fi router",
+   "A faster laptop CPU"
+  ],
+  "ex": "Upload speed is set by the plan and network."
+ },
+ {
+  "q": "A technician is troubleshooting cable internet dropouts.\nWhich causes are possible? (Choose two.)",
+  "correct": [
+   "Loose coax connections",
+   "Too many splitters"
+  ],
+  "wrong": [
+   "A dirty keyboard",
+   "A dim monitor setting",
+   "A full printer paper tray"
+  ],
+  "ex": "Loose connections and excess splitters weaken the cable signal."
+ },
+ {
+  "q": "A neighborhood's cable internet is slow every evening. The provider upgrades the node and splits it into smaller groups.\nWhich BEST describes the expected result?",
+  "correct": [
+   "Less congestion, more speed"
+  ],
+  "wrong": [
+   "No change in speed at all",
+   "Higher latency than satellite",
+   "Loss of all cable TV service"
+  ],
+  "ex": "Splitting nodes reduces the number of customers sharing bandwidth."
+ },
+ {
+  "q": "Which of the following BEST describes cable internet latency compared with satellite?",
+  "correct": [
+   "Much lower"
+  ],
+  "wrong": [
+   "Much higher",
+   "Exactly the same",
+   "Unmeasurable"
+  ],
+  "ex": "Cable uses ground lines, so latency is far lower than geostationary satellite."
+ },
+ {
+  "q": "A user's cable modem works, but her old router supports only 100 Mbps on its ports. Her plan is 500 Mbps.\nWhich upgrade is BEST?",
+  "correct": [
+   "A gigabit router"
+  ],
+  "wrong": [
+   "A coax splitter",
+   "A DSL filter",
+   "A satellite dish"
+  ],
+  "ex": "A gigabit router can pass the full plan speed."
+ },
+ {
+  "q": "Which of the following is MOST likely shown on a cable modem's front panel?",
+  "correct": [
+   "Power, upstream, online"
+  ],
+  "wrong": [
+   "Paper, toner, tray, and jam",
+   "Battery, volume, and Wi-Fi",
+   "Disk, CPU, and RAM"
+  ],
+  "ex": "Cable modems show lights for power, downstream, upstream, and online status."
+ },
+ {
+  "q": "A teacher works from home on cable internet and has choppy video calls while her family streams movies.\nWhich router feature could help?",
+  "correct": [
+   "QoS"
+  ],
+  "wrong": [
+   "MAC address filtering",
+   "A separate guest Wi-Fi network",
+   "The WPS pairing button"
+  ],
+  "ex": "QoS prioritizes video call traffic over streaming."
+ },
+ {
+  "q": "A student is comparing cable and DSL.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Cable uses coax",
+   "DSL uses phone lines"
+  ],
+  "wrong": [
+   "Cable uses phone lines",
+   "DSL uses coax",
+   "Both use fiber only"
+  ],
+  "ex": "Cable uses coaxial lines, and DSL uses telephone lines."
+ },
+ {
+  "q": "Which of the following describes why cable speeds vary at peak times?",
+  "correct": [
+   "Bandwidth is shared with nearby homes on the node"
+  ],
+  "wrong": [
+   "Coax cable stops working well at night",
+   "Cable modems slow themselves down on purpose",
+   "Satellites move out of range each evening"
+  ],
+  "ex": "Shared bandwidth means more users online can slow speeds."
+ },
+ {
+  "q": "A family moved to a new home with cable service. Their old DSL modem doesn't work.\nWhich BEST explains this?",
+  "correct": [
+   "DSL modems don't work with a cable connection"
+  ],
+  "wrong": [
+   "DSL modems always require a fiber line",
+   "Cable internet needs a satellite dish installed",
+   "The new house has no electricity at all"
+  ],
+  "ex": "Each service type needs its own modem."
+ },
+ {
+  "q": "Which of the following is MOST likely a cable modem's WAN connection?",
+  "correct": [
+   "Coaxial cable"
+  ],
+  "wrong": [
+   "RJ11 phone line",
+   "Fiber strand",
+   "Satellite link"
+  ],
+  "ex": "The cable modem's WAN side connects to coaxial cable."
+ },
+ {
+  "q": "A user's cable modem keeps rebooting. The technician finds the coax connector behind it is hand-loose.\nWhat should the technician do FIRST?",
+  "correct": [
+   "Tighten the connection"
+  ],
+  "wrong": [
+   "Replace the router",
+   "Install a DSL filter",
+   "Realign the satellite dish"
+  ],
+  "ex": "A loose coax connection can cause signal problems and reboots. Tightening it is the obvious first step."
+ },
+ {
+  "q": "Which type of internet service is MOST commonly provided by cable TV companies?",
+  "correct": [
+   "Cable internet"
+  ],
+  "wrong": [
+   "Dial-up internet",
+   "DSL internet",
+   "Satellite only"
+  ],
+  "ex": "Cable TV companies typically provide internet over their coaxial networks."
+ },
+ {
+  "q": "A family has cable internet and wants faster upload speeds for streaming games.\nWhich change is MOST likely to help?",
+  "correct": [
+   "Switch to fiber if available"
+  ],
+  "wrong": [
+   "Add more coax splitters",
+   "Use a longer HDMI cable",
+   "Turn off the router's Wi-Fi radio"
+  ],
+  "ex": "Fiber typically offers much faster uploads than cable."
+ },
+ {
+  "q": "Which of the following describes DOCSIS?",
+  "correct": [
+   "The standard for cable modems"
+  ],
+  "wrong": [
+   "The standard for Wi-Fi routers",
+   "The standard for fiber ONTs",
+   "The standard for DSL filters"
+  ],
+  "ex": "DOCSIS is the standard for data over cable networks."
+ },
+ {
+  "q": "A technician is planning cable internet for an office.\nWhich considerations matter? (Choose two.)",
+  "correct": [
+   "Upload speed needs",
+   "Peak-time congestion"
+  ],
+  "wrong": [
+   "Satellite dish placement",
+   "DSL line distance",
+   "Fiber ONT location"
+  ],
+  "ex": "Cable's slower uploads and shared bandwidth should be considered."
+ }
+]

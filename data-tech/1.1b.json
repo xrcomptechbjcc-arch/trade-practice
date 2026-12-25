@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A payroll program takes each employee's hours worked, multiplies them by the hourly rate, and subtracts taxes to calculate net pay.\nWhich of the following steps in this program is processing?",
+  "correct": [
+   "Calculating each employee's net pay from the hours"
+  ],
+  "wrong": [
+   "Entering the hours from the weekly timesheets",
+   "Printing the pay stubs for each employee",
+   "Saving pay records to the HR database"
+  ],
+  "ex": "Performing calculations on data to produce new results is processing. Entering the hours is input, printing paychecks is output, and saving the records is storage."
+ },
+ {
+  "q": "Which of the following components performs most of the processing in a computer?",
+  "correct": [
+   "CPU"
+  ],
+  "wrong": [
+   "SSD",
+   "Monitor",
+   "Keyboard"
+  ],
+  "ex": "The central processing unit (CPU) carries out program instructions and performs calculations. An SSD stores data, a monitor shows output, and a keyboard provides input."
+ },
+ {
+  "q": "A user types a list of 5,000 customer names into a spreadsheet and clicks Sort A to Z. A moment later, the list appears in alphabetical order.\nWhich of the following steps is processing?",
+  "correct": [
+   "Arranging the 5,000 names in alphabetical order"
+  ],
+  "wrong": [
+   "Typing all of the names into the spreadsheet",
+   "Showing the sorted list on the screen",
+   "Saving the workbook to a shared drive"
+  ],
+  "ex": "Sorting changes the order of existing data, which is processing. Typing the names was input, and showing the sorted list on screen is output."
+ },
+ {
+  "q": "A video editor notices that exporting a finished movie takes several hours, while copying the file afterward takes only a few minutes.\nWhich of the following stages is MOST likely slowing the export?",
+  "correct": [
+   "Processing the video"
+  ],
+  "wrong": [
+   "Copying data to storage",
+   "Typing project titles",
+   "Displaying the timeline"
+  ],
+  "ex": "Exporting requires the computer to encode every frame, which is processing-heavy work. Copying the finished file is a storage task, and it is already fast."
+ },
+ {
+  "q": "A thermostat receives a temperature reading of 64°F (18°C) and compares it to the set point of 70°F (21°C) before deciding to start the furnace.\nWhich of the following steps is processing?",
+  "correct": [
+   "Comparing the reading to the set point"
+  ],
+  "wrong": [
+   "Reading the room temperature from the sensor",
+   "Turning on the furnace's blower motor",
+   "Saving the set point for the next morning"
+  ],
+  "ex": "Comparing a reading to a set point and making a decision is processing. The temperature reading is input, and turning on the furnace is output."
+ },
+ {
+  "q": "A student asks which tasks in a school grading program involve processing.\nWhich of the following are examples of processing? (Choose two.)",
+  "correct": [
+   "Averaging a student's test scores",
+   "Converting a percentage to a letter grade"
+  ],
+  "wrong": [
+   "Typing each student's scores into the gradebook",
+   "Printing report cards for parents",
+   "Saving the gradebook to the server"
+  ],
+  "ex": "Averaging scores and converting percentages into letter grades both change data into new results, which is processing. Typing scores is input, printing report cards is output, and saving the gradebook is storage."
+ },
+ {
+  "q": "An office computer becomes very slow whenever the user runs a large spreadsheet with many formulas. Task Manager shows the CPU at 100 percent.\nWhich of the following is MOST likely limiting performance?",
+  "correct": [
+   "Processing capacity"
+  ],
+  "wrong": [
+   "Input device speed",
+   "Monitor display resolution",
+   "Printer memory"
+  ],
+  "ex": "A CPU running at 100 percent shows the computer is limited by processing power while it recalculates the formulas. The input devices, monitor, and printer aren't involved in the calculation."
+ },
+ {
+  "q": "Which of the following BEST describes the processing stage of the input-process-output-storage (IPOS) model?",
+  "correct": [
+   "Data is changed into useful information"
+  ],
+  "wrong": [
+   "Data is entered from an input device or user",
+   "Results are presented to the user",
+   "Data is saved for future use"
+  ],
+  "ex": "Processing is where the computer acts on data, such as calculating, sorting, or comparing, to produce information. Entering data is input, presenting results is output, and saving data is storage."
+ },
+ {
+  "q": "A navigation app receives the user's GPS location, compares possible routes, and picks the one with the least traffic.\nWhich of the following steps is processing?",
+  "correct": [
+   "Choosing the fastest route"
+  ],
+  "wrong": [
+   "Receiving the GPS location",
+   "Speaking turn directions",
+   "Showing the map on screen"
+  ],
+  "ex": "Comparing routes and choosing the best one is processing. Receiving the GPS location is input, and speaking directions and showing the map are output."
+ },
+ {
+  "q": "A gamer upgrades his graphics card, and the game now renders smoother scenes with more detail at the same frame rate.\nWhich of the following functions did the upgrade MOST improve?",
+  "correct": [
+   "Processing"
+  ],
+  "wrong": [
+   "Input",
+   "Storage",
+   "Networking"
+  ],
+  "ex": "A graphics card processes image data to create each frame, so a faster card improves processing. It does not change how input is collected or how much data is stored."
+ },
+ {
+  "q": "An online store charges sales tax automatically. When a customer enters a ZIP code, the cart total updates with the correct tax.\nWhich of the following steps calculates the tax?",
+  "correct": [
+   "Applying the tax rate to the cart"
+  ],
+  "wrong": [
+   "Typing the ZIP code into the checkout",
+   "Showing the new total on the cart page",
+   "Emailing the order receipt to the buyer"
+  ],
+  "ex": "Calculating the tax from the ZIP code and order total is processing. Entering the ZIP code is input, and showing the updated total is output."
+ },
+ {
+  "q": "Which of the following is an example of processing?",
+  "correct": [
+   "A calculator adding two numbers"
+  ],
+  "wrong": [
+   "A user typing a new phone number",
+   "A printer producing a flyer",
+   "A drive saving a photo"
+  ],
+  "ex": "Adding numbers is a calculation, which is processing. Typing is input, printing is output, and saving is storage."
+ },
+ {
+  "q": "A bank's system flags a credit card purchase as suspicious because it is far from the cardholder's home and much larger than usual.\nWhich of the following steps made this decision?",
+  "correct": [
+   "Comparing the purchase to the cardholder's past spending"
+  ],
+  "wrong": [
+   "Swiping the card at the store's terminal",
+   "Sending a text alert to the cardholder",
+   "Saving the purchase in the account history"
+  ],
+  "ex": "Analyzing the purchase details and comparing them with past patterns to make a decision is processing. The purchase data is input, and an alert to the cardholder would be output."
+ },
+ {
+  "q": "A manager wants to know which tasks put the heaviest processing load on employees' computers.\nWhich of the following tasks are processing-intensive? (Choose two.)",
+  "correct": [
+   "Rendering 3D models",
+   "Encoding video files"
+  ],
+  "wrong": [
+   "Reading a short email",
+   "Typing a memo in a text editor",
+   "Viewing a saved photo"
+  ],
+  "ex": "Rendering 3D models and encoding video require a large amount of calculation, so they place a heavy load on the processor. Reading email, typing, and viewing photos need very little processing."
+ },
+ {
+  "q": "A teacher uploads a scanned worksheet, and software turns the printed words in the image into editable text.\nWhich of the following steps is processing?",
+  "correct": [
+   "Recognizing the characters in the image"
+  ],
+  "wrong": [
+   "Placing the worksheet on the scanner glass",
+   "Showing the editable text on screen",
+   "Saving the text file to the drive"
+  ],
+  "ex": "Converting an image into text with optical character recognition (OCR) is processing. Scanning the page is input, showing the text is output, and saving it is storage."
+ },
+ {
+  "q": "A smartwatch counts a runner's steps, divides the distance by the time, and shows her average pace.\nWhich of the following steps is processing?",
+  "correct": [
+   "Calculating the average pace"
+  ],
+  "wrong": [
+   "Detecting arm movements",
+   "Showing the pace on screen",
+   "Syncing workout data to the phone"
+  ],
+  "ex": "Dividing distance by time to get the pace is a calculation, which is processing. Detecting movement is input, showing the pace is output, and syncing transfers data."
+ },
+ {
+  "q": "Which of the following components is designed to handle the processing of graphics and images?",
+  "correct": [
+   "GPU"
+  ],
+  "wrong": [
+   "NIC",
+   "PSU",
+   "HDD"
+  ],
+  "ex": "The graphics processing unit (GPU) processes image and video data. A NIC handles network connections, a PSU supplies power, and an HDD stores data."
+ },
+ {
+  "q": "A spam filter examines each incoming message for suspicious links and keywords, then moves likely spam to the junk folder.\nWhich of the following BEST describes the filter's examination of each message?",
+  "correct": [
+   "Analyzing the message content for signs of spam"
+  ],
+  "wrong": [
+   "Receiving the message from the mail server",
+   "Showing the junk folder in the mail app",
+   "Keeping a copy of the message on the server"
+  ],
+  "ex": "Examining the content and deciding whether it is spam is processing. The incoming email is input, and placing it in a folder is a result of that processing."
+ },
+ {
+  "q": "A user complains that her laptop's fan runs loudly whenever she converts large audio files to a different format.\nWhich of the following BEST explains why the fan speeds up?",
+  "correct": [
+   "Heavy processing generates heat"
+  ],
+  "wrong": [
+   "Audio input uses extra battery power",
+   "The display uses more energy",
+   "Storage drives need cooling"
+  ],
+  "ex": "Converting audio formats keeps the processor busy, which creates heat, so the fan speeds up to cool it. The display, input devices, and storage aren't the main source of heat during conversion."
+ },
+ {
+  "q": "A coffee shop's point-of-sale system handles each order.\nWhich of the following steps are processing? (Choose two.)",
+  "correct": [
+   "Totaling the price of the items",
+   "Applying a loyalty discount"
+  ],
+  "wrong": [
+   "Scanning the customer's loyalty card",
+   "Printing the customer's receipt",
+   "Displaying the order on a screen"
+  ],
+  "ex": "Adding up the items and applying a discount are calculations, which makes them processing. Scanning the card is input, and printing the receipt and displaying the order are output."
+ },
+ {
+  "q": "A data analyst runs a report that finds the top 10 best-selling products out of 200,000 sales records.\nWhich of the following functions does the report MOSTLY rely on?",
+  "correct": [
+   "Processing"
+  ],
+  "wrong": [
+   "Input",
+   "Output",
+   "Networking"
+  ],
+  "ex": "Sorting and ranking a large set of records requires a lot of processing. The sales records were entered earlier as input, and showing the top 10 is the output."
+ },
+ {
+  "q": "Which of the following BEST describes what a computer does when it runs a program's instructions?",
+  "correct": [
+   "It processes data"
+  ],
+  "wrong": [
+   "It inputs data only",
+   "It outputs data only",
+   "It stores data only"
+  ],
+  "ex": "Running instructions to calculate, compare, and move data is processing. Input, output, and storage are separate stages of the IPOS model."
+ },
+ {
+  "q": "A photo app automatically adjusts the brightness and color of pictures after the user taps Enhance.\nWhich of the following steps changes the picture?",
+  "correct": [
+   "Adjusting the pixel values of the photo"
+  ],
+  "wrong": [
+   "Tapping the Enhance button on the screen",
+   "Showing the improved photo in the app",
+   "Saving the edited photo to the gallery"
+  ],
+  "ex": "Changing pixel values to adjust brightness and color is processing. Tapping Enhance is input, and showing the improved photo is output."
+ },
+ {
+  "q": "Two computers have the same amount of RAM and storage, but one completes a complex statistical analysis in half the time.\nWhich of the following is the MOST likely difference between the computers?",
+  "correct": [
+   "A faster processor"
+  ],
+  "wrong": [
+   "A larger monitor",
+   "A better keyboard",
+   "A better wireless keyboard"
+  ],
+  "ex": "With the same RAM and storage, faster analysis most likely comes from a faster processor. The monitor, keyboard, and printer don't affect calculation speed."
+ },
+ {
+  "q": "A voice assistant hears the question \"What is 15 percent of 80?\" and answers \"12.\"\nWhich of the following steps produced the number 12?",
+  "correct": [
+   "Calculating 15 percent of 80 for the answer"
+  ],
+  "wrong": [
+   "Hearing the question through its built-in microphones",
+   "Speaking the answer through its built-in speaker",
+   "Saving the question in its voice history"
+  ],
+  "ex": "Calculating 15 percent of 80 is processing. Hearing the question is input, and speaking the answer is output."
+ },
+ {
+  "q": "Which of the following is NOT a processing task?",
+  "correct": [
+   "Printing a finished report"
+  ],
+  "wrong": [
+   "Calculating a monthly total",
+   "Sorting a list of names",
+   "Comparing two passwords"
+  ],
+  "ex": "Printing produces a physical copy of results, which is output. Calculating, sorting, and comparing all change or analyze data, which is processing."
+ },
+ {
+  "q": "A security camera system analyzes live video and sends an alert only when it detects a person, not when leaves blow past.\nWhich of the following steps tells the difference between a person and leaves?",
+  "correct": [
+   "Analyzing the shapes and motion in the video"
+  ],
+  "wrong": [
+   "Capturing the live video with the camera",
+   "Sending an alert to the owner's phone",
+   "Recording the clip to the cloud account"
+  ],
+  "ex": "Analyzing video frames to identify a person is processing. The camera feed is input, and the alert is output."
+ },
+ {
+  "q": "An engineer is explaining the IPOS model to new interns using a fitness app.\nWhich of the following app tasks are processing? (Choose two.)",
+  "correct": [
+   "Estimating calories burned",
+   "Calculating weekly averages"
+  ],
+  "wrong": [
+   "Reading heart-rate data",
+   "Showing a weekly progress chart",
+   "Saving workout history"
+  ],
+  "ex": "Estimating calories and calculating averages both create new information from data, which is processing. Reading heart-rate data is input, showing a chart is output, and saving history is storage."
+ },
+ {
+  "q": "A shipping company's software takes 500 delivery addresses and works out the shortest order in which to visit them.\nWhich of the following BEST describes working out the delivery order?",
+  "correct": [
+   "Calculating the shortest route"
+  ],
+  "wrong": [
+   "Importing the list of delivery addresses",
+   "Printing a route sheet for each driver",
+   "Showing the route on the driver's tablet"
+  ],
+  "ex": "Calculating the most efficient route from many addresses is processing. The addresses are input, and the final route sheet is output."
+ },
+ {
+  "q": "A user says that when she opens many browser tabs at once, the computer freezes for a few seconds before showing the pages.\nWhich of the following is MOST likely happening during the delay?",
+  "correct": [
+   "The system is processing the pages"
+  ],
+  "wrong": [
+   "The keyboard is sending input",
+   "The printer is receiving output",
+   "The monitor is storing each page in memory"
+  ],
+  "ex": "Loading many pages at once requires the computer to process scripts, images, and layouts, which can briefly use all its processing power. Keyboards, printers, and monitors aren't involved in the delay."
+ },
+ {
+  "q": "Which of the following describes the relationship between input and processing?",
+  "correct": [
+   "Processing acts on data that was input"
+  ],
+  "wrong": [
+   "Processing happens before any input",
+   "Input and processing are the same step",
+   "Input acts on data that was processed"
+  ],
+  "ex": "In the IPOS model, processing works on the data that was input. Input comes first, and the two are separate stages."
+ },
+ {
+  "q": "A spreadsheet automatically recalculates every total whenever a user changes one cell.\nWhich of the following happens when the totals update?",
+  "correct": [
+   "The formulas are processed again"
+  ],
+  "wrong": [
+   "The user's change is saved to the cloud",
+   "The new totals are printed for review",
+   "The keyboard sends a new value to the cell"
+  ],
+  "ex": "Recalculating totals is processing. Changing the cell is input, and showing the new totals is output."
+ },
+ {
+  "q": "A school's attendance system compares each student's ID scan against the class roster and marks absent anyone who did not scan.\nWhich of the following steps is processing?",
+  "correct": [
+   "Comparing scans to the roster"
+  ],
+  "wrong": [
+   "Scanning each student's ID card",
+   "Showing the absent list",
+   "Printing the daily report"
+  ],
+  "ex": "Comparing the scans to the roster to decide who is absent is processing. Scanning IDs is input, and showing or printing the list is output."
+ },
+ {
+  "q": "A technician is choosing a new laptop for a user whose work is slow due to heavy calculations.\nWhich of the following upgrades would MOST directly improve processing speed? (Choose two.)",
+  "correct": [
+   "A faster multi-core CPU",
+   "A more powerful GPU"
+  ],
+  "wrong": [
+   "A higher-resolution webcam",
+   "A larger external monitor",
+   "A louder set of speakers"
+  ],
+  "ex": "The CPU and GPU do the computer's processing, so faster versions speed up heavy calculations. A webcam, monitor, and speakers handle input and output, not processing."
+ },
+ {
+  "q": "A weather service feeds millions of temperature and pressure readings into supercomputers to create tomorrow's forecast.\nWhich of the following steps is processing?",
+  "correct": [
+   "Modeling the weather from the readings"
+  ],
+  "wrong": [
+   "Collecting readings from weather stations",
+   "Broadcasting the forecast on the evening news",
+   "Archiving the readings for future research"
+  ],
+  "ex": "Turning raw readings into a forecast takes a huge amount of calculation, which is processing. The readings are input, and the published forecast is output."
+ },
+ {
+  "q": "Which of the following is the BEST example of processing in a word processor?",
+  "correct": [
+   "Checking the document's spelling"
+  ],
+  "wrong": [
+   "Typing a new paragraph",
+   "Printing the finished document",
+   "Saving the document to a USB drive"
+  ],
+  "ex": "The spell checker compares each word to a dictionary, which is processing. Typing is input, printing is output, and saving is storage."
+ },
+ {
+  "q": "A cashier enters a $20 payment for a $13.45 purchase, and the register shows that $6.55 in change is due.\nWhich of the following steps produced the change amount?",
+  "correct": [
+   "Subtracting the purchase total from the payment"
+  ],
+  "wrong": [
+   "Entering the $20 payment into the register",
+   "Showing the change due on the customer display",
+   "Printing the receipt for the customer to keep"
+  ],
+  "ex": "Subtracting the purchase total from the payment is a calculation, which is processing. Entering the payment is input, and displaying the change is output."
+ },
+ {
+  "q": "A translation app takes a sentence typed in English and shows it in Spanish.\nWhich of the following steps is processing?",
+  "correct": [
+   "Translating the sentence"
+  ],
+  "wrong": [
+   "Typing the English text",
+   "Displaying the Spanish text",
+   "Saving the translation history"
+  ],
+  "ex": "Converting the sentence from one language to another is processing. Typing is input, displaying the result is output, and saving history is storage."
+ },
+ {
+  "q": "Which of the following terms describes how fast a processor can carry out instructions?",
+  "correct": [
+   "Clock speed"
+  ],
+  "wrong": [
+   "Screen resolution",
+   "Storage capacity",
+   "Network latency"
+  ],
+  "ex": "Clock speed, measured in GHz, describes how many cycles a processor completes per second. Resolution relates to displays, capacity to storage, and latency to networks."
+ },
+ {
+  "q": "An e-commerce site recommends products based on what a customer viewed and bought before.\nWhich of the following steps creates the recommendations?",
+  "correct": [
+   "Analyzing the customer's history"
+  ],
+  "wrong": [
+   "Recording the pages the customer views",
+   "Showing suggested items on the home page",
+   "Emailing a weekly deals list to customers"
+  ],
+  "ex": "Analyzing past behavior to choose recommendations is processing. The browsing and purchase history is input, and the list of suggestions shown on the page is output."
+ },
+ {
+  "q": "A help desk technician is explaining why a laptop runs hot and slow when a user edits large photos.\nWhich of the following components are doing the heavy processing? (Choose two.)",
+  "correct": [
+   "CPU",
+   "GPU"
+  ],
+  "wrong": [
+   "Touchpad",
+   "Webcam",
+   "Speakers"
+  ],
+  "ex": "Photo editing uses the CPU and often the GPU to apply changes to millions of pixels. The touchpad and webcam are input devices, and the speakers are output."
+ },
+ {
+  "q": "A medical device monitors a patient's heart rhythm and sounds an alarm if it detects an irregular pattern.\nWhich of the following steps detects the irregular pattern?",
+  "correct": [
+   "Analyzing the heart rhythm data"
+  ],
+  "wrong": [
+   "Collecting signals from the chest sensors",
+   "Sounding the alarm at the nurses' station",
+   "Saving the readings in the patient's chart"
+  ],
+  "ex": "Analyzing the heart rhythm data to detect a problem is processing. The heart sensor provides input, and the alarm is output."
+ },
+ {
+  "q": "A user zips 300 photos into one compressed archive to email them. The computer takes a minute to finish.\nWhich of the following is happening while the archive is created?",
+  "correct": [
+   "The data is being processed"
+  ],
+  "wrong": [
+   "The data is being input",
+   "The data is being printed",
+   "The data is being displayed"
+  ],
+  "ex": "Compressing files uses calculations to shrink the data, which is processing. The photos were already on the computer, and nothing is printed or displayed during compression."
+ },
+ {
+  "q": "Which of the following is an example of processing performed by a smartphone?",
+  "correct": [
+   "Unlocking after matching a face"
+  ],
+  "wrong": [
+   "Taking a photo with the camera",
+   "Playing music through the speakers",
+   "Showing a text on the screen"
+  ],
+  "ex": "Comparing the captured face to the stored face to decide whether to unlock is processing. Taking a photo is input, and playing music and showing text are output."
+ },
+ {
+  "q": "A traffic light controller counts the cars waiting at each direction and lengthens the green light for the busier road.\nWhich of the following steps is processing?",
+  "correct": [
+   "Deciding how long the light stays green"
+  ],
+  "wrong": [
+   "Counting waiting cars with road sensors",
+   "Turning the green signal lamp on for drivers",
+   "Showing the walk symbol"
+  ],
+  "ex": "Deciding the timing based on the car counts is processing. The sensors provide input, and turning on lights and walk symbols is output."
+ },
+ {
+  "q": "A student's essay checker highlights sentences that match published websites.\nWhich of the following steps finds the matching sentences?",
+  "correct": [
+   "Comparing the essay to web pages"
+  ],
+  "wrong": [
+   "Uploading the essay file to the checker",
+   "Highlighting matches in the final report",
+   "Saving the report to the student's folder"
+  ],
+  "ex": "Comparing the essay to many web pages to find matches is processing. The uploaded essay is input, and the highlighted report is output."
+ },
+ {
+  "q": "A small business owner wants to understand the IPOS model using her inventory app.\nWhich of the following app tasks are processing? (Choose two.)",
+  "correct": [
+   "Calculating stock that is running low",
+   "Totaling the value of all inventory"
+  ],
+  "wrong": [
+   "Scanning a new shipment's barcodes",
+   "Printing new shelf labels for products",
+   "Showing the stock list on a tablet"
+  ],
+  "ex": "Working out which items are low and totaling inventory value are calculations, so they are processing. Scanning barcodes is input, and printing labels and showing the list are output."
+ },
+ {
+  "q": "A music app analyzes a 10-second recording from the microphone and identifies the song that is playing.\nWhich of the following steps identifies the song?",
+  "correct": [
+   "Matching the audio to a song database"
+  ],
+  "wrong": [
+   "Recording 10 seconds through the microphone",
+   "Showing the song title and artist on screen",
+   "Adding the song to the user's history list"
+  ],
+  "ex": "Comparing the recording's audio pattern to a song database is processing. The microphone recording is input, and showing the song title is output."
+ },
+ {
+  "q": "Which of the following describes processing in a computer?",
+  "correct": [
+   "Carrying out instructions on data"
+  ],
+  "wrong": [
+   "Receiving data from a device",
+   "Showing results on a display",
+   "Keeping files on a drive for later use"
+  ],
+  "ex": "Processing means carrying out instructions to calculate, compare, or change data. Receiving data is input, showing results is output, and keeping files is storage."
+ },
+ {
+  "q": "A user's laptop takes much longer to convert a video when it is unplugged and running in battery saver mode.\nWhich of the following BEST explains the slowdown?",
+  "correct": [
+   "The processor is running at a reduced speed"
+  ],
+  "wrong": [
+   "The video is being saved through a slower port",
+   "The keyboard is sending input more slowly",
+   "The display is set to a lower resolution"
+  ],
+  "ex": "Battery saver modes often lower the processor's speed to save power, which slows processing-heavy tasks such as video conversion. The keyboard, display, and ports don't explain the slowdown."
+ }
+]

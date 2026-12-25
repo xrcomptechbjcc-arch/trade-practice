@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes a client-server network?",
+  "correct": [
+   "Central servers provide services and resources to clients"
+  ],
+  "wrong": [
+   "Every computer shares equally with no server",
+   "Devices connect only through short Bluetooth links",
+   "Computers share one keyboard and one monitor"
+  ],
+  "ex": "In client-server networks, dedicated servers provide resources and clients request them."
+ },
+ {
+  "q": "Which of the following BEST describes a peer-to-peer network?",
+  "correct": [
+   "Computers share resources directly with each other"
+  ],
+  "wrong": [
+   "A central server controls all of the logins",
+   "Every file is stored in a data center",
+   "Clients must request access from a domain"
+  ],
+  "ex": "In peer-to-peer networks, each computer can share and use resources without a central server."
+ },
+ {
+  "q": "A three-person home office shares one printer and a few folders. They have no IT staff and a tight budget.\nWhich network model is BEST?",
+  "correct": [
+   "Peer-to-peer"
+  ],
+  "wrong": [
+   "Client-server with a domain",
+   "Mainframe terminal network",
+   "A dedicated server cluster"
+  ],
+  "ex": "Peer-to-peer is simple and cheap for very small networks."
+ },
+ {
+  "q": "A company with 300 employees needs central logins, backups, and permission control.\nWhich network model is BEST?",
+  "correct": [
+   "Client-server"
+  ],
+  "wrong": [
+   "Peer-to-peer",
+   "Ad hoc wireless",
+   "Bluetooth pairing"
+  ],
+  "ex": "Client-server centralizes accounts, security, and backups for larger organizations."
+ },
+ {
+  "q": "A manager is comparing network models.\nWhich are advantages of client-server? (Choose two.)",
+  "correct": [
+   "Central management",
+   "Easier backups"
+  ],
+  "wrong": [
+   "No hardware cost at all",
+   "No need for any setup",
+   "Every PC manages itself"
+  ],
+  "ex": "Client-server centralizes management and backups, but it costs more to set up."
+ },
+ {
+  "q": "A student is listing peer-to-peer traits.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Low cost to set up",
+   "Each PC manages its own shares"
+  ],
+  "wrong": [
+   "Central logins for all users",
+   "Scales well to thousands of users",
+   "Requires a dedicated server"
+  ],
+  "ex": "Peer-to-peer is cheap and decentralized but hard to manage at scale."
+ },
+ {
+  "q": "Which of the following is a disadvantage of peer-to-peer networks?",
+  "correct": [
+   "Security must be managed separately on each PC"
+  ],
+  "wrong": [
+   "Servers are required for every user login",
+   "Setup requires costly and complex server hardware",
+   "All files must be on one server"
+  ],
+  "ex": "Each computer manages its own accounts and shares, which is hard to control as the network grows."
+ },
+ {
+  "q": "Which of the following is a disadvantage of client-server networks?",
+  "correct": [
+   "Higher cost and more complexity to set up"
+  ],
+  "wrong": [
+   "There's no central control of user accounts",
+   "Files are spread across every single PC",
+   "Backups are much harder to run regularly"
+  ],
+  "ex": "Servers, licenses, and admins add cost and complexity."
+ },
+ {
+  "q": "A small office's peer-to-peer network has grown to 40 PCs, and users keep losing track of which PC has which files.\nWhich change is BEST?",
+  "correct": [
+   "Move to a client-server model"
+  ],
+  "wrong": [
+   "Add more shared folders to each PC",
+   "Give everyone the same password",
+   "Remove the office printer"
+  ],
+  "ex": "A central file server organizes files and permissions as the network grows."
+ },
+ {
+  "q": "Which of the following is an example of a client?",
+  "correct": [
+   "A laptop opening a website"
+  ],
+  "wrong": [
+   "A server hosting email",
+   "A server storing files",
+   "A server running a database"
+  ],
+  "ex": "Clients request services, like a browser requesting a web page."
+ },
+ {
+  "q": "Which of the following is an example of a server?",
+  "correct": [
+   "A PC that hosts shared files"
+  ],
+  "wrong": [
+   "A laptop that browses websites",
+   "A phone that checks its email",
+   "A tablet that streams videos"
+  ],
+  "ex": "Servers provide services such as file sharing, email, or web hosting."
+ },
+ {
+  "q": "A user's PC goes down in a peer-to-peer office, and others can't reach a shared folder.\nWhich BEST explains this?",
+  "correct": [
+   "The shared folder was stored on her PC"
+  ],
+  "wrong": [
+   "The office file server was turned off",
+   "The switch blocked the shared folder's traffic",
+   "The domain controller failed during the day"
+  ],
+  "ex": "In peer-to-peer, shared resources depend on the PC that hosts them."
+ },
+ {
+  "q": "An admin is describing a client-server network.\nWhich roles are found in it? (Choose two.)",
+  "correct": [
+   "Clients request services",
+   "Servers provide services"
+  ],
+  "wrong": [
+   "Clients host all user accounts",
+   "Servers only browse websites",
+   "Every device has equal roles"
+  ],
+  "ex": "Clients request and servers provide."
+ },
+ {
+  "q": "Which of the following is a common peer-to-peer application?",
+  "correct": [
+   "Direct user file sharing"
+  ],
+  "wrong": [
+   "A company domain login",
+   "A central email server",
+   "A hosted database server"
+  ],
+  "ex": "Peer-to-peer apps share files directly between users."
+ },
+ {
+  "q": "An organization wants one place to reset passwords and set policies for every computer.\nWhich model supports this BEST?",
+  "correct": [
+   "A client-server directory"
+  ],
+  "wrong": [
+   "A peer-to-peer workgroup",
+   "A Bluetooth personal network",
+   "An ad hoc Wi-Fi network"
+  ],
+  "ex": "Directory services like Active Directory centralize accounts and policies."
+ },
+ {
+  "q": "Which of the following describes a Windows workgroup?",
+  "correct": [
+   "A peer-to-peer group of PCs"
+  ],
+  "wrong": [
+   "A domain with central logins",
+   "A cloud provider's data center",
+   "A centrally managed server farm"
+  ],
+  "ex": "Workgroups are peer-to-peer. Each PC manages its own users."
+ },
+ {
+  "q": "Which of the following describes a Windows domain?",
+  "correct": [
+   "Client-server with central logins"
+  ],
+  "wrong": [
+   "A peer-to-peer group of home PCs",
+   "A Bluetooth pairing between devices",
+   "A satellite internet connection"
+  ],
+  "ex": "Domains use servers (domain controllers) for central authentication."
+ },
+ {
+  "q": "A small business owner wants to save money and doesn't need central control for her four PCs.\nWhich model is MOST appropriate?",
+  "correct": [
+   "Peer-to-peer"
+  ],
+  "wrong": [
+   "Client-server with domain",
+   "Mainframe",
+   "Server farm"
+  ],
+  "ex": "Peer-to-peer is cost-effective for small networks."
+ },
+ {
+  "q": "A technician is choosing a model for a growing company.\nWhich factors favor client-server? (Choose two.)",
+  "correct": [
+   "Many users",
+   "Strict security needs"
+  ],
+  "wrong": [
+   "A very low budget",
+   "No IT staff available",
+   "Only two computers"
+  ],
+  "ex": "Client-server fits larger organizations with security requirements."
+ },
+ {
+  "q": "A web browser sends a request to a website, which sends back a page.\nWhich model does this BEST show?",
+  "correct": [
+   "Client-server"
+  ],
+  "wrong": [
+   "Peer-to-peer",
+   "Mesh networking",
+   "Ad hoc networking"
+  ],
+  "ex": "The browser (client) requests, and the web server responds."
+ },
+ {
+  "q": "Which of the following BEST describes a dedicated server?",
+  "correct": [
+   "A PC used only to serve others"
+  ],
+  "wrong": [
+   "A laptop used for gaming and email",
+   "A phone that shares its mobile hotspot",
+   "A tablet that is used for reading books"
+  ],
+  "ex": "Dedicated servers focus on providing services to clients."
+ },
+ {
+  "q": "In a peer-to-peer office, one PC shares a printer used by everyone. That PC is often slow.\nWhich is the MOST likely cause?",
+  "correct": [
+   "It handles others' print jobs"
+  ],
+  "wrong": [
+   "Its monitor resolution is too high",
+   "Its keyboard is a wireless model",
+   "Its user is signed in locally"
+  ],
+  "ex": "Sharing resources uses the host PC's processing and memory."
+ },
+ {
+  "q": "Which of the following describes scalability in networks?",
+  "correct": [
+   "The ability to grow easily as needs increase"
+  ],
+  "wrong": [
+   "The size of a server's attached monitor",
+   "The speed of a network switch port",
+   "The number of cables in a rack"
+  ],
+  "ex": "Client-server scales better than peer-to-peer."
+ },
+ {
+  "q": "A student is comparing backups.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Servers allow central backups",
+   "Peers back up each PC"
+  ],
+  "wrong": [
+   "Peer-to-peer never needs backups",
+   "Client-server can't be backed up",
+   "Backups only work in the cloud"
+  ],
+  "ex": "Central servers make backups easier. Peer-to-peer needs each PC backed up."
+ },
+ {
+  "q": "A school's file server crashes, and no student can open shared files.\nWhich weakness of client-server does this show?",
+  "correct": [
+   "A single point of failure"
+  ],
+  "wrong": [
+   "Too many shared PCs",
+   "No central control of accounts",
+   "Low setup cost overall"
+  ],
+  "ex": "If a central server fails, all clients lose access unless there's redundancy."
+ },
+ {
+  "q": "Which of the following reduces the single point of failure risk in client-server networks?",
+  "correct": [
+   "Redundant servers"
+  ],
+  "wrong": [
+   "Fewer backups",
+   "One shared password",
+   "Removing the firewall"
+  ],
+  "ex": "Redundant servers keep services running if one fails."
+ },
+ {
+  "q": "Two laptops connect directly to share files during a meeting, without a router or server.\nWhich model is this?",
+  "correct": [
+   "Peer-to-peer"
+  ],
+  "wrong": [
+   "Client-server",
+   "Domain-based",
+   "Mainframe"
+  ],
+  "ex": "Direct sharing between devices is peer-to-peer."
+ },
+ {
+  "q": "Which of the following BEST describes a thin client?",
+  "correct": [
+   "A device relying on a server"
+  ],
+  "wrong": [
+   "A powerful standalone workstation",
+   "A server that hosts websites",
+   "A peer that shares printers"
+  ],
+  "ex": "Thin clients depend on servers for most processing and storage."
+ },
+ {
+  "q": "A company is moving from peer-to-peer to client-server.\nWhich will MOST likely be added? (Choose two.)",
+  "correct": [
+   "A file server",
+   "Central user accounts"
+  ],
+  "wrong": [
+   "Fewer security rules",
+   "Shared user passwords",
+   "More local folder shares"
+  ],
+  "ex": "Client-server adds servers and central accounts."
+ },
+ {
+  "q": "An email app on a phone downloads messages from the company mail server.\nWhich role does the phone play?",
+  "correct": [
+   "Client"
+  ],
+  "wrong": [
+   "Server",
+   "Peer",
+   "Router"
+  ],
+  "ex": "The phone requests email from the server, so it's a client."
+ },
+ {
+  "q": "Which of the following is MOST likely to require a network administrator?",
+  "correct": [
+   "A client-server network"
+  ],
+  "wrong": [
+   "A two-PC peer network",
+   "A Bluetooth headset pairing",
+   "A USB-connected printer"
+  ],
+  "ex": "Client-server networks need admins to manage servers and accounts."
+ },
+ {
+  "q": "A gaming app lets players connect directly to each other to share game data.\nWhich model does this use?",
+  "correct": [
+   "Peer-to-peer"
+  ],
+  "wrong": [
+   "Client-server only",
+   "Domain-based",
+   "Mainframe"
+  ],
+  "ex": "Direct device-to-device connections are peer-to-peer."
+ },
+ {
+  "q": "Which of the following describes a server's role in authentication?",
+  "correct": [
+   "Verifying user logins"
+  ],
+  "wrong": [
+   "Printing documents",
+   "Assigning port numbers",
+   "Converting ISP signals"
+  ],
+  "ex": "Authentication servers verify usernames and passwords."
+ },
+ {
+  "q": "A business wants all users' documents saved to one place so they can be backed up nightly.\nWhich is the BEST solution?",
+  "correct": [
+   "A central file server"
+  ],
+  "wrong": [
+   "Local folders on each PC",
+   "USB drives for each user",
+   "Email attachments"
+  ],
+  "ex": "A file server centralizes storage and backup."
+ },
+ {
+  "q": "A technician is listing server types.\nWhich are common servers? (Choose two.)",
+  "correct": [
+   "File server",
+   "Email server"
+  ],
+  "wrong": [
+   "Keyboard server",
+   "Monitor server",
+   "Mouse server"
+  ],
+  "ex": "File and email servers are common in client-server networks."
+ },
+ {
+  "q": "Which of the following BEST describes a print server in a client-server network?",
+  "correct": [
+   "A server managing printers"
+  ],
+  "wrong": [
+   "A printer with no network port",
+   "A PC that only scans documents",
+   "A device that converts signals"
+  ],
+  "ex": "Print servers manage print queues for shared printers."
+ },
+ {
+  "q": "A teacher shares a folder from her PC to a colleague's PC without a server.\nWhich network model is used?",
+  "correct": [
+   "Peer-to-peer"
+  ],
+  "wrong": [
+   "Client-server",
+   "Domain",
+   "Cloud-only"
+  ],
+  "ex": "Sharing directly between PCs is peer-to-peer."
+ },
+ {
+  "q": "Which of the following is NOT a trait of client-server networks?",
+  "correct": [
+   "Every PC has equal roles"
+  ],
+  "wrong": [
+   "Centralized management",
+   "Dedicated servers",
+   "Easier central backups for data"
+  ],
+  "ex": "Equal roles describe peer-to-peer."
+ },
+ {
+  "q": "A company's employees log in with the same username on any office PC and see their own files.\nWhich feature makes this possible?",
+  "correct": [
+   "Central accounts on a server"
+  ],
+  "wrong": [
+   "Local accounts on each PC",
+   "Shared passwords for all users",
+   "Bluetooth pairing to each PC"
+  ],
+  "ex": "Central accounts and network storage follow users across PCs."
+ },
+ {
+  "q": "Which of the following describes a hybrid network model?",
+  "correct": [
+   "Client-server plus peer-to-peer"
+  ],
+  "wrong": [
+   "A network with only one PC",
+   "A network using only cables",
+   "A network with no servers or peers"
+  ],
+  "ex": "Many networks combine central servers with some direct sharing."
+ },
+ {
+  "q": "A small office is moving to client-server.\nWhich are likely new costs? (Choose two.)",
+  "correct": [
+   "Server hardware",
+   "Server licenses"
+  ],
+  "wrong": [
+   "Fewer user accounts",
+   "Lower electricity use",
+   "Less IT admin time"
+  ],
+  "ex": "Servers and licenses add cost."
+ },
+ {
+  "q": "A school wants students to save work to a network drive available from any lab PC.\nWhich model supports this BEST?",
+  "correct": [
+   "Client-server"
+  ],
+  "wrong": [
+   "Peer-to-peer",
+   "Bluetooth pairing",
+   "Ad hoc Wi-Fi"
+  ],
+  "ex": "A file server provides network drives for any client."
+ },
+ {
+  "q": "Which of the following BEST describes a client?",
+  "correct": [
+   "A device requesting services"
+  ],
+  "wrong": [
+   "A device providing services",
+   "A cable connecting networks",
+   "A device filtering network traffic"
+  ],
+  "ex": "Clients request services from servers."
+ },
+ {
+  "q": "A peer-to-peer network requires users to remember different passwords for each shared PC.\nWhich weakness does this show?",
+  "correct": [
+   "No central account control"
+  ],
+  "wrong": [
+   "Too many central servers",
+   "Too much backup space used",
+   "Too much network bandwidth"
+  ],
+  "ex": "Each PC has its own accounts in peer-to-peer."
+ },
+ {
+  "q": "Which of the following is an advantage of peer-to-peer networks?",
+  "correct": [
+   "Easy and cheap to set up"
+  ],
+  "wrong": [
+   "Central security control",
+   "Strong scalability",
+   "Central backups"
+  ],
+  "ex": "Peer-to-peer is simple and low-cost."
+ },
+ {
+  "q": "A student is identifying client-server services.\nWhich are client-server examples? (Choose two.)",
+  "correct": [
+   "Web browsing",
+   "Email"
+  ],
+  "wrong": [
+   "Direct laptop file share",
+   "Bluetooth file transfer",
+   "Two PCs on a crossover cable"
+  ],
+  "ex": "Web and email use clients talking to servers."
+ },
+ {
+  "q": "A server in a small company runs out of storage, and users can't save files.\nWhich is the BEST fix?",
+  "correct": [
+   "Add storage to the server"
+  ],
+  "wrong": [
+   "Add more client PCs",
+   "Replace the users' monitors",
+   "Remove the firewall"
+  ],
+  "ex": "Adding storage to the server fixes the central bottleneck."
+ },
+ {
+  "q": "Which of the following describes a domain controller?",
+  "correct": [
+   "A server for central logins"
+  ],
+  "wrong": [
+   "A switch with many ports",
+   "A modem for cable internet",
+   "A printer shared by all users"
+  ],
+  "ex": "Domain controllers authenticate users in a Windows domain."
+ },
+ {
+  "q": "A team of five freelancers works from home and shares files through a cloud service with no company server.\nWhich BEST describes their setup?",
+  "correct": [
+   "Cloud-based sharing"
+  ],
+  "wrong": [
+   "An on-site domain",
+   "A local file server",
+   "A mainframe"
+  ],
+  "ex": "Cloud services provide storage without on-site servers."
+ },
+ {
+  "q": "Which of the following is MOST likely to have a central point of control?",
+  "correct": [
+   "Client-server network"
+  ],
+  "wrong": [
+   "Peer-to-peer network",
+   "Ad hoc Wi-Fi network",
+   "Bluetooth personal network"
+  ],
+  "ex": "Client-server networks are centrally controlled."
+ }
+]

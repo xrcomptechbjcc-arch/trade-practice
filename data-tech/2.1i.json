@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A furniture store's app lets shoppers point their phone camera at their living room and see a life-size sofa placed on the floor.\nWhich of the following technologies does the app use?",
+  "correct": [
+   "Augmented reality that overlays furniture on the room"
+  ],
+  "wrong": [
+   "Virtual reality with a fully simulated room",
+   "Screen mirroring to a nearby smart TV",
+   "Optical character recognition of the real room"
+  ],
+  "ex": "Augmented reality (AR) adds digital objects to a live view of the real world. VR replaces the real view entirely."
+ },
+ {
+  "q": "Which of the following BEST describes augmented reality?",
+  "correct": [
+   "Digital content added to the real world"
+  ],
+  "wrong": [
+   "A fully computer-generated world that replaces reality",
+   "A large E Ink screen used for reading books",
+   "A wired connection between a PC and a headset"
+  ],
+  "ex": "AR overlays digital content, such as labels or 3D models, on the user's view of the real world."
+ },
+ {
+  "q": "A field technician wears smart glasses that show repair steps floating next to the machine she is fixing.\nWhich of the following BEST describes this device?",
+  "correct": [
+   "An augmented reality (AR) headset for repairs"
+  ],
+  "wrong": [
+   "A VR headset that blocks the room from view",
+   "A standalone e-reader with a front light",
+   "A handheld barcode scanner with a display"
+  ],
+  "ex": "AR smart glasses let the technician see the real machine while digital instructions appear beside it."
+ },
+ {
+  "q": "A student is comparing AR and VR.\nWhich of the following statements about AR are TRUE? (Choose two.)",
+  "correct": [
+   "The user still sees the real world",
+   "It often runs on smartphones"
+  ],
+  "wrong": [
+   "It fully replaces the user's surroundings",
+   "It always requires a powerful desktop GPU",
+   "It can only be used while sitting down"
+  ],
+  "ex": "AR keeps the real world visible and commonly runs on phones and tablets. VR is the one that replaces the surroundings."
+ },
+ {
+  "q": "Which of the following devices is MOST commonly used for AR apps today?",
+  "correct": [
+   "Smartphone"
+  ],
+  "wrong": [
+   "Rack-mounted file server",
+   "Network-attached storage device",
+   "Desktop with no camera attached"
+  ],
+  "ex": "Smartphones have cameras, screens, and sensors that make them a common platform for AR apps."
+ },
+ {
+  "q": "An AR app places a virtual object on a table, but the object drifts and slides around as the user moves.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Poor tracking of the table's surface by the app"
+  ],
+  "wrong": [
+   "The phone's storage is nearly full of photos",
+   "The phone's ringtone volume is too high",
+   "The phone's cellular plan has already expired"
+  ],
+  "ex": "AR apps need to track surfaces and features in the camera view. Plain, shiny, or poorly lit surfaces make tracking less stable."
+ },
+ {
+  "q": "Which of the following phone components is MOST important for AR?",
+  "correct": [
+   "Camera"
+  ],
+  "wrong": [
+   "SIM card tray",
+   "Vibration motor",
+   "Headphone jack"
+  ],
+  "ex": "AR apps use the camera to see the real world before adding digital content. Motion sensors also help track movement."
+ },
+ {
+  "q": "A city tourism app shows labels with historical facts over buildings when visitors point their phones at them.\nWhich technology does this describe?",
+  "correct": [
+   "Augmented reality"
+  ],
+  "wrong": [
+   "Virtual reality",
+   "Peer-to-peer file sharing",
+   "Screen casting to a TV"
+  ],
+  "ex": "Labels overlaid on real buildings through the camera view are an example of AR."
+ },
+ {
+  "q": "A warehouse wants workers to see which shelf to pick from, while keeping both hands free and still seeing their surroundings.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "AR smart glasses that highlight the right shelf"
+  ],
+  "wrong": [
+   "A fully immersive VR headset with controllers",
+   "A desktop workstation with two large monitors",
+   "A handheld e-reader with a front light"
+  ],
+  "ex": "AR glasses display picking instructions in the worker's view while keeping hands free and the real surroundings visible."
+ },
+ {
+  "q": "Which of the following is a key difference between AR and VR?",
+  "correct": [
+   "AR keeps the real world in view"
+  ],
+  "wrong": [
+   "AR blocks out the real world entirely",
+   "VR always uses a phone's rear camera",
+   "VR adds labels on top of real objects"
+  ],
+  "ex": "AR overlays digital content on the real world. VR replaces the real world with a virtual one."
+ },
+ {
+  "q": "A medical school wants to use AR in anatomy classes.\nWhich of the following uses are good examples of AR? (Choose two.)",
+  "correct": [
+   "3D organs placed on a real table",
+   "Labels shown over a real model"
+  ],
+  "wrong": [
+   "A fully virtual operating room scene",
+   "A 360-degree video of a lecture hall",
+   "A narrated slideshow of organ diagrams"
+  ],
+  "ex": "AR places 3D organs or labels over real objects. A fully virtual room and 360-degree video are VR-style experiences, and a slideshow isn't AR."
+ },
+ {
+  "q": "An AR app on a tablet runs slowly and makes the device hot.\nWhich of the following BEST explains this?",
+  "correct": [
+   "AR uses a lot of processing power"
+  ],
+  "wrong": [
+   "AR uses very little processing power",
+   "The tablet's case is the wrong color",
+   "The tablet's charger is too powerful"
+  ],
+  "ex": "AR constantly processes camera images and sensor data while rendering graphics, which uses a lot of processing power and heat."
+ },
+ {
+  "q": "Which of the following describes a heads-up display (HUD) in a car?",
+  "correct": [
+   "Information shown over the driver's view of the road"
+  ],
+  "wrong": [
+   "A fully virtual world inside the car",
+   "A speaker that reads text messages aloud",
+   "A camera that records the road only"
+  ],
+  "ex": "A HUD projects information, such as speed or directions, onto the windshield so it appears over the real road view."
+ },
+ {
+  "q": "An AR measuring app gives inaccurate measurements in a dim room.\nWhich of the following should the user do?",
+  "correct": [
+   "Turn on more lights"
+  ],
+  "wrong": [
+   "Turn off the phone's camera",
+   "Delete the measuring app's data",
+   "Turn on airplane mode first"
+  ],
+  "ex": "AR apps rely on the camera to detect surfaces, and better lighting improves accuracy."
+ },
+ {
+  "q": "Which of the following is NOT an example of augmented reality?",
+  "correct": [
+   "A fully simulated game world"
+  ],
+  "wrong": [
+   "Directions drawn over a live camera view",
+   "Labels over real museum exhibits",
+   "Furniture previewed in a real room"
+  ],
+  "ex": "A fully simulated world is VR. The other examples add digital content to the real world."
+ },
+ {
+  "q": "A retail store wants customers to \"try on\" glasses using their phone's front camera.\nWhich of the following technologies is BEST suited?",
+  "correct": [
+   "Augmented reality"
+  ],
+  "wrong": [
+   "Virtual reality",
+   "E Ink display technology",
+   "Wired Ethernet networking"
+  ],
+  "ex": "AR can overlay virtual glasses on the customer's live camera image."
+ },
+ {
+  "q": "A company is choosing hardware for an AR training program.\nWhich of the following devices could run AR apps? (Choose two.)",
+  "correct": [
+   "Tablets with rear cameras",
+   "AR smart glasses"
+  ],
+  "wrong": [
+   "Network switches with PoE ports",
+   "Basic E Ink e-readers with Wi-Fi",
+   "Wireless access points with mesh"
+  ],
+  "ex": "Tablets with cameras and AR glasses can run AR apps. Switches, e-readers, and access points can't."
+ },
+ {
+  "q": "A maintenance worker uses AR glasses, but the digital instructions are hard to see outdoors in bright sun.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Bright light washes out the glasses' display"
+  ],
+  "wrong": [
+   "The glasses have a full storage drive",
+   "The glasses need a wired Ethernet link",
+   "The glasses' fans are running too fast"
+  ],
+  "ex": "Bright sunlight can make AR displays hard to see, since the digital content competes with the real-world light."
+ },
+ {
+  "q": "Which of the following sensors helps an AR app know how the phone is moving?",
+  "correct": [
+   "Gyroscope"
+  ],
+  "wrong": [
+   "Ambient light sensor",
+   "Fingerprint reader",
+   "SIM card reader"
+  ],
+  "ex": "The gyroscope and accelerometer track the phone's movement so digital objects stay in place."
+ },
+ {
+  "q": "A teacher uses an AR app that makes a 3D volcano appear on each student's desk through their tablets.\nWhich of the following BEST describes the students' view?",
+  "correct": [
+   "Their real desk plus a 3D model"
+  ],
+  "wrong": [
+   "A fully virtual classroom only",
+   "A printed image of a volcano",
+   "A video call with a volcano expert"
+  ],
+  "ex": "AR adds the 3D model to the real desk shown through the tablet's camera."
+ },
+ {
+  "q": "Which of the following describes \"mixed reality\"?",
+  "correct": [
+   "Blending real and digital objects that interact"
+  ],
+  "wrong": [
+   "Using two different internet providers at the same time",
+   "Combining a laptop and a tablet in one 2-in-1 device",
+   "Switching between VR and AR apps on the same phone"
+  ],
+  "ex": "Mixed reality blends real and virtual elements, often letting digital objects interact with the real environment."
+ },
+ {
+  "q": "An AR navigation app in a phone shows arrows on the sidewalk through the camera view, but the arrows point the wrong way.\nWhich of the following should the user check FIRST?",
+  "correct": [
+   "Location and compass calibration"
+  ],
+  "wrong": [
+   "The phone's screen brightness setting",
+   "The phone's notification sound settings",
+   "The phone's ringtone"
+  ],
+  "ex": "AR navigation uses GPS and the compass. Recalibrating the compass and checking location access often fixes direction errors."
+ },
+ {
+  "q": "A factory wants to use AR to reduce assembly mistakes.\nWhich of the following are benefits of AR for this task? (Choose two.)",
+  "correct": [
+   "Step-by-step guidance on real parts",
+   "Hands-free instructions with glasses"
+  ],
+  "wrong": [
+   "Workers no longer see the real parts",
+   "Assembly lines run without any power",
+   "Parts no longer need to be ordered"
+  ],
+  "ex": "AR can show instructions directly on the parts being assembled, often hands-free with glasses."
+ },
+ {
+  "q": "A user's AR game asks for permission to use the camera, and she denies it. The game now shows only a black screen.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The app needs camera access to show the game"
+  ],
+  "wrong": [
+   "The game needs a larger screen",
+   "The phone needs a new SIM card",
+   "The game needs a wired keyboard"
+  ],
+  "ex": "AR apps need the camera to show the real world. Without permission, the view is blank."
+ },
+ {
+  "q": "Which of the following BEST describes why AR apps often need GPS?",
+  "correct": [
+   "To place content at real locations"
+  ],
+  "wrong": [
+   "To make the screen brighter outdoors",
+   "To store more photos in the app",
+   "To save battery life"
+  ],
+  "ex": "GPS helps AR apps place content at specific real-world locations."
+ },
+ {
+  "q": "A technician wants to view a server's status as floating text above each server in a data center using a tablet.\nWhich of the following technologies BEST fits?",
+  "correct": [
+   "Augmented reality"
+  ],
+  "wrong": [
+   "Virtual reality",
+   "Peer-to-peer networking",
+   "Optical disc storage"
+  ],
+  "ex": "AR can overlay status information on the real servers seen through the tablet's camera."
+ },
+ {
+  "q": "Which of the following describes a privacy concern with AR glasses?",
+  "correct": [
+   "They may record people nearby"
+  ],
+  "wrong": [
+   "They always print photos of people",
+   "They block all wireless networks",
+   "They delete the user's contacts"
+  ],
+  "ex": "AR glasses with cameras can capture video or images of people who haven't agreed to be recorded."
+ },
+ {
+  "q": "An AR app works well on a new phone but poorly on an old phone.\nWhich of the following is the MOST likely reason?",
+  "correct": [
+   "The old phone has weaker processing hardware"
+  ],
+  "wrong": [
+   "The old phone has a larger screen",
+   "The new phone has no camera at all",
+   "The new phone has an E Ink display"
+  ],
+  "ex": "AR needs a capable processor, camera, and sensors. Older phones may not meet the app's requirements."
+ },
+ {
+  "q": "A museum is choosing between AR and VR for an exhibit where visitors walk through real galleries.\nWhich statements support choosing AR? (Choose two.)",
+  "correct": [
+   "Visitors can still see real exhibits",
+   "It runs on visitors' own phones"
+  ],
+  "wrong": [
+   "It hides the galleries from visitors",
+   "It requires a cable to a powerful PC",
+   "It removes the need for any exhibits"
+  ],
+  "ex": "AR adds information to real exhibits and can run on visitors' phones. VR would hide the galleries."
+ },
+ {
+  "q": "A user's AR glasses battery lasts only an hour during field inspections.\nWhich of the following would BEST help?",
+  "correct": [
+   "Carry a portable battery pack"
+  ],
+  "wrong": [
+   "Use the glasses in a dark room only",
+   "Remove the glasses' camera entirely",
+   "Turn off the glasses' display for good"
+  ],
+  "ex": "A portable battery pack extends usage time during long field work."
+ },
+ {
+  "q": "Which of the following is an example of AR in a car?",
+  "correct": [
+   "Navigation arrows shown on the windshield"
+  ],
+  "wrong": [
+   "A fully virtual race track shown in a VR headset",
+   "A backup camera image shown on the dash screen",
+   "Music streamed to the car over Bluetooth audio"
+  ],
+  "ex": "AR windshield displays overlay arrows or warnings on the real road view. A VR race track replaces reality, and a backup camera feed alone doesn't add digital content to the real view."
+ },
+ {
+  "q": "An interior designer uses an AR app to place a virtual lamp in a real room. The lamp appears too large.\nWhich of the following should she do?",
+  "correct": [
+   "Adjust the model's scale in the app"
+  ],
+  "wrong": [
+   "Move the real furniture out of the room",
+   "Replace the phone's storage card",
+   "Turn off the phone's Wi-Fi radio"
+  ],
+  "ex": "AR apps let users adjust a model's scale so it matches the real room."
+ },
+ {
+  "q": "Which of the following describes the purpose of an AR marker?",
+  "correct": [
+   "A pattern the app recognizes for placement"
+  ],
+  "wrong": [
+   "A pen used to write on the phone's screen",
+   "A sticker that shows the phone's model number",
+   "A label on the phone's charging cable"
+  ],
+  "ex": "AR markers, like printed patterns or QR-style codes, tell the app where to place digital content."
+ },
+ {
+  "q": "A training company wants workers to practice in a fully simulated factory before visiting the real site.\nWhich of the following is the BETTER choice?",
+  "correct": [
+   "Virtual reality"
+  ],
+  "wrong": [
+   "Augmented reality",
+   "Peer-to-peer file sharing",
+   "Screen casting to a TV"
+  ],
+  "ex": "A fully simulated environment is VR. AR needs a real environment to add content to."
+ },
+ {
+  "q": "An IT manager is reviewing risks before giving staff AR glasses.\nWhich of the following are valid concerns? (Choose two.)",
+  "correct": [
+   "Recording sensitive areas",
+   "Distraction while walking"
+  ],
+  "wrong": [
+   "Glasses replacing all servers",
+   "Glasses blocking email delivery",
+   "Glasses erasing hard drives"
+  ],
+  "ex": "Cameras may capture sensitive information, and digital overlays can distract people while moving."
+ },
+ {
+  "q": "An AR app shows a virtual pet that hides behind a real couch when it walks past it.\nWhich AR capability does this show?",
+  "correct": [
+   "Occlusion by real objects"
+  ],
+  "wrong": [
+   "Printing to a network printer",
+   "Encryption of saved files",
+   "Pairing with a Bluetooth speaker"
+  ],
+  "ex": "Occlusion lets real objects block virtual ones, which makes AR look more realistic."
+ },
+ {
+  "q": "Which of the following is MOST likely required to use AR on a smartphone?",
+  "correct": [
+   "A camera and motion sensors"
+  ],
+  "wrong": [
+   "A server rack and a UPS",
+   "A tape drive and backup software",
+   "A fiber link and an SFP module"
+  ],
+  "ex": "AR apps use the phone's camera and motion sensors."
+ },
+ {
+  "q": "A school wants AR lessons but has a limited budget. Students already have tablets with cameras.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Use AR apps on existing tablets"
+  ],
+  "wrong": [
+   "Buy VR headsets for every student",
+   "Buy rack servers for every classroom",
+   "Replace the tablets with e-readers"
+  ],
+  "ex": "Existing tablets with cameras can run many AR apps, which avoids new hardware costs."
+ },
+ {
+  "q": "Which of the following BEST describes how AR glasses display images?",
+  "correct": [
+   "On transparent lenses over the real view"
+  ],
+  "wrong": [
+   "On a solid screen that blocks the outside view",
+   "On a small projector pointed at the user's hands",
+   "On a separate phone screen held in the hand"
+  ],
+  "ex": "AR glasses use see-through lenses or displays so digital images appear over the real view."
+ },
+ {
+  "q": "A user reports that an AR app's 3D objects float above the floor instead of resting on it.\nWhich of the following should the user try?",
+  "correct": [
+   "Rescan the floor so the app detects it"
+  ],
+  "wrong": [
+   "Increase the phone's screen refresh rate",
+   "Switch the phone from Wi-Fi to cellular data",
+   "Restart the app without changing anything"
+  ],
+  "ex": "AR apps scan for surfaces. Rescanning the floor helps the app place objects correctly."
+ },
+ {
+  "q": "A real estate agent wants to use AR during home showings.\nWhich of the following are good AR uses? (Choose two.)",
+  "correct": [
+   "Showing virtual furniture in empty rooms",
+   "Showing room measurements on screen"
+  ],
+  "wrong": [
+   "Replacing the house with a fully virtual one",
+   "Removing the need to visit the house at all",
+   "Printing a copy of the house's floor plan"
+  ],
+  "ex": "AR can place virtual furniture and measurements over the real rooms. Replacing the house entirely would be VR."
+ },
+ {
+  "q": "A worker's AR glasses lose their connection to the guidance app whenever she walks into the warehouse freezer area.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Weak wireless signal in that area"
+  ],
+  "wrong": [
+   "The glasses' lenses are too clear",
+   "The freezer is using the app's license",
+   "The glasses' battery is too large"
+  ],
+  "ex": "Metal walls and distance can block Wi-Fi, causing connection loss in certain areas."
+ },
+ {
+  "q": "Which of the following describes a use of AR in education?",
+  "correct": [
+   "Overlaying labels on a real science model"
+  ],
+  "wrong": [
+   "Replacing every classroom with a virtual one",
+   "Printing worksheets on a network printer",
+   "Storing grades in a database server"
+  ],
+  "ex": "AR can add labels or animations to real objects, such as science models."
+ },
+ {
+  "q": "A driver is distracted by too much information on her car's AR windshield display.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Reduce the information shown"
+  ],
+  "wrong": [
+   "Turn the brightness to maximum",
+   "Add more alerts to the display",
+   "Use larger fonts for alerts"
+  ],
+  "ex": "Showing only the most important information reduces distraction."
+ },
+ {
+  "q": "Which of the following technologies BEST describes a game where creatures appear in real parks through a phone's camera?",
+  "correct": [
+   "Augmented reality"
+  ],
+  "wrong": [
+   "Virtual reality",
+   "Peer-to-peer networking",
+   "Fiber-optic broadband"
+  ],
+  "ex": "Creatures placed in real locations through the camera is a classic AR experience."
+ },
+ {
+  "q": "An AR app asks for location, camera, and contacts permissions. It only needs to place objects in the room.\nWhich of the following should the user do?",
+  "correct": [
+   "Deny the contacts permission"
+  ],
+  "wrong": [
+   "Allow every permission requested",
+   "Turn off the phone's screen lock",
+   "Share her contacts with the developer"
+  ],
+  "ex": "The app doesn't need contacts to place objects, so denying that permission protects privacy."
+ },
+ {
+  "q": "A technician is setting up AR glasses for a remote expert to guide on-site staff.\nWhich capabilities are needed? (Choose two.)",
+  "correct": [
+   "A camera to share the worker's view",
+   "A network connection to the expert"
+  ],
+  "wrong": [
+   "A built-in optical disc drive",
+   "A rack-mount chassis for the glasses",
+   "A dedicated fax line for messages"
+  ],
+  "ex": "The camera shares what the worker sees, and a network connection lets the remote expert guide them."
+ },
+ {
+  "q": "An AR app's virtual labels shake on screen even when the user holds the phone still.\nWhich of the following should the user try FIRST?",
+  "correct": [
+   "Calibrate the phone's motion sensors"
+  ],
+  "wrong": [
+   "Switch the phone from Wi-Fi to cellular data",
+   "Increase the phone's screen brightness level",
+   "Clear the browser history on the phone"
+  ],
+  "ex": "Calibrating the motion sensors can stabilize AR content that jitters."
+ },
+ {
+  "q": "Which of the following describes why AR is useful for remote support?",
+  "correct": [
+   "Experts can mark up the worker's real view"
+  ],
+  "wrong": [
+   "It replaces the need for a network connection",
+   "It removes the need to see the equipment",
+   "It prints repair manuals automatically"
+  ],
+  "ex": "Remote experts can draw arrows and notes that appear on the on-site worker's real view."
+ },
+ {
+  "q": "An AR app shows the wrong store information because the user is standing in the wrong building.\nWhich of the following BEST describes the app's reliance?",
+  "correct": [
+   "It relies on the user's location"
+  ],
+  "wrong": [
+   "It relies on the phone's ringtone",
+   "It relies on the phone's case color",
+   "It relies on a wired keyboard"
+  ],
+  "ex": "Location-based AR uses GPS and location data to decide what to show."
+ }
+]

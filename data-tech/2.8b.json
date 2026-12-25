@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes an IP address?",
+  "correct": [
+   "A logical address that identifies a device on a network"
+  ],
+  "wrong": [
+   "A hardware address burned into a NIC",
+   "A number that identifies an app's service",
+   "A serial number printed on the router"
+  ],
+  "ex": "An IP address is a logical address used to route traffic between networks. MAC addresses are hardware addresses."
+ },
+ {
+  "q": "Which of the following BEST describes a MAC address?",
+  "correct": [
+   "A hardware address assigned to a network card"
+  ],
+  "wrong": [
+   "A logical address assigned by a DHCP server",
+   "A number that identifies a web service",
+   "A name for a website on the internet"
+  ],
+  "ex": "A MAC address is a hardware identifier assigned to a network interface."
+ },
+ {
+  "q": "A technician sees the address 00:1A:2B:3C:4D:5E in a network adapter's settings.\nWhich type of identifier is this?",
+  "correct": [
+   "MAC address"
+  ],
+  "wrong": [
+   "IPv4 address",
+   "Port number",
+   "Domain name"
+  ],
+  "ex": "MAC addresses are 48-bit values written as six pairs of hexadecimal digits."
+ },
+ {
+  "q": "A technician sees 192.168.1.25 configured on a laptop.\nWhich type of identifier is this?",
+  "correct": [
+   "IPv4 address"
+  ],
+  "wrong": [
+   "MAC address",
+   "Port number",
+   "Serial number"
+  ],
+  "ex": "IPv4 addresses are four decimal numbers (0–255) separated by dots."
+ },
+ {
+  "q": "Which of the following describes a port number?",
+  "correct": [
+   "A number that identifies a service or application"
+  ],
+  "wrong": [
+   "A physical jack on a network switch",
+   "A hardware address on a network card",
+   "A name used to reach a website"
+  ],
+  "ex": "Port numbers identify specific services or applications on a device, such as 443 for HTTPS."
+ },
+ {
+  "q": "A student is matching services with their common port numbers.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "HTTPS: 443",
+   "HTTP: 80"
+  ],
+  "wrong": [
+   "SSH: 443",
+   "DNS: 80",
+   "SMTP: 3389"
+  ],
+  "ex": "HTTPS uses 443 and HTTP uses 80. SSH uses 22, DNS uses 53, and RDP uses 3389."
+ },
+ {
+  "q": "Which port does DNS commonly use?",
+  "correct": [
+   "53"
+  ],
+  "wrong": [
+   "22",
+   "80",
+   "443"
+  ],
+  "ex": "DNS uses port 53."
+ },
+ {
+  "q": "An admin needs to allow remote desktop connections through a firewall to a Windows server.\nWhich port is commonly used for RDP?",
+  "correct": [
+   "3389"
+  ],
+  "wrong": [
+   "3306",
+   "5900",
+   "8443"
+  ],
+  "ex": "Remote Desktop Protocol uses port 3389."
+ },
+ {
+  "q": "Which of the following is MOST likely assigned automatically by a DHCP server?",
+  "correct": [
+   "An IP address"
+  ],
+  "wrong": [
+   "A MAC address",
+   "A serial number",
+   "A product key"
+  ],
+  "ex": "DHCP assigns IP addresses and related settings to devices."
+ },
+ {
+  "q": "Two devices on an office network show an \"IP address conflict\" warning.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Duplicate IPs"
+  ],
+  "wrong": [
+   "Both have the same subnet mask",
+   "Both use the same DNS server",
+   "Both use the same gateway"
+  ],
+  "ex": "An IP conflict means two devices are using the same IP address."
+ },
+ {
+  "q": "A technician is explaining IP and MAC addresses.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "IP addresses can change by network",
+   "MAC addresses identify NICs"
+  ],
+  "wrong": [
+   "MAC addresses change with each network",
+   "IP addresses are burned into hardware",
+   "Ports are physical cables"
+  ],
+  "ex": "IP addresses are logical and can change. MAC addresses identify the network interface."
+ },
+ {
+  "q": "Which of the following is an IPv6 address?",
+  "correct": [
+   "2001:db8::1"
+  ],
+  "wrong": [
+   "192.168.0.1",
+   "00:1A:2B:3C:4D:5E",
+   "8.8.8.8:53"
+  ],
+  "ex": "IPv6 addresses use hexadecimal groups separated by colons."
+ },
+ {
+  "q": "A laptop shows an IP address of 169.254.10.20 and can't reach the internet.\nWhich BEST explains this?",
+  "correct": [
+   "It couldn't reach a DHCP server for an address"
+  ],
+  "wrong": [
+   "It has a working static address set",
+   "It is using a public IPv4 address",
+   "Its MAC address is in an invalid format"
+  ],
+  "ex": "169.254.x.x is an APIPA (link-local) address, used when DHCP isn't available."
+ },
+ {
+  "q": "Which port does SSH commonly use?",
+  "correct": [
+   "22"
+  ],
+  "wrong": [
+   "23",
+   "25",
+   "80"
+  ],
+  "ex": "SSH uses port 22. Telnet uses 23, SMTP uses 25, and HTTP uses 80."
+ },
+ {
+  "q": "A printer needs to keep the same IP address so computers can always find it.\nWhich is the BEST approach?",
+  "correct": [
+   "A static or reserved IP"
+  ],
+  "wrong": [
+   "A random IP at each boot",
+   "A changing MAC address",
+   "A new port number each day"
+  ],
+  "ex": "A static or DHCP-reserved IP keeps the printer's address the same."
+ },
+ {
+  "q": "Which of the following describes a private IPv4 address?",
+  "correct": [
+   "An address used only inside local networks"
+  ],
+  "wrong": [
+   "An address that's unique on the internet",
+   "A MAC address that is hidden from users",
+   "A port that is used for secure websites"
+  ],
+  "ex": "Private ranges like 192.168.x.x and 10.x.x.x are used inside local networks."
+ },
+ {
+  "q": "A technician is identifying private IPv4 addresses.\nWhich are private addresses? (Choose two.)",
+  "correct": [
+   "10.0.0.5",
+   "192.168.1.10"
+  ],
+  "wrong": [
+   "8.8.8.8",
+   "1.1.1.1",
+   "142.250.64.78"
+  ],
+  "ex": "10.0.0.0/8 and 192.168.0.0/16 are private ranges. The others are public addresses."
+ },
+ {
+  "q": "Which of the following describes a \"socket\" in networking?",
+  "correct": [
+   "An IP address plus a port"
+  ],
+  "wrong": [
+   "A wall power outlet",
+   "A CPU socket on a motherboard",
+   "A RAM slot in a laptop"
+  ],
+  "ex": "A socket combines an IP address and port to identify a connection endpoint."
+ },
+ {
+  "q": "A web server's firewall blocks port 443, and users can't load the site securely.\nWhich service is affected?",
+  "correct": [
+   "HTTPS"
+  ],
+  "wrong": [
+   "Telnet",
+   "LDAPS",
+   "SNMP"
+  ],
+  "ex": "HTTPS uses port 443."
+ },
+ {
+  "q": "How many bits are in an IPv4 address?",
+  "correct": [
+   "32"
+  ],
+  "wrong": [
+   "48",
+   "64",
+   "128"
+  ],
+  "ex": "IPv4 addresses are 32 bits. MAC addresses are 48 bits, and IPv6 addresses are 128 bits."
+ },
+ {
+  "q": "A security team wants to allow only specific laptops on Wi-Fi based on their hardware IDs.\nWhich identifier would they use?",
+  "correct": [
+   "MAC addresses"
+  ],
+  "wrong": [
+   "Port numbers",
+   "Domain names",
+   "Email addresses"
+  ],
+  "ex": "MAC filtering uses hardware addresses, though it's easy to spoof and shouldn't be the only control."
+ },
+ {
+  "q": "How many bits are in an IPv6 address?",
+  "correct": [
+   "128"
+  ],
+  "wrong": [
+   "256",
+   "32",
+   "64"
+  ],
+  "ex": "IPv6 addresses are 128 bits."
+ },
+ {
+  "q": "A technician is troubleshooting a PC that can't reach the internet.\nWhich settings should be checked? (Choose two.)",
+  "correct": [
+   "IP address",
+   "Default gateway"
+  ],
+  "wrong": [
+   "Monitor resolution",
+   "Printer paper size",
+   "Keyboard layout"
+  ],
+  "ex": "A wrong IP address or gateway prevents internet access."
+ },
+ {
+  "q": "Which of the following describes a default gateway?",
+  "correct": [
+   "The router to other networks"
+  ],
+  "wrong": [
+   "The switch port for a desktop PC",
+   "The DNS name of a web server",
+   "The MAC address of a printer"
+  ],
+  "ex": "The default gateway is the router address a device uses to send traffic off the local network."
+ },
+ {
+  "q": "A user can reach websites by IP address but not by name.\nWhich service is MOST likely failing?",
+  "correct": [
+   "DNS"
+  ],
+  "wrong": [
+   "DHCP",
+   "SMTP",
+   "RDP"
+  ],
+  "ex": "DNS translates names to IP addresses."
+ },
+ {
+  "q": "Which of the following describes the purpose of DNS?",
+  "correct": [
+   "Translating names to IPs"
+  ],
+  "wrong": [
+   "Assigning IP addresses to devices",
+   "Encrypting web traffic end to end",
+   "Sending email between servers"
+  ],
+  "ex": "DNS resolves domain names to IP addresses."
+ },
+ {
+  "q": "An admin wants to see which ports are open on a server to check its exposure.\nWhich BEST describes what she is checking?",
+  "correct": [
+   "Which services are listening"
+  ],
+  "wrong": [
+   "Which cables are plugged into it",
+   "Which monitors are attached",
+   "Which users have keyboards"
+  ],
+  "ex": "Open ports show which services are listening for connections."
+ },
+ {
+  "q": "Which port does SMTP commonly use between mail servers?",
+  "correct": [
+   "25"
+  ],
+  "wrong": [
+   "22",
+   "53",
+   "443"
+  ],
+  "ex": "SMTP traditionally uses port 25 between servers."
+ },
+ {
+  "q": "A student is learning about MAC addresses.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "They are written in hexadecimal",
+   "They are 48 bits long"
+  ],
+  "wrong": [
+   "They are 128 bits long",
+   "They are written in decimal dots",
+   "They identify websites"
+  ],
+  "ex": "MAC addresses are 48-bit values written as hexadecimal pairs."
+ },
+ {
+  "q": "A home user wants to host a game server and lets friends connect to a specific port on her PC from the internet.\nWhich router feature is needed?",
+  "correct": [
+   "Port forwarding"
+  ],
+  "wrong": [
+   "MAC address cloning",
+   "DNS response caching",
+   "DHCP lease release"
+  ],
+  "ex": "Port forwarding directs incoming traffic on a port to a specific device."
+ },
+ {
+  "q": "Which of the following describes a public IP address?",
+  "correct": [
+   "An address that can be reached from the internet"
+  ],
+  "wrong": [
+   "An address used only inside a home LAN",
+   "A hardware address on a network card",
+   "A port number for a web service"
+  ],
+  "ex": "Public IP addresses are routable on the internet."
+ },
+ {
+  "q": "A technician runs ipconfig on a Windows PC to check its network settings.\nWhich information will she see?",
+  "correct": [
+   "IP address and default gateway"
+  ],
+  "wrong": [
+   "Monitor model and refresh rate",
+   "Printer toner levels",
+   "Keyboard language"
+  ],
+  "ex": "ipconfig shows IP configuration, including address, subnet mask, and gateway."
+ },
+ {
+  "q": "Which of the following is the loopback address in IPv4?",
+  "correct": [
+   "127.0.0.1"
+  ],
+  "wrong": [
+   "192.168.1.1",
+   "10.0.0.1",
+   "8.8.8.8"
+  ],
+  "ex": "127.0.0.1 refers to the local device itself."
+ },
+ {
+  "q": "An app must connect to a database service on port 1433, but the firewall blocks it.\nWhat will MOST likely happen?",
+  "correct": [
+   "The app won't be able to reach the database"
+  ],
+  "wrong": [
+   "The app runs faster than it did before",
+   "The database server changes its MAC address",
+   "The monitor turns off on its own"
+  ],
+  "ex": "Blocking the port stops connections to that service."
+ },
+ {
+  "q": "A technician is setting a static IP on a printer.\nWhich settings must be entered? (Choose two.)",
+  "correct": [
+   "IP address and subnet mask",
+   "Default gateway"
+  ],
+  "wrong": [
+   "The printer's MAC address",
+   "The monitor's refresh rate",
+   "The keyboard's language"
+  ],
+  "ex": "A static configuration needs an IP address, subnet mask, and gateway (often DNS too). The MAC address is fixed by hardware."
+ },
+ {
+  "q": "Which of the following describes a subnet mask?",
+  "correct": [
+   "It splits network and host"
+  ],
+  "wrong": [
+   "It hides a device's MAC address",
+   "It encrypts all web traffic",
+   "It assigns port numbers"
+  ],
+  "ex": "The subnet mask shows which part of an IP address is the network and which is the host."
+ },
+ {
+  "q": "Two PCs on the same switch can't communicate. One is 192.168.1.10 and the other is 10.0.0.10, both with typical masks.\nWhich is the MOST likely reason?",
+  "correct": [
+   "They are on different subnets"
+  ],
+  "wrong": [
+   "They have the same MAC address",
+   "They use the same port number",
+   "They have different keyboards"
+  ],
+  "ex": "Devices on different subnets need a router to communicate."
+ },
+ {
+  "q": "Which of the following BEST describes NAT?",
+  "correct": [
+   "Mapping private IPs to public"
+  ],
+  "wrong": [
+   "Assigning MAC addresses to NICs",
+   "Resolving names to IP addresses",
+   "Encrypting all network traffic"
+  ],
+  "ex": "Network Address Translation lets many private devices share one public IP."
+ },
+ {
+  "q": "A home network has 10 devices, but the ISP gives the home only one public IP address.\nWhich feature lets all devices reach the internet?",
+  "correct": [
+   "NAT on the router"
+  ],
+  "wrong": [
+   "MAC address filtering",
+   "DNS response caching",
+   "Switch port mirroring"
+  ],
+  "ex": "NAT maps private addresses to the single public address."
+ },
+ {
+  "q": "Which port does FTP commonly use for control?",
+  "correct": [
+   "21"
+  ],
+  "wrong": [
+   "22",
+   "53",
+   "443"
+  ],
+  "ex": "FTP uses port 21 for control. SFTP runs over SSH on port 22."
+ },
+ {
+  "q": "A student is matching ports to services.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "SSH: 22",
+   "DNS: 53"
+  ],
+  "wrong": [
+   "HTTPS: 80",
+   "RDP: 443",
+   "FTP: 3389"
+  ],
+  "ex": "SSH uses 22, and DNS uses 53."
+ },
+ {
+  "q": "A laptop's IP address is 192.168.1.50 on one Wi-Fi network and 10.0.5.20 on another.\nWhich BEST explains this?",
+  "correct": [
+   "IPs depend on the network"
+  ],
+  "wrong": [
+   "The laptop's MAC address changed",
+   "The laptop's open ports changed",
+   "The laptop's NIC was replaced"
+  ],
+  "ex": "Devices receive IP addresses from each network they join, while the MAC address stays the same."
+ },
+ {
+  "q": "Which of the following describes DHCP?",
+  "correct": [
+   "Automatic IP configuration"
+  ],
+  "wrong": [
+   "Translation of names to addresses",
+   "Encryption of web pages",
+   "Sending of email messages"
+  ],
+  "ex": "DHCP automatically provides IP addresses and settings to devices."
+ },
+ {
+  "q": "A user's PC shows a valid IP but no default gateway.\nWhich will MOST likely happen?",
+  "correct": [
+   "It can't reach other networks"
+  ],
+  "wrong": [
+   "It browses faster than before",
+   "It gets a new MAC address",
+   "It prints in color"
+  ],
+  "ex": "Without a gateway, the PC can only reach devices on its local subnet."
+ },
+ {
+  "q": "Which of the following identifies a device on the local network at Layer 2?",
+  "correct": [
+   "MAC address"
+  ],
+  "wrong": [
+   "Port number",
+   "URL",
+   "Email address"
+  ],
+  "ex": "Switches use MAC addresses to forward frames on the local network."
+ },
+ {
+  "q": "A technician uses the command \"ping 8.8.8.8\" and gets replies, but \"ping example.com\" fails.\nWhich is the MOST likely problem?",
+  "correct": [
+   "DNS resolution"
+  ],
+  "wrong": [
+   "The network cable",
+   "The IP address",
+   "The default gateway"
+  ],
+  "ex": "Reaching an IP but not a name points to DNS."
+ },
+ {
+  "q": "A network admin is documenting a server.\nWhich identifiers should be recorded? (Choose two.)",
+  "correct": [
+   "Its IP address",
+   "Its MAC address"
+  ],
+  "wrong": [
+   "Its monitor brand",
+   "Its keyboard color",
+   "Its mouse DPI"
+  ],
+  "ex": "IP and MAC addresses help identify and manage the server on the network."
+ },
+ {
+  "q": "Which of the following describes an IPv4 address's format?",
+  "correct": [
+   "Four decimal numbers with dots"
+  ],
+  "wrong": [
+   "Eight hex groups separated by colons",
+   "Six hex pairs separated by colons",
+   "A word followed by .com"
+  ],
+  "ex": "IPv4 uses dotted-decimal notation like 192.168.1.1."
+ },
+ {
+  "q": "A firewall rule allows incoming traffic only on port 443 to a web server.\nWhich service can users reach?",
+  "correct": [
+   "HTTPS"
+  ],
+  "wrong": [
+   "Telnet",
+   "LDAPS",
+   "SNMP"
+  ],
+  "ex": "Port 443 is used by HTTPS."
+ },
+ {
+  "q": "A technician needs to find a laptop's MAC address in Windows for a MAC reservation.\nWhich command shows it?",
+  "correct": [
+   "ipconfig /all"
+  ],
+  "wrong": [
+   "ping localhost",
+   "nslookup /mac",
+   "tracert /all"
+  ],
+  "ex": "ipconfig /all shows each adapter's physical (MAC) address along with IP settings."
+ }
+]

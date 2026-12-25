@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A technician confirmed that a server's failing drive must be replaced. The server hosts the company's accounting system, which staff use all day.\nWhich of the following should the technician do FIRST when planning the fix?",
+  "correct": [
+   "Schedule the work to limit disruption"
+  ],
+  "wrong": [
+   "Replace the drive immediately during the busiest hour",
+   "Skip telling users since the fix is necessary anyway",
+   "Document the lessons learned before doing anything"
+  ],
+  "ex": "A plan of action considers the effects of the fix, such as downtime. Scheduling the replacement outside busy hours limits the impact on users."
+ },
+ {
+  "q": "Which step comes right after testing the theory and confirming the cause?",
+  "correct": [
+   "Establish a plan of action"
+  ],
+  "wrong": [
+   "Identify the problem again",
+   "Question the obvious causes",
+   "Document lessons learned from it"
+  ],
+  "ex": "Once the cause is confirmed, the technician establishes a plan of action to resolve it and identifies potential effects."
+ },
+ {
+  "q": "A technician plans to update a laptop's BIOS to fix a known issue. The update could make the laptop unusable if power is lost during the process.\nWhich of the following should be part of the plan?",
+  "correct": [
+   "Keep the laptop plugged in during the update"
+  ],
+  "wrong": [
+   "Run the update while the laptop is on battery only",
+   "Update during a storm to finish the job faster",
+   "Skip reading the manufacturer's update instructions"
+  ],
+  "ex": "Identifying potential effects is part of the plan. Keeping the laptop on AC power reduces the risk of an interrupted firmware update."
+ },
+ {
+  "q": "A technician is planning to reinstall the operating system on a user's computer.\nWhich of the following should be part of the plan of action? (Choose two.)",
+  "correct": [
+   "Back up the user's files first",
+   "Tell the user how long it will take"
+  ],
+  "wrong": [
+   "Delete the user's files without asking",
+   "Skip testing because a reinstall always works",
+   "Reinstall during the user's important meeting"
+  ],
+  "ex": "Backing up data and setting expectations with the user are part of a good plan. Deleting files or scheduling the work during a meeting would cause harm."
+ },
+ {
+  "q": "Which of the following BEST describes \"identify potential effects\" when planning a fix?",
+  "correct": [
+   "Consider what else the fix may affect"
+  ],
+  "wrong": [
+   "List every symptom the user reported",
+   "Record the final outcome in the ticket",
+   "Replace all parts that might be faulty"
+  ],
+  "ex": "Before implementing a fix, the technician considers side effects, such as downtime, data loss, or impact on other systems."
+ },
+ {
+  "q": "A technician confirmed that a network switch must be replaced. The company requires approval before changes to network equipment.\nWhich of the following should the technician do before replacing the switch?",
+  "correct": [
+   "Get approval through the change process"
+  ],
+  "wrong": [
+   "Replace the switch quietly to avoid delays",
+   "Ask a user if the change is okay to make",
+   "Replace the switch and request approval later"
+  ],
+  "ex": "Following company policies, such as change management approval, is part of establishing a plan of action."
+ },
+ {
+  "q": "A technician determines that a printer's fuser has failed. The printer is under warranty, and the repair requires a manufacturer-authorized technician.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Escalate to the manufacturer for repair"
+  ],
+  "wrong": [
+   "Open the printer and replace the fuser personally",
+   "Throw the printer away and order a new one",
+   "Tell users the printer will never work again"
+  ],
+  "ex": "When a fix requires an authorized technician or would void a warranty, escalating to the manufacturer is part of implementing the solution or escalating as necessary."
+ },
+ {
+  "q": "Which of the following describes the action taken after the plan of action is established?",
+  "correct": [
+   "Implement the solution or escalate"
+  ],
+  "wrong": [
+   "Identify the problem again from scratch",
+   "Establish another theory of probable cause",
+   "Question the user about the symptoms"
+  ],
+  "ex": "After planning, the technician implements the solution, or escalates if the fix is beyond their authority or skill."
+ },
+ {
+  "q": "A technician plans to update the operating system on 50 office computers to fix a security issue.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Test the update on a few computers first"
+  ],
+  "wrong": [
+   "Install it on all 50 at once without testing",
+   "Skip the update because some may be affected",
+   "Install it during the middle of the workday"
+  ],
+  "ex": "Testing on a small group first helps catch problems before they affect everyone, which limits the potential effects of the fix."
+ },
+ {
+  "q": "A technician confirmed that a user's laptop screen is cracked and must be replaced. The user needs the laptop for a presentation tomorrow.\nWhich of the following BEST describes a good plan of action?",
+  "correct": [
+   "Arrange a loaner and schedule the repair"
+  ],
+  "wrong": [
+   "Take the laptop now with no backup plan",
+   "Tell the user to present without a laptop",
+   "Delay the repair indefinitely without notice"
+  ],
+  "ex": "A good plan considers the user's needs. A loaner laptop keeps the user working while the screen is replaced."
+ },
+ {
+  "q": "A technician is planning to replace a server's power supply.\nWhich of the following should the technician consider in the plan? (Choose two.)",
+  "correct": [
+   "When the server can be safely shut down",
+   "Whether a replacement part is on hand"
+  ],
+  "wrong": [
+   "Which theory the user said they preferred",
+   "How to skip the verification step",
+   "How to avoid documenting the change"
+  ],
+  "ex": "Planning includes timing the downtime and having the right part available. Skipping verification or documentation leaves the job incomplete."
+ },
+ {
+  "q": "Which of the following is the BEST reason to follow vendor instructions when implementing a fix?",
+  "correct": [
+   "They describe the supported procedure"
+  ],
+  "wrong": [
+   "They make the repair take much longer",
+   "They remove the need to test the theory",
+   "They replace the documentation step"
+  ],
+  "ex": "Vendor instructions explain the correct, supported way to apply a fix and help avoid damage or voided warranties."
+ },
+ {
+  "q": "A technician confirmed that a corrupted driver causes a laptop's touchpad to fail. The fix is to reinstall the driver.\nWhich of the following should the technician do NEXT?",
+  "correct": [
+   "Reinstall the manufacturer's driver"
+  ],
+  "wrong": [
+   "Replace the laptop's motherboard",
+   "Form a new theory about the touchpad",
+   "Document the outcome before fixing it"
+  ],
+  "ex": "With the cause confirmed and a simple fix planned, the technician implements the solution by reinstalling the correct driver."
+ },
+ {
+  "q": "A junior technician confirmed that a company-wide email server setting is causing delivery failures, but she doesn't have permission to change server settings.\nWhich of the following should she do?",
+  "correct": [
+   "Escalate her findings to the server team"
+  ],
+  "wrong": [
+   "Change the setting using a coworker's login",
+   "Ignore the problem since she lacks access",
+   "Tell users to stop sending email for now"
+  ],
+  "ex": "When the fix is beyond her authority, she should escalate and share what she found. Using someone else's login violates policy."
+ },
+ {
+  "q": "Which of the following is MOST likely part of establishing a plan of action?",
+  "correct": [
+   "Deciding when and how to apply the fix"
+  ],
+  "wrong": [
+   "Asking the user to describe the symptoms",
+   "Writing the lessons learned summary",
+   "Gathering error logs from the device"
+  ],
+  "ex": "A plan of action decides how and when the fix will be applied and what its effects might be. Gathering symptoms and logs happens earlier, and lessons learned come last."
+ },
+ {
+  "q": "A technician plans to replace a hard drive in a user's desktop. The user stores important files only on that drive.\nWhich of the following should the technician do BEFORE implementing the fix?",
+  "correct": [
+   "Back up or copy the user's files if possible"
+  ],
+  "wrong": [
+   "Format the drive to check that it is failing",
+   "Remove the drive without telling the user",
+   "Install the new drive without any backup"
+  ],
+  "ex": "Protecting the user's data is part of the plan. If the old drive can still be read, the files should be backed up before replacing it."
+ },
+ {
+  "q": "A school technician must apply a fix that requires restarting the computer lab's server.\nWhich of the following are good parts of the plan? (Choose two.)",
+  "correct": [
+   "Schedule the restart after classes end",
+   "Notify teachers before the restart"
+  ],
+  "wrong": [
+   "Restart it in the middle of final exams",
+   "Restart it without telling anyone",
+   "Skip the restart and hope it works"
+  ],
+  "ex": "Scheduling outside class time and notifying users limit the disruption of a necessary restart."
+ },
+ {
+  "q": "Which of the following describes \"escalate as necessary\" in the troubleshooting methodology?",
+  "correct": [
+   "Pass the issue on when it exceeds your role"
+  ],
+  "wrong": [
+   "Raise the priority level of every open ticket",
+   "Increase the price of the repair",
+   "Turn up the device's performance settings"
+  ],
+  "ex": "Escalating means passing the issue to someone with more authority, skills, or access when the fix is beyond the technician's role."
+ },
+ {
+  "q": "A technician confirmed that a router's firmware bug drops connections. The manufacturer offers a firmware update, but the router serves the whole office.\nWhich of the following is the BEST plan?",
+  "correct": [
+   "Update after hours and save the config first"
+  ],
+  "wrong": [
+   "Update during the busiest part of the day",
+   "Skip the update because it might cause downtime",
+   "Factory reset the router without any backup"
+  ],
+  "ex": "Saving the configuration and updating after hours protects settings and limits disruption."
+ },
+ {
+  "q": "A technician is fixing a slow laptop by removing unneeded startup programs. The user relies on one of them for work.\nWhich of the following should the plan include?",
+  "correct": [
+   "Confirm with the user which ones to keep"
+  ],
+  "wrong": [
+   "Remove every startup program at once",
+   "Remove the work program to speed things up",
+   "Reinstall the OS instead of asking the user"
+  ],
+  "ex": "Checking with the user avoids removing something they need, which is part of considering the effects of a fix."
+ },
+ {
+  "q": "Which of the following is NOT typically part of establishing a plan of action?",
+  "correct": [
+   "Asking when the problem first began"
+  ],
+  "wrong": [
+   "Identifying potential effects of the fix",
+   "Deciding whether to escalate the issue",
+   "Scheduling the fix to limit disruption"
+  ],
+  "ex": "Asking when the problem began is part of identifying the problem. The other choices are part of planning the fix."
+ },
+ {
+  "q": "A technician determines that a user's mailbox must be moved to a new server to fix a storage issue. The move will take about an hour.\nWhich of the following BEST limits the effect on the user?",
+  "correct": [
+   "Move it when she isn't working"
+  ],
+  "wrong": [
+   "Move it during her busiest hours",
+   "Move it without telling the user",
+   "Delay the move with no explanation"
+  ],
+  "ex": "Scheduling the move outside her work hours minimizes the disruption."
+ },
+ {
+  "q": "A technician is implementing a fix for a printer by replacing its network card.\nWhich of the following should the technician do? (Choose two.)",
+  "correct": [
+   "Follow the manufacturer's instructions",
+   "Power off the printer before opening it"
+  ],
+  "wrong": [
+   "Replace the card while the printer is running",
+   "Skip testing after the card is installed",
+   "Throw away the printer's manual"
+  ],
+  "ex": "Following the instructions and powering off the device before opening it are safe practices when implementing a hardware fix."
+ },
+ {
+  "q": "Which of the following is the BEST reason to have a rollback plan before applying a fix?",
+  "correct": [
+   "To undo the change if it causes problems"
+  ],
+  "wrong": [
+   "To make the fix take longer than needed",
+   "To avoid testing the fix after applying it",
+   "To skip telling users about the change"
+  ],
+  "ex": "A rollback plan lets the technician return to the previous state if the fix causes new problems."
+ },
+ {
+  "q": "A technician confirms that a shared folder's permissions were set wrong and users can't open files. The fix will change access for 40 users.\nWhich of the following should the technician do before applying it?",
+  "correct": [
+   "Confirm which users should have access"
+  ],
+  "wrong": [
+   "Give everyone full access to save time",
+   "Remove all permissions from the folder",
+   "Apply the change and check access later"
+  ],
+  "ex": "Confirming the correct access avoids giving too much or too little permission, which is a potential effect of the fix."
+ },
+ {
+  "q": "A help desk technician confirms that a user's laptop needs a new motherboard. The company sends hardware repairs to a depot.\nWhich of the following should the technician do?",
+  "correct": [
+   "Follow the depot repair process"
+  ],
+  "wrong": [
+   "Replace the motherboard at the desk",
+   "Tell the user to buy a new laptop",
+   "Ignore the issue until the user returns"
+  ],
+  "ex": "Following company procedures, such as sending hardware to a repair depot, is part of implementing the solution or escalating."
+ },
+ {
+  "q": "Which of the following BEST describes implementing the solution?",
+  "correct": [
+   "Applying the planned fix"
+  ],
+  "wrong": [
+   "Guessing a brand-new theory",
+   "Gathering user details",
+   "Writing lessons learned"
+  ],
+  "ex": "Implementing the solution means carrying out the planned fix."
+ },
+ {
+  "q": "A technician plans to fix a slow network by replacing a switch. The new switch arrives, but its configuration differs from the old one.\nWhich of the following should the plan include?",
+  "correct": [
+   "Configuring the new switch to match"
+  ],
+  "wrong": [
+   "Installing it with default settings only",
+   "Skipping the switch and hoping it fixes itself",
+   "Telling users to stop using the network"
+  ],
+  "ex": "The plan should make the new switch match the needed configuration so the network works correctly after the change."
+ },
+ {
+  "q": "A technician is planning to fix a database server during the weekend.\nWhich of the following are good practices for the plan? (Choose two.)",
+  "correct": [
+   "Take a full backup before changes",
+   "Have a way to roll back the change"
+  ],
+  "wrong": [
+   "Make the change without a backup",
+   "Test nothing until Monday morning",
+   "Tell no one about the planned work"
+  ],
+  "ex": "A full backup and a rollback plan protect the data and allow recovery if the fix causes problems."
+ },
+ {
+  "q": "Which of the following describes why corporate policies matter when implementing a fix?",
+  "correct": [
+   "They define approved ways to make changes"
+  ],
+  "wrong": [
+   "They prevent technicians from fixing anything",
+   "They require skipping the testing step",
+   "They replace the need for documentation"
+  ],
+  "ex": "Corporate policies set approved procedures, such as change approvals and maintenance windows, that technicians must follow."
+ },
+ {
+  "q": "A technician confirms that a user's antivirus is outdated and must be updated. The update needs a restart.\nWhich of the following is the BEST way to implement the fix?",
+  "correct": [
+   "Ask the user to save work, then restart"
+  ],
+  "wrong": [
+   "Restart immediately without warning",
+   "Skip the restart even though it's required",
+   "Uninstall the antivirus to avoid restarting"
+  ],
+  "ex": "Warning the user to save work before a required restart avoids data loss while applying the fix."
+ },
+ {
+  "q": "A technician confirms a failing UPS battery caused servers to shut down during a short outage. A new battery is ordered.\nWhich of the following should the plan consider?",
+  "correct": [
+   "How to swap it without downtime"
+  ],
+  "wrong": [
+   "How to unplug every server at once",
+   "How to skip testing the new battery",
+   "How to avoid telling the server team"
+  ],
+  "ex": "Planning how to replace the battery safely without shutting down the servers is part of identifying potential effects."
+ },
+ {
+  "q": "Which of the following BEST describes the relationship between the plan of action and implementation?",
+  "correct": [
+   "It guides how the fix is applied"
+  ],
+  "wrong": [
+   "The plan is written after the fix is applied",
+   "The plan replaces the need to apply the fix",
+   "The plan is only used when a fix fails"
+  ],
+  "ex": "The plan of action is created first and guides how the solution is implemented."
+ },
+ {
+  "q": "A technician is replacing a user's laptop keyboard as the planned fix.\nWhich of the following safety steps should be part of implementing the fix? (Choose two.)",
+  "correct": [
+   "Shut down and unplug the laptop",
+   "Use proper ESD precautions"
+  ],
+  "wrong": [
+   "Keep the laptop running during the repair",
+   "Use a magnetized screwdriver on the board",
+   "Work on a carpet without grounding"
+  ],
+  "ex": "Powering off, unplugging, and using ESD precautions protect the technician and the laptop's parts."
+ },
+ {
+  "q": "A technician plans to fix a slow website by adding more memory to its server. The server is hosted by a cloud provider.\nWhich of the following should the technician do?",
+  "correct": [
+   "Resize the server through the provider"
+  ],
+  "wrong": [
+   "Open the provider's data center hardware",
+   "Ask users to stop visiting the website",
+   "Delete the website to free up memory"
+  ],
+  "ex": "In a cloud environment, resources are changed through the provider's tools, not by opening physical hardware."
+ },
+ {
+  "q": "Which of the following should a technician do if the planned fix fails during implementation?",
+  "correct": [
+   "Roll back and reassess or escalate"
+  ],
+  "wrong": [
+   "Keep making random changes until it works",
+   "Close the ticket and blame the user",
+   "Skip verification and move on"
+  ],
+  "ex": "If a fix fails, the technician should restore the previous state and reassess the problem or escalate."
+ },
+ {
+  "q": "A technician confirms that a family's home router is causing slow internet. The router is 10 years old and no longer receives updates.\nWhich of the following is the BEST plan of action?",
+  "correct": [
+   "Replace it with a supported router"
+  ],
+  "wrong": [
+   "Keep it and restart it every hour",
+   "Turn off the family's internet service",
+   "Remove the Wi-Fi password to speed it up"
+  ],
+  "ex": "Replacing an outdated, unsupported router fixes the cause and improves security. Removing the password would create a security risk."
+ },
+ {
+  "q": "A technician will replace a POS terminal at a busy store.\nWhich of the following is the BEST time to implement the fix?",
+  "correct": [
+   "When the store is closed"
+  ],
+  "wrong": [
+   "During the store's busiest hour",
+   "During a holiday sale event",
+   "During a big holiday sale event"
+  ],
+  "ex": "Doing the work when the store is closed or quiet limits the impact on sales and customers."
+ },
+ {
+  "q": "A help desk analyst can't fix an issue because it needs access to a firewall she can't manage.\nWhich of the following should she include when escalating? (Choose two.)",
+  "correct": [
+   "The symptoms and steps already taken",
+   "The theory she confirmed"
+  ],
+  "wrong": [
+   "Her guess about the user's personality",
+   "A request to close the ticket",
+   "A list of unrelated tickets"
+  ],
+  "ex": "Sharing symptoms, steps taken, and the confirmed theory helps the next team resolve the issue quickly."
+ },
+ {
+  "q": "Which of the following describes a maintenance window?",
+  "correct": [
+   "A scheduled time set aside for changes"
+  ],
+  "wrong": [
+   "A window that technicians open for airflow",
+   "A screen used to view system logs",
+   "A time when users must stay logged in"
+  ],
+  "ex": "A maintenance window is a scheduled period for planned changes, often when few people are using the systems."
+ },
+ {
+  "q": "A technician confirmed that malware on a laptop caused a user's account to be compromised. The plan is to remove the malware.\nWhich of the following should ALSO be part of the plan?",
+  "correct": [
+   "Change the user's passwords afterward"
+  ],
+  "wrong": [
+   "Keep the same passwords for convenience",
+   "Reconnect the laptop before cleaning it",
+   "Skip scanning other devices on the network"
+  ],
+  "ex": "Since the account was compromised, changing passwords is needed so the attacker can't keep using them."
+ },
+ {
+  "q": "A technician is about to replace a failing switch that connects 20 users. She tells the users the network will be down for 15 minutes at noon.\nWhich part of the plan is she addressing?",
+  "correct": [
+   "The potential effects on users"
+  ],
+  "wrong": [
+   "The original theory of the cause",
+   "The lessons learned from the fix",
+   "The symptoms the users reported"
+  ],
+  "ex": "Notifying users about downtime addresses the potential effects of the fix."
+ },
+ {
+  "q": "Which of the following is MOST likely to happen if a technician implements a fix without considering its effects?",
+  "correct": [
+   "The fix may cause new problems"
+  ],
+  "wrong": [
+   "The fix will always work correctly",
+   "The theory will be confirmed again",
+   "Documentation will not be required"
+  ],
+  "ex": "Skipping the effects review can lead to downtime, data loss, or new problems for users."
+ },
+ {
+  "q": "A technician determines that a teacher's old projector bulb must be replaced. The school buys bulbs only through an approved vendor.\nWhich of the following should the technician do?",
+  "correct": [
+   "Order the bulb through the approved vendor"
+  ],
+  "wrong": [
+   "Buy a bulb from any website at random",
+   "Tell the teacher to buy a new projector",
+   "Remove the projector without a replacement"
+  ],
+  "ex": "Following organizational purchasing policies is part of implementing the solution correctly."
+ },
+ {
+  "q": "A technician is planning a fix that will change a company-wide setting.\nWhich of the following are part of considering potential effects? (Choose two.)",
+  "correct": [
+   "Which users and systems are affected",
+   "Whether it could cause downtime"
+  ],
+  "wrong": [
+   "Which ticket number the change log uses",
+   "How to avoid telling anyone",
+   "How fast the user can type"
+  ],
+  "ex": "Considering who will be affected and whether downtime may occur helps avoid surprises when the change is made."
+ },
+ {
+  "q": "Which of the following describes what to do after implementing the solution?",
+  "correct": [
+   "Verify full system functionality"
+  ],
+  "wrong": [
+   "Identify the problem again from the start",
+   "Form a new theory",
+   "Gather information"
+  ],
+  "ex": "After implementing the fix, the technician verifies that the whole system works and, if applicable, implements preventive measures."
+ },
+ {
+  "q": "A technician determines that a user's corrupted profile must be recreated. The user has saved custom settings and files in the old profile.\nWhich of the following should the plan include?",
+  "correct": [
+   "Copying the user's files from the old profile"
+  ],
+  "wrong": [
+   "Deleting the old profile before copying files",
+   "Skipping the user's files to save time",
+   "Creating the profile without telling the user"
+  ],
+  "ex": "Copying the user's files and settings before removing the old profile protects their data."
+ },
+ {
+  "q": "A technician plans to replace a laptop's battery. The laptop has a built-in battery that requires special tools to remove.\nWhich of the following should the technician do?",
+  "correct": [
+   "Use the right tools and follow the steps"
+  ],
+  "wrong": [
+   "Pry the battery out with a screwdriver",
+   "Puncture the battery to remove it faster",
+   "Skip powering off the laptop first"
+  ],
+  "ex": "Built-in batteries can be dangerous if damaged. Using the right tools and following instructions is part of implementing the fix safely."
+ },
+ {
+  "q": "Which of the following BEST describes the goal of establishing a plan of action?",
+  "correct": [
+   "Fix the cause with the least disruption"
+  ],
+  "wrong": [
+   "Find out exactly what the user's symptoms are",
+   "Write a summary of lessons learned",
+   "Form a theory about the problem"
+  ],
+  "ex": "The plan of action is designed to fix the confirmed cause while limiting disruption and risk."
+ },
+ {
+  "q": "A technician confirms that a lab computer's failing fan is causing overheating. A spare fan of the same model is in the supply closet.\nWhich of the following is the BEST plan of action?",
+  "correct": [
+   "Replace the fan when the lab is empty"
+  ],
+  "wrong": [
+   "Keep the computer running hot until it fails",
+   "Remove the fan and run the PC without it",
+   "Replace the whole computer during a class"
+  ],
+  "ex": "Replacing the failed fan with the matching spare when the lab is empty fixes the cause with little disruption."
+ }
+]

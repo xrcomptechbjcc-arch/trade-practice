@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes BIOS or UEFI firmware?",
+  "correct": [
+   "Startup software stored on the motherboard's chip"
+  ],
+  "wrong": [
+   "The operating system installed on the SSD",
+   "A web browser extension used for security",
+   "A driver that runs the office printer"
+  ],
+  "ex": "BIOS/UEFI is firmware stored on a chip on the motherboard. It tests hardware and starts the boot process before the operating system loads."
+ },
+ {
+  "q": "A technician wants a computer to boot from a USB flash drive to install a new operating system, but it keeps booting from the SSD.\nWhich of the following should she change?",
+  "correct": [
+   "The boot order in UEFI"
+  ],
+  "wrong": [
+   "The default app in the operating system",
+   "The display resolution in the graphics app",
+   "The default printer in Settings"
+  ],
+  "ex": "The boot order is set in the BIOS/UEFI settings. Moving USB ahead of the SSD lets the computer boot from the flash drive."
+ },
+ {
+  "q": "Where is a computer's BIOS/UEFI firmware stored?",
+  "correct": [
+   "A flash chip on the motherboard"
+  ],
+  "wrong": [
+   "A folder on the user's desktop",
+   "A cloud storage account online",
+   "The computer's optical disc drive"
+  ],
+  "ex": "Firmware is stored on a non-volatile flash (ROM) chip on the motherboard."
+ },
+ {
+  "q": "A company wants to prevent employees from changing startup settings on office PCs.\nWhich of the following should be configured?",
+  "correct": [
+   "A UEFI admin password"
+  ],
+  "wrong": [
+   "A screen saver password only",
+   "A Windows login PIN only",
+   "A BitLocker recovery key only"
+  ],
+  "ex": "A BIOS/UEFI administrator (supervisor) password stops unauthorized changes to firmware settings."
+ },
+ {
+  "q": "A technician is explaining what the BIOS/UEFI does.\nWhich of the following are functions of BIOS/UEFI? (Choose two.)",
+  "correct": [
+   "Run the power-on self-test",
+   "Start the boot process"
+  ],
+  "wrong": [
+   "Edit documents and spreadsheets",
+   "Browse websites on the internet",
+   "Store the user's photo library"
+  ],
+  "ex": "Firmware runs POST and finds a boot device to load the operating system. Documents, web browsing, and photo storage are handled by apps and the OS."
+ },
+ {
+  "q": "Which of the following is a feature of UEFI that older BIOS lacks?",
+  "correct": [
+   "Secure Boot"
+  ],
+  "wrong": [
+   "A power-on self-test",
+   "A boot device order",
+   "A system clock setting"
+  ],
+  "ex": "Secure Boot is a UEFI feature that helps block unauthorized bootloaders. POST, boot order, and clock settings exist in both."
+ },
+ {
+  "q": "A motherboard maker releases a firmware update that adds support for newer CPUs and fixes a security flaw.\nWhich of the following is the MOST important precaution while installing it?",
+  "correct": [
+   "Keep power stable until it finishes"
+  ],
+  "wrong": [
+   "Unplug the computer halfway through",
+   "Run a heavy video game at the same time",
+   "Turn off the monitor before starting"
+  ],
+  "ex": "Interrupting a firmware update can leave the motherboard unable to start. Stable power, such as a UPS, prevents this."
+ },
+ {
+  "q": "Which of the following is commonly used to enter BIOS/UEFI setup during startup?",
+  "correct": [
+   "A key such as F2 or Delete"
+  ],
+  "wrong": [
+   "The Print Screen key at the desktop",
+   "A right-click on the taskbar clock",
+   "The Caps Lock key at the login screen"
+  ],
+  "ex": "During startup, a key such as F2, F10, or Delete (varies by maker) opens firmware setup."
+ },
+ {
+  "q": "A technician installed a new SSD, but the computer doesn't list it as a boot device.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "Whether the firmware detects the new SSD"
+  ],
+  "wrong": [
+   "Whether the monitor is set to 4K output",
+   "Whether the printer driver is up to date",
+   "Whether Windows has its latest updates installed"
+  ],
+  "ex": "The firmware must detect the drive before it can boot from it. Checking the storage list in UEFI comes first."
+ },
+ {
+  "q": "Which of the following describes Secure Boot?",
+  "correct": [
+   "It allows only trusted boot software"
+  ],
+  "wrong": [
+   "It encrypts every file on the desktop",
+   "It locks the case so it can't be opened",
+   "It blocks all USB devices permanently"
+  ],
+  "ex": "Secure Boot checks that bootloaders and early startup software are signed and trusted."
+ },
+ {
+  "q": "A company is hardening the firmware on its laptops.\nWhich of the following are good practices? (Choose two.)",
+  "correct": [
+   "Set a firmware admin password",
+   "Keep firmware updated"
+  ],
+  "wrong": [
+   "Disable Secure Boot on every laptop",
+   "Allow booting from any USB drive",
+   "Share the firmware password with all staff"
+  ],
+  "ex": "A firmware password and current updates protect the startup process from tampering and known flaws."
+ },
+ {
+  "q": "A computer shows a \"CMOS checksum error\" and resets its settings to defaults at every startup.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A dead CMOS battery"
+  ],
+  "wrong": [
+   "A failing USB mouse",
+   "A slow Wi-Fi network",
+   "An expired antivirus license"
+  ],
+  "ex": "The CMOS battery keeps firmware settings and the clock. When it dies, settings are lost each time the PC is unplugged."
+ },
+ {
+  "q": "Which of the following BEST describes firmware?",
+  "correct": [
+   "Software that is built into a hardware device"
+  ],
+  "wrong": [
+   "Hardware that runs inside the cloud servers",
+   "A program installed from an app store",
+   "A document saved on a USB drive"
+  ],
+  "ex": "Firmware is low-level software stored on a hardware device's chip to control how it works."
+ },
+ {
+  "q": "A user wants to run virtual machines, but the virtualization software says hardware virtualization is disabled.\nWhere should the technician turn it on?",
+  "correct": [
+   "In the BIOS/UEFI settings"
+  ],
+  "wrong": [
+   "In the web browser's settings",
+   "In the printer's control panel",
+   "In the monitor's on-screen menu"
+  ],
+  "ex": "CPU virtualization features (such as Intel VT-x or AMD-V) are enabled in the firmware settings."
+ },
+ {
+  "q": "Which of the following is the PRIMARY job of BIOS/UEFI at startup?",
+  "correct": [
+   "Find and start the boot loader"
+  ],
+  "wrong": [
+   "Download email from the mail server",
+   "Print a test page on the printer",
+   "Sync files to cloud storage"
+  ],
+  "ex": "After POST, the firmware finds a boot device and starts the boot loader, which loads the operating system."
+ },
+ {
+  "q": "A technician changed several firmware settings, and now the PC won't boot.\nWhich of the following is the BEST first step?",
+  "correct": [
+   "Load the firmware's default settings"
+  ],
+  "wrong": [
+   "Replace the motherboard right away",
+   "Reinstall every application on the PC",
+   "Buy a new monitor and keyboard"
+  ],
+  "ex": "Restoring default firmware settings often undoes a bad change."
+ },
+ {
+  "q": "A student is comparing BIOS and UEFI.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "UEFI is the newer standard",
+   "UEFI supports Secure Boot"
+  ],
+  "wrong": [
+   "BIOS is newer than UEFI",
+   "UEFI is stored on the SSD only",
+   "BIOS replaces the operating system"
+  ],
+  "ex": "UEFI is the modern replacement for legacy BIOS and adds features like Secure Boot and larger boot drives."
+ },
+ {
+  "q": "Which of the following devices commonly has its own firmware?",
+  "correct": [
+   "A wireless router"
+  ],
+  "wrong": [
+   "A passive patch panel",
+   "A basic wall outlet plate",
+   "A plain Ethernet patch cable"
+  ],
+  "ex": "Routers, printers, cameras, and many other electronic devices run firmware. Patch panels, wall plates, and cables have no firmware."
+ },
+ {
+  "q": "A home router has a security flaw that attackers are exploiting. The manufacturer has released a fix.\nWhich of the following should the owner do?",
+  "correct": [
+   "Update the router's firmware"
+  ],
+  "wrong": [
+   "Change the router's antenna color",
+   "Move the router to a higher shelf",
+   "Unplug the router's power LED only"
+  ],
+  "ex": "Firmware updates fix security flaws in devices like routers."
+ },
+ {
+  "q": "Which of the following describes the risk of a failed firmware update?",
+  "correct": [
+   "The device may not start"
+  ],
+  "wrong": [
+   "The device will run faster",
+   "The device will gain storage",
+   "The device will get a new screen"
+  ],
+  "ex": "An interrupted or failed firmware update can leave a device unable to boot, sometimes called \"bricking.\""
+ },
+ {
+  "q": "A school wants laptops to boot only from their internal drives so students can't start other operating systems from USB.\nWhich of the following should be configured?",
+  "correct": [
+   "Disable USB boot and set a password"
+  ],
+  "wrong": [
+   "Turn on BitLocker only",
+   "Turn off the laptops' Wi-Fi adapters",
+   "Set a Windows screen saver"
+  ],
+  "ex": "Disabling USB boot and protecting firmware settings with a password stops students from booting other systems."
+ },
+ {
+  "q": "Which of the following can USUALLY be configured in BIOS/UEFI settings?",
+  "correct": [
+   "The system date and time"
+  ],
+  "wrong": [
+   "The user's email signature",
+   "The browser's home page",
+   "The Windows user accounts"
+  ],
+  "ex": "Firmware settings include the date and time, boot order, and hardware options."
+ },
+ {
+  "q": "A technician is troubleshooting a PC that won't recognize a new hard drive.\nWhich firmware settings could be relevant? (Choose two.)",
+  "correct": [
+   "SATA port enabled",
+   "Controller mode"
+  ],
+  "wrong": [
+   "The Windows page file size",
+   "The browser's cache size",
+   "The drive's partition labels"
+  ],
+  "ex": "A disabled SATA port or the wrong storage mode (such as AHCI or RAID) can stop a drive from appearing."
+ },
+ {
+  "q": "An employee's laptop asks for a password before Windows even begins loading.\nWhich of the following is the MOST likely source of this prompt?",
+  "correct": [
+   "A firmware password"
+  ],
+  "wrong": [
+   "A Windows account password",
+   "A Wi-Fi network passphrase",
+   "A BitLocker recovery key prompt"
+  ],
+  "ex": "A password prompt before Windows starts loading is a BIOS/UEFI (power-on) password. A Windows password appears after the OS loads."
+ },
+ {
+  "q": "Which of the following is MOST likely updated with a firmware update?",
+  "correct": [
+   "A device's built-in control software"
+  ],
+  "wrong": [
+   "A user's saved documents and photos",
+   "A website's homepage design and layout",
+   "A spreadsheet's formulas and charts"
+  ],
+  "ex": "Firmware updates change the built-in software that controls a device."
+ },
+ {
+  "q": "A technician needs to update a motherboard's firmware. The manufacturer provides an update file.\nWhich of the following is the BEST source for the file?",
+  "correct": [
+   "The official support website of the manufacturer"
+  ],
+  "wrong": [
+   "A post on a popular file-sharing forum",
+   "A link in an unexpected email message",
+   "A pop-up ad that offers a free update"
+  ],
+  "ex": "Firmware should come from the manufacturer to avoid corrupted or malicious files."
+ },
+ {
+  "q": "Which of the following describes \"legacy boot\" mode?",
+  "correct": [
+   "Booting the older BIOS way"
+  ],
+  "wrong": [
+   "Booting only from cloud storage",
+   "Booting with Secure Boot required",
+   "Booting from a network printer"
+  ],
+  "ex": "Legacy (CSM) boot mode emulates older BIOS behavior for older operating systems and drives."
+ },
+ {
+  "q": "A user installed an older operating system, but it won't boot because Secure Boot blocks it.\nWhich of the following is the MOST likely solution?",
+  "correct": [
+   "Adjust Secure Boot settings in UEFI"
+  ],
+  "wrong": [
+   "Replace the computer's monitor cable",
+   "Update the computer's audio drivers",
+   "Uninstall and reinstall the web browser"
+  ],
+  "ex": "Secure Boot may block older or unsigned boot loaders. Adjusting it in firmware settings (with care) may be needed."
+ },
+ {
+  "q": "A technician is updating firmware on a company's network switches.\nWhich of the following are good practices? (Choose two.)",
+  "correct": [
+   "Back up the current configuration",
+   "Update during a maintenance window"
+  ],
+  "wrong": [
+   "Update during peak business hours",
+   "Skip reading the release notes",
+   "Unplug the switch during the update"
+  ],
+  "ex": "A configuration backup and a maintenance window reduce risk and disruption."
+ },
+ {
+  "q": "Which of the following is the BEST description of the relationship between firmware and an operating system?",
+  "correct": [
+   "Firmware runs first, then loads the OS"
+  ],
+  "wrong": [
+   "The OS runs first, then loads firmware",
+   "Firmware and the OS are the same thing",
+   "Firmware runs only after the OS shuts down"
+  ],
+  "ex": "Firmware starts when the computer powers on and hands control to the operating system's boot loader."
+ },
+ {
+  "q": "A PC shows \"No bootable device found\" after a technician moved the drive cable to another port.\nWhich of the following should be checked?",
+  "correct": [
+   "The firmware's boot order and drive list"
+  ],
+  "wrong": [
+   "The monitor's color temperature setting",
+   "The keyboard's character repeat delay",
+   "The mouse's pointer speed and acceleration"
+  ],
+  "ex": "The firmware may no longer see the drive or may have it lower in the boot order."
+ },
+ {
+  "q": "Which of the following describes a TPM?",
+  "correct": [
+   "A chip that stores encryption keys and measurements"
+  ],
+  "wrong": [
+   "A cable that connects the monitor to the GPU",
+   "A slot that holds additional memory modules",
+   "A fan that cools the power supply unit"
+  ],
+  "ex": "A Trusted Platform Module securely stores encryption keys and supports features like disk encryption and Secure Boot. It is often enabled in firmware."
+ },
+ {
+  "q": "A company wants to use full-disk encryption that relies on a TPM chip, but Windows reports no TPM.\nWhere should the technician check FIRST?",
+  "correct": [
+   "The UEFI security settings"
+  ],
+  "wrong": [
+   "The email client's settings",
+   "The printer's network page",
+   "The monitor's input menu"
+  ],
+  "ex": "TPM is often turned on or off in the firmware's security settings."
+ },
+ {
+  "q": "Which of the following BEST describes the POST process?",
+  "correct": [
+   "The firmware's hardware check that runs at startup"
+  ],
+  "wrong": [
+   "A software update from an app store",
+   "A message posted to a help desk",
+   "A backup run by the operating system"
+  ],
+  "ex": "The power-on self-test is performed by the firmware to check basic hardware."
+ },
+ {
+  "q": "A user's PC beeps three times at startup and shows nothing on screen.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "The firmware found a hardware problem",
+   "The beep pattern can identify the issue"
+  ],
+  "wrong": [
+   "The operating system logged an app error",
+   "The web browser needs an update installed",
+   "The network cable has been unplugged"
+  ],
+  "ex": "Beep codes come from the firmware during POST. Their pattern points to a specific hardware problem."
+ },
+ {
+  "q": "A gamer wants to enable a memory profile so his RAM runs at its rated speed.\nWhere should he do this?",
+  "correct": [
+   "In the BIOS/UEFI settings"
+  ],
+  "wrong": [
+   "In the game's audio settings",
+   "In the router's admin page",
+   "In Windows Device Manager"
+  ],
+  "ex": "Memory profiles (such as XMP or EXPO) are enabled in the firmware settings."
+ },
+ {
+  "q": "Which of the following is MOST likely stored in firmware rather than on the main drive?",
+  "correct": [
+   "The motherboard's startup code"
+  ],
+  "wrong": [
+   "The user's documents folder",
+   "The installed office applications",
+   "The web browser's saved bookmarks"
+  ],
+  "ex": "Startup code lives in firmware on the motherboard. Documents, apps, and bookmarks are stored on the drive."
+ },
+ {
+  "q": "A technician wants to know which firmware version a computer is running.\nWhich of the following is the BEST place to check?",
+  "correct": [
+   "UEFI setup"
+  ],
+  "wrong": [
+   "Windows Task Manager",
+   "The printer's status page",
+   "The router's admin page"
+  ],
+  "ex": "The firmware version appears in the UEFI setup screen and in system information tools."
+ },
+ {
+  "q": "Which of the following is NOT typically a BIOS/UEFI setting?",
+  "correct": [
+   "Email signature text"
+  ],
+  "wrong": [
+   "Boot device order",
+   "System date and time",
+   "Virtualization support"
+  ],
+  "ex": "Email signatures are set in an email app. Boot order, time, and virtualization are firmware settings."
+ },
+ {
+  "q": "A manufacturer warns that a firmware update can't be reversed once installed.\nWhich of the following should the technician do BEFORE updating?",
+  "correct": [
+   "Read the release notes and back up settings"
+  ],
+  "wrong": [
+   "Install it on every PC at the same time",
+   "Skip backing up any of the settings beforehand",
+   "Unplug the PC partway through the update"
+  ],
+  "ex": "Release notes explain what the update changes and any risks, which helps decide whether and how to apply it."
+ },
+ {
+  "q": "An IT team is planning firmware updates for 200 laptops.\nWhich of the following are good practices? (Choose two.)",
+  "correct": [
+   "Test on a few laptops first",
+   "Make sure laptops are on AC power"
+  ],
+  "wrong": [
+   "Update all 200 during the workday",
+   "Skip checking compatibility",
+   "Run updates on low battery"
+  ],
+  "ex": "Testing first catches problems early, and AC power prevents interruptions during the update."
+ },
+ {
+  "q": "Which of the following BEST describes \"flashing\" the BIOS?",
+  "correct": [
+   "Writing new firmware to the chip"
+  ],
+  "wrong": [
+   "Turning the screen on and off quickly",
+   "Taking a photo with the camera flash",
+   "Clearing the browser's cache files"
+  ],
+  "ex": "Flashing means writing a new firmware image to the motherboard's flash chip."
+ },
+ {
+  "q": "A computer's clock is always wrong after it has been unplugged overnight, even though the time zone is correct.\nWhich of the following should the technician replace?",
+  "correct": [
+   "The CMOS battery"
+  ],
+  "wrong": [
+   "The power supply cable",
+   "The RAM modules",
+   "The CPU cooler"
+  ],
+  "ex": "The CMOS battery keeps the real-time clock running without power."
+ },
+ {
+  "q": "Which of the following is MOST likely to be protected by Secure Boot?",
+  "correct": [
+   "The boot process from malware"
+  ],
+  "wrong": [
+   "The keyboard from accidental spills",
+   "The monitor from scratches and damage",
+   "The printer from paper jams and misfeeds"
+  ],
+  "ex": "Secure Boot helps prevent malware such as bootkits from loading during startup."
+ },
+ {
+  "q": "A technician is setting up a new PC and wants it to start faster by skipping some startup checks.\nWhich firmware setting might help?",
+  "correct": [
+   "Fast boot"
+  ],
+  "wrong": [
+   "Legacy USB keyboard support off",
+   "Virtualization support on",
+   "Secure Boot off"
+  ],
+  "ex": "Fast boot shortens startup by skipping some hardware checks."
+ },
+ {
+  "q": "Which of the following describes why firmware updates are sometimes needed for new hardware?",
+  "correct": [
+   "To support new parts"
+  ],
+  "wrong": [
+   "To make the case lighter in weight",
+   "To add more USB ports",
+   "To increase RAM capacity"
+  ],
+  "ex": "Firmware updates can add support for new CPUs, memory, or storage devices."
+ },
+ {
+  "q": "A teacher's classroom projector has a known bug that freezes the image. The vendor releases a fix.\nWhich of the following should be updated?",
+  "correct": [
+   "The projector's firmware"
+  ],
+  "wrong": [
+   "The teacher's email password",
+   "The school's printer paper",
+   "The classroom's light bulbs"
+  ],
+  "ex": "Devices like projectors run firmware, and updating it applies the vendor's fix."
+ },
+ {
+  "q": "A technician is explaining firmware to a new hire.\nWhich of the following devices commonly run firmware? (Choose two.)",
+  "correct": [
+   "Printers",
+   "Network switches"
+  ],
+  "wrong": [
+   "Passive patch panels",
+   "Plain Ethernet cables",
+   "Basic wall outlet plates"
+  ],
+  "ex": "Printers and network switches run firmware. Passive patch panels, plain cables, and wall plates have no electronics running software."
+ },
+ {
+  "q": "Which of the following best describes why firmware is stored on non-volatile memory?",
+  "correct": [
+   "It must survive when power is off"
+  ],
+  "wrong": [
+   "It must be erased at every shutdown",
+   "It only works while plugged into Wi-Fi",
+   "It is copied from paper at startup"
+  ],
+  "ex": "Firmware has to be available the moment the device powers on, so it's kept on non-volatile memory."
+ },
+ {
+  "q": "A PC is stuck in a reboot loop right after a failed firmware update. The motherboard has a dual-BIOS feature.\nWhich of the following could help recover the PC?",
+  "correct": [
+   "Boot from the backup firmware"
+  ],
+  "wrong": [
+   "Reinstall the web browser",
+   "Replace the monitor's video cable",
+   "Clear the printer queue"
+  ],
+  "ex": "Dual-BIOS boards keep a backup copy of the firmware that can restore a corrupted primary image."
+ }
+]

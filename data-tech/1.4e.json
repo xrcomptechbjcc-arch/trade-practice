@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A technician replaced a user's failed network cable. The user can now browse the web.\nWhich of the following should the technician do NEXT?",
+  "correct": [
+   "Check that all of the user's network tasks work"
+  ],
+  "wrong": [
+   "Close the ticket without asking the user anything",
+   "Replace the user's network adapter just in case",
+   "Form a new theory about the original problem"
+  ],
+  "ex": "Verifying full system functionality means checking that everything works, such as email, file shares, and printing, not just the one symptom."
+ },
+ {
+  "q": "Which step comes right after implementing the solution?",
+  "correct": [
+   "Verify full system functionality"
+  ],
+  "wrong": [
+   "Identify the problem from the beginning",
+   "Establish a theory of probable cause",
+   "Test the theory to determine the cause"
+  ],
+  "ex": "After the fix is implemented, the technician verifies full system functionality and implements preventive measures if applicable."
+ },
+ {
+  "q": "A technician removed malware from a laptop. The laptop now runs quickly.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Keep anti-malware updated and scanning"
+  ],
+  "wrong": [
+   "Turn off the firewall to improve speed",
+   "Disable automatic operating system updates",
+   "Give the user administrator rights for convenience"
+  ],
+  "ex": "Keeping anti-malware software updated and running scheduled scans helps prevent future infections. The other actions increase risk."
+ },
+ {
+  "q": "Which of the following BEST describes a preventive measure?",
+  "correct": [
+   "An action that stops the problem recurring"
+  ],
+  "wrong": [
+   "An action that identifies the original problem",
+   "A guess about what caused the problem",
+   "A record of the steps that were taken"
+  ],
+  "ex": "Preventive measures reduce the chance the same problem happens again."
+ },
+ {
+  "q": "A technician replaced a failed hard drive and restored the user's files from backup. The computer starts normally.\nWhich of the following should the technician verify?",
+  "correct": [
+   "The user can open their files and apps"
+  ],
+  "wrong": [
+   "The old hard drive can still be used again",
+   "The user's monitor resolution is at maximum",
+   "The computer's warranty is still fully active"
+  ],
+  "ex": "Verifying full functionality includes making sure the restored files and applications work as the user expects."
+ },
+ {
+  "q": "A technician fixed a printer that had stopped printing because of a stuck queue.\nWhich of the following are good ways to verify full functionality? (Choose two.)",
+  "correct": [
+   "Print a test page from the user's PC",
+   "Confirm other users can print too"
+  ],
+  "wrong": [
+   "Delete the printer from every computer",
+   "Turn the printer off for the rest of the day",
+   "Skip testing since the queue was cleared"
+  ],
+  "ex": "Printing a test page and confirming other users can print verify that the printer works for everyone, not just one test."
+ },
+ {
+  "q": "A laptop overheated and shut down because its vents were clogged with dust. The technician cleaned the vents, and it runs cool now.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Advise using it on hard surfaces, not beds"
+  ],
+  "wrong": [
+   "Remove the laptop's cooling fan to reduce noise",
+   "Cover the vents to keep dust out completely",
+   "Run the laptop at maximum power all the time"
+  ],
+  "ex": "Using the laptop on hard surfaces keeps air flowing through the vents. Covering the vents or removing the fan would cause overheating."
+ },
+ {
+  "q": "Which of the following describes \"verify full system functionality\"?",
+  "correct": [
+   "Confirm the whole system works"
+  ],
+  "wrong": [
+   "Confirm only the first symptom",
+   "Ask the user to describe symptoms",
+   "Test a theory about the cause"
+  ],
+  "ex": "Verifying full functionality means checking that the entire system works correctly after the fix, not just the original symptom."
+ },
+ {
+  "q": "A technician fixed a user's email by recreating her mail profile. Email is working again.\nWhich of the following should the technician ALSO check?",
+  "correct": [
+   "Her calendar and contacts still sync"
+  ],
+  "wrong": [
+   "The version of the email client",
+   "The model number of her keyboard",
+   "The resolution of her second monitor"
+  ],
+  "ex": "Recreating a mail profile can affect calendars and contacts, so checking them is part of verifying full functionality."
+ },
+ {
+  "q": "A company's server crashed after its storage filled up. The technician cleared space, and the server is running again.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Set up alerts for low disk space"
+  ],
+  "wrong": [
+   "Delete all the server's logs every hour",
+   "Turn off the server's monitoring tools",
+   "Remove the server's backup schedule"
+  ],
+  "ex": "Alerts warn staff before storage fills up again. Deleting logs or removing monitoring and backups creates new risks."
+ },
+ {
+  "q": "Which of the following is MOST likely a preventive measure after fixing a virus infection?",
+  "correct": [
+   "Training users to spot phishing"
+  ],
+  "wrong": [
+   "Asking users when the problem began",
+   "Forming a theory about the infection",
+   "Restoring the original infected files"
+  ],
+  "ex": "User training reduces the chance of future infections. The other choices belong to other steps or would bring the problem back."
+ },
+ {
+  "q": "A technician replaced a failed UPS battery for a server.\nWhich of the following are good preventive measures? (Choose two.)",
+  "correct": [
+   "Schedule regular UPS self-tests",
+   "Track the battery's replacement date"
+  ],
+  "wrong": [
+   "Unplug the UPS whenever it isn't needed",
+   "Ignore UPS warning alarms",
+   "Remove the server from the UPS"
+  ],
+  "ex": "Regular self-tests and tracking the battery's age help catch a failing battery before an outage."
+ },
+ {
+  "q": "A user's computer couldn't connect to the network because of a wrong IP setting. The technician corrected it, and the web works.\nWhich of the following should the technician check to verify full functionality?",
+  "correct": [
+   "File shares and printers also work"
+  ],
+  "wrong": [
+   "The computer's case fans are quiet",
+   "The keyboard layout is set to US",
+   "The BIOS date is correct"
+  ],
+  "ex": "Network settings affect more than web browsing, so checking file shares and printers confirms full functionality."
+ },
+ {
+  "q": "Who should usually confirm that a problem is resolved?",
+  "correct": [
+   "The user who reported it"
+  ],
+  "wrong": [
+   "Only the technician's manager",
+   "A random coworker in the office",
+   "No one, since the fix was applied"
+  ],
+  "ex": "The user who reported the problem should confirm that it is resolved and that the system meets their needs."
+ },
+ {
+  "q": "A technician installed a missing security update that fixed a browser crash.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Turn on automatic updates"
+  ],
+  "wrong": [
+   "Uninstall the web browser",
+   "Block all future updates",
+   "Disable the browser's security settings"
+  ],
+  "ex": "Automatic updates help keep software patched so known issues don't return."
+ },
+ {
+  "q": "A technician fixed a slow computer by removing unneeded startup programs. It now starts quickly.\nWhich of the following should the technician verify?",
+  "correct": [
+   "The user's work apps still start correctly"
+  ],
+  "wrong": [
+   "The computer still starts slowly for safety",
+   "All of the startup programs were reinstalled",
+   "The user's password was changed to a new one"
+  ],
+  "ex": "Removing startup programs can affect needed apps, so checking that the user's work apps still run is part of verifying full functionality."
+ },
+ {
+  "q": "Which of the following describes why verification is important?",
+  "correct": [
+   "It confirms the fix broke nothing else"
+  ],
+  "wrong": [
+   "It replaces the need for documentation",
+   "It identifies the original problem",
+   "It forms a new theory of the cause"
+  ],
+  "ex": "Verification confirms the problem is fixed and that the fix didn't break anything else."
+ },
+ {
+  "q": "A school technician replaced a classroom projector's lamp.\nWhich of the following are good verification steps? (Choose two.)",
+  "correct": [
+   "Display a lesson from the teacher's laptop",
+   "Check that the image is bright and clear"
+  ],
+  "wrong": [
+   "Remove the projector's air filter for good",
+   "Leave without testing the projector",
+   "Turn off the projector permanently"
+  ],
+  "ex": "Displaying a real lesson and checking image quality confirm the projector works for the teacher's needs."
+ },
+ {
+  "q": "A user's laptop was stolen after being left in a car. The technician has issued a replacement laptop.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Enable full disk encryption"
+  ],
+  "wrong": [
+   "Disable the laptop's password",
+   "Store passwords on a sticky note",
+   "Turn off automatic screen locking"
+  ],
+  "ex": "Full disk encryption protects data if another laptop is stolen. The other choices weaken security."
+ },
+ {
+  "q": "Which of the following is an example of implementing preventive measures?",
+  "correct": [
+   "Scheduling regular backups"
+  ],
+  "wrong": [
+   "Asking about recent changes",
+   "Testing a theory of the cause",
+   "Gathering user information"
+  ],
+  "ex": "Regular backups help prevent data loss in the future. The other actions belong to earlier steps."
+ },
+ {
+  "q": "A technician fixed a wireless network that dropped connections due to interference from a neighbor's network on the same channel.\nWhich of the following should the technician do to verify the fix?",
+  "correct": [
+   "Test connections in several areas"
+  ],
+  "wrong": [
+   "Turn off the wireless network",
+   "Change the Wi-Fi password daily",
+   "Remove every device from the network"
+  ],
+  "ex": "Testing in several areas of the building confirms the connection is stable everywhere users need it."
+ },
+ {
+  "q": "A user's printer jammed often because she used the wrong paper weight. The technician cleared the jam and loaded the correct paper.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Label the printer tray with the correct paper type"
+  ],
+  "wrong": [
+   "Remove the printer's paper tray completely for good",
+   "Tell the user to stop printing for good",
+   "Use thicker paper so jams are less likely"
+  ],
+  "ex": "A label showing the right paper type helps prevent future jams."
+ },
+ {
+  "q": "Which of the following should a technician do if verification shows the problem is NOT fully fixed?",
+  "correct": [
+   "Return to the troubleshooting process"
+  ],
+  "wrong": [
+   "Close the ticket anyway and move on to the next one",
+   "Blame the user for the issue",
+   "Skip to writing documentation"
+  ],
+  "ex": "If the problem isn't resolved, the technician goes back through the methodology, such as forming a new theory."
+ },
+ {
+  "q": "A technician fixed a laptop's Wi-Fi by updating its driver.\nWhich of the following should the technician verify? (Choose two.)",
+  "correct": [
+   "The laptop connects to the office Wi-Fi",
+   "The laptop stays connected over time"
+  ],
+  "wrong": [
+   "The laptop's keyboard has no dust",
+   "The laptop's battery is fully drained",
+   "The laptop's webcam is turned off in settings"
+  ],
+  "ex": "Checking that the laptop connects and stays connected confirms the driver update fixed the issue fully."
+ },
+ {
+  "q": "A company's website went down because a security certificate expired. The technician installed a new certificate.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Set renewal reminders before expiration"
+  ],
+  "wrong": [
+   "Remove the certificate from the website",
+   "Disable HTTPS so certificates aren't needed",
+   "Ignore browser security warnings in the future"
+  ],
+  "ex": "Reminders or automatic renewal prevent the certificate from expiring again. Removing HTTPS would weaken security."
+ },
+ {
+  "q": "Which of the following BEST describes when preventive measures are applied?",
+  "correct": [
+   "After the fix, if applicable"
+  ],
+  "wrong": [
+   "Before identifying the problem",
+   "Before forming any theory",
+   "Instead of testing the theory"
+  ],
+  "ex": "Preventive measures are implemented after the fix, when applicable, as part of verifying full system functionality."
+ },
+ {
+  "q": "A technician replaced a monitor that wouldn't turn on. The new monitor shows the desktop.\nWhich of the following should the technician ALSO verify?",
+  "correct": [
+   "The resolution and display settings"
+  ],
+  "wrong": [
+   "The old monitor can be turned on again",
+   "The user's password still works on the phone",
+   "The printer down the hall has paper"
+  ],
+  "ex": "Checking the resolution and display settings confirms the new monitor works correctly for the user."
+ },
+ {
+  "q": "A user accidentally deleted an important folder. The technician restored it from a backup.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Show how to use Recycle Bin and versions"
+  ],
+  "wrong": [
+   "Remove the user's ability to save any files",
+   "Turn off all backups to save storage space",
+   "Delete the backup so the folder isn't duplicated"
+  ],
+  "ex": "Teaching the user about the Recycle Bin and file version history helps them recover from future mistakes."
+ },
+ {
+  "q": "Which of the following is NOT typically part of verifying full system functionality?",
+  "correct": [
+   "Forming a theory"
+  ],
+  "wrong": [
+   "Testing related features",
+   "Confirming with the user",
+   "Checking for new issues"
+  ],
+  "ex": "Forming a theory happens earlier. Verification includes testing related features, confirming with the user, and checking for new issues."
+ },
+ {
+  "q": "A technician fixed a power issue on a desktop PC by replacing the power supply.\nWhich of the following are good verification steps? (Choose two.)",
+  "correct": [
+   "Run the PC under a normal workload",
+   "Check that all devices power on"
+  ],
+  "wrong": [
+   "Remove the PC's side panel for good",
+   "Unplug the PC's power cable",
+   "Skip testing to save time"
+  ],
+  "ex": "Running a normal workload and checking all devices confirm the new power supply works under real use."
+ },
+ {
+  "q": "A user's laptop kept losing data because she never saved her work to the network share. The technician recovered most files.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Set up automatic backup or sync"
+  ],
+  "wrong": [
+   "Turn off the laptop's storage",
+   "Delete the network share and its folders",
+   "Disable AutoSave in all apps"
+  ],
+  "ex": "Automatic backup or sync keeps copies of her work without relying on her memory."
+ },
+ {
+  "q": "Which of the following is an example of verifying full functionality?",
+  "correct": [
+   "Testing that all related apps work"
+  ],
+  "wrong": [
+   "Asking the user what has changed recently",
+   "Researching the knowledge base",
+   "Swapping a part to test a theory"
+  ],
+  "ex": "Testing related apps confirms the fix works fully. The other actions happen earlier in the process."
+ },
+ {
+  "q": "A technician replaced a failed network switch. Users can reach the internet again.\nWhich of the following should the technician verify?",
+  "correct": [
+   "Printers and file servers can be reached"
+  ],
+  "wrong": [
+   "Users have changed their passwords",
+   "The old switch can be reused elsewhere",
+   "Users' monitors are set to the same resolution"
+  ],
+  "ex": "Checking that printers and file servers are reachable confirms the switch replacement restored full network functionality."
+ },
+ {
+  "q": "A store's point-of-sale system lost power during a storm and corrupted its database. The technician restored the database.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Add a UPS to the system"
+  ],
+  "wrong": [
+   "Unplug the system during business",
+   "Remove the system's backups",
+   "Move the system near a window"
+  ],
+  "ex": "A UPS keeps the system running long enough to shut down safely during power loss, preventing future corruption."
+ },
+ {
+  "q": "Which of the following describes why technicians ask the user to confirm a fix?",
+  "correct": [
+   "The user knows how it should work"
+  ],
+  "wrong": [
+   "The user can form a new theory",
+   "The user writes the documentation",
+   "The user replaces failed parts"
+  ],
+  "ex": "The user uses the system daily and can confirm whether it works as expected."
+ },
+ {
+  "q": "A technician fixed a computer that had malware from a USB drive.\nWhich of the following are good preventive measures? (Choose two.)",
+  "correct": [
+   "Scan removable media before opening it",
+   "Keep anti-malware definitions updated"
+  ],
+  "wrong": [
+   "Disable anti-malware to speed up USB transfers",
+   "Plug in every USB drive found in the lot",
+   "Turn off operating system updates"
+  ],
+  "ex": "Scanning removable media and keeping definitions updated reduce the risk of another infection."
+ },
+ {
+  "q": "After fixing a user's slow laptop, the technician asks the user to open her usual apps and work for a few minutes.\nWhich of the following is the technician doing?",
+  "correct": [
+   "Verifying full system functionality"
+  ],
+  "wrong": [
+   "Identifying the problem again from the start",
+   "Testing a theory of the cause",
+   "Establishing a plan of action"
+  ],
+  "ex": "Having the user work normally checks that the system works fully, which is verification."
+ },
+ {
+  "q": "Which of the following is MOST likely to happen if a technician skips verification?",
+  "correct": [
+   "Problems may be missed or created"
+  ],
+  "wrong": [
+   "The fix will always be perfect anyway",
+   "Documentation will be faster",
+   "The theory will be retested"
+  ],
+  "ex": "Without verification, the original problem may not be fully fixed, or the fix may have caused new problems that go unnoticed."
+ },
+ {
+  "q": "A technician fixed a home router that kept rebooting because it overheated in a closed cabinet.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Move it to a ventilated spot"
+  ],
+  "wrong": [
+   "Wrap it in a cloth to protect it",
+   "Keep the cabinet tightly closed",
+   "Turn it off every few minutes"
+  ],
+  "ex": "Moving the router somewhere with airflow prevents overheating."
+ },
+ {
+  "q": "A technician recovered a database after a failed update.\nWhich of the following are good preventive measures? (Choose two.)",
+  "correct": [
+   "Back up before future updates",
+   "Test updates on a copy first"
+  ],
+  "wrong": [
+   "Apply updates during peak hours",
+   "Delete old backups right away",
+   "Skip updates forever"
+  ],
+  "ex": "Backing up and testing on a copy reduce the risk of another failed update."
+ },
+ {
+  "q": "A user's phone stopped receiving email after a password change. The technician updated the password on the phone, and email works.\nWhich of the following should the technician ALSO check?",
+  "correct": [
+   "Other accounts and apps on the phone"
+  ],
+  "wrong": [
+   "The phone's screen protector condition",
+   "The phone's ringtone volume setting",
+   "The phone's storage space"
+  ],
+  "ex": "The password change may affect other apps that use the same account, such as calendar or chat, so checking them verifies full functionality."
+ },
+ {
+  "q": "Which of the following is the BEST example of a preventive measure for hardware?",
+  "correct": [
+   "Regular cleaning of dust from PCs"
+  ],
+  "wrong": [
+   "Asking users about recent changes",
+   "Forming theories about failures",
+   "Writing the final ticket notes"
+  ],
+  "ex": "Regular cleaning helps prevent overheating and hardware failure."
+ },
+ {
+  "q": "A teacher's laptop failed to connect to the projector because of an incorrect display setting. The technician fixed the setting.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Show the teacher how to switch displays"
+  ],
+  "wrong": [
+   "Remove the projector from the classroom",
+   "Lock the teacher out of display settings",
+   "Replace the laptop every semester"
+  ],
+  "ex": "Teaching the teacher how to switch display modes helps her handle it herself next time."
+ },
+ {
+  "q": "Which of the following describes the final check that a fix worked?",
+  "correct": [
+   "The user can work normally"
+  ],
+  "wrong": [
+   "Choosing which part to replace",
+   "Asking when the problem began",
+   "Researching the error message"
+  ],
+  "ex": "The final check is making sure the user can work normally with the system."
+ },
+ {
+  "q": "A technician replaced a cracked laptop screen. The display works, but the technician has not yet tested the webcam built into the screen frame.\nWhich of the following should the technician do?",
+  "correct": [
+   "Test the webcam before closing"
+  ],
+  "wrong": [
+   "Close the ticket because the screen works",
+   "Remove the webcam to avoid testing it",
+   "Tell the user to test the webcam later"
+  ],
+  "ex": "The screen repair may have affected the webcam, so testing it is part of verifying full functionality."
+ },
+ {
+  "q": "A technician resolved a problem caused by a user installing unapproved software.\nWhich of the following are good preventive measures? (Choose two.)",
+  "correct": [
+   "Limit users' install permissions",
+   "Explain the software policy"
+  ],
+  "wrong": [
+   "Give all users admin rights",
+   "Disable the antivirus software",
+   "Remove the company's software policy"
+  ],
+  "ex": "Limiting installation rights and explaining the policy reduce the chance of the problem happening again."
+ },
+ {
+  "q": "A technician fixed an issue where a lab computer's clock was wrong, which caused sign-in errors. The motherboard's CMOS battery was replaced.\nWhich of the following should the technician verify?",
+  "correct": [
+   "Time stays correct after restarts"
+  ],
+  "wrong": [
+   "The lab's lights are on a timer",
+   "The keyboard's battery is charged",
+   "The monitor is set to 60 Hz"
+  ],
+  "ex": "Restarting and checking that the time stays correct confirms the new CMOS battery fixed the problem."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of preventive measures?",
+  "correct": [
+   "Reduce the chance of repeat issues"
+  ],
+  "wrong": [
+   "Identify the root cause of an issue",
+   "Test whether a theory is correct",
+   "Record steps taken during a fix"
+  ],
+  "ex": "Preventive measures reduce the chance that the same or similar problems happen again."
+ },
+ {
+  "q": "A technician fixed a network outage caused by someone unplugging a switch to charge a phone.\nWhich of the following is the BEST preventive measure?",
+  "correct": [
+   "Secure and label the switch's power"
+  ],
+  "wrong": [
+   "Remove the switch from the network",
+   "Tell users to charge phones elsewhere only once",
+   "Unplug the switch every night"
+  ],
+  "ex": "Securing and labeling the power connection, or using a locked cabinet, helps prevent it from being unplugged again."
+ },
+ {
+  "q": "A technician fixed a shared calendar that wasn't syncing for a sales team. She tested the fix on her own account.\nWhich of the following should she do to verify full functionality?",
+  "correct": [
+   "Have team members confirm it syncs"
+  ],
+  "wrong": [
+   "Close the ticket based on her own test only",
+   "Turn off calendar sync for the whole team",
+   "Ask the team to stop using the calendar"
+  ],
+  "ex": "The fix should be confirmed by the affected users, since their accounts and devices may behave differently from hers."
+ }
+]

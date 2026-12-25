@@ -1,0 +1,607 @@
+[
+ {
+  "q": "Which of the following BEST describes the hexadecimal number system?",
+  "correct": [
+   "Base 16, using 0–9 and A–F"
+  ],
+  "wrong": [
+   "Base 2, using only 0 and 1",
+   "Base 8, using digits 0 through 7",
+   "Base 10, using digits 0 through 9"
+  ],
+  "ex": "Hexadecimal is base 16 and uses 0–9 plus the letters A–F for the values 10–15. Base 2 is binary, base 8 is octal, and base 10 is decimal."
+ },
+ {
+  "q": "A technician is looking at a network adapter's MAC address: 3C:52:82:1A:F4:9E.\nWhich number system is used to write this address?",
+  "correct": [
+   "Hexadecimal"
+  ],
+  "wrong": [
+   "Binary notation",
+   "Octal notation",
+   "Binary-coded decimal"
+  ],
+  "ex": "MAC addresses are written as pairs of hexadecimal digits, which is why letters A–F appear. Binary uses only 0 and 1, and octal and decimal don't use letters."
+ },
+ {
+  "q": "What is the decimal value of the hexadecimal digit F?",
+  "correct": [
+   "15"
+  ],
+  "wrong": [
+   "16",
+   "6",
+   "14"
+  ],
+  "ex": "In hexadecimal, A–F stand for 10–15, so F equals 15. E is 14, and 16 would need two digits (10)."
+ },
+ {
+  "q": "A web designer sets a page background color to #FF0000.\nWhich of the following describes the FF in this color code?",
+  "correct": [
+   "The red value, set to its maximum of 255"
+  ],
+  "wrong": [
+   "The green value, at its minimum of 0",
+   "The blue value, at its maximum of 16",
+   "The brightness value, set at 100 percent"
+  ],
+  "ex": "Web color codes list red, green, and blue as pairs of hex digits. FF is the first pair (red) and equals 255, the maximum. So #FF0000 is pure red."
+ },
+ {
+  "q": "What is the decimal value of hexadecimal 1F?",
+  "correct": [
+   "31"
+  ],
+  "wrong": [
+   "25",
+   "16",
+   "115"
+  ],
+  "ex": "1F = (1 × 16) + 15 = 31."
+ },
+ {
+  "q": "A programmer sees the value 0x2A in a log file and knows the \"0x\" prefix marks a hexadecimal number.\nWhat is the decimal value?",
+  "correct": [
+   "42"
+  ],
+  "wrong": [
+   "32",
+   "210",
+   "22"
+  ],
+  "ex": "2A = (2 × 16) + 10 = 42. The 0x prefix tells you the value is hexadecimal."
+ },
+ {
+  "q": "How many binary digits does one hexadecimal digit represent?",
+  "correct": [
+   "4"
+  ],
+  "wrong": [
+   "2",
+   "8",
+   "16"
+  ],
+  "ex": "Each hex digit stands for exactly 4 bits, because 4 bits can hold 16 values (0–15). Two hex digits make one byte."
+ },
+ {
+  "q": "A student converts the binary byte 10101111 to hexadecimal by splitting it into two groups of four bits.\nWhich of the following is the correct result?",
+  "correct": [
+   "AF"
+  ],
+  "wrong": [
+   "FA",
+   "A7",
+   "9F"
+  ],
+  "ex": "1010 = A and 1111 = F, so 10101111 is AF. FA would be 11111010."
+ },
+ {
+  "q": "What is the largest value that two hexadecimal digits can represent?",
+  "correct": [
+   "FF, which equals the decimal value 255"
+  ],
+  "wrong": [
+   "99, which equals the decimal value 99",
+   "FF, which equals the decimal value 256",
+   "1F, which equals the decimal value 31"
+  ],
+  "ex": "FF is the largest two-digit hex value and equals 255, the same as the largest 8-bit binary value (11111111)."
+ },
+ {
+  "q": "A help desk technician sees the Windows error code 0x80070005 in an error message.\nWhy is this code MOST likely written in hexadecimal?",
+  "correct": [
+   "Hex shows long binary values in compact form"
+  ],
+  "wrong": [
+   "Hex is required by all error logs",
+   "Hex makes the values easier to encrypt",
+   "Hex always takes up less disk space"
+  ],
+  "ex": "Hexadecimal is a compact way to write binary values, since every 4 bits become one digit. It's not required for logs, and it isn't a form of encryption."
+ },
+ {
+  "q": "A student is learning where hexadecimal is commonly used in IT.\nWhich of the following are commonly written in hexadecimal? (Choose two.)",
+  "correct": [
+   "MAC addresses",
+   "Web color codes"
+  ],
+  "wrong": [
+   "Phone numbers",
+   "Postal codes",
+   "Price tags in a store"
+  ],
+  "ex": "MAC addresses and web color codes are both written in hex. Phone numbers, postal codes, and prices use decimal digits."
+ },
+ {
+  "q": "What is the decimal value of hexadecimal 10?",
+  "correct": [
+   "16"
+  ],
+  "wrong": [
+   "10",
+   "2",
+   "8"
+  ],
+  "ex": "Hex 10 has a 1 in the 16s place and 0 in the 1s place, so it equals 16."
+ },
+ {
+  "q": "A technician compares two memory addresses written in hex: 0x7F and 0x80.\nWhich of the following correctly describes these values?",
+  "correct": [
+   "0x80 is exactly one greater than 0x7F in value"
+  ],
+  "wrong": [
+   "0x7F is exactly one greater than 0x80",
+   "0x80 is exactly ten greater than 0x7F",
+   "The two values are equal in size"
+  ],
+  "ex": "0x7F equals 127 and 0x80 equals 128, so 0x80 is one greater. After F, the digit rolls over and carries to the next place."
+ },
+ {
+  "q": "Which of the following is NOT a valid hexadecimal digit?",
+  "correct": [
+   "G"
+  ],
+  "wrong": [
+   "A",
+   "F",
+   "9"
+  ],
+  "ex": "Hexadecimal digits are 0–9 and A–F. G is outside the range."
+ },
+ {
+  "q": "A teacher writes the decimal number 200 on the board and asks for its hexadecimal value.\nWhich of the following is correct?",
+  "correct": [
+   "C8"
+  ],
+  "wrong": [
+   "B8",
+   "8C",
+   "C0"
+  ],
+  "ex": "200 = (12 × 16) + 8, and 12 is C, so 200 is C8. C0 is 192."
+ },
+ {
+  "q": "What is the decimal value of hexadecimal A?",
+  "correct": [
+   "10"
+  ],
+  "wrong": [
+   "1",
+   "11",
+   "16"
+  ],
+  "ex": "In hexadecimal, A represents 10, B is 11, and so on up to F, which is 15."
+ },
+ {
+  "q": "A designer wants a pure white background and must choose a hex color code.\nWhich of the following codes produces white?",
+  "correct": [
+   "#FFFFFF"
+  ],
+  "wrong": [
+   "#000000",
+   "#FF0000",
+   "#0000FF"
+  ],
+  "ex": "White uses the maximum value (FF) for red, green, and blue. #000000 is black, #FF0000 is red, and #0000FF is blue."
+ },
+ {
+  "q": "A student is checking hex-to-decimal conversions.\nWhich of the following conversions are correct? (Choose two.)",
+  "correct": [
+   "3C = 60",
+   "64 = 100"
+  ],
+  "wrong": [
+   "1A = 20",
+   "B4 = 184",
+   "80 = 108"
+  ],
+  "ex": "3C = (3 × 16) + 12 = 60, and 64 = (6 × 16) + 4 = 100. 1A is 26, B4 is 180, and 80 is 128."
+ },
+ {
+  "q": "Which of the following decimal numbers equals hexadecimal FF?",
+  "correct": [
+   "255"
+  ],
+  "wrong": [
+   "256",
+   "1515",
+   "240"
+  ],
+  "ex": "FF = (15 × 16) + 15 = 255. 240 is F0."
+ },
+ {
+  "q": "An IPv6 address such as 2001:db8::1 contains letters and numbers separated by colons.\nWhich number system is used to write each group of an IPv6 address?",
+  "correct": [
+   "Hexadecimal"
+  ],
+  "wrong": [
+   "Binary-coded decimal",
+   "Octal",
+   "Binary"
+  ],
+  "ex": "IPv6 addresses are written as groups of hexadecimal digits separated by colons. IPv4 addresses use decimal."
+ },
+ {
+  "q": "What is the hexadecimal value of the binary number 1110?",
+  "correct": [
+   "E"
+  ],
+  "wrong": [
+   "C",
+   "D",
+   "F"
+  ],
+  "ex": "1110 = 8 + 4 + 2 = 14, and 14 is E in hex. C is 12, D is 13, and F is 15."
+ },
+ {
+  "q": "A student asks why hexadecimal needs letters at all.\nWhich of the following is the BEST explanation?",
+  "correct": [
+   "It needs single digits for the values 10–15"
+  ],
+  "wrong": [
+   "Letters make the values encrypted and secure",
+   "Letters are used to mark negative numbers",
+   "The letters are only used for decoration"
+  ],
+  "ex": "Base 16 needs 16 single-digit symbols. After 0–9, the letters A–F represent the values 10–15."
+ },
+ {
+  "q": "Which of the following is the hexadecimal value of decimal 16?",
+  "correct": [
+   "10"
+  ],
+  "wrong": [
+   "16",
+   "F",
+   "1F"
+  ],
+  "ex": "Decimal 16 fills the 16s place once, so it is written as 10 in hex. F is 15, and 1F is 31."
+ },
+ {
+  "q": "A technician is reading a firmware dump and needs to convert the hex byte 4B to decimal.\nWhich of the following is correct?",
+  "correct": [
+   "75"
+  ],
+  "wrong": [
+   "64",
+   "41",
+   "411"
+  ],
+  "ex": "4B = (4 × 16) + 11 = 75."
+ },
+ {
+  "q": "How many hexadecimal digits are needed to represent one byte?",
+  "correct": [
+   "2"
+  ],
+  "wrong": [
+   "1",
+   "4",
+   "8"
+  ],
+  "ex": "A byte has 8 bits, and each hex digit covers 4 bits, so one byte takes 2 hex digits (00 to FF)."
+ },
+ {
+  "q": "A web developer sees the color code #00FF00 in a style sheet.\nWhich color does this code produce?",
+  "correct": [
+   "Bright green"
+  ],
+  "wrong": [
+   "Bright red",
+   "Bright blue",
+   "Bright yellow"
+  ],
+  "ex": "The pairs are red (00), green (FF), and blue (00), so only green is at its maximum, producing bright green."
+ },
+ {
+  "q": "A student is reviewing number systems before a quiz.\nWhich of the following statements about hexadecimal are TRUE? (Choose two.)",
+  "correct": [
+   "Each digit represents 4 bits",
+   "It uses the letters A through F"
+  ],
+  "wrong": [
+   "It uses only the digits 0 and 1",
+   "Each digit represents 3 bits",
+   "It is the number system people count with"
+  ],
+  "ex": "Each hex digit equals 4 bits, and the letters A–F stand for 10–15. Binary uses only 0 and 1, octal digits represent 3 bits, and people count in decimal."
+ },
+ {
+  "q": "What is the decimal value of hexadecimal A0?",
+  "correct": [
+   "160"
+  ],
+  "wrong": [
+   "100",
+   "10",
+   "170"
+  ],
+  "ex": "A0 = (10 × 16) + 0 = 160. AA would be 170."
+ },
+ {
+  "q": "A technician is converting the binary value 11001100 to hex to enter it in a configuration tool.\nWhich of the following should the technician enter?",
+  "correct": [
+   "CC"
+  ],
+  "wrong": [
+   "C4",
+   "66",
+   "AC"
+  ],
+  "ex": "1100 = C, and the byte has two such groups, so 11001100 is CC."
+ },
+ {
+  "q": "Which of the following is the hexadecimal value of decimal 255?",
+  "correct": [
+   "FF"
+  ],
+  "wrong": [
+   "EF",
+   "FE",
+   "100"
+  ],
+  "ex": "255 = (15 × 16) + 15, which is FF. FE is 254, EF is 239, and 100 is 256."
+ },
+ {
+  "q": "A gaming forum shows an item code of 0x1A. A student says this equals 1A in decimal, or 110.\nWhich of the following is the correct decimal value?",
+  "correct": [
+   "26"
+  ],
+  "wrong": [
+   "110",
+   "16",
+   "21"
+  ],
+  "ex": "1A = (1 × 16) + 10 = 26. Hex digits must be converted using place values of 1, 16, 256, and so on."
+ },
+ {
+  "q": "What is the place value of the second digit from the right in a hexadecimal number?",
+  "correct": [
+   "16"
+  ],
+  "wrong": [
+   "10",
+   "2",
+   "8"
+  ],
+  "ex": "In base 16, place values are 1, 16, 256, and so on. The second digit from the right is the 16s place."
+ },
+ {
+  "q": "A security analyst sees a file hash written as a long string of digits 0–9 and letters a–f.\nWhich number system is the hash written in?",
+  "correct": [
+   "Hexadecimal"
+  ],
+  "wrong": [
+   "Binary",
+   "Binary-coded decimal",
+   "Octal"
+  ],
+  "ex": "Hashes are commonly shown in hexadecimal, which uses 0–9 and a–f. Binary, decimal, and octal don't use letters."
+ },
+ {
+  "q": "Which of the following hexadecimal values is the LARGEST?",
+  "correct": [
+   "9F"
+  ],
+  "wrong": [
+   "99",
+   "2F",
+   "8F"
+  ],
+  "ex": "Comparing the left digits first, 9 is the largest, and between 9F and 99, F (15) is larger than 9. So 9F (159) is largest."
+ },
+ {
+  "q": "A teacher asks students for the hexadecimal value of decimal 100.\nWhich of the following is correct?",
+  "correct": [
+   "64"
+  ],
+  "wrong": [
+   "100",
+   "A0",
+   "46"
+  ],
+  "ex": "100 = (6 × 16) + 4, so it is 64 in hex. A0 is 160."
+ },
+ {
+  "q": "A student is asked to identify valid hexadecimal values on a worksheet.\nWhich of the following are valid hexadecimal values? (Choose two.)",
+  "correct": [
+   "3E7",
+   "BEEF"
+  ],
+  "wrong": [
+   "4G2",
+   "XYZ1",
+   "9H"
+  ],
+  "ex": "Valid hex uses only 0–9 and A–F, so 3E7 and BEEF are valid. G, H, X, Y, and Z are not hex digits."
+ },
+ {
+  "q": "What is the decimal value of hexadecimal 100?",
+  "correct": [
+   "256"
+  ],
+  "wrong": [
+   "100",
+   "160",
+   "16"
+  ],
+  "ex": "Hex 100 has a 1 in the 256s place (16 × 16), so it equals 256."
+ },
+ {
+  "q": "A student needs to write the binary value 01111010 in hexadecimal.\nWhich of the following is correct?",
+  "correct": [
+   "7A"
+  ],
+  "wrong": [
+   "7B",
+   "6A",
+   "A7"
+  ],
+  "ex": "0111 = 7 and 1010 = A, so 01111010 is 7A."
+ },
+ {
+  "q": "Why is hexadecimal often used instead of binary to display memory addresses?",
+  "correct": [
+   "It is shorter and easier to read"
+  ],
+  "wrong": [
+   "It uses less electricity to store the values",
+   "It is the only format that CPUs accept",
+   "It prevents all users from changing the values"
+  ],
+  "ex": "Hex shows the same values as binary using a quarter as many digits, which makes long values easier to read. CPUs still work in binary."
+ },
+ {
+  "q": "An IT student wants to darken a web color from #8080FF to make it a deeper blue.\nWhich of the following changes would lower the red and green values?",
+  "correct": [
+   "#4040FF"
+  ],
+  "wrong": [
+   "#C0C0FF",
+   "#8080FE",
+   "#FFFFFF"
+  ],
+  "ex": "The first two pairs are red and green. Changing them from 80 (128) to 40 (64) lowers both. #C0C0FF raises them, and #8080FE only changes blue slightly."
+ },
+ {
+  "q": "What is the decimal value of hexadecimal E6?",
+  "correct": [
+   "230"
+  ],
+  "wrong": [
+   "214",
+   "236",
+   "146"
+  ],
+  "ex": "E6 = (14 × 16) + 6 = 230."
+ },
+ {
+  "q": "A network technician needs to know how many bits are in an IPv6 address written as 32 hexadecimal digits.\nWhich of the following is correct?",
+  "correct": [
+   "128 bits"
+  ],
+  "wrong": [
+   "32 bits",
+   "64 bits",
+   "256 bits"
+  ],
+  "ex": "Each hex digit is 4 bits, so 32 digits × 4 bits = 128 bits, which is the size of an IPv6 address."
+ },
+ {
+  "q": "A student is checking binary-to-hex conversions.\nWhich of the following conversions are correct? (Choose two.)",
+  "correct": [
+   "1111 = F",
+   "0011 = 3"
+  ],
+  "wrong": [
+   "1010 = B",
+   "1100 = D",
+   "1001 = 10"
+  ],
+  "ex": "1111 is 15 (F), and 0011 is 3. 1010 is A, 1100 is C, and 1001 is 9."
+ },
+ {
+  "q": "Which of the following hexadecimal digits represents the decimal value 13?",
+  "correct": [
+   "D"
+  ],
+  "wrong": [
+   "C",
+   "B",
+   "E"
+  ],
+  "ex": "Counting from A = 10: B = 11, C = 12, D = 13, E = 14."
+ },
+ {
+  "q": "A technician sees a MAC address in which one pair of hex digits is FF.\nWhat is the binary value of that pair?",
+  "correct": [
+   "11111111"
+  ],
+  "wrong": [
+   "10101010",
+   "00001111",
+   "11110000"
+  ],
+  "ex": "F is 1111, so FF is 11111111. 00001111 is 0F, and 11110000 is F0."
+ },
+ {
+  "q": "Which of the following decimal values equals hexadecimal B4?",
+  "correct": [
+   "180"
+  ],
+  "wrong": [
+   "114",
+   "164",
+   "194"
+  ],
+  "ex": "B4 = (11 × 16) + 4 = 180."
+ },
+ {
+  "q": "A developer wants to represent the decimal number 15 as a single hexadecimal digit.\nWhich of the following should the developer use?",
+  "correct": [
+   "F"
+  ],
+  "wrong": [
+   "15",
+   "E",
+   "1F"
+  ],
+  "ex": "Decimal 15 is the largest single hex digit, F. E is 14, and 1F is 31."
+ },
+ {
+  "q": "Which of the following describes the relationship between hexadecimal and binary?",
+  "correct": [
+   "Each hex digit equals four binary digits"
+  ],
+  "wrong": [
+   "Each hex digit equals one binary digit",
+   "Each hex digit equals eight binary digits",
+   "Hex and binary values can't be converted"
+  ],
+  "ex": "Because 16 = 2^4, each hex digit matches exactly four binary digits, which makes converting between them simple."
+ },
+ {
+  "q": "A student sees the color code #000000 in a website's style sheet.\nWhich color is this?",
+  "correct": [
+   "Black"
+  ],
+  "wrong": [
+   "White",
+   "Gray",
+   "Red"
+  ],
+  "ex": "All three color values (red, green, and blue) are 00, the minimum, so the color is black."
+ },
+ {
+  "q": "Which of the following is the hexadecimal value of decimal 42?",
+  "correct": [
+   "2A"
+  ],
+  "wrong": [
+   "42",
+   "24",
+   "2B"
+  ],
+  "ex": "42 = (2 × 16) + 10, and 10 is A, so 42 is 2A. 2B is 43."
+ }
+]

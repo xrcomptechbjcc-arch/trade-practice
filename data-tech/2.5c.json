@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which tool attaches an RJ45 connector to the end of an Ethernet cable?",
+  "correct": [
+   "Crimper"
+  ],
+  "wrong": [
+   "Cable tester with a remote unit",
+   "Multimeter for checking voltage",
+   "Loopback plug for testing ports"
+  ],
+  "ex": "A crimper presses the RJ45 connector's pins onto the cable's wires."
+ },
+ {
+  "q": "A technician just made a new Ethernet cable. She wants to confirm each wire is connected in the right order.\nWhich tool should she use?",
+  "correct": [
+   "A cable tester to check the new cable's wiring"
+  ],
+  "wrong": [
+   "The crimper again for a second time",
+   "A label maker for the cable's ends",
+   "A can of compressed air for the connectors"
+  ],
+  "ex": "A cable tester checks continuity and wire order (wiremap) on the finished cable."
+ },
+ {
+  "q": "Which of the following BEST describes a cable tester?",
+  "correct": [
+   "A tool that checks a cable's wiring"
+  ],
+  "wrong": [
+   "A tool that attaches connectors to cables",
+   "A tool that cuts drywall for new jacks",
+   "A tool that measures room temperature"
+  ],
+  "ex": "Cable testers verify that each wire is connected correctly and that the cable has continuity."
+ },
+ {
+  "q": "A user's new homemade patch cable works intermittently. A cable tester shows wires 3 and 6 swapped.\nWhat should the technician do?",
+  "correct": [
+   "Re-terminate the cable correctly"
+  ],
+  "wrong": [
+   "Replace the user's network card",
+   "Reinstall the operating system",
+   "Increase the switch's port speed"
+  ],
+  "ex": "Swapped wires mean the connector was crimped in the wrong order. Cutting it off and re-crimping fixes it."
+ },
+ {
+  "q": "A technician is building Ethernet patch cables from bulk cable.\nWhich tools are needed? (Choose two.)",
+  "correct": [
+   "A crimper",
+   "A cable tester"
+  ],
+  "wrong": [
+   "A torque wrench",
+   "A soldering iron for fiber",
+   "A label printer only"
+  ],
+  "ex": "The crimper attaches connectors, and the tester verifies the finished cable."
+ },
+ {
+  "q": "Which of the following does a cable tester's \"wiremap\" test show?",
+  "correct": [
+   "Each pin's connection"
+  ],
+  "wrong": [
+   "How fast the internet plan is",
+   "Which websites the firewall blocks",
+   "How much power the PC is drawing"
+  ],
+  "ex": "A wiremap test checks that each pin connects to the matching pin on the other end."
+ },
+ {
+  "q": "A technician is crimping RJ45 connectors and wants all cables to follow the same wiring standard.\nWhich standard is MOST commonly used for Ethernet?",
+  "correct": [
+   "T568B"
+  ],
+  "wrong": [
+   "RS-232",
+   "HDMI 2.1",
+   "USB-C"
+  ],
+  "ex": "T568A and T568B are the wiring standards for Ethernet. T568B is very common in the U.S."
+ },
+ {
+  "q": "Which tool is used to strip the outer jacket from twisted-pair cable before crimping?",
+  "correct": [
+   "Cable stripper"
+  ],
+  "wrong": [
+   "Loopback plug",
+   "Tone generator probe",
+   "Digital multimeter"
+  ],
+  "ex": "A cable stripper removes the outer jacket without damaging the wires. Many crimpers include one."
+ },
+ {
+  "q": "A cable tester shows an \"open\" on one wire of a long cable run.\nWhich BEST describes the problem?",
+  "correct": [
+   "One of the wires inside the cable is broken"
+  ],
+  "wrong": [
+   "The cable is too short to work",
+   "The cable is fiber, not twisted-pair copper",
+   "The cable is carrying too much network traffic"
+  ],
+  "ex": "An open means a wire has no connection end to end, often due to a break or bad termination."
+ },
+ {
+  "q": "A school technician is fixing broken classroom network cables.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Cut off the damaged connector",
+   "Crimp a new RJ45 connector"
+  ],
+  "wrong": [
+   "Wrap the broken clip with tape",
+   "Use an RJ11 connector instead",
+   "Skip testing after crimping"
+  ],
+  "ex": "Replacing the damaged connector and testing the cable restores it properly."
+ },
+ {
+  "q": "Which of the following describes a toner probe?",
+  "correct": [
+   "A tool that traces a cable's path"
+  ],
+  "wrong": [
+   "A tool that refills printer toner",
+   "A tool that crimps fiber cables",
+   "A tool that cleans dusty fans"
+  ],
+  "ex": "A tone generator and probe help find which cable runs to which jack or patch panel port."
+ },
+ {
+  "q": "A technician needs to find which patch panel port connects to a wall jack in an office.\nWhich tool is BEST?",
+  "correct": [
+   "Toner and probe"
+  ],
+  "wrong": [
+   "RJ45 crimping tool",
+   "Loopback test plug",
+   "Fiber connector cleaner"
+  ],
+  "ex": "A tone generator sends a signal down the cable, and the probe finds it at the other end."
+ },
+ {
+  "q": "Which of the following is MOST likely detected by a cable tester?",
+  "correct": [
+   "A short between two wires"
+  ],
+  "wrong": [
+   "A slow web server response",
+   "A weak Wi-Fi signal in the room",
+   "An expired user password"
+  ],
+  "ex": "Cable testers detect shorts, opens, and miswires."
+ },
+ {
+  "q": "A technician crimps a cable, but the connector pins don't pierce the wires on one side.\nWhat is the MOST likely result?",
+  "correct": [
+   "The cable won't work reliably"
+  ],
+  "wrong": [
+   "The cable will run twice as fast",
+   "The cable will charge the PC",
+   "The cable will become fiber"
+  ],
+  "ex": "Poor crimps create bad connections and failures."
+ },
+ {
+  "q": "A technician is preparing for a cabling job.\nWhich items should she bring? (Choose two.)",
+  "correct": [
+   "RJ45 connectors",
+   "A cable tester"
+  ],
+  "wrong": [
+   "HDMI video splitters",
+   "SATA data cables",
+   "VGA display adapters"
+  ],
+  "ex": "RJ45 connectors and a tester are essential for Ethernet cabling work."
+ },
+ {
+  "q": "Which of the following is the purpose of a punch-down tool?",
+  "correct": [
+   "Seating wires in a jack or panel"
+  ],
+  "wrong": [
+   "Crimping connectors on patch cords",
+   "Testing a cable's speed",
+   "Tracing a cable's path"
+  ],
+  "ex": "A punch-down tool presses wires into keystone jacks and patch panels."
+ },
+ {
+  "q": "A technician is installing a keystone jack in a wall plate.\nWhich tool is used to terminate the wires?",
+  "correct": [
+   "Punch-down tool"
+  ],
+  "wrong": [
+   "RJ45 crimping tool",
+   "Loopback test plug",
+   "Digital multimeter"
+  ],
+  "ex": "Keystone jacks are terminated with a punch-down tool."
+ },
+ {
+  "q": "Which of the following describes a loopback plug?",
+  "correct": [
+   "A plug that loops a port's signals back for testing"
+  ],
+  "wrong": [
+   "A plug that powers a laptop over USB",
+   "A plug that converts HDMI to VGA",
+   "A plug that adds Wi-Fi to a desktop"
+  ],
+  "ex": "A loopback plug sends a port's output back to its input to test the port."
+ },
+ {
+  "q": "A newly crimped cable passes the tester, but the PC still has no link.\nWhich should be checked NEXT?",
+  "correct": [
+   "The switch port and NIC"
+  ],
+  "wrong": [
+   "The cable jacket's color",
+   "The DNS server setting",
+   "The PC's browser cache"
+  ],
+  "ex": "If the cable tests good, the problem may be the switch port or the PC's NIC."
+ },
+ {
+  "q": "Which of the following describes the order of wires in a T568B connector?",
+  "correct": [
+   "A standard color order that every pin follows"
+  ],
+  "wrong": [
+   "Any order that the technician happens to prefer",
+   "Only two wires are used in total",
+   "The order changes on every single cable"
+  ],
+  "ex": "T568B defines a specific color order for each pin."
+ },
+ {
+  "q": "A technician tests a cable and gets a \"split pair\" result.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Wires are in wrong pairs",
+   "Crosstalk may occur"
+  ],
+  "wrong": [
+   "The cable is perfectly wired",
+   "The cable is actually a fiber cable",
+   "The cable needs no changes at all"
+  ],
+  "ex": "A split pair means wires from different pairs were mixed, which causes interference and errors."
+ },
+ {
+  "q": "A technician is unsure whether a network jack is live before connecting a PC.\nWhich tool can help?",
+  "correct": [
+   "A link-detecting tester"
+  ],
+  "wrong": [
+   "A label maker for the jack",
+   "A punch-down tool",
+   "An RJ45 crimping tool"
+  ],
+  "ex": "Some network testers detect whether a jack connects to an active switch port."
+ },
+ {
+  "q": "Which of the following BEST describes a crimper's job?",
+  "correct": [
+   "Attaching a connector"
+  ],
+  "wrong": [
+   "Testing a cable's wire order",
+   "Tracing a cable through a wall",
+   "Cleaning fiber connector ends"
+  ],
+  "ex": "Crimpers attach and secure connectors to cables."
+ },
+ {
+  "q": "A user brings in a cable that has a cracked RJ45 connector.\nWhich tools will the technician need to fix it?",
+  "correct": [
+   "A cable cutter, a crimper, and a new RJ45 connector"
+  ],
+  "wrong": [
+   "An HDMI adapter and a VGA cable",
+   "A fiber cleaner and an SFP module",
+   "A screwdriver and a spare SATA cable"
+  ],
+  "ex": "The technician cuts off the old connector, strips the cable, and crimps a new RJ45."
+ },
+ {
+  "q": "Which of the following describes why cable testers are used after crimping?",
+  "correct": [
+   "To verify that each wire is connected correctly"
+  ],
+  "wrong": [
+   "To add more bandwidth to the cable",
+   "To change the color of the cable jacket",
+   "To convert the copper cable to fiber"
+  ],
+  "ex": "Testing confirms the crimp is correct before the cable is used."
+ },
+ {
+  "q": "A technician is diagnosing a network problem in a classroom.\nWhich tools help find cable issues? (Choose two.)",
+  "correct": [
+   "Cable tester",
+   "Toner and probe"
+  ],
+  "wrong": [
+   "Label printer",
+   "RJ45 crimper only",
+   "Fiber cleaning pen"
+  ],
+  "ex": "Cable testers find wiring faults, and a toner and probe trace cables. A label printer marks cables, a crimper builds them, and a fiber pen cleans fiber ends."
+ },
+ {
+  "q": "A technician wants to make a 3-meter patch cable from bulk Cat 6 cable.\nWhich steps are correct? (Choose the BEST sequence.)",
+  "correct": [
+   "Strip, arrange, crimp, then test"
+  ],
+  "wrong": [
+   "Test, crimp, strip, then arrange",
+   "Crimp, strip, test, then arrange",
+   "Arrange, test, strip, then crimp"
+  ],
+  "ex": "Strip the jacket, arrange the wires in order, crimp the connector, and then test."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause a cable test failure?",
+  "correct": [
+   "Wrong wire order"
+  ],
+  "wrong": [
+   "A blue cable jacket",
+   "Labels on both ends",
+   "A brand-new cable"
+  ],
+  "ex": "Wrong wire order (miswiring) causes test failures."
+ },
+ {
+  "q": "A network installer needs to certify that new cable runs meet Cat 6 performance.\nWhich tool is MOST appropriate?",
+  "correct": [
+   "A cable certifier"
+  ],
+  "wrong": [
+   "A basic RJ45 crimper",
+   "A loopback plug",
+   "A label maker"
+  ],
+  "ex": "Cable certifiers measure performance against standards, beyond basic continuity tests."
+ },
+ {
+  "q": "Which tool is used to cut and strip Ethernet cable?",
+  "correct": [
+   "A stripper/cutter"
+  ],
+  "wrong": [
+   "A tone generator probe",
+   "A loopback test plug",
+   "A cable certifier unit"
+  ],
+  "ex": "Cutters and strippers prepare cable ends for termination."
+ },
+ {
+  "q": "A technician is making cables for a small office.\nWhich practices help ensure good cables? (Choose two.)",
+  "correct": [
+   "Follow T568B on both ends",
+   "Test every finished cable"
+  ],
+  "wrong": [
+   "Untwist the pairs several inches",
+   "Skip the strain relief boot",
+   "Mix wiring standards randomly"
+  ],
+  "ex": "Using the same standard on both ends and testing each cable prevent faults."
+ },
+ {
+  "q": "A technician finds a cable that tests fine but a PC still drops connections when the cable is moved.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A loose connector"
+  ],
+  "wrong": [
+   "A slow web browser",
+   "A dim monitor setting",
+   "A full printer queue"
+  ],
+  "ex": "An intermittent fault when the cable moves suggests a loose connector or damaged wire."
+ },
+ {
+  "q": "Which of the following describes a patch panel?",
+  "correct": [
+   "A panel where cable runs terminate"
+  ],
+  "wrong": [
+   "A panel that displays network speeds",
+   "A panel used to crimp connectors",
+   "A panel that cools servers"
+  ],
+  "ex": "Patch panels terminate cable runs so they can be connected to switches with patch cords."
+ },
+ {
+  "q": "A technician needs to connect wall jacks to a switch in a network closet.\nWhich components are typically used?",
+  "correct": [
+   "Patch panel and patch cords"
+  ],
+  "wrong": [
+   "HDMI splitter and VGA cable",
+   "SATA cable and power supply",
+   "USB hub and flash drive"
+  ],
+  "ex": "Cable runs terminate at a patch panel, and patch cords connect the panel to the switch."
+ },
+ {
+  "q": "Which of the following describes why untwisting too much cable before crimping is a problem?",
+  "correct": [
+   "It increases interference"
+  ],
+  "wrong": [
+   "It makes the cable stronger",
+   "It speeds up the connection",
+   "It converts the cable to fiber"
+  ],
+  "ex": "The twists reduce interference, so untwisting too much can cause errors."
+ },
+ {
+  "q": "A student is learning networking tools.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Crimper: attach RJ45 connectors",
+   "Cable tester: check wiring"
+  ],
+  "wrong": [
+   "Crimper: trace cables in walls",
+   "Cable tester: install Wi-Fi drivers",
+   "Punch-down: refill printer ink"
+  ],
+  "ex": "Crimpers attach connectors, and cable testers check wiring."
+ },
+ {
+  "q": "A technician is told a cable is \"crossover\" but the PC and switch don't connect.\nWhich tool can confirm the wiring?",
+  "correct": [
+   "A cable tester"
+  ],
+  "wrong": [
+   "An RJ45 crimper",
+   "A punch-down tool",
+   "A fiber cleaning pen"
+  ],
+  "ex": "A cable tester shows how the wires are mapped."
+ },
+ {
+  "q": "Which of the following is MOST likely the purpose of a strain relief boot?",
+  "correct": [
+   "Protecting the connector"
+  ],
+  "wrong": [
+   "Increasing network speed",
+   "Cooling the network switch",
+   "Testing the cable wiring"
+  ],
+  "ex": "Boots protect the connector and reduce stress on the cable."
+ },
+ {
+  "q": "A cable tester shows all pins pass, but the cable is 120 meters long.\nWhich is TRUE?",
+  "correct": [
+   "It may still fail due to length"
+  ],
+  "wrong": [
+   "It will run faster due to length",
+   "It's a fiber cable at that length",
+   "It needs no further checks"
+  ],
+  "ex": "Copper Ethernet beyond 100 meters can have problems even if continuity tests pass."
+ },
+ {
+  "q": "Which tool is MOST appropriate for testing a single network port on a computer?",
+  "correct": [
+   "Loopback plug"
+  ],
+  "wrong": [
+   "Punch-down tool",
+   "Crimper",
+   "Label maker"
+  ],
+  "ex": "A loopback plug tests whether a port can send and receive."
+ },
+ {
+  "q": "A technician is terminating cable at a patch panel.\nWhich tools are needed? (Choose two.)",
+  "correct": [
+   "Punch-down tool",
+   "Cable stripper"
+  ],
+  "wrong": [
+   "RJ45 crimper only",
+   "HDMI adapter",
+   "USB hub"
+  ],
+  "ex": "Patch panels use punch-down termination after the jacket is stripped."
+ },
+ {
+  "q": "An installer used T568A on one end and T568B on the other.\nWhich type of cable did she create?",
+  "correct": [
+   "A crossover cable"
+  ],
+  "wrong": [
+   "A fiber patch cable",
+   "A USB cable",
+   "A phone cable"
+  ],
+  "ex": "Different standards on each end make a crossover cable. Most modern ports handle either type."
+ },
+ {
+  "q": "Which of the following BEST describes \"continuity\" in cable testing?",
+  "correct": [
+   "A complete path per wire"
+  ],
+  "wrong": [
+   "The speed of the internet plan",
+   "The color of the cable jacket",
+   "The length of the cable"
+  ],
+  "ex": "Continuity means each wire forms a complete electrical path."
+ },
+ {
+  "q": "A technician needs to check whether a network outlet is wired to the correct room's switch port.\nWhich tool is MOST useful?",
+  "correct": [
+   "Toner and probe"
+  ],
+  "wrong": [
+   "RJ45 crimping tool",
+   "Loopback test plug",
+   "Fiber connector cleaner"
+  ],
+  "ex": "A toner and probe trace the cable from the outlet to the closet."
+ },
+ {
+  "q": "Which of the following is NOT a networking tool?",
+  "correct": [
+   "A stapler"
+  ],
+  "wrong": [
+   "A crimper",
+   "A cable tester",
+   "A punch-down tool"
+  ],
+  "ex": "A stapler isn't a networking tool."
+ },
+ {
+  "q": "A new technician crimps a cable without the wires reaching the end of the connector.\nWhich is the MOST likely result?",
+  "correct": [
+   "The pins won't make good contact with the wires"
+  ],
+  "wrong": [
+   "The cable will run much faster than before",
+   "The cable will become longer after crimping",
+   "The copper cable will turn into fiber"
+  ],
+  "ex": "Wires must reach the end of the connector so the pins can make contact."
+ },
+ {
+  "q": "A technician is troubleshooting a long cable run that sometimes works.\nWhich tests are helpful? (Choose two.)",
+  "correct": [
+   "Wiremap test",
+   "Run length"
+  ],
+  "wrong": [
+   "Check the PC's DNS cache",
+   "Update the printer driver",
+   "Restart the web browser"
+  ],
+  "ex": "Wiring and length checks can reveal intermittent problems."
+ },
+ {
+  "q": "Which of the following describes a \"short\" in a cable?",
+  "correct": [
+   "Two wires touching that shouldn't"
+  ],
+  "wrong": [
+   "A cable that is too short to reach",
+   "A cable that's very fast",
+   "A cable that is fiber"
+  ],
+  "ex": "A short is an unintended connection between wires."
+ },
+ {
+  "q": "A technician is crimping connectors and wants to avoid damaging the wire pairs.\nWhich practice is BEST?",
+  "correct": [
+   "Untwist only as much as needed"
+  ],
+  "wrong": [
+   "Untwist the full length of the cable",
+   "Use pliers instead of a crimper",
+   "Skip stripping the outer jacket"
+  ],
+  "ex": "Keeping pairs twisted close to the connector reduces interference."
+ },
+ {
+  "q": "A technician finished punching down a new patch panel. Before labeling, she wants to confirm every run works end to end.\nWhich tool should she use on each run?",
+  "correct": [
+   "A cable tester"
+  ],
+  "wrong": [
+   "An RJ45 crimper",
+   "A label printer",
+   "A fiber cleaning pen"
+  ],
+  "ex": "A cable tester confirms each run's wiring and continuity."
+ }
+]

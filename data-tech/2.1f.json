@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A growing company wants one central computer to store shared files and handle sign-ins for all 80 employees.\nWhich of the following device types BEST meets this need?",
+  "correct": [
+   "Server"
+  ],
+  "wrong": [
+   "E-reader with a large E Ink screen",
+   "Gaming console with online features",
+   "Smartwatch paired to a phone"
+  ],
+  "ex": "A server provides services, such as file sharing and authentication, to many users and devices on a network."
+ },
+ {
+  "q": "Which of the following BEST describes a server?",
+  "correct": [
+   "A computer that provides services to other devices"
+  ],
+  "wrong": [
+   "A handheld device for reading digital books",
+   "A wearable device that tracks your fitness",
+   "A device used only for playing games"
+  ],
+  "ex": "A server provides services, such as files, websites, email, or databases, to client devices over a network."
+ },
+ {
+  "q": "An IT manager is choosing a server for the company's main database.\nWhich of the following features improve the server's reliability? (Choose two.)",
+  "correct": [
+   "Redundant power supplies",
+   "ECC memory"
+  ],
+  "wrong": [
+   "A built-in E Ink display",
+   "A single consumer-grade fan only",
+   "A smartphone-style touchscreen"
+  ],
+  "ex": "Redundant power supplies keep the server running if one fails, and ECC memory corrects many memory errors."
+ },
+ {
+  "q": "A company's website must stay available to customers 24 hours a day.\nWhich of the following devices would MOST likely host the website?",
+  "correct": [
+   "Web server"
+  ],
+  "wrong": [
+   "Laptop",
+   "E-reader with Wi-Fi",
+   "Tablet"
+  ],
+  "ex": "Web servers are designed to run continuously and serve web pages to many visitors."
+ },
+ {
+  "q": "Which of the following describes a rack-mount server?",
+  "correct": [
+   "A server sized to fit a standard rack"
+  ],
+  "wrong": [
+   "A server small enough to fit in a pocket",
+   "A server worn on the wrist",
+   "A server built into a TV"
+  ],
+  "ex": "Rack-mount servers fit standard equipment racks, which saves space in server rooms and data centers."
+ },
+ {
+  "q": "A server's hard drive failed, but the server kept running without losing data.\nWhich of the following MOST likely made this possible?",
+  "correct": [
+   "RAID redundancy"
+  ],
+  "wrong": [
+   "A faster CPU",
+   "More RAM",
+   "A larger monitor"
+  ],
+  "ex": "RAID with redundancy (such as mirroring) keeps data available when a single drive fails."
+ },
+ {
+  "q": "Which of the following is MOST likely found in a server room?",
+  "correct": [
+   "Rack-mounted servers"
+  ],
+  "wrong": [
+   "E-readers for staff reading",
+   "Fitness trackers for staff",
+   "Tablets for visitors"
+  ],
+  "ex": "Server rooms hold rack-mounted servers, network equipment, and power and cooling systems."
+ },
+ {
+  "q": "A server must keep running during a brief power outage so it can shut down safely.\nWhich of the following should be connected?",
+  "correct": [
+   "A UPS"
+  ],
+  "wrong": [
+   "A webcam",
+   "A stylus",
+   "A game pad"
+  ],
+  "ex": "An uninterruptible power supply (UPS) provides battery power during outages so the server can keep running or shut down safely."
+ },
+ {
+  "q": "A small business is choosing services to run on its first server.\nWhich of the following are common server roles? (Choose two.)",
+  "correct": [
+   "File server",
+   "Print server"
+  ],
+  "wrong": [
+   "E-reader",
+   "Fitness tracker",
+   "Gaming headset"
+  ],
+  "ex": "File and print servers are common roles. E-readers, fitness trackers, and headsets aren't server roles."
+ },
+ {
+  "q": "An administrator manages a server in a data center from her office desk without going to the server room.\nWhich of the following BEST describes this?",
+  "correct": [
+   "Remote management"
+  ],
+  "wrong": [
+   "Local gaming",
+   "Mobile device charging",
+   "Screen casting"
+  ],
+  "ex": "Servers are often managed remotely using remote desktop, SSH, or a remote management card."
+ },
+ {
+  "q": "Which of the following is a key difference between a server and a workstation?",
+  "correct": [
+   "A server provides services to many users"
+  ],
+  "wrong": [
+   "A server is designed for one user only",
+   "A server is always smaller than a phone",
+   "A server never connects to any other network"
+  ],
+  "ex": "Servers serve many users over a network. Workstations are used by one person at a time."
+ },
+ {
+  "q": "A company's email is slow at 9 a.m. when all employees log in at once. The email server's CPU is at 100 percent.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The server is overloaded"
+  ],
+  "wrong": [
+   "The users' keyboards are failing",
+   "The users' monitors are failing",
+   "The office printer is jammed"
+  ],
+  "ex": "A CPU at 100 percent during peak use shows the server can't keep up with demand."
+ },
+ {
+  "q": "Which of the following operating systems is MOST likely installed on a server?",
+  "correct": [
+   "Windows Server"
+  ],
+  "wrong": [
+   "iPadOS",
+   "watchOS",
+   "An e-reader OS"
+  ],
+  "ex": "Windows Server and server Linux distributions run on servers. The others run on tablets, watches, and e-readers."
+ },
+ {
+  "q": "A school needs a central place to store student projects and back them up every night.\nWhich of the following BEST meets this need?",
+  "correct": [
+   "A file server with backups"
+  ],
+  "wrong": [
+   "Each student's personal tablet",
+   "Each teacher's smartphone",
+   "A classroom projector"
+  ],
+  "ex": "A file server centralizes storage and can be backed up on a schedule."
+ },
+ {
+  "q": "A technician is installing a new server in a rack.\nWhich of the following should be considered? (Choose two.)",
+  "correct": [
+   "Cooling and airflow",
+   "Power capacity"
+  ],
+  "wrong": [
+   "Monitor size",
+   "Touchscreen support",
+   "Stylus support"
+  ],
+  "ex": "Servers produce heat and draw significant power, so cooling and power capacity must be planned."
+ },
+ {
+  "q": "A company wants to run several separate servers on one physical machine to save space and power.\nWhich of the following technologies BEST supports this?",
+  "correct": [
+   "Virtualization"
+  ],
+  "wrong": [
+   "Screen mirroring",
+   "Bluetooth pairing",
+   "Airplane mode"
+  ],
+  "ex": "Virtualization lets one physical server run multiple virtual servers."
+ },
+ {
+  "q": "Which of the following describes a server's \"uptime\"?",
+  "correct": [
+   "Time it runs without stopping"
+  ],
+  "wrong": [
+   "How fast it boots up",
+   "How many users it has",
+   "How much storage it has"
+  ],
+  "ex": "Uptime measures how long a server has been running without interruption."
+ },
+ {
+  "q": "An administrator notices that a server's two power supplies are plugged into the same power strip.\nWhich of the following is the BEST improvement?",
+  "correct": [
+   "Use separate power sources"
+  ],
+  "wrong": [
+   "Unplug one power supply for good",
+   "Turn off the server at night",
+   "Remove the server's fans"
+  ],
+  "ex": "Connecting redundant power supplies to separate circuits or UPS units protects against a single power failure."
+ },
+ {
+  "q": "Which of the following describes a client in a client/server model?",
+  "correct": [
+   "A device that requests services"
+  ],
+  "wrong": [
+   "A device that only stores backups",
+   "A device that cools servers",
+   "A device that powers racks"
+  ],
+  "ex": "A client requests services, such as web pages or files, from a server."
+ },
+ {
+  "q": "Employees can't print because the print server is offline, though the printers themselves are working.\nWhich of the following BEST describes the role of the print server?",
+  "correct": [
+   "It manages print jobs for many users at once"
+  ],
+  "wrong": [
+   "It makes the paper for the printers",
+   "It replaces the toner in each printer",
+   "It powers the printers directly with electricity"
+  ],
+  "ex": "A print server manages queues and drivers so many users can share printers."
+ },
+ {
+  "q": "A company is deciding where to put a new server.\nWhich of the following locations are MOST appropriate? (Choose two.)",
+  "correct": [
+   "A locked server room",
+   "A cloud data center"
+  ],
+  "wrong": [
+   "A public lobby desk",
+   "A break room counter",
+   "An unlocked supply closet"
+  ],
+  "ex": "Servers should be in physically secure locations with proper power and cooling, such as a locked server room or a data center."
+ },
+ {
+  "q": "A server's status light turns amber, and the management software reports a failed fan.\nWhich of the following should the administrator do?",
+  "correct": [
+   "Replace the fan promptly"
+  ],
+  "wrong": [
+   "Ignore it until the server fails",
+   "Turn off the server's cooling",
+   "Remove the server's side panel"
+  ],
+  "ex": "A failed fan can lead to overheating, so it should be replaced quickly. Many servers allow hot-swapping fans."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason servers use ECC memory?",
+  "correct": [
+   "To correct memory errors"
+  ],
+  "wrong": [
+   "To speed up the CPU",
+   "To charge mobile devices",
+   "To add more storage"
+  ],
+  "ex": "ECC memory detects and corrects many memory errors, which improves server reliability."
+ },
+ {
+  "q": "A company runs its own email, file sharing, and database on one server. If the server fails, everything stops.\nWhich of the following BEST describes this risk?",
+  "correct": [
+   "A single point of failure"
+  ],
+  "wrong": [
+   "A strong backup plan",
+   "A load-balanced design",
+   "A fully redundant server cluster"
+  ],
+  "ex": "Relying on one server means its failure stops all services, which is a single point of failure."
+ },
+ {
+  "q": "Which of the following describes a \"headless\" server?",
+  "correct": [
+   "A server that has no monitor attached"
+  ],
+  "wrong": [
+   "A server that has no power supply",
+   "A server that has no network card",
+   "A server with no storage drive installed"
+  ],
+  "ex": "Headless servers run without a monitor, keyboard, or mouse and are managed remotely."
+ },
+ {
+  "q": "A web server receives so much traffic during a sale that pages load very slowly.\nWhich of the following would BEST help handle the load?",
+  "correct": [
+   "Adding servers with load balancing"
+  ],
+  "wrong": [
+   "Turning off the website during sales",
+   "Replacing users' keyboards",
+   "Adding a bigger monitor"
+  ],
+  "ex": "Load balancing spreads traffic across multiple servers so no single server is overwhelmed."
+ },
+ {
+  "q": "A technician is planning server backups.\nWhich of the following are good practices? (Choose two.)",
+  "correct": [
+   "Store a copy off-site",
+   "Test restoring from backups"
+  ],
+  "wrong": [
+   "Keep backups only on the same server",
+   "Never check whether backups work",
+   "Back up once every few years"
+  ],
+  "ex": "Off-site copies protect against local disasters, and test restores confirm backups actually work."
+ },
+ {
+  "q": "A server room's air conditioning fails on a hot day.\nWhich of the following is the MOST likely risk to the servers?",
+  "correct": [
+   "Overheating and shutdowns"
+  ],
+  "wrong": [
+   "Running out of printer paper",
+   "Losing the Wi-Fi password",
+   "Users typing more slowly"
+  ],
+  "ex": "Servers produce heat, and without cooling they can overheat and shut down or be damaged."
+ },
+ {
+  "q": "Which of the following is an example of a server role?",
+  "correct": [
+   "Database server"
+  ],
+  "wrong": [
+   "E-reader app",
+   "Fitness tracker",
+   "Wireless mouse"
+  ],
+  "ex": "A database server stores and provides access to databases for applications and users."
+ },
+ {
+  "q": "A small office of five people shares files directly between their computers without a server.\nWhich of the following BEST describes this setup?",
+  "correct": [
+   "Peer-to-peer"
+  ],
+  "wrong": [
+   "Client/server",
+   "Data center",
+   "Server cluster"
+  ],
+  "ex": "In a peer-to-peer network, computers share resources directly without a dedicated server."
+ },
+ {
+  "q": "Which of the following describes why servers often have more storage than workstations?",
+  "correct": [
+   "They hold data for many users"
+  ],
+  "wrong": [
+   "They only store one user's files",
+   "They don't use any storage",
+   "They store data on paper"
+  ],
+  "ex": "Servers centralize data for many users and applications, so they need large storage capacity."
+ },
+ {
+  "q": "An administrator wants to install updates on a busy server with as little disruption as possible.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Update during a maintenance window"
+  ],
+  "wrong": [
+   "Update during peak business hours",
+   "Never update the server at all, ever",
+   "Update without telling anyone"
+  ],
+  "ex": "Maintenance windows schedule changes when few people are using the server."
+ },
+ {
+  "q": "A company is choosing between a tower server and a rack server.\nWhich of the following are advantages of rack servers? (Choose two.)",
+  "correct": [
+   "They save space in racks",
+   "They are easier to organize in bulk"
+  ],
+  "wrong": [
+   "They fit in a pocket",
+   "They have built-in E Ink screens",
+   "They run on small coin-cell watch batteries"
+  ],
+  "ex": "Rack servers stack efficiently in racks, making it easier to manage many servers in a small space."
+ },
+ {
+  "q": "A company's file server is used by employees in three countries.\nWhich of the following BEST describes how they reach it?",
+  "correct": [
+   "Over the network"
+  ],
+  "wrong": [
+   "By plugging into it",
+   "By mailing USB drives",
+   "By using a stylus"
+  ],
+  "ex": "Users access servers over the network, including through VPNs or the internet."
+ },
+ {
+  "q": "Which of the following describes a hot-swappable component?",
+  "correct": [
+   "It can be replaced while running"
+  ],
+  "wrong": [
+   "It must be replaced only when hot",
+   "It must be cooled with ice first",
+   "It can never be replaced"
+  ],
+  "ex": "Hot-swappable parts, such as drives and fans, can be replaced without shutting down the server."
+ },
+ {
+  "q": "A data center technician needs to replace a failed drive in a running server without downtime.\nWhich server feature makes this possible?",
+  "correct": [
+   "Hot-swap drive bays"
+  ],
+  "wrong": [
+   "A front USB port",
+   "A touchscreen panel",
+   "A built-in speaker"
+  ],
+  "ex": "Hot-swap bays let technicians replace drives while the server keeps running."
+ },
+ {
+  "q": "Which of the following is NOT typically a server task?",
+  "correct": [
+   "Tracking a user's daily steps"
+  ],
+  "wrong": [
+   "Hosting a website",
+   "Storing shared files",
+   "Running a company-wide database"
+  ],
+  "ex": "Step tracking is done by wearables. Servers host websites, files, and databases."
+ },
+ {
+  "q": "A company's server stores customer payment data. Auditors ask how physical access is controlled.\nWhich of the following is the BEST control?",
+  "correct": [
+   "A locked server room with access logging"
+  ],
+  "wrong": [
+   "A sticky note on the server room door",
+   "A server placed in the lobby area",
+   "An unlocked cabinet in a busy hallway"
+  ],
+  "ex": "A locked room with logged access limits who can physically touch the server."
+ },
+ {
+  "q": "An IT team is building a small server room.\nWhich of the following should be included? (Choose two.)",
+  "correct": [
+   "Dedicated cooling",
+   "UPS power protection"
+  ],
+  "wrong": [
+   "Carpeted floors for comfort",
+   "Windows that open for fresh air",
+   "A space heater for winter"
+  ],
+  "ex": "Dedicated cooling and UPS protection keep servers running safely."
+ },
+ {
+  "q": "A developer wants a test environment that matches the production server without buying new hardware.\nWhich of the following is the BEST option?",
+  "correct": [
+   "A virtual machine"
+  ],
+  "wrong": [
+   "A second smartphone",
+   "An e-reader app",
+   "A gaming console"
+  ],
+  "ex": "A virtual machine can recreate the server's environment on existing hardware for testing."
+ },
+ {
+  "q": "Which of the following describes why servers often run 24/7?",
+  "correct": [
+   "Users and apps need constant access to them"
+  ],
+  "wrong": [
+   "Servers can't ever be turned off safely",
+   "Servers recharge users' phones during the night",
+   "Servers need bright room lights to work"
+  ],
+  "ex": "Many services, such as websites and email, must be available at all hours."
+ },
+ {
+  "q": "A company replaced its on-site file server with a cloud storage service.\nWhich of the following is MOST likely a benefit?",
+  "correct": [
+   "No server hardware to maintain"
+  ],
+  "wrong": [
+   "No internet connection is needed",
+   "Files can't be shared anymore",
+   "Backups become impossible"
+  ],
+  "ex": "With cloud storage, the provider maintains the server hardware."
+ },
+ {
+  "q": "Which of the following BEST describes a server cluster?",
+  "correct": [
+   "Servers working together as one"
+  ],
+  "wrong": [
+   "A single server with one drive",
+   "A group of e-readers in a library",
+   "A stack of printed reports"
+  ],
+  "ex": "A cluster is a group of servers that work together to provide high availability or performance."
+ },
+ {
+  "q": "An administrator receives an alert that a server's disk is 95 percent full.\nWhich of the following should be done FIRST?",
+  "correct": [
+   "Free space or add storage"
+  ],
+  "wrong": [
+   "Turn off the server's alerts",
+   "Delete the operating system",
+   "Ignore it until it is full"
+  ],
+  "ex": "Freeing space or adding storage prevents the server from running out and failing."
+ },
+ {
+  "q": "A company is choosing hardware for its main file server.\nWhich of the following features are MOST important? (Choose two.)",
+  "correct": [
+   "Redundant storage",
+   "Reliable backups"
+  ],
+  "wrong": [
+   "A large touchscreen",
+   "A webcam privacy shutter",
+   "A built-in stylus holder"
+  ],
+  "ex": "Redundant storage and backups protect shared files from loss."
+ },
+ {
+  "q": "A technician finds a server running in an office closet with no ventilation and the door closed.\nWhich of the following should she recommend?",
+  "correct": [
+   "Improve the cooling or relocate the server"
+  ],
+  "wrong": [
+   "Close the closet door more tightly each day",
+   "Cover the server with a plastic tarp",
+   "Add a space heater near the server"
+  ],
+  "ex": "Servers need airflow and cooling to avoid overheating."
+ },
+ {
+  "q": "Which of the following is MOST likely to connect a server to the network with high speed?",
+  "correct": [
+   "Wired Ethernet or fiber"
+  ],
+  "wrong": [
+   "Bluetooth headphones",
+   "An NFC tap-to-pay payment chip",
+   "Infrared remote"
+  ],
+  "ex": "Servers use wired Ethernet or fiber for fast, reliable network connections."
+ },
+ {
+  "q": "A company wants employees to sign in once and access all company servers with the same account.\nWhich of the following server roles BEST supports this?",
+  "correct": [
+   "Directory services server"
+  ],
+  "wrong": [
+   "A print server only",
+   "A multiplayer gaming server",
+   "E-reader server"
+  ],
+  "ex": "A directory services server manages user accounts and authentication across the network."
+ },
+ {
+  "q": "Which of the following describes a server's purpose compared with a client?",
+  "correct": [
+   "It answers requests"
+  ],
+  "wrong": [
+   "It only sends requests",
+   "It only plays media files",
+   "It only reads books"
+  ],
+  "ex": "Servers respond to requests from clients by providing data or services."
+ },
+ {
+  "q": "A company's main server failed overnight. A second server automatically took over, and users noticed no outage.\nWhich of the following BEST describes this setup?",
+  "correct": [
+   "Failover"
+  ],
+  "wrong": [
+   "Screen casting",
+   "Peer-to-peer file sharing",
+   "A single point of failure"
+  ],
+  "ex": "Failover automatically moves services to a standby server when the primary server fails."
+ }
+]

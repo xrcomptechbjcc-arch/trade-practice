@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A manager's monthly sales report finishes calculating, but the printer down the hall produces only blank pages.\nWhich of the following stages of the computing process is failing?",
+  "correct": [
+   "Output"
+  ],
+  "wrong": [
+   "Input of the sales figures",
+   "Processing of the report",
+   "Storage of the report file"
+  ],
+  "ex": "The report was calculated and exists, but it isn't being produced correctly on paper, so the failure is at output. Input, processing, and storage all worked."
+ },
+ {
+  "q": "Which of the following BEST describes output in computing?",
+  "correct": [
+   "Results the computer presents"
+  ],
+  "wrong": [
+   "Data the computer receives from users",
+   "Instructions the CPU carries out",
+   "Files kept on a drive for later use"
+  ],
+  "ex": "Output is any result the computer presents, such as a display, sound, or printed page. Receiving data is input, carrying out instructions is processing, and keeping files is storage."
+ },
+ {
+  "q": "A teacher connects her laptop to the classroom projector, but the students see a \"No Signal\" message on the screen. The laptop's own display works.\nWhich of the following should she check FIRST?",
+  "correct": [
+   "The video cable connection"
+  ],
+  "wrong": [
+   "The laptop's keyboard settings",
+   "The free space on the laptop's drive",
+   "The microphone volume level"
+  ],
+  "ex": "The projector is an output device that isn't receiving a signal, so the video cable between the laptop and projector is the first thing to check. The keyboard, drive space, and microphone don't affect the video output."
+ },
+ {
+  "q": "A new hire is setting up a home office.\nWhich of the following devices are output devices? (Choose two.)",
+  "correct": [
+   "Monitor",
+   "Headphones"
+  ],
+  "wrong": [
+   "Scanner",
+   "Webcam",
+   "Wireless keyboard"
+  ],
+  "ex": "A monitor shows images and headphones play sound, so both present output. A scanner, webcam, and keyboard send data into the computer, which makes them input devices."
+ },
+ {
+  "q": "A user hears no sound from her desktop speakers, although the music app shows the song playing and the time counter moving.\nWhich of the following should the technician check FIRST?",
+  "correct": [
+   "The speaker volume and connection"
+  ],
+  "wrong": [
+   "The song file's storage location",
+   "The keyboard's media key drivers",
+   "The computer's processor clock speed"
+  ],
+  "ex": "The song is playing, so the problem is with audio output. Checking the speakers' volume and connection questions the obvious first. Storage, keyboard drivers, and processor speed wouldn't stop sound from reaching the speakers."
+ },
+ {
+  "q": "A hospital wants staff to be alerted immediately when a patient's heart monitor detects a problem, even if no one is looking at the screen.\nWhich of the following outputs would BEST meet this need?",
+  "correct": [
+   "An audible alarm"
+  ],
+  "wrong": [
+   "A printed daily report",
+   "A saved data file",
+   "A weekly email summary"
+  ],
+  "ex": "An audible alarm is output that gets attention right away, even when staff aren't watching the screen. Printed reports, saved files, and weekly emails are too slow for an emergency."
+ },
+ {
+  "q": "Which of the following is an output device?",
+  "correct": [
+   "Projector"
+  ],
+  "wrong": [
+   "Barcode scanner",
+   "Microphone",
+   "Graphics tablet"
+  ],
+  "ex": "A projector displays images from the computer, so it is output. A barcode scanner, microphone, and graphics tablet all send data into the computer."
+ },
+ {
+  "q": "An architect needs large, detailed printouts of building plans that are several feet wide.\nWhich of the following output devices is BEST suited to this task?",
+  "correct": [
+   "Plotter"
+  ],
+  "wrong": [
+   "Inkjet photo printer",
+   "Document scanner",
+   "Label maker"
+  ],
+  "ex": "Plotters are output devices built for very large, precise drawings such as building plans. A photo printer and label maker print smaller items, and a scanner is an input device."
+ },
+ {
+  "q": "A customer at a self-checkout lane completes payment and receives a paper slip listing the items bought.\nWhich of the following BEST describes the paper slip?",
+  "correct": [
+   "Printed output"
+  ],
+  "wrong": [
+   "Scanned input",
+   "A processing step",
+   "Stored data"
+  ],
+  "ex": "The receipt is a physical result the system produces, which is printed output. Scanning items is input, totaling them is processing, and keeping the sales record is storage."
+ },
+ {
+  "q": "A remote worker's second monitor shows nothing, but the first monitor works. The second monitor's power light is on.\nWhich of the following should he check NEXT?",
+  "correct": [
+   "The video cable and display settings"
+  ],
+  "wrong": [
+   "The keyboard's battery level",
+   "The webcam's privacy shutter",
+   "The amount of free space on the hard drive"
+  ],
+  "ex": "The second monitor has power, so the next step is the video cable and the operating system's display settings, which control where output is sent. The keyboard, webcam, and hard drive don't affect a second display."
+ },
+ {
+  "q": "A smart home hub controls lights and appliances in a house.\nWhich of the following are outputs from the hub's system? (Choose two.)",
+  "correct": [
+   "Turning on the porch light",
+   "Playing a doorbell chime"
+  ],
+  "wrong": [
+   "Detecting motion at the door",
+   "Hearing a spoken command",
+   "Reading the room temperature"
+  ],
+  "ex": "Turning on a light and playing a chime are actions the system produces, which are outputs. Detecting motion, hearing commands, and reading temperature all collect data, which is input."
+ },
+ {
+  "q": "A visually impaired employee needs to hear the text displayed on her screen read aloud.\nWhich of the following output methods BEST meets this need?",
+  "correct": [
+   "A screen reader with audio"
+  ],
+  "wrong": [
+   "A larger computer monitor",
+   "A higher-resolution webcam",
+   "An ergonomic wireless keyboard"
+  ],
+  "ex": "A screen reader converts on-screen text into speech, providing audio output the employee can use. A monitor is visual, and a webcam and keyboard are input devices."
+ },
+ {
+  "q": "Which of the following is the BEST example of output from a smartphone?",
+  "correct": [
+   "A vibration alert for a new text message"
+  ],
+  "wrong": [
+   "A fingerprint scan to unlock the phone",
+   "A voice command spoken to call home",
+   "A photo taken with the phone's camera"
+  ],
+  "ex": "Vibrating to signal a message is a physical output. A fingerprint scan, a voice command, and taking a photo all send data into the phone, so they are input."
+ },
+ {
+  "q": "A store's digital price sign shows the old prices even though the manager updated them in the system this morning.\nWhich of the following is the MOST likely issue?",
+  "correct": [
+   "The sign has not refreshed its output"
+  ],
+  "wrong": [
+   "The manager's keyboard is faulty or broken",
+   "The barcode scanners need a good cleaning",
+   "The register's receipt paper is running low"
+  ],
+  "ex": "The prices were already updated in the system, so the problem is that the sign, an output device, hasn't refreshed to display them. The keyboard, scanners, and receipt paper don't control what the sign shows."
+ },
+ {
+  "q": "An accountant prints a spreadsheet, but several columns are cut off on the right side of the page.\nWhich of the following should she adjust to fix the output?",
+  "correct": [
+   "The page layout or the print scaling settings"
+  ],
+  "wrong": [
+   "The cell values entered in the spreadsheet",
+   "The keyboard's input language settings in Windows",
+   "The amount of RAM installed in her computer"
+  ],
+  "ex": "Columns that are cut off are a page layout issue, so adjusting orientation or scaling to fit the page fixes the printed output. The data, keyboard, and RAM aren't causing the problem."
+ },
+ {
+  "q": "A school is buying equipment for a presentation room.\nWhich of the following devices would present output to an audience? (Choose two.)",
+  "correct": [
+   "Ceiling projector",
+   "Wall speakers"
+  ],
+  "wrong": [
+   "Wireless presenter mouse",
+   "Document camera",
+   "Lapel microphone"
+  ],
+  "ex": "A projector shows images and speakers play sound, so both deliver output to the audience. The presenter mouse, document camera, and microphone all send input into the computer."
+ },
+ {
+  "q": "A graphic designer's printed brochures look much darker than they did on her monitor.\nWhich of the following BEST describes this problem?",
+  "correct": [
+   "A mismatch between the screen and printer output"
+  ],
+  "wrong": [
+   "A failure of the scanner used as input",
+   "A problem with processing the image data",
+   "A loss of image data from storage"
+  ],
+  "ex": "The monitor and printer are both output devices, and the colors don't match between them. Color calibration usually solves this. Input, processing, and storage aren't involved."
+ },
+ {
+  "q": "Which of the following describes output in the input-process-output-storage (IPOS) model?",
+  "correct": [
+   "Results are presented to the user"
+  ],
+  "wrong": [
+   "Data is entered into the computer",
+   "Data is changed by the processor",
+   "Data is kept for later retrieval"
+  ],
+  "ex": "Output is the stage where results are presented, on screen, as sound, or on paper. Entering data is input, changing it is processing, and keeping it is storage."
+ },
+ {
+  "q": "A navigation app finds a faster route and tells the driver, \"Turn left in 500 feet.\"\nWhich of the following BEST describes the spoken instruction?",
+  "correct": [
+   "Audio output"
+  ],
+  "wrong": [
+   "Voice input",
+   "Route processing",
+   "Map storage"
+  ],
+  "ex": "The spoken direction is sound the app produces for the driver, which is audio output. Finding the route was processing, and the map data is stored."
+ },
+ {
+  "q": "An office printer prints documents, but the text appears faded and streaky.\nWhich of the following should the technician check FIRST?",
+  "correct": [
+   "The toner or ink level"
+  ],
+  "wrong": [
+   "The document's file format",
+   "The user's keyboard settings",
+   "The computer's network speed"
+  ],
+  "ex": "Faded, streaky printing usually means the printer is low on toner or ink, which affects its output. File format, keyboard settings, and network speed don't cause faded print."
+ },
+ {
+  "q": "A user shares her screen during a video meeting, but the other participants see only a black window.\nWhich of the following is MOST likely the problem?",
+  "correct": [
+   "The screen-sharing output settings"
+  ],
+  "wrong": [
+   "The user's microphone input",
+   "The size of her hard drive",
+   "The amount of free space on her hard drive"
+  ],
+  "ex": "Others can't see what she is sharing, so the problem is with how her screen is being sent out, the screen-sharing output. The microphone, hard drive, and keyboard aren't involved in screen sharing."
+ },
+ {
+  "q": "A factory uses a computer to control an assembly line.\nWhich of the following are outputs from the control computer? (Choose two.)",
+  "correct": [
+   "Starting a conveyor motor",
+   "Flashing a warning light"
+  ],
+  "wrong": [
+   "Reading a temperature sensor",
+   "Scanning a part's barcode",
+   "Weighing a finished product"
+  ],
+  "ex": "Starting a motor and flashing a light are actions the computer produces, which are outputs. Reading sensors, scanning barcodes, and weighing products collect data, which is input."
+ },
+ {
+  "q": "Which of the following devices produces output that a user can feel rather than see or hear?",
+  "correct": [
+   "A game controller with vibration"
+  ],
+  "wrong": [
+   "A monitor with high brightness",
+   "A speaker with deep, rumbling bass",
+   "A printer with color ink"
+  ],
+  "ex": "Vibration (haptic feedback) is output the user feels. A monitor and a printer produce visual output, and a speaker produces sound."
+ },
+ {
+  "q": "A weather app calculates that rain is likely and shows a notification on the user's phone saying, \"Bring an umbrella.\"\nWhich of the following BEST describes the notification?",
+  "correct": [
+   "Output"
+  ],
+  "wrong": [
+   "Input",
+   "Storage",
+   "A sensor reading"
+  ],
+  "ex": "The notification is a result presented to the user, which is output. The forecast data was input, and deciding that rain is likely was processing."
+ },
+ {
+  "q": "A teacher wants students' completed essays delivered as files they can email to parents rather than on paper.\nWhich of the following output formats BEST meets this need?",
+  "correct": [
+   "A PDF document"
+  ],
+  "wrong": [
+   "A laser printout",
+   "A projector slide",
+   "A spoken summary"
+  ],
+  "ex": "A PDF is a digital output file that is easy to email. A printout is paper, a projector slide is shown only in the room, and a spoken summary can't be emailed as a document."
+ },
+ {
+  "q": "A user's monitor displays everything very large and blurry after she connected it to a new laptop.\nWhich of the following settings should she change?",
+  "correct": [
+   "The display resolution"
+  ],
+  "wrong": [
+   "The keyboard repeat rate",
+   "The microphone sensitivity",
+   "The storage drive letter"
+  ],
+  "ex": "Large, blurry images usually mean the laptop is sending the wrong resolution to the monitor. Setting the correct resolution fixes the output. The keyboard, microphone, and drive letter don't affect the display."
+ },
+ {
+  "q": "Which of the following is an output device that can also act as an input device?",
+  "correct": [
+   "Touchscreen display"
+  ],
+  "wrong": [
+   "Laser printer",
+   "Desktop computer speakers",
+   "Digital projector"
+  ],
+  "ex": "A touchscreen displays output and accepts touch input. A laser printer, speakers, and projector are output only."
+ },
+ {
+  "q": "A delivery company's routing system sends each driver's daily route to the driver's phone as a map and a list of stops.\nWhich of the following BEST describes the map and list on the driver's phone?",
+  "correct": [
+   "Output from the routing system"
+  ],
+  "wrong": [
+   "Input to the routing system",
+   "Storage for the routing system",
+   "Processing by the routing system"
+  ],
+  "ex": "The map and list are results sent to the driver, which are output. The addresses were input, and working out the route was processing."
+ },
+ {
+  "q": "A help desk technician is troubleshooting a laptop that shows no image on its built-in screen.\nWhich of the following would help confirm whether the screen is the problem? (Choose two.)",
+  "correct": [
+   "Connect an external monitor",
+   "Adjust the screen brightness"
+  ],
+  "wrong": [
+   "Replace the keyboard",
+   "Clean the webcam lens",
+   "Reinstall the touchpad's mouse driver"
+  ],
+  "ex": "Connecting an external monitor shows whether the laptop is producing output at all, and turning up the brightness rules out a screen that is simply too dim. The keyboard, webcam, and mouse are input devices and don't affect the display."
+ },
+ {
+  "q": "A security guard needs to watch live feeds from 16 cameras at once.\nWhich of the following output solutions would BEST meet this need?",
+  "correct": [
+   "A large monitor that shows a split-screen view"
+  ],
+  "wrong": [
+   "A thermal printer for printing camera snapshots",
+   "A set of speakers in the guard room",
+   "A USB microphone at the guard desk"
+  ],
+  "ex": "A large monitor with a split-screen view can display many video feeds at once. A printer, speakers, and microphone can't show live video."
+ },
+ {
+  "q": "A student prints a 10-page essay, but the printer produces the pages with random symbols instead of text.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "An incorrect printer driver"
+  ],
+  "wrong": [
+   "A broken keyboard key",
+   "A low battery in the wireless mouse",
+   "A full storage drive"
+  ],
+  "ex": "Garbled symbols usually mean the computer is using the wrong printer driver, so it sends output the printer can't interpret. The keyboard, mouse, and storage wouldn't cause this."
+ },
+ {
+  "q": "Which of the following is an example of output?",
+  "correct": [
+   "A sound played through headphones"
+  ],
+  "wrong": [
+   "A fingerprint captured by a reader",
+   "A photo taken by a webcam",
+   "A command spoken into a microphone"
+  ],
+  "ex": "Playing sound through headphones presents a result to the user, which is output. Capturing a fingerprint, a photo, or a spoken command is input."
+ },
+ {
+  "q": "A bank's ATM prints a receipt and shows the remaining balance on screen after a withdrawal.\nWhich of the following BEST describes the receipt and the on-screen balance?",
+  "correct": [
+   "Two forms of output"
+  ],
+  "wrong": [
+   "Two forms of input",
+   "Two forms of storage",
+   "Two processing steps"
+  ],
+  "ex": "Both the printed receipt and the on-screen balance present results to the customer, so both are output. Inserting the card and entering a PIN are input."
+ },
+ {
+  "q": "A presenter's slides appear on the projector, but the colors look washed out in the bright conference room.\nWhich of the following would MOST likely improve the output?",
+  "correct": [
+   "Dimming the room lights"
+  ],
+  "wrong": [
+   "Replacing the laptop's keyboard",
+   "Speaking louder into the mic",
+   "Saving the slides to the cloud"
+  ],
+  "ex": "Bright room light washes out projected images, so dimming the lights improves the projector's visible output. The keyboard, microphone, and file location don't change how the image looks."
+ },
+ {
+  "q": "A car's computer detects that the driver has drifted out of the lane.\nWhich of the following are outputs the car might produce to warn the driver? (Choose two.)",
+  "correct": [
+   "A beeping sound",
+   "A steering wheel vibration"
+  ],
+  "wrong": [
+   "A camera image of the lane",
+   "A reading from a road sensor",
+   "A signal from the turn stalk"
+  ],
+  "ex": "A beep and a vibration warn the driver, so both are output. The camera image, road sensor reading, and turn signal stalk all send data into the car's computer, which is input."
+ },
+ {
+  "q": "A medical lab needs test results sent automatically to doctors' offices as soon as they are ready.\nWhich of the following output methods BEST meets this need?",
+  "correct": [
+   "Electronic results sent directly to each doctor's inbox"
+  ],
+  "wrong": [
+   "Results printed and filed at the lab",
+   "Results stored on a local backup drive",
+   "Results shown on the lab's own monitor"
+  ],
+  "ex": "Sending results electronically to the doctors' inboxes delivers the output to the right people right away. Printing and filing, local backups, and the lab's monitor keep the results at the lab."
+ },
+ {
+  "q": "Which of the following devices is an output device used to produce physical copies of documents?",
+  "correct": [
+   "Printer"
+  ],
+  "wrong": [
+   "Scanner",
+   "Keyboard",
+   "Webcam"
+  ],
+  "ex": "A printer produces physical copies of documents, which is output. A scanner, keyboard, and webcam are input devices."
+ },
+ {
+  "q": "A user turned on \"Do Not Disturb\" on her laptop and now wonders why she no longer sees pop-up alerts for new emails.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The notification output is muted"
+  ],
+  "wrong": [
+   "The email input is turned off",
+   "The email processing has stopped",
+   "The inbox storage is full"
+  ],
+  "ex": "Do Not Disturb hides alerts, which are a form of output. Email still arrives and is processed and stored; she just isn't shown the pop-ups."
+ },
+ {
+  "q": "A shop owner wants receipts emailed to customers instead of printed, to reduce paper costs.\nWhich of the following does this change affect?",
+  "correct": [
+   "The form of the output"
+  ],
+  "wrong": [
+   "The type of data input",
+   "The way data is processed",
+   "The amount of data stored"
+  ],
+  "ex": "Emailing instead of printing changes how the receipt is delivered, which is the form of output. The sale is still entered, calculated, and saved the same way."
+ },
+ {
+  "q": "A gamer complains that his game looks choppy on his monitor, even though his graphics card is processing the frames quickly.\nWhich of the following is MOST likely limiting the visual output?",
+  "correct": [
+   "The monitor's low refresh rate"
+  ],
+  "wrong": [
+   "The keyboard's slow key response",
+   "The drive's limited free space",
+   "The headset's audio settings"
+  ],
+  "ex": "If frames are processed quickly but still look choppy, the monitor's refresh rate may be too low to show them all. The keyboard, drive, and headset don't affect how smoothly the display shows frames."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of a computer's speakers?",
+  "correct": [
+   "Providing audio output"
+  ],
+  "wrong": [
+   "Capturing audio input",
+   "Storing audio files on disk",
+   "Processing audio data"
+  ],
+  "ex": "Speakers play sound from the computer, which is audio output. Microphones capture audio input, drives store files, and processors handle data."
+ },
+ {
+  "q": "A small business owner reviews her point-of-sale system.\nWhich of the following are examples of output? (Choose two.)",
+  "correct": [
+   "The total shown on the customer display",
+   "The receipt from the receipt printer"
+  ],
+  "wrong": [
+   "The card the customer tapped on the payment reader",
+   "The barcode scanned at the counter",
+   "The quantity typed in by the cashier"
+  ],
+  "ex": "The on-screen total and the printed receipt present results, so they are output. Tapping a card, scanning a barcode, and typing a quantity all enter data into the system."
+ },
+ {
+  "q": "An office upgrades from an inkjet printer to a laser printer for printing hundreds of text pages a day.\nWhich of the following is the MAIN benefit for the office's output?",
+  "correct": [
+   "Faster, lower-cost text printing"
+  ],
+  "wrong": [
+   "Better capture of scanned paper forms",
+   "More storage for print jobs",
+   "Faster processing of documents"
+  ],
+  "ex": "Laser printers print large volumes of text quickly and usually at a lower cost per page than inkjets. Scanning is input, and printers don't add storage or speed up document processing."
+ },
+ {
+  "q": "A user's laptop shows a blank screen, but she can hear the start-up sound and the keyboard lights work.\nWhich of the following is the MOST likely area of the problem?",
+  "correct": [
+   "The display output"
+  ],
+  "wrong": [
+   "The keyboard input",
+   "The audio output",
+   "The power supply"
+  ],
+  "ex": "The laptop has power and plays sound, so the problem is limited to the display output. The keyboard and audio work, and the power supply is clearly delivering power."
+ },
+ {
+  "q": "Which of the following is an example of output from an e-reader?",
+  "correct": [
+   "Showing the page of a book"
+  ],
+  "wrong": [
+   "Tapping to turn the page",
+   "Searching the store for a title",
+   "Downloading a book over Wi-Fi"
+  ],
+  "ex": "Displaying a book page is output. Tapping to turn pages is input, searching involves processing, and downloading transfers data into the device."
+ },
+ {
+  "q": "A city's emergency system sends a text alert to every phone in an area when a flood warning is issued.\nWhich of the following BEST describes the text alert?",
+  "correct": [
+   "Output from the warning system"
+  ],
+  "wrong": [
+   "Input to the warning system",
+   "Storage by the warning system",
+   "A sensor in the warning system"
+  ],
+  "ex": "The alert is a result the warning system sends to people, which is output. River level sensors provide input, and deciding to issue a warning is processing."
+ },
+ {
+  "q": "A designer wants to show clients a physical, three-dimensional model of a new product made from a digital design.\nWhich of the following output devices would BEST meet this need?",
+  "correct": [
+   "3D printer"
+  ],
+  "wrong": [
+   "Flatbed scanner",
+   "Laser printer",
+   "Digital camera"
+  ],
+  "ex": "A 3D printer builds physical objects from digital designs, which is a form of output. A scanner and camera capture input, and a laser printer prints flat pages."
+ },
+ {
+  "q": "Which of the following output devices shows images by shining light onto a wall or screen?",
+  "correct": [
+   "Projector"
+  ],
+  "wrong": [
+   "Laser printer",
+   "Flat-panel monitor",
+   "Large-format plotter"
+  ],
+  "ex": "A projector casts the computer's image onto a wall or screen. A laser printer and plotter produce paper output, and a flat-panel monitor displays images on its own panel."
+ },
+ {
+  "q": "A call center agent's headset microphone works, and callers can hear her, but she can't hear the callers.\nWhich of the following should she check FIRST?",
+  "correct": [
+   "The headset's speaker volume"
+  ],
+  "wrong": [
+   "The microphone's mute button setting",
+   "The keyboard's function keys",
+   "The monitor's brightness level"
+  ],
+  "ex": "She can't hear callers, which is an audio output problem, so the headset's speaker volume is the first thing to check. Her microphone works, and the keyboard and monitor don't affect sound."
+ },
+ {
+  "q": "A shipping clerk's label printer prints labels, but scanners at the warehouse can't read the barcodes on them. The labels look faded.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Poor print quality on the shipping labels"
+  ],
+  "wrong": [
+   "A typo in the clerk's login password",
+   "A nearly full drive on the clerk's PC",
+   "A dim display on the clerk's monitor"
+  ],
+  "ex": "Faded barcodes are a printed output problem, so the printer's darkness setting or print head should be checked. The password, drive space, and monitor don't affect how the labels print."
+ }
+]

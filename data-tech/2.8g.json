@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a WAN?",
+  "correct": [
+   "A network that spans large geographic areas"
+  ],
+  "wrong": [
+   "A network inside one small office building",
+   "A network of devices on one desk",
+   "A Bluetooth link between a phone and headset"
+  ],
+  "ex": "A wide area network connects networks across cities, countries, or continents."
+ },
+ {
+  "q": "Which of the following is the largest example of a WAN?",
+  "correct": [
+   "The internet"
+  ],
+  "wrong": [
+   "A home Wi-Fi network",
+   "A classroom LAN segment",
+   "A Bluetooth personal network"
+  ],
+  "ex": "The internet is a global WAN made of many interconnected networks."
+ },
+ {
+  "q": "A company has offices in Atlanta, Chicago, and Denver and wants them to share one private network.\nWhich type of network connects them?",
+  "correct": [
+   "WAN"
+  ],
+  "wrong": [
+   "A single LAN",
+   "A Bluetooth PAN",
+   "A local Wi-Fi mesh"
+  ],
+  "ex": "Connecting distant sites requires a WAN."
+ },
+ {
+  "q": "Which of the following is MOST likely to provide WAN connections to businesses?",
+  "correct": [
+   "Telecom carriers and ISPs"
+  ],
+  "wrong": [
+   "Local office printer vendors",
+   "The company's own laptop users",
+   "A home's Bluetooth devices"
+  ],
+  "ex": "Organizations usually lease WAN links from carriers."
+ },
+ {
+  "q": "A student is comparing WANs to LANs.\nWhich are TRUE about WANs? (Choose two.)",
+  "correct": [
+   "They cover large areas",
+   "They often use leased links"
+  ],
+  "wrong": [
+   "They are limited to one room",
+   "They never connect to the internet",
+   "They only use Bluetooth radio"
+  ],
+  "ex": "WANs span large distances and commonly use carrier-provided links."
+ },
+ {
+  "q": "A branch office's WAN link to headquarters is 100 Mbps, while its local LAN runs at 1 Gbps.\nWhich BEST explains the difference?",
+  "correct": [
+   "WAN links are slower and costlier"
+  ],
+  "wrong": [
+   "WAN links always run faster than LANs",
+   "LAN speeds depend on satellite links",
+   "The branch's LAN has no network switches"
+  ],
+  "ex": "Long-distance links are usually slower and more expensive per Mbps than LAN links."
+ },
+ {
+  "q": "Which of the following describes a VPN used between offices?",
+  "correct": [
+   "An encrypted tunnel between offices over the internet"
+  ],
+  "wrong": [
+   "A cable joining PCs in one room",
+   "A Bluetooth link used for wireless keyboards",
+   "A printer shared on a home LAN"
+  ],
+  "ex": "Site-to-site VPNs connect offices securely over the internet."
+ },
+ {
+  "q": "A small company wants its two offices connected securely but can't afford a private leased line.\nWhich option is BEST?",
+  "correct": [
+   "A site-to-site VPN between the two offices"
+  ],
+  "wrong": [
+   "An unencrypted file share over the internet",
+   "A long Ethernet cable run between cities",
+   "A Bluetooth link between the two buildings"
+  ],
+  "ex": "A VPN creates a secure connection over the public internet at low cost."
+ },
+ {
+  "q": "Which of the following describes latency?",
+  "correct": [
+   "The delay as data travels across a network"
+  ],
+  "wrong": [
+   "Total amount of data a link can carry",
+   "Number of devices on a local network",
+   "The physical length of an Ethernet cable"
+  ],
+  "ex": "Latency is delay. WAN links usually have more latency than LANs."
+ },
+ {
+  "q": "Users in a remote office say a video call with headquarters has a noticeable delay, though the picture is clear.\nWhich BEST describes the problem?",
+  "correct": [
+   "High latency"
+  ],
+  "wrong": [
+   "Low storage capacity",
+   "Too many monitors",
+   "Missing printer drivers"
+  ],
+  "ex": "Clear video with delay points to latency rather than low bandwidth."
+ },
+ {
+  "q": "A technician is listing WAN connection types.\nWhich are WAN technologies? (Choose two.)",
+  "correct": [
+   "Fiber leased lines",
+   "MPLS circuits"
+  ],
+  "wrong": [
+   "USB hubs on desks",
+   "Bluetooth headsets",
+   "HDMI monitor cables"
+  ],
+  "ex": "Leased fiber and MPLS are common business WAN links."
+ },
+ {
+  "q": "Which of the following describes a MAN?",
+  "correct": [
+   "A network covering a city"
+  ],
+  "wrong": [
+   "A network covering one desk",
+   "A network covering a continent",
+   "A network inside one phone"
+  ],
+  "ex": "A metropolitan area network spans a city or large campus area."
+ },
+ {
+  "q": "Which of the following describes a PAN?",
+  "correct": [
+   "A network around one person"
+  ],
+  "wrong": [
+   "A network linking many cities",
+   "A network linking whole countries",
+   "A network spanning an ocean"
+  ],
+  "ex": "A personal area network, such as Bluetooth, connects devices near one person."
+ },
+ {
+  "q": "A city government connects its libraries, police stations, and offices across town with fiber.\nWhich type of network is this?",
+  "correct": [
+   "MAN"
+  ],
+  "wrong": [
+   "PAN",
+   "One-room LAN",
+   "A Bluetooth mesh"
+  ],
+  "ex": "A city-wide network is a metropolitan area network."
+ },
+ {
+  "q": "Which of the following describes bandwidth?",
+  "correct": [
+   "How much data a link can carry"
+  ],
+  "wrong": [
+   "How long data takes to arrive",
+   "How far a cable can physically run",
+   "How many users share a password"
+  ],
+  "ex": "Bandwidth is capacity, usually measured in Mbps or Gbps."
+ },
+ {
+  "q": "A company's WAN link is constantly full during the day, and file transfers between offices are slow.\nWhich is the BEST fix?",
+  "correct": [
+   "Increase the WAN bandwidth"
+  ],
+  "wrong": [
+   "Replace the users' monitors",
+   "Shorten the office patch cables",
+   "Add more desktop printers"
+  ],
+  "ex": "More bandwidth lets more data travel at once."
+ },
+ {
+  "q": "A business depends on its WAN link for cloud apps.\nWhich measures improve reliability? (Choose two.)",
+  "correct": [
+   "A backup internet connection",
+   "Links from two ISPs"
+  ],
+  "wrong": [
+   "A single cable with no backup",
+   "Turning off the router at night",
+   "Using only Bluetooth links"
+  ],
+  "ex": "Redundant links keep the business online if one fails."
+ },
+ {
+  "q": "Which of the following is MOST likely to connect a home LAN to the internet WAN?",
+  "correct": [
+   "An ISP link via a modem"
+  ],
+  "wrong": [
+   "A USB hub on the desk",
+   "A Bluetooth headset pairing",
+   "A powerline adapter alone"
+  ],
+  "ex": "The modem and ISP provide the home's WAN connection."
+ },
+ {
+  "q": "A cloud app works fine at headquarters but is slow at a branch office with the same computers.\nWhich should be checked FIRST?",
+  "correct": [
+   "The branch's WAN link"
+  ],
+  "wrong": [
+   "The branch users' monitors",
+   "The branch's keyboard layouts",
+   "The branch's printer toner"
+  ],
+  "ex": "A slow or congested WAN link affects cloud apps at that site."
+ },
+ {
+  "q": "Which of the following describes an SD-WAN?",
+  "correct": [
+   "Software-managed WAN links"
+  ],
+  "wrong": [
+   "A single LAN switch's settings",
+   "A Bluetooth pairing standard",
+   "A storage drive in a desktop"
+  ],
+  "ex": "SD-WAN centrally manages and optimizes multiple WAN links."
+ },
+ {
+  "q": "A retail chain wants to manage WAN links for 200 stores from one dashboard and route traffic over the best link.\nWhich solution fits BEST?",
+  "correct": [
+   "SD-WAN"
+  ],
+  "wrong": [
+   "Peer-to-peer file sharing",
+   "A single unmanaged switch",
+   "Bluetooth personal networks"
+  ],
+  "ex": "SD-WAN provides central control and smart routing across many sites."
+ },
+ {
+  "q": "A student is ordering networks by size.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "A WAN is larger than a LAN",
+   "A PAN is smaller than a LAN"
+  ],
+  "wrong": [
+   "A LAN is larger than a WAN",
+   "A MAN is smaller than a PAN",
+   "A PAN spans countries"
+  ],
+  "ex": "From smallest to largest: PAN, LAN, MAN, WAN."
+ },
+ {
+  "q": "Which of the following describes a leased line?",
+  "correct": [
+   "A dedicated link that is rented from a carrier"
+  ],
+  "wrong": [
+   "A Wi-Fi network that is shared with guests",
+   "A Bluetooth link to a wireless headset",
+   "A patch cable in a wiring closet"
+  ],
+  "ex": "Leased lines provide dedicated, private bandwidth between sites."
+ },
+ {
+  "q": "A hospital needs a private, guaranteed-bandwidth link between two campuses.\nWhich option is BEST?",
+  "correct": [
+   "A dedicated leased line"
+  ],
+  "wrong": [
+   "A shared public Wi-Fi hotspot",
+   "An unencrypted file transfer",
+   "A Bluetooth link between buildings"
+  ],
+  "ex": "Leased lines provide dedicated, predictable performance."
+ },
+ {
+  "q": "Which of the following is MOST likely to have the highest latency?",
+  "correct": [
+   "A geostationary satellite"
+  ],
+  "wrong": [
+   "A gigabit LAN in one building",
+   "A fiber link across town",
+   "A cable between two switches"
+  ],
+  "ex": "Signals travel to orbit and back, adding significant delay."
+ },
+ {
+  "q": "A rural office uses satellite internet. Online meetings lag, but downloads finish fine.\nWhich BEST explains this?",
+  "correct": [
+   "Satellite links have high latency"
+  ],
+  "wrong": [
+   "Satellite links can't download files",
+   "The office LAN uses too many switches",
+   "The monitors' refresh rates are low"
+  ],
+  "ex": "Satellite has high latency, which hurts real-time apps more than downloads."
+ },
+ {
+  "q": "A company is choosing a WAN link for a new branch.\nWhich factors should be considered? (Choose two.)",
+  "correct": [
+   "Bandwidth needs",
+   "Monthly cost"
+  ],
+  "wrong": [
+   "Router color",
+   "Rack mount style",
+   "Cable jacket color"
+  ],
+  "ex": "Bandwidth and cost are key WAN decisions."
+ },
+ {
+  "q": "Which of the following describes the internet's structure?",
+  "correct": [
+   "Many separate networks that are linked together"
+  ],
+  "wrong": [
+   "One single server located in one country",
+   "A single LAN owned by one company",
+   "A Bluetooth network made up of phones"
+  ],
+  "ex": "The internet is a network of networks."
+ },
+ {
+  "q": "Employees working from home need secure access to files at the office.\nWhich solution is BEST?",
+  "correct": [
+   "A remote access VPN"
+  ],
+  "wrong": [
+   "Emailing files unencrypted",
+   "Leaving the office server open",
+   "Sharing passwords by text"
+  ],
+  "ex": "Remote access VPNs securely connect users to the office network."
+ },
+ {
+  "q": "Which of the following BEST describes jitter?",
+  "correct": [
+   "Variation in delay"
+  ],
+  "wrong": [
+   "Total link capacity",
+   "Distance of a cable run",
+   "Number of users online now"
+  ],
+  "ex": "Jitter is uneven delay, which causes choppy voice and video."
+ },
+ {
+  "q": "A VoIP call between offices sounds choppy, with words cutting in and out.\nWhich issue is MOST likely?",
+  "correct": [
+   "Jitter or packet loss"
+  ],
+  "wrong": [
+   "Too much storage space",
+   "A monitor resolution issue",
+   "A missing printer driver"
+  ],
+  "ex": "Jitter and packet loss disrupt real-time audio."
+ },
+ {
+  "q": "A technician is troubleshooting a slow WAN.\nWhich measurements are useful? (Choose two.)",
+  "correct": [
+   "Latency",
+   "Bandwidth use"
+  ],
+  "wrong": [
+   "Disk space",
+   "CPU temperature",
+   "Printer pages per minute"
+  ],
+  "ex": "Latency and bandwidth use show WAN performance."
+ },
+ {
+  "q": "Which of the following describes the role of an ISP?",
+  "correct": [
+   "Providing access to the internet"
+  ],
+  "wrong": [
+   "Manufacturing desktop computers",
+   "Writing word processing software",
+   "Repairing printers on site"
+  ],
+  "ex": "Internet service providers connect customers to the internet."
+ },
+ {
+  "q": "A company moves its servers to a cloud provider in another state.\nWhich network now carries users' traffic to those servers?",
+  "correct": [
+   "The WAN and internet"
+  ],
+  "wrong": [
+   "Only the office LAN",
+   "Only Bluetooth links",
+   "Only USB cables"
+  ],
+  "ex": "Cloud services are reached over WAN and internet links."
+ },
+ {
+  "q": "Which of the following is NOT a WAN?",
+  "correct": [
+   "A home Wi-Fi network"
+  ],
+  "wrong": [
+   "The internet",
+   "A company network across states",
+   "A bank's network between countries"
+  ],
+  "ex": "A home Wi-Fi network is a LAN."
+ },
+ {
+  "q": "A business's single internet connection fails, and every office loses access to cloud apps.\nWhich weakness does this show?",
+  "correct": [
+   "A single point of failure"
+  ],
+  "wrong": [
+   "Too much link redundancy",
+   "Too many backup lines",
+   "Too many cloud providers used"
+  ],
+  "ex": "One link without backup is a single point of failure."
+ },
+ {
+  "q": "Which of the following describes MPLS?",
+  "correct": [
+   "A carrier business WAN"
+  ],
+  "wrong": [
+   "A home Wi-Fi security standard",
+   "A type of Bluetooth headset",
+   "A printer sharing protocol"
+  ],
+  "ex": "MPLS is a carrier service used to connect business sites with managed performance."
+ },
+ {
+  "q": "A school district connects 15 schools across a county.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "It's a WAN or MAN",
+   "Links may be leased"
+  ],
+  "wrong": [
+   "It's a single PAN",
+   "It needs no routers at all",
+   "It runs only on Bluetooth"
+  ],
+  "ex": "Multi-site networks across a county are WANs or MANs, often using leased links."
+ },
+ {
+  "q": "A company wants to know how long data takes to reach a branch server.\nWhich command is BEST for checking round-trip time?",
+  "correct": [
+   "ping"
+  ],
+  "wrong": [
+   "ipconfig",
+   "nslookup",
+   "netstat"
+  ],
+  "ex": "ping reports round-trip time, showing latency."
+ },
+ {
+  "q": "Which of the following describes a hop in a WAN path?",
+  "correct": [
+   "Each router that the data passes through"
+  ],
+  "wrong": [
+   "Each user that logs in each day",
+   "Each printer that is on the LAN",
+   "Each switch port on a user's desk"
+  ],
+  "ex": "Each router along the path counts as a hop."
+ },
+ {
+  "q": "A technician wants to see each router between the office and a remote server.\nWhich command is BEST?",
+  "correct": [
+   "tracert"
+  ],
+  "wrong": [
+   "ipconfig /all",
+   "nslookup",
+   "netstat -an"
+  ],
+  "ex": "tracert lists each hop along a path."
+ },
+ {
+  "q": "Which of the following BEST describes WAN cost compared to LAN cost?",
+  "correct": [
+   "WAN bandwidth costs more"
+  ],
+  "wrong": [
+   "WAN bandwidth is always free",
+   "LAN links are leased monthly",
+   "LANs need carrier contracts"
+  ],
+  "ex": "Long-distance bandwidth is usually leased and costs more."
+ },
+ {
+  "q": "A company is connecting remote workers.\nWhich are suitable WAN access methods? (Choose two.)",
+  "correct": [
+   "Broadband with VPN",
+   "Cellular with VPN"
+  ],
+  "wrong": [
+   "Bluetooth to the office",
+   "An unsecured FTP server",
+   "Direct USB to a server"
+  ],
+  "ex": "Broadband or cellular with a VPN provides secure remote access."
+ },
+ {
+  "q": "A remote clinic needs internet where no cable or fiber exists, but cellular coverage is strong.\nWhich option is BEST?",
+  "correct": [
+   "A cellular (4G/5G) WAN link"
+  ],
+  "wrong": [
+   "A long Ethernet cable from the city",
+   "A Bluetooth link to a tower",
+   "An unpowered patch panel"
+  ],
+  "ex": "Cellular WAN links work where wired service isn't available."
+ },
+ {
+  "q": "Which of the following describes the purpose of a WAN?",
+  "correct": [
+   "Connecting networks that are far apart from each other"
+  ],
+  "wrong": [
+   "Connecting a keyboard to a PC",
+   "Connecting a monitor to a laptop",
+   "Connecting a USB printer to a laptop"
+  ],
+  "ex": "WANs connect networks across large distances."
+ },
+ {
+  "q": "A global company's offices in London and Tokyo share data over a private network.\nWhich type of network is this?",
+  "correct": [
+   "WAN"
+  ],
+  "wrong": [
+   "LAN",
+   "PAN",
+   "One-floor WLAN"
+  ],
+  "ex": "Networks spanning continents are WANs."
+ },
+ {
+  "q": "Which of the following is MOST likely to cross an ocean?",
+  "correct": [
+   "Undersea fiber cable"
+  ],
+  "wrong": [
+   "A Cat 6 patch cable",
+   "A Bluetooth radio link",
+   "A USB extension cable"
+  ],
+  "ex": "Undersea fiber cables carry most intercontinental internet traffic."
+ },
+ {
+  "q": "A company's WAN bill is high, and most traffic between offices is large nightly backups.\nWhich change would MOST likely reduce WAN usage?",
+  "correct": [
+   "Send only changed data"
+  ],
+  "wrong": [
+   "Buy faster office PCs",
+   "Add more desktop printers",
+   "Use longer patch cables"
+  ],
+  "ex": "Incremental backups send only changes, reducing WAN traffic."
+ },
+ {
+  "q": "Which of the following describes a WAN's typical ownership?",
+  "correct": [
+   "Links are leased from carriers"
+  ],
+  "wrong": [
+   "Every cable is owned by one user",
+   "Each PC owns its own WAN link",
+   "Bluetooth makers own all links"
+  ],
+  "ex": "Most organizations lease WAN links rather than owning long-distance cables."
+ },
+ {
+  "q": "A company's branch connects to headquarters, and users say it feels slow only for large file copies.\nWhich is the MOST likely limit?",
+  "correct": [
+   "WAN bandwidth"
+  ],
+  "wrong": [
+   "Monitor resolution",
+   "Keyboard response",
+   "Printer memory"
+  ],
+  "ex": "Large transfers are limited by the WAN link's bandwidth."
+ }
+]

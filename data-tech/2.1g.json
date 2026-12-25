@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A family wants a device that connects to their TV for playing video games and streaming movies.\nWhich of the following devices BEST meets this need?",
+  "correct": [
+   "Gaming console"
+  ],
+  "wrong": [
+   "Rack-mounted file server with RAID",
+   "Network switch with 24 Ethernet ports",
+   "E-reader with a black-and-white screen"
+  ],
+  "ex": "A gaming console connects to a TV, plays games, and usually runs streaming apps."
+ },
+ {
+  "q": "Which of the following BEST describes a gaming console?",
+  "correct": [
+   "A device built mainly for playing video games"
+  ],
+  "wrong": [
+   "A server that stores files for an office",
+   "A device built mainly for reading books",
+   "A router that connects separate networks together"
+  ],
+  "ex": "Gaming consoles are computers designed mainly to play video games, often with media apps as well."
+ },
+ {
+  "q": "A gamer notices lag during online matches on Wi-Fi. His console is in the same room as the router.\nWhich of the following would MOST likely improve the connection?",
+  "correct": [
+   "A wired Ethernet connection to the router"
+  ],
+  "wrong": [
+   "A larger TV with more inputs",
+   "A controller with more buttons",
+   "A second game disc for the console"
+  ],
+  "ex": "A wired Ethernet connection is usually faster and more stable than Wi-Fi, reducing lag in online games."
+ },
+ {
+  "q": "A parent is setting up a new console for a young child.\nWhich of the following should the parent configure? (Choose two.)",
+  "correct": [
+   "Parental controls",
+   "Spending limits"
+  ],
+  "wrong": [
+   "Developer debug mode",
+   "Open network ports for everyone",
+   "Disabled system updates"
+  ],
+  "ex": "Parental controls limit content and play time, and spending limits prevent unexpected purchases."
+ },
+ {
+  "q": "Which of the following ports MOST commonly connects a modern console to a TV?",
+  "correct": [
+   "HDMI"
+  ],
+  "wrong": [
+   "VGA",
+   "RJ11",
+   "PS/2 keyboard port"
+  ],
+  "ex": "Modern consoles send audio and video to TVs over HDMI."
+ },
+ {
+  "q": "A console shows a message that a new game can't be installed because there isn't enough space.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Delete old games or add storage"
+  ],
+  "wrong": [
+   "Replace the game controller's battery",
+   "Lower the TV's resolution setting",
+   "Turn off Wi-Fi on the console"
+  ],
+  "ex": "Freeing space or adding approved external storage gives room for the new game."
+ },
+ {
+  "q": "Which of the following components does a gaming console rely on MOST for graphics?",
+  "correct": [
+   "GPU"
+  ],
+  "wrong": [
+   "NIC",
+   "PSU fan",
+   "Optical drive"
+  ],
+  "ex": "The GPU renders the game's graphics. The NIC handles networking, and the optical drive reads discs."
+ },
+ {
+  "q": "A gamer's wireless controller stops responding during play. The console and TV still work.\nWhich of the following should he check FIRST?",
+  "correct": [
+   "The controller's battery"
+  ],
+  "wrong": [
+   "The console's hard drive",
+   "The TV's HDMI port",
+   "The router's firmware"
+  ],
+  "ex": "Questioning the obvious, a dead controller battery is the most common cause."
+ },
+ {
+  "q": "A teenager wants to play online with friends, but the console shows \"Strict NAT\" and can't join some games.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Router port blocking"
+  ],
+  "wrong": [
+   "A cracked TV screen",
+   "A low controller battery",
+   "Outdated controller firmware"
+  ],
+  "ex": "A strict NAT type means the router is limiting incoming connections. Changing router settings, such as enabling UPnP, may help."
+ },
+ {
+  "q": "Which of the following describes why consoles receive system updates?",
+  "correct": [
+   "To fix bugs and add important security fixes"
+  ],
+  "wrong": [
+   "To make the TV screen physically larger",
+   "To remove all of the installed games",
+   "To reset every user account on it"
+  ],
+  "ex": "Updates fix bugs, patch security issues, and add features."
+ },
+ {
+  "q": "A gaming console is overheating and shutting down.\nWhich of the following actions would help? (Choose two.)",
+  "correct": [
+   "Give it space for airflow",
+   "Clean dust from the vents"
+  ],
+  "wrong": [
+   "Wrap it in a blanket",
+   "Place it in a closed cabinet",
+   "Put it on top of a heater"
+  ],
+  "ex": "Consoles need airflow to stay cool. Clearing dust and leaving space around them prevents overheating."
+ },
+ {
+  "q": "A family's console streams movies slowly while other devices are downloading large files.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The internet bandwidth is shared"
+  ],
+  "wrong": [
+   "The console's controller is broken",
+   "The TV's speakers are too loud",
+   "The console's disc drive is full"
+  ],
+  "ex": "All devices share the home's internet bandwidth, so heavy downloads can slow streaming."
+ },
+ {
+  "q": "Which of the following is a common way games are delivered to modern consoles?",
+  "correct": [
+   "Digital download"
+  ],
+  "wrong": [
+   "Paper printouts",
+   "Tape backups",
+   "Fax transmission"
+  ],
+  "ex": "Many games are downloaded from the console's online store. Some are also sold on discs."
+ },
+ {
+  "q": "A gamer's account was used to buy items without his permission.\nWhich of the following would BEST protect the account?",
+  "correct": [
+   "Enable multifactor authentication on the account"
+  ],
+  "wrong": [
+   "Share the password with friends",
+   "Turn off all account security alerts",
+   "Use the same password everywhere"
+  ],
+  "ex": "MFA requires a second factor, making it harder for someone to use a stolen password."
+ },
+ {
+  "q": "Which of the following describes a handheld gaming console?",
+  "correct": [
+   "A portable, battery-powered game device"
+  ],
+  "wrong": [
+   "A rack server used for game hosting",
+   "A TV with no inputs or outputs at all",
+   "A router that only connects to consoles"
+  ],
+  "ex": "Handheld consoles have a built-in screen and battery, so they can be played anywhere."
+ },
+ {
+  "q": "A school wants to use gaming consoles for an esports club.\nWhich of the following is the MOST important network consideration?",
+  "correct": [
+   "Stable, low latency"
+  ],
+  "wrong": [
+   "The color of the controllers",
+   "The size of the game boxes",
+   "The TV brand used in class"
+  ],
+  "ex": "Competitive online gaming needs stable, low-latency connections."
+ },
+ {
+  "q": "A user is setting up a console's network connection.\nWhich of the following connection types are common? (Choose two.)",
+  "correct": [
+   "Wi-Fi",
+   "Ethernet"
+  ],
+  "wrong": [
+   "Fiber SFP+",
+   "Serial RS-232",
+   "Coaxial cable directly"
+  ],
+  "ex": "Consoles usually connect over Wi-Fi or Ethernet."
+ },
+ {
+  "q": "A console's picture looks stretched on a new 4K TV.\nWhich of the following should the user check?",
+  "correct": [
+   "The console's video output settings"
+  ],
+  "wrong": [
+   "The game controller's battery level",
+   "The console's online account password",
+   "The router's wireless channel number"
+  ],
+  "ex": "Wrong resolution or aspect ratio settings can stretch the picture. Matching the console's output to the TV fixes it."
+ },
+ {
+  "q": "Which of the following is MOST likely a console's storage type today?",
+  "correct": [
+   "SSD"
+  ],
+  "wrong": [
+   "Floppy disk",
+   "Magnetic tape",
+   "Punch card"
+  ],
+  "ex": "Modern consoles use SSDs for fast game loading."
+ },
+ {
+  "q": "A gamer wants to use a headset to talk with teammates during online matches.\nWhich of the following does the headset provide?",
+  "correct": [
+   "Audio input and output"
+  ],
+  "wrong": [
+   "Video output only",
+   "Network routing between consoles",
+   "Power to the console"
+  ],
+  "ex": "A headset's microphone provides audio input, and its speakers provide audio output."
+ },
+ {
+  "q": "Which of the following describes cloud gaming?",
+  "correct": [
+   "Games run on remote servers and stream to you"
+  ],
+  "wrong": [
+   "Games run only from a local disc drive",
+   "Games are printed and played on paper",
+   "Games require no internet connection at all"
+  ],
+  "ex": "In cloud gaming, games run on remote servers and video is streamed to the player's device."
+ },
+ {
+  "q": "A console gamer's downloads are very slow, but other devices download quickly on the same network.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "The network link"
+  ],
+  "wrong": [
+   "The TV's color settings",
+   "The controller's vibration",
+   "The HDMI cable length used"
+  ],
+  "ex": "Since other devices are fast, the console's own connection is the most likely issue."
+ },
+ {
+  "q": "A technician is explaining what a gaming console has in common with a PC.\nWhich components do both typically have? (Choose two.)",
+  "correct": [
+   "CPU",
+   "GPU"
+  ],
+  "wrong": [
+   "E Ink display",
+   "Server rack rails",
+   "SIM card tray"
+  ],
+  "ex": "Consoles and PCs both have CPUs and GPUs. They don't use E Ink screens, rack rails, or SIM trays."
+ },
+ {
+  "q": "A parent wants to limit how many hours a child can play each day.\nWhich feature should be configured?",
+  "correct": [
+   "Screen time limits"
+  ],
+  "wrong": [
+   "Network port forwarding",
+   "Developer mode settings",
+   "HDMI output resolution"
+  ],
+  "ex": "Screen time limits in parental controls restrict daily play time."
+ },
+ {
+  "q": "Which of the following describes why consoles are considered specialized computers?",
+  "correct": [
+   "They are built mainly for gaming"
+  ],
+  "wrong": [
+   "They can't connect to any display",
+   "They have no processor inside",
+   "They are only used by servers"
+  ],
+  "ex": "Consoles are computers with hardware and software focused on gaming."
+ },
+ {
+  "q": "A gamer's console makes a loud grinding noise when reading a disc.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A mechanical problem with the disc drive"
+  ],
+  "wrong": [
+   "A weak Wi-Fi signal in the home",
+   "A low TV volume setting in the room",
+   "An expired online membership for the console"
+  ],
+  "ex": "Grinding while reading discs points to a mechanical problem with the disc drive or a damaged disc."
+ },
+ {
+  "q": "Which of the following is MOST likely required to play online multiplayer games on many consoles?",
+  "correct": [
+   "An internet connection and account"
+  ],
+  "wrong": [
+   "A tape drive and backup software",
+   "A server rack and a 48-port patch panel",
+   "A fax line and dial tone"
+  ],
+  "ex": "Online play requires an internet connection and usually an online account or membership."
+ },
+ {
+  "q": "A gamer wants to stream his gameplay live to viewers online.\nWhich of the following is MOST important?",
+  "correct": [
+   "Good upload speed"
+  ],
+  "wrong": [
+   "A larger TV",
+   "A wireless controller",
+   "A louder headset"
+  ],
+  "ex": "Live streaming sends video from the gamer to the internet, so upload speed matters most."
+ },
+ {
+  "q": "A console owner is worried about account security.\nWhich of the following are good practices? (Choose two.)",
+  "correct": [
+   "Use a strong, unique password",
+   "Turn on two-step verification"
+  ],
+  "wrong": [
+   "Share the account with strangers",
+   "Click links in unsolicited messages",
+   "Save the password on a sticky note"
+  ],
+  "ex": "A strong, unique password and two-step verification protect the account."
+ },
+ {
+  "q": "A console's game crashes every time a certain level loads, but other games work. An update is available for that game.\nWhich of the following should the gamer do FIRST?",
+  "correct": [
+   "Install the game update"
+  ],
+  "wrong": [
+   "Replace the console's GPU",
+   "Buy a new TV",
+   "Reset the home router"
+  ],
+  "ex": "A game-specific crash often has a known fix in an update."
+ },
+ {
+  "q": "Which of the following describes a console's controller?",
+  "correct": [
+   "An input device"
+  ],
+  "wrong": [
+   "An output device only",
+   "A storage device",
+   "A network router"
+  ],
+  "ex": "A controller sends the player's actions to the console, which is input. Some also vibrate as output."
+ },
+ {
+  "q": "A dorm room has many devices on the same Wi-Fi, and a student's console games lag at night.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Network congestion"
+  ],
+  "wrong": [
+   "A broken TV stand",
+   "A low controller battery",
+   "Low controller volume"
+  ],
+  "ex": "Many devices using the network at once can cause congestion and lag."
+ },
+ {
+  "q": "Which of the following BEST describes backward compatibility on a console?",
+  "correct": [
+   "It can play games made for older models"
+  ],
+  "wrong": [
+   "It can only play games from newer models",
+   "It can connect to older TVs by VGA only",
+   "It can't run any games that were downloaded"
+  ],
+  "ex": "Backward compatibility lets a newer console play some games made for earlier models."
+ },
+ {
+  "q": "A user wants to watch 4K movies on a console. The TV supports 4K.\nWhich of the following is ALSO needed?",
+  "correct": [
+   "A 4K-capable console and cable"
+  ],
+  "wrong": [
+   "A floppy disk drive and adapter",
+   "A server and RAID controller",
+   "A fax machine and phone line"
+  ],
+  "ex": "Both the console and the HDMI cable must support 4K output."
+ },
+ {
+  "q": "A store is selling consoles and asks which features to highlight for families.\nWhich features are MOST relevant? (Choose two.)",
+  "correct": [
+   "Parental controls",
+   "Streaming media apps"
+  ],
+  "wrong": [
+   "Rack-mount compatibility",
+   "Redundant power supplies",
+   "ECC server memory"
+  ],
+  "ex": "Families care about parental controls and entertainment apps."
+ },
+ {
+  "q": "A console gamer's voice chat cuts out, but the game itself plays smoothly.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "The headset connection"
+  ],
+  "wrong": [
+   "The console's GPU",
+   "The game disc",
+   "The TV's resolution setting"
+  ],
+  "ex": "Voice chat problems with a smooth game point to the headset or its connection."
+ },
+ {
+  "q": "Which of the following is MOST likely to improve a console's load times?",
+  "correct": [
+   "A faster SSD"
+  ],
+  "wrong": [
+   "A louder TV",
+   "A new controller skin",
+   "A larger TV remote"
+  ],
+  "ex": "Faster storage loads games and levels more quickly."
+ },
+ {
+  "q": "A gaming café has 20 consoles. The owner wants to manage updates and accounts efficiently.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Schedule updates after hours"
+  ],
+  "wrong": [
+   "Update during peak gaming hours",
+   "Never update the consoles",
+   "Share one account on every console"
+  ],
+  "ex": "Scheduling updates after hours avoids interrupting customers."
+ },
+ {
+  "q": "Which of the following describes the difference between a console and a gaming PC?",
+  "correct": [
+   "A console has fixed and simpler hardware inside"
+  ],
+  "wrong": [
+   "A console can't connect to a TV",
+   "A console has no processor inside it",
+   "A console is really a network switch"
+  ],
+  "ex": "Consoles have fixed hardware that is the same in every unit, while gaming PCs can be upgraded and customized."
+ },
+ {
+  "q": "A gamer's online purchases appear on his parent's credit card statement without permission.\nWhich control would BEST prevent this?",
+  "correct": [
+   "Purchase approvals"
+  ],
+  "wrong": [
+   "A daily screen time limit",
+   "A longer HDMI cable",
+   "A separate guest profile"
+  ],
+  "ex": "Purchase approval or spending limits require a parent to approve purchases."
+ },
+ {
+  "q": "A console is set up in a busy living room.\nWhich of the following are good placement practices? (Choose two.)",
+  "correct": [
+   "Keep vents unblocked",
+   "Use a surge protector"
+  ],
+  "wrong": [
+   "Place it on carpet",
+   "Stack books on top of it",
+   "Put it next to a heater"
+  ],
+  "ex": "Unblocked vents keep it cool, and a surge protector guards against power spikes."
+ },
+ {
+  "q": "A user's console won't turn on after a thunderstorm.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A power surge damaged it"
+  ],
+  "wrong": [
+   "The game disc expired",
+   "The TV remote is lost",
+   "The controller's speaker is muted"
+  ],
+  "ex": "Lightning can cause power surges that damage electronics. Surge protection helps prevent this."
+ },
+ {
+  "q": "Which of the following is MOST likely an online service offered by console makers?",
+  "correct": [
+   "Online multiplayer subscriptions"
+  ],
+  "wrong": [
+   "Physical server rack rentals for homes",
+   "Printer toner deliveries",
+   "Fax transmission services"
+  ],
+  "ex": "Console makers offer subscriptions for online play and game libraries."
+ },
+ {
+  "q": "A teenager wants to connect a USB keyboard to her console to type chat messages faster.\nWhich of the following is MOST likely true?",
+  "correct": [
+   "Many consoles support USB keyboards"
+  ],
+  "wrong": [
+   "Consoles can't accept any input devices",
+   "Keyboards only work with servers",
+   "USB ports only charge controllers"
+  ],
+  "ex": "Many consoles accept USB keyboards for text entry."
+ },
+ {
+  "q": "Which of the following BEST describes why consoles connect to the internet?",
+  "correct": [
+   "For updates, online play, and stores"
+  ],
+  "wrong": [
+   "To replace the TV's power cable at home",
+   "To make discs spin faster",
+   "To cool the console's CPU"
+  ],
+  "ex": "Internet access lets consoles download updates, buy games, and play online."
+ },
+ {
+  "q": "A console's HDMI cable was replaced, and now the TV shows \"No Signal.\"\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "The TV's input source"
+  ],
+  "wrong": [
+   "The console's hard drive",
+   "The game's save files",
+   "The router's password"
+  ],
+  "ex": "The TV may be set to the wrong HDMI input, which is the obvious first check."
+ },
+ {
+  "q": "A technician is helping a family protect their console from power problems.\nWhich of the following would help? (Choose two.)",
+  "correct": [
+   "A surge protector",
+   "A UPS"
+  ],
+  "wrong": [
+   "A larger TV",
+   "A second controller",
+   "A longer HDMI cable"
+  ],
+  "ex": "Surge protectors and UPS units guard against power spikes and outages."
+ },
+ {
+  "q": "A player says his console keeps disconnecting from online games, but streaming video works.\nWhich of the following should be checked?",
+  "correct": [
+   "The game's server status"
+  ],
+  "wrong": [
+   "The TV's brightness",
+   "The controller's battery",
+   "The console's disc tray"
+  ],
+  "ex": "If streaming works, the console's internet connection is fine. The game's servers may be having an outage."
+ },
+ {
+  "q": "Which of the following describes \"latency\" in online gaming?",
+  "correct": [
+   "The delay between a player's action and the response"
+  ],
+  "wrong": [
+   "The size of the game file on disk",
+   "The number of controllers that are connected",
+   "The brightness of the game graphics on screen"
+  ],
+  "ex": "Latency is the delay between a player's action and the game's response, often measured as ping."
+ },
+ {
+  "q": "A gamer wants to keep his game saves safe in case his console fails.\nWhich of the following is the BEST option?",
+  "correct": [
+   "Cloud save backup"
+  ],
+  "wrong": [
+   "A larger internal drive",
+   "A second HDMI cable",
+   "A louder headset"
+  ],
+  "ex": "Cloud saves store progress online so it can be restored on a repaired or new console."
+ }
+]

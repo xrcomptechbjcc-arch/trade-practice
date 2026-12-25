@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes the purpose of a computer's internal storage drive?",
+  "correct": [
+   "Keeping data saved even when the power is off"
+  ],
+  "wrong": [
+   "Holding programs only while they run in memory",
+   "Sending images from the computer to the monitor",
+   "Connecting the computer to the local network"
+  ],
+  "ex": "Internal storage, such as an SSD or HDD, keeps the operating system, programs, and files even when the computer is off."
+ },
+ {
+  "q": "A technician is replacing a failed drive in an office PC. The motherboard has an M.2 slot that supports NVMe and several SATA ports.\nWhich drive offers the BEST performance?",
+  "correct": [
+   "M.2 NVMe SSD"
+  ],
+  "wrong": [
+   "2.5-inch SATA hard disk drive",
+   "3.5-inch 7,200 RPM SATA hard drive",
+   "External USB 2.0 flash drive"
+  ],
+  "ex": "NVMe SSDs use the PCIe bus and are much faster than SATA drives or USB 2.0 flash drives."
+ },
+ {
+  "q": "Which interface is commonly used to connect 2.5-inch SSDs and HDDs to a motherboard?",
+  "correct": [
+   "SATA"
+  ],
+  "wrong": [
+   "HDMI",
+   "RJ45 Ethernet",
+   "DisplayPort"
+  ],
+  "ex": "SATA is the common interface for 2.5-inch and 3.5-inch drives. HDMI and DisplayPort are video, and RJ45 is networking."
+ },
+ {
+  "q": "A desktop takes several minutes to boot and open programs. It uses a 5,400 RPM hard drive, and memory usage is normal.\nWhich upgrade would MOST likely improve speed?",
+  "correct": [
+   "Replace it with an SSD"
+  ],
+  "wrong": [
+   "Add a second monitor to the desk",
+   "Install a faster wireless keyboard",
+   "Upgrade the PC's speakers"
+  ],
+  "ex": "A slow hard drive limits boot and load times. An SSD reads and writes data much faster."
+ },
+ {
+  "q": "A technician is installing a new SATA SSD in a desktop.\nWhich cables are needed? (Choose two.)",
+  "correct": [
+   "A SATA data cable",
+   "A SATA power cable"
+  ],
+  "wrong": [
+   "An HDMI video cable",
+   "An RJ45 network cable",
+   "A VGA monitor cable"
+  ],
+  "ex": "SATA drives need a data cable to the motherboard and a power cable from the PSU."
+ },
+ {
+  "q": "Which of the following describes an NVMe SSD?",
+  "correct": [
+   "An SSD that uses the PCIe bus"
+  ],
+  "wrong": [
+   "A hard drive with spinning platters",
+   "An optical drive for Blu-ray discs",
+   "A tape drive for long-term archives"
+  ],
+  "ex": "NVMe is a protocol for SSDs that connect over PCIe, offering much higher speeds than SATA."
+ },
+ {
+  "q": "A newly installed second drive doesn't appear in File Explorer, but it is listed in the firmware.\nWhich of the following should the technician do?",
+  "correct": [
+   "Initialize and format it"
+  ],
+  "wrong": [
+   "Replace the drive immediately",
+   "Reinstall the web browser",
+   "Update the monitor's firmware"
+  ],
+  "ex": "A new drive must be initialized, partitioned, and formatted in Disk Management before Windows shows it."
+ },
+ {
+  "q": "Which of the following is MOST likely the boot drive in a modern laptop?",
+  "correct": [
+   "An M.2 SSD"
+  ],
+  "wrong": [
+   "A 3.5-inch HDD",
+   "A tape cartridge",
+   "A floppy disk"
+  ],
+  "ex": "Modern laptops usually boot from compact M.2 SSDs."
+ },
+ {
+  "q": "A user's PC makes a repeated clicking sound, and files take a long time to open. It has a mechanical hard drive.\nWhich of the following should the technician do FIRST?",
+  "correct": [
+   "Back up the data right away"
+  ],
+  "wrong": [
+   "Defragment the drive several times",
+   "Ignore the noise if the PC still boots",
+   "Open the drive to clean the platters"
+  ],
+  "ex": "Clicking is a common sign of a failing hard drive. Backing up data immediately protects it before the drive fails."
+ },
+ {
+  "q": "A student is comparing SSDs and HDDs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "SSDs have no moving parts",
+   "HDDs are cheaper per terabyte"
+  ],
+  "wrong": [
+   "HDDs are faster than NVMe SSDs",
+   "SSDs use spinning platters",
+   "HDDs can't store data without power"
+  ],
+  "ex": "SSDs use flash memory with no moving parts, and HDDs usually cost less per terabyte."
+ },
+ {
+  "q": "Which of the following describes a drive's capacity?",
+  "correct": [
+   "How much data it can hold"
+  ],
+  "wrong": [
+   "How fast it reads data",
+   "How many partitions it has",
+   "How long it lasts"
+  ],
+  "ex": "Capacity, such as 1 TB, is how much data a drive can store."
+ },
+ {
+  "q": "A video editor needs fast storage for active projects and a large amount of cheap storage for archived footage.\nWhich of the following is the BEST setup?",
+  "correct": [
+   "NVMe SSD plus a large HDD"
+  ],
+  "wrong": [
+   "Two small USB 2.0 flash drives",
+   "Only a DVD-RW drive for everything",
+   "Only system RAM for every project"
+  ],
+  "ex": "A fast SSD handles active work, and a large HDD stores archives cost-effectively."
+ },
+ {
+  "q": "Which of the following describes RAID 1?",
+  "correct": [
+   "Mirroring data across two drives"
+  ],
+  "wrong": [
+   "Striping data with no redundancy",
+   "Storing data on optical discs",
+   "Backing up data to the cloud"
+  ],
+  "ex": "RAID 1 writes identical copies of data to two drives, so data survives if one fails."
+ },
+ {
+  "q": "A server has two drives in RAID 1. One drive fails.\nWhich of the following is the MOST likely result?",
+  "correct": [
+   "Data stays available on the other drive"
+  ],
+  "wrong": [
+   "All data on both drives is lost at once",
+   "The server's RAM is erased completely as well",
+   "The server's network card stops working too"
+  ],
+  "ex": "In RAID 1, the second drive has a full copy, so data remains available until the failed drive is replaced."
+ },
+ {
+  "q": "Which of the following is NOT a replacement for backups?",
+  "correct": [
+   "RAID"
+  ],
+  "wrong": [
+   "A cloud backup",
+   "An external backup",
+   "An off-site copy"
+  ],
+  "ex": "RAID protects against a drive failure but not against deletion, malware, or disasters. Backups are still needed."
+ },
+ {
+  "q": "A technician is choosing a drive for a rugged field laptop that is often bumped.\nWhich characteristics should the drive have? (Choose two.)",
+  "correct": [
+   "No moving parts",
+   "Shock resistance"
+  ],
+  "wrong": [
+   "Spinning platters",
+   "Large 3.5-inch size",
+   "A tape mechanism"
+  ],
+  "ex": "SSDs have no moving parts and handle shocks better than spinning drives."
+ },
+ {
+  "q": "A user's laptop shows \"Disk 100%\" in Task Manager and is very slow. It uses an older hard drive.\nWhich of the following is the BEST long-term fix?",
+  "correct": [
+   "Upgrade to an SSD"
+  ],
+  "wrong": [
+   "Turn off the laptop's Wi-Fi radio",
+   "Lower the screen resolution",
+   "Use a different web browser"
+  ],
+  "ex": "A hard drive constantly at 100 percent is a common bottleneck that an SSD resolves."
+ },
+ {
+  "q": "Which of the following describes \"formatting\" a drive?",
+  "correct": [
+   "Preparing the drive with a new file system"
+  ],
+  "wrong": [
+   "Measuring how fast the drive can spin",
+   "Cleaning dust off the drive's outer case",
+   "Copying the drive to a cloud backup"
+  ],
+  "ex": "Formatting prepares a drive with a file system, such as NTFS, so the OS can store files."
+ },
+ {
+  "q": "A technician is moving a user to a new SSD and wants everything to work exactly as before.\nWhich method is the BEST choice?",
+  "correct": [
+   "Clone the old drive"
+  ],
+  "wrong": [
+   "Copy only the desktop icons",
+   "Reinstall only the web browser",
+   "Copy only the Documents folder"
+  ],
+  "ex": "Cloning copies the entire drive, including the OS, apps, and settings, to the new SSD."
+ },
+ {
+  "q": "Which of the following measures how fast a hard drive's platters spin?",
+  "correct": [
+   "RPM"
+  ],
+  "wrong": [
+   "GHz",
+   "dpi",
+   "MB"
+  ],
+  "ex": "Hard drive speed is measured in revolutions per minute (RPM), such as 5,400 or 7,200."
+ },
+ {
+  "q": "An NVMe SSD is installed, but it runs at SATA speeds.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The slot only supports SATA"
+  ],
+  "wrong": [
+   "The SSD's label is upside down",
+   "The monitor uses a VGA cable",
+   "The keyboard is wireless"
+  ],
+  "ex": "Some M.2 slots support only SATA, or limited PCIe lanes, which limits NVMe speed."
+ },
+ {
+  "q": "A company is retiring old office PCs.\nWhich steps protect the data on their drives? (Choose two.)",
+  "correct": [
+   "Securely wipe the drives",
+   "Physically destroy them"
+  ],
+  "wrong": [
+   "Leave the data on them and sell them",
+   "Delete only the shortcuts on the desktop",
+   "Empty the Recycle Bin and donate them"
+  ],
+  "ex": "Secure wiping or physical destruction prevents data from being recovered. Deleting shortcuts or emptying the Recycle Bin leaves the data recoverable."
+ },
+ {
+  "q": "Which of the following describes a hybrid drive (SSHD)?",
+  "correct": [
+   "An HDD with a small flash cache"
+  ],
+  "wrong": [
+   "An SSD that has spinning platters only",
+   "A drive that stores data in the cloud",
+   "A RAM module that is used for storage"
+  ],
+  "ex": "Hybrid drives combine a hard drive with a small amount of flash to speed up frequently used data."
+ },
+ {
+  "q": "A technician is installing an M.2 SSD in a laptop.\nWhich of the following should she do?",
+  "correct": [
+   "Secure it in place with the M.2 screw"
+  ],
+  "wrong": [
+   "Tape it to the laptop's internal battery",
+   "Leave it sitting loose in the slot",
+   "Connect it with a separate SATA cable"
+  ],
+  "ex": "M.2 drives slide into the slot at an angle and are held in place by a small screw."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason SSDs are faster than HDDs?",
+  "correct": [
+   "No mechanical seek time"
+  ],
+  "wrong": [
+   "Larger spinning platters",
+   "Higher RPM motors",
+   "More moving read heads"
+  ],
+  "ex": "SSDs access data electronically, without waiting for platters to spin or heads to move."
+ },
+ {
+  "q": "A designer's SSD warns that its health is low after several years of heavy writes.\nWhich of the following should she do?",
+  "correct": [
+   "Back up and plan to replace it"
+  ],
+  "wrong": [
+   "Ignore the warning permanently",
+   "Defragment it every day",
+   "Turn off all backups"
+  ],
+  "ex": "SSDs wear out over many writes. Backing up and replacing it before failure protects her work."
+ },
+ {
+  "q": "Which of the following describes a partition?",
+  "correct": [
+   "A section of a drive"
+  ],
+  "wrong": [
+   "A type of monitor cable",
+   "A part of the CPU",
+   "A kind of network switch"
+  ],
+  "ex": "A partition divides a physical drive into separate sections that can each have a file system."
+ },
+ {
+  "q": "A server needs storage that keeps running if one of four drives fails, while still using most of the space.\nWhich RAID level is a common choice?",
+  "correct": [
+   "RAID 5"
+  ],
+  "wrong": [
+   "RAID 0",
+   "No RAID",
+   "RAID with one drive"
+  ],
+  "ex": "RAID 5 uses striping with parity across three or more drives and survives one drive failure."
+ },
+ {
+  "q": "Which of the following describes RAID 0?",
+  "correct": [
+   "Striping with no redundancy"
+  ],
+  "wrong": [
+   "Mirroring two identical drives",
+   "Parity across many drives",
+   "Cloud backup of local files"
+  ],
+  "ex": "RAID 0 stripes data for speed but has no redundancy, so one drive failure loses all data."
+ },
+ {
+  "q": "A technician is troubleshooting a drive that doesn't appear at all, even in the firmware.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "The data cable",
+   "The power cable"
+  ],
+  "wrong": [
+   "The Windows Disk Management view",
+   "The drive's partition style setting",
+   "The file system used on the drive"
+  ],
+  "ex": "If the firmware doesn't see the drive, check the data and power cables first. Disk Management, partition style, and file system only matter after the drive is detected."
+ },
+ {
+  "q": "A user wants more storage for her desktop, which has an empty 3.5-inch bay and free SATA ports.\nWhich of the following is the MOST cost-effective option for bulk storage?",
+  "correct": [
+   "A 3.5-inch HDD"
+  ],
+  "wrong": [
+   "A small NVMe SSD",
+   "More RAM modules",
+   "A new GPU"
+  ],
+  "ex": "Large 3.5-inch HDDs offer lots of space at a low cost per terabyte."
+ },
+ {
+  "q": "Which of the following file systems is commonly used on Windows internal drives?",
+  "correct": [
+   "NTFS"
+  ],
+  "wrong": [
+   "FAT12",
+   "HFS",
+   "ext2"
+  ],
+  "ex": "NTFS is the standard file system for Windows internal drives."
+ },
+ {
+  "q": "A laptop's drive shows 30 GB free of 256 GB, and the user wants to install a 50 GB app.\nWhich of the following should she do?",
+  "correct": [
+   "Free up space or add storage"
+  ],
+  "wrong": [
+   "Turn off the screen saver",
+   "Change the keyboard language",
+   "Lower the speaker volume"
+  ],
+  "ex": "There isn't enough free space, so she must free space or add storage."
+ },
+ {
+  "q": "Which of the following describes the purpose of TRIM on SSDs?",
+  "correct": [
+   "It keeps SSD performance high"
+  ],
+  "wrong": [
+   "It spins the platters faster",
+   "It cleans dust from the drive",
+   "It mirrors the drive to the cloud"
+  ],
+  "ex": "TRIM tells the SSD which data blocks are no longer used, which helps maintain performance."
+ },
+ {
+  "q": "A technician notices an old HDD is heavily fragmented and slow.\nWhich tool could help?",
+  "correct": [
+   "Disk defragmentation"
+  ],
+  "wrong": [
+   "Monitor color calibration",
+   "Printer head cleaning",
+   "Resetting the home router"
+  ],
+  "ex": "Defragmenting reorganizes files on an HDD so they can be read faster. It isn't needed for SSDs."
+ },
+ {
+  "q": "A student is learning about storage form factors.\nWhich are common internal drive form factors? (Choose two.)",
+  "correct": [
+   "2.5-inch",
+   "M.2"
+  ],
+  "wrong": [
+   "DIMM",
+   "SO-DIMM",
+   "PCIe x16"
+  ],
+  "ex": "2.5-inch and M.2 are drive form factors. DIMMs are memory, and PCIe x16 is a slot for cards."
+ },
+ {
+  "q": "Which of the following describes an internal drive's role in the IPOS model?",
+  "correct": [
+   "Storage"
+  ],
+  "wrong": [
+   "Input",
+   "Output",
+   "Processing"
+  ],
+  "ex": "Internal drives provide storage in the input-process-output-storage model."
+ },
+ {
+  "q": "An SSD is listed at 2 TB, but Windows shows about 1.8 TB.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Different unit definitions"
+  ],
+  "wrong": [
+   "The SSD is defective and failing",
+   "The OS deleted some files on it",
+   "The SSD is actually a hard drive"
+  ],
+  "ex": "Manufacturers use decimal units, while Windows reports binary units, so the number looks smaller."
+ },
+ {
+  "q": "Which of the following is MOST likely to fail due to physical shock?",
+  "correct": [
+   "A spinning hard drive"
+  ],
+  "wrong": [
+   "A solid-state drive",
+   "A USB flash drive",
+   "An M.2 NVMe SSD module"
+  ],
+  "ex": "Hard drives have moving parts that can be damaged by drops."
+ },
+ {
+  "q": "An office wants to protect files if a single drive fails in a small server, and also keep backups.\nWhich combination is BEST?",
+  "correct": [
+   "RAID 1 plus regular backups"
+  ],
+  "wrong": [
+   "RAID 0 with no backups",
+   "One drive with no backups",
+   "Backups stored on the same drive"
+  ],
+  "ex": "RAID 1 handles a single drive failure, and backups protect against deletion and disasters."
+ },
+ {
+  "q": "Which of the following describes a boot drive?",
+  "correct": [
+   "The drive that the OS loads from at startup"
+  ],
+  "wrong": [
+   "The drive that holds only music files",
+   "The drive that is used for backups",
+   "The drive that holds only the page file"
+  ],
+  "ex": "The boot drive contains the operating system the computer starts from."
+ },
+ {
+  "q": "A technician wants to check an HDD's health before it fails.\nWhich feature provides early warnings?",
+  "correct": [
+   "S.M.A.R.T."
+  ],
+  "wrong": [
+   "Disk Cleanup",
+   "Event Viewer",
+   "Defragmenter"
+  ],
+  "ex": "S.M.A.R.T. reports drive health indicators, such as reallocated sectors, that can predict failure."
+ },
+ {
+  "q": "A user's PC can't boot after a drive replacement.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "Boot order in the firmware",
+   "Whether the OS is installed"
+  ],
+  "wrong": [
+   "The monitor's color profile settings",
+   "The keyboard's backlight brightness setting",
+   "The speakers' current volume level"
+  ],
+  "ex": "The firmware must point to the right drive, and the new drive needs an operating system."
+ },
+ {
+  "q": "Which of the following BEST describes the difference between storage and memory?",
+  "correct": [
+   "Storage keeps data without power"
+  ],
+  "wrong": [
+   "Memory keeps data without power",
+   "They are the same component",
+   "Storage is always faster than memory"
+  ],
+  "ex": "Storage is non-volatile, while memory (RAM) is volatile and faster."
+ },
+ {
+  "q": "A gamer's large game loads slowly from a SATA SSD. He wants faster loads.\nWhich upgrade is MOST likely to help?",
+  "correct": [
+   "An NVMe SSD"
+  ],
+  "wrong": [
+   "A larger monitor",
+   "A new controller",
+   "A louder headset"
+  ],
+  "ex": "NVMe SSDs are faster than SATA SSDs, which can shorten load times."
+ },
+ {
+  "q": "Which of the following is the BEST practice before replacing a working drive?",
+  "correct": [
+   "Back up its data"
+  ],
+  "wrong": [
+   "Format it first",
+   "Shake it gently",
+   "Remove its label"
+  ],
+  "ex": "Backing up protects the data in case something goes wrong during the replacement."
+ },
+ {
+  "q": "A small business stores all files on one internal drive with no other copies.\nWhich of the following is the BIGGEST risk?",
+  "correct": [
+   "Total data loss if that one drive fails"
+  ],
+  "wrong": [
+   "The monitor will stop working at all",
+   "The keyboard will start typing very slowly",
+   "The printer will run out of ink"
+  ],
+  "ex": "With no other copies, a drive failure could lose all the business's data."
+ },
+ {
+  "q": "A technician installs a new 4 TB drive in an older PC, but Windows can only use 2 TB of it.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The drive uses MBR partitioning"
+  ],
+  "wrong": [
+   "The drive's SATA cable is too long",
+   "The monitor resolution is too low",
+   "The PC's speakers are unplugged"
+  ],
+  "ex": "MBR partitioning supports up to about 2 TB. Converting to GPT allows the full capacity."
+ },
+ {
+  "q": "Which of the following describes an external hard drive's typical connection?",
+  "correct": [
+   "USB or Thunderbolt"
+  ],
+  "wrong": [
+   "PCIe x16 expansion slot",
+   "DIMM memory slot",
+   "24-pin ATX power"
+  ],
+  "ex": "External drives usually connect with USB or Thunderbolt cables."
+ },
+ {
+  "q": "An office PC's SSD is almost full of old project files the team rarely uses.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Archive old files elsewhere"
+  ],
+  "wrong": [
+   "Delete the operating system",
+   "Turn off the SSD's TRIM",
+   "Disable virtual memory"
+  ],
+  "ex": "Moving rarely used files to archive storage frees space on the fast SSD."
+ }
+]

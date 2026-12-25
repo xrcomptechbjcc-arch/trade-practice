@@ -1,0 +1,608 @@
+[
+ {
+  "q": "Which of the following units is used to measure a processor's clock speed?",
+  "correct": [
+   "GHz"
+  ],
+  "wrong": [
+   "Gbps",
+   "GB",
+   "dpi (dots per inch)"
+  ],
+  "ex": "Clock speed is measured in hertz, usually gigahertz (GHz) for modern CPUs. Gbps measures network speed, GB measures storage, and dpi measures print or scan resolution."
+ },
+ {
+  "q": "A laptop's specification sheet lists the processor as \"3.2 GHz.\"\nWhich of the following does this number describe?",
+  "correct": [
+   "About 3.2 billion cycles per second"
+  ],
+  "wrong": [
+   "About 3.2 billion bytes of storage",
+   "About 3.2 billion bits per second of network speed",
+   "About 3.2 million pixels on the display"
+  ],
+  "ex": "Hertz means cycles per second, and giga means billion, so 3.2 GHz is about 3.2 billion clock cycles each second."
+ },
+ {
+  "q": "How many megahertz (MHz) are in 1 gigahertz (GHz)?",
+  "correct": [
+   "1,000"
+  ],
+  "wrong": [
+   "100",
+   "1,024",
+   "1,000,000"
+  ],
+  "ex": "Giga is 1,000 times mega, so 1 GHz = 1,000 MHz."
+ },
+ {
+  "q": "A student compares an old computer with an 800 MHz processor to a new one with a 2.4 GHz processor.\nHow many times faster is the new processor's clock speed?",
+  "correct": [
+   "3 times"
+  ],
+  "wrong": [
+   "30 times",
+   "2 times",
+   "300 times"
+  ],
+  "ex": "2.4 GHz is 2,400 MHz, and 2,400 ÷ 800 = 3."
+ },
+ {
+  "q": "Which of the following does one hertz (Hz) represent?",
+  "correct": [
+   "One cycle per second"
+  ],
+  "wrong": [
+   "One bit per second",
+   "One byte of storage",
+   "One pixel on a screen display"
+  ],
+  "ex": "A hertz is one cycle per second. Bits per second measure data transfer, bytes measure storage, and pixels measure resolution."
+ },
+ {
+  "q": "A gamer is choosing between two CPUs from the same product family and generation. One runs at 3.6 GHz and the other at 4.4 GHz.\nAll else being equal, which CPU will MOST likely process instructions faster?",
+  "correct": [
+   "The 4.4 GHz CPU"
+  ],
+  "wrong": [
+   "The 3.6 GHz CPU",
+   "They will perform exactly the same",
+   "It depends only on the storage drive size"
+  ],
+  "ex": "Within the same family and generation, a higher clock speed usually means more instructions processed per second. Storage size doesn't set processing speed."
+ },
+ {
+  "q": "Which of the following is the FASTEST clock speed?",
+  "correct": [
+   "3.5 GHz"
+  ],
+  "wrong": [
+   "950 MHz",
+   "2,800 MHz",
+   "1.9 GHz"
+  ],
+  "ex": "Converting to MHz: 3.5 GHz = 3,500 MHz, which is higher than 950, 2,800, and 1,900 MHz."
+ },
+ {
+  "q": "A technician notices a laptop's CPU speed drops from 3.0 GHz to 1.2 GHz when it is unplugged and running on battery.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Power-saving settings lower the clock speed"
+  ],
+  "wrong": [
+   "The CPU loses storage space on battery power",
+   "The network throughput controls the CPU speed",
+   "The monitor resolution sets the CPU speed"
+  ],
+  "ex": "Laptops often reduce clock speed on battery to save power and lower heat. Storage, network speed, and resolution don't set CPU speed."
+ },
+ {
+  "q": "A student is reviewing units on a computer specification sheet.\nWhich of the following describe processing speed? (Choose two.)",
+  "correct": [
+   "2.8 GHz",
+   "1,600 MHz"
+  ],
+  "wrong": [
+   "512 GB",
+   "1 Gbps",
+   "1920 × 1080 pixels"
+  ],
+  "ex": "GHz and MHz measure clock speed. 512 GB is storage, 1 Gbps is network throughput, and 1920 × 1080 is screen resolution."
+ },
+ {
+  "q": "Which of the following is equal to 2,500 MHz?",
+  "correct": [
+   "2.5 GHz"
+  ],
+  "wrong": [
+   "25 GHz",
+   "250 GHz",
+   "0.25 GHz"
+  ],
+  "ex": "Divide MHz by 1,000 to get GHz: 2,500 MHz = 2.5 GHz."
+ },
+ {
+  "q": "An office manager says, \"This computer has a 4 GHz processor, so it must have 4 GB of storage.\"\nWhich of the following BEST corrects this statement?",
+  "correct": [
+   "GHz measures speed, not storage size"
+  ],
+  "wrong": [
+   "GHz and GB always match on every computer",
+   "A 4 GHz CPU always comes with 4 TB of storage",
+   "GHz measures the computer's network speed"
+  ],
+  "ex": "GHz measures how fast the processor runs, while GB measures storage or memory capacity. The two values aren't related."
+ },
+ {
+  "q": "Which of the following prefixes means \"million\" in a clock speed?",
+  "correct": [
+   "Mega"
+  ],
+  "wrong": [
+   "Giga",
+   "Kilo",
+   "Tera"
+  ],
+  "ex": "Mega means million, so 1 MHz is one million cycles per second. Giga is billion."
+ },
+ {
+  "q": "A small embedded controller in a thermostat runs at 16 MHz, while a desktop CPU runs at 4 GHz.\nHow many times faster is the desktop CPU's clock?",
+  "correct": [
+   "250 times"
+  ],
+  "wrong": [
+   "25 times",
+   "4 times",
+   "2,500 times"
+  ],
+  "ex": "4 GHz = 4,000 MHz, and 4,000 ÷ 16 = 250."
+ },
+ {
+  "q": "Which of the following is MOST likely the clock speed of a modern desktop CPU?",
+  "correct": [
+   "3.8 GHz"
+  ],
+  "wrong": [
+   "3.8 MHz",
+   "3.8 Hz",
+   "3.8 THz"
+  ],
+  "ex": "Modern desktop CPUs typically run at a few gigahertz. 3.8 MHz is far too slow, and 3.8 THz is far beyond current CPUs."
+ },
+ {
+  "q": "Two laptops have identical RAM and storage. One has a 2.0 GHz quad-core CPU and the other a 2.0 GHz eight-core CPU of the same generation.\nWhich of the following is TRUE?",
+  "correct": [
+   "Clock speed is equal; core count differs"
+  ],
+  "wrong": [
+   "The eight-core CPU has a 4.0 GHz clock speed",
+   "The quad-core CPU has a higher clock speed",
+   "Clock speed is measured in cores per second"
+  ],
+  "ex": "Both CPUs run at 2.0 GHz. The eight-core CPU can do more work at once on multitasking workloads, but its clock speed is the same."
+ },
+ {
+  "q": "A technician is explaining clock speed to a customer.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "Clock speed is measured in hertz",
+   "1 GHz equals 1,000 MHz"
+  ],
+  "wrong": [
+   "Clock speed is measured in bytes",
+   "1 MHz equals 1,000 GHz",
+   "Higher GHz means more storage"
+  ],
+  "ex": "Clock speed is measured in hertz, and 1 GHz = 1,000 MHz. Bytes measure storage, 1 MHz is only 0.001 GHz, and GHz is unrelated to storage."
+ },
+ {
+  "q": "Which of the following is the SLOWEST clock speed?",
+  "correct": [
+   "750 MHz"
+  ],
+  "wrong": [
+   "1.1 GHz",
+   "0.9 GHz",
+   "1,200 MHz"
+  ],
+  "ex": "750 MHz is lower than 0.9 GHz (900 MHz), 1.1 GHz (1,100 MHz), and 1,200 MHz."
+ },
+ {
+  "q": "A user's computer slows down and the fan gets loud. Monitoring software shows the CPU running at its maximum 4.2 GHz with 100 percent usage.\nWhich of the following BEST describes the situation?",
+  "correct": [
+   "The CPU is at full speed and fully busy"
+  ],
+  "wrong": [
+   "The CPU is running below its rated speed",
+   "The storage drive is running at 4.2 GHz",
+   "The network link is running at 4.2 GHz"
+  ],
+  "ex": "The CPU is at its top clock speed and 100 percent usage, which means it's working as hard as it can. That creates heat, so the fan speeds up."
+ },
+ {
+  "q": "Which of the following describes the relationship between GHz and MHz?",
+  "correct": [
+   "1 GHz is 1,000 times larger than 1 MHz"
+  ],
+  "wrong": [
+   "1 MHz is 1,000 times larger than 1 GHz",
+   "1 GHz is 8 times larger than 1 MHz",
+   "1 GHz and 1 MHz are the same value"
+  ],
+  "ex": "Giga means billion and mega means million, so 1 GHz = 1,000 MHz."
+ },
+ {
+  "q": "A student reads that a CPU has a \"base clock of 2.6 GHz and boost clock of 4.8 GHz.\"\nWhich of the following BEST explains the two numbers?",
+  "correct": [
+   "It can speed up to 4.8 GHz when needed"
+  ],
+  "wrong": [
+   "It stores 2.6 GB and 4.8 GB of data",
+   "It transfers 2.6 to 4.8 Gbps over a network",
+   "It has 2.6 cores and 4.8 threads"
+  ],
+  "ex": "Many CPUs run at a base speed and boost to a higher clock speed for demanding tasks, as long as power and temperature allow."
+ },
+ {
+  "q": "Which of the following is equal to 0.5 GHz?",
+  "correct": [
+   "500 MHz"
+  ],
+  "wrong": [
+   "50 MHz",
+   "5,000 MHz",
+   "5 MHz"
+  ],
+  "ex": "0.5 × 1,000 = 500 MHz."
+ },
+ {
+  "q": "A gaming PC builder is comparing two graphics cards. One lists a 1,800 MHz core clock, and the other lists 2.1 GHz.\nWhich card has the higher clock speed?",
+  "correct": [
+   "The 2.1 GHz card"
+  ],
+  "wrong": [
+   "The 1,800 MHz card",
+   "They are the same speed",
+   "MHz and GHz can't be compared"
+  ],
+  "ex": "2.1 GHz is 2,100 MHz, which is higher than 1,800 MHz."
+ },
+ {
+  "q": "A student is converting clock speeds.\nWhich of the following conversions are correct? (Choose two.)",
+  "correct": [
+   "3,300 MHz = 3.3 GHz",
+   "1.5 GHz = 1,500 MHz"
+  ],
+  "wrong": [
+   "400 MHz = 4 GHz",
+   "2 GHz = 200 MHz",
+   "5.5 GHz = 55,000 MHz"
+  ],
+  "ex": "Multiply GHz by 1,000 to get MHz: 3.3 GHz = 3,300 MHz and 1.5 GHz = 1,500 MHz. 400 MHz is 0.4 GHz, 2 GHz is 2,000 MHz, and 5.5 GHz is 5,500 MHz."
+ },
+ {
+  "q": "Which of the following measures is used to describe processing speed rather than throughput?",
+  "correct": [
+   "MHz"
+  ],
+  "wrong": [
+   "Mbps",
+   "Kbps",
+   "Gbps"
+  ],
+  "ex": "MHz measures clock speed. Mbps, Kbps, and Gbps measure data transfer speed."
+ },
+ {
+  "q": "An older smartphone's processor runs at 1.4 GHz, while a newer model runs at 3.1 GHz.\nWhich of the following is the BEST comparison?",
+  "correct": [
+   "The newer CPU clock is a bit over twice as fast"
+  ],
+  "wrong": [
+   "The older CPU clock is over twice as fast",
+   "The two CPUs have the same clock speed",
+   "The two CPUs have the same clock speed in practice"
+  ],
+  "ex": "3.1 ÷ 1.4 ≈ 2.2, so the newer clock is a little over twice as fast. GHz doesn't describe storage."
+ },
+ {
+  "q": "Which of the following describes what a CPU's clock does?",
+  "correct": [
+   "Sets the pace for processing instructions"
+  ],
+  "wrong": [
+   "Shows the current time of day on the taskbar",
+   "Measures how much data a drive holds",
+   "Measures the network connection speed"
+  ],
+  "ex": "The CPU clock produces regular pulses that set the pace at which instructions are processed. It isn't the system time display."
+ },
+ {
+  "q": "A teacher explains that two processors with the same GHz can still perform differently.\nWhich of the following is the BEST reason?",
+  "correct": [
+   "They may differ in cores and design"
+  ],
+  "wrong": [
+   "GHz measures storage, not speed",
+   "GHz measures network throughput",
+   "Processors never differ in performance"
+  ],
+  "ex": "Performance also depends on the number of cores, cache, and how efficiently each design completes work per cycle. Clock speed is only one factor."
+ },
+ {
+  "q": "Which of the following is a realistic clock speed for a small microcontroller used in an IoT sensor?",
+  "correct": [
+   "48 MHz"
+  ],
+  "wrong": [
+   "48 GHz",
+   "48 THz",
+   "48 Gbps"
+  ],
+  "ex": "Small microcontrollers often run at tens of megahertz. 48 GHz and 48 THz are far beyond any current processor, and Gbps measures network speed."
+ },
+ {
+  "q": "A user wants to check her computer's processor speed in Windows.\nWhich of the following would she look for?",
+  "correct": [
+   "A value listed in GHz"
+  ],
+  "wrong": [
+   "A value listed in GB",
+   "A value listed in Mbps",
+   "A value listed in pixels"
+  ],
+  "ex": "Windows shows processor speed in GHz in places such as Settings > About and Task Manager. GB is storage or memory, and Mbps is network speed."
+ },
+ {
+  "q": "A help desk technician is reviewing a computer's specifications.\nWhich of the following values are processor clock speeds? (Choose two.)",
+  "correct": [
+   "3.0 GHz",
+   "900 MHz"
+  ],
+  "wrong": [
+   "16 GB",
+   "300 Mbps",
+   "4K UHD"
+  ],
+  "ex": "GHz and MHz values are clock speeds. 16 GB is memory or storage, 300 Mbps is throughput, and 4K UHD is a display resolution."
+ },
+ {
+  "q": "How many cycles per second does a 1 MHz processor complete?",
+  "correct": [
+   "About 1 million"
+  ],
+  "wrong": [
+   "About 1 thousand",
+   "About 1 billion",
+   "About 1 trillion"
+  ],
+  "ex": "Mega means million, so 1 MHz is about 1 million cycles per second."
+ },
+ {
+  "q": "A technician is upgrading a workstation CPU from 2.2 GHz to 3.3 GHz within the same product line.\nBy about what percentage does the clock speed increase?",
+  "correct": [
+   "About 50 percent"
+  ],
+  "wrong": [
+   "About 10 percent",
+   "About 100 percent",
+   "About 330 percent"
+  ],
+  "ex": "The increase is 1.1 GHz, and 1.1 ÷ 2.2 = 0.5, or about 50 percent."
+ },
+ {
+  "q": "Which of the following is NOT a unit of processing speed?",
+  "correct": [
+   "GB"
+  ],
+  "wrong": [
+   "GHz",
+   "MHz",
+   "Hz"
+  ],
+  "ex": "GB (gigabyte) measures storage capacity. Hz, MHz, and GHz all measure frequency, which is used for clock speed."
+ },
+ {
+  "q": "A student says a 5 GHz Wi-Fi band and a 5 GHz CPU are the same thing.\nWhich of the following BEST corrects the student?",
+  "correct": [
+   "Both use GHz, but they measure different things"
+  ],
+  "wrong": [
+   "Both describe the CPU's clock speed",
+   "Both describe the network's throughput",
+   "Wi-Fi bands are measured in gigabytes, not gigahertz"
+  ],
+  "ex": "Gigahertz measures frequency in both cases, but for Wi-Fi it is the radio frequency band, and for a CPU it is the clock speed."
+ },
+ {
+  "q": "Which of the following lists clock speeds from SLOWEST to FASTEST?",
+  "correct": [
+   "500 MHz, 1.2 GHz, 3.6 GHz"
+  ],
+  "wrong": [
+   "1.2 GHz, 500 MHz, 3.6 GHz",
+   "3.6 GHz, 1.2 GHz, 500 MHz",
+   "500 MHz, 3.6 GHz, 1.2 GHz"
+  ],
+  "ex": "500 MHz (0.5 GHz) is slowest, then 1.2 GHz, then 3.6 GHz."
+ },
+ {
+  "q": "A video editor complains that rendering is slow. Her CPU runs at 1.8 GHz, and a coworker's similar computer runs at 3.6 GHz.\nWhich of the following is the MOST likely reason the coworker renders faster?",
+  "correct": [
+   "The coworker's CPU has twice the clock speed"
+  ],
+  "wrong": [
+   "The coworker's monitor has more pixels",
+   "The coworker's internet plan is faster",
+   "The coworker's internet plan is a lot faster"
+  ],
+  "ex": "Rendering depends heavily on processing power, and 3.6 GHz is twice 1.8 GHz. Monitors, internet speed, and keyboards don't affect rendering speed."
+ },
+ {
+  "q": "A student is learning which units belong to which measurements.\nWhich of the following pairings are correct? (Choose two.)",
+  "correct": [
+   "GHz: processor clock speed",
+   "GB: storage capacity"
+  ],
+  "wrong": [
+   "Mbps: processor clock speed",
+   "MHz: storage capacity",
+   "TB: network throughput"
+  ],
+  "ex": "GHz measures clock speed, and GB measures storage. Mbps measures throughput, MHz measures frequency, and TB measures storage."
+ },
+ {
+  "q": "Which of the following equals 4,000 MHz?",
+  "correct": [
+   "4 GHz"
+  ],
+  "wrong": [
+   "40 GHz",
+   "0.4 GHz",
+   "400 GHz"
+  ],
+  "ex": "4,000 MHz ÷ 1,000 = 4 GHz."
+ },
+ {
+  "q": "A computer vendor advertises a \"turbo\" setting that raises the CPU from 3.0 GHz to 4.0 GHz.\nWhich of the following is a likely side effect of the higher speed?",
+  "correct": [
+   "More heat and power use"
+  ],
+  "wrong": [
+   "Less storage space available",
+   "Slower internet downloads",
+   "Lower screen resolution"
+  ],
+  "ex": "Running the CPU faster uses more power and produces more heat. It doesn't affect storage, internet speed, or resolution."
+ },
+ {
+  "q": "Which of the following CPU speeds is the same as 1,000,000,000 cycles per second?",
+  "correct": [
+   "1 GHz"
+  ],
+  "wrong": [
+   "1 MHz",
+   "1 THz",
+   "1 kHz"
+  ],
+  "ex": "Giga means billion, so one billion cycles per second is 1 GHz."
+ },
+ {
+  "q": "A student's tablet has a 2.0 GHz processor. She reads that her friend's tablet has a 2,000 MHz processor.\nWhich of the following is TRUE?",
+  "correct": [
+   "Both processors have the same clock speed"
+  ],
+  "wrong": [
+   "The friend's processor is 1,000 times faster",
+   "Her processor is 1,000 times faster",
+   "The two values can't be compared"
+  ],
+  "ex": "2.0 GHz is the same as 2,000 MHz."
+ },
+ {
+  "q": "Which of the following describes what \"boost clock\" means on a CPU specification?",
+  "correct": [
+   "The highest speed the CPU can reach"
+  ],
+  "wrong": [
+   "The lowest speed the CPU can reach",
+   "The amount of cache memory on the CPU",
+   "The CPU's network transfer speed"
+  ],
+  "ex": "The boost clock is the top speed a CPU can run when the workload needs it and conditions allow."
+ },
+ {
+  "q": "A user replaces an old 1.6 GHz dual-core laptop with a 1.6 GHz eight-core laptop and notices multitasking is much smoother.\nWhich of the following BEST explains this?",
+  "correct": [
+   "More cores, even at the same clock speed"
+  ],
+  "wrong": [
+   "A higher clock speed than the old laptop",
+   "More storage space that is measured in GHz",
+   "A faster network connection measured in GHz"
+  ],
+  "ex": "Both run at 1.6 GHz, but more cores let the new laptop handle more tasks at once, which improves multitasking."
+ },
+ {
+  "q": "A technician is comparing clock speeds on two servers.\nWhich of the following are FASTER than 2.5 GHz? (Choose two.)",
+  "correct": [
+   "2,900 MHz",
+   "3.1 GHz"
+  ],
+  "wrong": [
+   "2,400 MHz",
+   "2.25 GHz",
+   "950 MHz"
+  ],
+  "ex": "2,900 MHz (2.9 GHz) and 3.1 GHz are faster than 2.5 GHz. 2,400 MHz, 2.25 GHz, and 950 MHz are slower."
+ },
+ {
+  "q": "Which of the following uses the hertz unit?",
+  "correct": [
+   "CPU clock speed"
+  ],
+  "wrong": [
+   "Hard drive capacity",
+   "Internet download speed",
+   "Printer page count"
+  ],
+  "ex": "Hertz measures frequency, such as CPU clock speed. Capacity uses bytes, download speed uses bits per second, and page counts are plain numbers."
+ },
+ {
+  "q": "A student is asked which matters more for clock speed comparisons: the number or the unit.\nWhich of the following is the BEST answer?",
+  "correct": [
+   "Both; convert to the same unit first"
+  ],
+  "wrong": [
+   "Only the number, since units don't matter",
+   "Only the unit, since the number doesn't matter",
+   "Neither, because all CPUs run at one speed"
+  ],
+  "ex": "900 MHz is less than 1.2 GHz even though 900 is a bigger number. Converting to the same unit makes the comparison accurate."
+ },
+ {
+  "q": "Which of the following is the BEST description of 1 kHz?",
+  "correct": [
+   "1,000 cycles per second"
+  ],
+  "wrong": [
+   "1,000 bits per second sent",
+   "1,000 bytes of storage",
+   "1,000 pixels across"
+  ],
+  "ex": "Kilo means thousand, and hertz means cycles per second, so 1 kHz is 1,000 cycles per second."
+ },
+ {
+  "q": "A workstation buyer must choose between a 3.4 GHz CPU and a 3,400 MHz CPU of the same model family.\nWhich of the following is TRUE?",
+  "correct": [
+   "They have the same clock speed"
+  ],
+  "wrong": [
+   "The 3,400 MHz CPU is 1,000 times faster",
+   "The 3.4 GHz CPU is 1,000 times faster",
+   "The 3,400 MHz CPU stores more data"
+  ],
+  "ex": "3.4 GHz and 3,400 MHz are the same value written with different units."
+ },
+ {
+  "q": "A teacher shows two older computers: one with a 66 MHz CPU from the 1990s and one with a 1 GHz CPU from the early 2000s.\nAbout how many times faster is the 1 GHz CPU's clock?",
+  "correct": [
+   "About 15 times"
+  ],
+  "wrong": [
+   "About 66 times",
+   "About 1.5 times",
+   "About 150 times"
+  ],
+  "ex": "1 GHz is 1,000 MHz, and 1,000 ÷ 66 ≈ 15."
+ },
+ {
+  "q": "Which of the following BEST describes why clock speed is measured in hertz?",
+  "correct": [
+   "It counts clock cycles per second"
+  ],
+  "wrong": [
+   "It counts bytes stored per second",
+   "It counts pixels shown per second",
+   "It counts users logged in per second"
+  ],
+  "ex": "Hertz counts how many times something repeats each second. For a CPU, it counts clock cycles per second."
+ }
+]

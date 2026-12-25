@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes an on-premises deployment?",
+  "correct": [
+   "Systems run in the organization's own building"
+  ],
+  "wrong": [
+   "Systems run entirely in a provider's data center",
+   "Systems split between a company and a provider",
+   "Systems run only on employees' personal phones"
+  ],
+  "ex": "On-premises means the organization owns and runs the hardware in its own facility."
+ },
+ {
+  "q": "A hospital keeps its patient records system on servers in its own data center, while its email runs in a public cloud service.\nWhich deployment model does the hospital use overall?",
+  "correct": [
+   "Hybrid"
+  ],
+  "wrong": [
+   "On-premises only",
+   "Cloud only",
+   "Peer-to-peer"
+  ],
+  "ex": "Using both on-premises systems and cloud services is a hybrid model."
+ },
+ {
+  "q": "Which of the following describes a cloud deployment?",
+  "correct": [
+   "Resources hosted by a provider and reached online"
+  ],
+  "wrong": [
+   "Servers kept in the company's own closet",
+   "Software installed on just one office PC",
+   "Files stored only on portable USB drives"
+  ],
+  "ex": "In a cloud deployment, resources run in a provider's data centers and are reached over the internet."
+ },
+ {
+  "q": "A startup has no IT staff or server room and wants to launch services quickly.\nWhich deployment model BEST fits?",
+  "correct": [
+   "Cloud"
+  ],
+  "wrong": [
+   "On-premises",
+   "Hybrid with a data center",
+   "Self-built server room"
+  ],
+  "ex": "The cloud lets the startup launch quickly without buying or maintaining hardware."
+ },
+ {
+  "q": "A manager is comparing on-premises and cloud deployments.\nWhich are advantages of on-premises? (Choose two.)",
+  "correct": [
+   "Full control of hardware",
+   "Data stays on-site"
+  ],
+  "wrong": [
+   "No hardware to maintain",
+   "No upfront equipment costs",
+   "Automatic global scaling"
+  ],
+  "ex": "On-premises offers direct control and keeps data on site, but requires buying and maintaining hardware."
+ },
+ {
+  "q": "Which of the following is MOST likely an advantage of a cloud deployment?",
+  "correct": [
+   "Easy scaling up or down as business needs grow"
+  ],
+  "wrong": [
+   "Complete physical control of all the servers",
+   "No internet connection is required at all",
+   "No ongoing costs of any kind at all"
+  ],
+  "ex": "Cloud resources can scale up or down quickly."
+ },
+ {
+  "q": "A government agency must keep certain records on its own servers by law, but wants cloud email for staff.\nWhich model meets both needs?",
+  "correct": [
+   "Hybrid"
+  ],
+  "wrong": [
+   "Cloud only",
+   "On-premises only",
+   "Peer-to-peer only"
+  ],
+  "ex": "A hybrid model keeps required records on-premises while using cloud services for email."
+ },
+ {
+  "q": "Which of the following describes a hybrid deployment?",
+  "correct": [
+   "A mix of on-premises systems and cloud services"
+  ],
+  "wrong": [
+   "Only cloud services, with no local systems",
+   "Only local servers, with no cloud services",
+   "Only personal devices, and no real servers"
+  ],
+  "ex": "Hybrid deployments combine on-premises systems with cloud services."
+ },
+ {
+  "q": "An organization's internet connection goes down. Its on-premises file server still works, but its cloud apps don't.\nWhich BEST explains this?",
+  "correct": [
+   "The cloud apps need internet access to work"
+  ],
+  "wrong": [
+   "On-premises servers need the internet to run",
+   "Cloud apps actually run on the local servers",
+   "The file server is hosted in the cloud"
+  ],
+  "ex": "Cloud services require internet access, while on-premises systems work over the local network."
+ },
+ {
+  "q": "An IT manager is listing disadvantages of on-premises systems.\nWhich should be included? (Choose two.)",
+  "correct": [
+   "Upfront hardware costs",
+   "In-house maintenance"
+  ],
+  "wrong": [
+   "No local control",
+   "Required internet for local access",
+   "Provider-managed hardware"
+  ],
+  "ex": "On-premises requires buying equipment and maintaining it in-house."
+ },
+ {
+  "q": "Which of the following BEST describes CapEx in IT?",
+  "correct": [
+   "Upfront spending on equipment the company owns"
+  ],
+  "wrong": [
+   "Monthly spending on subscriptions for cloud services",
+   "Free software that is downloaded from vendors",
+   "Spending only on employee salaries and benefits"
+  ],
+  "ex": "Capital expenditure (CapEx) covers buying equipment, common with on-premises deployments."
+ },
+ {
+  "q": "A company prefers paying monthly for IT services instead of buying servers.\nWhich deployment model BEST fits?",
+  "correct": [
+   "Cloud"
+  ],
+  "wrong": [
+   "On-premises",
+   "Self-hosted only",
+   "Air-gapped only"
+  ],
+  "ex": "Cloud services are usually paid as ongoing operating expenses."
+ },
+ {
+  "q": "Which of the following describes OpEx in IT?",
+  "correct": [
+   "Ongoing costs, like rent"
+  ],
+  "wrong": [
+   "One-time server purchases",
+   "Building a new data center",
+   "Buying office furniture one time"
+  ],
+  "ex": "Operating expenses (OpEx) include ongoing costs such as cloud subscriptions."
+ },
+ {
+  "q": "A retail chain runs its point-of-sale systems locally in each store, but sends sales data to the cloud nightly for reporting.\nWhich model is this?",
+  "correct": [
+   "Hybrid"
+  ],
+  "wrong": [
+   "On-premises only",
+   "Cloud only",
+   "Peer-to-peer"
+  ],
+  "ex": "Local systems plus cloud reporting is a hybrid model."
+ },
+ {
+  "q": "A school is choosing a deployment model for a new learning app.\nWhich factors should it consider? (Choose two.)",
+  "correct": [
+   "Internet reliability",
+   "Data privacy requirements"
+  ],
+  "wrong": [
+   "The color of the server rack",
+   "The brand of student laptops' cases",
+   "The number of printers"
+  ],
+  "ex": "Internet reliability and privacy rules affect whether cloud, on-premises, or hybrid fits best."
+ },
+ {
+  "q": "Which of the following is MOST likely true about on-premises security?",
+  "correct": [
+   "The organization owns it"
+  ],
+  "wrong": [
+   "The provider handles all of it",
+   "No one is responsible for it",
+   "Security isn't needed on-site"
+  ],
+  "ex": "With on-premises systems, the organization is responsible for physical and technical security."
+ },
+ {
+  "q": "A company moved all its servers to a cloud provider and closed its server room.\nWhich deployment model does it now use?",
+  "correct": [
+   "Cloud"
+  ],
+  "wrong": [
+   "On-premises",
+   "Hybrid",
+   "Air-gapped"
+  ],
+  "ex": "Running everything with a cloud provider is a cloud deployment."
+ },
+ {
+  "q": "Which of the following is a common reason to choose hybrid?",
+  "correct": [
+   "Keep some data local"
+  ],
+  "wrong": [
+   "Avoid using any cloud services at all",
+   "Avoid using any local servers at all",
+   "Avoid needing any network at all"
+  ],
+  "ex": "Hybrid lets organizations keep some systems local while using cloud benefits for others."
+ },
+ {
+  "q": "A manufacturer's factory machines must keep running even when the internet is down.\nWhere should the control systems run?",
+  "correct": [
+   "On-premises"
+  ],
+  "wrong": [
+   "Only in the cloud",
+   "Only on employees' phones",
+   "Only on a SaaS website"
+  ],
+  "ex": "Critical local systems should run on-premises so they don't depend on the internet."
+ },
+ {
+  "q": "A student is comparing cloud and on-premises deployments.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Cloud needs internet access",
+   "On-premises needs local hardware"
+  ],
+  "wrong": [
+   "Cloud needs a local server room",
+   "On-premises needs no maintenance",
+   "Cloud can't scale at all"
+  ],
+  "ex": "Cloud services rely on the internet, and on-premises needs local hardware."
+ },
+ {
+  "q": "Which of the following describes a private cloud?",
+  "correct": [
+   "Cloud for one organization"
+  ],
+  "wrong": [
+   "A cloud shared by the general public",
+   "A single USB drive used at home",
+   "A personal email account"
+  ],
+  "ex": "A private cloud is cloud-style infrastructure dedicated to one organization."
+ },
+ {
+  "q": "A company runs its own virtualized data center with self-service provisioning for internal teams.\nWhich BEST describes this?",
+  "correct": [
+   "A private cloud"
+  ],
+  "wrong": [
+   "A public cloud",
+   "Peer-to-peer",
+   "A single desktop"
+  ],
+  "ex": "Cloud-style infrastructure dedicated to one organization is a private cloud."
+ },
+ {
+  "q": "Which of the following describes a public cloud?",
+  "correct": [
+   "A provider's shared cloud"
+  ],
+  "wrong": [
+   "Servers owned by one company only",
+   "A local file share on a LAN",
+   "A USB drive passed between users"
+  ],
+  "ex": "Public clouds are run by providers and shared by many customers."
+ },
+ {
+  "q": "A small office wants backups stored both on a local NAS and in a cloud service.\nWhich approach is this?",
+  "correct": [
+   "Hybrid backup"
+  ],
+  "wrong": [
+   "On-premises only",
+   "Cloud only",
+   "No backup"
+  ],
+  "ex": "Combining local and cloud backups is a hybrid approach."
+ },
+ {
+  "q": "A business is moving to the cloud.\nWhich concerns should it plan for? (Choose two.)",
+  "correct": [
+   "Internet bandwidth",
+   "Vendor reliability"
+  ],
+  "wrong": [
+   "Building a server room",
+   "Buying server racks",
+   "Installing raised floors"
+  ],
+  "ex": "Cloud success depends on good internet and a reliable provider."
+ },
+ {
+  "q": "Which deployment model MOST likely requires the largest upfront investment?",
+  "correct": [
+   "On-premises"
+  ],
+  "wrong": [
+   "Cloud",
+   "SaaS-only",
+   "Pay-as-you-go"
+  ],
+  "ex": "On-premises requires buying hardware and facilities up front."
+ },
+ {
+  "q": "A company keeps its customer database on-premises but uses cloud servers when website traffic spikes.\nWhich strategy is this?",
+  "correct": [
+   "Hybrid bursting"
+  ],
+  "wrong": [
+   "On-premises only",
+   "Cloud only, no local",
+   "Peer-to-peer sharing"
+  ],
+  "ex": "Using cloud resources during peaks while keeping core systems local is a hybrid approach."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to keep systems on-premises?",
+  "correct": [
+   "Strict data control requirements"
+  ],
+  "wrong": [
+   "No IT staff at all",
+   "No budget for hardware",
+   "A need for instant global scaling"
+  ],
+  "ex": "Organizations with strict control or regulatory needs may keep systems on-premises."
+ },
+ {
+  "q": "A company's cloud provider has a regional outage. The company's apps are hosted only in that region.\nWhich BEST describes the impact?",
+  "correct": [
+   "The apps are unavailable"
+  ],
+  "wrong": [
+   "The apps run faster",
+   "The apps move to local PCs",
+   "The apps print reports"
+  ],
+  "ex": "Hosting in a single region means an outage there makes the apps unavailable."
+ },
+ {
+  "q": "An IT manager wants to reduce the risk of a single cloud region outage.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Use multiple regions",
+   "Keep backups elsewhere"
+  ],
+  "wrong": [
+   "Use one region only",
+   "Delete old backups to save money",
+   "Disable outage monitoring alerts"
+  ],
+  "ex": "Multiple regions and separate backups improve availability."
+ },
+ {
+  "q": "Which of the following BEST describes data sovereignty?",
+  "correct": [
+   "Data that is subject to the laws where it's stored"
+  ],
+  "wrong": [
+   "Data that is stored only on paper",
+   "Data that can't ever be backed up",
+   "Data that the cloud provider legally owns"
+  ],
+  "ex": "Data sovereignty means data is subject to the laws of the country where it is stored."
+ },
+ {
+  "q": "A European company must keep personal data within the EU.\nWhich cloud choice is MOST important?",
+  "correct": [
+   "An EU data center region"
+  ],
+  "wrong": [
+   "The cheapest global region",
+   "A region with the most servers",
+   "A region near the CEO's home"
+  ],
+  "ex": "Choosing an EU region helps meet data location requirements."
+ },
+ {
+  "q": "Which of the following describes a downside of the cloud?",
+  "correct": [
+   "Ongoing costs, vendor reliance"
+  ],
+  "wrong": [
+   "Large upfront hardware purchases",
+   "In-house repairs of server hardware",
+   "No remote access for staff"
+  ],
+  "ex": "Cloud services have ongoing costs and depend on the provider."
+ },
+ {
+  "q": "A small business with two employees wants email and file sharing without any servers.\nWhich model is BEST?",
+  "correct": [
+   "Cloud"
+  ],
+  "wrong": [
+   "On-premises",
+   "Private data center",
+   "Hybrid with racks"
+  ],
+  "ex": "Cloud services meet these needs without servers to manage."
+ },
+ {
+  "q": "A hospital is planning a hybrid deployment.\nWhich systems are MOST likely kept on-premises? (Choose two.)",
+  "correct": [
+   "Critical medical systems",
+   "Systems that must run locally"
+  ],
+  "wrong": [
+   "The public marketing website only",
+   "Staff email accounts only",
+   "Public social media pages"
+  ],
+  "ex": "Critical systems that must work locally are often kept on-premises."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason cloud deployments can be set up quickly?",
+  "correct": [
+   "No hardware needs to be bought"
+  ],
+  "wrong": [
+   "Every user gets a new laptop",
+   "Servers ship overnight to the office",
+   "Cables are installed automatically"
+  ],
+  "ex": "Cloud resources are provisioned online without buying hardware."
+ },
+ {
+  "q": "An organization's on-premises server room flooded, and all servers failed. It had no off-site backups.\nWhich lesson BEST applies?",
+  "correct": [
+   "Keep backups off-site, away from the server room"
+  ],
+  "wrong": [
+   "Keep more servers in the same room",
+   "Add more RAM to each server there",
+   "Buy faster CPUs for all the servers"
+  ],
+  "ex": "Off-site or cloud backups protect against local disasters."
+ },
+ {
+  "q": "Which of the following describes the internet's role in hybrid deployments?",
+  "correct": [
+   "It links local and cloud"
+  ],
+  "wrong": [
+   "It isn't needed at all",
+   "It replaces all local servers",
+   "It stores all of the data itself"
+  ],
+  "ex": "Hybrid systems use network connections to link on-premises and cloud resources."
+ },
+ {
+  "q": "A company is deciding between buying servers and renting cloud VMs for a project that lasts three months.\nWhich option is MOST cost-effective?",
+  "correct": [
+   "Renting cloud VMs"
+  ],
+  "wrong": [
+   "Buying new servers",
+   "Building a data center",
+   "Leasing a building"
+  ],
+  "ex": "For short projects, renting cloud resources avoids large purchases."
+ },
+ {
+  "q": "A business wants to keep control of sensitive data but use cloud collaboration tools.\nWhich approaches fit? (Choose two.)",
+  "correct": [
+   "Hybrid deployment",
+   "Keep sensitive data on-premises"
+  ],
+  "wrong": [
+   "Move everything to a public forum",
+   "Delete the sensitive data",
+   "Disable all access controls"
+  ],
+  "ex": "A hybrid model with sensitive data kept local meets both goals."
+ },
+ {
+  "q": "Which of the following is MOST likely managed by the provider in a cloud deployment?",
+  "correct": [
+   "Physical data center security"
+  ],
+  "wrong": [
+   "The customer's user passwords",
+   "The customer's business decisions",
+   "The customer's data classification"
+  ],
+  "ex": "Providers secure the physical facilities, while customers manage their users and data."
+ },
+ {
+  "q": "An IT team wants to test new software on cloud VMs before installing it on on-premises servers.\nWhich model does this use?",
+  "correct": [
+   "Hybrid"
+  ],
+  "wrong": [
+   "Cloud only",
+   "On-premises only",
+   "Peer-to-peer"
+  ],
+  "ex": "Using cloud resources alongside on-premises systems is hybrid."
+ },
+ {
+  "q": "Which of the following BEST describes \"cloud migration\"?",
+  "correct": [
+   "Moving systems to the cloud"
+  ],
+  "wrong": [
+   "Moving servers to a new room",
+   "Moving monitors to new desks",
+   "Moving files to a new folder"
+  ],
+  "ex": "Cloud migration moves workloads from on-premises to the cloud."
+ },
+ {
+  "q": "A company's staff work from home. Its apps run on-premises and require a VPN for access.\nWhich change would MOST simplify remote access?",
+  "correct": [
+   "Move apps to the cloud"
+  ],
+  "wrong": [
+   "Add more office printers",
+   "Install larger office monitors",
+   "Shut down the VPN entirely"
+  ],
+  "ex": "Cloud-hosted apps can be reached securely from anywhere without a company VPN."
+ },
+ {
+  "q": "Which deployment model MOST likely has the lowest dependence on the internet for local work?",
+  "correct": [
+   "On-premises"
+  ],
+  "wrong": [
+   "Cloud",
+   "SaaS",
+   "Public cloud"
+  ],
+  "ex": "On-premises systems can be used over the local network without internet access."
+ },
+ {
+  "q": "A school has unreliable internet. Its gradebook must be available during the school day.\nWhich deployment is the SAFEST choice?",
+  "correct": [
+   "Local or hybrid access"
+  ],
+  "wrong": [
+   "Cloud only, with no local copy",
+   "A public website for grades",
+   "Email attachments only"
+  ],
+  "ex": "Local access keeps the gradebook available when internet service fails."
+ },
+ {
+  "q": "A manager is explaining deployment models.\nWhich are deployment models? (Choose two.)",
+  "correct": [
+   "Hybrid",
+   "On-premises"
+  ],
+  "wrong": [
+   "SaaS",
+   "PaaS",
+   "IaaS service model"
+  ],
+  "ex": "Deployment models include on-premises, cloud, and hybrid. SaaS, PaaS, and IaaS are service models."
+ },
+ {
+  "q": "Which of the following describes \"on-premises\" hardware ownership?",
+  "correct": [
+   "The organization owns it"
+  ],
+  "wrong": [
+   "The cloud provider owns it",
+   "The users rent it daily",
+   "No one owns the hardware"
+  ],
+  "ex": "On-premises hardware is owned and managed by the organization."
+ },
+ {
+  "q": "A small accounting firm has one old server in a closet. It wants to stop worrying about hardware failures.\nWhich option BEST meets this goal?",
+  "correct": [
+   "Move to cloud services"
+  ],
+  "wrong": [
+   "Buy a second identical server",
+   "Move the server to a hallway",
+   "Turn off server monitoring"
+  ],
+  "ex": "Cloud services shift hardware maintenance and failures to the provider."
+ },
+ {
+  "q": "Which of the following is MOST likely an example of on-premises infrastructure?",
+  "correct": [
+   "A server rack in the office"
+  ],
+  "wrong": [
+   "A SaaS email account",
+   "A VM in a public cloud region",
+   "A streaming service"
+  ],
+  "ex": "Equipment in the organization's own building is on-premises."
+ }
+]

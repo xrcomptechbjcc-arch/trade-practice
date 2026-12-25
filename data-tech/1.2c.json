@@ -1,0 +1,607 @@
+[
+ {
+  "q": "Which of the following BEST describes the decimal number system?",
+  "correct": [
+   "Base 10, using digits 0 through 9"
+  ],
+  "wrong": [
+   "Base 2, using only the digits 0 and 1",
+   "Base 8, using the digits 0 through 7",
+   "Base 16, using 0 through 9 and A–F"
+  ],
+  "ex": "Decimal is base 10 and uses the digits 0–9. Base 2 is binary, base 8 is octal, and base 16 is hexadecimal."
+ },
+ {
+  "q": "A new user asks why computers show prices and totals in decimal when they work in binary internally.\nWhich of the following is the BEST explanation?",
+  "correct": [
+   "Decimal is the number system people use every day"
+  ],
+  "wrong": [
+   "Decimal is faster for the CPU to process",
+   "Decimal uses less memory than binary does",
+   "Decimal is required for all data storage"
+  ],
+  "ex": "People count and do everyday math in decimal, so computers convert binary values to decimal for display. Internally, the CPU still works in binary."
+ },
+ {
+  "q": "In the decimal number 4,725, what is the value of the digit 7?",
+  "correct": [
+   "700"
+  ],
+  "wrong": [
+   "7",
+   "70",
+   "7,000"
+  ],
+  "ex": "Reading from the right, the places are 1s, 10s, 100s, and 1,000s. The 7 is in the 100s place, so it is worth 700."
+ },
+ {
+  "q": "A technician sees the IPv4 address 192.168.1.25 on a printer's settings page.\nWhich number system is used to write each part of this address?",
+  "correct": [
+   "Decimal"
+  ],
+  "wrong": [
+   "Binary",
+   "Hexadecimal",
+   "Octal"
+  ],
+  "ex": "IPv4 addresses are written in dotted decimal, with four decimal numbers from 0 to 255. The computer stores them as 32 binary bits."
+ },
+ {
+  "q": "Which of the following is the decimal value of binary 11011?",
+  "correct": [
+   "27"
+  ],
+  "wrong": [
+   "25",
+   "29",
+   "23"
+  ],
+  "ex": "11011 = 16 + 8 + 0 + 2 + 1 = 27."
+ },
+ {
+  "q": "A student converts decimal 58 to binary for a homework problem.\nWhich of the following is correct?",
+  "correct": [
+   "111010"
+  ],
+  "wrong": [
+   "110110",
+   "111100",
+   "101110"
+  ],
+  "ex": "58 = 32 + 16 + 8 + 2, which is 111010. 110110 is 54, 111100 is 60, and 101110 is 46."
+ },
+ {
+  "q": "In the decimal system, each place value is how many times greater than the place to its right?",
+  "correct": [
+   "10"
+  ],
+  "wrong": [
+   "2",
+   "8",
+   "16"
+  ],
+  "ex": "Decimal is base 10, so each place is worth ten times the place to its right: 1, 10, 100, 1,000, and so on."
+ },
+ {
+  "q": "A cashier enters a sale amount of 150 into a register, and a programmer wants to know how the register stores it in hexadecimal.\nWhich of the following is the hexadecimal value of decimal 150?",
+  "correct": [
+   "96"
+  ],
+  "wrong": [
+   "69",
+   "150",
+   "9A"
+  ],
+  "ex": "150 = (9 × 16) + 6, so it is 96 in hex. 9A is 154."
+ },
+ {
+  "q": "A teacher asks students where decimal numbers appear in IT work.\nWhich of the following are commonly written in decimal? (Choose two.)",
+  "correct": [
+   "IPv4 addresses",
+   "Port numbers such as 443"
+  ],
+  "wrong": [
+   "Network adapter MAC addresses",
+   "Web color codes",
+   "IPv6 addresses"
+  ],
+  "ex": "IPv4 addresses (dotted decimal) and port numbers are written in decimal. MAC addresses, web color codes, and IPv6 addresses are written in hexadecimal."
+ },
+ {
+  "q": "Which of the following is the decimal value of hexadecimal 3A?",
+  "correct": [
+   "58"
+  ],
+  "wrong": [
+   "310",
+   "48",
+   "61"
+  ],
+  "ex": "3A = (3 × 16) + 10 = 58."
+ },
+ {
+  "q": "A student says that the decimal number 10 and the binary number 10 are the same value.\nWhich of the following correctly describes the two values?",
+  "correct": [
+   "Decimal 10 is ten, while binary 10 is two"
+  ],
+  "wrong": [
+   "Both values equal ten",
+   "Both values equal two",
+   "Decimal 10 is two; binary 10 is ten"
+  ],
+  "ex": "The same digits mean different values in different bases. Decimal 10 is ten, while binary 10 is one 2 and zero 1s, which is two."
+ },
+ {
+  "q": "How many unique digits does the decimal number system use?",
+  "correct": [
+   "10"
+  ],
+  "wrong": [
+   "2",
+   "9",
+   "16"
+  ],
+  "ex": "Decimal uses ten digits, 0 through 9. The largest single digit is 9, but there are ten digits including 0."
+ },
+ {
+  "q": "A network technician must convert the binary octet 10101100 into decimal to type it into a configuration screen.\nWhich of the following should the technician enter?",
+  "correct": [
+   "172"
+  ],
+  "wrong": [
+   "170",
+   "168",
+   "174"
+  ],
+  "ex": "10101100 = 128 + 32 + 8 + 4 = 172."
+ },
+ {
+  "q": "Which of the following decimal numbers is equal to octal 17?",
+  "correct": [
+   "15"
+  ],
+  "wrong": [
+   "17",
+   "7",
+   "23"
+  ],
+  "ex": "Octal 17 = (1 × 8) + 7 = 15."
+ },
+ {
+  "q": "An IT student needs to convert decimal 99 to binary.\nWhich of the following is correct?",
+  "correct": [
+   "1100011"
+  ],
+  "wrong": [
+   "1100101",
+   "1010011",
+   "1110001"
+  ],
+  "ex": "99 = 64 + 32 + 2 + 1, which is 1100011. The other options are 101, 83, and 113."
+ },
+ {
+  "q": "What is the place value of the third digit from the right in a decimal number?",
+  "correct": [
+   "Hundreds"
+  ],
+  "wrong": [
+   "Tens",
+   "Thousands",
+   "Ones"
+  ],
+  "ex": "Starting from the right, the places are ones, tens, hundreds, and thousands. The third digit is in the hundreds place."
+ },
+ {
+  "q": "A spreadsheet user sees the value 0x7B in an imported file and needs its decimal value.\nWhich of the following is correct?",
+  "correct": [
+   "123"
+  ],
+  "wrong": [
+   "117",
+   "113",
+   "78"
+  ],
+  "ex": "7B = (7 × 16) + 11 = 123."
+ },
+ {
+  "q": "A student is checking decimal-to-hex conversions on a worksheet.\nWhich of the following conversions are correct? (Choose two.)",
+  "correct": [
+   "250 = FA",
+   "201 = C9"
+  ],
+  "wrong": [
+   "172 = BC",
+   "99 = 36",
+   "35 = 32"
+  ],
+  "ex": "250 = (15 × 16) + 10 = FA, and 201 = (12 × 16) + 9 = C9. 172 is AC, 99 is 63, and 35 is 23."
+ },
+ {
+  "q": "Which of the following is the largest value a single decimal digit can hold?",
+  "correct": [
+   "9"
+  ],
+  "wrong": [
+   "10",
+   "7",
+   "15"
+  ],
+  "ex": "The decimal digits run from 0 to 9, so 9 is the largest. 10 already needs two digits."
+ },
+ {
+  "q": "A web server listens for secure web traffic on port 443.\nWhich number system is this port number written in?",
+  "correct": [
+   "Decimal"
+  ],
+  "wrong": [
+   "Binary",
+   "Hexadecimal",
+   "Octal"
+  ],
+  "ex": "Port numbers are normally written in decimal, from 0 to 65535. The computer stores them in binary."
+ },
+ {
+  "q": "What is the decimal value of binary 100011?",
+  "correct": [
+   "35"
+  ],
+  "wrong": [
+   "33",
+   "37",
+   "39"
+  ],
+  "ex": "100011 = 32 + 2 + 1 = 35."
+ },
+ {
+  "q": "A teacher asks the class why 255 shows up so often in IP addressing.\nWhich of the following is the BEST explanation?",
+  "correct": [
+   "It is the largest value that fits in 8 bits"
+  ],
+  "wrong": [
+   "It is the largest decimal number possible",
+   "It is the number of IP addresses",
+   "It is the total number of IP addresses"
+  ],
+  "ex": "Each part of an IPv4 address is one byte (8 bits), and the largest 8-bit value is 255 (11111111). That's why each octet ranges from 0 to 255."
+ },
+ {
+  "q": "Which of the following hexadecimal values equals decimal 300?",
+  "correct": [
+   "12C"
+  ],
+  "wrong": [
+   "300",
+   "1C2",
+   "12A"
+  ],
+  "ex": "300 = (1 × 256) + (2 × 16) + 12 = 12C. 12A is 298."
+ },
+ {
+  "q": "A student converts decimal 1,000 to hexadecimal and gets 3E8.\nIs the student correct?",
+  "correct": [
+   "Yes, 3 × 256 + 14 × 16 + 8 = 1,000"
+  ],
+  "wrong": [
+   "No, the answer should be 1000",
+   "No, the answer should be 3F8",
+   "No, decimal 1,000 can't be shown in hex"
+  ],
+  "ex": "3E8 = (3 × 256) + (14 × 16) + 8 = 768 + 224 + 8 = 1,000, so the answer is correct. 3F8 would be 1,016."
+ },
+ {
+  "q": "Which of the following decimal numbers is represented by octal 100?",
+  "correct": [
+   "64"
+  ],
+  "wrong": [
+   "100",
+   "8",
+   "256"
+  ],
+  "ex": "Octal 100 has a 1 in the 64s place (8 × 8), so it equals 64."
+ },
+ {
+  "q": "An accountant asks why her spreadsheet shows \"1E+12\" instead of 1,000,000,000,000.\nWhich of the following BEST explains this?",
+  "correct": [
+   "It is scientific notation for decimal 10^12"
+  ],
+  "wrong": [
+   "It is a hexadecimal value of the number",
+   "It is a binary rounding error in the spreadsheet",
+   "It is an octal value of the number"
+  ],
+  "ex": "Spreadsheets use scientific notation for very large decimal numbers. 1E+12 means 1 × 10^12. It is still a decimal value, not hex, binary, or octal."
+ },
+ {
+  "q": "A student is checking binary-to-decimal conversions.\nWhich of the following conversions are correct? (Choose two.)",
+  "correct": [
+   "11111010 = 250",
+   "10010110 = 150"
+  ],
+  "wrong": [
+   "11001001 = 210",
+   "1111011 = 127",
+   "100011 = 33"
+  ],
+  "ex": "11111010 = 128 + 64 + 32 + 16 + 8 + 2 = 250, and 10010110 = 128 + 16 + 4 + 2 = 150. 11001001 is 201, 1111011 is 123, and 100011 is 35."
+ },
+ {
+  "q": "Which of the following describes how decimal 2,048 is built from place values?",
+  "correct": [
+   "2 thousands, 0 hundreds, 4 tens, 8 ones"
+  ],
+  "wrong": [
+   "2 hundreds, 0 tens, 4 ones, 8 tenths",
+   "2 thousands, 4 hundreds, 8 tens, 0 ones",
+   "20 hundreds, 48 tens, 0 ones"
+  ],
+  "ex": "Reading the digits from left to right: 2 in the thousands place, 0 in the hundreds, 4 in the tens, and 8 in the ones."
+ },
+ {
+  "q": "A technician reads an error code 0x1F and needs to tell a user the decimal value over the phone.\nWhich value should the technician say?",
+  "correct": [
+   "31"
+  ],
+  "wrong": [
+   "16",
+   "115",
+   "25"
+  ],
+  "ex": "1F = (1 × 16) + 15 = 31."
+ },
+ {
+  "q": "Which of the following is the decimal value of binary 11110000?",
+  "correct": [
+   "240"
+  ],
+  "wrong": [
+   "224",
+   "248",
+   "15"
+  ],
+  "ex": "11110000 = 128 + 64 + 32 + 16 = 240. 15 would be 00001111."
+ },
+ {
+  "q": "A student is asked to put these values in order from smallest to largest: binary 1100, decimal 11, hexadecimal D.\nWhich of the following is the correct order?",
+  "correct": [
+   "Decimal 11, binary 1100, hex D"
+  ],
+  "wrong": [
+   "Binary 1100, decimal 11, hex D",
+   "Hex D, decimal 11, binary 1100",
+   "Decimal 11, hex D, binary 1100"
+  ],
+  "ex": "Converting to decimal: binary 1100 is 12, decimal 11 is 11, and hex D is 13. So the order is 11, 12, 13."
+ },
+ {
+  "q": "Which of the following is the octal value of decimal 8?",
+  "correct": [
+   "10"
+  ],
+  "wrong": [
+   "8",
+   "7",
+   "100"
+  ],
+  "ex": "Octal has no digit 8, so decimal 8 fills the 8s place once and is written as 10."
+ },
+ {
+  "q": "A programmer must store the decimal number 64 in binary.\nWhich of the following is correct?",
+  "correct": [
+   "1000000"
+  ],
+  "wrong": [
+   "100000",
+   "1100100",
+   "1000001"
+  ],
+  "ex": "64 is a single place value, so it is a 1 followed by six 0s. 100000 is 32, 1100100 is 100, and 1000001 is 65."
+ },
+ {
+  "q": "Which of the following is TRUE about decimal numbers in computers?",
+  "correct": [
+   "They are converted to binary to be processed"
+  ],
+  "wrong": [
+   "They are processed directly in base 10 by the CPU",
+   "They must be stored as hexadecimal text",
+   "They can only represent positive whole values"
+  ],
+  "ex": "Computers convert decimal values to binary for processing and storage, and convert results back to decimal for display. Decimal values can be negative."
+ },
+ {
+  "q": "An IT trainee asks why decimal is sometimes called \"base 10.\"\nWhich of the following is the BEST answer?",
+  "correct": [
+   "It uses ten digits and powers of ten"
+  ],
+  "wrong": [
+   "It was the tenth number system invented",
+   "Each digit can hold up to ten bits",
+   "It is ten times faster than binary"
+  ],
+  "ex": "Decimal is called base 10 because it uses ten digits (0–9) and each place value is a power of ten."
+ },
+ {
+  "q": "A student is classifying numbers on a worksheet.\nWhich of the following could ONLY be valid as decimal numbers, not binary or octal? (Choose two.)",
+  "correct": [
+   "9,120",
+   "48"
+  ],
+  "wrong": [
+   "10110",
+   "7070",
+   "1011"
+  ],
+  "ex": "9,120 and 48 contain the digits 9 and 8, which don't exist in binary or octal. 10110, 7070, and 1011 could be valid in more than one system."
+ },
+ {
+  "q": "Which of the following decimal values equals hexadecimal C9?",
+  "correct": [
+   "201"
+  ],
+  "wrong": [
+   "129",
+   "192",
+   "209"
+  ],
+  "ex": "C9 = (12 × 16) + 9 = 201."
+ },
+ {
+  "q": "A teacher writes 255.255.255.0 and asks what the first three numbers represent in binary.\nWhich of the following is correct?",
+  "correct": [
+   "Each equals 11111111"
+  ],
+  "wrong": [
+   "Each equals 10000000",
+   "Each equals 00000000",
+   "Each equals 11110000"
+  ],
+  "ex": "Each 255 in a subnet mask is a full byte of 1s: 11111111. The final 0 is 00000000."
+ },
+ {
+  "q": "Which of the following hexadecimal values is the decimal number 27?",
+  "correct": [
+   "1B"
+  ],
+  "wrong": [
+   "27",
+   "1A",
+   "2B"
+  ],
+  "ex": "27 = (1 × 16) + 11, and 11 is B, so 27 is 1B in hex. 1A is 26."
+ },
+ {
+  "q": "A student says that every decimal number has the same number of digits when written in binary.\nWhich of the following correctly responds to this claim?",
+  "correct": [
+   "Binary usually needs more digits"
+  ],
+  "wrong": [
+   "Binary always needs fewer digits than decimal",
+   "Binary always needs the same number of digits",
+   "Binary can't show any numbers above 9"
+  ],
+  "ex": "Because binary has only two digits, it usually needs more places than decimal. For example, decimal 100 takes seven binary digits (1100100)."
+ },
+ {
+  "q": "What is the decimal value of octal 52?",
+  "correct": [
+   "42"
+  ],
+  "wrong": [
+   "52",
+   "47",
+   "37"
+  ],
+  "ex": "Octal 52 = (5 × 8) + 2 = 42."
+ },
+ {
+  "q": "A data analyst imports a file where a temperature reading of 35 was saved in binary.\nWhich binary value should appear for decimal 35?",
+  "correct": [
+   "100011"
+  ],
+  "wrong": [
+   "100101",
+   "110001",
+   "101001"
+  ],
+  "ex": "35 = 32 + 2 + 1, which is 100011. 100101 is 37, 110001 is 49, and 101001 is 41."
+ },
+ {
+  "q": "Which of the following number systems is MOST commonly used by people for everyday counting?",
+  "correct": [
+   "Decimal"
+  ],
+  "wrong": [
+   "Binary",
+   "Octal",
+   "Hexadecimal"
+  ],
+  "ex": "People use decimal (base 10) for everyday counting and math. The other systems are used mainly in computing."
+ },
+ {
+  "q": "A programmer sees a timer setting of 0x96 seconds in a configuration file.\nHow many seconds is this in decimal?",
+  "correct": [
+   "150"
+  ],
+  "wrong": [
+   "96",
+   "126",
+   "156"
+  ],
+  "ex": "0x96 = (9 × 16) + 6 = 150 seconds."
+ },
+ {
+  "q": "A student is learning about place values in different number systems.\nWhich of the following are place values in the decimal system? (Choose two.)",
+  "correct": [
+   "100",
+   "1,000"
+  ],
+  "wrong": [
+   "16",
+   "64",
+   "4,096"
+  ],
+  "ex": "Decimal place values are powers of 10: 1, 10, 100, 1,000, and so on. 16 and 4,096 are hexadecimal place values, and 64 is an octal (and binary) place value."
+ },
+ {
+  "q": "Which of the following is the decimal value of binary 11001001?",
+  "correct": [
+   "201"
+  ],
+  "wrong": [
+   "209",
+   "193",
+   "205"
+  ],
+  "ex": "11001001 = 128 + 64 + 8 + 1 = 201."
+ },
+ {
+  "q": "A technician is told a device has address 10 and must decide whether that means ten or two.\nWhat should the technician do FIRST?",
+  "correct": [
+   "Confirm which number system the address uses"
+  ],
+  "wrong": [
+   "Assume it is binary and use two",
+   "Assume it is hex and use sixteen",
+   "Pick whichever value seems more likely to work"
+  ],
+  "ex": "The same digits mean different values in different bases, so the technician should confirm the number system before using the value. Guessing could configure the wrong address."
+ },
+ {
+  "q": "Which of the following is the decimal value of octal 144?",
+  "correct": [
+   "100"
+  ],
+  "wrong": [
+   "144",
+   "96",
+   "108"
+  ],
+  "ex": "Octal 144 = (1 × 64) + (4 × 8) + 4 = 64 + 32 + 4 = 100."
+ },
+ {
+  "q": "A student needs to write the decimal number 123 in octal.\nWhich of the following is correct?",
+  "correct": [
+   "173"
+  ],
+  "wrong": [
+   "123",
+   "175",
+   "7B"
+  ],
+  "ex": "123 = (1 × 64) + (7 × 8) + 3, so it is 173 in octal. 7B is the hexadecimal value."
+ },
+ {
+  "q": "Which of the following describes how to convert a binary number to decimal?",
+  "correct": [
+   "Add the place values that have a 1"
+  ],
+  "wrong": [
+   "Multiply all of the digits together in order",
+   "Count the number of 1s in the value",
+   "Replace each digit with its hex value"
+  ],
+  "ex": "To convert binary to decimal, add the place values (1, 2, 4, 8, and so on) for every position that holds a 1."
+ }
+]

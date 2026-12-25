@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A receptionist was typing a long letter and hadn't saved it when a power outage shut down her desktop. Yesterday's saved files are still there.\nWhich of the following BEST explains why the letter was lost?",
+  "correct": [
+   "RAM is volatile, so unsaved work was lost"
+  ],
+  "wrong": [
+   "The SSD is volatile and loses data",
+   "ROM is volatile and loses its data",
+   "The hard drive can only be read"
+  ],
+  "ex": "Unsaved work lives in RAM, which loses its contents when power is removed. Saved files were on non-volatile storage, which keeps data without power."
+ },
+ {
+  "q": "Which of the following BEST describes volatile memory?",
+  "correct": [
+   "It loses its data when the power is removed"
+  ],
+  "wrong": [
+   "It keeps data for years without power",
+   "It stores the computer's firmware code permanently",
+   "It is only found on optical discs"
+  ],
+  "ex": "Volatile memory, such as RAM, needs power to keep its contents."
+ },
+ {
+  "q": "Which of the following is an example of non-volatile storage?",
+  "correct": [
+   "SSD"
+  ],
+  "wrong": [
+   "System RAM",
+   "CPU cache",
+   "Video RAM (VRAM)"
+  ],
+  "ex": "SSDs keep data without power. RAM, CPU cache, and VRAM are volatile."
+ },
+ {
+  "q": "A school's digital sign must keep its schedule even if it is unplugged over a holiday break.\nWhere should the schedule be stored?",
+  "correct": [
+   "Flash storage"
+  ],
+  "wrong": [
+   "System RAM on the sign's board",
+   "The CPU's L2 cache memory",
+   "The graphics card's video memory"
+  ],
+  "ex": "The schedule must survive power loss, so it needs non-volatile flash storage. RAM, cache, and VRAM are cleared when power is removed."
+ },
+ {
+  "q": "A teacher asks which parts of the classroom PCs will still hold data after the computers are unplugged for summer.\nWhich of the following should you name? (Choose two.)",
+  "correct": [
+   "The SSD",
+   "The firmware chip"
+  ],
+  "wrong": [
+   "The system RAM modules",
+   "The CPU's cache memory",
+   "The graphics card's VRAM"
+  ],
+  "ex": "SSDs and firmware chips are non-volatile. RAM, CPU cache, and VRAM are volatile and are cleared without power."
+ },
+ {
+  "q": "A laptop's battery died while a user was editing a spreadsheet. AutoSave writes a copy every five minutes.\nWhat will she MOST likely recover?",
+  "correct": [
+   "Work up to the last AutoSave"
+  ],
+  "wrong": [
+   "Nothing, since all storage was cleared",
+   "Every change, since RAM kept a copy",
+   "Only the original empty spreadsheet"
+  ],
+  "ex": "AutoSave wrote copies to non-volatile storage, so work up to the last save survives. Changes since then were only in RAM."
+ },
+ {
+  "q": "Which of the following describes non-volatile storage?",
+  "correct": [
+   "It keeps data when powered off"
+  ],
+  "wrong": [
+   "It loses data when powered off",
+   "It only works while plugged in",
+   "It is erased at every restart"
+  ],
+  "ex": "Non-volatile storage, such as SSDs and HDDs, keeps data without power."
+ },
+ {
+  "q": "A developer's program keeps a visitor count in a variable. After each server reboot, the count resets to zero.\nWhich change would keep the count across reboots?",
+  "correct": [
+   "Save the count to a file on disk"
+  ],
+  "wrong": [
+   "Store it in a larger variable in memory",
+   "Add more RAM modules to the server",
+   "Keep the count in the CPU's cache"
+  ],
+  "ex": "Variables live in volatile RAM. Writing the count to non-volatile storage keeps it after a reboot."
+ },
+ {
+  "q": "Which of the following is volatile?",
+  "correct": [
+   "RAM"
+  ],
+  "wrong": [
+   "ROM",
+   "HDD",
+   "NVMe SSD"
+  ],
+  "ex": "RAM is volatile. ROM, HDDs, and SSDs are non-volatile."
+ },
+ {
+  "q": "A bakery owner leaves her point-of-sale program open when she shuts down each night. Each morning it takes a minute to load again.\nWhich of the following BEST explains this?",
+  "correct": [
+   "It reloads from storage into RAM"
+  ],
+  "wrong": [
+   "The SSD erases programs at shutdown",
+   "ROM clears its contents without power",
+   "The CPU deletes programs to save power"
+  ],
+  "ex": "RAM is cleared at shutdown, so the program must be read again from non-volatile storage into RAM each time."
+ },
+ {
+  "q": "An intern asks why servers are connected to a UPS.\nWhich of the following would be at risk in a sudden power loss? (Choose two.)",
+  "correct": [
+   "Data held in RAM",
+   "Unsaved changes in open files"
+  ],
+  "wrong": [
+   "Files already written to the SSD",
+   "Firmware stored on the ROM chip",
+   "Data saved on a backup tape"
+  ],
+  "ex": "Data in RAM, including unsaved changes, is lost when power fails. Data on SSDs, ROM, and tapes is non-volatile."
+ },
+ {
+  "q": "Which of the following BEST describes ROM?",
+  "correct": [
+   "Non-volatile memory for firmware"
+  ],
+  "wrong": [
+   "Volatile memory for running apps",
+   "Removable storage for photos",
+   "Temporary memory for graphics"
+  ],
+  "ex": "Read-only memory (ROM, often flash today) stores firmware and keeps it without power."
+ },
+ {
+  "q": "A help desk caller says her document \"goes back\" to an older version every time she restarts. She closes the lid and holds the power button without saving.\nWhich of the following should you recommend?",
+  "correct": [
+   "Save the document before shutting the computer down"
+  ],
+  "wrong": [
+   "Install more RAM so edits are kept",
+   "Replace the SSD with a hard drive",
+   "Store the document on the ROM chip"
+  ],
+  "ex": "Her edits stay in volatile RAM until saved. Saving writes them to non-volatile storage."
+ },
+ {
+  "q": "Which of the following stores data the CPU is actively working on and is cleared at shutdown?",
+  "correct": [
+   "System RAM"
+  ],
+  "wrong": [
+   "The boot SSD",
+   "The firmware chip",
+   "An external hard drive"
+  ],
+  "ex": "System RAM holds active data and is volatile."
+ },
+ {
+  "q": "A smart thermostat keeps its schedule even after the power goes out overnight.\nWhich of the following BEST explains this?",
+  "correct": [
+   "It stores the schedule in non-volatile memory"
+  ],
+  "wrong": [
+   "It keeps it only in volatile RAM",
+   "It stores it in the CPU's cache",
+   "It holds it in the display's memory"
+  ],
+  "ex": "The schedule is stored in non-volatile memory, so it survives power loss."
+ },
+ {
+  "q": "Which of the following is MOST likely lost if a computer is unplugged while running?",
+  "correct": [
+   "Unsaved work in memory"
+  ],
+  "wrong": [
+   "Files saved on the SSD",
+   "The computer's firmware",
+   "Photos on an external drive"
+  ],
+  "ex": "Anything in volatile RAM that hasn't been saved is lost."
+ },
+ {
+  "q": "A student is sorting components by whether they are volatile.\nWhich of the following are volatile? (Choose two.)",
+  "correct": [
+   "System RAM",
+   "CPU cache"
+  ],
+  "wrong": [
+   "Hard disk drive",
+   "USB flash drive",
+   "Firmware ROM chip"
+  ],
+  "ex": "RAM and CPU cache lose data without power. HDDs, flash drives, and ROM are non-volatile."
+ },
+ {
+  "q": "A field technician's tablet loses power in the middle of filling out a form in an app that saves only when she taps Submit.\nWhat happens to her unsubmitted entries?",
+  "correct": [
+   "They are likely lost with the unsaved data"
+  ],
+  "wrong": [
+   "They are saved on the tablet's SSD",
+   "They are kept in the tablet's firmware",
+   "They are copied to the SIM card"
+  ],
+  "ex": "Entries that haven't been saved exist only in volatile memory and are lost when power fails."
+ },
+ {
+  "q": "Which of the following describes why computers use both RAM and storage?",
+  "correct": [
+   "RAM is fast; storage is persistent"
+  ],
+  "wrong": [
+   "RAM is persistent; storage is fast",
+   "Both are volatile and lose data",
+   "Both are used only by the GPU"
+  ],
+  "ex": "RAM is fast working memory, and storage keeps data when the computer is off."
+ },
+ {
+  "q": "A kiosk app keeps a list of today's visitors only in memory. The kiosk restarts every night for updates.\nWhich of the following will happen to the list?",
+  "correct": [
+   "It will be cleared at restart"
+  ],
+  "wrong": [
+   "It will be saved to firmware",
+   "It will move to the GPU memory",
+   "It will remain in RAM forever"
+  ],
+  "ex": "Data kept only in RAM is lost when the device restarts. Saving to storage would keep it."
+ },
+ {
+  "q": "Which of the following is NOT volatile?",
+  "correct": [
+   "Flash storage"
+  ],
+  "wrong": [
+   "DRAM system memory",
+   "SRAM cache memory",
+   "VRAM graphics memory"
+  ],
+  "ex": "Flash storage is non-volatile. DRAM, SRAM cache, and VRAM are volatile."
+ },
+ {
+  "q": "An office manager wants to know why her computer \"forgets\" open programs after a restart but keeps her files.\nWhich of the following is the BEST explanation?",
+  "correct": [
+   "Open programs live in RAM, which restarts clear"
+  ],
+  "wrong": [
+   "Files live in RAM, programs on disk",
+   "Programs are stored only in the ROM chip",
+   "Restarting erases the SSD every single time"
+  ],
+  "ex": "Running programs are held in RAM, which is cleared at restart. Saved files are on non-volatile storage."
+ },
+ {
+  "q": "A technician is explaining RAM and SSDs to a new user.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "RAM is cleared at shutdown",
+   "SSDs keep data without power"
+  ],
+  "wrong": [
+   "SSDs are cleared at shutdown",
+   "RAM keeps data without power",
+   "Both lose data at shutdown"
+  ],
+  "ex": "RAM is volatile, and SSDs are non-volatile."
+ },
+ {
+  "q": "Which of the following describes hibernation?",
+  "correct": [
+   "Saving RAM's contents to storage"
+  ],
+  "wrong": [
+   "Deleting RAM's contents permanently",
+   "Moving files from storage to RAM",
+   "Turning off the computer's firmware"
+  ],
+  "ex": "Hibernation writes the contents of RAM to the drive so the computer can resume after power is removed."
+ },
+ {
+  "q": "A laptop in sleep mode loses power when its battery runs out. The user's open documents are gone when it starts.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Sleep keeps work in RAM"
+  ],
+  "wrong": [
+   "Sleep saves work to the SSD",
+   "Sleep stores work in firmware",
+   "Sleep copies work to the cloud"
+  ],
+  "ex": "Sleep keeps data in RAM using a little power. If power runs out, that data is lost."
+ },
+ {
+  "q": "Which of the following describes where a computer's BIOS/UEFI is stored?",
+  "correct": [
+   "Non-volatile flash memory"
+  ],
+  "wrong": [
+   "Volatile system RAM modules",
+   "The CPU's L1 cache memory",
+   "The graphics card's video RAM"
+  ],
+  "ex": "Firmware is stored in non-volatile flash so it's available at power-on."
+ },
+ {
+  "q": "A store's cash register crashed and restarted, but the day's completed sales were still recorded.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Sales were saved to storage"
+  ],
+  "wrong": [
+   "Sales were kept only in RAM",
+   "Sales were stored in the CPU",
+   "Sales were kept in VRAM"
+  ],
+  "ex": "Completed sales were written to non-volatile storage, so they survived the crash."
+ },
+ {
+  "q": "Which of the following is MOST likely to keep a phone's photos after it is turned off?",
+  "correct": [
+   "Its internal flash storage"
+  ],
+  "wrong": [
+   "Its system RAM memory",
+   "Its processor's cache",
+   "Its display's frame buffer memory"
+  ],
+  "ex": "Photos are saved to flash storage, which is non-volatile."
+ },
+ {
+  "q": "A company is designing an app for workers who may lose power suddenly.\nWhich features would help protect their work? (Choose two.)",
+  "correct": [
+   "Frequent automatic saving",
+   "Syncing data to the cloud"
+  ],
+  "wrong": [
+   "Keeping data only in memory",
+   "Saving only when the app closes",
+   "Disabling all autosave features"
+  ],
+  "ex": "Saving often and syncing to the cloud write data to non-volatile storage."
+ },
+ {
+  "q": "A gamer's console shows \"Saving... do not turn off\" before he unplugs it. His latest progress is missing next time.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The save hadn't reached storage"
+  ],
+  "wrong": [
+   "The game cleared its own firmware",
+   "The console's ROM was overwritten",
+   "The TV erased the saved game"
+  ],
+  "ex": "Unplugging during the save stopped the data from being written to non-volatile storage."
+ },
+ {
+  "q": "Which of the following BEST describes why RAM is used even though it is volatile?",
+  "correct": [
+   "It is much faster than storage"
+  ],
+  "wrong": [
+   "It keeps data for many years",
+   "It is cheaper per gigabyte than HDDs",
+   "It is required for long-term backups"
+  ],
+  "ex": "RAM is used for speed. Its contents are temporary."
+ },
+ {
+  "q": "An engineer wants a device to keep its settings even if its battery is removed for months.\nWhich storage should hold the settings?",
+  "correct": [
+   "Non-volatile flash"
+  ],
+  "wrong": [
+   "Volatile SRAM memory",
+   "System DRAM modules",
+   "Graphics video RAM"
+  ],
+  "ex": "Flash memory keeps data without power for long periods."
+ },
+ {
+  "q": "Which of the following describes what happens to RAM at shutdown?",
+  "correct": [
+   "Its contents are erased"
+  ],
+  "wrong": [
+   "Its contents are saved to ROM",
+   "Its contents move to the CPU",
+   "Its contents stay for a week"
+  ],
+  "ex": "RAM loses its contents when power is removed."
+ },
+ {
+  "q": "A technician is moving data from a failing laptop. The laptop won't start, but its SSD works in another computer.\nWhich of the following data can she MOST likely recover?",
+  "correct": [
+   "Files saved on the SSD"
+  ],
+  "wrong": [
+   "Unsaved work in RAM",
+   "Programs open at failure",
+   "The contents of the CPU cache"
+  ],
+  "ex": "Saved files are on the non-volatile SSD. RAM and cache contents were lost when power went off."
+ },
+ {
+  "q": "A user asks which items will still be there after she restarts her computer.\nWhich of the following will remain? (Choose two.)",
+  "correct": [
+   "Files saved to the drive",
+   "Installed applications"
+  ],
+  "wrong": [
+   "Unsaved text in an open app",
+   "Items on the clipboard only",
+   "Open browser tabs never saved"
+  ],
+  "ex": "Saved files and installed apps are on non-volatile storage. Unsaved text and clipboard contents are in RAM. (Some browsers can restore tabs, but only if they saved the session.)"
+ },
+ {
+  "q": "Which of the following is MOST likely to be stored in volatile memory?",
+  "correct": [
+   "The contents of the clipboard"
+  ],
+  "wrong": [
+   "The operating system install files",
+   "The computer's firmware code",
+   "A user's saved photo library"
+  ],
+  "ex": "Clipboard contents are kept in RAM and are lost at shutdown."
+ },
+ {
+  "q": "A medical device must not lose patient readings if its power fails briefly.\nWhich of the following is the BEST design choice?",
+  "correct": [
+   "Write readings to flash often"
+  ],
+  "wrong": [
+   "Keep readings only in RAM",
+   "Store readings in the CPU cache",
+   "Display readings without saving"
+  ],
+  "ex": "Writing readings to non-volatile flash frequently protects them during power loss."
+ },
+ {
+  "q": "Which pair correctly matches a component with its type?",
+  "correct": [
+   "RAM – volatile"
+  ],
+  "wrong": [
+   "SSD – volatile",
+   "ROM – volatile",
+   "HDD – volatile"
+  ],
+  "ex": "RAM is volatile. SSDs, ROM, and HDDs are non-volatile."
+ },
+ {
+  "q": "A writer uses a cloud document that saves each change automatically. Her laptop shuts off unexpectedly.\nWhat will she MOST likely find when she reopens the document?",
+  "correct": [
+   "Nearly all of her changes"
+  ],
+  "wrong": [
+   "None of her changes at all",
+   "Only the document's title",
+   "A corrupted, unreadable file"
+  ],
+  "ex": "Automatic saving to the cloud writes changes to non-volatile storage as she works."
+ },
+ {
+  "q": "Which of the following describes why ROM is called \"read-only\"?",
+  "correct": [
+   "It isn't changed in normal use"
+  ],
+  "wrong": [
+   "It can be read only one time",
+   "It is erased whenever it is read",
+   "It only stores the user's documents"
+  ],
+  "ex": "ROM holds firmware that normally isn't changed during everyday use, though flash-based ROM can be updated."
+ },
+ {
+  "q": "A technician is choosing where an IoT sensor should keep its configuration.\nWhich options keep settings after power loss? (Choose two.)",
+  "correct": [
+   "Flash memory",
+   "EEPROM"
+  ],
+  "wrong": [
+   "SRAM",
+   "DRAM",
+   "CPU registers"
+  ],
+  "ex": "Flash and EEPROM are non-volatile. SRAM, DRAM, and registers are volatile."
+ },
+ {
+  "q": "A video editor's computer crashes before she exports her project. The project file was last saved an hour ago.\nWhat will she MOST likely lose?",
+  "correct": [
+   "The last hour of edits"
+  ],
+  "wrong": [
+   "The entire project file",
+   "The installed editing app",
+   "The computer's firmware"
+  ],
+  "ex": "Edits since the last save were in RAM and are lost. The saved project file remains."
+ },
+ {
+  "q": "Which of the following is MOST important for keeping work safe when using volatile memory?",
+  "correct": [
+   "Saving work regularly"
+  ],
+  "wrong": [
+   "Turning off autosave",
+   "Adding more monitors",
+   "Closing the laptop lid"
+  ],
+  "ex": "Regular saving moves work from RAM to non-volatile storage."
+ },
+ {
+  "q": "A smart TV keeps its channel list after being unplugged, but forgets the last channel watched.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The last channel was kept only in RAM"
+  ],
+  "wrong": [
+   "The channel list is kept only in RAM",
+   "The TV's flash erases at every power-off",
+   "The TV's ROM is volatile and loses data"
+  ],
+  "ex": "The channel list was saved to non-volatile memory, while the last channel may only have been kept in RAM."
+ },
+ {
+  "q": "Which of the following BEST describes the main difference between volatile and non-volatile memory?",
+  "correct": [
+   "Whether the data survives a loss of power"
+  ],
+  "wrong": [
+   "Whether the data can be encrypted easily",
+   "Whether the data can be compressed easily",
+   "Whether the data can be shared online"
+  ],
+  "ex": "The key difference is whether the memory keeps data without power."
+ },
+ {
+  "q": "A network switch loses its new settings after a power outage, even though the admin applied them.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The settings weren't saved"
+  ],
+  "wrong": [
+   "The switch has no RAM at all",
+   "The switch's ports are volatile",
+   "The power cable was too long"
+  ],
+  "ex": "Many network devices keep changes in running memory until they are saved to startup (non-volatile) memory."
+ },
+ {
+  "q": "A technician is planning how a point-of-sale system handles power loss.\nWhich measures help protect data? (Choose two.)",
+  "correct": [
+   "A UPS for clean shutdown",
+   "Saving each sale right away"
+  ],
+  "wrong": [
+   "Keeping sales only in RAM",
+   "Turning off the autosave feature",
+   "Saving only at the end of the day"
+  ],
+  "ex": "A UPS allows a safe shutdown, and saving each sale immediately writes it to non-volatile storage."
+ },
+ {
+  "q": "A teacher copies a paragraph, then restarts her laptop before pasting it.\nWhat happens to the copied paragraph?",
+  "correct": [
+   "It is lost from the clipboard"
+  ],
+  "wrong": [
+   "It is saved to the firmware chip",
+   "It is kept on the SSD for later",
+   "It is printed automatically"
+  ],
+  "ex": "The clipboard is kept in volatile memory and is cleared at restart."
+ },
+ {
+  "q": "Which of the following is an example of volatile memory in a graphics card?",
+  "correct": [
+   "VRAM"
+  ],
+  "wrong": [
+   "Firmware flash",
+   "An M.2 SSD",
+   "A USB drive"
+  ],
+  "ex": "VRAM is volatile memory on a graphics card used for images and frames."
+ },
+ {
+  "q": "A router's admin made configuration changes and then unplugged it. The router came back with its old settings.\nWhich of the following is the MOST likely reason?",
+  "correct": [
+   "Changes weren't saved"
+  ],
+  "wrong": [
+   "The router's flash was too large",
+   "The router's cable was too short",
+   "The router's lights were too dim"
+  ],
+  "ex": "Some devices keep changes in running memory until they're saved to non-volatile memory."
+ }
+]

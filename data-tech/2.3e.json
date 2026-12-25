@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A five-person accounting office wants a central place on its LAN for shared files and automatic backups, without buying a full server or paying monthly fees.\nWhich solution fits BEST?",
+  "correct": [
+   "A NAS device on the office network"
+  ],
+  "wrong": [
+   "A monthly cloud storage plan",
+   "A rack-mounted file server",
+   "A set of USB flash drives"
+  ],
+  "ex": "A NAS is a low-cost storage appliance that shares files on the LAN and can run backups without a subscription."
+ },
+ {
+  "q": "Which of the following BEST describes a NAS?",
+  "correct": [
+   "A storage device shared on a network"
+  ],
+  "wrong": [
+   "A storage drive inside one desktop PC",
+   "A rewritable disc read by a laser",
+   "A memory module that holds active data"
+  ],
+  "ex": "Network-attached storage (NAS) is a dedicated device that provides shared storage to users over the network."
+ },
+ {
+  "q": "A company's Windows server stores department folders with access controlled by permissions.\nWhich role is the server performing?",
+  "correct": [
+   "File server"
+  ],
+  "wrong": [
+   "Cloud storage service",
+   "Wireless access point",
+   "Web server for the public"
+  ],
+  "ex": "A file server shares folders over the network and controls access with permissions."
+ },
+ {
+  "q": "A traveling sales team needs the same price sheets from hotels, airports, and customer sites.\nWhich storage option BEST meets this need?",
+  "correct": [
+   "A cloud storage service they can reach anywhere"
+  ],
+  "wrong": [
+   "NAS in the office closet",
+   "A shared USB flash drive",
+   "A file server on the office LAN"
+  ],
+  "ex": "Cloud storage is reachable from anywhere with internet access, which suits a mobile team."
+ },
+ {
+  "q": "A dental office needs shared storage that keeps working when the internet is down.\nWhich options meet this need? (Choose two.)",
+  "correct": [
+   "A NAS on the LAN",
+   "An on-site file server"
+  ],
+  "wrong": [
+   "A cloud storage service only",
+   "An online file-sharing website",
+   "A web-based email attachment"
+  ],
+  "ex": "A NAS and an on-site file server are reachable over the local network without internet access."
+ },
+ {
+  "q": "Which of the following is an advantage of cloud storage over a NAS?",
+  "correct": [
+   "No hardware to maintain"
+  ],
+  "wrong": [
+   "No monthly subscription fee",
+   "Works fully without internet",
+   "Data never leaves the building"
+  ],
+  "ex": "With cloud storage, the provider maintains the hardware. The other choices are advantages of a NAS."
+ },
+ {
+  "q": "A design studio keeps files only in a web-based cloud service, with no local copies. The office internet was down for a day.\nWhich problem did this MOST likely cause?",
+  "correct": [
+   "Staff couldn't reach files when the internet failed"
+  ],
+  "wrong": [
+   "All of the stored files were deleted",
+   "The NAS ran out of storage space",
+   "The files moved into the local RAM"
+  ],
+  "ex": "Cloud-only files require internet access to open."
+ },
+ {
+  "q": "How do users typically access a NAS?",
+  "correct": [
+   "As a shared folder over the network"
+  ],
+  "wrong": [
+   "Only by a USB cable to a single PC",
+   "Through each PC's own internal SATA port",
+   "Only through a public cloud storage website"
+  ],
+  "ex": "A NAS shares storage over the network, usually as mapped drives or shared folders."
+ },
+ {
+  "q": "A school with slow internet needs staff to edit large video files stored centrally in the building.\nWhich option gives the fastest access?",
+  "correct": [
+   "A NAS on the local network"
+  ],
+  "wrong": [
+   "A cloud storage service",
+   "Webmail attachments",
+   "An online file-sharing website"
+  ],
+  "ex": "A NAS on the LAN runs at local network speed and isn't limited by the slow internet link."
+ },
+ {
+  "q": "A manager asks what the team gains by moving files from individual PCs to a NAS.\nWhich benefits should you name? (Choose two.)",
+  "correct": [
+   "One central place to share files",
+   "Easier backups in one place"
+  ],
+  "wrong": [
+   "Files stay available without power",
+   "No network connection is required",
+   "Files are encrypted automatically"
+  ],
+  "ex": "A NAS centralizes files and simplifies backups. It still needs power and a network."
+ },
+ {
+  "q": "Which of the following controls who can open a shared folder on a file server?",
+  "correct": [
+   "Permissions"
+  ],
+  "wrong": [
+   "Drive capacity",
+   "Switch speed",
+   "Monitor size"
+  ],
+  "ex": "Folder and share permissions control which users can access files."
+ },
+ {
+  "q": "A nonprofit's NAS holds all its files. The NAS uses two drives in RAID 1.\nWhich of the following is STILL needed?",
+  "correct": [
+   "Separate backups"
+  ],
+  "wrong": [
+   "More monitors",
+   "A faster printer",
+   "A new keyboard"
+  ],
+  "ex": "RAID protects against a drive failure but not deletion, ransomware, theft, or fire. Separate backups are still needed."
+ },
+ {
+  "q": "Which of the following is MOST likely a cloud storage service?",
+  "correct": [
+   "An online file sync service"
+  ],
+  "wrong": [
+   "An internal SATA hard drive",
+   "A NAS in the office closet",
+   "A USB flash drive in a desk"
+  ],
+  "ex": "Cloud storage services store files on a provider's servers over the internet."
+ },
+ {
+  "q": "A small business wants files available both in the office and remotely, with local speed in the office.\nWhich approach BEST fits?",
+  "correct": [
+   "A NAS in the office plus cloud sync"
+  ],
+  "wrong": [
+   "USB flash drives carried by each user",
+   "DVDs burned and mailed to everyone weekly",
+   "Only each employee's own local hard drive"
+  ],
+  "ex": "A NAS gives fast local access, and syncing to the cloud adds remote access and an off-site copy."
+ },
+ {
+  "q": "A technician is setting up a new NAS.\nWhich steps are good practices? (Choose two.)",
+  "correct": [
+   "Change the default password",
+   "Set up user permissions"
+  ],
+  "wrong": [
+   "Leave its admin page open to the internet",
+   "Share one account among all users",
+   "Skip firmware updates to avoid downtime"
+  ],
+  "ex": "Changing default credentials and setting permissions secure the NAS."
+ },
+ {
+  "q": "Which of the following is MOST likely a disadvantage of cloud storage?",
+  "correct": [
+   "It depends on internet access"
+  ],
+  "wrong": [
+   "It requires on-site server hardware",
+   "It can't be reached from remote sites",
+   "It can't be shared with any other users"
+  ],
+  "ex": "Cloud storage needs internet access, and performance depends on connection speed."
+ },
+ {
+  "q": "A company's file server is old, and the IT manager wants to stop maintaining server hardware.\nWhich option BEST meets this goal?",
+  "correct": [
+   "Move files to cloud storage"
+  ],
+  "wrong": [
+   "Buy a second on-site file server",
+   "Add more RAM to the current server",
+   "Replace the server's cooling fans"
+  ],
+  "ex": "Cloud storage shifts hardware maintenance to the provider."
+ },
+ {
+  "q": "Which of the following describes a mapped network drive?",
+  "correct": [
+   "A drive letter for a share"
+  ],
+  "wrong": [
+   "A diagram of the office network layout",
+   "A second drive installed inside the PC",
+   "A paid cloud storage subscription plan"
+  ],
+  "ex": "A mapped drive assigns a drive letter, like S:, to a shared folder on a server or NAS."
+ },
+ {
+  "q": "Employees can't reach the shared S: drive, but internet access works.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The server or NAS is down"
+  ],
+  "wrong": [
+   "The internet provider has an outage",
+   "The users' web browsers need updates",
+   "The users' email accounts are locked"
+  ],
+  "ex": "Internet works, so the local file server or NAS (or the path to it) is the likely problem."
+ },
+ {
+  "q": "Which of the following is MOST likely stored on a file server?",
+  "correct": [
+   "Shared department files"
+  ],
+  "wrong": [
+   "A user's open browser tabs",
+   "The PC's firmware code",
+   "The CPU's cache data"
+  ],
+  "ex": "File servers store shared files for many users."
+ },
+ {
+  "q": "A business is comparing on-site storage and cloud storage.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "On-site works without internet",
+   "Cloud is reachable remotely"
+  ],
+  "wrong": [
+   "Cloud storage works with no internet",
+   "On-site storage needs no power at all",
+   "Both options are always free to use"
+  ],
+  "ex": "Local storage works over the LAN, and cloud storage is accessible from anywhere with internet."
+ },
+ {
+  "q": "A photographer wants her NAS reachable from home without exposing it directly to the internet.\nWhich approach is BEST?",
+  "correct": [
+   "Use a VPN to the office"
+  ],
+  "wrong": [
+   "Open all ports to the NAS",
+   "Share its password publicly",
+   "Disable the NAS's password"
+  ],
+  "ex": "A VPN provides secure remote access without exposing the NAS."
+ },
+ {
+  "q": "Which of the following BEST describes cloud storage?",
+  "correct": [
+   "Storage on a provider's servers"
+  ],
+  "wrong": [
+   "Storage on a PC's internal drive",
+   "Storage on a local USB drive",
+   "Storage in a PC's RAM"
+  ],
+  "ex": "Cloud storage keeps data on servers run by a provider and accessed over the internet."
+ },
+ {
+  "q": "A law firm's policy says client files must stay inside the office.\nWhich storage choice fits the policy?",
+  "correct": [
+   "An on-site file server"
+  ],
+  "wrong": [
+   "A public cloud folder",
+   "Personal email accounts",
+   "A public file-sharing site"
+  ],
+  "ex": "An on-site file server keeps files under the firm's control."
+ },
+ {
+  "q": "Which of the following is MOST likely to require a subscription?",
+  "correct": [
+   "Cloud storage"
+  ],
+  "wrong": [
+   "An internal HDD",
+   "A NAS you own",
+   "A USB drive"
+  ],
+  "ex": "Cloud storage services usually charge recurring fees."
+ },
+ {
+  "q": "A NAS is accessed by 20 users at once, and file transfers are slow. The NAS has a single 1 Gbps port.\nWhich upgrade would MOST likely help?",
+  "correct": [
+   "A faster network link to the NAS"
+  ],
+  "wrong": [
+   "A brighter status light on the NAS",
+   "Larger monitors for each of the users",
+   "Newer keyboards for each of the users"
+  ],
+  "ex": "Many users share the NAS's network link, so a faster or additional link can increase throughput."
+ },
+ {
+  "q": "A technician is explaining file servers.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "They share files over a network",
+   "They can control access by user"
+  ],
+  "wrong": [
+   "They only store one user's files",
+   "They work without any network",
+   "They are always in the cloud"
+  ],
+  "ex": "File servers share files on the network and use permissions to control access."
+ },
+ {
+  "q": "Which of the following describes \"sync\" in cloud storage?",
+  "correct": [
+   "Keeping copies matched"
+  ],
+  "wrong": [
+   "Deleting files from every device",
+   "Compressing files on one PC only",
+   "Encrypting files on a single device"
+  ],
+  "ex": "Sync keeps copies of files updated across devices and the cloud."
+ },
+ {
+  "q": "A user deleted a file in a synced cloud folder on her laptop. It disappeared from her phone too.\nWhich BEST explains this?",
+  "correct": [
+   "Sync copied the deletion"
+  ],
+  "wrong": [
+   "The phone ran out of storage",
+   "The cloud service crashed",
+   "The laptop's RAM failed"
+  ],
+  "ex": "Sync mirrors changes, including deletions, across devices. Many services keep deleted files in a recycle bin for a time."
+ },
+ {
+  "q": "Which of the following is NOT local network storage?",
+  "correct": [
+   "A public cloud drive"
+  ],
+  "wrong": [
+   "A NAS",
+   "A file server on the LAN",
+   "A shared folder on a LAN PC"
+  ],
+  "ex": "Public cloud drives are reached over the internet, not the local network."
+ },
+ {
+  "q": "An office wants to protect its NAS data from fire or theft.\nWhich is the BEST additional measure?",
+  "correct": [
+   "An off-site or cloud backup of the data"
+  ],
+  "wrong": [
+   "A second NAS in the same room",
+   "Larger drives installed in the same NAS",
+   "A faster network switch for the NAS"
+  ],
+  "ex": "An off-site backup keeps a copy away from the office."
+ },
+ {
+  "q": "A small business is choosing a NAS.\nWhich features are MOST useful? (Choose two.)",
+  "correct": [
+   "Multiple bays for RAID",
+   "Built-in backup tools"
+  ],
+  "wrong": [
+   "A built-in touchscreen display",
+   "A gaming controller port",
+   "A built-in optical disc burner"
+  ],
+  "ex": "Multiple bays support redundancy, and backup tools help protect data."
+ },
+ {
+  "q": "Which of the following describes a NAS compared with a file server?",
+  "correct": [
+   "A dedicated storage device"
+  ],
+  "wrong": [
+   "A NAS is a laptop with a large screen",
+   "A NAS is a cloud subscription plan",
+   "A NAS is a type of optical disc drive"
+  ],
+  "ex": "A NAS is purpose-built for storage, while a file server is often a general-purpose server."
+ },
+ {
+  "q": "A teacher saves lesson files to a NAS, but students on the guest Wi-Fi can't reach it.\nWhich is the MOST likely reason?",
+  "correct": [
+   "The guest network is isolated"
+  ],
+  "wrong": [
+   "The NAS has too much free storage space",
+   "The students' laptops need more RAM",
+   "The NAS's drives need defragmenting"
+  ],
+  "ex": "Guest networks are usually isolated from internal devices like a NAS."
+ },
+ {
+  "q": "Which of the following describes \"file sharing\" on a network?",
+  "correct": [
+   "Giving users access to files"
+  ],
+  "wrong": [
+   "Printing the same file on two printers",
+   "Deleting files after they're read",
+   "Storing files only in system memory"
+  ],
+  "ex": "File sharing makes files available to other users on the network."
+ },
+ {
+  "q": "A company moved to cloud storage. A user asks why her files load slower at a remote site with weak internet.\nWhich BEST explains this?",
+  "correct": [
+   "Cloud file speed depends on her internet connection"
+  ],
+  "wrong": [
+   "Cloud files are stored only in RAM",
+   "The cloud provider has no real servers",
+   "Files are loaded from her office printer"
+  ],
+  "ex": "Cloud storage performance depends on the internet connection."
+ },
+ {
+  "q": "An IT manager is setting permissions on a file server.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Give only needed access",
+   "Use groups to manage access"
+  ],
+  "wrong": [
+   "Give every user full control",
+   "Share the admin password with staff",
+   "Remove all permissions from shares"
+  ],
+  "ex": "Least privilege and group-based permissions keep access controlled and manageable."
+ },
+ {
+  "q": "Which of the following is MOST likely to be accessed by a UNC path such as \\\\server\\share?",
+  "correct": [
+   "A network shared folder"
+  ],
+  "wrong": [
+   "A local USB flash drive",
+   "A public web page on the internet",
+   "A printer's paper tray settings"
+  ],
+  "ex": "UNC paths point to shared folders on network servers or NAS devices."
+ },
+ {
+  "q": "A photographer's NAS drive fails, but she replaces it and the NAS rebuilds without data loss.\nWhich feature made this possible?",
+  "correct": [
+   "RAID redundancy"
+  ],
+  "wrong": [
+   "Cloud email",
+   "A larger monitor",
+   "A wireless mouse"
+  ],
+  "ex": "RAID redundancy keeps data available and rebuilds it onto the replacement drive."
+ },
+ {
+  "q": "Which of the following describes hybrid storage for a small business?",
+  "correct": [
+   "Local plus cloud storage"
+  ],
+  "wrong": [
+   "RAM combined with CPU cache memory",
+   "A laptop combined with a tablet",
+   "Two SSDs inside the same desktop"
+  ],
+  "ex": "Hybrid storage combines on-site storage with cloud storage."
+ },
+ {
+  "q": "An employee wants to share a large file with an outside client securely.\nWhich option is BEST?",
+  "correct": [
+   "A cloud sharing link with limited permissions"
+  ],
+  "wrong": [
+   "Posting it on a public web forum",
+   "Emailing the admin password to the client",
+   "Leaving it on an open, unprotected share"
+  ],
+  "ex": "Cloud sharing with access controls lets the client get the file securely."
+ },
+ {
+  "q": "A technician is troubleshooting slow NAS access.\nWhich factors could cause it? (Choose two.)",
+  "correct": [
+   "Network congestion",
+   "Slow or failing drives"
+  ],
+  "wrong": [
+   "The color of the NAS case",
+   "The user's desktop wallpaper",
+   "The office's printer model"
+  ],
+  "ex": "Network congestion and slow or failing drives can reduce NAS performance."
+ },
+ {
+  "q": "Which of the following BEST describes why businesses use file servers?",
+  "correct": [
+   "Central, controlled storage"
+  ],
+  "wrong": [
+   "Faster gaming on desktop computers",
+   "Higher resolution on office monitors",
+   "Lower power use on laptops"
+  ],
+  "ex": "File servers centralize files and control who can access them."
+ },
+ {
+  "q": "A cloud provider has an outage, and a company can't open its cloud files.\nWhich practice would have reduced the impact?",
+  "correct": [
+   "Keeping local copies"
+  ],
+  "wrong": [
+   "Using larger monitors",
+   "Adding RAM to PCs",
+   "Turning off backups"
+  ],
+  "ex": "Local copies or a hybrid setup let work continue during a cloud outage."
+ },
+ {
+  "q": "Which of the following is MOST likely used to connect a NAS to the network?",
+  "correct": [
+   "An Ethernet cable"
+  ],
+  "wrong": [
+   "An HDMI cable to the monitor",
+   "A VGA cable to the projector",
+   "A SATA cable to a desktop PC"
+  ],
+  "ex": "A NAS usually connects to a switch or router with Ethernet."
+ },
+ {
+  "q": "A school wants students to save work so they can reach it from any school computer.\nWhich option BEST meets this need?",
+  "correct": [
+   "Network or cloud storage they can reach anywhere"
+  ],
+  "wrong": [
+   "Each computer's own local drive",
+   "Each student's own system RAM",
+   "The computers' CPU cache memory"
+  ],
+  "ex": "Network or cloud storage lets students open their files from any computer."
+ },
+ {
+  "q": "Which of the following describes a cloud storage \"recycle bin\"?",
+  "correct": [
+   "Where deleted files stay a while"
+  ],
+  "wrong": [
+   "A bin for collecting broken hard drives",
+   "A folder that encrypts every file",
+   "A list of shared links"
+  ],
+  "ex": "Many cloud services keep deleted files for a period so they can be restored."
+ },
+ {
+  "q": "A business owner asks whether a NAS alone is enough to protect files from ransomware.\nWhich is the BEST answer?",
+  "correct": [
+   "No; keep offline backups too"
+  ],
+  "wrong": [
+   "Yes; a NAS can't ever be infected",
+   "Yes; RAID always stops ransomware",
+   "No; ransomware only affects printers"
+  ],
+  "ex": "Ransomware can encrypt files on network shares. Offline or versioned backups allow recovery."
+ },
+ {
+  "q": "A remote team member uploads a 2 GB file to cloud storage over a slow 5 Mbps upload connection.\nWhich of the following BEST describes what will happen?",
+  "correct": [
+   "The upload will take a long time"
+  ],
+  "wrong": [
+   "The upload will finish in one second",
+   "The file will be stored in RAM only",
+   "The NAS will reject the upload"
+  ],
+  "ex": "2 GB is about 16,000 megabits, so at 5 Mbps it takes close to an hour."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to choose a file server over a NAS?",
+  "correct": [
+   "It can run other services too"
+  ],
+  "wrong": [
+   "It needs no network connection",
+   "It has no operating system",
+   "It can't control permissions"
+  ],
+  "ex": "A general-purpose file server can also run other roles, such as directory services or applications."
+ }
+]

@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A user calls the help desk and says, \"My computer is broken.\" The technician has no other details yet.\nWhich of the following should the technician do FIRST?",
+  "correct": [
+   "Ask the user questions about the symptoms"
+  ],
+  "wrong": [
+   "Replace the computer's hard drive right away",
+   "Reinstall the operating system on the computer",
+   "Order a new computer for the user immediately"
+  ],
+  "ex": "The first step of the troubleshooting methodology is to identify the problem, which starts with gathering information from the user. Replacing parts or reinstalling before knowing the problem wastes time and may not help."
+ },
+ {
+  "q": "Which of the following is the FIRST step of the CompTIA troubleshooting methodology?",
+  "correct": [
+   "Identify the problem"
+  ],
+  "wrong": [
+   "Test the theory to determine the cause",
+   "Establish a theory of probable cause",
+   "Document findings and lessons learned"
+  ],
+  "ex": "The methodology begins with identifying the problem. Establishing and testing a theory come next, and documentation is the final step."
+ },
+ {
+  "q": "A teacher reports that her classroom projector stopped working this morning. It worked yesterday afternoon.\nWhich of the following questions would BEST help identify the problem?",
+  "correct": [
+   "\"Has anything changed since yesterday?\""
+  ],
+  "wrong": [
+   "\"What is your favorite projector brand?\"",
+   "\"How long have you worked at the school?\"",
+   "\"Would you like a brand-new laptop instead?\""
+  ],
+  "ex": "Asking whether anything has changed is a key part of identifying the problem, because recent changes often cause new issues. The other questions don't gather useful information."
+ },
+ {
+  "q": "A user says a printer is \"printing weird.\" The technician asks the user to print a test page while she watches.\nWhich part of identifying the problem is the technician performing?",
+  "correct": [
+   "Duplicating the problem"
+  ],
+  "wrong": [
+   "Establishing a plan of action",
+   "Documenting the lessons learned",
+   "Implementing preventive measures"
+  ],
+  "ex": "Reproducing the issue lets the technician see the exact symptoms, which is part of identifying the problem. Planning, documentation, and prevention come later."
+ },
+ {
+  "q": "Which of the following is part of identifying the problem?",
+  "correct": [
+   "Gathering information from the user"
+  ],
+  "wrong": [
+   "Implementing the chosen solution",
+   "Verifying full system functionality",
+   "Documenting the final outcome"
+  ],
+  "ex": "Identifying the problem includes gathering information, questioning users, identifying symptoms, and finding out what changed. The other actions happen in later steps."
+ },
+ {
+  "q": "A help desk technician receives a ticket that says only, \"Email doesn't work.\"\nWhich of the following actions are part of identifying the problem? (Choose two.)",
+  "correct": [
+   "Ask which email program and device are used",
+   "Ask what error message, if any, appears"
+  ],
+  "wrong": [
+   "Reset the user's password right away",
+   "Replace the user's network cable immediately",
+   "Write the final resolution in the ticket"
+  ],
+  "ex": "Asking about the program, device, and error message gathers the information needed to identify the problem. Resetting passwords or replacing cables before understanding the issue skips steps, and the resolution is documented at the end."
+ },
+ {
+  "q": "A manager reports three issues at once: her monitor flickers, her keyboard is sticky, and she can't reach a shared folder.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Approach each problem individually"
+  ],
+  "wrong": [
+   "Assume one cause explains every problem",
+   "Fix only the issue that is the easiest",
+   "Replace the entire computer at once"
+  ],
+  "ex": "When several problems are reported, CompTIA's methodology recommends approaching multiple problems individually. They may have different causes."
+ },
+ {
+  "q": "Which of the following BEST describes \"identify symptoms\" during troubleshooting?",
+  "correct": [
+   "Noting what the user sees or experiences"
+  ],
+  "wrong": [
+   "Choosing the single most likely cause of the issue",
+   "Applying the fix that should solve the issue",
+   "Recording what was done after the fix"
+  ],
+  "ex": "Symptoms are what the user observes, such as error messages, noises, or slow performance. Choosing a cause, applying a fix, and recording results are later steps."
+ },
+ {
+  "q": "A user says her laptop \"won't connect.\" The technician wants more detail before forming a theory.\nWhich of the following is the BEST question to ask?",
+  "correct": [
+   "\"Does it fail on Wi-Fi, a cable, or both?\""
+  ],
+  "wrong": [
+   "\"Which theory do you think is the correct one?\"",
+   "\"Should I document this ticket as resolved now?\"",
+   "\"Do you want me to escalate this to a vendor today?\""
+  ],
+  "ex": "Asking whether the problem affects Wi-Fi, a cable, or both narrows down the symptoms, which is part of identifying the problem."
+ },
+ {
+  "q": "Several employees report they can't open a web-based timesheet app. Others in the same office can open it.\nWhich of the following should the technician do NEXT to identify the problem?",
+  "correct": [
+   "Find out what the affected users have in common"
+  ],
+  "wrong": [
+   "Reinstall the web browser on every computer",
+   "Replace the office's internet router immediately",
+   "Close the ticket because some users can work"
+  ],
+  "ex": "Comparing affected and unaffected users helps define the scope of the problem, such as one department, browser, or location."
+ },
+ {
+  "q": "Which of the following is MOST important to do before trying any fixes?",
+  "correct": [
+   "Understand what the problem actually is"
+  ],
+  "wrong": [
+   "Order replacement parts for the device right away",
+   "Write the lessons learned document",
+   "Implement preventive measures for it"
+  ],
+  "ex": "Fixes should follow a clear understanding of the problem. Ordering parts or writing lessons learned before identifying the problem skips the methodology."
+ },
+ {
+  "q": "A user tells the technician that her computer started freezing right after she installed a new screen-recording app.\nWhich part of identifying the problem does this information address?",
+  "correct": [
+   "Determining what has changed"
+  ],
+  "wrong": [
+   "Testing the theory to find the cause",
+   "Verifying full system functionality",
+   "Documenting the outcome of the fix"
+  ],
+  "ex": "Learning that a new app was installed answers \"what has changed?\", which is part of identifying the problem."
+ },
+ {
+  "q": "A technician is gathering information about a slow laptop.\nWhich of the following are good questions to ask the user? (Choose two.)",
+  "correct": [
+   "\"When did the slowness begin?\"",
+   "\"Does it happen with every program?\""
+  ],
+  "wrong": [
+   "\"Can I wipe the laptop without asking?\"",
+   "\"Is it okay if I skip documenting this?\"",
+   "\"Should I replace the CPU right away?\""
+  ],
+  "ex": "Asking when the problem began and whether it happens with every program gathers information to identify the problem. The other questions skip important steps."
+ },
+ {
+  "q": "A user describes her problem as \"the internet is down,\" but her email client and chat app still work.\nWhich of the following BEST describes what the technician should do?",
+  "correct": [
+   "Ask exactly which sites or apps fail"
+  ],
+  "wrong": [
+   "Restart all of the building's network equipment",
+   "Tell the user the internet is working fine",
+   "Replace the user's network adapter right now"
+  ],
+  "ex": "The user's description doesn't match all the symptoms. Asking exactly what fails helps identify the real problem, which may be one website or the browser."
+ },
+ {
+  "q": "Which of the following should a technician do if possible while identifying the problem?",
+  "correct": [
+   "Duplicate the problem"
+  ],
+  "wrong": [
+   "Replace the motherboard",
+   "Escalate to a vendor",
+   "Close the support ticket"
+  ],
+  "ex": "Duplicating the problem confirms the symptoms. Replacing parts, escalating, and closing the ticket come later, if at all."
+ },
+ {
+  "q": "A technician arrives at a desk where a user says her monitor is blank. The technician sees the monitor's power light is off.\nWhich of the following is this observation an example of?",
+  "correct": [
+   "Identifying symptoms"
+  ],
+  "wrong": [
+   "Testing a theory",
+   "Implementing a solution",
+   "Documenting lessons learned"
+  ],
+  "ex": "Noticing that the power light is off is an observed symptom, which is part of identifying the problem."
+ },
+ {
+  "q": "A user reports that her spreadsheet crashes. When asked, she says it only happens with one large file, not with others.\nWhy is this information valuable?",
+  "correct": [
+   "It narrows the problem's scope"
+  ],
+  "wrong": [
+   "It proves the computer must be replaced",
+   "It confirms the problem is fully solved",
+   "It means no further questions are needed"
+  ],
+  "ex": "Knowing the crash happens only with one file narrows the scope and points toward the file rather than the whole application or computer."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of questioning the user?",
+  "correct": [
+   "To gather details about the issue"
+  ],
+  "wrong": [
+   "To decide who caused the issue",
+   "To skip the testing step later",
+   "To avoid documenting the issue later on"
+  ],
+  "ex": "Questioning the user gathers the details needed to identify the problem. It is not about blame, and it doesn't replace later steps."
+ },
+ {
+  "q": "A school technician receives reports that a computer lab's PCs can't print.\nWhich of the following steps help identify the problem? (Choose two.)",
+  "correct": [
+   "Check whether all lab PCs are affected",
+   "Try printing a test page from one PC"
+  ],
+  "wrong": [
+   "Replace the printer's toner cartridge",
+   "Reinstall Windows on all of the lab PCs",
+   "Write a lessons learned report"
+  ],
+  "ex": "Checking how many PCs are affected defines the scope, and printing a test page duplicates the problem. Replacing toner or reinstalling Windows jumps to fixes without evidence."
+ },
+ {
+  "q": "A remote employee says his VPN connection drops several times a day. The technician can't see it happen during a short remote session.\nWhich of the following would BEST help identify the problem?",
+  "correct": [
+   "Ask the user to note the time and any error"
+  ],
+  "wrong": [
+   "Tell the user the problem doesn't exist",
+   "Replace the user's laptop without checking anything",
+   "Document the issue as resolved right away"
+  ],
+  "ex": "When a problem is intermittent, having the user record when it happens and any error messages gathers the information needed to identify it."
+ },
+ {
+  "q": "Which of the following is an example of gathering information during troubleshooting?",
+  "correct": [
+   "Reviewing error messages and logs"
+  ],
+  "wrong": [
+   "Replacing a failed power supply",
+   "Updating the help desk knowledge base",
+   "Scheduling routine maintenance"
+  ],
+  "ex": "Reviewing error messages and logs gathers information about the problem. Replacing parts, updating documentation, and scheduling maintenance happen later."
+ },
+ {
+  "q": "A user reports her laptop battery drains quickly. The technician asks how long it lasts now and how long it used to last.\nWhich step of the methodology does this question support?",
+  "correct": [
+   "Identifying the problem"
+  ],
+  "wrong": [
+   "Testing the theory to find the cause",
+   "Verifying full system functionality",
+   "Implementing preventive measures"
+  ],
+  "ex": "Asking how battery life has changed gathers information about the symptoms, which is part of identifying the problem."
+ },
+ {
+  "q": "A technician gets a ticket that says, \"Computer is slow and the printer jams.\" The user wants both fixed.\nWhich of the following is the BEST way to handle the ticket?",
+  "correct": [
+   "Treat the two issues as separate problems"
+  ],
+  "wrong": [
+   "Assume the printer is slowing the computer",
+   "Fix only the computer and close the ticket",
+   "Ignore the printer since it is a separate device"
+  ],
+  "ex": "Approaching multiple problems individually keeps the troubleshooting clear, because the issues likely have separate causes."
+ },
+ {
+  "q": "Which of the following describes why technicians ask \"What has changed?\"",
+  "correct": [
+   "Recent changes often cause new problems"
+  ],
+  "wrong": [
+   "Changes always fix existing problems",
+   "The question is required for billing",
+   "It replaces the need to test any of the theories"
+  ],
+  "ex": "New software, updates, hardware, or settings changes often cause new problems, so asking about changes helps identify them."
+ },
+ {
+  "q": "A user's tablet won't charge. The technician is identifying the problem.\nWhich of the following details should the technician gather? (Choose two.)",
+  "correct": [
+   "Whether a different charger works",
+   "Whether the charging light turns on"
+  ],
+  "wrong": [
+   "Whether the tablet's apps are updated",
+   "Whether the user's email password changed",
+   "Whether the office printer is online"
+  ],
+  "ex": "Trying another charger and checking the charging light gather symptoms directly related to the problem. The other details aren't related to charging."
+ },
+ {
+  "q": "A user says, \"My computer makes a loud clicking sound and then won't start.\" The technician writes down the exact symptoms.\nWhich part of the methodology is the technician completing?",
+  "correct": [
+   "Identifying the problem"
+  ],
+  "wrong": [
+   "Establishing a plan of action",
+   "Verifying full functionality",
+   "Implementing the solution"
+  ],
+  "ex": "Recording the exact symptoms is part of identifying the problem."
+ },
+ {
+  "q": "Which of the following is NOT part of identifying the problem?",
+  "correct": [
+   "Implementing the solution"
+  ],
+  "wrong": [
+   "Questioning the user",
+   "Identifying symptoms",
+   "Determining recent changes"
+  ],
+  "ex": "Implementing the solution is a later step. Questioning users, identifying symptoms, and determining changes are all part of identifying the problem."
+ },
+ {
+  "q": "A new technician starts replacing parts as soon as a user describes a problem.\nWhich of the following should a senior technician recommend?",
+  "correct": [
+   "Gather information before making changes"
+  ],
+  "wrong": [
+   "Replace more parts to finish faster",
+   "Skip asking the user any questions to save time",
+   "Document the issue before diagnosing"
+  ],
+  "ex": "Gathering information first identifies the real problem and avoids unnecessary changes and costs."
+ },
+ {
+  "q": "A store manager says the point-of-sale system \"crashes all the time.\" The technician asks how often and at what time of day.\nWhy is this information useful?",
+  "correct": [
+   "It may reveal a pattern behind the crashes"
+  ],
+  "wrong": [
+   "It proves the hardware must be replaced",
+   "It shows the user caused the crashes",
+   "It confirms the solution has already worked"
+  ],
+  "ex": "Frequency and timing can reveal patterns, such as crashes during busy hours or after updates, which helps identify the problem."
+ },
+ {
+  "q": "Which of the following BEST describes the goal of identifying the problem?",
+  "correct": [
+   "Clearly define what is wrong"
+  ],
+  "wrong": [
+   "Decide which parts to purchase",
+   "Record the steps that were taken",
+   "Prevent the problem in the future"
+  ],
+  "ex": "The goal is to clearly define what is wrong. Purchasing, recording, and prevention happen later."
+ },
+ {
+  "q": "A user reports that her mouse pointer moves on its own. The technician checks whether anyone else can use the computer remotely.\nWhich part of identifying the problem is the technician MOST likely performing?",
+  "correct": [
+   "Gathering information about the system"
+  ],
+  "wrong": [
+   "Implementing preventive measures",
+   "Documenting the final outcome of the repair work",
+   "Verifying full functionality"
+  ],
+  "ex": "Checking for remote access software gathers information about the system to identify what's causing the symptoms."
+ },
+ {
+  "q": "A help desk analyst is identifying the problem for a user who can't sign in.\nWhich of the following questions are MOST useful? (Choose two.)",
+  "correct": [
+   "\"What error message appears?\"",
+   "\"Did you recently change your password?\""
+  ],
+  "wrong": [
+   "\"Can I replace the motherboard now?\"",
+   "\"Have you documented the final outcome of this yet?\"",
+   "\"Do you want to skip the testing step?\""
+  ],
+  "ex": "Asking about the error message and recent password changes gathers relevant information. The other questions aren't useful for identifying the problem."
+ },
+ {
+  "q": "A technician receives a report that a conference room display shows \"No Signal.\" She checks whether the display works with a different laptop.\nWhich of the following is she doing?",
+  "correct": [
+   "Gathering information to identify the problem"
+  ],
+  "wrong": [
+   "Implementing a permanent solution to the issue at hand",
+   "Documenting lessons learned",
+   "Implementing preventive measures"
+  ],
+  "ex": "Trying another laptop gathers information about whether the problem is the display or the original laptop."
+ },
+ {
+  "q": "Which of the following describes the BEST order for the first two troubleshooting steps?",
+  "correct": [
+   "Identify the problem, then establish a theory"
+  ],
+  "wrong": [
+   "Establish a theory, then identify the problem",
+   "Test a theory, then identify the problem",
+   "Document findings, then identify the problem"
+  ],
+  "ex": "CompTIA's methodology starts with identifying the problem and then establishing a theory of probable cause."
+ },
+ {
+  "q": "A technician gets a call from a user whose application shows the error \"Out of memory.\" The user asks for a fix immediately.\nWhich of the following should the technician do FIRST?",
+  "correct": [
+   "Ask when the error appears and what is running"
+  ],
+  "wrong": [
+   "Buy and install more RAM right away",
+   "Reinstall the operating system immediately",
+   "Close the ticket and ask the user to restart the computer"
+  ],
+  "ex": "Gathering details about when the error appears and what is running identifies the problem before any fix is chosen."
+ },
+ {
+  "q": "Which of the following is an example of determining whether anything has changed?",
+  "correct": [
+   "Asking if new software was installed"
+  ],
+  "wrong": [
+   "Asking the user to rate the service",
+   "Replacing the system's storage drive",
+   "Writing up the lessons learned"
+  ],
+  "ex": "Asking about new software checks for recent changes. Ratings, replacements, and lessons learned don't help identify the problem."
+ },
+ {
+  "q": "Two users on the same floor report slow file downloads. A third user on another floor reports no issues.\nWhat does this information MOST likely help the technician do?",
+  "correct": [
+   "Narrow down the scope of the problem"
+  ],
+  "wrong": [
+   "Prove the problem is with the server",
+   "Confirm the problem is fully resolved",
+   "Skip the step of forming a theory"
+  ],
+  "ex": "Knowing that only one floor is affected narrows the scope, possibly to that floor's network equipment."
+ },
+ {
+  "q": "A technician is training new staff on identifying the problem.\nWhich of the following are part of this step? (Choose two.)",
+  "correct": [
+   "Questioning users",
+   "Duplicating the problem if possible"
+  ],
+  "wrong": [
+   "Implementing the solution that was chosen",
+   "Verifying full functionality",
+   "Documenting lessons learned"
+  ],
+  "ex": "Questioning users and duplicating the problem are part of identifying it. Implementing, verifying, and documenting are later steps."
+ },
+ {
+  "q": "A user says a website \"doesn't load.\" The technician tries the same website on her own computer, and it loads fine.\nWhich of the following does this result MOST likely show?",
+  "correct": [
+   "The issue may be on the user's side"
+  ],
+  "wrong": [
+   "The website is down for everyone on the internet",
+   "The problem is fully resolved",
+   "The issue must be with the server"
+  ],
+  "ex": "If the site loads elsewhere, the problem is likely with the user's computer, browser, or network, which narrows the scope."
+ },
+ {
+  "q": "Which of the following BEST describes \"duplicate the problem\"?",
+  "correct": [
+   "Making the issue happen again to observe it"
+  ],
+  "wrong": [
+   "Creating a backup copy of all of the user's files",
+   "Writing the problem down twice",
+   "Replacing the device with a duplicate"
+  ],
+  "ex": "Duplicating the problem means reproducing it so the symptoms can be observed directly."
+ },
+ {
+  "q": "An employee calls about a laptop that won't turn on. The technician asks whether it was dropped, got wet, or was recently updated.\nWhich of the following BEST describes these questions?",
+  "correct": [
+   "Questions about recent changes or events"
+  ],
+  "wrong": [
+   "Questions about the plan of action",
+   "Questions for verifying functionality",
+   "Questions for documenting lessons learned"
+  ],
+  "ex": "Asking about drops, spills, and updates identifies recent changes or events that could explain the problem."
+ },
+ {
+  "q": "Which of the following is a good practice when identifying the problem?",
+  "correct": [
+   "Back up data before making changes"
+  ],
+  "wrong": [
+   "Make several changes at once to save time",
+   "Skip talking to the user",
+   "Close the ticket quickly"
+  ],
+  "ex": "Backing up data before making changes protects the user's files if something goes wrong later. Making several changes at once makes it hard to know what worked."
+ },
+ {
+  "q": "A user says her phone's screen is \"glitchy.\" The technician asks her to describe exactly what happens and when.\nWhich of the following is the technician doing?",
+  "correct": [
+   "Identifying the problem"
+  ],
+  "wrong": [
+   "Testing a theory",
+   "Implementing a solution",
+   "Documenting findings"
+  ],
+  "ex": "Asking the user to describe the exact symptoms is part of identifying the problem."
+ },
+ {
+  "q": "A small business owner reports that his Wi-Fi is slow. The technician is identifying the problem.\nWhich of the following actions are appropriate at this stage? (Choose two.)",
+  "correct": [
+   "Run a speed test in several locations",
+   "Ask when the slowness happens"
+  ],
+  "wrong": [
+   "Replace the wireless router immediately",
+   "Upgrade the internet plan right away",
+   "Write the final ticket resolution"
+  ],
+  "ex": "Running speed tests and asking when the slowness happens gather information. Replacing equipment or upgrading the plan without evidence skips steps."
+ },
+ {
+  "q": "A user claims a shared folder \"disappeared.\" The technician finds the folder was moved to a new server over the weekend.\nWhich part of identifying the problem did the technician complete?",
+  "correct": [
+   "Determining what changed"
+  ],
+  "wrong": [
+   "Implementing preventive measures",
+   "Verifying full functionality",
+   "Documenting lessons learned"
+  ],
+  "ex": "Finding that the folder moved over the weekend identifies a recent change, which explains the symptom."
+ },
+ {
+  "q": "Which of the following describes how a technician should handle a vague problem report?",
+  "correct": [
+   "Ask follow-up questions for details"
+  ],
+  "wrong": [
+   "Guess the cause and try a fix",
+   "Refuse to help until it is clearer",
+   "Escalate it without asking anything"
+  ],
+  "ex": "Follow-up questions turn a vague report into a clear problem description."
+ },
+ {
+  "q": "An office's copier shows a paper jam error, but there is no paper stuck inside. The technician checks the copier's error history.\nWhich of the following is the technician doing?",
+  "correct": [
+   "Gathering information from the device"
+  ],
+  "wrong": [
+   "Implementing preventive measures",
+   "Documenting the final resolution",
+   "Verifying full system functionality after a fix"
+  ],
+  "ex": "Checking the error history gathers information from the device to help identify the problem."
+ },
+ {
+  "q": "Which of the following BEST describes why a technician should research a knowledge base early in troubleshooting?",
+  "correct": [
+   "It may show known issues with the symptoms"
+  ],
+  "wrong": [
+   "It replaces the need to question the user",
+   "It automatically fixes the user's problem",
+   "It is only used after the problem is solved"
+  ],
+  "ex": "Researching a knowledge base or the internet can reveal known issues and fixes that match the symptoms, which helps identify the problem."
+ },
+ {
+  "q": "A user reports that his laptop's keyboard types the wrong characters. The technician asks whether he changed any language settings.\nWhich of the following is the technician doing?",
+  "correct": [
+   "Checking for a recent change"
+  ],
+  "wrong": [
+   "Implementing the solution",
+   "Verifying full functionality",
+   "Documenting lessons learned"
+  ],
+  "ex": "Asking about language settings checks for a recent change that could explain the wrong characters."
+ },
+ {
+  "q": "A hospital nurse reports that a label printer prints blank labels. The technician asks whether the label roll was recently replaced.\nWhy is this a useful question?",
+  "correct": [
+   "A new roll may be loaded incorrectly"
+  ],
+  "wrong": [
+   "It proves the printer must be replaced",
+   "It completes the documentation step",
+   "It means the problem is already solved"
+  ],
+  "ex": "A recent change, like a new roll, could easily cause blank labels if it's loaded upside down or is the wrong type. Asking about changes helps identify the problem."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes DSL internet?",
+  "correct": [
+   "Internet over telephone lines"
+  ],
+  "wrong": [
+   "Internet over coaxial cable TV lines",
+   "Internet sent as light through glass",
+   "Internet relayed by orbiting satellites"
+  ],
+  "ex": "Digital subscriber line (DSL) uses copper telephone lines."
+ },
+ {
+  "q": "A rural customer's DSL is much slower than her friend's DSL in town, on the same plan.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Her home is much farther from the provider's office"
+  ],
+  "wrong": [
+   "Too many coax splitters in the home",
+   "A misaligned satellite dish on the roof",
+   "A missing fiber ONT in the garage"
+  ],
+  "ex": "DSL speed drops as distance from the provider's equipment increases."
+ },
+ {
+  "q": "Which device prevents DSL signals from causing noise on telephones sharing the same line?",
+  "correct": [
+   "DSL microfilter"
+  ],
+  "wrong": [
+   "Coaxial splitter",
+   "Fiber ONT terminal",
+   "Satellite LNB receiver"
+  ],
+  "ex": "Microfilters on phones keep DSL signals from interfering with voice calls."
+ },
+ {
+  "q": "A homeowner with DSL hears static on her landline phone calls.\nWhich should be checked FIRST?",
+  "correct": [
+   "That DSL microfilters are installed on each phone"
+  ],
+  "wrong": [
+   "That the coax splitter is firmly tightened",
+   "That the satellite dish is aligned properly",
+   "That the fiber ONT is powered on"
+  ],
+  "ex": "Missing microfilters on phones can cause static from DSL signals."
+ },
+ {
+  "q": "A student is comparing DSL and cable.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "DSL uses phone lines",
+   "DSL speed varies by distance"
+  ],
+  "wrong": [
+   "DSL uses coaxial TV cable",
+   "DSL uses light through glass",
+   "DSL needs a satellite dish"
+  ],
+  "ex": "DSL runs on telephone lines, and speed drops with distance from the provider."
+ },
+ {
+  "q": "Which connector is typically used to connect a DSL modem to the wall jack?",
+  "correct": [
+   "RJ11"
+  ],
+  "wrong": [
+   "RJ45",
+   "F-type",
+   "LC"
+  ],
+  "ex": "DSL modems connect to phone jacks with RJ11 connectors."
+ },
+ {
+  "q": "Which of the following describes ADSL?",
+  "correct": [
+   "DSL with much faster downloads than uploads"
+  ],
+  "wrong": [
+   "DSL with identical upload and download speeds",
+   "Fiber with faster uploads than its downloads",
+   "Satellite service with no upload at all"
+  ],
+  "ex": "Asymmetric DSL has faster downloads than uploads."
+ },
+ {
+  "q": "A small business has DSL at 10 Mbps down and 1 Mbps up. Employees complain that sending large files is slow.\nWhich BEST explains this?",
+  "correct": [
+   "The upload speed is low"
+  ],
+  "wrong": [
+   "The download speed is too fast",
+   "The DSL uses fiber lines",
+   "The modem has a satellite dish"
+  ],
+  "ex": "With only 1 Mbps upload, sending files takes a long time."
+ },
+ {
+  "q": "Which of the following is MOST likely an advantage of DSL?",
+  "correct": [
+   "Uses existing phone lines"
+  ],
+  "wrong": [
+   "The fastest speeds available",
+   "No distance limits at all",
+   "Symmetrical gigabit speeds"
+  ],
+  "ex": "DSL uses existing telephone infrastructure, so it can be available where cable or fiber isn't."
+ },
+ {
+  "q": "A user's DSL modem shows a steady power light but a blinking \"DSL\" light, and there's no internet.\nWhich BEST describes the issue?",
+  "correct": [
+   "The modem can't sync with the line"
+  ],
+  "wrong": [
+   "The modem's Wi-Fi password is set wrong",
+   "The laptop's screen is set too dim",
+   "The router has too many connected clients"
+  ],
+  "ex": "A blinking DSL light usually means the modem can't establish a connection on the phone line."
+ },
+ {
+  "q": "A technician is troubleshooting a DSL connection that won't sync.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Check the cord and jack",
+   "Try another jack"
+  ],
+  "wrong": [
+   "Realign the satellite dish",
+   "Add another coax splitter",
+   "Install a fiber ONT"
+  ],
+  "ex": "Bad cords or jacks often prevent DSL from syncing."
+ },
+ {
+  "q": "Which internet type is MOST affected by the length of the copper line?",
+  "correct": [
+   "DSL"
+  ],
+  "wrong": [
+   "Fiber",
+   "Satellite",
+   "Cellular 5G"
+  ],
+  "ex": "DSL signals weaken over long copper phone lines."
+ },
+ {
+  "q": "A homeowner has a choice of 25 Mbps DSL or 500 Mbps cable. She streams 4K video on several TVs.\nWhich is the BETTER choice?",
+  "correct": [
+   "The cable plan"
+  ],
+  "wrong": [
+   "The DSL plan",
+   "Neither plan can stream",
+   "Both plans are identical"
+  ],
+  "ex": "Several 4K streams need more bandwidth than 25 Mbps DSL provides."
+ },
+ {
+  "q": "Which of the following describes a DSL modem's role?",
+  "correct": [
+   "Linking the phone line to the LAN"
+  ],
+  "wrong": [
+   "Converting light into Ethernet",
+   "Receiving signals from satellites",
+   "Splitting coax for TV outlets"
+  ],
+  "ex": "A DSL modem connects to the phone line and provides a network connection."
+ },
+ {
+  "q": "A family moved to a home with only DSL service. Their old cable modem won't work.\nWhich BEST explains this?",
+  "correct": [
+   "DSL requires a DSL modem"
+  ],
+  "wrong": [
+   "Cable modems need fiber",
+   "DSL needs a satellite dish",
+   "The phone line is too new"
+  ],
+  "ex": "Each service type needs its matching modem."
+ },
+ {
+  "q": "Which of the following describes VDSL?",
+  "correct": [
+   "A faster DSL over shorter distances"
+  ],
+  "wrong": [
+   "A satellite service with low latency",
+   "A fiber service with an ONT",
+   "A cable service using coax"
+  ],
+  "ex": "VDSL is a faster DSL version that works best over shorter line distances."
+ },
+ {
+  "q": "A rural school has DSL and wants faster internet.\nWhich options might be available? (Choose two.)",
+  "correct": [
+   "Fixed wireless service",
+   "Satellite internet"
+  ],
+  "wrong": [
+   "DSL over fiber jumpers",
+   "Cable over phone lines",
+   "Fiber over Bluetooth"
+  ],
+  "ex": "Rural areas often have fixed wireless or satellite options."
+ },
+ {
+  "q": "Which of the following is MOST likely the speed range of typical DSL?",
+  "correct": [
+   "A few to ~100 Mbps"
+  ],
+  "wrong": [
+   "Several Gbps on every line",
+   "Exactly 1 Tbps per home",
+   "Under 1 Kbps per home"
+  ],
+  "ex": "DSL ranges from a few Mbps up to around 100 Mbps for VDSL, depending on distance."
+ },
+ {
+  "q": "A DSL user's speed drops whenever it rains heavily.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Water in old phone lines"
+  ],
+  "wrong": [
+   "A misaligned satellite dish",
+   "A loose coax splitter",
+   "A dirty fiber connector"
+  ],
+  "ex": "Moisture in aging copper lines can degrade DSL signals."
+ },
+ {
+  "q": "Which of the following is NOT typically used with DSL?",
+  "correct": [
+   "A coax F-type connector"
+  ],
+  "wrong": [
+   "An RJ11 phone cord",
+   "A DSL modem",
+   "Phone line microfilters"
+  ],
+  "ex": "Coaxial connectors are used with cable internet."
+ },
+ {
+  "q": "A small office uses DSL and also needs its fax line to work on the same phone line.\nWhich is required?",
+  "correct": [
+   "Filters on fax and phone"
+  ],
+  "wrong": [
+   "A fiber ONT terminal",
+   "A satellite dish and LNB",
+   "A coaxial cable splitter"
+  ],
+  "ex": "Microfilters keep DSL signals from interfering with fax and phone devices."
+ },
+ {
+  "q": "Which of the following describes why DSL can be slower than cable?",
+  "correct": [
+   "Older copper phone lines limit the available bandwidth"
+  ],
+  "wrong": [
+   "DSL signals travel through satellites in orbit",
+   "DSL sends light pulses through glass fiber",
+   "DSL doesn't use any kind of modem"
+  ],
+  "ex": "Older copper phone lines support less bandwidth than coax or fiber."
+ },
+ {
+  "q": "A technician is installing DSL.\nWhich items are MOST likely needed? (Choose two.)",
+  "correct": [
+   "A DSL modem",
+   "RJ11 phone cords"
+  ],
+  "wrong": [
+   "An ONT",
+   "A satellite dish",
+   "Coax splitters"
+  ],
+  "ex": "DSL uses a DSL modem connected by RJ11 phone cords."
+ },
+ {
+  "q": "A DSL user's internet works, but it's very slow in the back bedroom where the router is far away.\nWhich is the MOST likely issue?",
+  "correct": [
+   "Weak Wi-Fi coverage"
+  ],
+  "wrong": [
+   "DSL line distance in the house",
+   "A missing satellite dish",
+   "A fiber outage"
+  ],
+  "ex": "Distance from the router inside the home affects Wi-Fi, not the DSL line."
+ },
+ {
+  "q": "Which of the following describes \"line sync rate\" on a DSL modem?",
+  "correct": [
+   "The rate set with the provider"
+  ],
+  "wrong": [
+   "The speed of the home Wi-Fi",
+   "The speed of the laptop's CPU",
+   "The speed of the office printer"
+  ],
+  "ex": "The sync rate is the speed the modem achieves on the phone line."
+ },
+ {
+  "q": "A business's DSL modem syncs at 8 Mbps, but its plan is 25 Mbps.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Line distance or quality"
+  ],
+  "wrong": [
+   "A slow processor in the laptop",
+   "A full email inbox",
+   "A dim monitor setting"
+  ],
+  "ex": "Distance and line quality limit DSL sync speeds."
+ },
+ {
+  "q": "Which of the following describes a benefit of DSL over dial-up?",
+  "correct": [
+   "Always-on, faster service"
+  ],
+  "wrong": [
+   "Slower speeds than dial-up",
+   "Ties up the phone line",
+   "Requires dialing each time"
+  ],
+  "ex": "DSL is always on and much faster, and voice calls can share the line."
+ },
+ {
+  "q": "A student is listing DSL characteristics.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Uses copper phone lines",
+   "Slower with distance"
+  ],
+  "wrong": [
+   "Uses coaxial TV lines",
+   "Uses glass fiber strands",
+   "Uses satellites in orbit"
+  ],
+  "ex": "DSL runs on copper phone lines, and speed decreases with distance."
+ },
+ {
+  "q": "A provider tells a customer she's too far from the central office for its fastest DSL plan.\nWhich BEST explains this?",
+  "correct": [
+   "DSL signals weaken as distance from the office grows"
+  ],
+  "wrong": [
+   "DSL signals travel by satellite to homes",
+   "DSL always needs fiber run to the home",
+   "DSL only works inside large apartment buildings"
+  ],
+  "ex": "DSL speed falls off as the copper line gets longer."
+ },
+ {
+  "q": "Which of the following is MOST likely a DSL modem's WAN port?",
+  "correct": [
+   "RJ11 phone port"
+  ],
+  "wrong": [
+   "F-type coax port",
+   "SFP fiber port",
+   "HDMI port"
+  ],
+  "ex": "DSL modems connect to the phone line through an RJ11 port."
+ },
+ {
+  "q": "A user wants to know whether she can make phone calls while using DSL internet.\nWhich is the BEST answer?",
+  "correct": [
+   "Yes, with microfilters"
+  ],
+  "wrong": [
+   "No, DSL blocks all calls",
+   "Only with a satellite dish",
+   "Only over fiber"
+  ],
+  "ex": "DSL and voice share the line, with microfilters on phones."
+ },
+ {
+  "q": "Which of the following BEST describes why some areas still use DSL?",
+  "correct": [
+   "Phone lines already reach them"
+  ],
+  "wrong": [
+   "DSL is the fastest option anywhere",
+   "DSL needs no equipment",
+   "DSL uses free satellites"
+  ],
+  "ex": "Existing phone lines make DSL available where other wired options aren't."
+ },
+ {
+  "q": "An office's DSL is slow and old. A fiber provider now serves the building.\nWhich is the BEST upgrade?",
+  "correct": [
+   "Switch to fiber"
+  ],
+  "wrong": [
+   "Add more microfilters",
+   "Add coax splitters",
+   "Install a satellite dish"
+  ],
+  "ex": "Fiber is much faster and more reliable than DSL."
+ },
+ {
+  "q": "A technician is comparing DSL to satellite internet.\nWhich are advantages of DSL? (Choose two.)",
+  "correct": [
+   "Lower latency",
+   "Not affected by sky view"
+  ],
+  "wrong": [
+   "Works anywhere on Earth",
+   "Uses a dish on the roof",
+   "Higher latency than satellite"
+  ],
+  "ex": "DSL uses ground lines, so it has lower latency and doesn't need a clear view of the sky."
+ },
+ {
+  "q": "Which of the following describes \"SDSL\"?",
+  "correct": [
+   "Symmetric DSL speeds"
+  ],
+  "wrong": [
+   "DSL with no upload speed at all",
+   "DSL that uses coaxial cable",
+   "DSL sent through satellites"
+  ],
+  "ex": "Symmetric DSL offers matching upload and download speeds."
+ },
+ {
+  "q": "A user's DSL modem was moved to a different phone jack, and now it won't sync.\nWhich is the MOST likely cause?",
+  "correct": [
+   "That phone jack isn't active on the DSL line"
+  ],
+  "wrong": [
+   "The modem needs a satellite dish installed",
+   "The modem needs fiber optics to sync",
+   "The laptop needs more RAM to connect"
+  ],
+  "ex": "Not all phone jacks in a home may be active or wired correctly."
+ },
+ {
+  "q": "Which of the following is MOST likely to improve DSL speeds?",
+  "correct": [
+   "A shorter, cleaner phone line"
+  ],
+  "wrong": [
+   "A larger, sharper computer monitor",
+   "A faster wireless keyboard",
+   "A newer Wi-Fi router"
+  ],
+  "ex": "Shorter, better-quality lines support higher DSL speeds."
+ },
+ {
+  "q": "A homeowner's DSL drops out every time the phone rings.\nWhich should be checked?",
+  "correct": [
+   "Microfilters on each phone"
+  ],
+  "wrong": [
+   "The satellite dish's angle",
+   "The number of coax splitters",
+   "The fiber ONT's status lights"
+  ],
+  "ex": "Missing filters can let phone signals disrupt DSL."
+ },
+ {
+  "q": "Which of the following describes DSL's typical latency?",
+  "correct": [
+   "Low, compared with satellite"
+  ],
+  "wrong": [
+   "Higher than geostationary satellite",
+   "Unmeasurable on any link",
+   "Exactly zero milliseconds"
+  ],
+  "ex": "DSL uses ground-based lines, so latency is much lower than satellite."
+ },
+ {
+  "q": "A customer is deciding whether DSL meets her needs.\nWhich factors matter MOST? (Choose two.)",
+  "correct": [
+   "Distance to provider",
+   "Required upload speed"
+  ],
+  "wrong": [
+   "The color of the modem",
+   "The brand of her router",
+   "The size of her monitor"
+  ],
+  "ex": "DSL speed depends on distance, and uploads are often limited."
+ },
+ {
+  "q": "A technician installs a new DSL modem and it syncs, but the user can't browse.\nWhich should be checked NEXT?",
+  "correct": [
+   "The modem's login settings"
+  ],
+  "wrong": [
+   "The phone's ringtone setting",
+   "The satellite dish's alignment",
+   "The coax splitter's ports"
+  ],
+  "ex": "Some DSL services need account login settings (such as PPPoE) in the modem."
+ },
+ {
+  "q": "Which of the following describes the DSL \"central office\"?",
+  "correct": [
+   "The provider's line hub"
+  ],
+  "wrong": [
+   "The customer's home office desk",
+   "A satellite in geostationary orbit",
+   "A cable TV neighborhood node"
+  ],
+  "ex": "The central office is the phone company's facility where DSL lines connect."
+ },
+ {
+  "q": "A rural clinic with slow DSL wants faster uploads for sending medical images.\nWhich option is MOST likely to help if available?",
+  "correct": [
+   "Fiber or fixed wireless"
+  ],
+  "wrong": [
+   "More DSL microfilters",
+   "A longer phone cord to the modem",
+   "A second DSL filter on the line"
+  ],
+  "ex": "Fiber or fixed wireless can offer faster uploads than long-distance DSL."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason DSL is called \"digital subscriber line\"?",
+  "correct": [
+   "Digital data on phone lines"
+  ],
+  "wrong": [
+   "It sends analog TV over coax",
+   "It sends light over glass strands",
+   "It sends radio waves to satellites"
+  ],
+  "ex": "DSL carries digital data over subscriber telephone lines."
+ },
+ {
+  "q": "A user asks why her DSL modem uses a thin phone cord instead of a coaxial cable.\nWhich is the BEST answer?",
+  "correct": [
+   "DSL runs on phone lines"
+  ],
+  "wrong": [
+   "DSL runs on coax lines",
+   "DSL runs on fiber lines",
+   "DSL runs on satellites"
+  ],
+  "ex": "DSL uses telephone lines, so it connects with a phone cord (RJ11)."
+ },
+ {
+  "q": "Which internet service uses the same copper lines as landline telephones?",
+  "correct": [
+   "DSL"
+  ],
+  "wrong": [
+   "Cable",
+   "Fiber",
+   "Satellite"
+  ],
+  "ex": "DSL shares the copper telephone line."
+ },
+ {
+  "q": "A family on DSL wants to add several 4K streaming TVs. Their DSL is 15 Mbps.\nWhich BEST describes the likely result?",
+  "correct": [
+   "Not enough bandwidth"
+  ],
+  "wrong": [
+   "Plenty of spare bandwidth",
+   "Faster DSL automatically",
+   "No effect on streaming"
+  ],
+  "ex": "Several 4K streams need far more than 15 Mbps."
+ },
+ {
+  "q": "Which of the following describes a DSL splitter?",
+  "correct": [
+   "It separates voice and data"
+  ],
+  "wrong": [
+   "It divides a coax line for TVs",
+   "It splits fiber to many homes",
+   "It aims a satellite dish"
+  ],
+  "ex": "A DSL splitter separates phone and data signals at the line entry."
+ },
+ {
+  "q": "A technician tests a DSL line and finds high noise on the copper pair.\nWhich is the MOST likely result?",
+  "correct": [
+   "Slower, unstable DSL"
+  ],
+  "wrong": [
+   "Faster DSL sync speeds",
+   "Fiber-level speeds on copper",
+   "No effect at all"
+  ],
+  "ex": "Line noise reduces DSL speed and stability."
+ },
+ {
+  "q": "A technician is comparing DSL types.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "ADSL: faster downloads",
+   "VDSL: fast on short lines"
+  ],
+  "wrong": [
+   "SDSL runs over coaxial cable",
+   "ADSL requires a satellite dish",
+   "VDSL runs fiber to every PC"
+  ],
+  "ex": "ADSL is asymmetric, and VDSL offers higher speeds over shorter lines."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A video production company needs symmetrical gigabit upload and download speeds for sending large files to clients every day.\nWhich internet service type BEST fits?",
+  "correct": [
+   "Fiber"
+  ],
+  "wrong": [
+   "DSL",
+   "Satellite",
+   "Dial-up"
+  ],
+  "ex": "Fiber internet commonly offers very high, symmetrical speeds, which suits heavy uploads."
+ },
+ {
+  "q": "Which of the following BEST describes fiber optic internet?",
+  "correct": [
+   "Service sent as light"
+  ],
+  "wrong": [
+   "Service over copper telephone lines",
+   "Service over coaxial TV cable",
+   "Service from orbiting satellites"
+  ],
+  "ex": "Fiber internet sends data as pulses of light through glass fibers."
+ },
+ {
+  "q": "Which internet service type typically offers the HIGHEST speeds to homes?",
+  "correct": [
+   "Fiber"
+  ],
+  "wrong": [
+   "DSL",
+   "Dial-up",
+   "Satellite"
+  ],
+  "ex": "Fiber typically offers the fastest residential speeds, often 1 Gbps or more."
+ },
+ {
+  "q": "A family's fiber service is installed. A technician mounts a small box on the wall that converts the light signal for the home network.\nWhat is this device MOST likely called?",
+  "correct": [
+   "An ONT"
+  ],
+  "wrong": [
+   "A DSL filter",
+   "A coax splitter",
+   "A satellite dish"
+  ],
+  "ex": "An optical network terminal (ONT) converts fiber's light signals into Ethernet for the home network."
+ },
+ {
+  "q": "A small business is comparing fiber with other internet types.\nWhich are advantages of fiber? (Choose two.)",
+  "correct": [
+   "Very high bandwidth",
+   "Low latency"
+  ],
+  "wrong": [
+   "Uses old phone lines",
+   "Requires a satellite dish",
+   "Slowest option available"
+  ],
+  "ex": "Fiber offers high bandwidth and low latency."
+ },
+ {
+  "q": "Which of the following is MOST likely a limitation of fiber internet?",
+  "correct": [
+   "It isn't available in every area yet"
+  ],
+  "wrong": [
+   "Very high latency on every single link",
+   "Speeds that are slower than dial-up service",
+   "It requires a special phone line splitter"
+  ],
+  "ex": "Fiber isn't available everywhere because installing new lines is costly."
+ },
+ {
+  "q": "A remote employee does frequent video calls and uploads large design files. Her options are 1 Gbps fiber, 300 Mbps cable with 20 Mbps upload, and DSL.\nWhich is the BEST choice for her work?",
+  "correct": [
+   "The fiber plan"
+  ],
+  "wrong": [
+   "The cable plan",
+   "The DSL plan",
+   "A dial-up modem"
+  ],
+  "ex": "Her work depends on upload speed, and fiber usually offers fast uploads as well as downloads."
+ },
+ {
+  "q": "Which of the following describes \"symmetrical\" internet service?",
+  "correct": [
+   "Equal upload and download speeds"
+  ],
+  "wrong": [
+   "Faster upload than download always",
+   "No upload speed at all",
+   "Speeds that change each hour"
+  ],
+  "ex": "Symmetrical service has matching upload and download speeds, common with fiber."
+ },
+ {
+  "q": "A gamer's fiber connection has low latency, but he still lags on Wi-Fi in a far bedroom.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The Wi-Fi link in the home, not the fiber"
+  ],
+  "wrong": [
+   "The fiber line has unusually high latency",
+   "The ONT's satellite dish is out of alignment",
+   "A bad DSL filter on the phone line"
+  ],
+  "ex": "Fiber itself is fast. A weak Wi-Fi connection inside the home causes the lag."
+ },
+ {
+  "q": "Which of the following is MOST resistant to electrical interference?",
+  "correct": [
+   "Fiber optic lines"
+  ],
+  "wrong": [
+   "Copper phone lines",
+   "Coaxial cable lines",
+   "Long USB cables"
+  ],
+  "ex": "Fiber uses light, so it isn't affected by electrical interference."
+ },
+ {
+  "q": "An installer is setting up fiber internet in a home.\nWhich devices are MOST likely involved? (Choose two.)",
+  "correct": [
+   "An ONT",
+   "A router"
+  ],
+  "wrong": [
+   "A DSL splitter",
+   "A satellite dish",
+   "A dial-up modem"
+  ],
+  "ex": "The ONT terminates the fiber, and a router provides the home network."
+ },
+ {
+  "q": "A business's fiber connection goes down after construction work near the street.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A damaged fiber line"
+  ],
+  "wrong": [
+   "A failed DSL filter",
+   "A blocked satellite dish",
+   "A weak cellular tower"
+  ],
+  "ex": "Construction often damages buried lines. The provider must repair the fiber."
+ },
+ {
+  "q": "Which of the following BEST describes FTTH?",
+  "correct": [
+   "Fiber to the home"
+  ],
+  "wrong": [
+   "Fiber to the hub",
+   "File transfer to host",
+   "Fast transfer through hardware"
+  ],
+  "ex": "FTTH means fiber runs all the way to the home."
+ },
+ {
+  "q": "A school district wants to connect its buildings to the internet with the most capacity for future growth.\nWhich service is BEST?",
+  "correct": [
+   "Fiber"
+  ],
+  "wrong": [
+   "DSL",
+   "Satellite",
+   "Dial-up"
+  ],
+  "ex": "Fiber has the most capacity and room for growth."
+ },
+ {
+  "q": "Which of the following describes the role of a router with fiber service?",
+  "correct": [
+   "Sharing the connection with all of the home's devices"
+  ],
+  "wrong": [
+   "Converting light to radio waves for satellites",
+   "Converting coax cable signals to telephone signals",
+   "Storing all home files in the cloud"
+  ],
+  "ex": "The router connects home devices to the internet through the ONT and manages the local network."
+ },
+ {
+  "q": "A student is comparing fiber and DSL.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Fiber is usually much faster",
+   "DSL uses telephone lines"
+  ],
+  "wrong": [
+   "DSL uses light through glass",
+   "Fiber uses phone lines",
+   "DSL is always faster than fiber"
+  ],
+  "ex": "Fiber is usually much faster, and DSL runs over copper phone lines."
+ },
+ {
+  "q": "A user's fiber plan is 1 Gbps, but her laptop on Ethernet only gets 100 Mbps.\nWhich should be checked FIRST?",
+  "correct": [
+   "The laptop's link and cable"
+  ],
+  "wrong": [
+   "The satellite dish's alignment",
+   "The DSL filter's installation",
+   "The coax splitter's quality"
+  ],
+  "ex": "A 100 Mbps cap often means the cable or NIC is linking at 100 Mbps."
+ },
+ {
+  "q": "Which internet connection type MOST likely has the lowest latency?",
+  "correct": [
+   "Fiber"
+  ],
+  "wrong": [
+   "Geostationary satellite",
+   "Dial-up",
+   "3G cellular"
+  ],
+  "ex": "Fiber has very low latency. Geostationary satellite has very high latency."
+ },
+ {
+  "q": "An ISP offers fiber in a neighborhood. A resident asks why it costs more to install than to keep using cable.\nWhich BEST explains this?",
+  "correct": [
+   "New fiber lines must be built"
+  ],
+  "wrong": [
+   "Fiber uses existing phone lines",
+   "Fiber needs a satellite dish",
+   "Fiber needs no equipment"
+  ],
+  "ex": "Building new fiber infrastructure is expensive."
+ },
+ {
+  "q": "Which of the following describes a GPON?",
+  "correct": [
+   "A fiber network shared by many homes through splitters"
+  ],
+  "wrong": [
+   "A satellite network for ships at sea",
+   "A DSL line dedicated to one home",
+   "A coax network used for TV only"
+  ],
+  "ex": "A passive optical network splits one fiber to serve many homes."
+ },
+ {
+  "q": "A telehealth clinic needs reliable, high-quality video consultations.\nWhich internet service type BEST supports this?",
+  "correct": [
+   "Fiber"
+  ],
+  "wrong": [
+   "Dial-up",
+   "Geostationary satellite",
+   "Basic DSL"
+  ],
+  "ex": "Fiber's high speed and low latency support reliable video."
+ },
+ {
+  "q": "A technician is troubleshooting a home fiber outage.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "Check the ONT's lights",
+   "Restart the router"
+  ],
+  "wrong": [
+   "Realign the satellite dish",
+   "Replace the DSL microfilter",
+   "Check the coaxial splitter"
+  ],
+  "ex": "ONT lights show the fiber link status, and restarting the router can clear issues."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason businesses choose fiber?",
+  "correct": [
+   "High, reliable bandwidth"
+  ],
+  "wrong": [
+   "Lowest installation cost",
+   "Works on any phone line",
+   "Needs no equipment"
+  ],
+  "ex": "Fiber provides high, reliable bandwidth."
+ },
+ {
+  "q": "A rural homeowner wants fiber, but the provider says it isn't available on her road.\nWhich alternatives are MOST likely available?",
+  "correct": [
+   "Satellite or wireless"
+  ],
+  "wrong": [
+   "Fiber over the phone lines",
+   "Fiber over the coax line",
+   "Fiber over a Bluetooth link"
+  ],
+  "ex": "Rural areas often rely on satellite, fixed wireless, or cellular service."
+ },
+ {
+  "q": "Which of the following BEST describes the medium used by fiber internet?",
+  "correct": [
+   "Glass or plastic strands"
+  ],
+  "wrong": [
+   "Twisted copper wire pairs",
+   "Coaxial copper cable",
+   "Radio waves through the air"
+  ],
+  "ex": "Fiber uses thin strands of glass or plastic."
+ },
+ {
+  "q": "A company's two offices both have fiber. It wants a fast private link between them.\nWhich option BEST fits?",
+  "correct": [
+   "A dedicated fiber link or VPN"
+  ],
+  "wrong": [
+   "A dial-up modem connection",
+   "A Bluetooth link between sites",
+   "A long USB extension cable"
+  ],
+  "ex": "A dedicated fiber link or a VPN over fiber connects offices securely and quickly."
+ },
+ {
+  "q": "Which of the following is MOST likely shown by an ONT's \"LOS\" light?",
+  "correct": [
+   "Loss of the fiber signal"
+  ],
+  "wrong": [
+   "Low-oxygen sensor",
+   "Line of sight to a satellite",
+   "Local operating system"
+  ],
+  "ex": "LOS indicates loss of the optical signal, often a fiber line problem."
+ },
+ {
+  "q": "A gamer's fiber service shows very low ping in speed tests, but downloads are slow on his old router.\nWhich upgrade would MOST likely help?",
+  "correct": [
+   "A newer router"
+  ],
+  "wrong": [
+   "A satellite dish",
+   "A DSL filter",
+   "A coax splitter"
+  ],
+  "ex": "An old router may not handle gigabit speeds."
+ },
+ {
+  "q": "A city is installing a fiber network.\nWhich benefits can residents expect? (Choose two.)",
+  "correct": [
+   "Faster speeds",
+   "More reliable service"
+  ],
+  "wrong": [
+   "Slower upload speeds",
+   "Higher latency than DSL",
+   "Required landline phone service"
+  ],
+  "ex": "Fiber generally delivers faster, more reliable service."
+ },
+ {
+  "q": "Which of the following describes why fiber can carry data over long distances?",
+  "correct": [
+   "Light loses little strength"
+  ],
+  "wrong": [
+   "Light signals can't ever be blocked",
+   "Copper wires boost the signal",
+   "Satellites relay every packet"
+  ],
+  "ex": "Light in fiber travels long distances with little signal loss."
+ },
+ {
+  "q": "A user asks why her fiber internet keeps working during thunderstorms while her neighbor's DSL drops.\nWhich BEST explains this?",
+  "correct": [
+   "Fiber isn't affected by electrical noise or interference"
+  ],
+  "wrong": [
+   "Fiber is stored underground in system RAM",
+   "Fiber always uses a satellite backup link",
+   "Fiber requires no equipment at the home"
+  ],
+  "ex": "Fiber carries light, so electrical interference from storms doesn't affect it."
+ },
+ {
+  "q": "Which of the following is NOT typically associated with fiber internet?",
+  "correct": [
+   "A DSL microfilter"
+  ],
+  "wrong": [
+   "An ONT terminal",
+   "A home router",
+   "An optical fiber cable"
+  ],
+  "ex": "DSL microfilters are used with telephone-line DSL."
+ },
+ {
+  "q": "A small business wants fast uploads for nightly cloud backups of 200 GB.\nWhich service is BEST?",
+  "correct": [
+   "Fiber"
+  ],
+  "wrong": [
+   "DSL",
+   "Dial-up",
+   "3G cellular"
+  ],
+  "ex": "Large uploads benefit from fiber's high upload speeds."
+ },
+ {
+  "q": "Which of the following BEST describes the typical speed range of residential fiber?",
+  "correct": [
+   "Hundreds of Mbps to Gbps"
+  ],
+  "wrong": [
+   "Under 1 Mbps in most homes",
+   "Around 56 Kbps like dial-up",
+   "Exactly 10 Mbps on every plan"
+  ],
+  "ex": "Residential fiber plans commonly range from hundreds of Mbps to several Gbps."
+ },
+ {
+  "q": "A technician is explaining fiber installation.\nWhich items are MOST likely installed in the home? (Choose two.)",
+  "correct": [
+   "A fiber drop line",
+   "An ONT"
+  ],
+  "wrong": [
+   "A satellite dish",
+   "A phone line filter",
+   "A cellular booster only"
+  ],
+  "ex": "Fiber installs include a drop line to the home and an ONT."
+ },
+ {
+  "q": "A remote worker's fiber is fast, but video calls freeze only when her teenager games online.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Other devices are sharing the home's bandwidth"
+  ],
+  "wrong": [
+   "The fiber line has very high latency",
+   "A broken satellite dish on the roof",
+   "A failed DSL microfilter on the phone"
+  ],
+  "ex": "Heavy use by others can affect calls. Router QoS settings can prioritize video calls."
+ },
+ {
+  "q": "Which of the following describes an advantage of fiber for future needs?",
+  "correct": [
+   "Room to grow in bandwidth"
+  ],
+  "wrong": [
+   "Fixed maximum of 10 Mbps",
+   "Uses only old copper lines",
+   "Must be replaced yearly"
+  ],
+  "ex": "Fiber can support much higher speeds as equipment is upgraded."
+ },
+ {
+  "q": "An apartment building has fiber to the building, but copper Ethernet runs to each unit.\nWhich BEST describes this setup?",
+  "correct": [
+   "FTTB"
+  ],
+  "wrong": [
+   "FTTH",
+   "DSL",
+   "Satellite"
+  ],
+  "ex": "Fiber to the building (FTTB) brings fiber to the building, with other cabling to units."
+ },
+ {
+  "q": "Which of the following is MOST likely required to use fiber internet?",
+  "correct": [
+   "Fiber lines at your address"
+  ],
+  "wrong": [
+   "A clear view of the southern sky",
+   "An existing landline phone",
+   "A cable TV subscription"
+  ],
+  "ex": "Fiber must be built to the location."
+ },
+ {
+  "q": "A business compares a 500 Mbps fiber plan with a 500 Mbps cable plan. The cable plan has 20 Mbps upload.\nWhich BEST describes the difference?",
+  "correct": [
+   "Fiber likely uploads faster"
+  ],
+  "wrong": [
+   "Cable has much faster uploads",
+   "Both have identical uploads",
+   "Fiber doesn't support uploads"
+  ],
+  "ex": "Fiber plans often offer symmetrical speeds, while cable uploads are usually slower."
+ },
+ {
+  "q": "A student is learning about internet service types.\nWhich use physical cables to the home? (Choose two.)",
+  "correct": [
+   "Fiber",
+   "DSL"
+  ],
+  "wrong": [
+   "Satellite",
+   "Cellular",
+   "Fixed wireless"
+  ],
+  "ex": "Fiber and DSL use physical lines. Satellite, cellular, and fixed wireless use radio."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason fiber latency is low?",
+  "correct": [
+   "Light moves fast, few delays"
+  ],
+  "wrong": [
+   "Signals go to space and back",
+   "Data travels over phone lines",
+   "Every packet is checked by hand"
+  ],
+  "ex": "Fiber carries signals quickly over ground-based links with little delay."
+ },
+ {
+  "q": "A user's ONT shows no power light after a power outage.\nWhich should be checked FIRST?",
+  "correct": [
+   "The ONT's power supply"
+  ],
+  "wrong": [
+   "The satellite dish's alignment",
+   "The DSL microfilter's wiring",
+   "The coax splitter's connections"
+  ],
+  "ex": "The ONT needs power, so its power supply or outlet should be checked."
+ },
+ {
+  "q": "Which of the following describes fiber's main advantage over copper?",
+  "correct": [
+   "More bandwidth over distance"
+  ],
+  "wrong": [
+   "Lower cost to install",
+   "It uses the existing phone lines",
+   "Works without any equipment"
+  ],
+  "ex": "Fiber carries more data over longer distances."
+ },
+ {
+  "q": "An office's fiber plan is 1 Gbps symmetrical. Employees' speed tests on Wi-Fi show 300 Mbps.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Wi-Fi is limiting the speed"
+  ],
+  "wrong": [
+   "The fiber is only DSL",
+   "The fiber needs a satellite",
+   "The ONT is a coax modem"
+  ],
+  "ex": "Wi-Fi speeds are often lower than the fiber line's capacity."
+ },
+ {
+  "q": "An architect's firm sends 50 GB of drawings to clients every day. Its current DSL upload is 1 Mbps.\nWhich upgrade would MOST improve upload times?",
+  "correct": [
+   "Fiber internet"
+  ],
+  "wrong": [
+   "A faster laptop CPU",
+   "A newer Wi-Fi router only",
+   "More desktop RAM"
+  ],
+  "ex": "The DSL upload speed is the bottleneck. Fiber offers much faster uploads."
+ },
+ {
+  "q": "Which device converts fiber's light signals for home Ethernet?",
+  "correct": [
+   "ONT"
+  ],
+  "wrong": [
+   "DSL filter",
+   "Coax splitter",
+   "Satellite LNB"
+  ],
+  "ex": "The optical network terminal converts the fiber signal into Ethernet."
+ },
+ {
+  "q": "A neighborhood is getting fiber. A resident with cable internet asks what the biggest everyday benefit will be.\nWhich is the BEST answer?",
+  "correct": [
+   "Faster and more consistent speeds, especially uploads"
+  ],
+  "wrong": [
+   "No need for any router at all",
+   "Free internet service with no monthly bill",
+   "Internet that keeps working with no power"
+  ],
+  "ex": "Fiber usually provides faster and more consistent speeds, especially for uploads."
+ },
+ {
+  "q": "Which of the following describes why fiber is often called \"future-proof\"?",
+  "correct": [
+   "It supports much higher speeds"
+  ],
+  "wrong": [
+   "It never needs any new equipment",
+   "It works without electricity",
+   "It uses phone lines already"
+  ],
+  "ex": "Fiber's capacity allows speed upgrades by changing equipment, not cables."
+ },
+ {
+  "q": "A student is listing fiber service characteristics.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Often symmetrical speeds",
+   "Uses an ONT"
+  ],
+  "wrong": [
+   "It requires a satellite dish",
+   "It uses DSL microfilters on phones",
+   "It has very high latency"
+  ],
+  "ex": "Fiber often offers symmetrical speeds and uses an ONT."
+ }
+]

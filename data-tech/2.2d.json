@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes the CPU?",
+  "correct": [
+   "The main processor that runs a program's instructions"
+  ],
+  "wrong": [
+   "The chip that stores firmware for startup settings",
+   "The card that connects the computer to a network",
+   "The drive that keeps files when power is off"
+  ],
+  "ex": "The central processing unit (CPU) carries out program instructions and performs most of the computer's processing."
+ },
+ {
+  "q": "A user runs a statistics program that takes a long time to calculate results. Task Manager shows the CPU at 100 percent and plenty of free RAM.\nWhich component is MOST likely limiting performance?",
+  "correct": [
+   "The CPU, which does the statistical calculations"
+  ],
+  "wrong": [
+   "The amount of installed RAM in the system",
+   "The monitor's maximum refresh rate and resolution",
+   "The speed of the wireless network adapter"
+  ],
+  "ex": "A CPU at 100 percent with free RAM shows the processor is the bottleneck."
+ },
+ {
+  "q": "Which of the following describes a CPU core?",
+  "correct": [
+   "An independent processing unit inside the CPU"
+  ],
+  "wrong": [
+   "A memory module next to the CPU",
+   "A fan mounted on top of the CPU",
+   "A cable that powers the CPU socket"
+  ],
+  "ex": "Each core can process instructions independently. Multi-core CPUs can handle several tasks at once."
+ },
+ {
+  "q": "A technician is comparing two CPUs of the same generation. One has 4 cores and the other has 12 cores at a similar clock speed.\nWhich workload would benefit MOST from the 12-core CPU?",
+  "correct": [
+   "Rendering a long video project for a client"
+  ],
+  "wrong": [
+   "Typing a short memo in a text editor",
+   "Reading email in a web browser window",
+   "Viewing a single photo on the screen"
+  ],
+  "ex": "Video rendering can use many cores at once, while light tasks don't need many cores."
+ },
+ {
+  "q": "A technician is installing a CPU in a desktop motherboard.\nWhich of the following are required steps? (Choose two.)",
+  "correct": [
+   "Apply thermal paste",
+   "Attach a CPU cooler"
+  ],
+  "wrong": [
+   "Remove the motherboard's DIMM slots first",
+   "Install the CPU into a PCIe expansion slot",
+   "Run the PC without a heat sink to test it"
+  ],
+  "ex": "Thermal paste helps transfer heat, and a cooler removes heat from the CPU. Running without cooling can damage the CPU."
+ },
+ {
+  "q": "Which of the following units measures CPU clock speed?",
+  "correct": [
+   "GHz"
+  ],
+  "wrong": [
+   "GB",
+   "Gbps",
+   "dpi"
+  ],
+  "ex": "Clock speed is measured in gigahertz (GHz), or cycles per second."
+ },
+ {
+  "q": "A computer shuts down suddenly during heavy tasks. The CPU temperature reaches 100°C before it shuts down.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Poor CPU cooling during the heavy workloads"
+  ],
+  "wrong": [
+   "Too much free storage space on the drive",
+   "A monitor set to a low resolution",
+   "An outdated email client on the PC"
+  ],
+  "ex": "Very high CPU temperatures cause protective shutdowns. The cooler, fan, thermal paste, and airflow should be checked."
+ },
+ {
+  "q": "Which of the following describes CPU cache?",
+  "correct": [
+   "Small, very fast memory on the CPU"
+  ],
+  "wrong": [
+   "Large, slow storage on a hard disk drive",
+   "A backup copy of files in the cloud",
+   "A folder of temporary internet files"
+  ],
+  "ex": "Cache is small, very fast memory built into the CPU that holds frequently used data."
+ },
+ {
+  "q": "A gamer upgrades his CPU but the new one doesn't fit into the motherboard.\nWhich of the following is the MOST likely reason?",
+  "correct": [
+   "The CPU and motherboard socket types don't match"
+  ],
+  "wrong": [
+   "The PSU is too weak for the CPU",
+   "The RAM doesn't support the new CPU",
+   "The CPU needs a new BIOS key"
+  ],
+  "ex": "CPUs must match the motherboard's socket and chipset."
+ },
+ {
+  "q": "Which of the following describes \"threads\" in a CPU?",
+  "correct": [
+   "Instruction streams a core can handle"
+  ],
+  "wrong": [
+   "Cables that connect the CPU to the PSU",
+   "Screws that hold the CPU cooler down",
+   "Lines printed on the CPU's label"
+  ],
+  "ex": "Some CPUs can run two threads per core (simultaneous multithreading), which helps with multitasking."
+ },
+ {
+  "q": "A technician is choosing a CPU for a video editing workstation.\nWhich specifications matter MOST? (Choose two.)",
+  "correct": [
+   "Number of cores",
+   "Clock speed"
+  ],
+  "wrong": [
+   "Color of the CPU packaging",
+   "Brand of the computer case",
+   "Size of the CPU box"
+  ],
+  "ex": "Core count and clock speed both affect how fast the CPU handles editing and rendering."
+ },
+ {
+  "q": "A thin laptop's CPU slows down after a few minutes of heavy work, even though it's plugged in.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Thermal throttling to keep the CPU from overheating"
+  ],
+  "wrong": [
+   "Too much RAM installed in the laptop",
+   "A full email inbox on the server",
+   "A broken wireless mouse receiver plugged in"
+  ],
+  "ex": "When a CPU gets too hot, it lowers its speed (throttles) to protect itself."
+ },
+ {
+  "q": "Which of the following describes a CPU's architecture, such as x86-64 or ARM?",
+  "correct": [
+   "Its instruction set design"
+  ],
+  "wrong": [
+   "Its physical color and finish",
+   "Its retail box packaging",
+   "Its warranty length in years"
+  ],
+  "ex": "The architecture defines the instruction set, which determines what software the CPU can run."
+ },
+ {
+  "q": "An app made for x86-64 computers won't install on a user's ARM-based device.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The CPU architectures of the two devices differ"
+  ],
+  "wrong": [
+   "The device's screen is much too small",
+   "The app's icon is the wrong color",
+   "The device's Wi-Fi radio is turned off"
+  ],
+  "ex": "Software built for one CPU architecture may not run on another without an emulation layer or a separate version."
+ },
+ {
+  "q": "Which of the following is MOST commonly used to cool a desktop CPU?",
+  "correct": [
+   "A heat sink and fan"
+  ],
+  "wrong": [
+   "A larger monitor",
+   "A wireless keyboard",
+   "A USB flash drive"
+  ],
+  "ex": "A heat sink with a fan (or liquid cooling) removes heat from the CPU."
+ },
+ {
+  "q": "A technician replaced a CPU cooler and now the CPU runs hot. The fan is spinning.\nWhich of the following should be checked?",
+  "correct": [
+   "Thermal paste and mounting"
+  ],
+  "wrong": [
+   "The power supply's wattage label",
+   "The monitor's color temperature setting",
+   "The case's front panel USB wiring"
+  ],
+  "ex": "Missing or poorly applied thermal paste, or an uneven cooler, reduces heat transfer."
+ },
+ {
+  "q": "A student is learning what the CPU does.\nWhich of the following are CPU tasks? (Choose two.)",
+  "correct": [
+   "Executing program instructions",
+   "Performing calculations"
+  ],
+  "wrong": [
+   "Storing files when power is off",
+   "Displaying images on the monitor",
+   "Printing pages on paper"
+  ],
+  "ex": "The CPU executes instructions and performs calculations. Storage, display, and printing are handled by other components."
+ },
+ {
+  "q": "Which of the following is NOT a CPU specification?",
+  "correct": [
+   "Screen resolution"
+  ],
+  "wrong": [
+   "Number of cores",
+   "Base clock speed (GHz)",
+   "L3 cache size"
+  ],
+  "ex": "Screen resolution describes displays. Cores, clock speed, and cache are CPU specifications."
+ },
+ {
+  "q": "A company needs a server CPU that can run many virtual machines at once.\nWhich CPU feature is MOST important?",
+  "correct": [
+   "Many cores"
+  ],
+  "wrong": [
+   "A bright RGB light",
+   "A small heat sink",
+   "A low price tag only"
+  ],
+  "ex": "Many cores let a server run more virtual machines and workloads at the same time."
+ },
+ {
+  "q": "Which of the following BEST describes integrated graphics?",
+  "correct": [
+   "A GPU built into the CPU"
+  ],
+  "wrong": [
+   "A separate GPU card in a PCIe slot",
+   "A monitor with a built-in computer",
+   "A graphics program for drawing"
+  ],
+  "ex": "Integrated graphics are built into the CPU (or chipset) and share system memory."
+ },
+ {
+  "q": "A technician needs to install a CPU. The CPU has a small triangle on one corner.\nWhat is the purpose of the triangle?",
+  "correct": [
+   "It shows the CPU's correct orientation in the socket"
+  ],
+  "wrong": [
+   "It shows the CPU's warranty expiration date",
+   "It shows where to apply a sticker",
+   "It shows the CPU's network address for setup"
+  ],
+  "ex": "The triangle lines up with a mark on the socket so the CPU is installed the right way."
+ },
+ {
+  "q": "Which of the following describes the relationship between the CPU and RAM?",
+  "correct": [
+   "The CPU works on data in RAM"
+  ],
+  "wrong": [
+   "RAM performs the CPU's math calculations",
+   "The CPU stores files in RAM permanently",
+   "RAM replaces the CPU whenever it's busy"
+  ],
+  "ex": "The CPU uses RAM as working memory for data and instructions while programs run."
+ },
+ {
+  "q": "A technician is troubleshooting a PC whose CPU is constantly at 100 percent even when idle.\nWhich of the following could be causes? (Choose two.)",
+  "correct": [
+   "Background malware",
+   "A stuck process"
+  ],
+  "wrong": [
+   "A loose monitor cable",
+   "A loose mouse cable",
+   "An outdated printer driver"
+  ],
+  "ex": "Malware and runaway processes can use the CPU constantly."
+ },
+ {
+  "q": "A laptop buyer is comparing CPUs. One is labeled as a low-power \"U\" series chip.\nWhich of the following is MOST likely true about it?",
+  "correct": [
+   "It favors battery life over speed"
+  ],
+  "wrong": [
+   "It is built only for desktop towers",
+   "It has no cores inside it at all",
+   "It needs a large heat sink"
+  ],
+  "ex": "Low-power mobile CPUs are designed to save battery and produce less heat, usually with lower peak performance."
+ },
+ {
+  "q": "Which of the following BEST describes overclocking?",
+  "correct": [
+   "Running a CPU above its rated speed"
+  ],
+  "wrong": [
+   "Running a CPU below its rated speed",
+   "Installing two CPUs in one socket",
+   "Replacing the CPU with a GPU"
+  ],
+  "ex": "Overclocking raises the clock speed above the rated value, which increases heat and may reduce stability."
+ },
+ {
+  "q": "A gamer overclocked his CPU, and now the PC crashes during games.\nWhich of the following is the BEST first step?",
+  "correct": [
+   "Restore default CPU settings"
+  ],
+  "wrong": [
+   "Buy a larger monitor for gaming",
+   "Replace the keyboard and the mouse",
+   "Reinstall the game"
+  ],
+  "ex": "Overclocking can make systems unstable. Restoring defaults is the best first step."
+ },
+ {
+  "q": "Which of the following components does the CPU plug into?",
+  "correct": [
+   "The motherboard socket"
+  ],
+  "wrong": [
+   "The power supply unit",
+   "The PCIe expansion slot",
+   "The SATA data port"
+  ],
+  "ex": "The CPU installs in a socket on the motherboard (or is soldered on some devices)."
+ },
+ {
+  "q": "An office PC is slow when many users connect to it to share files. The CPU is old and has two cores.\nWhich of the following upgrades would MOST likely help?",
+  "correct": [
+   "A CPU with more cores"
+  ],
+  "wrong": [
+   "A larger SSD",
+   "A louder set of speakers",
+   "A higher-resolution monitor"
+  ],
+  "ex": "More cores help the PC handle many requests at once."
+ },
+ {
+  "q": "Which of the following describes the CPU's L1, L2, and L3 cache?",
+  "correct": [
+   "Levels of fast memory on the CPU"
+  ],
+  "wrong": [
+   "Types of hard drives in a computer",
+   "Steps of the troubleshooting process",
+   "Layers of a network cable's shielding"
+  ],
+  "ex": "L1, L2, and L3 are levels of CPU cache. L1 is the smallest and fastest."
+ },
+ {
+  "q": "A technician is planning cooling for a high-end CPU.\nWhich options are appropriate? (Choose two.)",
+  "correct": [
+   "A large air cooler",
+   "A liquid cooling system"
+  ],
+  "wrong": [
+   "Removing the case fans",
+   "Placing the PC in a closed cabinet",
+   "Running without a heat sink"
+  ],
+  "ex": "High-end CPUs need strong cooling, such as large air coolers or liquid cooling."
+ },
+ {
+  "q": "A video editor's renders became much faster after upgrading the CPU, but timeline playback didn't improve.\nWhich component should be checked next?",
+  "correct": [
+   "The GPU"
+  ],
+  "wrong": [
+   "The keyboard",
+   "The webcam",
+   "The speakers"
+  ],
+  "ex": "Timeline playback often depends on the GPU, so it may be the next bottleneck."
+ },
+ {
+  "q": "Which of the following is MOST likely a sign that a CPU is overheating?",
+  "correct": [
+   "Sudden shutdowns under load"
+  ],
+  "wrong": [
+   "A faded printout on paper",
+   "A slow website on one browser",
+   "A sticky key on a keyboard"
+  ],
+  "ex": "Overheating CPUs often cause shutdowns, crashes, or throttling during heavy use."
+ },
+ {
+  "q": "A technician is building a PC and bought a CPU that doesn't include integrated graphics. The motherboard has video ports.\nWhich of the following is required for a display?",
+  "correct": [
+   "A dedicated graphics card"
+  ],
+  "wrong": [
+   "A larger hard disk drive for storage",
+   "A second network interface card",
+   "A faster USB flash drive for setup"
+  ],
+  "ex": "Without integrated graphics, the motherboard's video ports won't work. A dedicated GPU is needed."
+ },
+ {
+  "q": "Which of the following describes why CPUs need thermal paste?",
+  "correct": [
+   "It improves heat transfer from the CPU to the cooler"
+  ],
+  "wrong": [
+   "It glues the CPU into the socket",
+   "It adds extra cache memory to the CPU",
+   "It supplies power to the CPU's cores"
+  ],
+  "ex": "Thermal paste fills tiny gaps between the CPU and cooler so heat transfers efficiently."
+ },
+ {
+  "q": "A data center wants to reduce power costs for servers that run light workloads.\nWhich type of CPU is the BEST fit?",
+  "correct": [
+   "Energy-efficient CPUs"
+  ],
+  "wrong": [
+   "Overclocked gaming CPUs",
+   "CPUs without any cooling",
+   "CPUs with the most heat"
+  ],
+  "ex": "Energy-efficient CPUs use less power for light workloads."
+ },
+ {
+  "q": "Which of the following is MOST likely to increase with more CPU cores?",
+  "correct": [
+   "Multitasking capacity"
+  ],
+  "wrong": [
+   "Total storage capacity",
+   "Maximum screen resolution",
+   "Wi-Fi signal strength"
+  ],
+  "ex": "More cores let the CPU handle more tasks at once."
+ },
+ {
+  "q": "A technician is comparing desktop and laptop CPUs.\nWhich statements are generally TRUE? (Choose two.)",
+  "correct": [
+   "Laptop CPUs often use less power",
+   "Desktops have more cooling room"
+  ],
+  "wrong": [
+   "Laptop CPUs are always faster",
+   "Desktop CPUs never need any cooling",
+   "Laptop CPUs don't have any cores"
+  ],
+  "ex": "Laptop CPUs are tuned for battery life, and desktops have more room for cooling and power."
+ },
+ {
+  "q": "A teacher's old laptop takes minutes to open a large spreadsheet. RAM and storage are fine.\nWhich component is MOST likely the bottleneck?",
+  "correct": [
+   "The CPU"
+  ],
+  "wrong": [
+   "The webcam",
+   "The speakers",
+   "The touchpad"
+  ],
+  "ex": "If RAM and storage are fine, an old, slow CPU is the likely bottleneck."
+ },
+ {
+  "q": "Which of the following describes a \"multi-core\" CPU?",
+  "correct": [
+   "A CPU with more than one core"
+  ],
+  "wrong": [
+   "A CPU with more than one socket pin",
+   "A CPU with more than one fan",
+   "A CPU with more than one label"
+  ],
+  "ex": "A multi-core CPU contains two or more processing cores."
+ },
+ {
+  "q": "A user asks why her phone's CPU is called a \"system on a chip.\"\nWhich of the following is the BEST explanation?",
+  "correct": [
+   "It combines many parts on one chip"
+  ],
+  "wrong": [
+   "It is a chip that stores the system files",
+   "It is a chip used only for phone calls",
+   "It is a chip that charges the battery"
+  ],
+  "ex": "A system on a chip combines the CPU, GPU, and other components in one package."
+ },
+ {
+  "q": "Which of the following BEST describes CPU utilization?",
+  "correct": [
+   "How busy the CPU is"
+  ],
+  "wrong": [
+   "How large the CPU is",
+   "How much the CPU costs",
+   "How old the CPU is"
+  ],
+  "ex": "CPU utilization shows the percentage of processing capacity in use."
+ },
+ {
+  "q": "A technician is removing a CPU cooler and notices dried, cracked thermal paste.\nWhich of the following should be done before reinstalling the cooler?",
+  "correct": [
+   "Clean and apply new paste"
+  ],
+  "wrong": [
+   "Leave the old paste in place",
+   "Add tape between CPU and cooler",
+   "Replace the paste with water"
+  ],
+  "ex": "Old paste should be cleaned off and fresh paste applied for good heat transfer."
+ },
+ {
+  "q": "An IT manager is choosing CPUs for a fleet of office PCs that mainly run email and documents.\nWhich considerations are MOST appropriate? (Choose two.)",
+  "correct": [
+   "Good efficiency for daily tasks",
+   "Reasonable cost per PC"
+  ],
+  "wrong": [
+   "The most expensive gaming CPU",
+   "Overclocking support on every PC",
+   "Liquid cooling for every PC"
+  ],
+  "ex": "Office PCs need efficient, affordable CPUs, not high-end gaming features."
+ },
+ {
+  "q": "Which of the following describes the CPU's role in the IPOS model?",
+  "correct": [
+   "Processing"
+  ],
+  "wrong": [
+   "Input of data",
+   "Output of results",
+   "Storage of files"
+  ],
+  "ex": "The CPU performs the processing stage of the input-process-output-storage model."
+ },
+ {
+  "q": "A user reports her desktop's CPU fan is very loud, and the PC is dusty inside.\nWhich of the following should be done FIRST?",
+  "correct": [
+   "Clean the dust from the cooler"
+  ],
+  "wrong": [
+   "Replace the CPU with a new one",
+   "Turn off the CPU fan completely",
+   "Remove the cooler and run without it"
+  ],
+  "ex": "Dust blocks airflow and makes fans work harder. Cleaning it often reduces noise and heat."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason ARM CPUs are common in phones?",
+  "correct": [
+   "They use little power"
+  ],
+  "wrong": [
+   "They need large heat sinks",
+   "They require desktop PSUs",
+   "They only run server software"
+  ],
+  "ex": "ARM CPUs are power efficient, which helps phones get good battery life."
+ },
+ {
+  "q": "A gamer's CPU has integrated graphics, and he installed a dedicated graphics card, but games still look slow.\nWhich of the following should he check?",
+  "correct": [
+   "The monitor is plugged into the GPU"
+  ],
+  "wrong": [
+   "The keyboard is plugged into the GPU",
+   "The mouse is plugged into the CPU",
+   "The speakers are plugged into the RAM"
+  ],
+  "ex": "If the monitor is connected to the motherboard's video port, the integrated graphics may still be used instead of the dedicated card."
+ },
+ {
+  "q": "A user's laptop feels slow only when several programs are open at once. It has a dual-core CPU and plenty of free RAM.\nWhich upgrade would MOST likely help?",
+  "correct": [
+   "A CPU with more cores"
+  ],
+  "wrong": [
+   "A higher-resolution display",
+   "A larger USB flash drive",
+   "A new wireless mouse"
+  ],
+  "ex": "With RAM available, more CPU cores help the laptop run several programs at once. On many laptops this means a new laptop, since CPUs are often soldered."
+ },
+ {
+  "q": "Which of the following describes the CPU socket?",
+  "correct": [
+   "Where the CPU mounts on the board"
+  ],
+  "wrong": [
+   "Where the RAM modules are installed",
+   "Where the power cord plugs into the PSU",
+   "Where the monitor cable connects"
+  ],
+  "ex": "The CPU socket on the motherboard holds the processor and connects it to the board."
+ },
+ {
+  "q": "A technician installs a new CPU, and the PC powers on but shows nothing. The motherboard is older than the CPU.\nWhich of the following is the MOST likely fix?",
+  "correct": [
+   "Update the motherboard firmware"
+  ],
+  "wrong": [
+   "Replace the monitor with a new one",
+   "Change the keyboard's language",
+   "Reinstall the printer driver"
+  ],
+  "ex": "Older motherboards may need a firmware update to support newer CPUs."
+ }
+]

@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which Wi-Fi band generally has the longest range and best wall penetration?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "5 GHz",
+   "6 GHz",
+   "60 GHz (WiGig)"
+  ],
+  "ex": "Lower frequencies travel farther and pass through walls better."
+ },
+ {
+  "q": "Which Wi-Fi band generally offers the most available spectrum and least congestion?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "5 GHz only on channel 1",
+   "900 MHz"
+  ],
+  "ex": "6 GHz adds a large amount of new, clean spectrum for Wi-Fi 6E and Wi-Fi 7."
+ },
+ {
+  "q": "A smart thermostat in a garage at the far end of a house keeps dropping off 5 GHz Wi-Fi.\nWhich band is BEST for this device?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "6 GHz",
+   "5 GHz with 160 MHz channels",
+   "60 GHz"
+  ],
+  "ex": "2.4 GHz reaches farther and passes through walls better."
+ },
+ {
+  "q": "A video editor sits in the same room as the AP and needs the fastest Wi-Fi speeds. Her laptop supports Wi-Fi 6E.\nWhich band is BEST?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "900 MHz",
+   "2.4 GHz with 20 MHz channels"
+  ],
+  "ex": "6 GHz offers wide, uncongested channels at short range."
+ },
+ {
+  "q": "A technician is comparing the 2.4 GHz and 5 GHz bands.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "2.4 GHz has longer range",
+   "5 GHz has more channels"
+  ],
+  "wrong": [
+   "5 GHz passes walls better",
+   "2.4 GHz is less crowded",
+   "2.4 GHz has more channels"
+  ],
+  "ex": "2.4 GHz travels farther, while 5 GHz offers more non-overlapping channels and less congestion."
+ },
+ {
+  "q": "Which band is MOST affected by interference from microwaves and Bluetooth?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "5 GHz",
+   "6 GHz",
+   "None of the Wi-Fi bands"
+  ],
+  "ex": "Microwaves and Bluetooth operate near 2.4 GHz."
+ },
+ {
+  "q": "Which of the following describes the 5 GHz band compared to 2.4 GHz?",
+  "correct": [
+   "Faster but shorter range"
+  ],
+  "wrong": [
+   "Slower but longer range",
+   "Same speed and same range",
+   "Only usable by wired devices"
+  ],
+  "ex": "5 GHz offers higher speeds but doesn't travel as far."
+ },
+ {
+  "q": "A home user's dual-band router broadcasts the same SSID on 2.4 and 5 GHz. Her phone switches bands when she moves around.\nWhich feature is this?",
+  "correct": [
+   "Band steering"
+  ],
+  "wrong": [
+   "Port forwarding",
+   "MAC filtering",
+   "DNS caching"
+  ],
+  "ex": "Band steering moves clients to the best band for their location."
+ },
+ {
+  "q": "How many non-overlapping 20 MHz channels does the 2.4 GHz band have in North America?",
+  "correct": [
+   "3"
+  ],
+  "wrong": [
+   "1",
+   "11",
+   "24"
+  ],
+  "ex": "2.4 GHz has 11 channels in North America, but only 1, 6, and 11 don't overlap."
+ },
+ {
+  "q": "A student is listing traits of the 6 GHz band.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Requires Wi-Fi 6E or newer",
+   "Shorter range than 2.4 GHz"
+  ],
+  "wrong": [
+   "Longest range of all bands",
+   "Works with 802.11b clients",
+   "Has the fewest channels of all"
+  ],
+  "ex": "6 GHz needs Wi-Fi 6E/7 devices and has shorter range."
+ },
+ {
+  "q": "An apartment building's 2.4 GHz band is crowded with dozens of networks. A user's laptop supports 5 GHz.\nWhich change will MOST likely help?",
+  "correct": [
+   "Connect on 5 GHz"
+  ],
+  "wrong": [
+   "Use 2.4 GHz channel 6",
+   "Move farther from the AP",
+   "Turn on 802.11b mode"
+  ],
+  "ex": "5 GHz is usually less crowded."
+ },
+ {
+  "q": "Which of the following describes a dual-band router?",
+  "correct": [
+   "It broadcasts on both the 2.4 and 5 GHz bands"
+  ],
+  "wrong": [
+   "It connects to two separate ISPs at once",
+   "It uses two Ethernet cables to connect",
+   "It has two separate power supplies inside"
+  ],
+  "ex": "Dual-band routers support both 2.4 and 5 GHz."
+ },
+ {
+  "q": "Which of the following describes a tri-band router?",
+  "correct": [
+   "It adds a third radio, often for 6 GHz"
+  ],
+  "wrong": [
+   "It supports only the 2.4 GHz band",
+   "It needs three ISP connections to work",
+   "It uses three WAN ports at once"
+  ],
+  "ex": "Tri-band routers add a second 5 GHz radio or a 6 GHz band."
+ },
+ {
+  "q": "A large home has a Wi-Fi 6E router. A desktop two floors away has weak 6 GHz but strong 2.4 GHz signal.\nWhich BEST explains this?",
+  "correct": [
+   "The 6 GHz band has a shorter range through walls"
+  ],
+  "wrong": [
+   "The 2.4 GHz band is always faster for desktops",
+   "The 6 GHz band passes through walls better",
+   "The desktop is sitting too close to the router"
+  ],
+  "ex": "Higher frequencies lose strength faster through distance and walls."
+ },
+ {
+  "q": "A technician is setting up a new AP.\nWhich tasks help choose good channels? (Choose two.)",
+  "correct": [
+   "Scan for nearby networks",
+   "Avoid crowded channels"
+  ],
+  "wrong": [
+   "Use channel 6 for every AP",
+   "Ignore neighboring APs",
+   "Use the widest channels everywhere"
+  ],
+  "ex": "Scanning and avoiding congestion improve performance."
+ },
+ {
+  "q": "Which band would be BEST for a device that needs maximum range more than speed?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "5 GHz",
+   "6 GHz",
+   "60 GHz (WiGig)"
+  ],
+  "ex": "2.4 GHz has the longest range."
+ },
+ {
+  "q": "An office wants low interference and high speed for 50 new Wi-Fi 6E laptops in an open floor plan with APs in each area.\nWhich band is BEST?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "900 MHz",
+   "2.4 GHz with 40 MHz channels"
+  ],
+  "ex": "6 GHz offers clean spectrum with high speed in dense areas with nearby APs."
+ },
+ {
+  "q": "Which of the following is a reason 2.4 GHz is often slower?",
+  "correct": [
+   "Congestion, narrow channels"
+  ],
+  "wrong": [
+   "It uses fiber optic cabling",
+   "It can't carry encrypted data",
+   "It only works with older printers"
+  ],
+  "ex": "2.4 GHz is crowded and supports fewer wide channels."
+ },
+ {
+  "q": "A user's smart plug only supports 2.4 GHz, but her router's 2.4 GHz band is turned off.\nWhat will MOST likely happen?",
+  "correct": [
+   "The plug can't connect"
+  ],
+  "wrong": [
+   "The plug uses 6 GHz instead",
+   "The plug connects at higher speed",
+   "The plug switches to Ethernet"
+  ],
+  "ex": "Devices must have a band they support to connect."
+ },
+ {
+  "q": "A technician is explaining frequency and range.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Higher frequency means shorter range",
+   "Lower frequency penetrates walls better"
+  ],
+  "wrong": [
+   "Higher frequency always passes walls better",
+   "All bands have the same range",
+   "Lower frequency always means faster speed"
+  ],
+  "ex": "Lower frequencies travel farther and penetrate better. Higher ones are faster at short range."
+ },
+ {
+  "q": "Which of the following describes DFS on 5 GHz?",
+  "correct": [
+   "Avoiding radar channels"
+  ],
+  "wrong": [
+   "Encrypting Wi-Fi traffic",
+   "Assigning IP addresses to clients",
+   "Blocking Bluetooth devices nearby"
+  ],
+  "ex": "Dynamic Frequency Selection moves APs off channels when radar is detected."
+ },
+ {
+  "q": "An AP near an airport occasionally changes its 5 GHz channel, and clients briefly disconnect.\nWhich feature MOST likely causes this?",
+  "correct": [
+   "DFS radar detection"
+  ],
+  "wrong": [
+   "Port forwarding",
+   "DHCP lease renewal",
+   "MAC address filtering"
+  ],
+  "ex": "DFS forces APs to leave channels shared with radar."
+ },
+ {
+  "q": "Which of the following BEST describes 2.4 GHz channel width?",
+  "correct": [
+   "Usually 20 MHz channels"
+  ],
+  "wrong": [
+   "Usually 160 MHz channels",
+   "Usually 320 MHz channels",
+   "No channels at all"
+  ],
+  "ex": "2.4 GHz usually uses 20 MHz channels to avoid overlap."
+ },
+ {
+  "q": "A school wants Wi-Fi to reach portable classrooms 60 meters from the main building, with lower speed needs.\nWhich band is MOST likely to reach them?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "6 GHz",
+   "5 GHz with 160 MHz",
+   "60 GHz"
+  ],
+  "ex": "2.4 GHz travels farthest."
+ },
+ {
+  "q": "A user is deciding which band to join.\nWhich situations favor 5 GHz? (Choose two.)",
+  "correct": [
+   "Near the AP",
+   "Need for faster speeds"
+  ],
+  "wrong": [
+   "Far from the AP through walls",
+   "Device supports only 2.4 GHz",
+   "Need for the longest range"
+  ],
+  "ex": "5 GHz is best when close to the AP and when speed matters."
+ },
+ {
+  "q": "Which of the following describes a band with the fewest non-overlapping channels?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "5 GHz",
+   "6 GHz",
+   "All bands are equal"
+  ],
+  "ex": "2.4 GHz has only three non-overlapping channels."
+ },
+ {
+  "q": "A gamer connects on 5 GHz in her bedroom down the hall from the router and gets lower ping than on 2.4 GHz.\nWhich BEST explains this?",
+  "correct": [
+   "5 GHz is less congested"
+  ],
+  "wrong": [
+   "2.4 GHz has more channels",
+   "5 GHz has longer range",
+   "2.4 GHz is newer"
+  ],
+  "ex": "Less congestion on 5 GHz reduces delay and retransmissions."
+ },
+ {
+  "q": "Which of the following describes using separate SSIDs for each band?",
+  "correct": [
+   "Users pick the band"
+  ],
+  "wrong": [
+   "Both bands share one name",
+   "The router turns off one band",
+   "Devices can't connect at all now"
+  ],
+  "ex": "Separate SSIDs let users pick 2.4 GHz or 5 GHz manually."
+ },
+ {
+  "q": "An IoT camera keeps trying to join the 5 GHz network but only supports 2.4 GHz, and setup fails.\nWhich is the BEST fix?",
+  "correct": [
+   "Add a separate SSID that uses only 2.4 GHz"
+  ],
+  "wrong": [
+   "Disable the 2.4 GHz band completely everywhere",
+   "Move the camera farther from the router",
+   "Use a network that supports only 6 GHz"
+  ],
+  "ex": "A separate 2.4 GHz SSID makes setup easy for single-band devices."
+ },
+ {
+  "q": "A technician is comparing all three bands.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "2.4 GHz: longest range",
+   "6 GHz: most spectrum"
+  ],
+  "wrong": [
+   "5 GHz: most crowded",
+   "6 GHz: longest range",
+   "2.4 GHz: most channels"
+  ],
+  "ex": "2.4 GHz reaches farthest, and 6 GHz has the most spectrum."
+ },
+ {
+  "q": "Which of the following devices MOST likely supports only 2.4 GHz?",
+  "correct": [
+   "A low-cost smart plug"
+  ],
+  "wrong": [
+   "A new Wi-Fi 6E laptop",
+   "A Wi-Fi 7 smartphone",
+   "A tri-band router"
+  ],
+  "ex": "Many simple IoT devices use only 2.4 GHz."
+ },
+ {
+  "q": "A user's laptop on 2.4 GHz is slow at a desk right next to the router.\nWhich change is MOST likely to improve speed?",
+  "correct": [
+   "Connect to 5 GHz"
+  ],
+  "wrong": [
+   "Move farther away",
+   "Turn on 802.11b",
+   "Use a microwave less often"
+  ],
+  "ex": "At close range, 5 GHz offers higher speeds."
+ },
+ {
+  "q": "Which of the following describes why 6 GHz needs more APs in a building?",
+  "correct": [
+   "Its range is shorter"
+  ],
+  "wrong": [
+   "Its range is longer",
+   "It uses more channels per AP",
+   "It only works outdoors"
+  ],
+  "ex": "Shorter range means APs must be closer together."
+ },
+ {
+  "q": "A coffee shop with thick brick walls has patrons on the patio who lose Wi-Fi on 5 GHz.\nWhich band would serve the patio BEST?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "6 GHz",
+   "5 GHz with wider channels",
+   "60 GHz"
+  ],
+  "ex": "2.4 GHz passes walls better and reaches farther."
+ },
+ {
+  "q": "An admin is designing a dense office Wi-Fi network.\nWhich practices are appropriate? (Choose two.)",
+  "correct": [
+   "Use 5 and 6 GHz for capacity",
+   "Keep 2.4 GHz for IoT devices"
+  ],
+  "wrong": [
+   "Put every AP on one channel",
+   "Use only 2.4 GHz for all devices",
+   "Disable 5 GHz completely"
+  ],
+  "ex": "Higher bands handle capacity, while 2.4 GHz serves simple devices."
+ },
+ {
+  "q": "Which of the following describes Wi-Fi channel overlap?",
+  "correct": [
+   "Channels sharing frequencies"
+  ],
+  "wrong": [
+   "Channels using different bands",
+   "Channels on separate cables",
+   "Channels with no devices"
+  ],
+  "ex": "Overlapping channels share frequencies and interfere."
+ },
+ {
+  "q": "A Wi-Fi analyzer shows a neighbor's network on channel 3 and the office AP on channel 1.\nWhich problem is MOST likely?",
+  "correct": [
+   "Overlapping channels"
+  ],
+  "wrong": [
+   "No interference at all",
+   "6 GHz band congestion",
+   "DFS radar detection events"
+  ],
+  "ex": "Channels 1 and 3 overlap on 2.4 GHz."
+ },
+ {
+  "q": "Which band is MOST likely to deliver the highest speeds at short range?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "900 MHz",
+   "2.4 GHz channel 11"
+  ],
+  "ex": "6 GHz supports wide, clean channels for top speed at short range."
+ },
+ {
+  "q": "A user's Wi-Fi 6E phone shows a 6 GHz network in the living room, but it disappears in the bedroom.\nWhich BEST explains this?",
+  "correct": [
+   "6 GHz signals fade faster through walls and distance"
+  ],
+  "wrong": [
+   "6 GHz has the longest range of all bands",
+   "The phone can only use 2.4 GHz networks",
+   "The bedroom walls block only 2.4 GHz"
+  ],
+  "ex": "6 GHz has shorter range and weaker wall penetration."
+ },
+ {
+  "q": "A student is listing 2.4 GHz traits.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "More interference",
+   "Better range"
+  ],
+  "wrong": [
+   "More channels than 5 GHz",
+   "Requires Wi-Fi 6E",
+   "Used only by Wi-Fi 7"
+  ],
+  "ex": "2.4 GHz has more interference but better range."
+ },
+ {
+  "q": "Which of the following describes why 5 GHz has more usable channels than 2.4 GHz?",
+  "correct": [
+   "It has more spectrum"
+  ],
+  "wrong": [
+   "It uses fiber cables",
+   "It uses lower frequencies",
+   "It blocks all radar signals"
+  ],
+  "ex": "The 5 GHz band covers more spectrum, allowing more channels."
+ },
+ {
+  "q": "A technician sets an office AP to 80 MHz channels on 5 GHz with many nearby APs, and interference increases.\nWhich is the BEST change?",
+  "correct": [
+   "Use narrower channels"
+  ],
+  "wrong": [
+   "Use wider 160 MHz channels",
+   "Switch the AP to 802.11b",
+   "Turn off Wi-Fi security"
+  ],
+  "ex": "Narrower channels reduce overlap in crowded areas."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason a laptop doesn't see a 6 GHz network?",
+  "correct": [
+   "Its Wi-Fi adapter doesn't support Wi-Fi 6E"
+  ],
+  "wrong": [
+   "Its screen is too small to show it",
+   "Its battery is too old to connect",
+   "Its firewall blocks all 6 GHz SSIDs"
+  ],
+  "ex": "Only Wi-Fi 6E or newer adapters can see 6 GHz networks."
+ },
+ {
+  "q": "A school wants students' Chromebooks on 5 GHz, but some only see 2.4 GHz in far classrooms.\nWhich is the BEST fix?",
+  "correct": [
+   "Add more APs near those rooms for 5 GHz coverage"
+  ],
+  "wrong": [
+   "Turn off the 5 GHz band everywhere",
+   "Use only channel 6 on 2.4 GHz",
+   "Lower the AP's transmit power to zero"
+  ],
+  "ex": "More APs bring 5 GHz coverage closer."
+ },
+ {
+  "q": "Which of the following BEST describes the trade-off between bands?",
+  "correct": [
+   "Range versus speed"
+  ],
+  "wrong": [
+   "Color versus size",
+   "Price versus weight",
+   "Brand versus model"
+  ],
+  "ex": "Lower bands give range, and higher bands give speed."
+ },
+ {
+  "q": "A home user's router has both bands with one SSID.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Devices may switch bands",
+   "Band steering may be used"
+  ],
+  "wrong": [
+   "Only 2.4 GHz is active",
+   "Devices can't change bands",
+   "5 GHz is disabled"
+  ],
+  "ex": "One SSID across bands lets devices switch or be steered."
+ },
+ {
+  "q": "A user wants the most reliable connection for a printer in a basement far from the router.\nWhich option is BEST?",
+  "correct": [
+   "Use 2.4 GHz or Ethernet"
+  ],
+  "wrong": [
+   "Use 6 GHz only",
+   "Use 5 GHz with 160 MHz",
+   "Use a Bluetooth keyboard"
+  ],
+  "ex": "2.4 GHz reaches farther, and Ethernet avoids wireless issues."
+ },
+ {
+  "q": "Which of the following BEST describes why 2.4 GHz is still used?",
+  "correct": [
+   "Range and device support"
+  ],
+  "wrong": [
+   "Highest speeds available",
+   "Least interference",
+   "Most channels"
+  ],
+  "ex": "2.4 GHz has good range and works with nearly all devices."
+ },
+ {
+  "q": "An admin measures strong 5 GHz signals near APs but weak ones in hallways between them.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Gaps from 5 GHz's range"
+  ],
+  "wrong": [
+   "Too many APs in the hallways",
+   "2.4 GHz turned off on phones",
+   "Overly long Ethernet patch cables"
+  ],
+  "ex": "5 GHz's shorter range can leave gaps between APs."
+ },
+ {
+  "q": "Which band do Wi-Fi 6E devices add that older Wi-Fi 6 devices can't use?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "5 GHz",
+   "900 MHz"
+  ],
+  "ex": "Wi-Fi 6E extends Wi-Fi 6 into the 6 GHz band."
+ }
+]

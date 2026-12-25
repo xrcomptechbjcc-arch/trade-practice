@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which display connector carries ONLY an analog video signal?",
+  "correct": [
+   "VGA"
+  ],
+  "wrong": [
+   "HDMI with audio support",
+   "DisplayPort with daisy-chaining",
+   "USB-C with DisplayPort Alt Mode"
+  ],
+  "ex": "VGA is an older analog-only connector. HDMI, DisplayPort, and USB-C carry digital signals."
+ },
+ {
+  "q": "A teacher connects her laptop to a TV with one cable and wants both the picture and the sound to play on the TV.\nWhich connection is BEST?",
+  "correct": [
+   "HDMI"
+  ],
+  "wrong": [
+   "VGA analog video cable",
+   "DVI-D single-link cable",
+   "RJ45 Ethernet patch cable"
+  ],
+  "ex": "HDMI carries digital video and audio in one cable. VGA and DVI carry video only."
+ },
+ {
+  "q": "Which of the following connectors is MOST commonly used on gaming monitors for high refresh rates and can daisy-chain monitors?",
+  "correct": [
+   "DisplayPort"
+  ],
+  "wrong": [
+   "VGA analog connector",
+   "DVI-A analog connector",
+   "Composite RCA connector"
+  ],
+  "ex": "DisplayPort supports high refresh rates, high resolutions, and daisy-chaining with MST."
+ },
+ {
+  "q": "A conference room projector has only a VGA input. A presenter's laptop has only HDMI.\nWhich accessory is needed?",
+  "correct": [
+   "An HDMI-to-VGA adapter"
+  ],
+  "wrong": [
+   "An RJ45-to-HDMI coupler",
+   "A SATA-to-USB enclosure",
+   "A DVI-to-RJ11 converter"
+  ],
+  "ex": "An active HDMI-to-VGA adapter converts the digital signal to analog for the projector."
+ },
+ {
+  "q": "A technician is identifying digital video connectors.\nWhich connectors carry digital video? (Choose two.)",
+  "correct": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "wrong": [
+   "VGA (DE-15)",
+   "RJ11 jack",
+   "PS/2 port"
+  ],
+  "ex": "HDMI and DisplayPort are digital. VGA is analog, and RJ11 and PS/2 aren't video connectors."
+ },
+ {
+  "q": "Which of the following describes DVI?",
+  "correct": [
+   "A digital or analog video port"
+  ],
+  "wrong": [
+   "An audio-only connector for speakers",
+   "A network connector for Ethernet",
+   "A storage connector for SSDs"
+  ],
+  "ex": "DVI comes in digital (DVI-D), analog (DVI-A), and integrated (DVI-I) versions. It doesn't carry audio."
+ },
+ {
+  "q": "A laptop with only USB-C ports needs to connect to a monitor with DisplayPort.\nWhich of the following is needed?",
+  "correct": [
+   "A USB-C to DisplayPort cable or adapter"
+  ],
+  "wrong": [
+   "A USB-C to RJ45 network adapter dongle",
+   "A USB-C to 3.5 mm audio adapter",
+   "A USB-C to SATA cable for drives"
+  ],
+  "ex": "USB-C ports that support DisplayPort Alt Mode can drive a DisplayPort monitor with the right cable."
+ },
+ {
+  "q": "Which display connector is MOST commonly found on modern TVs?",
+  "correct": [
+   "HDMI"
+  ],
+  "wrong": [
+   "VGA",
+   "DVI-A",
+   "Serial DB-9"
+  ],
+  "ex": "HDMI is the standard connector on modern TVs."
+ },
+ {
+  "q": "An older monitor connected by VGA shows a slightly blurry image compared with the same monitor on DVI-D.\nWhich BEST explains this?",
+  "correct": [
+   "VGA is analog"
+  ],
+  "wrong": [
+   "VGA is a newer standard",
+   "DVI-D carries audio too",
+   "DVI-D is wireless"
+  ],
+  "ex": "Analog VGA signals can lose sharpness. Digital connections keep the image crisp."
+ },
+ {
+  "q": "A user wants to connect a laptop to a 4K monitor at 60 Hz.\nWhich connections could support this? (Choose two.)",
+  "correct": [
+   "HDMI 2.0 or later",
+   "DisplayPort 1.2+"
+  ],
+  "wrong": [
+   "A VGA analog video cable",
+   "An RJ45 Ethernet patch cable",
+   "A USB 2.0 Type-A cable"
+  ],
+  "ex": "HDMI 2.0 and DisplayPort 1.2 or newer support 4K at 60 Hz."
+ },
+ {
+  "q": "Which of the following connectors carries both video and audio?",
+  "correct": [
+   "HDMI"
+  ],
+  "wrong": [
+   "VGA",
+   "DVI-D",
+   "DVI-A"
+  ],
+  "ex": "HDMI carries both video and audio. VGA and DVI carry video only."
+ },
+ {
+  "q": "A user's monitor shows \"No Signal\" after a new graphics card was installed. The cable still runs to the motherboard's video port.\nWhat should the technician do?",
+  "correct": [
+   "Move the cable to the GPU's port"
+  ],
+  "wrong": [
+   "Replace the monitor's power cord",
+   "Update the printer's driver",
+   "Reset the router to defaults"
+  ],
+  "ex": "With a dedicated GPU installed, the monitor should connect to the graphics card's outputs."
+ },
+ {
+  "q": "Which of the following describes DisplayPort over USB-C?",
+  "correct": [
+   "Video sent through a USB-C port"
+  ],
+  "wrong": [
+   "Audio sent through an RJ11 port",
+   "Network data sent through VGA",
+   "Power sent through HDMI only"
+  ],
+  "ex": "DisplayPort Alt Mode lets USB-C ports carry DisplayPort video."
+ },
+ {
+  "q": "A school has old projectors with VGA inputs. Teachers' new laptops have only HDMI and USB-C.\nWhich is the MOST practical solution?",
+  "correct": [
+   "Provide video adapters that convert to VGA"
+  ],
+  "wrong": [
+   "Replace every laptop with an older model",
+   "Run new Ethernet cables to each projector",
+   "Use USB flash drives on the projectors"
+  ],
+  "ex": "Adapters let new laptops connect to older VGA projectors."
+ },
+ {
+  "q": "Which of the following is the oldest of these display connectors?",
+  "correct": [
+   "VGA"
+  ],
+  "wrong": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C"
+  ],
+  "ex": "VGA dates back to the late 1980s."
+ },
+ {
+  "q": "A technician is setting up three monitors on a workstation.\nWhich approaches could work? (Choose two.)",
+  "correct": [
+   "Use the GPU's multiple outputs",
+   "Daisy-chain DisplayPort monitors"
+  ],
+  "wrong": [
+   "Plug monitors into RJ45 ports",
+   "Connect monitors with SATA cables",
+   "Use a single VGA splitter for unique screens"
+  ],
+  "ex": "Multiple GPU outputs or DisplayPort daisy-chaining (MST) can drive several monitors."
+ },
+ {
+  "q": "A gamer's 144 Hz monitor runs at only 60 Hz.\nWhich should be checked?",
+  "correct": [
+   "The cable and Hz setting"
+  ],
+  "wrong": [
+   "The keyboard's polling rate setting",
+   "The router's channel width setting",
+   "The printer's paper type setting"
+  ],
+  "ex": "Some cables or ports don't support high refresh rates, and the setting may need changing."
+ },
+ {
+  "q": "Which of the following BEST describes HDMI?",
+  "correct": [
+   "Digital audio and video"
+  ],
+  "wrong": [
+   "An analog video interface",
+   "A wired network interface",
+   "A storage drive interface"
+  ],
+  "ex": "HDMI carries digital audio and video."
+ },
+ {
+  "q": "A designer connects a DVI-D monitor to a laptop with HDMI using a passive adapter. The picture works, but no sound plays from the monitor's speakers.\nWhich BEST explains this?",
+  "correct": [
+   "DVI doesn't carry audio"
+  ],
+  "wrong": [
+   "HDMI never carries audio",
+   "The adapter is fiber-based",
+   "The monitor needs Ethernet"
+  ],
+  "ex": "DVI carries video only, so audio doesn't reach the monitor."
+ },
+ {
+  "q": "Which display interface is MOST likely found on business laptops for one-cable docking?",
+  "correct": [
+   "USB-C"
+  ],
+  "wrong": [
+   "VGA",
+   "DVI-A",
+   "S-Video"
+  ],
+  "ex": "Many business laptops use USB-C or Thunderbolt for video, data, and power through a dock."
+ },
+ {
+  "q": "An office has many older monitors with DVI-D inputs. New desktops have only DisplayPort outputs.\nWhich is the MOST cost-effective option?",
+  "correct": [
+   "DisplayPort-to-DVI adapters"
+  ],
+  "wrong": [
+   "New desktops with VGA ports",
+   "RJ45-to-DVI couplers",
+   "Replacing every desk"
+  ],
+  "ex": "Adapters let the new desktops use existing DVI monitors."
+ },
+ {
+  "q": "A student is comparing video connectors.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "VGA is analog",
+   "HDMI carries audio"
+  ],
+  "wrong": [
+   "DisplayPort is analog",
+   "DVI always carries audio",
+   "VGA carries 8K video"
+  ],
+  "ex": "VGA is analog, and HDMI carries audio with video."
+ },
+ {
+  "q": "Which of the following is MOST likely used for a digital signal on DVI?",
+  "correct": [
+   "DVI-D"
+  ],
+  "wrong": [
+   "DVI-A",
+   "VGA",
+   "RJ11"
+  ],
+  "ex": "DVI-D is digital-only, and DVI-A is analog."
+ },
+ {
+  "q": "A technician needs to connect a desktop to a projector 30 meters away in an auditorium.\nWhich option is MOST appropriate?",
+  "correct": [
+   "HDMI over Ethernet extenders"
+  ],
+  "wrong": [
+   "A standard 2-meter VGA cable",
+   "A USB 2.0 extension cable",
+   "A Bluetooth audio adapter"
+  ],
+  "ex": "HDMI extenders over network cable carry video over long distances."
+ },
+ {
+  "q": "Which of the following describes \"Alt Mode\" on USB-C?",
+  "correct": [
+   "Sending video signals over a USB-C port"
+  ],
+  "wrong": [
+   "Turning the USB-C port off for good",
+   "Changing the color coding of the port",
+   "Converting the USB-C signals into fiber light"
+  ],
+  "ex": "Alt Mode lets USB-C carry other signals, such as DisplayPort or HDMI video."
+ },
+ {
+  "q": "A user's laptop shows video on an external monitor, but the colors flicker when the cable is touched.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A loose or damaged video cable to the monitor"
+  ],
+  "wrong": [
+   "A nearly full hard drive on the laptop",
+   "A slow Wi-Fi network connection in the room",
+   "An expired user password for the laptop"
+  ],
+  "ex": "Flickering when a cable moves usually means a loose connection or damaged cable."
+ },
+ {
+  "q": "Which of the following connectors uses screws to secure it to the port?",
+  "correct": [
+   "VGA"
+  ],
+  "wrong": [
+   "HDMI",
+   "USB-C",
+   "DisplayPort"
+  ],
+  "ex": "VGA (and DVI) connectors use thumbscrews."
+ },
+ {
+  "q": "A business wants to connect a laptop to a large TV in a meeting room with one cable for video and audio.\nWhich cable should be used?",
+  "correct": [
+   "HDMI"
+  ],
+  "wrong": [
+   "VGA",
+   "DVI-D",
+   "RJ11"
+  ],
+  "ex": "HDMI carries both video and audio to TVs."
+ },
+ {
+  "q": "A technician is troubleshooting a \"No Signal\" message on a monitor.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Check the input source",
+   "Reseat the video cable"
+  ],
+  "wrong": [
+   "Replace the CPU immediately",
+   "Reinstall the web browser",
+   "Change the printer's paper tray"
+  ],
+  "ex": "Checking the input source and reseating the cable address the most common causes."
+ },
+ {
+  "q": "Which of the following BEST describes DisplayPort?",
+  "correct": [
+   "A digital display interface"
+  ],
+  "wrong": [
+   "An analog telephone connector",
+   "A network patch panel connector",
+   "A storage drive data connector"
+  ],
+  "ex": "DisplayPort is a digital display interface common on PCs and monitors."
+ },
+ {
+  "q": "A user's laptop has a mini HDMI port, and the monitor has a full-size HDMI port.\nWhich cable is needed?",
+  "correct": [
+   "Mini HDMI to HDMI"
+  ],
+  "wrong": [
+   "VGA to DVI cable",
+   "RJ45 to RJ11 coupler",
+   "USB-A to SATA cable"
+  ],
+  "ex": "A mini HDMI to HDMI cable connects the two."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason VGA is being phased out?",
+  "correct": [
+   "It's analog, lower quality"
+  ],
+  "wrong": [
+   "It carries too much audio",
+   "It's much faster than HDMI",
+   "It works only wirelessly"
+  ],
+  "ex": "VGA is analog and doesn't support modern high resolutions well."
+ },
+ {
+  "q": "A designer wants to run two 4K monitors from one DisplayPort output.\nWhich feature is needed?",
+  "correct": [
+   "DisplayPort MST"
+  ],
+  "wrong": [
+   "A VGA signal splitter",
+   "RJ45 link bonding",
+   "A USB 2.0 hub"
+  ],
+  "ex": "Multi-Stream Transport (MST) lets one DisplayPort output drive multiple monitors."
+ },
+ {
+  "q": "Which of the following display connectors is NOT digital?",
+  "correct": [
+   "VGA"
+  ],
+  "wrong": [
+   "HDMI",
+   "DisplayPort",
+   "DVI-D"
+  ],
+  "ex": "VGA is analog."
+ },
+ {
+  "q": "A teacher's laptop connects to a projector by HDMI, but the projector shows the laptop's screen stretched.\nWhich should be adjusted?",
+  "correct": [
+   "The resolution setting"
+  ],
+  "wrong": [
+   "The HDMI cable's color",
+   "The projector's lamp hours",
+   "The laptop's Wi-Fi setting"
+  ],
+  "ex": "Matching the resolution and aspect ratio fixes a stretched image."
+ },
+ {
+  "q": "A technician is buying cables for a new office with HDMI monitors.\nWhich cables are appropriate? (Choose two.)",
+  "correct": [
+   "HDMI cables",
+   "DP-to-HDMI cables"
+  ],
+  "wrong": [
+   "RJ11 telephone cables",
+   "SATA data cables",
+   "VGA-to-RJ45 cables"
+  ],
+  "ex": "HDMI cables, or DisplayPort-to-HDMI cables for PCs with DisplayPort, connect to HDMI monitors."
+ },
+ {
+  "q": "Which of the following is MOST likely carried by a USB-C cable to a monitor with a built-in hub?",
+  "correct": [
+   "Video, data, and power"
+  ],
+  "wrong": [
+   "Only analog VGA video",
+   "Only telephone signals",
+   "Only fiber light pulses"
+  ],
+  "ex": "USB-C can carry video, USB data, and power to compatible monitors."
+ },
+ {
+  "q": "A user plugs an HDMI cable into a monitor, but the monitor shows \"HDMI 2: No Signal.\" The cable is in HDMI 1.\nWhat should the user do?",
+  "correct": [
+   "Select HDMI 1"
+  ],
+  "wrong": [
+   "Replace the HDMI cable",
+   "Replace the graphics card",
+   "Reinstall the operating system"
+  ],
+  "ex": "The monitor is set to the wrong input. Selecting HDMI 1 fixes it."
+ },
+ {
+  "q": "Which of the following connectors is MOST likely found on older business projectors?",
+  "correct": [
+   "VGA"
+  ],
+  "wrong": [
+   "USB-C",
+   "Thunderbolt 4",
+   "DisplayPort 2.1"
+  ],
+  "ex": "Older projectors commonly have VGA inputs."
+ },
+ {
+  "q": "A video editor wants the highest refresh rate and resolution her new monitor supports. The monitor has HDMI 2.0 and DisplayPort 1.4.\nWhich connection is MOST likely BEST?",
+  "correct": [
+   "DisplayPort 1.4"
+  ],
+  "wrong": [
+   "VGA (analog)",
+   "DVI-A (analog)",
+   "Composite (RCA)"
+  ],
+  "ex": "DisplayPort 1.4 offers more bandwidth than HDMI 2.0 for high resolutions and refresh rates."
+ },
+ {
+  "q": "Which of the following is MOST likely the purpose of an active adapter?",
+  "correct": [
+   "Converting one signal type into another type"
+  ],
+  "wrong": [
+   "Adding extra color options to a cable",
+   "Charging a phone through a VGA port",
+   "Adding Wi-Fi capability to a computer monitor"
+  ],
+  "ex": "Active adapters contain electronics, such as converting digital HDMI to analog VGA."
+ },
+ {
+  "q": "A technician is setting up a digital sign that needs audio and video from a media player.\nWhich connection BEST fits?",
+  "correct": [
+   "HDMI"
+  ],
+  "wrong": [
+   "VGA",
+   "DVI-D",
+   "PS/2"
+  ],
+  "ex": "HDMI carries both audio and video to the display."
+ },
+ {
+  "q": "Which of the following describes HDMI-CEC?",
+  "correct": [
+   "Device control over HDMI"
+  ],
+  "wrong": [
+   "Charging laptops over HDMI",
+   "Networking PCs over HDMI",
+   "Storing files on HDMI devices"
+  ],
+  "ex": "HDMI-CEC lets connected devices control each other, such as one remote controlling a TV and player."
+ },
+ {
+  "q": "A school is replacing projectors and wants future-proof connections.\nWhich inputs should the new projectors have? (Choose two.)",
+  "correct": [
+   "HDMI",
+   "USB-C video"
+  ],
+  "wrong": [
+   "VGA only",
+   "Composite only",
+   "S-Video only"
+  ],
+  "ex": "HDMI and USB-C support modern laptops."
+ },
+ {
+  "q": "An older PC has only a DVI-I port. The user's new monitor has only VGA.\nWhich BEST describes the situation?",
+  "correct": [
+   "A passive adapter can work"
+  ],
+  "wrong": [
+   "No connection is possible at all",
+   "An RJ45 adapter is required",
+   "A SATA cable is required"
+  ],
+  "ex": "DVI-I carries analog signals, so a passive adapter to VGA works."
+ },
+ {
+  "q": "Which of the following is the MOST likely reason to choose DisplayPort over VGA?",
+  "correct": [
+   "Sharper digital image"
+  ],
+  "wrong": [
+   "Analog signal support",
+   "Screw-on connector",
+   "Lower resolution limits"
+  ],
+  "ex": "DisplayPort provides a crisp digital image at high resolutions."
+ },
+ {
+  "q": "A remote employee's USB-C dock shows video on one monitor, but not the second. The laptop's USB-C port supports only one external display.\nWhich BEST explains this?",
+  "correct": [
+   "The dock's port limits how many displays it drives"
+  ],
+  "wrong": [
+   "The second monitor needs an RJ11 cable",
+   "The dock needs a SATA cable added",
+   "The router is blocking the video signal"
+  ],
+  "ex": "Some USB-C ports support only one external display."
+ },
+ {
+  "q": "Which of the following BEST describes the difference between HDMI and DVI?",
+  "correct": [
+   "HDMI carries audio, but DVI usually does not"
+  ],
+  "wrong": [
+   "DVI carries audio, but HDMI usually does not",
+   "Both of them carry only analog video signals",
+   "Neither of them carries any video signals"
+  ],
+  "ex": "HDMI carries audio and video, while DVI carries video only."
+ },
+ {
+  "q": "A user wants to connect a desktop's DisplayPort output to a TV's HDMI input.\nWhich cable should she use?",
+  "correct": [
+   "DisplayPort to HDMI"
+  ],
+  "wrong": [
+   "VGA to RJ45 adapter",
+   "USB-A to SATA cable",
+   "DVI-A to RJ11 cable"
+  ],
+  "ex": "A DisplayPort-to-HDMI cable connects the two digital interfaces."
+ },
+ {
+  "q": "Which connector is a 15-pin, three-row analog connector?",
+  "correct": [
+   "VGA"
+  ],
+  "wrong": [
+   "HDMI Type A",
+   "DisplayPort",
+   "USB-C"
+  ],
+  "ex": "VGA uses a 15-pin, three-row (DE-15) analog connector."
+ }
+]

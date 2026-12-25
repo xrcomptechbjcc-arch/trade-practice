@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes RAM?",
+  "correct": [
+   "Fast, temporary working memory used by programs"
+  ],
+  "wrong": [
+   "Permanent storage for programs that are installed",
+   "Firmware that starts the computer at power-on",
+   "A chip that stores encryption keys securely"
+  ],
+  "ex": "RAM holds data and programs the CPU is actively using. It is fast but volatile, so it's cleared when power is lost."
+ },
+ {
+  "q": "A user opens many browser tabs, a video call, and a large spreadsheet, and her computer becomes very slow. Task Manager shows memory at 97 percent.\nWhich upgrade would MOST likely help?",
+  "correct": [
+   "More RAM"
+  ],
+  "wrong": [
+   "A larger monitor with higher resolution",
+   "A faster wireless network connection",
+   "A newer keyboard with macro keys"
+  ],
+  "ex": "Memory usage near 100 percent means the computer is running out of RAM for her open programs."
+ },
+ {
+  "q": "What happens to the contents of RAM when the computer is turned off?",
+  "correct": [
+   "They are erased when the power goes off"
+  ],
+  "wrong": [
+   "They are moved to the BIOS chip",
+   "They are saved to the cloud automatically",
+   "They are kept until the next restart"
+  ],
+  "ex": "RAM is volatile, so its contents are lost when power is removed."
+ },
+ {
+  "q": "A technician is adding memory to a desktop. The motherboard supports DDR4, and the technician bought DDR5 modules.\nWhich of the following will MOST likely happen?",
+  "correct": [
+   "The modules won't fit in the DDR5 slots"
+  ],
+  "wrong": [
+   "The computer will run twice as fast",
+   "The motherboard will update its own firmware",
+   "The modules will work at DDR4 speed"
+  ],
+  "ex": "DDR4 and DDR5 have different notches and aren't interchangeable. The RAM must match the motherboard."
+ },
+ {
+  "q": "A technician is choosing RAM for an office desktop.\nWhich of the following must match the motherboard? (Choose two.)",
+  "correct": [
+   "Memory type (DDR4)",
+   "Form factor (DIMM)"
+  ],
+  "wrong": [
+   "The color of the heat spreader",
+   "The brand of the memory",
+   "The module's warranty length"
+  ],
+  "ex": "The RAM type and form factor must match what the motherboard supports. Color and brand don't matter for compatibility."
+ },
+ {
+  "q": "Which of the following is the typical RAM form factor used in laptops?",
+  "correct": [
+   "SO-DIMM"
+  ],
+  "wrong": [
+   "Full-size DIMM",
+   "PCIe x16 card",
+   "3.5-inch drive"
+  ],
+  "ex": "Laptops use smaller SO-DIMM modules, or RAM soldered to the board. Desktops use full-size DIMMs."
+ },
+ {
+  "q": "A laptop has 8 GB of RAM soldered to the motherboard and no empty memory slots.\nWhich of the following is TRUE about upgrading its RAM?",
+  "correct": [
+   "It likely can't be upgraded beyond 8 GB"
+  ],
+  "wrong": [
+   "It can be upgraded with any DIMM",
+   "It can be upgraded through the USB port",
+   "It can be upgraded with a firmware update"
+  ],
+  "ex": "Soldered RAM can't usually be replaced or added to, which is common in thin laptops."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of having too little RAM?",
+  "correct": [
+   "Slow performance when multitasking"
+  ],
+  "wrong": [
+   "More storage space for saving files",
+   "Faster network downloads",
+   "Higher screen resolution"
+  ],
+  "ex": "With too little RAM, the system uses slower storage as virtual memory, which slows performance."
+ },
+ {
+  "q": "A gamer installs two new RAM modules, and the computer beeps and won't show anything on screen.\nWhich of the following should he check FIRST?",
+  "correct": [
+   "That the modules are fully seated"
+  ],
+  "wrong": [
+   "That the monitor's input is set right",
+   "That the router's firmware is current",
+   "That the PSU is 1,000 W"
+  ],
+  "ex": "Modules that aren't fully clicked into their slots are a common cause of memory beep codes."
+ },
+ {
+  "q": "Which of the following describes virtual memory?",
+  "correct": [
+   "Drive space used when RAM is full"
+  ],
+  "wrong": [
+   "RAM stored on a cloud server online",
+   "Memory that is built into the monitor",
+   "Memory that is used only by the printer"
+  ],
+  "ex": "Virtual memory (a page file or swap) uses drive space as overflow when RAM is full, which is much slower than RAM."
+ },
+ {
+  "q": "A technician is explaining RAM to a new hire.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "RAM is volatile",
+   "RAM is faster than an SSD"
+  ],
+  "wrong": [
+   "RAM keeps data after shutdown",
+   "RAM stores the BIOS firmware",
+   "RAM is slower than a hard drive"
+  ],
+  "ex": "RAM loses its contents without power and is much faster than SSDs or hard drives."
+ },
+ {
+  "q": "A video editor's workstation has 16 GB of RAM. Editing 4K projects is slow, and memory use stays near maximum.\nWhich of the following is the BEST recommendation?",
+  "correct": [
+   "Upgrade to 64 GB of RAM"
+  ],
+  "wrong": [
+   "Replace the keyboard and mouse set",
+   "Add a second monitor",
+   "Use a smaller desktop resolution"
+  ],
+  "ex": "Large video projects benefit from more RAM, since memory is the bottleneck."
+ },
+ {
+  "q": "Which of the following describes the capacity of a RAM module?",
+  "correct": [
+   "The amount of data that the module can hold"
+  ],
+  "wrong": [
+   "The physical size of its heat sink",
+   "The number of monitors that it supports",
+   "The speed of the computer's network adapter"
+  ],
+  "ex": "Capacity, such as 8 GB or 16 GB, is how much data the module can hold at once."
+ },
+ {
+  "q": "A technician installs two 8 GB modules in a desktop, but the system reports only 8 GB of RAM.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "One module isn't detected"
+  ],
+  "wrong": [
+   "The operating system needs an update",
+   "The monitor is set to the wrong resolution",
+   "The CPU is overheating"
+  ],
+  "ex": "If only half the memory appears, one module may be loose, faulty, or in an unsupported slot."
+ },
+ {
+  "q": "Which of the following is MOST likely stored in RAM while a computer is running?",
+  "correct": [
+   "Programs currently in use"
+  ],
+  "wrong": [
+   "The computer's firmware code",
+   "Files archived for long-term backup",
+   "The computer's serial number sticker"
+  ],
+  "ex": "RAM holds the programs and data currently being used by the CPU."
+ },
+ {
+  "q": "A server runs critical calculations and must avoid memory errors that could corrupt results.\nWhich type of RAM should it use?",
+  "correct": [
+   "ECC RAM"
+  ],
+  "wrong": [
+   "Consumer RAM with RGB lighting",
+   "RAM taken from an old laptop",
+   "The smallest available RAM modules"
+  ],
+  "ex": "Error-correcting code (ECC) RAM detects and corrects many single-bit memory errors."
+ },
+ {
+  "q": "A user's laptop is slow, and she asks whether adding RAM will help.\nWhich of the following should the technician check first? (Choose two.)",
+  "correct": [
+   "Current memory usage",
+   "Whether the laptop has a free slot"
+  ],
+  "wrong": [
+   "The laptop's screen size and resolution",
+   "The laptop's webcam resolution setting",
+   "The laptop's battery health percentage"
+  ],
+  "ex": "Checking memory usage shows whether RAM is the bottleneck, and checking for a free slot shows whether an upgrade is possible."
+ },
+ {
+  "q": "Which of the following describes \"dual-channel\" memory?",
+  "correct": [
+   "Two modules working in parallel"
+  ],
+  "wrong": [
+   "Two monitors sharing one graphics card",
+   "Two network cards in one computer",
+   "Two hard drives mirrored together"
+  ],
+  "ex": "In dual-channel mode, matched modules in the correct slots let the memory controller access them in parallel, improving bandwidth."
+ },
+ {
+  "q": "A technician is installing RAM in a desktop and wants it to run in dual-channel mode.\nWhich of the following should she do?",
+  "correct": [
+   "Use matched modules in the right slots"
+  ],
+  "wrong": [
+   "Use one large module in any open slot",
+   "Mix DDR4 and DDR5 modules together in slots",
+   "Install the modules in the PCIe x16 slot"
+  ],
+  "ex": "Dual-channel works best with matched modules placed in the slots the motherboard manual specifies."
+ },
+ {
+  "q": "Which of the following is MOST likely measured in MT/s or MHz for RAM?",
+  "correct": [
+   "Memory speed"
+  ],
+  "wrong": [
+   "Memory color",
+   "Memory weight",
+   "Memory price"
+  ],
+  "ex": "RAM speed is listed in MT/s (or MHz). Higher speeds move data faster."
+ },
+ {
+  "q": "A user's computer crashes randomly with blue screens. A memory test shows errors.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Replace the faulty RAM"
+  ],
+  "wrong": [
+   "Reinstall the web browser",
+   "Replace the mouse",
+   "Clean the monitor screen"
+  ],
+  "ex": "Memory errors can cause crashes and data corruption, so the failing module should be replaced."
+ },
+ {
+  "q": "Which of the following describes how RAM and storage work together?",
+  "correct": [
+   "Programs load from storage into RAM"
+  ],
+  "wrong": [
+   "RAM loads programs into the storage drive",
+   "Storage and RAM are the same component",
+   "RAM permanently saves documents to disk"
+  ],
+  "ex": "When you open a program, it's copied from storage into RAM so the CPU can use it quickly."
+ },
+ {
+  "q": "An office manager asks why her new 16 GB laptop is faster than her old 4 GB laptop at running several programs.\nWhich of the following is the BEST explanation?",
+  "correct": [
+   "More RAM holds more open programs"
+  ],
+  "wrong": [
+   "More RAM makes the screen larger",
+   "More RAM increases the drive's capacity",
+   "More RAM speeds up the internet plan"
+  ],
+  "ex": "More RAM lets more programs stay in fast memory instead of swapping to storage."
+ },
+ {
+  "q": "A technician is handling RAM modules during an upgrade.\nWhich of the following are proper practices? (Choose two.)",
+  "correct": [
+   "Use an anti-static wrist strap",
+   "Hold modules by their edges"
+  ],
+  "wrong": [
+   "Touch the gold contacts often",
+   "Install with the PC powered on",
+   "Stack modules loosely on carpet"
+  ],
+  "ex": "ESD protection and handling modules by the edges help prevent damage."
+ },
+ {
+  "q": "Which of the following is NOT a characteristic of RAM?",
+  "correct": [
+   "It keeps data with no power"
+  ],
+  "wrong": [
+   "It is faster than storage drives",
+   "It holds data the CPU is using",
+   "It comes in modules like DIMMs"
+  ],
+  "ex": "RAM is volatile and loses data without power."
+ },
+ {
+  "q": "A gaming PC has 32 GB of RAM rated at a high speed, but it runs slower than its rating.\nWhich of the following should the technician enable?",
+  "correct": [
+   "The memory profile (XMP/EXPO)"
+  ],
+  "wrong": [
+   "The monitor's power-saving mode",
+   "The router's guest network",
+   "The keyboard's backlight effects"
+  ],
+  "ex": "Many modules run at a default speed until a memory profile is enabled in the firmware."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason RAM is called \"random access\"?",
+  "correct": [
+   "Any location can be read directly"
+  ],
+  "wrong": [
+   "Data is stored in random order only",
+   "It randomly deletes data to save space",
+   "It only works with random passwords"
+  ],
+  "ex": "Random access means the system can read any memory location directly, without going through the others first."
+ },
+ {
+  "q": "A teacher's laptop has 4 GB of RAM and struggles with video calls and a browser at the same time.\nWhich of the following is the MOST likely bottleneck?",
+  "correct": [
+   "Too little RAM"
+  ],
+  "wrong": [
+   "Too much storage space",
+   "Too bright a screen",
+   "Too many USB ports"
+  ],
+  "ex": "4 GB of RAM is small for modern multitasking, so memory is likely the bottleneck."
+ },
+ {
+  "q": "Which of the following describes RAM's role compared with the CPU?",
+  "correct": [
+   "It holds data the CPU works on"
+  ],
+  "wrong": [
+   "It performs the CPU's calculations",
+   "It replaces the CPU when it is busy",
+   "It cools the CPU while it is running"
+  ],
+  "ex": "RAM stores the data and instructions the CPU is using. The CPU does the actual processing."
+ },
+ {
+  "q": "A technician is buying RAM for a laptop upgrade.\nWhich details should she confirm? (Choose two.)",
+  "correct": [
+   "SO-DIMM form factor",
+   "Supported DDR generation"
+  ],
+  "wrong": [
+   "The laptop's screen size",
+   "The laptop's battery capacity",
+   "The laptop's Wi-Fi standard"
+  ],
+  "ex": "Laptop RAM upgrades need the correct form factor (usually SO-DIMM) and DDR generation."
+ },
+ {
+  "q": "After adding RAM, a user notices that the computer's boot time didn't change, but switching between apps is much faster.\nWhich of the following BEST explains this?",
+  "correct": [
+   "RAM helps most with running apps"
+  ],
+  "wrong": [
+   "RAM mainly speeds up the startup chime",
+   "RAM made the SSD twice as large",
+   "RAM increased the internet speed"
+  ],
+  "ex": "Boot time depends heavily on storage speed, while more RAM helps keep apps open and switch between them quickly."
+ },
+ {
+  "q": "Which of the following describes the BEST way to check how much RAM a Windows PC has?",
+  "correct": [
+   "Settings > System > About"
+  ],
+  "wrong": [
+   "The printer's control panel",
+   "The router's admin web page",
+   "The monitor's on-screen menu"
+  ],
+  "ex": "The About page in Settings (or Task Manager) shows the installed RAM."
+ },
+ {
+  "q": "A computer has 8 GB of RAM, and the user wants 16 GB. It has two slots, both filled with 4 GB modules.\nWhich of the following is the BEST upgrade?",
+  "correct": [
+   "Replace both with 8 GB modules"
+  ],
+  "wrong": [
+   "Add a third 4 GB module on top",
+   "Install RAM in the PCIe x16 slot",
+   "Plug RAM into a USB port"
+  ],
+  "ex": "With both slots full, the 4 GB modules must be replaced with two 8 GB modules to reach 16 GB."
+ },
+ {
+  "q": "Which of the following is MOST likely to happen if RAM fails completely?",
+  "correct": [
+   "The computer won't boot"
+  ],
+  "wrong": [
+   "The computer will run faster",
+   "The disk will fill up",
+   "The Wi-Fi will disconnect"
+  ],
+  "ex": "Without working RAM, a computer usually can't complete POST and won't boot."
+ },
+ {
+  "q": "A student is comparing RAM and storage.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Storage keeps data when off",
+   "RAM is used for active work"
+  ],
+  "wrong": [
+   "RAM holds more than storage",
+   "Storage is faster than RAM",
+   "RAM keeps data when off"
+  ],
+  "ex": "Storage is non-volatile and keeps data when off. RAM is faster and holds data for active work."
+ },
+ {
+  "q": "A designer asks why her computer uses its SSD heavily when she opens too many large files.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The system is using virtual memory on the SSD"
+  ],
+  "wrong": [
+   "The SSD is running a firmware update",
+   "The SSD is compressing every saved file",
+   "The SSD is defragmenting itself in the background"
+  ],
+  "ex": "When RAM fills up, the system moves data to virtual memory on the SSD."
+ },
+ {
+  "q": "Which of the following describes RAM latency?",
+  "correct": [
+   "The delay before data is available"
+  ],
+  "wrong": [
+   "The size of the module in gigabytes",
+   "The number of pins on the module",
+   "The module's voltage"
+  ],
+  "ex": "Latency is the delay between a request for data and when it's available."
+ },
+ {
+  "q": "A company's virtual server host runs 20 virtual machines, and new VMs fail to start.\nWhich resource is MOST likely exhausted?",
+  "correct": [
+   "RAM"
+  ],
+  "wrong": [
+   "Monitor space",
+   "Keyboard keys",
+   "Printer paper"
+  ],
+  "ex": "Each VM is assigned memory, so a host can run out of RAM as more VMs are added."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason servers often have more RAM than desktops?",
+  "correct": [
+   "They run many services at once"
+  ],
+  "wrong": [
+   "They are connected to larger monitors",
+   "They use faster network adapters",
+   "They store more files on their drives"
+  ],
+  "ex": "Servers run many services and users at once, which requires more memory."
+ },
+ {
+  "q": "A user wants to know if her computer has enough RAM for a new application.\nWhich of the following should she compare?",
+  "correct": [
+   "App needs vs. her RAM"
+  ],
+  "wrong": [
+   "The app's icon to her wallpaper",
+   "The app's name to her username",
+   "The app's price to her budget"
+  ],
+  "ex": "Software lists minimum and recommended RAM, which she can compare with her installed memory."
+ },
+ {
+  "q": "A technician is troubleshooting random crashes that might be caused by RAM.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Run a memory diagnostic",
+   "Test one module at a time"
+  ],
+  "wrong": [
+   "Replace the monitor first",
+   "Reinstall the printer driver",
+   "Update the browser"
+  ],
+  "ex": "Memory diagnostics and testing modules individually help find a failing module."
+ },
+ {
+  "q": "Which of the following BEST describes \"memory\" when a phone lists \"8 GB RAM, 256 GB storage\"?",
+  "correct": [
+   "The 8 GB of working memory"
+  ],
+  "wrong": [
+   "The 256 GB of storage space",
+   "The phone's camera resolution",
+   "The phone's battery capacity"
+  ],
+  "ex": "The 8 GB is RAM (working memory). The 256 GB is storage for apps and files."
+ },
+ {
+  "q": "A laptop's performance improved after closing unused browser tabs.\nWhich resource was MOST likely freed?",
+  "correct": [
+   "RAM"
+  ],
+  "wrong": [
+   "Storage",
+   "Screen space",
+   "Battery size"
+  ],
+  "ex": "Each open tab uses memory, so closing tabs frees RAM."
+ },
+ {
+  "q": "Which of the following describes why RAM is faster than an SSD?",
+  "correct": [
+   "It is designed for quick access"
+  ],
+  "wrong": [
+   "It stores data permanently without power",
+   "It uses spinning platters for quick reads",
+   "It connects through a fast USB port"
+  ],
+  "ex": "RAM is built for very fast access to data the CPU is actively using."
+ },
+ {
+  "q": "A technician installs RAM and sees the notch on the module doesn't line up with the slot.\nWhich of the following does this MOST likely mean?",
+  "correct": [
+   "The module is the wrong type"
+  ],
+  "wrong": [
+   "The module needs to be forced in",
+   "The slot needs to be widened",
+   "The motherboard needs a new fan"
+  ],
+  "ex": "Notches prevent the wrong memory type from being installed. Forcing it can damage the module or slot."
+ },
+ {
+  "q": "Which of the following is the term for RAM that is soldered directly to a laptop's motherboard?",
+  "correct": [
+   "Onboard memory"
+  ],
+  "wrong": [
+   "Removable memory",
+   "Virtual memory",
+   "Optical memory"
+  ],
+  "ex": "Onboard (soldered) memory is attached to the motherboard and usually can't be upgraded."
+ },
+ {
+  "q": "A school is buying laptops that students will use for years.\nWhich RAM-related choices help the laptops stay useful longer? (Choose two.)",
+  "correct": [
+   "Buy enough RAM up front",
+   "Choose models with RAM slots"
+  ],
+  "wrong": [
+   "Choose the least RAM available",
+   "Ignore RAM when buying",
+   "Choose RAM that can't be upgraded"
+  ],
+  "ex": "Buying enough RAM and choosing upgradable models help laptops handle future software."
+ },
+ {
+  "q": "An employee's PC has plenty of free RAM, but it is still slow to open files from a spinning hard drive.\nWhich upgrade would MOST likely help?",
+  "correct": [
+   "An SSD"
+  ],
+  "wrong": [
+   "More RAM",
+   "A larger monitor",
+   "A new keyboard"
+  ],
+  "ex": "If RAM isn't the bottleneck, the slow hard drive likely is. An SSD would speed up opening files."
+ },
+ {
+  "q": "Which of the following describes the purpose of RAM?",
+  "correct": [
+   "Short-term working memory"
+  ],
+  "wrong": [
+   "Long-term storage for saved files",
+   "Routing traffic between networks",
+   "Starting the computer at power-on"
+  ],
+  "ex": "RAM provides short-term working memory for active programs and data."
+ },
+ {
+  "q": "A gamer upgrades from 8 GB to 32 GB of RAM, but a game that only uses 6 GB shows no improvement.\nWhich of the following BEST explains this?",
+  "correct": [
+   "RAM wasn't the bottleneck"
+  ],
+  "wrong": [
+   "The new RAM is too large to work",
+   "Games can't use more than 4 GB",
+   "The SSD limits RAM usage"
+  ],
+  "ex": "Adding RAM helps only when the system is running out of memory. If the game used 6 GB of 8 GB, something else, such as the GPU, was limiting performance."
+ }
+]

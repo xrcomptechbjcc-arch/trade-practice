@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A cabin in a remote mountain area has no phone, cable, or fiber lines. The owner needs internet access.\nWhich service is MOST likely available?",
+  "correct": [
+   "Satellite"
+  ],
+  "wrong": [
+   "Fiber to the home",
+   "Cable over coax",
+   "DSL over phone lines"
+  ],
+  "ex": "Satellite internet can reach remote locations without ground lines, as long as there's a clear view of the sky."
+ },
+ {
+  "q": "Which of the following is a common drawback of geostationary satellite internet?",
+  "correct": [
+   "High latency"
+  ],
+  "wrong": [
+   "No coverage in rural areas",
+   "Requires a phone line",
+   "Uses fiber to the home"
+  ],
+  "ex": "Geostationary satellites orbit far from Earth, so signals take a long time to make the round trip."
+ },
+ {
+  "q": "A gamer on geostationary satellite internet notices large delays in online matches, even though downloads are fast.\nWhich BEST explains this?",
+  "correct": [
+   "Signals must travel far to the satellite and back"
+  ],
+  "wrong": [
+   "Low download bandwidth on the user's plan",
+   "A loose coax splitter in the home",
+   "A missing DSL filter on the phone"
+  ],
+  "ex": "Signals travel tens of thousands of kilometers each way, which adds noticeable delay."
+ },
+ {
+  "q": "Which of the following describes low Earth orbit (LEO) satellite internet?",
+  "correct": [
+   "Satellites in a lower orbit that have lower latency"
+  ],
+  "wrong": [
+   "Satellites far away with very high latency",
+   "Internet carried over old copper phone lines",
+   "Internet carried over coaxial cable TV lines"
+  ],
+  "ex": "LEO satellites orbit much closer to Earth, which greatly reduces latency compared with geostationary satellites."
+ },
+ {
+  "q": "A rural homeowner is comparing wireless internet options.\nWhich are wireless internet services? (Choose two.)",
+  "correct": [
+   "Satellite",
+   "Cellular (4G/5G)"
+  ],
+  "wrong": [
+   "DSL over phone lines",
+   "Cable over coaxial lines",
+   "Fiber to the home"
+  ],
+  "ex": "Satellite and cellular use radio links. DSL, cable, and fiber use physical lines."
+ },
+ {
+  "q": "A satellite internet user's connection drops during heavy storms.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Rain fade"
+  ],
+  "wrong": [
+   "Line distance",
+   "Coax splitters",
+   "DSL filters"
+  ],
+  "ex": "Heavy rain and snow can weaken satellite signals, known as rain fade."
+ },
+ {
+  "q": "Which of the following describes fixed wireless internet?",
+  "correct": [
+   "Radio from a tower to a home"
+  ],
+  "wrong": [
+   "Internet sent as light through glass",
+   "Internet over copper phone lines",
+   "Internet over coaxial cable lines"
+  ],
+  "ex": "Fixed wireless uses radio (RF) signals between a provider's tower and an antenna at the customer's site."
+ },
+ {
+  "q": "A farm is a few kilometers from a provider's tower with a clear line of sight. No wired service is available.\nWhich option is a strong choice?",
+  "correct": [
+   "Fixed wireless"
+  ],
+  "wrong": [
+   "Fiber to the home",
+   "Cable internet",
+   "DSL over long lines"
+  ],
+  "ex": "Fixed wireless works well when there's a clear path to a nearby tower."
+ },
+ {
+  "q": "Which of the following is MOST likely required for fixed wireless internet?",
+  "correct": [
+   "Line of sight to a tower"
+  ],
+  "wrong": [
+   "A landline phone number",
+   "A coaxial cable TV line",
+   "A fiber ONT mounted on the wall"
+  ],
+  "ex": "Fixed wireless antennas usually need a clear line of sight to the provider's tower."
+ },
+ {
+  "q": "A traveling sales rep needs internet in her car and at client sites in different towns.\nWhich service BEST fits?",
+  "correct": [
+   "Cellular data"
+  ],
+  "wrong": [
+   "Fiber to the home",
+   "Cable internet",
+   "DSL internet"
+  ],
+  "ex": "Cellular data works on the move across wide areas."
+ },
+ {
+  "q": "A student is comparing satellite and cellular internet.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Satellite needs open sky",
+   "Cellular needs tower coverage"
+  ],
+  "wrong": [
+   "Satellite uses copper phone lines",
+   "Cellular uses coaxial cable lines",
+   "Both use fiber to the home"
+  ],
+  "ex": "Satellite dishes need a clear view of the sky, and cellular service depends on nearby towers."
+ },
+ {
+  "q": "Which of the following describes 5G?",
+  "correct": [
+   "A cellular generation"
+  ],
+  "wrong": [
+   "A fiber optic standard",
+   "A DSL modem standard",
+   "A coaxial cable grade"
+  ],
+  "ex": "5G is the fifth generation of cellular networks, offering higher speeds and lower latency than 4G."
+ },
+ {
+  "q": "A home user's 5G home internet is fast near a window but slow in the basement.\nWhich BEST explains this?",
+  "correct": [
+   "Walls and floors weaken signal"
+  ],
+  "wrong": [
+   "Basements always block fiber lines",
+   "Coax splitters are reducing speed",
+   "DSL filters are slowing downloads"
+  ],
+  "ex": "Walls, floors, and ground block cellular signals, so the receiver should be placed near a window."
+ },
+ {
+  "q": "Which of the following is MOST likely a limitation of cellular internet?",
+  "correct": [
+   "Data caps and coverage gaps"
+  ],
+  "wrong": [
+   "It requires a phone landline",
+   "It uses a satellite dish only",
+   "It needs a coax splitter"
+  ],
+  "ex": "Cellular plans may have data limits, and coverage varies by location."
+ },
+ {
+  "q": "A satellite internet installer is mounting a dish on a new home.\nWhich placement is MOST important?",
+  "correct": [
+   "A clear view of the sky"
+  ],
+  "wrong": [
+   "Near the phone jack",
+   "Next to the coax outlet",
+   "Inside the attic"
+  ],
+  "ex": "The dish needs a clear view of the satellites, without trees or buildings in the way."
+ },
+ {
+  "q": "A business needs a backup internet connection in case its fiber fails.\nWhich options are practical? (Choose two.)",
+  "correct": [
+   "A cellular router",
+   "Fixed wireless service"
+  ],
+  "wrong": [
+   "A second fiber on the same line",
+   "A coax splitter",
+   "A DSL microfilter"
+  ],
+  "ex": "A wireless service on a different path keeps the business online if the fiber is cut."
+ },
+ {
+  "q": "Which of the following describes RF in \"RF internet\"?",
+  "correct": [
+   "Radio frequency"
+  ],
+  "wrong": [
+   "Reliable fiber",
+   "Remote file",
+   "Router firmware"
+  ],
+  "ex": "RF stands for radio frequency, used by wireless internet links."
+ },
+ {
+  "q": "A remote worker's satellite plan is fast, but video calls feel awkward with people talking over each other.\nWhich BEST explains this?",
+  "correct": [
+   "Satellite latency causes delays in two-way conversation"
+  ],
+  "wrong": [
+   "Low upload speed only",
+   "A missing DSL filter",
+   "A loose coax cable"
+  ],
+  "ex": "Satellite delay makes conversations feel out of sync."
+ },
+ {
+  "q": "Which of the following describes a mobile hotspot?",
+  "correct": [
+   "Sharing a phone's cellular data with nearby devices over Wi-Fi"
+  ],
+  "wrong": [
+   "Sharing a fiber connection over a coax line",
+   "Sharing DSL service over a satellite link",
+   "Sharing cable internet over a phone line"
+  ],
+  "ex": "A mobile hotspot shares a phone's or device's cellular data with other devices over Wi-Fi."
+ },
+ {
+  "q": "A construction site needs temporary internet for three months.\nWhich option is MOST practical?",
+  "correct": [
+   "A cellular router"
+  ],
+  "wrong": [
+   "A newly built fiber line",
+   "A newly built cable line",
+   "A new DSL phone line"
+  ],
+  "ex": "A cellular router is quick to set up and easy to remove when the project ends."
+ },
+ {
+  "q": "Which of the following BEST describes geostationary satellites?",
+  "correct": [
+   "They stay over one spot"
+  ],
+  "wrong": [
+   "Satellites very close to Earth",
+   "Satellites that use phone lines",
+   "Satellites linked by fiber cables"
+  ],
+  "ex": "Geostationary satellites orbit at the same speed as Earth turns, so they stay over one location."
+ },
+ {
+  "q": "A household is choosing between satellite and fixed wireless.\nWhich factors matter? (Choose two.)",
+  "correct": [
+   "Line of sight to a tower",
+   "Clear view of the sky"
+  ],
+  "wrong": [
+   "Distance to a phone office",
+   "Number of coax outlets",
+   "Fiber availability on the street"
+  ],
+  "ex": "Fixed wireless needs a path to a tower, and satellite needs a clear sky view."
+ },
+ {
+  "q": "A hiker wants internet in very remote areas with no cell coverage.\nWhich option is MOST likely to work?",
+  "correct": [
+   "Satellite service"
+  ],
+  "wrong": [
+   "5G cellular service",
+   "Home DSL service",
+   "Cable modem service"
+  ],
+  "ex": "Satellite service can work where there's no cell coverage."
+ },
+ {
+  "q": "Which of the following is MOST likely to reduce cellular speed?",
+  "correct": [
+   "Many users on one tower"
+  ],
+  "wrong": [
+   "A missing DSL filter",
+   "Too many coax splitters",
+   "A dirty fiber connector"
+  ],
+  "ex": "Cell towers share capacity among nearby users."
+ },
+ {
+  "q": "A family's fixed wireless signal dropped after a neighbor's trees grew taller.\nWhich BEST explains this?",
+  "correct": [
+   "The new structure is blocking line of sight to the tower"
+  ],
+  "wrong": [
+   "Damage to the home's copper phone line",
+   "Corrosion on the coax cable outside the house",
+   "A sharp bend in the fiber optic cable"
+  ],
+  "ex": "Fixed wireless needs a clear path, and trees can block it."
+ },
+ {
+  "q": "Which of the following describes 4G LTE?",
+  "correct": [
+   "A cellular standard"
+  ],
+  "wrong": [
+   "A DSL modem standard",
+   "A fiber connector type",
+   "A coaxial cable grade"
+  ],
+  "ex": "LTE is a 4G cellular standard for mobile data."
+ },
+ {
+  "q": "A satellite customer complains about monthly data limits.\nWhich BEST describes this concern?",
+  "correct": [
+   "Data caps"
+  ],
+  "wrong": [
+   "High latency on fiber",
+   "Coax splitter signal loss",
+   "DSL line distance limits"
+  ],
+  "ex": "Some satellite and cellular plans limit how much data can be used each month."
+ },
+ {
+  "q": "A technician is installing a cellular home internet device.\nWhich practices help performance? (Choose two.)",
+  "correct": [
+   "Place it near a window",
+   "Place it high in the home"
+  ],
+  "wrong": [
+   "Place it in a metal cabinet",
+   "Place it in the basement",
+   "Place it behind the refrigerator"
+  ],
+  "ex": "Windows and higher locations usually get better cellular signals."
+ },
+ {
+  "q": "Which of the following describes why LEO satellite systems need many satellites?",
+  "correct": [
+   "Each satellite moves quickly and covers a small area"
+  ],
+  "wrong": [
+   "Each one stays fixed over one spot",
+   "They use phone lines to connect to homes",
+   "They use fiber links to connect in space"
+  ],
+  "ex": "LEO satellites move quickly, so many are needed for continuous coverage."
+ },
+ {
+  "q": "A small rural clinic needs low-latency video consultations. Its choices are geostationary satellite or LEO satellite.\nWhich is BETTER for video calls?",
+  "correct": [
+   "LEO satellite"
+  ],
+  "wrong": [
+   "Geostationary satellite",
+   "They're the same",
+   "Neither supports video"
+  ],
+  "ex": "LEO satellites have much lower latency than geostationary satellites."
+ },
+ {
+  "q": "Which of the following is NOT a wireless internet type?",
+  "correct": [
+   "DSL"
+  ],
+  "wrong": [
+   "Satellite",
+   "Cellular",
+   "Fixed wireless"
+  ],
+  "ex": "DSL uses telephone lines."
+ },
+ {
+  "q": "A traveler's phone shows \"5G\" in the city but \"LTE\" in the countryside.\nWhich BEST explains this?",
+  "correct": [
+   "5G coverage is limited there"
+  ],
+  "wrong": [
+   "The phone needs fiber",
+   "The phone needs a coax cable",
+   "The phone needs a DSL filter"
+  ],
+  "ex": "5G coverage is often more limited outside cities."
+ },
+ {
+  "q": "Which of the following describes a satellite dish's role?",
+  "correct": [
+   "Sending/receiving signals"
+  ],
+  "wrong": [
+   "Converting fiber light to Ethernet",
+   "Filtering DSL from phone calls",
+   "Splitting coax for TV outlets"
+  ],
+  "ex": "The dish sends and receives signals to and from the satellite."
+ },
+ {
+  "q": "A remote worker is choosing internet for a rural home.\nWhich factors should she compare? (Choose two.)",
+  "correct": [
+   "Latency",
+   "Data caps"
+  ],
+  "wrong": [
+   "The number of phone jacks",
+   "The color of the modem",
+   "The router's brand"
+  ],
+  "ex": "Latency and data limits vary widely among rural wireless options."
+ },
+ {
+  "q": "A rancher's fixed wireless antenna was knocked out of alignment in a storm.\nWhich BEST describes the likely result?",
+  "correct": [
+   "A weak or lost link"
+  ],
+  "wrong": [
+   "Faster download speeds",
+   "Lower latency to the tower",
+   "No change at all"
+  ],
+  "ex": "Misalignment weakens the link to the tower."
+ },
+ {
+  "q": "Which of the following describes \"wireless\" in internet service types?",
+  "correct": [
+   "No line to the home"
+  ],
+  "wrong": [
+   "No modem or router is needed",
+   "No electricity is required",
+   "No data is ever transmitted"
+  ],
+  "ex": "Wireless services deliver internet by radio instead of physical lines."
+ },
+ {
+  "q": "A company uses a cellular router as backup. When its fiber fails, staff notice slower speeds.\nWhich is MOST likely?",
+  "correct": [
+   "Cellular has less bandwidth than the fiber line"
+  ],
+  "wrong": [
+   "Fiber is always slower than cellular data",
+   "The backup router uses DSL filters to connect",
+   "The backup router relies on coax splitters"
+  ],
+  "ex": "Backup cellular links often provide less bandwidth than fiber."
+ },
+ {
+  "q": "Which of the following is MOST likely to affect satellite internet more than cable?",
+  "correct": [
+   "Heavy rain or snow"
+  ],
+  "wrong": [
+   "Coax splitter loss",
+   "DSL line distance",
+   "Fiber bends"
+  ],
+  "ex": "Weather can interfere with satellite signals."
+ },
+ {
+  "q": "A user wants internet on a boat far from shore.\nWhich service is MOST likely to work?",
+  "correct": [
+   "Satellite"
+  ],
+  "wrong": [
+   "Cable",
+   "DSL",
+   "Fiber optic"
+  ],
+  "ex": "Satellite can reach places without ground infrastructure."
+ },
+ {
+  "q": "Which of the following BEST describes cellular internet's coverage?",
+  "correct": [
+   "Depends on nearby towers"
+  ],
+  "wrong": [
+   "Works only with phone lines",
+   "Works only indoors",
+   "Needs a fiber ONT"
+  ],
+  "ex": "Cellular service depends on being in range of a tower."
+ },
+ {
+  "q": "A student is listing wireless internet services.\nWhich are examples? (Choose two.)",
+  "correct": [
+   "5G home internet",
+   "LEO satellite"
+  ],
+  "wrong": [
+   "VDSL over phone lines",
+   "DOCSIS cable",
+   "FTTH fiber"
+  ],
+  "ex": "5G home internet and LEO satellite are wireless. VDSL, cable, and FTTH use physical lines."
+ },
+ {
+  "q": "A satellite user's internet works on clear days but not when snow covers the dish.\nWhich should she do?",
+  "correct": [
+   "Clear the dish safely"
+  ],
+  "wrong": [
+   "Install a DSL microfilter",
+   "Add a coax splitter",
+   "Replace the fiber ONT"
+  ],
+  "ex": "Snow on the dish blocks the signal."
+ },
+ {
+  "q": "Which of the following describes a benefit of cellular internet?",
+  "correct": [
+   "Mobility and quick setup"
+  ],
+  "wrong": [
+   "Unlimited data on every plan",
+   "No coverage gaps anywhere",
+   "Lowest latency of all options"
+  ],
+  "ex": "Cellular service works on the go and can be set up quickly."
+ },
+ {
+  "q": "A remote office's fixed wireless provider says the tower is 15 km away behind a hill.\nWhich is MOST likely a problem?",
+  "correct": [
+   "No line of sight"
+  ],
+  "wrong": [
+   "Too much fiber",
+   "Too many coax splitters",
+   "Too short a phone line"
+  ],
+  "ex": "A hill blocks the radio path, so fixed wireless may not work."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason geostationary satellites have high latency?",
+  "correct": [
+   "They orbit very far from Earth"
+  ],
+  "wrong": [
+   "They orbit inside the atmosphere",
+   "They use copper phone lines",
+   "They use short fiber links"
+  ],
+  "ex": "Geostationary satellites are about 35,786 km above Earth, so signals travel far."
+ },
+ {
+  "q": "A family uses a phone hotspot for home internet, and the phone gets hot and the battery drains.\nWhich is the BEST long-term option?",
+  "correct": [
+   "A dedicated cellular router"
+  ],
+  "wrong": [
+   "A longer phone charger only",
+   "A DSL microfilter",
+   "A coax splitter"
+  ],
+  "ex": "A dedicated cellular router is designed for constant home use."
+ },
+ {
+  "q": "A technician is explaining satellite internet.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "It needs a dish",
+   "Weather can affect it"
+  ],
+  "wrong": [
+   "It uses phone lines",
+   "It uses coax from the street",
+   "It needs fiber to the home"
+  ],
+  "ex": "Satellite service uses a dish, and weather can interfere with signals."
+ },
+ {
+  "q": "Which of the following BEST describes why cellular speeds vary?",
+  "correct": [
+   "Signal and tower load"
+  ],
+  "wrong": [
+   "Phone line distance only",
+   "Coax splitter count only",
+   "Fiber bend radius only"
+  ],
+  "ex": "Cellular speed depends on signal strength and how many users share the tower."
+ },
+ {
+  "q": "A rural school has a choice of geostationary satellite or fixed wireless with a clear path to a tower 5 km away.\nWhich is BETTER for interactive video lessons?",
+  "correct": [
+   "Fixed wireless"
+  ],
+  "wrong": [
+   "Geostationary satellite",
+   "Dial-up over phone",
+   "None of the options"
+  ],
+  "ex": "Fixed wireless usually has much lower latency than geostationary satellite."
+ },
+ {
+  "q": "Which of the following describes a cellular router?",
+  "correct": [
+   "A router that connects using mobile cellular data"
+  ],
+  "wrong": [
+   "A router that uses only fiber lines",
+   "A router that uses only DSL phone lines",
+   "A router that uses only coaxial cable"
+  ],
+  "ex": "Cellular routers connect to the internet over 4G or 5G and share it with local devices."
+ }
+]

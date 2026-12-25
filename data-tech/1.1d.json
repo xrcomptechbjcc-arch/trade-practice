@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A student finishes a lab report, clicks Save, and turns off the computer. The next day, she opens the report and continues working.\nWhich of the following computing functions allowed her to continue the next day?",
+  "correct": [
+   "Storage"
+  ],
+  "wrong": [
+   "Input from the keyboard",
+   "Processing by the CPU",
+   "Output to the monitor"
+  ],
+  "ex": "Saving the report wrote it to non-volatile storage, so it was still there the next day. Typing was input, editing involved processing, and seeing it on screen was output."
+ },
+ {
+  "q": "Which of the following BEST describes storage in the input-process-output-storage (IPOS) model?",
+  "correct": [
+   "Keeping data for later use"
+  ],
+  "wrong": [
+   "Receiving data from a device or user",
+   "Changing data into new results",
+   "Presenting results to the user"
+  ],
+  "ex": "Storage keeps data so it can be used again later. Receiving data is input, changing it is processing, and presenting results is output."
+ },
+ {
+  "q": "A photographer's laptop warns that the drive is almost full, and new photos fail to import from her camera.\nWhich of the following is the MOST likely cause of the import failures?",
+  "correct": [
+   "Not enough storage space"
+  ],
+  "wrong": [
+   "A faulty camera sensor",
+   "A slow display refresh rate",
+   "An outdated keyboard driver"
+  ],
+  "ex": "The warning shows the drive is nearly full, so there isn't enough storage space to save new photos. The camera sensor, display, and keyboard don't affect whether files can be saved."
+ },
+ {
+  "q": "A small business is choosing where to keep its customer records long-term.\nWhich of the following are storage devices or services? (Choose two.)",
+  "correct": [
+   "External hard drive",
+   "Cloud file service"
+  ],
+  "wrong": [
+   "Receipt printer",
+   "Barcode scanner",
+   "Customer display screen"
+  ],
+  "ex": "An external hard drive and a cloud file service both keep data for later use. A receipt printer and customer display provide output, and a barcode scanner provides input."
+ },
+ {
+  "q": "A user edited a document for an hour but did not save it. The computer restarted for updates, and the changes were lost.\nWhich of the following BEST explains why the changes were lost?",
+  "correct": [
+   "They were never written to the storage drive"
+  ],
+  "wrong": [
+   "They were sent to the wrong printer",
+   "They were typed on a faulty keyboard",
+   "They were displayed on a dim monitor"
+  ],
+  "ex": "Unsaved changes exist only in temporary memory, so they are lost when the computer restarts. Saving writes them to storage. The printer, keyboard, and monitor aren't involved."
+ },
+ {
+  "q": "A school district must keep student records for seven years, even after students graduate.\nWhich of the following functions is MOST important for meeting this requirement?",
+  "correct": [
+   "Long-term storage"
+  ],
+  "wrong": [
+   "Fast data input",
+   "High-quality output",
+   "Powerful processing"
+  ],
+  "ex": "Keeping records for years depends on reliable long-term storage. Input speed, output quality, and processing power don't determine how long records are kept."
+ },
+ {
+  "q": "Which of the following devices is used for storage?",
+  "correct": [
+   "Solid-state drive"
+  ],
+  "wrong": [
+   "Wireless optical mouse",
+   "Computer monitor",
+   "Desktop speakers"
+  ],
+  "ex": "A solid-state drive (SSD) keeps data even when the computer is off. A mouse is an input device, and a monitor and speakers are output devices."
+ },
+ {
+  "q": "A traveling salesperson wants to access his presentation from any device, even if his laptop is lost.\nWhich of the following storage options BEST meets this need?",
+  "correct": [
+   "Cloud storage"
+  ],
+  "wrong": [
+   "The laptop's internal drive",
+   "A USB drive in his bag",
+   "The laptop's system memory"
+  ],
+  "ex": "Cloud storage can be reached from any device with an internet connection, and it isn't lost with the laptop. The laptop's drive and memory go with the laptop, and a USB drive in the same bag could be lost too."
+ },
+ {
+  "q": "A security camera system records video around the clock and keeps 30 days of footage before overwriting the oldest recordings.\nWhich of the following functions determines how many days of footage are kept?",
+  "correct": [
+   "Storage capacity"
+  ],
+  "wrong": [
+   "Camera resolution input",
+   "Monitor display output",
+   "Motion detection processing"
+  ],
+  "ex": "The number of days that can be kept depends on how much storage capacity the system has. Resolution affects file size, but the limit itself is set by storage."
+ },
+ {
+  "q": "A technician is explaining the difference between memory and storage to a new hire.\nWhich of the following statements about storage drives are TRUE? (Choose two.)",
+  "correct": [
+   "They keep data when power is off",
+   "They hold files for later use"
+  ],
+  "wrong": [
+   "They lose data when power is off",
+   "They display data to the user",
+   "They capture data from users"
+  ],
+  "ex": "Storage drives are non-volatile, so they keep files when the computer is off and hold them for later use. RAM loses data without power, monitors display data, and input devices capture it."
+ },
+ {
+  "q": "A graphic design firm keeps all its project files on a single external drive. The drive fails, and the files can't be recovered.\nWhich of the following would have BEST prevented this data loss?",
+  "correct": [
+   "Keeping backup copies elsewhere"
+  ],
+  "wrong": [
+   "Using a faster display monitor",
+   "Upgrading the computer's CPU",
+   "Buying a larger keyboard tray for the desk"
+  ],
+  "ex": "Keeping backups in a second location, such as another drive or cloud storage, protects data if one storage device fails. A monitor, CPU, or keyboard tray doesn't protect stored files."
+ },
+ {
+  "q": "Which of the following is an example of storage?",
+  "correct": [
+   "Saving a file to a flash drive"
+  ],
+  "wrong": [
+   "Typing new text into a word document",
+   "Calculating a column total in a sheet",
+   "Printing a report on paper for review"
+  ],
+  "ex": "Saving a file to a flash drive keeps the data for later use, which is storage. Typing is input, calculating is processing, and printing is output."
+ },
+ {
+  "q": "A smartphone user can't install a new app because the phone reports that there isn't enough space.\nWhich of the following should the user do FIRST?",
+  "correct": [
+   "Remove unused apps and files"
+  ],
+  "wrong": [
+   "Lower the screen resolution",
+   "Turn off the phone's microphone",
+   "Restart the phone's Wi-Fi radio"
+  ],
+  "ex": "The phone has run out of storage, so deleting unused apps and files frees space for the new app. Brightness, the microphone, and Wi-Fi don't affect storage space."
+ },
+ {
+  "q": "A medical office scans paper patient files so they can be kept electronically and the paper can be shredded.\nWhich of the following functions keeps the scanned files available for future visits?",
+  "correct": [
+   "Storage"
+  ],
+  "wrong": [
+   "Scanning input",
+   "Display output",
+   "Printing output"
+  ],
+  "ex": "The scanned files must be saved to storage so staff can open them at future visits. Scanning is input, and displaying or printing them is output."
+ },
+ {
+  "q": "A user's computer starts very slowly, and the operating system warns that the system drive is 99 percent full.\nWhich of the following actions would MOST likely help?",
+  "correct": [
+   "Freeing up space on the drive"
+  ],
+  "wrong": [
+   "Replacing the computer's mouse",
+   "Lowering the screen resolution",
+   "Unplugging the external speakers"
+  ],
+  "ex": "A nearly full system drive leaves little room for temporary files and updates, which can slow the computer. Freeing space addresses the storage problem. The mouse, screen resolution, and speakers aren't the cause."
+ },
+ {
+  "q": "An office manager wants to make sure important files survive if the office building is damaged by fire.\nWhich of the following storage approaches would BEST protect the files? (Choose two.)",
+  "correct": [
+   "Copying files to cloud storage",
+   "Keeping a backup drive off-site"
+  ],
+  "wrong": [
+   "Saving files to a second folder on the same PC",
+   "Storing files on the desktop's internal drive",
+   "Keeping files open in RAM overnight"
+  ],
+  "ex": "Cloud storage and an off-site backup drive keep copies away from the building, so they survive a fire. A second folder or the internal drive is in the same building, and RAM loses data when power is lost."
+ },
+ {
+  "q": "Which of the following describes what happens during storage?",
+  "correct": [
+   "Data is written to a drive for later retrieval"
+  ],
+  "wrong": [
+   "Data is entered from a device or user",
+   "Data is changed by a set of instructions",
+   "Data is presented on a display screen"
+  ],
+  "ex": "Storage writes data so it can be retrieved later. Entering data is input, changing it is processing, and presenting it is output."
+ },
+ {
+  "q": "A video streaming service saves a copy of each movie on servers in several data centers.\nWhich of the following is the PRIMARY benefit of storing the movies in multiple locations?",
+  "correct": [
+   "The movies stay available if a site fails"
+  ],
+  "wrong": [
+   "The movies play with better audio output",
+   "The movies need less processing power",
+   "The movies take less time to type into the catalog"
+  ],
+  "ex": "Keeping copies in several locations means the movies stay available if one data center has a problem. Storing copies doesn't improve audio, reduce processing, or change data entry."
+ },
+ {
+  "q": "A teacher saves student grades to a shared network folder every evening. One morning, a file is missing.\nWhich of the following should the teacher check FIRST?",
+  "correct": [
+   "Whether the file was saved to the folder"
+  ],
+  "wrong": [
+   "Whether the projector bulb has burned out",
+   "Whether the keyboard needs new batteries",
+   "Whether the speakers are turned up"
+  ],
+  "ex": "Questioning the obvious, the teacher should first confirm the file was saved to that folder, because the missing file is a storage issue. The projector, keyboard, and speakers don't affect where files are saved."
+ },
+ {
+  "q": "A company's database server stores millions of customer orders. Reports that read the data have become slow.\nWhich of the following upgrades would MOST likely speed up reading the data?",
+  "correct": [
+   "Faster storage drives"
+  ],
+  "wrong": [
+   "Larger desktop monitors",
+   "Wireless keyboards",
+   "New office printers"
+  ],
+  "ex": "Reports that read large amounts of stored data depend on storage speed, so faster drives such as SSDs can help. Monitors, keyboards, and printers don't affect how fast the server reads data."
+ },
+ {
+  "q": "A student is classifying devices for a class project.\nWhich of the following are storage devices? (Choose two.)",
+  "correct": [
+   "USB flash drive",
+   "Hard disk drive"
+  ],
+  "wrong": [
+   "Dedicated graphics card",
+   "External web camera",
+   "Built-in touchpad"
+  ],
+  "ex": "A flash drive and a hard disk drive both keep data for later use. A graphics card processes images, a web camera is input, and a touchpad is input."
+ },
+ {
+  "q": "Which of the following is the BEST example of storage in a smartphone?",
+  "correct": [
+   "Saving photos to the phone's internal memory"
+  ],
+  "wrong": [
+   "Taking a photo with the phone's camera",
+   "Showing a photo on the phone's screen",
+   "Editing a photo with a vintage filter"
+  ],
+  "ex": "Saving photos keeps them for later, which is storage. Taking a photo is input, showing it is output, and applying a filter is processing."
+ },
+ {
+  "q": "A user wants to keep a copy of her tax returns for many years without paying a monthly fee.\nWhich of the following options BEST meets this need?",
+  "correct": [
+   "An external drive she owns"
+  ],
+  "wrong": [
+   "A paid cloud storage plan",
+   "The computer's system memory",
+   "The printer's internal memory"
+  ],
+  "ex": "An external drive she owns stores the files without a monthly fee. A paid cloud plan has ongoing costs, system memory is cleared when the computer turns off, and printer memory isn't for long-term storage."
+ },
+ {
+  "q": "A shop's point-of-sale system saves every sale to a database so the owner can review monthly totals.\nWhich of the following steps makes the monthly review possible?",
+  "correct": [
+   "Saving each sale to the database"
+  ],
+  "wrong": [
+   "Scanning items at the register",
+   "Showing the total to the customer",
+   "Printing a receipt for each sale"
+  ],
+  "ex": "Saving each sale stores the data so it can be reviewed later. Scanning items is input, and showing totals and printing receipts are output."
+ },
+ {
+  "q": "An employee's laptop is stolen from a car. The company is concerned about what the thief can access.\nWhich of the following functions of the laptop creates this risk?",
+  "correct": [
+   "Its stored data"
+  ],
+  "wrong": [
+   "Its keyboard input",
+   "Its screen output",
+   "Its processor speed"
+  ],
+  "ex": "The risk comes from data saved on the laptop's drive, which a thief could access. That's why stored data on laptops is often encrypted. Input, output, and processor speed don't create this risk."
+ },
+ {
+  "q": "Which of the following keeps its data when a computer is turned off?",
+  "correct": [
+   "Storage drive"
+  ],
+  "wrong": [
+   "System RAM",
+   "Graphics card video memory",
+   "Video memory"
+  ],
+  "ex": "Storage drives are non-volatile, so data remains after power is turned off. System RAM, CPU cache, and video memory are volatile and lose their contents."
+ },
+ {
+  "q": "A help desk technician is reviewing why a user's files disappeared after a computer restart.\nWhich of the following are MOST likely causes? (Choose two.)",
+  "correct": [
+   "The files were never saved",
+   "The files were saved to a temporary folder"
+  ],
+  "wrong": [
+   "The monitor resolution was changed by the user",
+   "The keyboard layout was changed",
+   "The speakers were unplugged"
+  ],
+  "ex": "Files that were never saved, or that were saved to a temporary folder cleared at restart, won't be in storage afterward. The monitor, keyboard layout, and speakers don't affect stored files."
+ },
+ {
+  "q": "A research lab produces several terabytes of data each week from experiments.\nWhich of the following is the MOST important consideration for this lab?",
+  "correct": [
+   "Enough storage capacity"
+  ],
+  "wrong": [
+   "A wireless mouse for each user",
+   "Larger desktop speakers",
+   "A faster label printer"
+  ],
+  "ex": "Several terabytes a week requires a large amount of storage capacity. Mice, speakers, and printers don't help the lab keep its data."
+ },
+ {
+  "q": "A user saves a spreadsheet to a USB flash drive and takes it to another computer, where she opens it.\nWhich of the following BEST describes the flash drive's role?",
+  "correct": [
+   "Portable storage"
+  ],
+  "wrong": [
+   "An input device",
+   "An output device",
+   "A processing unit"
+  ],
+  "ex": "The flash drive stores the file and lets her carry it to another computer, which is portable storage. It doesn't capture input, display output, or process data."
+ },
+ {
+  "q": "Which of the following is an example of a cloud storage service?",
+  "correct": [
+   "An online file-syncing service"
+  ],
+  "wrong": [
+   "A laser printer on the network",
+   "A webcam built into a laptop",
+   "A wireless keyboard and mouse"
+  ],
+  "ex": "An online file-syncing service stores files on remote servers you reach over the internet. A printer is output, and a webcam, keyboard, and mouse are input devices."
+ },
+ {
+  "q": "A music producer records a song, but when he opens the project later, the most recent takes are missing. The software crashed before he closed it.\nWhich of the following BEST explains the missing takes?",
+  "correct": [
+   "They were not saved before the crash"
+  ],
+  "wrong": [
+   "The microphone input level was set too quiet",
+   "The speakers were set much too loud",
+   "The monitor resolution was set too low"
+  ],
+  "ex": "The recent takes hadn't been saved to storage when the software crashed, so they were lost. Microphone level, speaker volume, and screen resolution don't cause saved data to disappear."
+ },
+ {
+  "q": "A company wants all employees to save work files in one central location so files can be backed up nightly.\nWhich of the following BEST meets this need?",
+  "correct": [
+   "A shared network storage location"
+  ],
+  "wrong": [
+   "Each employee's own desktop folder",
+   "Each employee's local system RAM",
+   "A printer's internal memory"
+  ],
+  "ex": "A shared network storage location keeps files in one place that can be backed up every night. Desktop folders are spread across PCs, RAM is temporary, and printer memory isn't for file storage."
+ },
+ {
+  "q": "A user asks what happens when she clicks Save in her word processor.\nWhich of the following BEST describe what saving does? (Choose two.)",
+  "correct": [
+   "It writes the file to storage",
+   "It keeps the work for later use"
+  ],
+  "wrong": [
+   "It sends the file to a printer",
+   "It checks the spelling of the file",
+   "It shows the file on the screen"
+  ],
+  "ex": "Saving writes the document to storage so it can be opened later. Printing is output, spell checking is processing, and showing the file is output."
+ },
+ {
+  "q": "A gaming console shows a message that a new game can't be installed until space is freed.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Delete games no longer played"
+  ],
+  "wrong": [
+   "Use a different wireless controller",
+   "Lower the TV's resolution",
+   "Turn off the console's Wi-Fi"
+  ],
+  "ex": "The console has run out of storage, so deleting games that are no longer played frees space for the new one. The controller, TV, and Wi-Fi don't affect storage space."
+ },
+ {
+  "q": "Which of the following is measured in gigabytes (GB) or terabytes (TB)?",
+  "correct": [
+   "Storage capacity"
+  ],
+  "wrong": [
+   "Processor clock speed",
+   "Monitor refresh rate",
+   "Network latency time"
+  ],
+  "ex": "Storage capacity is measured in units such as GB and TB. Clock speed uses GHz, refresh rate uses Hz, and latency uses milliseconds."
+ },
+ {
+  "q": "A dentist's office stores X-ray images on the office server. The office wants to be able to retrieve a patient's X-rays from years ago.\nWhich of the following functions makes this possible?",
+  "correct": [
+   "Storage"
+  ],
+  "wrong": [
+   "Scanning input",
+   "Image processing",
+   "Display output"
+  ],
+  "ex": "Keeping images on the server for years and retrieving them later depends on storage. Capturing an X-ray is input, enhancing it is processing, and viewing it is output."
+ },
+ {
+  "q": "A user wants to make sure her vacation photos aren't lost if her phone breaks.\nWhich of the following actions BEST protects the photos?",
+  "correct": [
+   "Backing them up to cloud storage"
+  ],
+  "wrong": [
+   "Turning on the phone's screen lock",
+   "Turning on the phone's flashlight",
+   "Lowering the phone's camera resolution"
+  ],
+  "ex": "Backing up to cloud storage keeps a copy of the photos outside the phone. Brightness, the flashlight, and ringtone volume don't protect stored data."
+ },
+ {
+  "q": "A teacher is building a lesson on the IPOS model using an online quiz app.\nWhich of the following app tasks are examples of storage? (Choose two.)",
+  "correct": [
+   "Saving each student's score",
+   "Keeping a history of past quizzes"
+  ],
+  "wrong": [
+   "Showing the score after the quiz",
+   "Grading the answers automatically",
+   "Typing answers into the quiz"
+  ],
+  "ex": "Saving scores and keeping quiz history both keep data for later, which is storage. Showing scores is output, grading is processing, and typing answers is input."
+ },
+ {
+  "q": "An accountant needs to recover a spreadsheet as it was last Tuesday, before several mistakes were made.\nWhich of the following storage features would BEST help?",
+  "correct": [
+   "File version history"
+  ],
+  "wrong": [
+   "A larger computer monitor",
+   "A faster wireless keyboard",
+   "A louder set of speakers"
+  ],
+  "ex": "Version history keeps earlier saved copies of a file, so she can restore last Tuesday's version. A monitor, keyboard, and speakers don't keep old versions of files."
+ },
+ {
+  "q": "Which of the following describes the relationship between processing and storage?",
+  "correct": [
+   "Processed results can be saved for later use"
+  ],
+  "wrong": [
+   "Storage always happens before any input",
+   "Storage always has to happen before any input",
+   "Processing erases data that was stored"
+  ],
+  "ex": "After data is processed, the results can be written to storage for later use. Storage doesn't have to come before input, it is a separate step from processing, and processing doesn't erase stored data."
+ },
+ {
+  "q": "A traveling nurse uses a tablet to record patient visits in areas with no internet, then uploads the records when she returns to the office.\nWhich of the following allows her to keep the records until she can upload them?",
+  "correct": [
+   "The tablet's local storage"
+  ],
+  "wrong": [
+   "The tablet's touchscreen",
+   "The tablet's camera",
+   "The tablet's built-in speakers"
+  ],
+  "ex": "The records are kept on the tablet's local storage until a connection is available. The touchscreen and camera are input, and the speakers are output."
+ },
+ {
+  "q": "An IT manager is comparing two laptops that are identical except that one has a 256 GB drive and the other has a 1 TB drive.\nWhich of the following does this difference affect?",
+  "correct": [
+   "How much data can be stored"
+  ],
+  "wrong": [
+   "How fast the keyboard responds",
+   "How many pixels the screen has",
+   "How fast the CPU runs"
+  ],
+  "ex": "Drive size determines how much data the laptop can store. It doesn't affect the keyboard, screen brightness, or speaker volume."
+ },
+ {
+  "q": "A business owner wants to understand how her online store uses storage.\nWhich of the following are examples of the store's storage? (Choose two.)",
+  "correct": [
+   "The product catalog database",
+   "The saved customer order history"
+  ],
+  "wrong": [
+   "The shopper typing a search term",
+   "The order total shown at checkout",
+   "The confirmation email sent to buyers"
+  ],
+  "ex": "The product catalog and order history are kept for later use, so they are storage. Typing a search term is input, and the order total and confirmation email are output."
+ },
+ {
+  "q": "A user drags a file to the Recycle Bin and empties it, then realizes the file was needed.\nWhich of the following would MOST likely allow the file to be recovered?",
+  "correct": [
+   "Restoring it from a backup"
+  ],
+  "wrong": [
+   "Increasing the screen resolution",
+   "Replacing the computer's mouse",
+   "Adjusting the speaker volume"
+  ],
+  "ex": "Once the Recycle Bin is emptied, the file is gone from the drive, so restoring it from a backup is the most likely way to recover it. Display, mouse, and speaker settings can't bring back deleted data."
+ },
+ {
+  "q": "Which of the following is NOT a storage function?",
+  "correct": [
+   "Showing an open file on a monitor"
+  ],
+  "wrong": [
+   "Saving a file to a hard drive",
+   "Copying a file to a flash drive",
+   "Uploading a file to the cloud service"
+  ],
+  "ex": "Showing a file on a monitor is output. Saving to a hard drive, copying to a flash drive, and uploading to the cloud all keep data for later use, which is storage."
+ },
+ {
+  "q": "A new employee asks why company policy says to save work to the network drive instead of the computer's desktop.\nWhich of the following is the MOST likely reason?",
+  "correct": [
+   "Network storage is backed up centrally"
+  ],
+  "wrong": [
+   "Network storage makes typing faster",
+   "Network storage improves print quality",
+   "Network storage speeds up the CPU"
+  ],
+  "ex": "Files on a central network drive can be backed up together and reached from other computers. Where files are saved doesn't affect typing speed, print quality, or the display."
+ },
+ {
+  "q": "A smart doorbell records short video clips whenever motion is detected and keeps them so the owner can watch them later.\nWhich of the following functions allows the owner to watch the clips later?",
+  "correct": [
+   "Saving the clips to storage"
+  ],
+  "wrong": [
+   "Detecting motion with a sensor",
+   "Sending a live alert to a phone",
+   "Playing a chime inside the house"
+  ],
+  "ex": "Saving the clips to storage lets the owner watch them later. Detecting motion is input, and sending alerts and playing a chime are output."
+ },
+ {
+  "q": "A food truck owner's tablet app records every sale, even when the truck has no internet signal, and sends the data to the cloud later.\nWhich of the following keeps the sales data safe until the connection returns?",
+  "correct": [
+   "The tablet's local storage"
+  ],
+  "wrong": [
+   "The tablet's touchscreen display",
+   "The card reader's magnetic head",
+   "The tablet's speaker volume setting"
+  ],
+  "ex": "The app saves each sale to the tablet's local storage until it can upload the data. The touchscreen displays output, the card reader is input, and speaker volume has nothing to do with keeping data."
+ },
+ {
+  "q": "Which of the following BEST describes non-volatile storage?",
+  "correct": [
+   "It keeps its data even without any power"
+  ],
+  "wrong": [
+   "It only holds data while powered on",
+   "It only captures data that users enter",
+   "It only shows data on a display"
+  ],
+  "ex": "Non-volatile storage, such as SSDs and hard drives, keeps data when power is off. Memory that only holds data while powered is volatile, and capturing or showing data is input or output."
+ },
+ {
+  "q": "A user tries to save a large video file to a nearly empty flash drive and gets an error that the drive is write-protected.\nWhich of the following should the user check FIRST?",
+  "correct": [
+   "The drive's lock switch"
+  ],
+  "wrong": [
+   "The monitor's video cable",
+   "The keyboard's Caps Lock key",
+   "The speakers' power button"
+  ],
+  "ex": "Some flash drives and SD cards have a physical lock switch that prevents writing, so it should be checked first. The monitor, keyboard, and speakers don't affect saving to the drive."
+ }
+]

@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which connector is used on standard Ethernet patch cables?",
+  "correct": [
+   "RJ45"
+  ],
+  "wrong": [
+   "RJ11 telephone connector",
+   "HDMI Type A connector",
+   "USB Type-C connector"
+  ],
+  "ex": "Ethernet copper cables use 8-pin RJ45 connectors. RJ11 is for telephone lines."
+ },
+ {
+  "q": "A technician needs to connect two buildings 2 km apart with a high-speed wired link that resists electrical interference.\nWhich media is the BEST choice?",
+  "correct": [
+   "Fiber optic cable, which supports long distances"
+  ],
+  "wrong": [
+   "Cat 6 twisted-pair copper cable",
+   "Coaxial cable with F connectors",
+   "A long USB extension cable"
+  ],
+  "ex": "Fiber carries data over long distances with no electrical interference. Copper Ethernet is limited to about 100 meters."
+ },
+ {
+  "q": "What is the maximum recommended length for a standard copper Ethernet run?",
+  "correct": [
+   "100 meters"
+  ],
+  "wrong": [
+   "10 meters",
+   "1 kilometer",
+   "10 kilometers"
+  ],
+  "ex": "Twisted-pair Ethernet runs are limited to about 100 meters (328 feet)."
+ },
+ {
+  "q": "A network switch has empty ports labeled SFP. The admin wants to connect a fiber link to another switch.\nWhat must be installed in the SFP port?",
+  "correct": [
+   "A fiber SFP module"
+  ],
+  "wrong": [
+   "An RJ11 telephone adapter",
+   "A USB-to-HDMI converter",
+   "A Bluetooth wireless dongle"
+  ],
+  "ex": "SFP ports accept small form-factor pluggable modules, such as fiber transceivers, that match the link type."
+ },
+ {
+  "q": "A student is comparing copper Ethernet and fiber.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Fiber resists interference",
+   "Fiber reaches farther"
+  ],
+  "wrong": [
+   "Copper Ethernet sends data as light",
+   "Fiber uses RJ45 connectors by default",
+   "Copper runs can reach 10 km easily"
+  ],
+  "ex": "Fiber uses light, so it isn't affected by electrical interference and reaches much farther than copper."
+ },
+ {
+  "q": "Which of the following does fiber optic cable use to carry data?",
+  "correct": [
+   "Light"
+  ],
+  "wrong": [
+   "Electrical voltage",
+   "Radio waves",
+   "Sound waves"
+  ],
+  "ex": "Fiber carries data as pulses of light through glass or plastic strands."
+ },
+ {
+  "q": "A user's desktop has a network port, but the cable from the wall won't click in. The cable's plug is small with four wires.\nWhich of the following is the MOST likely issue?",
+  "correct": [
+   "It's an RJ11 phone cable"
+  ],
+  "wrong": [
+   "It's a Cat 6 Ethernet cable",
+   "It's a fiber patch cable",
+   "It's an HDMI video cable"
+  ],
+  "ex": "RJ11 phone cables are smaller than RJ45 and won't fit an Ethernet port properly."
+ },
+ {
+  "q": "Which of the following BEST describes an SFP module?",
+  "correct": [
+   "A pluggable transceiver for network switch ports"
+  ],
+  "wrong": [
+   "A memory module for laptops",
+   "A video adapter for external monitors",
+   "A USB hub for desktop peripherals"
+  ],
+  "ex": "SFP modules are small, hot-pluggable transceivers that let switches and NICs use fiber or copper links."
+ },
+ {
+  "q": "An office's Ethernet cable runs past a large electric motor, and the connection drops often.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Use shielded cable or fiber"
+  ],
+  "wrong": [
+   "Use a longer unshielded cable",
+   "Use a USB network adapter",
+   "Switch to a Cat5 patch cable"
+  ],
+  "ex": "Shielded cable or fiber reduces problems from electromagnetic interference."
+ },
+ {
+  "q": "Which of the following cable types is MOST commonly used for office desktop Ethernet connections?",
+  "correct": [
+   "Twisted-pair copper cable with RJ45 ends"
+  ],
+  "wrong": [
+   "Single-mode fiber optic cable",
+   "Coaxial RG-6 cable with F connectors",
+   "Serial RS-232 cable with DB-9 ends"
+  ],
+  "ex": "Most desk connections use twisted-pair copper cable, such as Cat 5e or Cat 6, with RJ45 connectors."
+ },
+ {
+  "q": "A technician is planning a link between a server room and a warehouse 600 meters away.\nWhich options are appropriate? (Choose two.)",
+  "correct": [
+   "Multimode or single-mode fiber",
+   "SFP fiber modules on each switch"
+  ],
+  "wrong": [
+   "One 600-meter Cat 6 copper cable",
+   "An RJ11 telephone cable",
+   "An HDMI cable with extenders"
+  ],
+  "ex": "600 meters exceeds copper Ethernet limits, so fiber with SFP modules is appropriate."
+ },
+ {
+  "q": "Which of the following is an advantage of wired Ethernet over Wi-Fi?",
+  "correct": [
+   "More stable connections"
+  ],
+  "wrong": [
+   "No cables to install",
+   "Better for moving around",
+   "Works without any ports"
+  ],
+  "ex": "Wired connections are usually more stable and less affected by interference."
+ },
+ {
+  "q": "A technician notices a network cable's plastic clip is broken, and the plug falls out of the port.\nWhat should she do?",
+  "correct": [
+   "Replace the cable or re-terminate its plug"
+  ],
+  "wrong": [
+   "Tape the plug to the computer case",
+   "Increase the speed setting on the switch port",
+   "Install a new web browser on the PC"
+  ],
+  "ex": "A cable with a broken connector should be replaced or fitted with a new RJ45 connector."
+ },
+ {
+  "q": "Which of the following describes single-mode fiber?",
+  "correct": [
+   "Fiber that is designed for long-distance runs"
+  ],
+  "wrong": [
+   "Copper cable used for short desk runs",
+   "Coax used only for cable TV signals",
+   "Fiber limited to about 10 meters long"
+  ],
+  "ex": "Single-mode fiber carries light over very long distances, often many kilometers."
+ },
+ {
+  "q": "A network switch's port lights stay off when a PC is connected, but the PC works on another port.\nWhich is the MOST likely cause?",
+  "correct": [
+   "That switch port is faulty"
+  ],
+  "wrong": [
+   "The PC's monitor has failed",
+   "The PC's keyboard is faulty",
+   "The PC's speakers are turned off"
+  ],
+  "ex": "The PC and cable work on another port, so the first port is likely the problem."
+ },
+ {
+  "q": "Which of the following network speeds is MOST commonly supported by Cat 6 cable over typical office distances?",
+  "correct": [
+   "1 Gbps or more"
+  ],
+  "wrong": [
+   "56 Kbps maximum",
+   "1 Mbps maximum",
+   "10 Kbps maximum"
+  ],
+  "ex": "Cat 6 supports 1 Gbps at 100 meters and 10 Gbps over shorter distances."
+ },
+ {
+  "q": "A technician is installing Ethernet in a new office.\nWhich items are needed? (Choose two.)",
+  "correct": [
+   "Twisted-pair cable",
+   "RJ45 jacks"
+  ],
+  "wrong": [
+   "HDMI video splitters",
+   "SATA data cables",
+   "VGA display adapters"
+  ],
+  "ex": "Ethernet uses twisted-pair cable terminated with RJ45 connectors or wall jacks."
+ },
+ {
+  "q": "A data center wants 25 Gbps links between servers and switches over short distances.\nWhich of the following is commonly used?",
+  "correct": [
+   "SFP28 modules"
+  ],
+  "wrong": [
+   "RJ11 telephone patch cables",
+   "USB 2.0 extension cables",
+   "VGA monitor extension cables"
+  ],
+  "ex": "High-speed data center links often use SFP-family modules with fiber or direct-attach copper cables."
+ },
+ {
+  "q": "Which of the following is MOST likely to damage fiber optic cable?",
+  "correct": [
+   "Bending it too sharply"
+  ],
+  "wrong": [
+   "Using it indoors",
+   "Connecting it to a switch",
+   "Labeling it properly"
+  ],
+  "ex": "Sharp bends can damage fiber strands or cause signal loss."
+ },
+ {
+  "q": "A small office runs Ethernet cable from the router to a desk 130 meters away, and the connection is unreliable.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The run exceeds copper limits"
+  ],
+  "wrong": [
+   "The cable is too short",
+   "The router has too few lights",
+   "The PC needs a new mouse"
+  ],
+  "ex": "Copper Ethernet is limited to about 100 meters. A switch in between or fiber would help."
+ },
+ {
+  "q": "Which of the following describes an Ethernet patch cable?",
+  "correct": [
+   "A short cable that connects a device to a jack"
+  ],
+  "wrong": [
+   "A cable that carries HDMI video signals",
+   "A cable used for charging mobile phones",
+   "A cable used for internal SATA drives"
+  ],
+  "ex": "Patch cables connect devices such as PCs, switches, and patch panels."
+ },
+ {
+  "q": "A technician wants to connect a switch's SFP port to another switch only 2 meters away without buying fiber modules.\nWhich option is MOST likely available?",
+  "correct": [
+   "A DAC cable"
+  ],
+  "wrong": [
+   "An RJ11 telephone cable",
+   "An HDMI extension cable",
+   "A USB-C charging cable"
+  ],
+  "ex": "DAC cables plug directly into SFP ports and work well for short links."
+ },
+ {
+  "q": "Which connector type is common on fiber patch cables?",
+  "correct": [
+   "LC"
+  ],
+  "wrong": [
+   "RJ11",
+   "DB-9",
+   "PS/2"
+  ],
+  "ex": "LC (and SC) connectors are common on fiber patch cables."
+ },
+ {
+  "q": "A technician is troubleshooting a wired connection that doesn't work.\nWhich items should she check? (Choose two.)",
+  "correct": [
+   "The NIC's link light",
+   "The patch cable"
+  ],
+  "wrong": [
+   "The monitor's input",
+   "The printer's paper",
+   "The DNS server address"
+  ],
+  "ex": "The link light and the cable are the first things to check for a wired connection."
+ },
+ {
+  "q": "A home office has Wi-Fi drops, and the router is in the next room. The user works at a fixed desk.\nWhich option gives the MOST reliable connection?",
+  "correct": [
+   "An Ethernet cable to the desk"
+  ],
+  "wrong": [
+   "A Wi-Fi range extender",
+   "A Bluetooth tether to a phone",
+   "A powerline adapter on a busy circuit"
+  ],
+  "ex": "A wired Ethernet connection avoids Wi-Fi interference and dropouts."
+ },
+ {
+  "q": "Which of the following describes why fiber is used between buildings?",
+  "correct": [
+   "Long distance and no EMI"
+  ],
+  "wrong": [
+   "It's cheaper than any copper",
+   "It needs no connectors at all",
+   "It uses radio waves"
+  ],
+  "ex": "Fiber reaches long distances and isn't affected by electrical interference or lightning-induced surges."
+ },
+ {
+  "q": "An admin is buying an SFP module for a fiber link. The other end uses a single-mode module.\nWhich should she buy?",
+  "correct": [
+   "A matching single-mode SFP"
+  ],
+  "wrong": [
+   "Any multimode SFP module",
+   "An RJ11-to-RJ45 coupler adapter",
+   "A USB-C Ethernet adapter"
+  ],
+  "ex": "Both ends of a fiber link need compatible modules and fiber type."
+ },
+ {
+  "q": "Which of the following is NOT a wired networking connector?",
+  "correct": [
+   "Bluetooth"
+  ],
+  "wrong": [
+   "RJ45 jack",
+   "LC fiber connector",
+   "SFP module port"
+  ],
+  "ex": "Bluetooth is wireless. RJ45, LC, and SFP are used for wired connections."
+ },
+ {
+  "q": "A technician plugs a laptop into an Ethernet jack in a conference room, but there's no link light.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The wall jack isn't patched into the switch"
+  ],
+  "wrong": [
+   "The laptop's Wi-Fi radio is turned off",
+   "The laptop's DNS cache is completely full",
+   "The laptop needs a network driver update"
+  ],
+  "ex": "Wall jacks must be patched to a switch in the network closet to work."
+ },
+ {
+  "q": "Which of the following describes twisted-pair cable?",
+  "correct": [
+   "Pairs of copper wires twisted around each other"
+  ],
+  "wrong": [
+   "Glass strands that carry pulses of light",
+   "A single copper wire with thick shielding",
+   "Radio signals that are sent through the air"
+  ],
+  "ex": "Twisting the wire pairs helps reduce interference and crosstalk."
+ },
+ {
+  "q": "A school is choosing cabling for a campus backbone between three buildings.\nWhich considerations favor fiber? (Choose two.)",
+  "correct": [
+   "Long runs between buildings",
+   "Immunity to interference"
+  ],
+  "wrong": [
+   "A need for RJ11 phone jacks",
+   "Only short 3-meter desk runs",
+   "A requirement for HDMI video"
+  ],
+  "ex": "Fiber is ideal for long runs and avoids electrical interference."
+ },
+ {
+  "q": "A user's Ethernet connection shows 100 Mbps instead of 1 Gbps.\nWhich should a technician check FIRST?",
+  "correct": [
+   "The cable's condition and category rating"
+  ],
+  "wrong": [
+   "The monitor's refresh rate setting",
+   "The printer's toner cartridge level",
+   "The keyboard's input language"
+  ],
+  "ex": "Damaged or older cables can force lower link speeds."
+ },
+ {
+  "q": "Which of the following BEST describes \"hot-swappable\" SFP modules?",
+  "correct": [
+   "They can be replaced while powered on"
+  ],
+  "wrong": [
+   "They only work when the switch is hot",
+   "They must be cooled with ice",
+   "They can never be removed"
+  ],
+  "ex": "SFP modules can be inserted and removed without powering off the switch."
+ },
+ {
+  "q": "A technician needs to connect a PC to a network switch.\nWhich cable is MOST appropriate?",
+  "correct": [
+   "A standard Ethernet patch cable with RJ45 ends"
+  ],
+  "wrong": [
+   "An HDMI 2.1 cable for video output",
+   "A SATA III data cable for drives",
+   "A VGA monitor extension cable for displays"
+  ],
+  "ex": "An Ethernet patch cable with RJ45 connectors connects a PC to a switch."
+ },
+ {
+  "q": "Which of the following describes multimode fiber?",
+  "correct": [
+   "Fiber used for shorter, in-building runs"
+  ],
+  "wrong": [
+   "Copper cable for phone lines",
+   "Fiber used only for undersea links",
+   "Coax used for satellite dishes"
+  ],
+  "ex": "Multimode fiber is commonly used for shorter runs, such as within a building or campus."
+ },
+ {
+  "q": "A warehouse's network cable runs near fluorescent lights and heavy machinery. Connections are unreliable.\nWhich upgrade would MOST likely help?",
+  "correct": [
+   "Shielded cable or fiber"
+  ],
+  "wrong": [
+   "A longer unshielded cable",
+   "A second monitor",
+   "A new keyboard"
+  ],
+  "ex": "Shielded cable or fiber protects against electrical interference."
+ },
+ {
+  "q": "A technician is labeling network gear in a closet.\nWhich components connect to fiber links? (Choose two.)",
+  "correct": [
+   "SFP transceivers",
+   "Fiber patch panels"
+  ],
+  "wrong": [
+   "VGA video splitters",
+   "USB 3.0 hubs",
+   "HDMI matrix switches"
+  ],
+  "ex": "SFP transceivers and fiber patch panels are used with fiber cabling."
+ },
+ {
+  "q": "Which of the following is MOST likely a sign of a bad Ethernet cable?",
+  "correct": [
+   "Link drops"
+  ],
+  "wrong": [
+   "Slow DNS lookups",
+   "Faster boot times",
+   "Expired IP leases"
+  ],
+  "ex": "A damaged cable can cause the link to drop or run at lower speeds."
+ },
+ {
+  "q": "A remote office uses a fiber internet connection. The ISP's device has an SFP port, and the router has an RJ45 port.\nWhich statement is MOST likely true?",
+  "correct": [
+   "A media converter or SFP router is needed"
+  ],
+  "wrong": [
+   "The router can plug into the SFP with HDMI",
+   "The fiber can plug into the RJ45 port",
+   "No connection is possible at all"
+  ],
+  "ex": "A media converter or a router with an SFP port connects fiber to a copper network."
+ },
+ {
+  "q": "Which of the following describes a crossover between copper and fiber?",
+  "correct": [
+   "A media converter"
+  ],
+  "wrong": [
+   "A USB 3.0 hub",
+   "An HDMI splitter",
+   "A KVM switch box for PCs"
+  ],
+  "ex": "Media converters change signals between copper Ethernet and fiber."
+ },
+ {
+  "q": "A school's IT team is running new cable to a classroom 60 meters from the closet.\nWhich cable is appropriate?",
+  "correct": [
+   "Cat 6 Ethernet"
+  ],
+  "wrong": [
+   "RJ11 phone cable",
+   "HDMI cable",
+   "USB 2.0 cable"
+  ],
+  "ex": "60 meters is within copper Ethernet limits, so Cat 6 works well."
+ },
+ {
+  "q": "Which of the following is an advantage of fiber over copper?",
+  "correct": [
+   "More bandwidth over distance"
+  ],
+  "wrong": [
+   "Lower cost for every installation",
+   "Easier to bend sharply around corners",
+   "Uses standard RJ11 connectors"
+  ],
+  "ex": "Fiber supports high bandwidth over long distances."
+ },
+ {
+  "q": "A technician is unsure whether a newly installed wall jack is wired correctly.\nWhich tool should she use?",
+  "correct": [
+   "A cable tester"
+  ],
+  "wrong": [
+   "A label maker",
+   "A punchdown tool",
+   "A crimper"
+  ],
+  "ex": "A cable tester checks wiring and continuity."
+ },
+ {
+  "q": "A business wants reliable wired connections for desktop PCs.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Keep runs under 100 meters",
+   "Keep cable away from power"
+  ],
+  "wrong": [
+   "Bend cables as tightly as possible",
+   "Use RJ11 connectors for Ethernet",
+   "Run cable through standing water"
+  ],
+  "ex": "Staying within length limits and avoiding interference keep wired links reliable."
+ },
+ {
+  "q": "Which of the following is used to plug a fiber cable into many switches?",
+  "correct": [
+   "An SFP module"
+  ],
+  "wrong": [
+   "An RJ11 telephone jack",
+   "A VGA video port",
+   "A DB-25 serial port"
+  ],
+  "ex": "Many switches use SFP ports with modules that accept fiber cables."
+ },
+ {
+  "q": "A server needs a 10 Gbps connection to a switch with only SFP+ ports, 30 meters away.\nWhich option works?",
+  "correct": [
+   "SFP+ fiber modules"
+  ],
+  "wrong": [
+   "RJ11 telephone patch cable",
+   "USB 3.0 extension cable",
+   "HDMI 2.1 video cable"
+  ],
+  "ex": "SFP+ modules with fiber (or suitable copper) support 10 Gbps links."
+ },
+ {
+  "q": "A technician is running a new cable from a switch to a desk 40 meters away.\nWhich cable and connector should she use?",
+  "correct": [
+   "Cat 6 cable with RJ45 connectors on both ends"
+  ],
+  "wrong": [
+   "An RJ11 phone cable with RJ11 ends",
+   "An HDMI video cable with Type A ends",
+   "Single-mode fiber that has an RJ45 plug"
+  ],
+  "ex": "Cat 6 twisted-pair with RJ45 connectors is standard for runs under 100 meters."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason a fiber link fails after a cable is moved?",
+  "correct": [
+   "A sharp bend"
+  ],
+  "wrong": [
+   "Too much bandwidth used",
+   "A duplicate IP address",
+   "A wrong VLAN"
+  ],
+  "ex": "Fiber is sensitive to tight bends and dirty connector ends."
+ },
+ {
+  "q": "A gamer's PC is wired to the router, but the link light is off. The cable works on another PC.\nWhich should be checked NEXT?",
+  "correct": [
+   "The PC's network port and NIC"
+  ],
+  "wrong": [
+   "The game's graphics quality settings",
+   "The monitor's refresh rate",
+   "The controller's batteries"
+  ],
+  "ex": "The cable is good, so the PC's port or NIC is the likely issue."
+ },
+ {
+  "q": "Which of the following describes Ethernet?",
+  "correct": [
+   "A family of wired LAN standards"
+  ],
+  "wrong": [
+   "A wireless standard for headsets",
+   "A video standard for monitors",
+   "A storage standard for drives"
+  ],
+  "ex": "Ethernet is the standard for wired local area networks."
+ }
+]

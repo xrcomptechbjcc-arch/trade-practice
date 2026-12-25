@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a hypervisor?",
+  "correct": [
+   "Software that creates and runs virtual machines"
+  ],
+  "wrong": [
+   "An app that blocks unwanted network traffic",
+   "A chip that stores the computer's firmware",
+   "A tool that backs up files to the cloud"
+  ],
+  "ex": "A hypervisor creates and runs virtual machines, sharing the host's hardware among them."
+ },
+ {
+  "q": "Which of the following describes a guest operating system?",
+  "correct": [
+   "An OS running inside a virtual machine"
+  ],
+  "wrong": [
+   "The OS installed directly on the hardware",
+   "The firmware that starts the computer",
+   "A web browser that runs in private mode"
+  ],
+  "ex": "A guest OS runs inside a VM. The host OS (or hypervisor) runs on the physical hardware."
+ },
+ {
+  "q": "A developer wants to test her app on Windows and Linux using only her one laptop, without rebooting between them.\nWhich technology BEST meets this need?",
+  "correct": [
+   "Virtual machines"
+  ],
+  "wrong": [
+   "Dual-boot partitions",
+   "A second monitor",
+   "A cloud email account"
+  ],
+  "ex": "Virtual machines let several operating systems run at the same time on one computer."
+ },
+ {
+  "q": "A technician is explaining virtualization terms.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "A host can run several guests",
+   "Guests share the host's hardware"
+  ],
+  "wrong": [
+   "A guest OS controls the host directly",
+   "A hypervisor is a network cable",
+   "Each guest needs its own physical PC"
+  ],
+  "ex": "One host can run multiple guest VMs, and they share its CPU, RAM, and storage through the hypervisor."
+ },
+ {
+  "q": "Which of the following is a Type 1 hypervisor?",
+  "correct": [
+   "One that runs directly on hardware"
+  ],
+  "wrong": [
+   "One that runs as an app inside an OS",
+   "One that runs only inside a browser",
+   "One that runs only on smartphones"
+  ],
+  "ex": "Type 1 (bare-metal) hypervisors run directly on hardware. Type 2 hypervisors run on top of a host OS."
+ },
+ {
+  "q": "Which of the following describes a Type 2 hypervisor?",
+  "correct": [
+   "One that runs on top of a host OS"
+  ],
+  "wrong": [
+   "One that runs directly on the hardware",
+   "One built into a network switch",
+   "One stored on a USB flash drive only"
+  ],
+  "ex": "Type 2 (hosted) hypervisors are installed as applications on an existing OS."
+ },
+ {
+  "q": "A company wants to run 12 servers' worth of workloads on 3 physical machines to save power and space.\nWhich technology BEST supports this?",
+  "correct": [
+   "Server virtualization"
+  ],
+  "wrong": [
+   "Peer-to-peer file sharing",
+   "Desktop screen mirroring",
+   "A RAID 1 mirrored array"
+  ],
+  "ex": "Virtualization consolidates many servers onto fewer physical hosts."
+ },
+ {
+  "q": "A user installs a virtualization app on her Windows laptop and creates a Linux VM.\nWhich BEST describes Windows in this setup?",
+  "correct": [
+   "The host OS"
+  ],
+  "wrong": [
+   "The guest OS",
+   "The hypervisor chip",
+   "The VM's firmware"
+  ],
+  "ex": "Windows is the host OS, and Linux runs as the guest in the VM."
+ },
+ {
+  "q": "A technician is planning a host to run several virtual machines.\nWhich host resources matter MOST? (Choose two.)",
+  "correct": [
+   "RAM",
+   "CPU cores"
+  ],
+  "wrong": [
+   "Monitor size",
+   "Printer speed",
+   "Keyboard type"
+  ],
+  "ex": "VMs share the host's RAM and CPU, so plenty of both is needed."
+ },
+ {
+  "q": "Which of the following BEST describes a snapshot of a virtual machine?",
+  "correct": [
+   "A saved state you can return to"
+  ],
+  "wrong": [
+   "A photo of the host's monitor",
+   "A printout of the VM's settings",
+   "A copy of the host's firmware"
+  ],
+  "ex": "A snapshot saves a VM's state so it can be restored later."
+ },
+ {
+  "q": "A technician wants to test a risky software update on a VM and quickly undo it if something breaks.\nWhich feature should she use FIRST?",
+  "correct": [
+   "Take a snapshot of the VM before updating"
+  ],
+  "wrong": [
+   "Increase the size of the VM's screen",
+   "Add a USB keyboard to the VM",
+   "Delete the VM's virtual disk file first"
+  ],
+  "ex": "Taking a snapshot before the update lets her roll back if it fails."
+ },
+ {
+  "q": "Which of the following is NOT typically shared by VMs on a host?",
+  "correct": [
+   "Each VM's own guest OS"
+  ],
+  "wrong": [
+   "The host's physical CPU cores",
+   "The host's installed RAM",
+   "The host's physical storage"
+  ],
+  "ex": "Each VM has its own guest OS, while the physical CPU, RAM, and storage are shared."
+ },
+ {
+  "q": "A user's VM runs very slowly. The host has 8 GB of RAM, and the VM is assigned 7 GB.\nWhich is the MOST likely problem?",
+  "correct": [
+   "The host has too little RAM"
+  ],
+  "wrong": [
+   "The VM's virtual display is too small",
+   "The host's keyboard is wireless",
+   "The VM's virtual disk is too large"
+  ],
+  "ex": "Giving most of the RAM to the VM leaves the host struggling, which slows everything."
+ },
+ {
+  "q": "Which CPU feature must usually be enabled in firmware for hypervisors to run well?",
+  "correct": [
+   "Hardware virtualization"
+  ],
+  "wrong": [
+   "Fast boot (quick startup)",
+   "Secure erase for drives",
+   "Automatic fan speed control"
+  ],
+  "ex": "Intel VT-x or AMD-V hardware virtualization support is usually required."
+ },
+ {
+  "q": "A school wants students to practice installing operating systems safely.\nWhich benefits do VMs provide? (Choose two.)",
+  "correct": [
+   "Mistakes don't affect the host",
+   "VMs can be reset quickly"
+  ],
+  "wrong": [
+   "VMs need no host hardware",
+   "VMs never use any RAM",
+   "VMs replace the need for an OS"
+  ],
+  "ex": "VMs are isolated from the host and can be reset or restored easily."
+ },
+ {
+  "q": "Which of the following describes a virtual disk?",
+  "correct": [
+   "A file that acts as a VM's drive"
+  ],
+  "wrong": [
+   "A physical disk in a separate case",
+   "A DVD used to install a guest OS",
+   "A RAM module dedicated to a VM"
+  ],
+  "ex": "A VM's hard drive is stored as a file, such as a VHDX or VMDK, on the host."
+ },
+ {
+  "q": "A company runs a critical server as a VM. The physical host fails.\nWhich feature can restart the VM on another host automatically?",
+  "correct": [
+   "A high availability feature in the cluster"
+  ],
+  "wrong": [
+   "A snapshot rollback on the same host",
+   "Thin provisioning of all the virtual disks",
+   "A larger virtual disk file for it"
+  ],
+  "ex": "High-availability features restart VMs on other hosts in a cluster."
+ },
+ {
+  "q": "Which of the following is an advantage of virtualization?",
+  "correct": [
+   "Better use of hardware"
+  ],
+  "wrong": [
+   "No need for any hardware",
+   "No need for any OS",
+   "No need for any power at all"
+  ],
+  "ex": "Virtualization runs multiple workloads on the same hardware, improving utilization."
+ },
+ {
+  "q": "A security analyst wants to open a suspicious file without risking her real computer.\nWhich is the BEST approach?",
+  "correct": [
+   "Open it in an isolated VM"
+  ],
+  "wrong": [
+   "Open it on the host desktop",
+   "Email it to coworkers first",
+   "Save it to a shared drive"
+  ],
+  "ex": "A VM keeps the suspicious file isolated from the host."
+ },
+ {
+  "q": "A technician is creating a new VM.\nWhich settings are usually chosen? (Choose two.)",
+  "correct": [
+   "Amount of RAM",
+   "Virtual disk size"
+  ],
+  "wrong": [
+   "The host's wallpaper",
+   "The office's Wi-Fi password",
+   "The host's screen resolution"
+  ],
+  "ex": "New VMs are assigned RAM, CPUs, and a virtual disk size."
+ },
+ {
+  "q": "Which of the following describes \"bare-metal\"?",
+  "correct": [
+   "Running directly on hardware"
+  ],
+  "wrong": [
+   "Running inside a web browser",
+   "Running on top of a host OS",
+   "Running only in a cloud region"
+  ],
+  "ex": "Bare-metal hypervisors run directly on the physical hardware."
+ },
+ {
+  "q": "A VM can't reach the internet, but the host can.\nWhich setting should be checked?",
+  "correct": [
+   "The VM's virtual NIC"
+  ],
+  "wrong": [
+   "The host's monitor cable",
+   "The host's keyboard layout",
+   "The host's audio settings"
+  ],
+  "ex": "The VM's virtual NIC must be set to a mode, such as NAT or bridged, that gives it network access."
+ },
+ {
+  "q": "Which of the following BEST describes a host in virtualization?",
+  "correct": [
+   "The physical machine"
+  ],
+  "wrong": [
+   "A VM running inside another VM",
+   "A website that hosts videos",
+   "A guest OS installed in a VM"
+  ],
+  "ex": "The host is the physical machine that runs the hypervisor and VMs."
+ },
+ {
+  "q": "A developer wants several isolated test environments but has only one PC.\nWhich is the MOST efficient approach?",
+  "correct": [
+   "Create multiple VMs"
+  ],
+  "wrong": [
+   "Buy several PCs",
+   "Use one shared browser",
+   "Use multiple monitors"
+  ],
+  "ex": "Multiple VMs provide separate environments on one PC."
+ },
+ {
+  "q": "Which of the following is MOST likely a disadvantage of running many VMs on one host?",
+  "correct": [
+   "The host's resources are shared by all VMs"
+  ],
+  "wrong": [
+   "Each VM gets its own physical CPU",
+   "VMs never need any updates or patches",
+   "VMs can't ever be backed up at all"
+  ],
+  "ex": "All VMs compete for the host's CPU, RAM, and storage."
+ },
+ {
+  "q": "A student is comparing physical servers and VMs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "VMs can be copied as files",
+   "VMs can be moved between hosts"
+  ],
+  "wrong": [
+   "VMs need their own power cables",
+   "VMs can't run any server software",
+   "VMs are always slower than tablets"
+  ],
+  "ex": "VMs are stored as files, which makes them easy to copy, back up, and move."
+ },
+ {
+  "q": "Which of the following is MOST likely installed inside a VM?",
+  "correct": [
+   "A guest OS"
+  ],
+  "wrong": [
+   "A CPU socket",
+   "A power supply",
+   "A network switch"
+  ],
+  "ex": "A guest operating system is installed inside each VM."
+ },
+ {
+  "q": "An IT team wants to move a running VM from one host to another for maintenance without downtime.\nWhich feature supports this?",
+  "correct": [
+   "Live migration"
+  ],
+  "wrong": [
+   "Screen casting",
+   "Pop-up blocking",
+   "Private mode"
+  ],
+  "ex": "Live migration moves running VMs between hosts with little or no downtime."
+ },
+ {
+  "q": "Which of the following BEST describes why snapshots shouldn't replace backups?",
+  "correct": [
+   "They live on the same storage"
+  ],
+  "wrong": [
+   "Snapshots are stored on paper",
+   "Snapshots can't ever be restored",
+   "Snapshots delete the original VM"
+  ],
+  "ex": "Snapshots usually live on the same storage as the VM, so they don't protect against storage failure."
+ },
+ {
+  "q": "A training lab wants each student to start with the same clean OS every class.\nWhich approach is BEST?",
+  "correct": [
+   "Reset VMs from a base image"
+  ],
+  "wrong": [
+   "Reinstall each PC by hand",
+   "Never reset the computers",
+   "Share one login for everyone"
+  ],
+  "ex": "Resetting VMs from a base image or snapshot gives everyone a clean start quickly."
+ },
+ {
+  "q": "Which of the following describes a virtual switch?",
+  "correct": [
+   "Software that networks VMs"
+  ],
+  "wrong": [
+   "A physical switch inside a closet",
+   "A button that turns off the host",
+   "A cable that connects two monitors"
+  ],
+  "ex": "Virtual switches connect VMs to each other and to the physical network."
+ },
+ {
+  "q": "A technician is troubleshooting a slow VM.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "The VM's assigned RAM/CPU",
+   "The host's resource use"
+  ],
+  "wrong": [
+   "The host monitor's color profile",
+   "The VM's desktop wallpaper",
+   "The VM's display name"
+  ],
+  "ex": "VM performance depends on its assigned resources and how busy the host is."
+ },
+ {
+  "q": "A user wants to run an old program that only works on an older version of Windows.\nWhich option is BEST?",
+  "correct": [
+   "Run the old OS in a VM"
+  ],
+  "wrong": [
+   "Replace the PC's monitor",
+   "Use a newer printer",
+   "Disable the firewall"
+  ],
+  "ex": "A VM can run an older OS for legacy software without changing the main computer."
+ },
+ {
+  "q": "Which of the following is MOST likely the purpose of VM templates?",
+  "correct": [
+   "Quickly creating new VMs"
+  ],
+  "wrong": [
+   "Printing VM settings on paper",
+   "Cooling the host's CPU",
+   "Replacing the host's firmware"
+  ],
+  "ex": "Templates let admins deploy new VMs with preset settings quickly."
+ },
+ {
+  "q": "A host server has 64 GB of RAM. Each VM needs 8 GB, and the host OS needs 8 GB.\nHow many VMs can the host comfortably run at once?",
+  "correct": [
+   "7"
+  ],
+  "wrong": [
+   "8",
+   "64",
+   "4"
+  ],
+  "ex": "64 GB − 8 GB for the host leaves 56 GB, and 56 ÷ 8 = 7 VMs."
+ },
+ {
+  "q": "Which of the following describes \"isolation\" in virtualization?",
+  "correct": [
+   "VMs are kept separate"
+  ],
+  "wrong": [
+   "VMs share one guest OS",
+   "VMs have no network access at all",
+   "VMs can't be powered off"
+  ],
+  "ex": "Isolation keeps problems in one VM from affecting others or the host."
+ },
+ {
+  "q": "A company's VMs all run on one host with no backups. The host's storage fails.\nWhich BEST describes the result?",
+  "correct": [
+   "All of the VMs on that host are affected"
+  ],
+  "wrong": [
+   "Only one of the VMs is affected",
+   "None of the VMs are affected by it",
+   "The VMs move to another host automatically"
+  ],
+  "ex": "The host's storage is a single point of failure for all its VMs."
+ },
+ {
+  "q": "A technician is choosing hardware for a virtualization host.\nWhich features are important? (Choose two.)",
+  "correct": [
+   "CPU virtualization support",
+   "Plenty of RAM"
+  ],
+  "wrong": [
+   "A large touchscreen display",
+   "A built-in label printer",
+   "An internal optical drive"
+  ],
+  "ex": "Hosts need CPU virtualization support and enough RAM for all VMs."
+ },
+ {
+  "q": "Which of the following describes a container compared with a VM?",
+  "correct": [
+   "It shares the host OS kernel"
+  ],
+  "wrong": [
+   "It includes a full separate OS",
+   "It needs its own physical server",
+   "It can't run applications"
+  ],
+  "ex": "Containers share the host's kernel and are lighter than full VMs."
+ },
+ {
+  "q": "A user's VM shows an error that virtualization is disabled.\nWhere should the technician enable it?",
+  "correct": [
+   "In the BIOS/UEFI settings"
+  ],
+  "wrong": [
+   "In the web browser settings",
+   "In the printer settings",
+   "In the email client settings"
+  ],
+  "ex": "Hardware virtualization is enabled in the firmware settings."
+ },
+ {
+  "q": "Which of the following is MOST likely to be a Type 1 hypervisor's environment?",
+  "correct": [
+   "A data center server"
+  ],
+  "wrong": [
+   "A smartphone game app",
+   "A tab in a web browser",
+   "An app on a smart TV"
+  ],
+  "ex": "Type 1 hypervisors are common on data center servers."
+ },
+ {
+  "q": "A teacher wants to show students a Linux desktop without installing Linux on the classroom PC.\nWhich is the BEST option?",
+  "correct": [
+   "Run Linux in a VM"
+  ],
+  "wrong": [
+   "Format the PC's drive",
+   "Replace the PC's CPU",
+   "Buy a new monitor"
+  ],
+  "ex": "A VM lets Linux run inside the existing OS."
+ },
+ {
+  "q": "Which of the following BEST describes resource allocation in virtualization?",
+  "correct": [
+   "Assigning CPU, RAM, and disk"
+  ],
+  "wrong": [
+   "Buying new monitors for each VM",
+   "Installing apps in each VM",
+   "Naming each VM"
+  ],
+  "ex": "Admins allocate host resources to each VM."
+ },
+ {
+  "q": "A business is considering virtualization.\nWhich benefits should the IT manager mention? (Choose two.)",
+  "correct": [
+   "Lower hardware costs",
+   "Easier backup and restore"
+  ],
+  "wrong": [
+   "No need for any security",
+   "No need for any updates",
+   "No need for any power at all"
+  ],
+  "ex": "Virtualization consolidates hardware and makes VMs easy to back up and restore."
+ },
+ {
+  "q": "A VM's guest OS crashes, but the host and other VMs keep running.\nWhich virtualization feature does this show?",
+  "correct": [
+   "Isolation"
+  ],
+  "wrong": [
+   "Mirroring",
+   "Casting",
+   "Encryption"
+  ],
+  "ex": "Isolation keeps one VM's crash from affecting others."
+ },
+ {
+  "q": "Which of the following is MOST likely the role of a hypervisor's management console?",
+  "correct": [
+   "Creating and managing VMs"
+  ],
+  "wrong": [
+   "Charging the host's battery",
+   "Printing the host's settings",
+   "Cooling the host's CPU"
+  ],
+  "ex": "Management consoles let admins create, start, stop, and configure VMs."
+ },
+ {
+  "q": "A developer clones a VM to create a test copy, but both VMs conflict on the network.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The clones share duplicate network IDs and names"
+  ],
+  "wrong": [
+   "A dim monitor attached to the host",
+   "A slow keyboard attached to the host",
+   "Not enough paper in the office printer"
+  ],
+  "ex": "Cloned VMs can share identifiers like MAC or IP addresses, causing conflicts."
+ },
+ {
+  "q": "Which of the following describes a guest's relationship to the host?",
+  "correct": [
+   "It uses the host's CPU, memory, and storage"
+  ],
+  "wrong": [
+   "The guest supplies power to the host",
+   "The guest replaces the host's physical hardware",
+   "The guest runs without any operating system"
+  ],
+  "ex": "Guests run on and use the host's hardware resources."
+ },
+ {
+  "q": "A small business runs a file server VM and a database VM on one host. The admin wants to protect both.\nWhich is the BEST practice?",
+  "correct": [
+   "Back up the VMs off the host"
+  ],
+  "wrong": [
+   "Rely on snapshots on the same host",
+   "Keep one VM powered off forever",
+   "Give both VMs all of the host's RAM"
+  ],
+  "ex": "Backups stored off the host protect the VMs if the host or its storage fails."
+ },
+ {
+  "q": "Which of the following BEST describes virtualization?",
+  "correct": [
+   "Running VMs on one physical machine"
+  ],
+  "wrong": [
+   "Connecting computers with fiber cables",
+   "Projecting a screen onto a wall",
+   "Encrypting files on a hard drive"
+  ],
+  "ex": "Virtualization runs multiple virtual machines on a single physical computer."
+ }
+]

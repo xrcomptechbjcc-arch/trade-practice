@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A user reports that her desktop computer won't turn on. No lights or fans come on when she presses the power button.\nWhich of the following theories should the technician consider FIRST?",
+  "correct": [
+   "The power cable is unplugged"
+  ],
+  "wrong": [
+   "The motherboard has failed completely",
+   "The CPU has overheated and been damaged",
+   "The operating system files are corrupted"
+  ],
+  "ex": "Questioning the obvious means checking simple causes first. A loose or unplugged power cable is common and easy to check before assuming a failed motherboard or CPU."
+ },
+ {
+  "q": "Which of the following BEST describes \"question the obvious\"?",
+  "correct": [
+   "Check simple, common causes first"
+  ],
+  "wrong": [
+   "Assume the most complex cause first",
+   "Skip theories and replace parts right away",
+   "Ask the user to decide what the cause is"
+  ],
+  "ex": "Questioning the obvious means ruling out simple causes, such as power, cables, or settings, before looking for complex ones."
+ },
+ {
+  "q": "A user's monitor shows a black screen, but the computer's fans are running. The technician has gathered the symptoms.\nWhich of the following is the MOST likely theory to check first?",
+  "correct": [
+   "The monitor is off or its cable is loose"
+  ],
+  "wrong": [
+   "The graphics card has failed and must be replaced",
+   "The CPU is too slow to drive the display output",
+   "The hard drive has run out of free storage space"
+  ],
+  "ex": "A monitor that's turned off or a loose video cable is the obvious, common cause and should be checked first."
+ },
+ {
+  "q": "Which step of the troubleshooting methodology comes right after identifying the problem?",
+  "correct": [
+   "Establish a theory of probable cause"
+  ],
+  "wrong": [
+   "Test the theory to determine the cause",
+   "Establish a plan of action to fix it",
+   "Verify full system functionality"
+  ],
+  "ex": "After identifying the problem, the technician establishes a theory of probable cause, then tests it."
+ },
+ {
+  "q": "A printer on the network stopped printing for everyone. The technician notices its display shows \"Offline.\"\nWhich theory BEST fits the symptoms?",
+  "correct": [
+   "The printer has lost its network connection"
+  ],
+  "wrong": [
+   "Every user's computer has a failed hard drive",
+   "The printer's toner cartridge has run out completely",
+   "The users all typed their passwords incorrectly"
+  ],
+  "ex": "An \"Offline\" status affecting everyone points to the printer's network connection. Failed hard drives or passwords wouldn't affect all users this way."
+ },
+ {
+  "q": "A user's wireless mouse stopped working. The technician is forming theories.\nWhich of the following are the MOST obvious causes to consider first? (Choose two.)",
+  "correct": [
+   "Dead batteries",
+   "The receiver is unplugged"
+  ],
+  "wrong": [
+   "A failed motherboard chipset",
+   "A corrupted operating system kernel",
+   "A damaged CPU socket on the board"
+  ],
+  "ex": "Dead batteries and an unplugged USB receiver are simple, common causes. Motherboard, OS, or CPU failures are unlikely and should be considered only after simpler causes are ruled out."
+ },
+ {
+  "q": "A laptop can't connect to any websites, but other devices on the same Wi-Fi work. The laptop's Wi-Fi icon shows it is not connected.\nWhich of the following is the MOST likely theory?",
+  "correct": [
+   "The laptop's Wi-Fi is off or disconnected"
+  ],
+  "wrong": [
+   "The internet provider has a regional outage",
+   "Every website on the internet is down today",
+   "The router has been stolen from the office"
+  ],
+  "ex": "Other devices work, so the internet and router are fine. The laptop itself isn't connected, so Wi-Fi being turned off (such as airplane mode) is the most likely cause."
+ },
+ {
+  "q": "Which of the following BEST describes a \"theory of probable cause\"?",
+  "correct": [
+   "A likely explanation of the problem"
+  ],
+  "wrong": [
+   "A guaranteed fix for the problem at hand",
+   "A record of the final outcome",
+   "A plan to prevent future issues"
+  ],
+  "ex": "A theory of probable cause is an educated guess about what is causing the problem. It must still be tested."
+ },
+ {
+  "q": "Users in one department can't reach a shared drive, but users in other departments can.\nWhich of the following is the BEST theory to start with?",
+  "correct": [
+   "A network issue affecting that department"
+  ],
+  "wrong": [
+   "A failure of every computer in the company",
+   "A complete internet outage for the whole city",
+   "A problem with all users' keyboards"
+  ],
+  "ex": "The problem is limited to one department, so a cause that affects only that area, such as a switch or permission change, fits best."
+ },
+ {
+  "q": "A teacher's projector suddenly shows a dim, yellow image. The projector is several years old.\nWhich of the following is the MOST probable cause?",
+  "correct": [
+   "The lamp is near the end of its life"
+  ],
+  "wrong": [
+   "The teacher's laptop has a virus infection",
+   "The school's internet connection is too slow",
+   "The classroom's lights are too dim to see it"
+  ],
+  "ex": "Projector lamps dim and change color as they age, so an aging lamp is the most probable cause given the projector's age."
+ },
+ {
+  "q": "Which of the following is a good practice when establishing a theory?",
+  "correct": [
+   "Consider multiple possible causes"
+  ],
+  "wrong": [
+   "Pick the first cause and never change it",
+   "Replace parts before forming any theory",
+   "Skip theories for problems that seem simple"
+  ],
+  "ex": "Considering multiple causes helps avoid fixating on the wrong one. Theories are then tested, starting with the most likely."
+ },
+ {
+  "q": "A user's laptop battery won't charge. The technician gathered that the charging light doesn't come on with the user's charger.\nWhich of the following theories should the technician consider FIRST?",
+  "correct": [
+   "The charger or its outlet is faulty"
+  ],
+  "wrong": [
+   "The laptop's battery chemistry has changed",
+   "The laptop's CPU is drawing too much power",
+   "The operating system needs to be reinstalled"
+  ],
+  "ex": "Questioning the obvious, the charger or the wall outlet is the simplest cause to check before suspecting the battery or internal hardware."
+ },
+ {
+  "q": "A user can't hear sound from her laptop speakers during a video.\nWhich of the following are obvious causes to consider first? (Choose two.)",
+  "correct": [
+   "The volume is muted",
+   "Headphones are plugged in"
+  ],
+  "wrong": [
+   "The sound card has failed completely",
+   "The motherboard audio chip is defective",
+   "The video file uses an unknown codec"
+  ],
+  "ex": "Muted volume and plugged-in headphones are simple, common causes. Hardware failures are less likely and should be considered after obvious causes are ruled out."
+ },
+ {
+  "q": "Several users report slow internet in the afternoon, but speeds are normal in the morning.\nWhich of the following is the MOST likely theory?",
+  "correct": [
+   "Heavy network use during busy hours"
+  ],
+  "wrong": [
+   "Every computer has a failing hard drive",
+   "The users' keyboards are wearing out",
+   "All monitors are set to the wrong resolution"
+  ],
+  "ex": "A slowdown at the same time each day points to congestion when many users are online. Hard drives, keyboards, and monitors don't explain a time-based pattern."
+ },
+ {
+  "q": "After establishing a theory, what should a technician do NEXT?",
+  "correct": [
+   "Test the theory to confirm the cause"
+  ],
+  "wrong": [
+   "Document the theory as the final outcome",
+   "Implement preventive measures right away",
+   "Close the ticket because a theory exists"
+  ],
+  "ex": "A theory must be tested to determine whether it is the actual cause before planning a fix."
+ },
+ {
+  "q": "A user says her computer started showing pop-up ads everywhere after she downloaded a free game.\nWhich of the following is the MOST probable cause?",
+  "correct": [
+   "Adware installed with the game"
+  ],
+  "wrong": [
+   "A failing power supply in the computer",
+   "A loose network cable behind the desk",
+   "A low-resolution setting on the monitor"
+  ],
+  "ex": "Pop-ups that began right after a free download suggest adware came with the game. The other choices don't explain the symptom or its timing."
+ },
+ {
+  "q": "An employee says that only one website gives a security certificate warning, while other secure sites load normally.\nWhich of the following is the MOST likely theory?",
+  "correct": [
+   "That site's certificate has a problem"
+  ],
+  "wrong": [
+   "The employee's computer clock is many years off",
+   "The employee's whole browser is corrupted",
+   "The office internet connection is down"
+  ],
+  "ex": "Since only one site shows the warning, the problem is most likely that site's certificate. A wrong system clock or broken browser would affect many sites."
+ },
+ {
+  "q": "Which of the following describes researching a knowledge base during this step?",
+  "correct": [
+   "Looking up known causes of the symptoms"
+  ],
+  "wrong": [
+   "Replacing parts listed in the knowledge base",
+   "Closing the ticket using a template answer",
+   "Writing the final documentation for the fix"
+  ],
+  "ex": "Researching a knowledge base or the internet helps the technician find known causes that match the symptoms when forming a theory."
+ },
+ {
+  "q": "A label printer prints labels that are cut off on one side. It was fine until the label size was changed in the software.\nWhich theory BEST fits?",
+  "correct": [
+   "The label size setting doesn't match the labels"
+  ],
+  "wrong": [
+   "The printer's power supply is failing slowly",
+   "The computer's network adapter has failed",
+   "The computer's network adapter has failed completely"
+  ],
+  "ex": "The problem started after the label size changed, so a mismatch between the software setting and the actual labels is the most likely cause."
+ },
+ {
+  "q": "A user can't log in to her computer. She says she is sure her password is correct.\nWhich of the following are obvious causes to consider? (Choose two.)",
+  "correct": [
+   "Caps Lock is turned on",
+   "The keyboard layout changed"
+  ],
+  "wrong": [
+   "The hard drive has physically failed",
+   "The CPU fan has stopped spinning",
+   "The monitor's backlight has burned out"
+  ],
+  "ex": "Caps Lock and a changed keyboard layout are common, simple reasons a correct password fails. Hard drive, fan, and backlight failures wouldn't cause a password rejection."
+ },
+ {
+  "q": "A technician is troubleshooting a smartphone that won't connect to any cellular network. Wi-Fi works.\nWhich of the following should the technician check FIRST?",
+  "correct": [
+   "Whether airplane mode is on"
+  ],
+  "wrong": [
+   "Whether the phone's processor is too slow",
+   "Whether the phone's storage is completely full",
+   "Whether the phone's screen protector is cracked"
+  ],
+  "ex": "Airplane mode turns off cellular radios, and some phones allow Wi-Fi to be turned back on in that mode. It's an obvious, quick thing to check first."
+ },
+ {
+  "q": "Which of the following approaches can help a technician form a theory by narrowing down where a problem is?",
+  "correct": [
+   "Divide and conquer"
+  ],
+  "wrong": [
+   "Replace and repeat",
+   "Document and close",
+   "Guess and escalate"
+  ],
+  "ex": "Divide and conquer splits the system into parts and narrows down which part has the problem, which helps form a theory."
+ },
+ {
+  "q": "A user's new external monitor works, but the image only fills part of the screen with black bars on the sides.\nWhich of the following is the MOST probable cause?",
+  "correct": [
+   "The display resolution setting"
+  ],
+  "wrong": [
+   "A failing graphics processing unit",
+   "A full storage drive on the laptop",
+   "A failed keyboard connector cable"
+  ],
+  "ex": "Black bars usually mean the resolution or scaling setting doesn't match the monitor. That is a simple setting, not a hardware failure."
+ },
+ {
+  "q": "An office's Wi-Fi network suddenly stopped working for everyone after a storm caused a brief power outage.\nWhich of the following is the BEST theory to test first?",
+  "correct": [
+   "The router or modem didn't restart properly"
+  ],
+  "wrong": [
+   "Every user's laptop Wi-Fi card failed at once",
+   "The internet provider changed all passwords",
+   "The storm erased all of the company's data"
+  ],
+  "ex": "A power outage can leave network equipment in a bad state. Since everyone is affected, the router or modem is the most likely cause."
+ },
+ {
+  "q": "Which of the following is TRUE about a theory of probable cause?",
+  "correct": [
+   "It may be wrong and must be tested"
+  ],
+  "wrong": [
+   "It is always correct once it is chosen",
+   "It is the same as the final solution",
+   "It should never be changed or replaced"
+  ],
+  "ex": "A theory is a best guess. Testing shows whether it is right; if not, the technician forms a new theory."
+ },
+ {
+  "q": "A user says her printer prints pages with streaks after she moved it to a dusty storage room.\nWhich theory BEST fits?",
+  "correct": [
+   "Dust has affected the print path"
+  ],
+  "wrong": [
+   "The printer's network address changed",
+   "The user's password has expired",
+   "The computer needs more RAM installed"
+  ],
+  "ex": "The streaks began after the move to a dusty room, so dust in the print path is the most likely cause."
+ },
+ {
+  "q": "A desktop PC restarts randomly. The technician is forming theories.\nWhich of the following are reasonable theories to consider? (Choose two.)",
+  "correct": [
+   "The PC is overheating",
+   "The power supply is unstable"
+  ],
+  "wrong": [
+   "The keyboard has a sticky key",
+   "The mouse pad is too small",
+   "The monitor cable is loose"
+  ],
+  "ex": "Overheating and an unstable power supply can both cause random restarts. Keyboards, mouse pads, and monitor brightness wouldn't."
+ },
+ {
+  "q": "Students report that a lab computer can open local files but can't reach any network resources. The computer's network light is off.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The network cable is unplugged or bad"
+  ],
+  "wrong": [
+   "The computer's hard drive is failing",
+   "The computer's CPU is overheating badly",
+   "The students forgot their usernames"
+  ],
+  "ex": "An unlit network light points to a physical connection problem, such as an unplugged or damaged cable. Local files working rules out the hard drive."
+ },
+ {
+  "q": "When forming a theory, why should a technician question the obvious?",
+  "correct": [
+   "Simple causes are common and quick to check"
+  ],
+  "wrong": [
+   "Complex causes are always more likely",
+   "Complex causes are always much more likely to be the cause",
+   "It is required only for hardware problems"
+  ],
+  "ex": "Many problems have simple causes, and checking them first saves time and avoids unnecessary repairs."
+ },
+ {
+  "q": "A user's laptop screen is very dim, but she can barely see the desktop if she shines a flashlight on it.\nWhich of the following is the MOST probable cause?",
+  "correct": [
+   "The backlight or brightness setting"
+  ],
+  "wrong": [
+   "The laptop's storage drive has failed",
+   "The laptop's Wi-Fi adapter is disabled",
+   "The operating system needs reinstalling"
+  ],
+  "ex": "An image that's visible only with a flashlight means the display is working but not lit. The brightness setting should be checked first, then the backlight."
+ },
+ {
+  "q": "A cashier's barcode scanner beeps but doesn't enter numbers into the register software. Another scanner works on the same register.\nWhich of the following is the BEST theory?",
+  "correct": [
+   "The first scanner is faulty or misconfigured"
+  ],
+  "wrong": [
+   "The register software has been deleted from the system",
+   "The register's power supply has failed",
+   "The store's internet connection is down"
+  ],
+  "ex": "Another scanner works on the same register, so the software and register are fine. The problem is most likely the first scanner itself."
+ },
+ {
+  "q": "Which of the following should a technician do if no theory explains the symptoms?",
+  "correct": [
+   "Research further or escalate"
+  ],
+  "wrong": [
+   "Close the ticket as unresolved",
+   "Implement a random solution",
+   "Skip directly to documentation"
+  ],
+  "ex": "If no theory fits, the technician can research more, consult others, or escalate. Closing the ticket or guessing doesn't solve the problem."
+ },
+ {
+  "q": "A user's laptop won't connect to a projector in a conference room.\nWhich of the following are obvious causes to check first? (Choose two.)",
+  "correct": [
+   "The video cable is loose",
+   "The wrong input is selected on the projector"
+  ],
+  "wrong": [
+   "The projector's firmware is corrupted",
+   "The laptop's motherboard has failed",
+   "The building's electrical wiring is faulty in that room"
+  ],
+  "ex": "A loose cable or the wrong input source are common, easy-to-check causes. Firmware, motherboard, and wiring problems are much less likely."
+ },
+ {
+  "q": "An app on a user's phone crashes every time she opens it, but only since the app updated last night.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A problem with the app update"
+  ],
+  "wrong": [
+   "A failing battery in the phone",
+   "A cracked phone screen protector",
+   "A weak cellular signal at home"
+  ],
+  "ex": "The crashes began after the update, so the update is the most likely cause."
+ },
+ {
+  "q": "Which of the following is MOST likely to lead a technician to the correct theory?",
+  "correct": [
+   "Using the symptoms gathered earlier"
+  ],
+  "wrong": [
+   "Picking the most expensive possible cause",
+   "Choosing the cause the user prefers to hear",
+   "Ignoring recent changes to the system"
+  ],
+  "ex": "Good theories are based on the symptoms and information gathered while identifying the problem."
+ },
+ {
+  "q": "A teacher says her laptop is running very slowly. The technician finds the disk is 99 percent full.\nWhich theory BEST explains the slowness?",
+  "correct": [
+   "A nearly full drive is slowing the system"
+  ],
+  "wrong": [
+   "The laptop's screen resolution is too high",
+   "The keyboard is sending too many signals",
+   "The laptop's speakers are drawing extra power"
+  ],
+  "ex": "A nearly full system drive leaves little room for temporary files and updates, which can slow a computer."
+ },
+ {
+  "q": "A user's desk phone has no dial tone after the office rearranged furniture.\nWhich of the following should the technician check FIRST?",
+  "correct": [
+   "Whether the phone's cable is connected"
+  ],
+  "wrong": [
+   "Whether the phone system server has failed",
+   "Whether the phone company changed its prices",
+   "Whether the phone's firmware is out of date"
+  ],
+  "ex": "After furniture was moved, a disconnected cable is the obvious cause to check first."
+ },
+ {
+  "q": "Which of the following BEST describes the relationship between identifying the problem and forming a theory?",
+  "correct": [
+   "Information gathered guides the theory"
+  ],
+  "wrong": [
+   "The theory is formed before any questions",
+   "The two steps are completely unrelated",
+   "Theories replace the need for information"
+  ],
+  "ex": "The details gathered while identifying the problem are what the technician uses to form a likely theory."
+ },
+ {
+  "q": "A gaming console won't read any discs, but downloaded games play normally.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The disc drive has a problem"
+  ],
+  "wrong": [
+   "The console's network adapter failed",
+   "The game controller's batteries are dead",
+   "The TV's HDMI port is damaged"
+  ],
+  "ex": "Downloaded games work, so the console and display are fine. The disc drive is the most likely problem."
+ },
+ {
+  "q": "A user's computer shows the wrong date and time every time it starts.\nWhich of the following are reasonable theories? (Choose two.)",
+  "correct": [
+   "The motherboard's CMOS battery is weak",
+   "The time zone setting is wrong"
+  ],
+  "wrong": [
+   "The mouse needs a fresh set of batteries",
+   "The printer driver is outdated",
+   "The monitor's cable is loose"
+  ],
+  "ex": "A weak CMOS battery can reset the clock at startup, and a wrong time zone shows the wrong time. The mouse, printer driver, and monitor cable don't affect the clock."
+ },
+ {
+  "q": "Several employees report that a shared spreadsheet shows \"file locked\" errors.\nWhich of the following is the MOST likely theory?",
+  "correct": [
+   "Another user has the file open for editing"
+  ],
+  "wrong": [
+   "Every employee's computer has failed",
+   "The file server has run out of electricity",
+   "All keyboards in the office are broken"
+  ],
+  "ex": "A \"file locked\" error usually means someone else has the file open, preventing others from editing it."
+ },
+ {
+  "q": "Which of the following is NOT a reason to question the obvious?",
+  "correct": [
+   "To skip the testing step entirely"
+  ],
+  "wrong": [
+   "To save time on simple problems",
+   "To avoid unneeded part replacements",
+   "To find common causes quickly"
+  ],
+  "ex": "Questioning the obvious saves time and avoids unnecessary repairs, but a theory still has to be tested."
+ },
+ {
+  "q": "A user plugs a USB flash drive into a computer, and nothing appears in File Explorer. The drive works on another computer.\nWhich of the following theories should the technician consider FIRST?",
+  "correct": [
+   "The USB port on the first computer"
+  ],
+  "wrong": [
+   "The flash drive's stored files are corrupt",
+   "The flash drive's chip has failed entirely",
+   "The other computer is the real problem"
+  ],
+  "ex": "The drive works elsewhere, so the drive is fine. The first computer's USB port or its settings are the most likely cause."
+ },
+ {
+  "q": "An employee's email client keeps asking for her password, even though she enters it correctly. She changed her password on the company website yesterday.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The email client has the old password saved"
+  ],
+  "wrong": [
+   "The email server has been permanently deleted",
+   "The employee's keyboard has a broken key",
+   "The employee's mailbox is over quota"
+  ],
+  "ex": "The problem began after the password change, so the email client likely still has the old password saved."
+ },
+ {
+  "q": "Which of the following describes a technician who starts with the simplest possible cause?",
+  "correct": [
+   "Questioning the obvious"
+  ],
+  "wrong": [
+   "Escalating the problem",
+   "Documenting findings",
+   "Verifying functionality"
+  ],
+  "ex": "Starting with the simplest, most common causes is what CompTIA calls questioning the obvious."
+ },
+ {
+  "q": "A user's laptop speakers produce a crackling sound.\nWhich of the following are reasonable theories to consider? (Choose two.)",
+  "correct": [
+   "The volume is set too high",
+   "The audio driver has a problem"
+  ],
+  "wrong": [
+   "The laptop's hard drive is full",
+   "The keyboard backlight is off",
+   "The Wi-Fi password was changed"
+  ],
+  "ex": "Very high volume can distort small speakers, and a driver problem can cause audio glitches. Disk space, keyboard lights, and Wi-Fi passwords don't affect sound quality."
+ },
+ {
+  "q": "A shop owner's card reader declines every card, including cards that work at other stores. The card reader's screen shows \"No connection.\"\nWhich of the following is the MOST likely theory?",
+  "correct": [
+   "The card reader has lost its connection"
+  ],
+  "wrong": [
+   "Every customer's card has been canceled",
+   "The register's monitor is too dim to read",
+   "The store's lights are interfering with it"
+  ],
+  "ex": "The \"No connection\" message and declined cards that work elsewhere point to a connection problem with the card reader."
+ },
+ {
+  "q": "A technician has formed three theories. Which should usually be tested FIRST?",
+  "correct": [
+   "The most likely and easiest to check"
+  ],
+  "wrong": [
+   "The one that costs the most money to repair",
+   "The one the user dislikes most",
+   "The least likely of the three"
+  ],
+  "ex": "Testing the most likely and simplest theory first resolves most problems quickly."
+ },
+ {
+  "q": "A user's monitor shows colors with a strong purple tint. The technician notices the video cable's connector has bent pins.\nWhich theory BEST explains the symptom?",
+  "correct": [
+   "The damaged cable is losing a color signal"
+  ],
+  "wrong": [
+   "The computer's power supply is failing slowly",
+   "The user's display driver needs a new license",
+   "The monitor's refresh rate is too high"
+  ],
+  "ex": "Bent pins in a video cable can drop one of the color signals, causing a strong tint."
+ },
+ {
+  "q": "A school's lab computers all show the wrong website when users type the school's portal address.\nWhich of the following is the BEST theory to investigate?",
+  "correct": [
+   "A network setting redirects users"
+  ],
+  "wrong": [
+   "Every computer's monitor is set to the wrong input",
+   "Every keyboard is typing the wrong letters",
+   "All the computers need larger hard drives"
+  ],
+  "ex": "Since all lab computers are affected, a shared network setting, such as DNS, is the most likely cause."
+ }
+]

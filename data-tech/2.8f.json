@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a LAN?",
+  "correct": [
+   "A network within one building or one site"
+  ],
+  "wrong": [
+   "A network that spans several different countries",
+   "A network linking cities over leased lines",
+   "A network that exists only in the cloud"
+  ],
+  "ex": "A local area network covers a small area, such as a home, office, or school."
+ },
+ {
+  "q": "A school connects 200 PCs, printers, and access points within one campus building.\nWhich type of network is this?",
+  "correct": [
+   "LAN"
+  ],
+  "wrong": [
+   "WAN",
+   "The internet",
+   "A satellite WAN link"
+  ],
+  "ex": "Networks within one building or campus are LANs."
+ },
+ {
+  "q": "Which of the following is the MOST common wired LAN technology?",
+  "correct": [
+   "Ethernet"
+  ],
+  "wrong": [
+   "Satellite links",
+   "Cellular data",
+   "DSL phone lines"
+  ],
+  "ex": "Ethernet over twisted-pair or fiber is the standard wired LAN technology."
+ },
+ {
+  "q": "Which of the following describes a WLAN?",
+  "correct": [
+   "A wireless local area network"
+  ],
+  "wrong": [
+   "A wide area network over fiber",
+   "A cellular network across a city",
+   "A satellite link to the internet"
+  ],
+  "ex": "A WLAN uses Wi-Fi to connect devices locally."
+ },
+ {
+  "q": "A student is listing typical LAN components.\nWhich are common in a LAN? (Choose two.)",
+  "correct": [
+   "Switches",
+   "Ethernet cables"
+  ],
+  "wrong": [
+   "Undersea fiber cables",
+   "Cell towers across cities",
+   "Geostationary satellites"
+  ],
+  "ex": "Switches and Ethernet cabling are core LAN components."
+ },
+ {
+  "q": "An office manager asks why file transfers between office PCs are much faster than downloads from the internet.\nWhich BEST explains this?",
+  "correct": [
+   "LANs usually have much higher local speeds"
+  ],
+  "wrong": [
+   "LAN traffic is always sent through satellites",
+   "Office PCs skip using any network cables",
+   "Internet traffic never leaves the local LAN"
+  ],
+  "ex": "LANs often run at 1 Gbps or more, while internet links are usually slower and shared."
+ },
+ {
+  "q": "Which of the following is a characteristic of a LAN?",
+  "correct": [
+   "It's owned and managed by the organization itself"
+  ],
+  "wrong": [
+   "It's leased from carriers around the world",
+   "It always spans multiple countries at once",
+   "It requires a satellite connection to work"
+  ],
+  "ex": "Organizations usually own and manage their own LAN equipment."
+ },
+ {
+  "q": "A home has a router, two laptops on Wi-Fi, a desktop on Ethernet, and a smart TV.\nWhich BEST describes this network?",
+  "correct": [
+   "A home LAN"
+  ],
+  "wrong": [
+   "A corporate WAN",
+   "A metro area network",
+   "The internet backbone"
+  ],
+  "ex": "A home network of local devices is a LAN."
+ },
+ {
+  "q": "Which of the following describes a typical LAN speed for modern wired Ethernet to a desktop?",
+  "correct": [
+   "1 Gbps"
+  ],
+  "wrong": [
+   "56 Kbps",
+   "1.5 Mbps",
+   "300 bps"
+  ],
+  "ex": "Gigabit Ethernet (1 Gbps) is common for desktops today."
+ },
+ {
+  "q": "A technician needs to connect a PC to the office LAN with a wired connection.\nWhich cable is MOST likely used?",
+  "correct": [
+   "Cat 6 twisted pair"
+  ],
+  "wrong": [
+   "RG-6 coaxial cable",
+   "RJ11 telephone cable",
+   "USB 3.0 Type-A cable"
+  ],
+  "ex": "Cat 5e/6 twisted-pair cables with RJ45 connectors are standard for Ethernet LANs."
+ },
+ {
+  "q": "A small business is planning its LAN.\nWhich choices are appropriate? (Choose two.)",
+  "correct": [
+   "A switch for wired PCs",
+   "An access point for Wi-Fi"
+  ],
+  "wrong": [
+   "Leased international lines",
+   "A satellite dish per PC",
+   "A cellular plan per printer"
+  ],
+  "ex": "Switches and APs connect local wired and wireless devices."
+ },
+ {
+  "q": "Which connector is MOST often used with Ethernet twisted-pair cables?",
+  "correct": [
+   "RJ45"
+  ],
+  "wrong": [
+   "RJ11",
+   "HDMI",
+   "VGA"
+  ],
+  "ex": "RJ45 is the standard Ethernet connector. RJ11 is for phone lines."
+ },
+ {
+  "q": "Two departments in the same building are on separate switches, and users can share files between them.\nWhich BEST describes the network?",
+  "correct": [
+   "One LAN with two switches"
+  ],
+  "wrong": [
+   "Two separate WANs",
+   "Two unrelated internet links",
+   "Two cellular hotspots"
+  ],
+  "ex": "Multiple switches can be part of the same LAN."
+ },
+ {
+  "q": "Which of the following describes the physical layout of a LAN where all devices connect to a central switch?",
+  "correct": [
+   "Star topology"
+  ],
+  "wrong": [
+   "Bus topology",
+   "Ring topology",
+   "Mesh topology"
+  ],
+  "ex": "Most modern LANs use a star topology with a central switch."
+ },
+ {
+  "q": "In a star topology LAN, one PC's cable is damaged.\nWhat will MOST likely happen?",
+  "correct": [
+   "Only the PC with the damaged cable loses its link"
+  ],
+  "wrong": [
+   "The whole LAN goes down for everyone",
+   "All of the office printers stop responding",
+   "The internet link shuts down for the office"
+  ],
+  "ex": "In a star topology, one cable failure affects only that device."
+ },
+ {
+  "q": "Which of the following is MOST likely the size of a LAN?",
+  "correct": [
+   "A single building or campus"
+  ],
+  "wrong": [
+   "Several connected countries",
+   "An entire continent's region",
+   "Many cities linked by carriers"
+  ],
+  "ex": "LANs cover small areas."
+ },
+ {
+  "q": "A technician is explaining LAN advantages.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Fast local file sharing",
+   "Shared printers"
+  ],
+  "wrong": [
+   "Covers entire countries",
+   "Requires a satellite link",
+   "Always uses cellular data"
+  ],
+  "ex": "LANs allow fast sharing of files and printers locally."
+ },
+ {
+  "q": "A user plugs her laptop into an Ethernet jack in a conference room and gets a 192.168.10.x address.\nWhich device MOST likely gave her the address?",
+  "correct": [
+   "A DHCP server on the LAN"
+  ],
+  "wrong": [
+   "The ISP's satellite uplink",
+   "A nearby cellular tower",
+   "The laptop's own BIOS settings"
+  ],
+  "ex": "DHCP servers or routers on the LAN assign local IP addresses."
+ },
+ {
+  "q": "Which of the following BEST describes Ethernet in a LAN?",
+  "correct": [
+   "A wired LAN standard"
+  ],
+  "wrong": [
+   "A cellular data standard",
+   "A satellite link standard",
+   "A printer cable standard"
+  ],
+  "ex": "Ethernet (IEEE 802.3) is the main wired LAN standard."
+ },
+ {
+  "q": "An office wants to separate its accounting PCs from other LAN traffic without buying separate switches.\nWhich feature should be used?",
+  "correct": [
+   "VLANs on managed switches"
+  ],
+  "wrong": [
+   "A second ISP connection",
+   "A satellite internet link",
+   "Bluetooth pairing"
+  ],
+  "ex": "VLANs create separate logical networks on the same switches."
+ },
+ {
+  "q": "Which of the following describes the maximum recommended length for a Cat 6 Ethernet run at 1 Gbps?",
+  "correct": [
+   "100 meters"
+  ],
+  "wrong": [
+   "10 meters",
+   "1,000 meters",
+   "10 kilometers"
+  ],
+  "ex": "Twisted-pair Ethernet runs are limited to about 100 meters."
+ },
+ {
+  "q": "A warehouse needs to connect two buildings 400 meters apart into one LAN.\nWhich cabling is BEST?",
+  "correct": [
+   "Fiber optic"
+  ],
+  "wrong": [
+   "Cat 6 copper",
+   "Phone cable",
+   "USB cable"
+  ],
+  "ex": "Fiber supports much longer runs than copper's 100-meter limit."
+ },
+ {
+  "q": "A school is upgrading its LAN.\nWhich upgrades MOST likely improve speed? (Choose two.)",
+  "correct": [
+   "Gigabit switches",
+   "Cat 6 cabling"
+  ],
+  "wrong": [
+   "Older hubs",
+   "Longer copper runs",
+   "Fewer access points"
+  ],
+  "ex": "Gigabit switches and better cabling raise LAN speeds."
+ },
+ {
+  "q": "Which of the following is NOT typically part of a LAN?",
+  "correct": [
+   "An undersea cable"
+  ],
+  "wrong": [
+   "A switch",
+   "An access point",
+   "An Ethernet cable"
+  ],
+  "ex": "Undersea cables connect continents as part of WANs and the internet."
+ },
+ {
+  "q": "A user's wired PC shows \"Network cable unplugged,\" but the cable is in place.\nWhich should be checked FIRST?",
+  "correct": [
+   "The cable and switch port"
+  ],
+  "wrong": [
+   "The ISP's service status",
+   "The router's DNS settings",
+   "The PC's display drivers"
+  ],
+  "ex": "A cable or port failure causes this message."
+ },
+ {
+  "q": "Which of the following describes a LAN party?",
+  "correct": [
+   "Gamers linking PCs locally"
+  ],
+  "wrong": [
+   "A shared cellular data plan",
+   "A satellite internet setup",
+   "A WAN link between countries"
+  ],
+  "ex": "A LAN party connects players' PCs on a local network."
+ },
+ {
+  "q": "An admin needs to know which switch port a PC is connected to in a large office.\nWhich documentation helps MOST?",
+  "correct": [
+   "A labeled network diagram"
+  ],
+  "wrong": [
+   "A list of user passwords",
+   "The printer's setup manual",
+   "The monitor's warranty card"
+  ],
+  "ex": "Labeled diagrams and patch panel records map ports to devices."
+ },
+ {
+  "q": "Which of the following describes a patch panel in a LAN wiring closet?",
+  "correct": [
+   "Where LAN cable runs end"
+  ],
+  "wrong": [
+   "A modem for cable internet",
+   "A Wi-Fi antenna on a roof",
+   "A firewall for a home network"
+  ],
+  "ex": "Patch panels organize cable runs in wiring closets."
+ },
+ {
+  "q": "A technician is describing a WLAN.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "It uses Wi-Fi radio signals",
+   "It uses access points"
+  ],
+  "wrong": [
+   "It always uses fiber to each device",
+   "It covers multiple countries",
+   "It requires RJ11 cables"
+  ],
+  "ex": "WLANs use Wi-Fi and access points."
+ },
+ {
+  "q": "A small office's LAN is slow, and the technician finds an old hub connecting all PCs.\nWhich is the BEST upgrade?",
+  "correct": [
+   "Replace it with a switch"
+  ],
+  "wrong": [
+   "Add another hub",
+   "Use longer patch cables",
+   "Disable the office Wi-Fi"
+  ],
+  "ex": "Switches send data only to the right port, reducing collisions and slowdowns."
+ },
+ {
+  "q": "Which of the following describes network media?",
+  "correct": [
+   "Cables or wireless signals that carry data"
+  ],
+  "wrong": [
+   "The software that is used to edit videos",
+   "The OS drivers for the network card",
+   "The apps that are used to send email"
+  ],
+  "ex": "Media include copper, fiber, and wireless signals."
+ },
+ {
+  "q": "A library wants patrons to use Wi-Fi without accessing staff computers on the same LAN.\nWhich is the BEST approach?",
+  "correct": [
+   "A separate guest network"
+  ],
+  "wrong": [
+   "One shared network for all",
+   "No password on staff PCs",
+   "Disable the network firewall"
+  ],
+  "ex": "Separating guest traffic protects internal systems."
+ },
+ {
+  "q": "Which of the following describes a crossover connection?",
+  "correct": [
+   "Two devices cabled directly"
+  ],
+  "wrong": [
+   "A satellite link to the ISP",
+   "A cellular link to a tower",
+   "A WAN link between two cities"
+  ],
+  "ex": "Directly cabling two devices creates a simple two-device LAN."
+ },
+ {
+  "q": "A student is comparing LAN and WAN.\nWhich describe a LAN? (Choose two.)",
+  "correct": [
+   "Small geographic area",
+   "Higher local speeds"
+  ],
+  "wrong": [
+   "Spans many countries",
+   "Leased from carriers",
+   "Requires undersea cables"
+  ],
+  "ex": "LANs are small and usually fast."
+ },
+ {
+  "q": "A teacher's classroom LAN has 30 PCs on one switch, but the switch only has 24 ports.\nWhich is the BEST fix?",
+  "correct": [
+   "Add a second switch"
+  ],
+  "wrong": [
+   "Add a second modem",
+   "Add a satellite dish",
+   "Add a cellular plan"
+  ],
+  "ex": "Connecting another switch adds ports."
+ },
+ {
+  "q": "Which of the following BEST describes an uplink?",
+  "correct": [
+   "A link between switches"
+  ],
+  "wrong": [
+   "A satellite in orbit",
+   "A cellular tower link",
+   "A user's PC patch cable"
+  ],
+  "ex": "Uplinks connect switches together or to a router."
+ },
+ {
+  "q": "A network technician wants to test whether a new Ethernet cable is wired correctly.\nWhich tool is BEST?",
+  "correct": [
+   "A cable tester"
+  ],
+  "wrong": [
+   "A multimeter for batteries",
+   "A loupe for screens",
+   "A label maker"
+  ],
+  "ex": "Cable testers check each wire pair for correct connections."
+ },
+ {
+  "q": "Which of the following is a benefit of wired LAN connections over Wi-Fi?",
+  "correct": [
+   "More stable connections"
+  ],
+  "wrong": [
+   "No cables are needed",
+   "Easier to use for phones",
+   "Works without any switch"
+  ],
+  "ex": "Wired connections are less affected by interference."
+ },
+ {
+  "q": "A business wants reliable LAN performance for its video editors.\nWhich choices are BEST? (Choose two.)",
+  "correct": [
+   "Wired Ethernet",
+   "Gigabit switches"
+  ],
+  "wrong": [
+   "Shared Wi-Fi only",
+   "Older network hubs",
+   "Long phone-line cables"
+  ],
+  "ex": "Wired gigabit connections give stable, fast performance."
+ },
+ {
+  "q": "A home user's smart TV buffers on Wi-Fi, and the router is in the next room.\nWhich change is MOST likely to help?",
+  "correct": [
+   "Connect it with Ethernet"
+  ],
+  "wrong": [
+   "Add more Bluetooth devices",
+   "Lower the TV's volume",
+   "Turn off the router"
+  ],
+  "ex": "A wired connection avoids Wi-Fi interference."
+ },
+ {
+  "q": "Which of the following describes a network interface card (NIC)?",
+  "correct": [
+   "Hardware for network access"
+  ],
+  "wrong": [
+   "Software that edits photos",
+   "A cable for video monitors",
+   "A device that stores shared files"
+  ],
+  "ex": "NICs provide wired or wireless network connections."
+ },
+ {
+  "q": "A new desktop has no wireless adapter, and there's no Ethernet jack nearby.\nWhich is the BEST quick solution?",
+  "correct": [
+   "A USB Wi-Fi adapter"
+  ],
+  "wrong": [
+   "A new HDMI monitor",
+   "A satellite internet dish",
+   "An RJ11 phone cable"
+  ],
+  "ex": "A USB Wi-Fi adapter adds wireless networking."
+ },
+ {
+  "q": "Which of the following describes a LAN's link to the internet?",
+  "correct": [
+   "A router and ISP connection"
+  ],
+  "wrong": [
+   "A switch by itself",
+   "A patch panel by itself",
+   "A shared network printer server"
+  ],
+  "ex": "The router connects the LAN to the ISP."
+ },
+ {
+  "q": "A technician is checking why a PC isn't on the LAN.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "Link lights on the NIC",
+   "The IP configuration"
+  ],
+  "wrong": [
+   "The monitor resolution",
+   "The printer toner",
+   "The browser cache"
+  ],
+  "ex": "Link lights and IP settings show whether the PC is connected."
+ },
+ {
+  "q": "A school's LAN covers three buildings on the same campus connected by fiber.\nWhich BEST describes it?",
+  "correct": [
+   "A campus LAN"
+  ],
+  "wrong": [
+   "A global WAN",
+   "A satellite network",
+   "A cellular network"
+  ],
+  "ex": "Networks across a campus are still LANs (sometimes called CANs)."
+ },
+ {
+  "q": "Which of the following is MOST likely used to connect devices in a home LAN wirelessly?",
+  "correct": [
+   "Wi-Fi"
+  ],
+  "wrong": [
+   "Fiber to each device",
+   "Satellite",
+   "DSL"
+  ],
+  "ex": "Wi-Fi connects devices wirelessly in a home LAN."
+ },
+ {
+  "q": "A small office has frequent LAN slowdowns at noon when everyone streams videos.\nWhich is the MOST likely cause?",
+  "correct": [
+   "High bandwidth use"
+  ],
+  "wrong": [
+   "Low printer toner levels",
+   "Outdated keyboard drivers",
+   "Monitors set too dim"
+  ],
+  "ex": "Many users streaming at once consume available bandwidth."
+ },
+ {
+  "q": "Which of the following describes a LAN?",
+  "correct": [
+   "Privately managed local network"
+  ],
+  "wrong": [
+   "A network managed by every country",
+   "The public internet",
+   "A cellular carrier's network"
+  ],
+  "ex": "LANs are local and managed privately."
+ },
+ {
+  "q": "A technician finds that two PCs on the same switch have different subnet settings and can't share files.\nWhich is the BEST fix?",
+  "correct": [
+   "Put the two PCs on the same subnet"
+  ],
+  "wrong": [
+   "Replace both of their Ethernet patch cables",
+   "Add a satellite link to the switch",
+   "Use cellular data on both PCs instead"
+  ],
+  "ex": "Devices need matching subnet settings to communicate on a LAN without routing."
+ },
+ {
+  "q": "Which of the following BEST describes a wiring closet?",
+  "correct": [
+   "A room that holds switches and cable runs"
+  ],
+  "wrong": [
+   "A room set aside for printing documents",
+   "A room used for storing spare laptops",
+   "A room for user help desk staff"
+  ],
+  "ex": "Wiring closets house switches, patch panels, and cabling."
+ }
+]

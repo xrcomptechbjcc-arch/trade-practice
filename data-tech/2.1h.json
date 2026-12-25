@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A flight school wants students to practice cockpit procedures in a fully computer-generated cockpit that surrounds their view.\nWhich of the following technologies BEST meets this need?",
+  "correct": [
+   "Virtual reality"
+  ],
+  "wrong": [
+   "Augmented reality glasses",
+   "An E Ink e-reader app",
+   "A network-attached storage device"
+  ],
+  "ex": "Virtual reality (VR) places users in a fully computer-generated environment, which suits immersive training simulations."
+ },
+ {
+  "q": "Which of the following BEST describes virtual reality?",
+  "correct": [
+   "A fully simulated environment that surrounds the user"
+  ],
+  "wrong": [
+   "Digital labels added to the real world",
+   "A small screen for reading digital books",
+   "A server that stores shared office files"
+  ],
+  "ex": "VR replaces the user's view with a computer-generated world. Adding digital labels to the real world is augmented reality."
+ },
+ {
+  "q": "A VR user feels dizzy and nauseous after using a headset for an hour.\nWhich of the following BEST describes this?",
+  "correct": [
+   "Motion sickness from VR"
+  ],
+  "wrong": [
+   "A failed network adapter",
+   "A full storage drive",
+   "An expired software license"
+  ],
+  "ex": "VR can cause motion sickness when what users see doesn't match what their body feels. Taking breaks helps."
+ },
+ {
+  "q": "A school is setting up a VR lab.\nWhich of the following are common VR system components? (Choose two.)",
+  "correct": [
+   "Head-mounted display",
+   "Motion controllers"
+  ],
+  "wrong": [
+   "A 3D-printed tabletop display",
+   "A large curved desktop monitor",
+   "A standard wireless keyboard set"
+  ],
+  "ex": "VR systems use a head-mounted display and handheld motion controllers that track the user's movements."
+ },
+ {
+  "q": "Which of the following components tracks a VR user's head movement?",
+  "correct": [
+   "Sensors in the headset"
+  ],
+  "wrong": [
+   "The PC's keyboard",
+   "The room's light switch",
+   "The network router"
+  ],
+  "ex": "Sensors such as gyroscopes, accelerometers, and cameras in the headset track head movement."
+ },
+ {
+  "q": "A VR headset connected to a PC shows choppy, laggy images during a demanding simulation.\nWhich of the following upgrades would MOST likely help?",
+  "correct": [
+   "A more powerful GPU"
+  ],
+  "wrong": [
+   "A larger mouse pad",
+   "A louder set of speakers",
+   "A longer keyboard cable"
+  ],
+  "ex": "VR requires high frame rates, so a stronger GPU helps render smooth images."
+ },
+ {
+  "q": "Which of the following is a key difference between a standalone VR headset and a PC-connected one?",
+  "correct": [
+   "A standalone headset has its own processor"
+  ],
+  "wrong": [
+   "A standalone headset needs a server rack",
+   "A PC headset has no display inside it",
+   "A PC headset never needs any graphics card"
+  ],
+  "ex": "Standalone headsets have built-in processors and batteries. PC-connected headsets use the computer's CPU and GPU."
+ },
+ {
+  "q": "A real estate company wants buyers in another state to \"walk through\" a house as if they were inside it.\nWhich technology BEST supports this?",
+  "correct": [
+   "VR tour"
+  ],
+  "wrong": [
+   "E-reader app",
+   "Fax machine",
+   "Label printer"
+  ],
+  "ex": "A VR tour lets buyers explore a 3D model or 360-degree capture of the house."
+ },
+ {
+  "q": "A VR user keeps bumping into furniture during games.\nWhich of the following should be set up?",
+  "correct": [
+   "A play-area boundary"
+  ],
+  "wrong": [
+   "A higher screen refresh rate",
+   "A faster wireless connection",
+   "A larger storage capacity"
+  ],
+  "ex": "VR systems let users set up a play-area boundary (guardian) that warns them before they reach obstacles."
+ },
+ {
+  "q": "Which of the following describes why VR headsets need high refresh rates?",
+  "correct": [
+   "To keep motion smooth and reduce sickness"
+  ],
+  "wrong": [
+   "To make the headset's battery last longer",
+   "To let the headset store more apps at once",
+   "To improve the quality of the headset's audio"
+  ],
+  "ex": "High refresh rates make motion look smooth and help reduce discomfort."
+ },
+ {
+  "q": "A hospital wants to use VR for staff training.\nWhich of the following are good uses? (Choose two.)",
+  "correct": [
+   "Practicing procedures safely",
+   "Simulating emergency scenarios"
+  ],
+  "wrong": [
+   "Storing patient records",
+   "Routing hospital network traffic",
+   "Printing patient wristbands"
+  ],
+  "ex": "VR can simulate procedures and emergencies so staff practice without risk."
+ },
+ {
+  "q": "A VR headset's image is blurry for one user, but clear for another.\nWhich of the following should the first user adjust?",
+  "correct": [
+   "The lens spacing and fit"
+  ],
+  "wrong": [
+   "The router's Wi-Fi channel",
+   "The computer's printer driver",
+   "The headset's battery chemistry"
+  ],
+  "ex": "Adjusting lens spacing (IPD) and the headset's fit improves clarity for different users."
+ },
+ {
+  "q": "Which of the following is MOST likely used to interact with objects in VR?",
+  "correct": [
+   "Handheld motion controllers"
+  ],
+  "wrong": [
+   "A standard desktop keyboard",
+   "A USB barcode scanner",
+   "A touchscreen stylus pen"
+  ],
+  "ex": "Motion controllers track hand movements and buttons for interacting in VR."
+ },
+ {
+  "q": "A company is choosing a VR headset for trade shows where there may be no computer nearby.\nWhich type is the BEST choice?",
+  "correct": [
+   "Standalone headset"
+  ],
+  "wrong": [
+   "PC-tethered headset",
+   "E-reader with a cover",
+   "Rack-mounted server"
+  ],
+  "ex": "Standalone headsets run on their own without a PC."
+ },
+ {
+  "q": "Which of the following is NOT a typical VR use?",
+  "correct": [
+   "Reading paperback books"
+  ],
+  "wrong": [
+   "Immersive gaming experiences",
+   "Flight and safety training simulations",
+   "Virtual tours of real places"
+  ],
+  "ex": "VR is used for gaming, training, and tours. Paperback books are physical, not VR."
+ },
+ {
+  "q": "Students sharing VR headsets in a school lab raise hygiene concerns.\nWhich of the following is the BEST practice?",
+  "correct": [
+   "Clean face pads between users"
+  ],
+  "wrong": [
+   "Share without cleaning to save time",
+   "Spray liquid inside the lenses",
+   "Store headsets in direct sunlight"
+  ],
+  "ex": "Cleaning face pads (and using covers) between users keeps shared headsets hygienic. Sunlight can damage the lenses."
+ },
+ {
+  "q": "A gamer is setting up a PC-connected VR headset.\nWhich of the following are MOST important PC requirements? (Choose two.)",
+  "correct": [
+   "A capable GPU",
+   "Compatible ports or wireless link"
+  ],
+  "wrong": [
+   "A high-capacity tape drive",
+   "A large-format printer",
+   "A second internal optical disc drive"
+  ],
+  "ex": "The PC needs a strong GPU and the right connection (such as USB-C/DisplayPort or a wireless link) for the headset."
+ },
+ {
+  "q": "A VR headset's lenses were left facing a sunny window and now have damaged spots on the display.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Sunlight focused through the lenses"
+  ],
+  "wrong": [
+   "A weak Wi-Fi signal near the window",
+   "Too many apps installed on the headset",
+   "An expired user account password"
+  ],
+  "ex": "Lenses can focus sunlight onto the display and damage it, so headsets should be kept out of direct sunlight."
+ },
+ {
+  "q": "Which of the following describes \"immersion\" in VR?",
+  "correct": [
+   "Feeling truly present inside a virtual world"
+  ],
+  "wrong": [
+   "Adding labels on top of the real world",
+   "Streaming video to a nearby TV screen",
+   "Syncing settings to a cloud account online"
+  ],
+  "ex": "Immersion is the sense of being inside the virtual environment."
+ },
+ {
+  "q": "A manufacturing company wants employees to practice operating dangerous machinery without risk of injury.\nWhich technology is the BEST fit?",
+  "correct": [
+   "VR simulation"
+  ],
+  "wrong": [
+   "A label printer",
+   "An e-reader",
+   "A fax machine"
+  ],
+  "ex": "VR simulations let employees practice safely before using real machinery."
+ },
+ {
+  "q": "Which of the following is MOST likely required for a wireless VR headset?",
+  "correct": [
+   "A rechargeable battery"
+  ],
+  "wrong": [
+   "A wired HDMI cable to the TV",
+   "A separate desktop power supply",
+   "An external optical disc drive"
+  ],
+  "ex": "Wireless headsets run on rechargeable batteries."
+ },
+ {
+  "q": "A VR user reports that controller tracking is jumpy in a room with bright windows and mirrors.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Reflections or mirrors confusing the headset's tracking"
+  ],
+  "wrong": [
+   "A full storage drive on the headset",
+   "Outdated firmware installed on the home router",
+   "A low battery in the user's phone"
+  ],
+  "ex": "Tracking cameras can be confused by reflections and very bright light."
+ },
+ {
+  "q": "A museum wants to offer VR experiences to visitors.\nWhich of the following should the museum plan for? (Choose two.)",
+  "correct": [
+   "Safe play space for each visitor",
+   "Cleaning between visitors"
+  ],
+  "wrong": [
+   "Extra rack space for servers",
+   "High-speed printers for tickets",
+   "Large monitors for every visitor"
+  ],
+  "ex": "Visitors need a safe space to move, and shared headsets need cleaning between uses."
+ },
+ {
+  "q": "A teacher wants students to \"visit\" ancient Rome in a fully simulated 3D environment.\nWhich of the following technologies is BEST?",
+  "correct": [
+   "Virtual reality"
+  ],
+  "wrong": [
+   "Augmented reality",
+   "E Ink display",
+   "Label printing"
+  ],
+  "ex": "VR creates a fully simulated environment like ancient Rome. AR adds digital content to the real world."
+ },
+ {
+  "q": "Which of the following BEST describes the display in a VR headset?",
+  "correct": [
+   "Screens close to the eyes"
+  ],
+  "wrong": [
+   "A projector aimed at a wall",
+   "An E Ink panel for reading",
+   "A large TV across the room"
+  ],
+  "ex": "VR headsets place small screens close to each eye, with lenses to create a wide view."
+ },
+ {
+  "q": "A VR headset won't connect to its companion phone app for setup.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "Bluetooth and Wi-Fi on the phone"
+  ],
+  "wrong": [
+   "The phone's camera resolution setting",
+   "The phone's ringtone and alert volume",
+   "The phone's screen brightness level"
+  ],
+  "ex": "Setup apps usually use Bluetooth and Wi-Fi to connect to headsets."
+ },
+ {
+  "q": "Which of the following describes a common health guideline for VR use?",
+  "correct": [
+   "Take regular breaks"
+  ],
+  "wrong": [
+   "Use it for hours without rest",
+   "Use it while walking outdoors",
+   "Use it while driving a car"
+  ],
+  "ex": "Taking regular breaks reduces eye strain and motion sickness."
+ },
+ {
+  "q": "A company is comparing VR and AR for training technicians on real equipment in the field.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "VR replaces the user's view",
+   "AR overlays the real world"
+  ],
+  "wrong": [
+   "VR shows the real room clearly",
+   "AR blocks the real world out",
+   "Both are only for reading books"
+  ],
+  "ex": "VR replaces what you see with a virtual world. AR keeps the real world visible and adds digital content to it."
+ },
+ {
+  "q": "A VR training app runs at a low frame rate on a standalone headset, but runs smoothly on a powerful PC headset.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The standalone headset has less processing power"
+  ],
+  "wrong": [
+   "The PC headset has an E Ink screen",
+   "The standalone headset has a faster GPU",
+   "The PC headset needs no software at all"
+  ],
+  "ex": "Standalone headsets use mobile processors that are less powerful than desktop GPUs."
+ },
+ {
+  "q": "Which of the following describes a 360-degree video?",
+  "correct": [
+   "Video you can look around in"
+  ],
+  "wrong": [
+   "A video that loops forever",
+   "Video recorded at 360 frames per second",
+   "Video shown on a curved TV only"
+  ],
+  "ex": "360-degree videos let viewers look in any direction, often with a VR headset."
+ },
+ {
+  "q": "A user wears glasses and finds her VR headset uncomfortable.\nWhich of the following would BEST help?",
+  "correct": [
+   "A glasses spacer or lens inserts"
+  ],
+  "wrong": [
+   "A higher refresh rate setting",
+   "A faster wireless network router",
+   "A larger battery pack for the headset"
+  ],
+  "ex": "Spacers or prescription lens inserts make headsets more comfortable for people who wear glasses."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause VR controllers to stop tracking?",
+  "correct": [
+   "Dead batteries"
+  ],
+  "wrong": [
+   "A low headset volume",
+   "Too many apps installed",
+   "A dim room light"
+  ],
+  "ex": "Controllers need power to send tracking and button data."
+ },
+ {
+  "q": "A company wants employees in different cities to meet together in a shared virtual room.\nWhich of the following BEST supports this?",
+  "correct": [
+   "VR collaboration apps"
+  ],
+  "wrong": [
+   "Shared online spreadsheets",
+   "Standard voice-only phone calls",
+   "Email threads with attachments"
+  ],
+  "ex": "VR collaboration apps let remote users meet as avatars in a shared virtual space."
+ },
+ {
+  "q": "A technician is preparing VR headsets for a public event.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Fully charge the headsets",
+   "Install app updates beforehand"
+  ],
+  "wrong": [
+   "Turn off all play-area boundaries",
+   "Store the headsets in direct sunlight",
+   "Share one controller for every headset"
+  ],
+  "ex": "Charging and updating ahead of time prevents delays during the event."
+ },
+ {
+  "q": "A VR headset displays \"Tracking lost\" in a dark room.\nWhich of the following should the user do?",
+  "correct": [
+   "Turn on more room lighting"
+  ],
+  "wrong": [
+   "Turn off all of the room lights",
+   "Restart the home internet router",
+   "Delete and reinstall the VR app"
+  ],
+  "ex": "Inside-out tracking cameras need some light to see the room."
+ },
+ {
+  "q": "Which of the following describes \"inside-out tracking\" in VR?",
+  "correct": [
+   "Cameras on the headset track position"
+  ],
+  "wrong": [
+   "External base stations track the headset",
+   "The user enters their position manually",
+   "The headset uses GPS satellites indoors"
+  ],
+  "ex": "Inside-out tracking uses cameras on the headset itself, so no external sensors are needed."
+ },
+ {
+  "q": "A gaming VR headset connected by cable keeps disconnecting when the user turns quickly.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A loose or strained cable between headset and PC"
+  ],
+  "wrong": [
+   "A weak cellular signal in the room",
+   "Not enough free storage on the PC",
+   "An outdated web browser on the PC"
+  ],
+  "ex": "Quick turns can tug on the cable, loosening or damaging the connection."
+ },
+ {
+  "q": "Which of the following BEST describes why VR is useful for training?",
+  "correct": [
+   "It allows safe, realistic practice"
+  ],
+  "wrong": [
+   "It replaces all classroom teaching",
+   "It removes the need for any trainers",
+   "It works without any hardware"
+  ],
+  "ex": "VR lets learners practice realistic scenarios safely and repeatedly."
+ },
+ {
+  "q": "A school's VR headsets need app updates, but students are using them all day.\nWhen is the BEST time to update them?",
+  "correct": [
+   "After school hours"
+  ],
+  "wrong": [
+   "During a VR lesson",
+   "While students wear them",
+   "Never update them"
+  ],
+  "ex": "Updating after hours avoids interrupting lessons."
+ },
+ {
+  "q": "A user is setting up a VR play area at home.\nWhich of the following should be done? (Choose two.)",
+  "correct": [
+   "Clear furniture and obstacles",
+   "Set a play boundary in the software"
+  ],
+  "wrong": [
+   "Play near the stairs for more room",
+   "Turn off all of the lights in the room",
+   "Wrap the cable around a chair leg"
+  ],
+  "ex": "A clear space and a boundary help prevent injuries."
+ },
+ {
+  "q": "A VR user's audio is silent in the headset, though visuals work.\nWhich should be checked FIRST?",
+  "correct": [
+   "The headset's volume settings"
+  ],
+  "wrong": [
+   "The headset's lens spacing adjustment",
+   "The PC's display resolution setting",
+   "The router's wireless channel setting"
+  ],
+  "ex": "Questioning the obvious, check the volume and audio output settings."
+ },
+ {
+  "q": "Which of the following is MOST likely to be a VR system's input?",
+  "correct": [
+   "Hand controller movements"
+  ],
+  "wrong": [
+   "Images shown on the lens displays",
+   "Sound played through the headphones",
+   "Vibration felt in the controllers"
+  ],
+  "ex": "Controller movements and buttons are VR inputs."
+ },
+ {
+  "q": "A VR fitness app tracks a user's movements during a workout.\nWhich components MOST likely provide this data?",
+  "correct": [
+   "Headset and controller sensors"
+  ],
+  "wrong": [
+   "The user's printer and scanner",
+   "The room's light switch",
+   "The home's water meter"
+  ],
+  "ex": "Sensors in the headset and controllers track movement."
+ },
+ {
+  "q": "Which of the following describes \"field of view\" in VR?",
+  "correct": [
+   "How wide the visible area of the view is"
+  ],
+  "wrong": [
+   "How much the headset weighs on the head",
+   "How long the battery lasts on one charge",
+   "How many frames are shown each second"
+  ],
+  "ex": "Field of view is how much of the virtual world the user can see at once."
+ },
+ {
+  "q": "A VR arcade wants to limit how long each customer plays.\nWhich of the following BEST supports this?",
+  "correct": [
+   "Session timers in the software"
+  ],
+  "wrong": [
+   "Removing the headset lenses",
+   "Turning off the building's power",
+   "Blocking the arcade's entrance"
+  ],
+  "ex": "Session timers control how long each customer can play."
+ },
+ {
+  "q": "Which of the following describes a VR \"avatar\"?",
+  "correct": [
+   "A user's virtual character"
+  ],
+  "wrong": [
+   "A headset's power cable",
+   "A controller's battery cover",
+   "A server's rack rail"
+  ],
+  "ex": "An avatar represents the user inside the virtual world."
+ },
+ {
+  "q": "A VR headset is very warm after long use, and the app warns about temperature.\nWhich of the following should the user do?",
+  "correct": [
+   "Stop and let it cool"
+  ],
+  "wrong": [
+   "Cover the vents with tape",
+   "Keep playing at full speed",
+   "Put it in a closed bag"
+  ],
+  "ex": "Letting the headset cool prevents overheating and protects its components."
+ },
+ {
+  "q": "A company is choosing between standalone and PC-tethered VR for a design team with powerful workstations.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Tethered VR can use the workstation's GPU",
+   "Standalone VR is easier to move around"
+  ],
+  "wrong": [
+   "Standalone VR always has the best graphics",
+   "Tethered VR never needs any cable or link",
+   "Both types require an external monitor"
+  ],
+  "ex": "Tethered VR uses the workstation's powerful GPU, while standalone headsets are more portable."
+ },
+ {
+  "q": "A teacher wants to show the rest of the class what a student sees in a VR headset.\nWhich feature should she use?",
+  "correct": [
+   "Casting the VR view to a screen"
+  ],
+  "wrong": [
+   "Printing the VR view on paper",
+   "Saving the view to a tape drive",
+   "Faxing the view to the office"
+  ],
+  "ex": "Many VR headsets can cast their view to a TV or computer screen."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason VR headsets have adjustable straps?",
+  "correct": [
+   "Comfort and a stable fit"
+  ],
+  "wrong": [
+   "Faster wireless network speeds",
+   "More storage space for apps",
+   "Better sound from the speakers"
+  ],
+  "ex": "Straps keep the headset secure and comfortable during movement."
+ }
+]

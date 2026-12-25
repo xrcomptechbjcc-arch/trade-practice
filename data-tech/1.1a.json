@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A warehouse worker scans a pallet label, and the item count appears in the inventory system a moment later.\nWhich of the following computing functions does the scanner perform in this process?",
+  "correct": [
+   "Input"
+  ],
+  "wrong": [
+   "Output",
+   "Storage",
+   "Processing"
+  ],
+  "ex": "The scanner captures data from the label and sends it into the computer, which is input. The system then processes and stores the count, and shows it on screen as output."
+ },
+ {
+  "q": "A user reports that nothing happens when she types, although the screen shows her open document normally and the mouse pointer moves.\nWhich of the following is the MOST likely area of the problem?",
+  "correct": [
+   "Keyboard input"
+  ],
+  "wrong": [
+   "Display output",
+   "Mouse input",
+   "File storage"
+  ],
+  "ex": "The display and mouse both work, so the fault is limited to the keyboard, an input device. Nothing suggests a storage problem, since the document is open on screen."
+ },
+ {
+  "q": "Which of the following BEST describes input in the context of computing?",
+  "correct": [
+   "Data a computer receives to work with"
+  ],
+  "wrong": [
+   "Results a computer presents to a user",
+   "Data a computer keeps for later use",
+   "Calculations that a computer performs on data"
+  ],
+  "ex": "Input is any data or instruction the computer receives, from a person, a device, or another system. Presenting results is output, keeping data is storage, and calculating is processing."
+ },
+ {
+  "q": "A smart thermostat reads the room temperature every minute and turns on the heat when the room drops below 68°F (20°C).\nWhich of the following provides the input in this system?",
+  "correct": [
+   "The temperature sensor"
+  ],
+  "wrong": [
+   "The heating system",
+   "The thermostat's display",
+   "The thermostat's memory"
+  ],
+  "ex": "The temperature sensor collects data about the room and feeds it to the thermostat, so it is the input. The heater responds to a command (output), the display shows information (output), and memory holds data (storage)."
+ },
+ {
+  "q": "A loan officer fills in a customer's name, income, and address on an online application form and clicks Submit.\nWhich of the following steps does typing the information into the form represent?",
+  "correct": [
+   "Input"
+  ],
+  "wrong": [
+   "Output",
+   "Processing",
+   "Storage"
+  ],
+  "ex": "Entering data into a form is input. The system then processes the application, stores the record, and may show a confirmation as output."
+ },
+ {
+  "q": "A school is buying equipment for a new computer lab.\nWhich of the following devices are input devices? (Choose two.)",
+  "correct": [
+   "Webcam",
+   "Microphone"
+  ],
+  "wrong": [
+   "Projector",
+   "Desktop speakers",
+   "Printer"
+  ],
+  "ex": "A webcam captures video and a microphone captures sound, and both send that data into the computer. Projectors, speakers, and printers present data from the computer, so they are output devices."
+ },
+ {
+  "q": "A graphic artist wants to sketch directly into design software with natural pen strokes rather than a mouse.\nWhich of the following devices would BEST meet this need?",
+  "correct": [
+   "Graphics tablet"
+  ],
+  "wrong": [
+   "Wireless trackball",
+   "Touchpad",
+   "Scanner"
+  ],
+  "ex": "A graphics tablet with a stylus captures pressure-sensitive pen strokes, which suits hand drawing. A trackball and touchpad are pointing devices that are hard to draw with, and a scanner only captures existing paper images."
+ },
+ {
+  "q": "A cashier at a grocery store scans each item's barcode instead of typing in product numbers.\nWhich of the following is the PRIMARY benefit of this input method?",
+  "correct": [
+   "Faster, more accurate data entry"
+  ],
+  "wrong": [
+   "Higher-quality printed receipts",
+   "More storage space on the register",
+   "Quicker processing by the CPU"
+  ],
+  "ex": "Barcode scanners enter product data quickly and avoid typing mistakes. They don't change receipt quality, storage capacity, or how fast the CPU processes data."
+ },
+ {
+  "q": "Which of the following devices is used ONLY for input?",
+  "correct": [
+   "Keyboard"
+  ],
+  "wrong": [
+   "Touchscreen",
+   "Multifunction printer",
+   "Headset with microphone"
+  ],
+  "ex": "A keyboard only sends data into the computer. A touchscreen is both input and output, a multifunction printer both scans and prints, and a headset has both a microphone and speakers."
+ },
+ {
+  "q": "An employee unlocks his laptop by placing his finger on a small sensor beside the keyboard.\nWhich of the following types of input is the employee using?",
+  "correct": [
+   "Biometric input"
+  ],
+  "wrong": [
+   "Optical output",
+   "Magnetic storage",
+   "Audio input"
+  ],
+  "ex": "A fingerprint reader captures a physical characteristic of the user, which is biometric input. It is not output, does not store data magnetically, and does not capture sound."
+ },
+ {
+  "q": "A video conference participant can hear everyone else, but the others cannot hear her. Her speakers work normally.\nWhich of the following should the technician check FIRST?",
+  "correct": [
+   "The microphone input settings"
+  ],
+  "wrong": [
+   "The speaker volume level",
+   "The monitor's resolution",
+   "The free space on the hard drive"
+  ],
+  "ex": "The others can't hear her, which points to her audio input, the microphone. Her speakers (output) work, and display resolution and disk space have nothing to do with sending audio."
+ },
+ {
+  "q": "A library wants to turn thousands of printed historical newspapers into digital files that researchers can search.\nWhich of the following input devices is BEST suited to this task?",
+  "correct": [
+   "Document scanner"
+  ],
+  "wrong": [
+   "Digital projector",
+   "Graphics tablet",
+   "Laser printer"
+  ],
+  "ex": "A document scanner captures printed pages as digital images, and OCR software can then make the text searchable. A projector and printer are output devices, and a graphics tablet is for drawing."
+ },
+ {
+  "q": "A delivery driver asks a customer to sign on a handheld device's screen to confirm a package was received.\nWhich of the following BEST describes the role of the screen when the customer signs?",
+  "correct": [
+   "It acts as an input device for the signature"
+  ],
+  "wrong": [
+   "It acts only as an output device",
+   "It acts as a storage device for files",
+   "It acts as a processing device for data"
+  ],
+  "ex": "When the customer writes on it, the touchscreen captures that input. It can also display output, but while capturing the signature its role is input."
+ },
+ {
+  "q": "Which of the following is an example of input that comes from another computer system rather than a person?",
+  "correct": [
+   "A weather feed downloaded by an app"
+  ],
+  "wrong": [
+   "A user clicking a menu with a mouse",
+   "A user speaking a voice command aloud",
+   "A user typing a query into a search box"
+  ],
+  "ex": "Data a program receives automatically from another system, such as a weather service feed, is also input. The other choices are all input entered by a person."
+ },
+ {
+  "q": "A gamer's character in a racing game keeps steering to the left even when he is not touching the controller.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A faulty input device"
+  ],
+  "wrong": [
+   "A failing output device",
+   "A full storage drive",
+   "A slow graphics display"
+  ],
+  "ex": "Unwanted movement without user action suggests the controller, an input device, is sending false signals, such as from a drifting joystick. A display or storage problem wouldn't cause steering on its own."
+ },
+ {
+  "q": "A help desk technician is setting up a new workstation for a podcast producer.\nWhich of the following devices will provide input to the workstation? (Choose two.)",
+  "correct": [
+   "USB microphone",
+   "Mouse"
+  ],
+  "wrong": [
+   "Studio monitors",
+   "Headphones",
+   "Display"
+  ],
+  "ex": "A microphone and a mouse send data into the computer. Studio monitors (speakers), headphones, and the display all present output."
+ },
+ {
+  "q": "A hospital uses wristband scanners so nurses can identify a patient before giving medication.\nWhich of the following BEST describes what happens when the nurse scans the wristband?",
+  "correct": [
+   "Patient data is input to the system"
+  ],
+  "wrong": [
+   "Patient data is output to a printer",
+   "Patient data is erased from the storage",
+   "Patient data is processed by the band"
+  ],
+  "ex": "Scanning the wristband sends the patient's identifier into the computer system, which is input. The band itself does not process data, and nothing is printed or erased."
+ },
+ {
+  "q": "A user can type normally, but every capital letter appears as lowercase unless she holds Shift. She suspects the computer is broken.\nWhich of the following should the technician check FIRST?",
+  "correct": [
+   "Whether Caps Lock is turned off on the keyboard"
+  ],
+  "wrong": [
+   "Whether the monitor needs replacing",
+   "Whether the hard drive is failing",
+   "Whether the printer driver is current"
+  ],
+  "ex": "Questioning the obvious first, the technician should check the Caps Lock key, which controls keyboard input. A monitor, hard drive, or printer driver wouldn't affect how letters are typed."
+ },
+ {
+  "q": "Which of the following devices converts sound waves into digital data a computer can use?",
+  "correct": [
+   "Microphone"
+  ],
+  "wrong": [
+   "Speaker",
+   "Sound card output",
+   "Headphones"
+  ],
+  "ex": "A microphone captures sound and the computer converts it into digital input. Speakers, headphones, and sound card output turn digital data back into sound, which is output."
+ },
+ {
+  "q": "A parking garage uses a camera to read license plates as cars enter, then opens the gate for registered vehicles.\nWhich of the following provides the input in this system?",
+  "correct": [
+   "The camera"
+  ],
+  "wrong": [
+   "The gate motor",
+   "The ticket printer",
+   "The status display"
+  ],
+  "ex": "The camera captures images of license plates and sends them into the system, which is input. The gate motor, ticket printer, and display all carry out or show results, so they are output."
+ },
+ {
+  "q": "A teacher wants students to answer multiple-choice questions in class by pressing buttons on handheld devices, with results collected on her laptop.\nWhich of the following describes the handheld devices?",
+  "correct": [
+   "Input devices"
+  ],
+  "wrong": [
+   "Output devices",
+   "Storage devices",
+   "Processing devices"
+  ],
+  "ex": "The clickers send each student's answer into the teacher's computer, so they are input devices. The laptop then processes and displays the results."
+ },
+ {
+  "q": "An accountant reports that numbers he types on his laptop's built-in number keys come out as arrows and page movements instead.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The Num Lock key on the keyboard is turned off"
+  ],
+  "wrong": [
+   "The laptop's display driver is out of date",
+   "The laptop's hard drive is almost full",
+   "The printer is set as the default device"
+  ],
+  "ex": "With Num Lock off, the number keys switch to navigation functions, which changes the keyboard input. Display drivers, disk space, and the default printer don't affect what the keys send."
+ },
+ {
+  "q": "Which of the following is an example of automated input with no person entering the data?",
+  "correct": [
+   "A sensor reporting factory temperature"
+  ],
+  "wrong": [
+   "A clerk typing a customer order into a form",
+   "A student clicking an answer button",
+   "A user dictating a text message"
+  ],
+  "ex": "A sensor that sends readings on its own is automated input. The other choices all involve a person entering data."
+ },
+ {
+  "q": "A city installs smart traffic lights that adjust their timing based on current traffic.\nWhich of the following would MOST likely provide input to the traffic light controller? (Choose two.)",
+  "correct": [
+   "Road vehicle sensors",
+   "Traffic cameras"
+  ],
+  "wrong": [
+   "Signal light bulbs",
+   "Crosswalk speakers",
+   "Overhead message signs"
+  ],
+  "ex": "Vehicle sensors and cameras collect data about traffic and send it to the controller. The lights, speakers, and message signs all present output."
+ },
+ {
+  "q": "A user with limited hand mobility needs to write long emails without using a keyboard.\nWhich of the following input methods would BEST help this user?",
+  "correct": [
+   "Speech-to-text dictation"
+  ],
+  "wrong": [
+   "A larger computer monitor",
+   "A higher-quality printer",
+   "An external hard drive"
+  ],
+  "ex": "Speech-to-text software turns spoken words into typed text, giving the user another way to enter input. A monitor and printer are output devices, and a hard drive is storage."
+ },
+ {
+  "q": "A new wireless mouse moves the pointer in short jumps instead of smoothly. The batteries are new and the computer is otherwise working normally.\nWhich of the following should the technician check NEXT?",
+  "correct": [
+   "The surface the mouse is used on"
+  ],
+  "wrong": [
+   "The monitor's refresh settings",
+   "The amount of free disk space",
+   "The printer's network connection"
+  ],
+  "ex": "Optical mice can't track well on glossy, glass, or patterned surfaces, which makes the pointer jump. The batteries are already ruled out, and the display, disk, and printer don't affect mouse input."
+ },
+ {
+  "q": "A retail store wants customers to pay by tapping their phones at the checkout terminal.\nWhich of the following input technologies does the terminal need?",
+  "correct": [
+   "NFC reader"
+  ],
+  "wrong": [
+   "Laser printer",
+   "Optical drive",
+   "HDMI port"
+  ],
+  "ex": "Tap-to-pay uses near-field communication (NFC), so the terminal needs an NFC reader to receive payment data. A printer and HDMI port provide output, and an optical drive reads discs."
+ },
+ {
+  "q": "Which of the following devices can act as both an input device and an output device?",
+  "correct": [
+   "Touchscreen"
+  ],
+  "wrong": [
+   "Keyboard",
+   "Projector",
+   "Flatbed scanner"
+  ],
+  "ex": "A touchscreen displays information (output) and accepts touches (input). A keyboard and scanner are input only, and a projector is output only."
+ },
+ {
+  "q": "A shipping company's mobile app lets drivers photograph damaged packages and upload the photos to a claims system.\nWhich of the following components on the phone captures the input?",
+  "correct": [
+   "The built-in camera"
+  ],
+  "wrong": [
+   "The phone's speaker",
+   "The phone's display",
+   "The phone's battery"
+  ],
+  "ex": "The camera captures the photo and sends it into the phone as input. The speaker and display present output, and the battery provides power."
+ },
+ {
+  "q": "Students in a computer lab report that keyboard keys stick and some letters repeat. The lab is near a snack area.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Debris or spilled liquid inside the keyboards"
+  ],
+  "wrong": [
+   "Overheating of the monitors attached to the PCs",
+   "Damaged ink cartridges in the lab printers",
+   "Full hard drives on the lab's PCs"
+  ],
+  "ex": "Food crumbs and spills commonly make keys stick or repeat, which affects keyboard input. Monitors, printers, and hard drives aren't related to how the keys respond."
+ },
+ {
+  "q": "A manager asks which items in an online shopping process count as input to the store's system.\nWhich of the following are examples of input? (Choose two.)",
+  "correct": [
+   "The customer entering a shipping address",
+   "The customer selecting a product size"
+  ],
+  "wrong": [
+   "The order confirmation email the customer gets",
+   "The printed packing slip",
+   "The on-screen order total"
+  ],
+  "ex": "Entering an address and choosing a size both send data into the system. The confirmation email, packing slip, and order total are results the system produces, so they are output."
+ },
+ {
+  "q": "A medical office replaces paper sign-in sheets with a tablet where patients enter their information.\nWhich of the following BEST describes the tablet's main role at check-in?",
+  "correct": [
+   "Collecting input from patients"
+  ],
+  "wrong": [
+   "Printing output for the staff",
+   "Storing backups of records",
+   "Processing patients' insurance claims"
+  ],
+  "ex": "Patients enter their information on the tablet, so its main role is to collect input. Storage, printing, and claims processing happen elsewhere in the system."
+ },
+ {
+  "q": "A barcode scanner, a microphone, and a webcam have which of the following in common?",
+  "correct": [
+   "They are all input devices"
+  ],
+  "wrong": [
+   "They are all output devices",
+   "They are all storage devices",
+   "They all connect only by HDMI"
+  ],
+  "ex": "Each device captures data from the outside world and sends it into the computer, which makes them input devices. They don't display results or store data, and they don't connect by HDMI."
+ },
+ {
+  "q": "An office worker presses keys on her wireless keyboard, but nothing appears on screen. The keyboard's indicator light is off.\nWhich of the following should she check FIRST?",
+  "correct": [
+   "The keyboard's batteries"
+  ],
+  "wrong": [
+   "The monitor's power cable",
+   "The printer's paper tray",
+   "The computer's free disk space"
+  ],
+  "ex": "A dark indicator light suggests the wireless keyboard has no power, so the batteries are the first thing to check. The other items don't affect keyboard input."
+ },
+ {
+  "q": "A fitness tracker counts a user's steps and measures heart rate throughout the day, then syncs the data to a phone app.\nWhich of the following parts of the tracker provide input?",
+  "correct": [
+   "Its motion and heart-rate sensors"
+  ],
+  "wrong": [
+   "Its vibration alerts and reminders",
+   "Its display screen",
+   "Its charging cable"
+  ],
+  "ex": "The motion and heart-rate sensors collect data from the user's body and movement, which is input. Vibration alerts and the screen are output, and the cable provides power."
+ },
+ {
+  "q": "A data entry clerk processes hundreds of paper invoices each day by typing every field into a database. Errors are common.\nWhich of the following would BEST reduce input errors?",
+  "correct": [
+   "Scanning invoices with OCR"
+  ],
+  "wrong": [
+   "Buying a larger monitor",
+   "Adding more RAM to the PC",
+   "Printing invoices in color"
+  ],
+  "ex": "Scanning with optical character recognition (OCR) reads the text automatically, which reduces typing mistakes. A larger monitor, more RAM, or color printing doesn't change how data is entered."
+ },
+ {
+  "q": "Which of the following is an input device that is often used in place of a mouse on laptops?",
+  "correct": [
+   "Touchpad"
+  ],
+  "wrong": [
+   "Webcam",
+   "Speaker",
+   "Docking station"
+  ],
+  "ex": "A touchpad (trackpad) is a built-in pointing device used in place of a mouse. A webcam captures video, a speaker is output, and a docking station adds ports."
+ },
+ {
+  "q": "A technician is troubleshooting a smart doorbell that is not recording visitors.\nWhich of the following components provide the doorbell's input? (Choose two.)",
+  "correct": [
+   "The camera",
+   "The motion sensor"
+  ],
+  "wrong": [
+   "The chime speaker",
+   "The status light",
+   "The phone alert"
+  ],
+  "ex": "The camera and the motion sensor capture data about visitors, so they are inputs. The chime, status light, and phone alerts present output."
+ },
+ {
+  "q": "An airline kiosk asks travelers to scan their passport photo page before printing a boarding pass.\nWhich of the following steps is input?",
+  "correct": [
+   "Scanning the passport"
+  ],
+  "wrong": [
+   "Printing the boarding pass",
+   "Showing seat options",
+   "Saving the check-in record"
+  ],
+  "ex": "Scanning the passport sends data into the kiosk, which is input. Printing the pass and showing seats are output, and saving the record is storage."
+ },
+ {
+  "q": "A designer uses a stylus on her tablet, but only some strokes appear in the drawing app. The stylus was recently dropped.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The stylus is damaged"
+  ],
+  "wrong": [
+   "The app's file is too large",
+   "The tablet's speaker is broken",
+   "The tablet's storage is full"
+  ],
+  "ex": "The stylus is the input device, and a recent drop makes damage the most likely cause of missed strokes. File size, speakers, and brightness don't affect how pen input is captured."
+ },
+ {
+  "q": "Which of the following BEST describes a voice assistant on a smart speaker?",
+  "correct": [
+   "It takes voice input and gives audio output"
+  ],
+  "wrong": [
+   "It only takes input from a keyboard",
+   "It only stores music files on its own drive",
+   "It only displays results on a screen"
+  ],
+  "ex": "A smart speaker uses its microphones to receive spoken commands (input) and its speaker to respond (output). It doesn't need a keyboard or screen, and it isn't only for storing music."
+ },
+ {
+  "q": "A factory installs a sensor on a conveyor belt that counts every product that passes by and sends the count to a dashboard.\nWhich of the following BEST describes the sensor's role?",
+  "correct": [
+   "Providing automated input"
+  ],
+  "wrong": [
+   "Producing printed output",
+   "Providing long-term storage",
+   "Performing data processing"
+  ],
+  "ex": "The sensor detects each product and sends that data automatically to the system, which is automated input. The dashboard displays the output, and storage and processing happen elsewhere."
+ },
+ {
+  "q": "A remote employee's webcam image is black during video meetings, but colleagues can still hear her.\nWhich of the following should she check FIRST?",
+  "correct": [
+   "Whether the webcam is blocked or off"
+  ],
+  "wrong": [
+   "Whether the speakers are muted or unplugged",
+   "Whether the hard drive is nearly full",
+   "Whether the monitor is unplugged from power"
+  ],
+  "ex": "A black image points to the webcam input, which may have its privacy shutter closed or be turned off in settings. Her audio works, and the speakers, storage, and monitor aren't involved in capturing video."
+ },
+ {
+  "q": "Which of the following describes the input stage of the input-process-output-storage (IPOS) model?",
+  "correct": [
+   "Data is received by the computer from a source"
+  ],
+  "wrong": [
+   "Data is changed into useful results by processing",
+   "Results are shown to the user on screen",
+   "Data is kept on a drive for later use"
+  ],
+  "ex": "In the IPOS model, input is the stage where data enters the computer. Changing data into results is processing, showing results is output, and keeping data is storage."
+ },
+ {
+  "q": "A hotel wants guests to check in without speaking to the front desk.\nWhich of the following input options would allow guests to identify themselves at a self-service kiosk? (Choose two.)",
+  "correct": [
+   "Scanning a booking QR code",
+   "Typing a confirmation number"
+  ],
+  "wrong": [
+   "Viewing a lobby map",
+   "Printing a room receipt",
+   "Hearing a recorded welcome message"
+  ],
+  "ex": "Scanning a QR code and typing a confirmation number both send the guest's information into the kiosk. A map, receipt, and welcome message are output."
+ },
+ {
+  "q": "A store manager reports that the price scanner at register 3 reads some barcodes but fails on items with wrinkled labels.\nWhich of the following BEST explains the problem?",
+  "correct": [
+   "The input data is damaged"
+  ],
+  "wrong": [
+   "The register's printer is jammed",
+   "The register's display is dim",
+   "The sales database is full"
+  ],
+  "ex": "Wrinkled labels damage the barcode data, so the scanner can't read the input. The printer, display, and database don't affect whether a barcode scans."
+ },
+ {
+  "q": "A traveler's laptop has no fingerprint reader, but she wants to sign in using her face.\nWhich of the following input devices is REQUIRED for facial recognition sign-in?",
+  "correct": [
+   "A compatible camera"
+  ],
+  "wrong": [
+   "A compatible printer",
+   "A larger monitor",
+   "An external speaker"
+  ],
+  "ex": "Facial recognition needs a camera to capture the user's face as biometric input, often a special infrared camera. A printer, monitor, and speaker don't capture any input."
+ },
+ {
+  "q": "An elementary school teacher wants students to answer questions by writing on paper worksheets that a machine can grade automatically.\nWhich of the following input methods BEST supports this?",
+  "correct": [
+   "Optical mark recognition forms"
+  ],
+  "wrong": [
+   "Video projectors",
+   "Laser printers",
+   "Surround sound speaker systems"
+  ],
+  "ex": "Optical mark recognition (OMR) reads filled-in bubbles on paper forms, which is a common way to grade worksheets automatically. Projectors, printers, and speakers are output devices."
+ },
+ {
+  "q": "A technician is classifying the parts of a new self-checkout lane.\nWhich of the following are input devices in this lane? (Choose two.)",
+  "correct": [
+   "Barcode scanner",
+   "Card reader"
+  ],
+  "wrong": [
+   "Receipt printer",
+   "Touchscreen backlight",
+   "Speaker"
+  ],
+  "ex": "The barcode scanner and card reader send product and payment data into the system. The receipt printer and speaker give output, and a backlight only lights the screen."
+ },
+ {
+  "q": "Which of the following is the BEST example of input during an online video call?",
+  "correct": [
+   "Speaking into the microphone"
+  ],
+  "wrong": [
+   "Hearing the other caller's voice",
+   "Seeing the presenter's screen",
+   "Saving the call recording"
+  ],
+  "ex": "Speaking into the microphone sends your voice into the computer, which is input. Hearing the caller and seeing the screen are output, and saving the recording is storage."
+ }
+]

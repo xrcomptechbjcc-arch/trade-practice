@@ -1,0 +1,607 @@
+[
+ {
+  "q": "Which of the following BEST describes the binary number system?",
+  "correct": [
+   "Base 2, using only 0 and 1"
+  ],
+  "wrong": [
+   "Base 8, using digits 0 through 7",
+   "Base 10, using digits 0 through 9",
+   "Base 16, using 0 through 9 and A–F"
+  ],
+  "ex": "Binary is a base 2 system that uses only the digits 0 and 1. Base 8 is octal, base 10 is decimal, and base 16 is hexadecimal."
+ },
+ {
+  "q": "A new help desk technician asks why computers store everything as 1s and 0s.\nWhich of the following is the BEST explanation?",
+  "correct": [
+   "Circuits can reliably detect just two states"
+  ],
+  "wrong": [
+   "Binary uses less storage space than text",
+   "Most users find binary easier to read",
+   "Binary numbers never need to be converted"
+  ],
+  "ex": "Electronic circuits can reliably tell two states apart, such as on/off or high/low voltage, which map to 1 and 0. Binary isn't easier for people to read, and it often has to be converted for display."
+ },
+ {
+  "q": "What is the decimal value of the binary number 1010?",
+  "correct": [
+   "10"
+  ],
+  "wrong": [
+   "8",
+   "12",
+   "1010"
+  ],
+  "ex": "1010 in binary is 8 + 0 + 2 + 0 = 10. Each position is worth twice the one to its right: 8, 4, 2, 1."
+ },
+ {
+  "q": "A student is learning place values and writes the binary number 1101 on the board.\nWhat is the decimal value of this number?",
+  "correct": [
+   "13"
+  ],
+  "wrong": [
+   "11",
+   "14",
+   "15"
+  ],
+  "ex": "1101 = 8 + 4 + 0 + 1 = 13. The place values from right to left are 1, 2, 4, and 8."
+ },
+ {
+  "q": "Which of the following binary numbers equals the decimal number 5?",
+  "correct": [
+   "101"
+  ],
+  "wrong": [
+   "110",
+   "011",
+   "111"
+  ],
+  "ex": "101 = 4 + 0 + 1 = 5. 110 is 6, 011 is 3, and 111 is 7."
+ },
+ {
+  "q": "A network technician sees the subnet mask octet 11000000 in a training exercise.\nWhat is the decimal value of this octet?",
+  "correct": [
+   "192"
+  ],
+  "wrong": [
+   "128",
+   "224",
+   "240"
+  ],
+  "ex": "11000000 = 128 + 64 = 192. 128 is 10000000, 224 is 11100000, and 240 is 11110000."
+ },
+ {
+  "q": "What is the largest decimal value that can be stored in a single 8-bit byte?",
+  "correct": [
+   "255"
+  ],
+  "wrong": [
+   "128",
+   "256",
+   "512"
+  ],
+  "ex": "Eight bits set to 1 (11111111) equal 255. A byte can hold 256 different values, from 0 to 255."
+ },
+ {
+  "q": "A programmer needs to store a value of 300 in binary.\nWhat is the minimum number of bits required?",
+  "correct": [
+   "9"
+  ],
+  "wrong": [
+   "8",
+   "10",
+   "16"
+  ],
+  "ex": "Eight bits can hold values up to 255, so 300 needs a ninth bit. Nine bits can hold values up to 511."
+ },
+ {
+  "q": "What is the decimal value of the binary number 11111111?",
+  "correct": [
+   "255"
+  ],
+  "wrong": [
+   "128",
+   "256",
+   "127"
+  ],
+  "ex": "11111111 = 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255, the largest value one byte can hold."
+ },
+ {
+  "q": "An instructor asks students to convert the decimal number 12 to binary.\nWhich of the following is the correct answer?",
+  "correct": [
+   "1100"
+  ],
+  "wrong": [
+   "1010",
+   "1110",
+   "0110"
+  ],
+  "ex": "12 = 8 + 4, so the binary value is 1100. 1010 is 10, 1110 is 14, and 0110 is 6."
+ },
+ {
+  "q": "A student is checking her binary conversion homework.\nWhich of the following binary-to-decimal conversions are correct? (Choose two.)",
+  "correct": [
+   "1001 = 9",
+   "10000 = 16"
+  ],
+  "wrong": [
+   "11110 = 31",
+   "1011 = 12",
+   "1100 = 10"
+  ],
+  "ex": "1001 = 8 + 1 = 9, and 10000 = 16. 11110 is 30, 1011 is 11, and 1100 is 12."
+ },
+ {
+  "q": "In a binary number, what is the value of each position compared with the position to its right?",
+  "correct": [
+   "Twice as large"
+  ],
+  "wrong": [
+   "Ten times as large",
+   "Eight times as large",
+   "Sixteen times as large"
+  ],
+  "ex": "Binary is base 2, so each place value doubles moving left: 1, 2, 4, 8, 16, and so on. Ten times is decimal, eight times is octal, and sixteen times is hexadecimal."
+ },
+ {
+  "q": "A technician explains that a single binary digit can represent \"on\" or \"off.\"\nWhich of the following terms describes a single binary digit?",
+  "correct": [
+   "Bit"
+  ],
+  "wrong": [
+   "Byte",
+   "Nibble",
+   "Word"
+  ],
+  "ex": "A bit (binary digit) is a single 0 or 1. A nibble is 4 bits, a byte is 8 bits, and a word is a larger processor-defined group of bits."
+ },
+ {
+  "q": "How many different values can be represented with 4 bits?",
+  "correct": [
+   "16"
+  ],
+  "wrong": [
+   "4",
+   "8",
+   "15"
+  ],
+  "ex": "Each bit doubles the number of combinations, so 4 bits give 2 × 2 × 2 × 2 = 16 values, from 0 to 15. The largest value is 15, but there are 16 values in total."
+ },
+ {
+  "q": "A student converts the decimal number 25 to binary and gets 11001.\nIs the student's answer correct?",
+  "correct": [
+   "Yes, 16 + 8 + 1 equals 25"
+  ],
+  "wrong": [
+   "No, the answer should be 10011",
+   "No, the answer should be 11010",
+   "No, binary can't show odd numbers"
+  ],
+  "ex": "11001 = 16 + 8 + 0 + 0 + 1 = 25, so the answer is correct. 10011 is 19 and 11010 is 26. Odd binary numbers simply end in 1."
+ },
+ {
+  "q": "Which of the following decimal numbers is represented by the binary number 1000000?",
+  "correct": [
+   "64"
+  ],
+  "wrong": [
+   "32",
+   "100",
+   "128"
+  ],
+  "ex": "1000000 has a 1 in the seventh place from the right, which is worth 64. 32 is 100000, and 128 is 10000000."
+ },
+ {
+  "q": "A light panel in a classroom demo shows eight bulbs. Only the leftmost bulb is on, representing the binary number 10000000.\nWhich decimal value does the panel display?",
+  "correct": [
+   "128"
+  ],
+  "wrong": [
+   "8",
+   "1",
+   "256"
+  ],
+  "ex": "The leftmost bit in an 8-bit number is worth 128, so 10000000 equals 128. The rightmost bit is worth 1."
+ },
+ {
+  "q": "Which of the following BEST describes how to tell whether a binary number is odd?",
+  "correct": [
+   "The rightmost bit of the number is 1"
+  ],
+  "wrong": [
+   "The leftmost bit of the number is 1",
+   "It has more 1s than it has 0s",
+   "It has an odd number of digits"
+  ],
+  "ex": "The rightmost bit is the 1s place, and it is the only odd place value, so an odd number always ends in 1. The other patterns don't determine whether a number is odd."
+ },
+ {
+  "q": "A programmer adds 1 to the binary number 0111.\nWhat is the result?",
+  "correct": [
+   "1000"
+  ],
+  "wrong": [
+   "0112",
+   "1111",
+   "0110"
+  ],
+  "ex": "0111 is 7, and 7 + 1 = 8, which is 1000 in binary. Binary has no digit 2, so the 1s carry to the left."
+ },
+ {
+  "q": "A teacher asks the class to identify valid binary numbers on a worksheet.\nWhich of the following are valid binary numbers? (Choose two.)",
+  "correct": [
+   "10110",
+   "111000"
+  ],
+  "wrong": [
+   "10210",
+   "1A0110",
+   "7001"
+  ],
+  "ex": "Binary numbers use only the digits 0 and 1. 10210 contains a 2, 1A01 contains the letter A, and 7001 contains a 7."
+ },
+ {
+  "q": "What is the decimal value of the binary number 101010?",
+  "correct": [
+   "42"
+  ],
+  "wrong": [
+   "21",
+   "40",
+   "52"
+  ],
+  "ex": "101010 = 32 + 8 + 2 = 42. 21 is 10101, and 52 is 110100."
+ },
+ {
+  "q": "A technician is reading a datasheet that lists a register value of 00001111.\nWhich of the following is the decimal equivalent?",
+  "correct": [
+   "15"
+  ],
+  "wrong": [
+   "8",
+   "16",
+   "31"
+  ],
+  "ex": "00001111 = 8 + 4 + 2 + 1 = 15. Leading zeros don't change the value."
+ },
+ {
+  "q": "Which of the following is the binary value of the decimal number 100?",
+  "correct": [
+   "1100100"
+  ],
+  "wrong": [
+   "1000100",
+   "1100010",
+   "1010100"
+  ],
+  "ex": "100 = 64 + 32 + 4, which is 1100100. The other options are 68, 98, and 84."
+ },
+ {
+  "q": "A new IT student asks why a byte can hold 256 values but its largest value is only 255.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The 256 values start counting at zero"
+  ],
+  "wrong": [
+   "One bit is always reserved for errors",
+   "The largest value is reserved for the system",
+   "Every byte always includes a sign bit"
+  ],
+  "ex": "A byte's 256 possible values run from 0 to 255, because zero counts as one of the values. No bit is automatically reserved in an unsigned byte."
+ },
+ {
+  "q": "Which of the following is the decimal value of the binary number 11100000?",
+  "correct": [
+   "224"
+  ],
+  "wrong": [
+   "192",
+   "240",
+   "112"
+  ],
+  "ex": "11100000 = 128 + 64 + 32 = 224. 192 is 11000000, 240 is 11110000, and 112 is 1110000."
+ },
+ {
+  "q": "A student writes the binary number 1011 and says it equals 13.\nWhich of the following is the correct decimal value?",
+  "correct": [
+   "11"
+  ],
+  "wrong": [
+   "9",
+   "12",
+   "13"
+  ],
+  "ex": "1011 = 8 + 0 + 2 + 1 = 11. The student likely mixed up the 4s and 2s places; 13 would be 1101."
+ },
+ {
+  "q": "How many bits are in one byte?",
+  "correct": [
+   "8"
+  ],
+  "wrong": [
+   "2",
+   "4",
+   "16"
+  ],
+  "ex": "A byte is made of 8 bits. Four bits is a nibble."
+ },
+ {
+  "q": "A gaming console stores a player's health as an unsigned 8-bit value.\nWhat is the MAXIMUM health value the console can store?",
+  "correct": [
+   "255"
+  ],
+  "wrong": [
+   "100",
+   "256",
+   "999"
+  ],
+  "ex": "An unsigned 8-bit value can range from 0 to 255. A value of 256 would need a ninth bit."
+ },
+ {
+  "q": "A student is converting decimal numbers to binary for a quiz.\nWhich of the following decimal-to-binary conversions are correct? (Choose two.)",
+  "correct": [
+   "7 = 111",
+   "19 = 10011"
+  ],
+  "wrong": [
+   "6 = 101",
+   "12 = 10100",
+   "3 = 100"
+  ],
+  "ex": "7 is 4 + 2 + 1 = 111, and 19 is 16 + 2 + 1 = 10011. 6 is 110, 12 is 1100, and 3 is 11."
+ },
+ {
+  "q": "Which of the following decimal values is represented by the binary number 10101010?",
+  "correct": [
+   "170"
+  ],
+  "wrong": [
+   "85",
+   "160",
+   "186"
+  ],
+  "ex": "10101010 = 128 + 32 + 8 + 2 = 170. 85 is 01010101."
+ },
+ {
+  "q": "A teacher demonstrates binary with five light switches labeled 16, 8, 4, 2, and 1. She turns on the 16, 4, and 1 switches.\nWhich decimal number do the switches represent?",
+  "correct": [
+   "21"
+  ],
+  "wrong": [
+   "19",
+   "23",
+   "25"
+  ],
+  "ex": "Adding the switches that are on gives 16 + 4 + 1 = 21, which is 10101 in binary."
+ },
+ {
+  "q": "Which of the following is TRUE about binary numbers?",
+  "correct": [
+   "Each digit is either 0 or 1"
+  ],
+  "wrong": [
+   "Each digit can range from 0 to 9",
+   "Each digit can range from 0 to 7",
+   "Each digit can include the letters A–F"
+  ],
+  "ex": "Binary uses only 0 and 1. Digits 0–9 are decimal, 0–7 are octal, and A–F appear in hexadecimal."
+ },
+ {
+  "q": "A data entry clerk sees the value 0b1100 in a configuration file and is told the \"0b\" prefix marks a binary number.\nWhat is the decimal value?",
+  "correct": [
+   "12"
+  ],
+  "wrong": [
+   "6",
+   "14",
+   "1100"
+  ],
+  "ex": "The 0b prefix means the value is binary. 1100 in binary is 8 + 4 = 12."
+ },
+ {
+  "q": "Which of the following describes what happens to a binary number's value when a 0 is added to its right end?",
+  "correct": [
+   "The value doubles"
+  ],
+  "wrong": [
+   "The value is halved",
+   "The value increases by 10",
+   "The value stays the same"
+  ],
+  "ex": "Adding a 0 on the right shifts every bit one place left, and each place is worth twice as much, so the value doubles. For example, 101 (5) becomes 1010 (10)."
+ },
+ {
+  "q": "An IT instructor shows the binary values 0001, 0010, 0100, and 1000.\nWhich of the following decimal sequences do these values represent?",
+  "correct": [
+   "1, 2, 4, 8"
+  ],
+  "wrong": [
+   "1, 2, 3, 4",
+   "1, 10, 100, 1000",
+   "0, 1, 2, 3"
+  ],
+  "ex": "Each value has a single 1 in a different position, so they equal the place values 1, 2, 4, and 8."
+ },
+ {
+  "q": "What is the decimal value of binary 100101?",
+  "correct": [
+   "37"
+  ],
+  "wrong": [
+   "35",
+   "41",
+   "45"
+  ],
+  "ex": "100101 = 32 + 4 + 1 = 37. 35 is 100011, 41 is 101001, and 45 is 101101."
+ },
+ {
+  "q": "A student must represent the number 0 in an 8-bit binary field.\nWhich of the following is correct?",
+  "correct": [
+   "00000000"
+  ],
+  "wrong": [
+   "11111111",
+   "10000000",
+   "00000001"
+  ],
+  "ex": "Zero is represented with all bits set to 0. 11111111 is 255, 10000000 is 128, and 00000001 is 1."
+ },
+ {
+  "q": "An instructor explains why binary is used inside computers.\nWhich of the following statements about binary are TRUE? (Choose two.)",
+  "correct": [
+   "It matches the on/off states of circuits",
+   "It is the base 2 number system"
+  ],
+  "wrong": [
+   "It is easier for people to read than decimal",
+   "It uses the digits 0 through 9",
+   "It can only represent whole numbers up to 10"
+  ],
+  "ex": "Binary is base 2 and maps directly to the two states of electronic circuits. It is harder for people to read than decimal, uses only 0 and 1, and can represent very large values with enough bits."
+ },
+ {
+  "q": "Which of the following decimal values equals binary 1111111?",
+  "correct": [
+   "127"
+  ],
+  "wrong": [
+   "255",
+   "128",
+   "63"
+  ],
+  "ex": "Seven bits set to 1 equal 64 + 32 + 16 + 8 + 4 + 2 + 1 = 127. Eight 1s would be 255, and six 1s would be 63."
+ },
+ {
+  "q": "A teacher asks students which binary value is larger: 1001 or 0111.\nWhich of the following is the correct answer?",
+  "correct": [
+   "1001, which equals 9"
+  ],
+  "wrong": [
+   "0111, because it has more 1s",
+   "They are equal in value",
+   "0111, because it equals 11"
+  ],
+  "ex": "1001 equals 9 and 0111 equals 7, so 1001 is larger. Having more 1s doesn't make a number larger; place value does."
+ },
+ {
+  "q": "Which of the following binary numbers is the decimal value 31?",
+  "correct": [
+   "11111"
+  ],
+  "wrong": [
+   "10000",
+   "11110",
+   "111111"
+  ],
+  "ex": "31 = 16 + 8 + 4 + 2 + 1, which is 11111. 10000 is 16, 11110 is 30, and 111111 is 63."
+ },
+ {
+  "q": "A computer science student asks why programmers often group binary digits into sets of four.\nWhich of the following is the BEST reason?",
+  "correct": [
+   "Four bits map to one hex digit"
+  ],
+  "wrong": [
+   "Four bits always equal one byte",
+   "Computers can only read four bits",
+   "Four bits make values decimal"
+  ],
+  "ex": "Each group of four bits matches exactly one hexadecimal digit (0–F), which makes long binary numbers easier to read. Four bits is a nibble, not a byte."
+ },
+ {
+  "q": "What is the decimal value of binary 11001000?",
+  "correct": [
+   "200"
+  ],
+  "wrong": [
+   "192",
+   "208",
+   "236"
+  ],
+  "ex": "11001000 = 128 + 64 + 8 = 200."
+ },
+ {
+  "q": "An IoT sensor sends its status as 4 bits. Each bit shows whether one of four doors is open (1) or closed (0). The reading is 0101.\nHow many doors are open?",
+  "correct": [
+   "2"
+  ],
+  "wrong": [
+   "1",
+   "4",
+   "5"
+  ],
+  "ex": "Two bits are set to 1 in 0101, so two doors are open. The decimal value of 0101 is 5, but the question asks how many bits are set."
+ },
+ {
+  "q": "Which of the following is NOT a valid binary number?",
+  "correct": [
+   "1201"
+  ],
+  "wrong": [
+   "1001",
+   "1111",
+   "0000"
+  ],
+  "ex": "Binary uses only 0 and 1, so 1201 isn't valid because it contains a 2."
+ },
+ {
+  "q": "A student is ranking binary numbers from smallest to largest.\nWhich of the following binary numbers are GREATER than decimal 50? (Choose two.)",
+  "correct": [
+   "110100",
+   "111111"
+  ],
+  "wrong": [
+   "101100",
+   "110000",
+   "100101"
+  ],
+  "ex": "110100 is 52 and 111111 is 63, both greater than 50. 101100 is 44, 110000 is 48, and 100101 is 37."
+ },
+ {
+  "q": "A student says that binary 10 means \"ten.\"\nWhich of the following correctly describes binary 10?",
+  "correct": [
+   "It equals the decimal value 2, not ten"
+  ],
+  "wrong": [
+   "It equals the decimal value 10 exactly",
+   "It equals the decimal value 1 only",
+   "It is not a valid binary number"
+  ],
+  "ex": "Binary 10 has a 1 in the 2s place and a 0 in the 1s place, so it equals 2. It is a valid binary number."
+ },
+ {
+  "q": "Which of the following is the binary value of decimal 64?",
+  "correct": [
+   "1000000"
+  ],
+  "wrong": [
+   "100000",
+   "10000000",
+   "1100100"
+  ],
+  "ex": "64 is a single place value, so it is a 1 followed by six 0s: 1000000. 100000 is 32, 10000000 is 128, and 1100100 is 100."
+ },
+ {
+  "q": "A technician is explaining file sizes and says a value stored in 16 bits can hold 65,536 different values.\nWhich of the following explains where 65,536 comes from?",
+  "correct": [
+   "2 raised to the 16th power, which is 2^16"
+  ],
+  "wrong": [
+   "16 multiplied by 1,024 bytes of data",
+   "10 raised to the 16th power, or 10^16",
+   "16 raised to the 2nd power, or 16^2"
+  ],
+  "ex": "Each bit doubles the number of possible values, so 16 bits give 2^16 = 65,536 values. 16 squared is only 256."
+ },
+ {
+  "q": "A student is asked to write the decimal number 9 as a 4-bit binary value.\nWhich of the following is correct?",
+  "correct": [
+   "1001"
+  ],
+  "wrong": [
+   "0110",
+   "1010",
+   "0111"
+  ],
+  "ex": "9 = 8 + 1, which is 1001. 0110 is 6, 1010 is 10, and 0111 is 7."
+ }
+]

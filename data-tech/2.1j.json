@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes the Internet of Things (IoT)?",
+  "correct": [
+   "Everyday devices that connect to the internet"
+  ],
+  "wrong": [
+   "A group of servers that host a single website",
+   "A type of cable used for long-distance networks",
+   "A program that encrypts files on a hard drive"
+  ],
+  "ex": "IoT refers to everyday objects, such as thermostats, cameras, and appliances, that connect to networks to send data or be controlled."
+ },
+ {
+  "q": "A homeowner wants to change her home's temperature from her phone while she is at work.\nWhich of the following devices BEST meets this need?",
+  "correct": [
+   "Smart thermostat"
+  ],
+  "wrong": [
+   "Traditional dial thermostat on the wall",
+   "Standalone e-reader with a front light",
+   "Wired desktop keyboard and mouse set"
+  ],
+  "ex": "A smart thermostat connects to the home network so it can be controlled from a phone app."
+ },
+ {
+  "q": "A small business installs IP cameras. A month later, strangers are viewing the camera feeds online.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The cameras' default passwords were never changed"
+  ],
+  "wrong": [
+   "The cameras' lenses were cleaned too often",
+   "The cameras used too little storage space",
+   "The office lights were left on at night"
+  ],
+  "ex": "Many IoT devices ship with default passwords that attackers know. Changing them is an essential first step."
+ },
+ {
+  "q": "A technician is securing a family's new smart home devices.\nWhich of the following are good practices? (Choose two.)",
+  "correct": [
+   "Change default passwords",
+   "Install firmware updates"
+  ],
+  "wrong": [
+   "Leave remote access open to anyone",
+   "Use the same password on every device",
+   "Turn off the router's firewall"
+  ],
+  "ex": "Changing default passwords and updating firmware fix the most common IoT security weaknesses."
+ },
+ {
+  "q": "Which of the following is an example of a wearable IoT device?",
+  "correct": [
+   "Fitness tracker"
+  ],
+  "wrong": [
+   "Network switch in a closet",
+   "Rack-mounted database server",
+   "Desktop tower workstation"
+  ],
+  "ex": "Wearables, like fitness trackers and smartwatches, are worn on the body and collect data such as steps and heart rate."
+ },
+ {
+  "q": "A gym member's fitness tracker counts her steps and heart rate, then shows trends in a phone app.\nWhich of the following BEST describes how the data reaches the app?",
+  "correct": [
+   "The tracker syncs with the phone over Bluetooth"
+  ],
+  "wrong": [
+   "The tracker prints a daily paper report",
+   "The tracker plugs into the phone's HDMI port",
+   "The tracker emails data over a fiber cable"
+  ],
+  "ex": "Most fitness trackers sync with phone apps over Bluetooth, and the app may then upload data to the cloud."
+ },
+ {
+  "q": "Which of the following is an example of a streaming media IoT device?",
+  "correct": [
+   "A smart TV streaming stick with apps"
+  ],
+  "wrong": [
+   "A wired VoIP desk phone on a desk",
+   "A Bluetooth keyboard paired with a tablet",
+   "A USB flash drive with saved movies"
+  ],
+  "ex": "Streaming sticks connect to the network to stream video and music to a TV."
+ },
+ {
+  "q": "A hospital uses wireless infusion pumps that report dosage data to a central system.\nWhich of the following is the MOST important concern for these medical IoT devices?",
+  "correct": [
+   "Security and reliability"
+  ],
+  "wrong": [
+   "Screen color and wallpaper",
+   "Speaker volume for music",
+   "App icon layout"
+  ],
+  "ex": "Medical IoT devices affect patient safety and handle sensitive data, so security and reliability are critical."
+ },
+ {
+  "q": "A homeowner's smart lights stopped responding to the app after the home router was replaced.\nWhich of the following should be done FIRST?",
+  "correct": [
+   "Reconnect the lights to the new Wi-Fi"
+  ],
+  "wrong": [
+   "Replace every light bulb in the house",
+   "Reinstall the phone's operating system",
+   "Factory reset the new router again"
+  ],
+  "ex": "IoT devices are tied to the network they were set up on. After a router change, they usually need to join the new Wi-Fi."
+ },
+ {
+  "q": "Which of the following BEST describes home automation?",
+  "correct": [
+   "Controlling home devices automatically or from an app"
+  ],
+  "wrong": [
+   "Printing documents from a home computer's printer",
+   "Backing up a home PC to an external drive",
+   "Reading digital books on a tablet at home"
+  ],
+  "ex": "Home automation lets lights, locks, thermostats, and other devices run on schedules or be controlled remotely."
+ },
+ {
+  "q": "A company is adding IoT sensors to monitor temperature in its warehouses.\nWhich of the following are likely benefits? (Choose two.)",
+  "correct": [
+   "Real-time temperature alerts",
+   "Data for spotting trends"
+  ],
+  "wrong": [
+   "No need for any network connection",
+   "Elimination of all power usage",
+   "Automatic removal of all security risks"
+  ],
+  "ex": "IoT sensors can send alerts when temperatures change and collect data to spot trends over time."
+ },
+ {
+  "q": "A security team wants to keep IoT devices separated from company laptops and servers on the network.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Put IoT devices on a separate network"
+  ],
+  "wrong": [
+   "Connect IoT devices to the server directly",
+   "Give IoT devices administrator accounts",
+   "Turn off encryption on the company Wi-Fi"
+  ],
+  "ex": "A separate network segment or VLAN limits the damage if an IoT device is compromised."
+ },
+ {
+  "q": "Which of the following is an example of an IoT appliance?",
+  "correct": [
+   "A refrigerator that sends alerts to a phone"
+  ],
+  "wrong": [
+   "A microwave with a basic digital clock and timer",
+   "A battery-powered wall clock with alarms",
+   "A corded landline phone with caller ID"
+  ],
+  "ex": "Smart appliances, such as connected refrigerators, send data or alerts over the network."
+ },
+ {
+  "q": "A driver's car receives software updates over its cellular connection and reports maintenance needs to an app.\nWhich of the following BEST describes the car?",
+  "correct": [
+   "A connected (IoT) vehicle"
+  ],
+  "wrong": [
+   "A gaming console with wheels",
+   "A network-attached storage device",
+   "An e-reader with a car charger"
+  ],
+  "ex": "Connected vehicles use cellular or Wi-Fi connections for updates, diagnostics, and app features."
+ },
+ {
+  "q": "A smart doorbell keeps disconnecting. It is mounted far from the router, outside a brick wall.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A weak Wi-Fi signal at the door"
+  ],
+  "wrong": [
+   "A full storage card in the phone app",
+   "A wrong time zone on the doorbell",
+   "An outdated web browser on the laptop"
+  ],
+  "ex": "Distance and brick walls weaken Wi-Fi signals. A mesh node or extender can improve coverage."
+ },
+ {
+  "q": "Which of the following is a common risk of IoT devices?",
+  "correct": [
+   "Weak default security"
+  ],
+  "wrong": [
+   "They never connect to networks",
+   "They have unlimited processing power",
+   "They cannot be updated in any way"
+  ],
+  "ex": "Many IoT devices have weak default passwords or outdated firmware, which makes them targets for attackers."
+ },
+ {
+  "q": "A family wants a voice assistant to control lights, play music, and answer questions.\nWhich of the following does the voice assistant MOST likely need? (Choose two.)",
+  "correct": [
+   "A microphone",
+   "An internet connection"
+  ],
+  "wrong": [
+   "An optical disc drive",
+   "A wired USB keyboard",
+   "A full-size touchscreen display"
+  ],
+  "ex": "Voice assistants use microphones to hear commands and an internet connection to process requests and control devices. They don't need disc drives, keyboards, or large screens."
+ },
+ {
+  "q": "A patient wears a glucose monitor that sends readings to her doctor's office automatically.\nWhich of the following categories BEST describes this device?",
+  "correct": [
+   "Medical IoT device"
+  ],
+  "wrong": [
+   "Rack-mounted server",
+   "Gaming console accessory",
+   "Optical storage device"
+  ],
+  "ex": "Medical IoT devices collect health data and send it to providers for monitoring."
+ },
+ {
+  "q": "Which of the following BEST describes why IoT devices often use cloud services?",
+  "correct": [
+   "To store data and allow remote control"
+  ],
+  "wrong": [
+   "To make the devices heavier and stronger",
+   "To remove the need for any power supply",
+   "To prevent the devices from receiving updates"
+  ],
+  "ex": "Cloud services let IoT devices store data, send alerts, and be controlled from anywhere."
+ },
+ {
+  "q": "An IP camera's recordings fill up its storage card after three days.\nWhich of the following would BEST extend how much video is kept?",
+  "correct": [
+   "Record only when motion is detected"
+  ],
+  "wrong": [
+   "Increase the camera's frame rate to maximum",
+   "Turn on audio recording at all times",
+   "Lower the camera's password strength"
+  ],
+  "ex": "Motion-based recording saves only relevant video, which reduces storage use."
+ },
+ {
+  "q": "Which of the following is an example of an IP camera's purpose?",
+  "correct": [
+   "Streaming video over a network"
+  ],
+  "wrong": [
+   "Printing photos on a local printer",
+   "Reading e-books on a screen",
+   "Storing files in a server rack"
+  ],
+  "ex": "IP cameras send video over a network so it can be viewed or recorded remotely."
+ },
+ {
+  "q": "A business owner notices her smart TV in the lobby is sending large amounts of data to an unknown server.\nWhich of the following should she do FIRST?",
+  "correct": [
+   "Disconnect it from the network"
+  ],
+  "wrong": [
+   "Turn up the TV's volume to test the speakers",
+   "Change the TV's input to a different HDMI port",
+   "Reset the TV's picture settings"
+  ],
+  "ex": "Unexpected traffic may mean the device is compromised. Disconnecting it limits the risk while it's investigated."
+ },
+ {
+  "q": "A school is choosing IoT devices for a smart classroom.\nWhich of the following are examples of IoT devices? (Choose two.)",
+  "correct": [
+   "Smart lighting controls",
+   "Connected air quality sensors"
+  ],
+  "wrong": [
+   "Standard wired desktop keyboards",
+   "Battery-powered wall clocks",
+   "Non-networked document cameras"
+  ],
+  "ex": "Smart lighting controls and connected sensors join the network to send data or be controlled. Wired keyboards, basic clocks, and non-networked cameras aren't IoT devices."
+ },
+ {
+  "q": "A homeowner's smart lock app shows the door unlocked at 2 a.m., but no one in the family unlocked it.\nWhich of the following is the BEST first action?",
+  "correct": [
+   "Check the smart lock's access log for that time"
+  ],
+  "wrong": [
+   "Change the lock's batteries right away today",
+   "Replace the smart lock with a new model",
+   "Turn off the home's Wi-Fi router for the night"
+  ],
+  "ex": "The access log shows how and by whom the lock was opened, which helps determine whether there is a security issue."
+ },
+ {
+  "q": "Which of the following wireless technologies is commonly used by smart home devices?",
+  "correct": [
+   "Wi-Fi"
+  ],
+  "wrong": [
+   "Fiber SFP",
+   "VGA",
+   "DVI"
+  ],
+  "ex": "Many smart home devices connect using Wi-Fi. Others use Bluetooth, Zigbee, Z-Wave, or Thread."
+ },
+ {
+  "q": "An exercise bike streams live classes and tracks the rider's speed and heart rate.\nWhich of the following BEST describes the bike?",
+  "correct": [
+   "A connected fitness IoT device for home workouts"
+  ],
+  "wrong": [
+   "A network router for the home gym",
+   "A media server that hosts public websites",
+   "An offline device with no network connection"
+  ],
+  "ex": "Connected exercise equipment streams content and collects workout data, which makes it an IoT device."
+ },
+ {
+  "q": "Which of the following is MOST likely to help protect a home IoT device from known vulnerabilities?",
+  "correct": [
+   "Firmware updates"
+  ],
+  "wrong": [
+   "A brighter LED",
+   "A longer power cord",
+   "A new device name"
+  ],
+  "ex": "Firmware updates fix known security problems in IoT devices."
+ },
+ {
+  "q": "An office has many IoT devices from different vendors. The IT team can't tell which ones still receive updates.\nWhich of the following is the BEST first step?",
+  "correct": [
+   "Create an inventory of the devices"
+  ],
+  "wrong": [
+   "Disconnect the office internet for good",
+   "Give all devices the same password",
+   "Ignore devices that seem to work fine"
+  ],
+  "ex": "An inventory shows which devices exist, who made them, and whether they're supported, which is needed to manage risk."
+ },
+ {
+  "q": "A homeowner wants her smart speaker to stop listening when guests visit.\nWhich of the following could she do? (Choose two.)",
+  "correct": [
+   "Press the microphone mute button",
+   "Unplug the speaker temporarily"
+  ],
+  "wrong": [
+   "Turn up the speaker's volume",
+   "Change the speaker's wake word color",
+   "Move the router to another room"
+  ],
+  "ex": "Muting the microphone or unplugging the speaker stops it from listening."
+ },
+ {
+  "q": "A city installs sensors in parking spaces that report when spots are open to a public app.\nWhich of the following BEST describes this system?",
+  "correct": [
+   "An IoT smart city system"
+  ],
+  "wrong": [
+   "A peer-to-peer file share",
+   "A local print server",
+   "An optical disc library"
+  ],
+  "ex": "Connected parking sensors that share data with an app are an IoT application."
+ },
+ {
+  "q": "Which of the following describes a smartwatch?",
+  "correct": [
+   "A wearable that connects to a phone"
+  ],
+  "wrong": [
+   "A wall clock that syncs with radio time signals",
+   "A server that provides network time to clients",
+   "A fitness tracker with no display at all"
+  ],
+  "ex": "Smartwatches are wearables that connect to phones for notifications, apps, and health tracking."
+ },
+ {
+  "q": "A user's smart plug can't be set up because the app only finds 2.4 GHz networks, but the home router broadcasts only 5 GHz.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Enable the router's 2.4 GHz band"
+  ],
+  "wrong": [
+   "Replace the plug with a power strip",
+   "Move the plug to the basement",
+   "Turn off the router's encryption"
+  ],
+  "ex": "Many IoT devices only support 2.4 GHz Wi-Fi, so that band must be available."
+ },
+ {
+  "q": "Which of the following is a privacy concern with smart home cameras?",
+  "correct": [
+   "Video of the home may be exposed"
+  ],
+  "wrong": [
+   "Cameras always make the room colder",
+   "Cameras use up all home printer ink",
+   "Cameras turn off the home's lights"
+  ],
+  "ex": "If accounts or devices are compromised, video of private spaces may be viewed by others."
+ },
+ {
+  "q": "A delivery company tracks its trucks' locations and engine data in real time.\nWhich of the following technologies makes this possible?",
+  "correct": [
+   "Connected vehicle telematics"
+  ],
+  "wrong": [
+   "Optical disc storage in each truck",
+   "Paper logbooks mailed weekly",
+   "Desktop workstations in each cab"
+  ],
+  "ex": "Telematics systems use GPS and cellular connections to send vehicle data in real time."
+ },
+ {
+  "q": "A technician is setting up a new IP camera for a store.\nWhich of the following steps are recommended? (Choose two.)",
+  "correct": [
+   "Change the default admin password",
+   "Update the camera's firmware"
+  ],
+  "wrong": [
+   "Leave the camera's web page open to the internet",
+   "Share the camera's password with all customers",
+   "Disable recording to save power"
+  ],
+  "ex": "Changing the default password and updating firmware secure the camera."
+ },
+ {
+  "q": "A smart refrigerator's app shows outdated temperature readings.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The fridge lost its network connection"
+  ],
+  "wrong": [
+   "The fridge's door handle has come loose",
+   "The fridge's interior light bulb has burned out",
+   "The fridge's ice maker is off"
+  ],
+  "ex": "Readings stop updating if the appliance can't reach the network or cloud service."
+ },
+ {
+  "q": "Which of the following BEST describes why IoT devices are often low-power?",
+  "correct": [
+   "Many run on batteries or small power"
+  ],
+  "wrong": [
+   "They all need large desktop power supplies",
+   "They must stay plugged into servers",
+   "They use more power than workstations"
+  ],
+  "ex": "Many IoT devices are designed to run for long periods on batteries or minimal power."
+ },
+ {
+  "q": "A school's smart projector can be controlled from a teacher's laptop on the network.\nWhich of the following is the BEST way to prevent students from controlling it?",
+  "correct": [
+   "Require a password for control"
+  ],
+  "wrong": [
+   "Turn the projector brightness down",
+   "Use a longer HDMI cable",
+   "Hide the projector remote"
+  ],
+  "ex": "Requiring authentication prevents unauthorized users from controlling networked devices."
+ },
+ {
+  "q": "Which of the following is an example of IoT in healthcare?",
+  "correct": [
+   "A remote heart monitor"
+  ],
+  "wrong": [
+   "A paper prescription pad",
+   "A wooden exam table",
+   "A printed eye chart"
+  ],
+  "ex": "A remote heart monitor collects and sends patient data over a network."
+ },
+ {
+  "q": "A family has 25 smart devices, and the home Wi-Fi has become slow.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Too many devices on one router"
+  ],
+  "wrong": [
+   "The smart devices are too heavy",
+   "The house has too many windows",
+   "The TV remote needs batteries"
+  ],
+  "ex": "Many connected devices can overload a home router and congest the wireless network."
+ },
+ {
+  "q": "A business is evaluating risks of connecting its HVAC system to the internet.\nWhich of the following are valid risks? (Choose two.)",
+  "correct": [
+   "Attackers could change settings",
+   "The system could become an entry point"
+  ],
+  "wrong": [
+   "The HVAC would stop using electricity",
+   "The building would lose all windows",
+   "The HVAC would print reports automatically"
+  ],
+  "ex": "Connected building systems can be attacked to change settings or used as a path into the company network."
+ },
+ {
+  "q": "A streaming media device buffers often during movies, but the internet speed test is fast.\nWhich of the following should be checked?",
+  "correct": [
+   "The Wi-Fi signal strength at the streaming device"
+  ],
+  "wrong": [
+   "The TV remote control's battery charge level",
+   "The HDMI cable's color and brand name",
+   "The TV's picture mode and color settings"
+  ],
+  "ex": "A weak Wi-Fi connection at the device can cause buffering even if the internet itself is fast."
+ },
+ {
+  "q": "Which of the following BEST describes a smart speaker?",
+  "correct": [
+   "A voice-controlled IoT speaker"
+  ],
+  "wrong": [
+   "A speaker that only plays CDs",
+   "A speaker built into a server rack",
+   "A speaker with no electronics"
+  ],
+  "ex": "Smart speakers use voice commands and internet services to play music and control devices."
+ },
+ {
+  "q": "An employee wears a smartwatch that vibrates for every work email, which is distracting during meetings.\nWhich of the following should she change?",
+  "correct": [
+   "The watch's notification settings"
+  ],
+  "wrong": [
+   "The watch's band color and size",
+   "The office router's Wi-Fi channel",
+   "The phone's cellular data plan"
+  ],
+  "ex": "Notification settings control which alerts the watch shows."
+ },
+ {
+  "q": "Which of the following is NOT typically an IoT device?",
+  "correct": [
+   "A paperback dictionary"
+  ],
+  "wrong": [
+   "A smart home thermostat",
+   "A connected video doorbell",
+   "A wrist-worn fitness tracker"
+  ],
+  "ex": "A paperback dictionary has no electronics or network connection."
+ },
+ {
+  "q": "An IoT vendor stops releasing updates for a company's smart cameras.\nWhich of the following is the BEST long-term action?",
+  "correct": [
+   "Replace them with supported devices"
+  ],
+  "wrong": [
+   "Keep using them without any changes",
+   "Remove their passwords entirely",
+   "Expose them directly to the internet"
+  ],
+  "ex": "Unsupported devices won't get security fixes, so replacing them reduces risk."
+ },
+ {
+  "q": "A homeowner wants to automate her home routines.\nWhich of the following are examples of home automation? (Choose two.)",
+  "correct": [
+   "Lights turning off at bedtime",
+   "Thermostat lowering heat at night"
+  ],
+  "wrong": [
+   "Manually flipping every light switch",
+   "Writing a grocery list on paper",
+   "Reading a printed TV guide"
+  ],
+  "ex": "Scheduled lights and thermostat changes happen automatically."
+ },
+ {
+  "q": "A gym's connected treadmills report usage data to the manufacturer.\nWhich of the following should the gym review?",
+  "correct": [
+   "What data is shared and why"
+  ],
+  "wrong": [
+   "The treadmill belt's speed",
+   "The gym's opening hours",
+   "The water fountain's height"
+  ],
+  "ex": "Reviewing data-sharing practices helps protect members' privacy."
+ },
+ {
+  "q": "Which of the following BEST describes why IoT devices should have unique passwords?",
+  "correct": [
+   "Shared defaults are easy to guess"
+  ],
+  "wrong": [
+   "Unique passwords make devices faster",
+   "Unique passwords reduce power use",
+   "Unique passwords improve picture quality"
+  ],
+  "ex": "Default or shared passwords are widely known, so unique passwords make devices harder to break into."
+ },
+ {
+  "q": "A senior living center wants an alert sent to staff if a resident falls in their room.\nWhich of the following IoT devices would BEST meet this need?",
+  "correct": [
+   "A wearable fall-detection sensor for each resident"
+  ],
+  "wrong": [
+   "A smart TV with streaming apps installed",
+   "A connected refrigerator with a built-in camera",
+   "A smart plug controlling a table lamp"
+  ],
+  "ex": "Wearable fall-detection sensors can detect a fall and send an alert automatically."
+ }
+]

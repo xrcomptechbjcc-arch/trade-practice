@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A technician suspects a user's monitor is blank because its video cable is loose. She reseats the cable, and the image appears.\nWhich step of the troubleshooting methodology did she just complete?",
+  "correct": [
+   "Test the theory to determine the cause"
+  ],
+  "wrong": [
+   "Identify the problem by questioning the user",
+   "Document findings, actions, and outcomes",
+   "Implement preventive measures for the future"
+  ],
+  "ex": "Reseating the cable and seeing the image return tested and confirmed her theory. The problem had already been identified, and documentation comes last."
+ },
+ {
+  "q": "What should a technician do if testing shows the theory is NOT the cause?",
+  "correct": [
+   "Establish a new theory or escalate"
+  ],
+  "wrong": [
+   "Close the ticket as resolved anyway",
+   "Document the theory as the cause",
+   "Implement the original plan regardless"
+  ],
+  "ex": "If a theory isn't confirmed, the technician forms a new theory or escalates to someone with more expertise or access."
+ },
+ {
+  "q": "A technician thinks a laptop isn't charging because of a bad charger. He tries a known-good charger, but the laptop still doesn't charge.\nWhat should the technician do NEXT?",
+  "correct": [
+   "Form a new theory, such as a bad battery"
+  ],
+  "wrong": [
+   "Tell the user the charger was definitely the cause",
+   "Close the ticket and mark it resolved",
+   "Replace the known-good charger yet again"
+  ],
+  "ex": "The test didn't confirm the charger theory, so the technician should establish a new theory, such as the battery or charging port."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of testing a theory?",
+  "correct": [
+   "To confirm or rule out a suspected cause"
+  ],
+  "wrong": [
+   "To prevent the problem from happening again",
+   "To record the solution for other technicians",
+   "To gather the user's contact information"
+  ],
+  "ex": "Testing a theory confirms or rules out the suspected cause before a fix is planned."
+ },
+ {
+  "q": "A user's printer won't print. The technician suspects the print queue is stuck, clears it, and the printer starts printing.\nWhich of the following BEST describes what the technician learned?",
+  "correct": [
+   "The theory was confirmed by the test"
+  ],
+  "wrong": [
+   "The theory was ruled out by the test",
+   "The problem was never identified correctly",
+   "The issue must now be escalated to a vendor"
+  ],
+  "ex": "Clearing the queue fixed the issue, which confirms the theory that a stuck queue was the cause."
+ },
+ {
+  "q": "A technician suspects a failing network cable is causing a PC's dropped connections.\nWhich of the following are good ways to test this theory? (Choose two.)",
+  "correct": [
+   "Swap in a known-good cable",
+   "Test the cable with a cable tester"
+  ],
+  "wrong": [
+   "Reinstall the operating system first",
+   "Replace the PC's motherboard",
+   "Ask the user to restart daily"
+  ],
+  "ex": "Swapping in a known-good cable or using a cable tester directly tests the theory. Reinstalling the OS or replacing the motherboard doesn't test the cable."
+ },
+ {
+  "q": "A technician has tested three theories about a server error without finding the cause. The server is critical, and she lacks access to its configuration.\nWhich of the following should she do?",
+  "correct": [
+   "Escalate the issue to the right team"
+  ],
+  "wrong": [
+   "Keep guessing until something works",
+   "Close the ticket as unable to reproduce",
+   "Reboot the server repeatedly to see"
+  ],
+  "ex": "When theories aren't confirmed and the technician lacks access or expertise, escalating to the right team is the correct next step."
+ },
+ {
+  "q": "Once a theory is confirmed, what should a technician do NEXT?",
+  "correct": [
+   "Determine the next steps to resolve it"
+  ],
+  "wrong": [
+   "Start over by identifying the problem from scratch",
+   "Write the lessons learned immediately",
+   "Test a different theory just in case"
+  ],
+  "ex": "After confirming the cause, the technician determines the next steps and then establishes a plan of action."
+ },
+ {
+  "q": "A technician suspects a laptop's keyboard has failed. She connects an external USB keyboard, and it types normally.\nWhich of the following does this test show?",
+  "correct": [
+   "The built-in keyboard is likely the cause"
+  ],
+  "wrong": [
+   "The operating system is definitely corrupt",
+   "The USB port on the laptop has failed",
+   "The laptop's screen needs replacing"
+  ],
+  "ex": "The external keyboard works, so the computer and OS accept keyboard input. That points to the built-in keyboard as the cause."
+ },
+ {
+  "q": "A user's phone won't connect to the office Wi-Fi. The technician suspects the phone, so she tries connecting her own phone to the same network. It also fails.\nWhich of the following is the BEST conclusion?",
+  "correct": [
+   "The theory is likely wrong; check the network"
+  ],
+  "wrong": [
+   "The user's phone is definitely broken and must be replaced",
+   "The technician's own phone is also broken",
+   "The problem has now been fully resolved"
+  ],
+  "ex": "Two different phones fail, so the problem is more likely the Wi-Fi network than the user's phone. The technician should form a new theory."
+ },
+ {
+  "q": "Which of the following is an example of testing a theory?",
+  "correct": [
+   "Swapping a suspect part for a known-good one"
+  ],
+  "wrong": [
+   "Asking the user exactly when the problem first started",
+   "Writing the fix in the knowledge base",
+   "Telling the user the issue is resolved"
+  ],
+  "ex": "Swapping a part for one known to work tests whether that part is the cause. Asking questions is identifying the problem, and writing it up is documentation."
+ },
+ {
+  "q": "A technician believes a slow computer is caused by a startup program. She disables it, restarts, and the computer is still slow.\nWhat does this result mean?",
+  "correct": [
+   "The startup program wasn't the cause"
+  ],
+  "wrong": [
+   "The startup program was confirmed as the cause",
+   "The computer must have a hardware failure",
+   "The problem should be documented as solved"
+  ],
+  "ex": "Disabling the program didn't help, so the theory is ruled out. She should form a new theory; that doesn't prove a hardware failure."
+ },
+ {
+  "q": "A technician is testing the theory that a web browser extension causes a website to fail.\nWhich of the following are valid tests? (Choose two.)",
+  "correct": [
+   "Open the site in a private window",
+   "Disable the extension and reload the site"
+  ],
+  "wrong": [
+   "Replace the computer's hard drive",
+   "Reset the office router to factory defaults",
+   "Reinstall every single application on the computer"
+  ],
+  "ex": "Turning off the extension or using a private window without extensions directly tests whether the extension is the cause. The other actions are unrelated and disruptive."
+ },
+ {
+  "q": "A technician suspects an overheating CPU causes random shutdowns. He checks the CPU temperature in monitoring software while the computer runs a heavy task.\nWhich step is the technician performing?",
+  "correct": [
+   "Testing the theory"
+  ],
+  "wrong": [
+   "Identifying the problem",
+   "Implementing preventive measures",
+   "Documenting lessons learned"
+  ],
+  "ex": "Measuring the temperature under load checks whether overheating is the actual cause, which is testing the theory."
+ },
+ {
+  "q": "Which of the following describes \"known-good\" equipment?",
+  "correct": [
+   "Equipment confirmed to work correctly"
+  ],
+  "wrong": [
+   "Equipment that the user owns personally",
+   "Equipment that has never been used before",
+   "Equipment that is the most expensive option"
+  ],
+  "ex": "Known-good equipment has been confirmed to work, so swapping it in shows whether the original part is the cause."
+ },
+ {
+  "q": "A user can't print to a network printer. The technician suspects the user's computer and prints from another computer, which works.\nWhich of the following does this test show?",
+  "correct": [
+   "The problem is likely the user's computer"
+  ],
+  "wrong": [
+   "The printer is definitely broken and needs replacing",
+   "The network is down for every user",
+   "The test proves nothing useful at all"
+  ],
+  "ex": "The printer works from another computer, so the printer and network are fine. The problem is likely with the user's computer or its settings."
+ },
+ {
+  "q": "A technician thinks an app crashes because of a corrupted settings file. Before deleting it, she wants to test safely.\nWhich of the following is the BEST way to test this theory?",
+  "correct": [
+   "Rename the file so the app makes a new one"
+  ],
+  "wrong": [
+   "Delete the entire user profile right away to be safe",
+   "Reinstall the operating system first",
+   "Replace the computer's storage drive"
+  ],
+  "ex": "Renaming the settings file lets the app create a fresh one while keeping the original in case it's needed. If the crashes stop, the theory is confirmed."
+ },
+ {
+  "q": "Which of the following should a technician do when testing a theory?",
+  "correct": [
+   "Change one thing at a time"
+  ],
+  "wrong": [
+   "Change many things at once",
+   "Skip checking the results",
+   "Test only the least likely cause"
+  ],
+  "ex": "Changing one thing at a time shows exactly which change made a difference."
+ },
+ {
+  "q": "A technician tests a theory, and the result confirms it.\nWhich of the following are appropriate next actions? (Choose two.)",
+  "correct": [
+   "Determine how to resolve the cause",
+   "Establish a plan of action"
+  ],
+  "wrong": [
+   "Form a different theory instead",
+   "Escalate because it was confirmed",
+   "Close the ticket without fixing it"
+  ],
+  "ex": "Once a theory is confirmed, the technician determines next steps and establishes a plan of action. A confirmed theory doesn't need a new theory or escalation."
+ },
+ {
+  "q": "A technician suspects a laptop's Wi-Fi card has failed. She plugs in a USB Wi-Fi adapter, and the laptop connects normally.\nWhich of the following BEST describes this result?",
+  "correct": [
+   "The internal Wi-Fi card is likely the cause"
+  ],
+  "wrong": [
+   "The wireless network itself is likely the real cause",
+   "The laptop's operating system has become corrupt",
+   "The USB Wi-Fi adapter is also failing"
+  ],
+  "ex": "The laptop connects with a different adapter, so the network and OS are fine. That points to the internal Wi-Fi card."
+ },
+ {
+  "q": "Which of the following is the BEST reason to escalate a problem?",
+  "correct": [
+   "The cause is beyond the technician's skill or access"
+  ],
+  "wrong": [
+   "The user asked a lot of follow-up questions about it",
+   "The first theory was confirmed by testing",
+   "The problem was easy to solve quickly"
+  ],
+  "ex": "Escalation is appropriate when the problem is outside the technician's expertise, authority, or access."
+ },
+ {
+  "q": "A teacher's projector image flickers. The technician suspects the cable, swaps it for a known-good cable, and the flicker stops.\nWhat should the technician do NEXT?",
+  "correct": [
+   "Plan and implement the fix"
+  ],
+  "wrong": [
+   "Form a new theory about the cause",
+   "Escalate the issue to the vendor",
+   "Ask the teacher when it began"
+  ],
+  "ex": "The test confirmed the cable as the cause, so the next step is to establish a plan of action and implement the fix."
+ },
+ {
+  "q": "A technician suspects a router is the cause of an office outage and restarts it. The outage continues, and the router's lights show the internet line is down.\nWhich of the following is the BEST next step?",
+  "correct": [
+   "Contact the internet provider to escalate"
+  ],
+  "wrong": [
+   "Restart the router again every few minutes",
+   "Replace every computer in the office",
+   "Tell staff the outage is fixed"
+  ],
+  "ex": "The router's lights show the internet line is down, which is outside the office's control. Escalating to the provider is appropriate."
+ },
+ {
+  "q": "Which of the following describes testing a theory in a way that avoids data loss?",
+  "correct": [
+   "Back up data before making changes"
+  ],
+  "wrong": [
+   "Delete files to see if things improve",
+   "Format the drive to test the theory",
+   "Skip backups to save time testing"
+  ],
+  "ex": "Backing up before testing protects the user's data if a test causes unexpected problems."
+ },
+ {
+  "q": "A technician suspects a USB port is faulty because a flash drive isn't detected.\nWhich of the following tests would help confirm the theory? (Choose two.)",
+  "correct": [
+   "Try the drive in a different port",
+   "Try a different device in the same port"
+  ],
+  "wrong": [
+   "Replace the computer's monitor with a larger one",
+   "Reinstall the office email client",
+   "Change the user's password"
+  ],
+  "ex": "Trying the drive in another port and another device in the same port isolates whether the port is the problem."
+ },
+ {
+  "q": "A technician thinks an outdated printer driver causes garbled printouts. She installs the latest driver from the manufacturer, and the next printout is correct.\nWhich of the following BEST describes this outcome?",
+  "correct": [
+   "The theory was confirmed"
+  ],
+  "wrong": [
+   "The theory was ruled out",
+   "The problem needs escalation",
+   "The problem was misidentified"
+  ],
+  "ex": "Updating the driver fixed the printouts, which confirms that the old driver was the cause."
+ },
+ {
+  "q": "Which of the following is an example of a theory that was NOT confirmed?",
+  "correct": [
+   "Replacing a cable didn't fix the problem"
+  ],
+  "wrong": [
+   "Replacing a cable completely fixed the problem",
+   "A new driver solved the issue",
+   "Clearing a queue restored printing"
+  ],
+  "ex": "If replacing a cable doesn't change anything, the cable theory is ruled out. The other examples confirm their theories."
+ },
+ {
+  "q": "A user reports her laptop shuts off after 10 minutes. The technician suspects the battery, so she runs the laptop plugged in with the battery removed. It still shuts off after 10 minutes.\nWhich of the following is the BEST conclusion?",
+  "correct": [
+   "The battery likely isn't the cause"
+  ],
+  "wrong": [
+   "The battery is confirmed as the cause",
+   "The power outlet must be faulty",
+   "The problem has been resolved"
+  ],
+  "ex": "The laptop still shuts off without the battery, so the battery theory is likely ruled out. Overheating could be the next theory."
+ },
+ {
+  "q": "A technician suspects malware is slowing a computer. She runs a full anti-malware scan, and it finds and removes several threats. The computer is now fast.\nWhich of the following BEST describes this?",
+  "correct": [
+   "The malware theory was confirmed"
+  ],
+  "wrong": [
+   "The malware theory was ruled out",
+   "The problem should be escalated",
+   "The scan proved nothing useful"
+  ],
+  "ex": "Removing the malware fixed the slowness, which confirms the theory."
+ },
+ {
+  "q": "Which of the following comes right after testing the theory?",
+  "correct": [
+   "Establish a plan of action"
+  ],
+  "wrong": [
+   "Identify the problem again",
+   "Question the obvious",
+   "Gather information"
+  ],
+  "ex": "After the cause is confirmed, the next step is establishing a plan of action to resolve it."
+ },
+ {
+  "q": "A technician's first theory was wrong, and she has run out of ideas.\nWhich of the following are appropriate actions? (Choose two.)",
+  "correct": [
+   "Research the symptoms in a knowledge base",
+   "Escalate to a senior technician"
+  ],
+  "wrong": [
+   "Close the ticket as resolved",
+   "Guess and replace random parts until it works",
+   "Tell the user nothing is wrong"
+  ],
+  "ex": "Researching further or escalating are both appropriate when theories aren't confirmed. Closing the ticket, guessing, or dismissing the user doesn't resolve the problem."
+ },
+ {
+  "q": "A technician suspects a failing power supply is causing a desktop to shut down. She uses a power supply tester, which shows the voltages are normal.\nWhich of the following is the BEST conclusion?",
+  "correct": [
+   "The power supply theory is likely wrong"
+  ],
+  "wrong": [
+   "The power supply is confirmed as the cause",
+   "The computer has no problem at all",
+   "The tester must be broken"
+  ],
+  "ex": "Normal voltages suggest the power supply isn't the cause, so the technician should form a new theory."
+ },
+ {
+  "q": "Which of the following BEST describes why technicians test theories before fixing anything?",
+  "correct": [
+   "To avoid fixing the wrong thing"
+  ],
+  "wrong": [
+   "To make the repair take longer",
+   "To skip documenting the solution",
+   "To avoid talking with the user"
+  ],
+  "ex": "Testing first confirms the actual cause, so the technician doesn't waste time or money fixing the wrong thing."
+ },
+ {
+  "q": "A technician thinks a user's email problem is caused by a full mailbox. She checks the mailbox size, and it is well under the limit.\nWhat should the technician do NEXT?",
+  "correct": [
+   "Develop a new theory"
+  ],
+  "wrong": [
+   "Delete the user's old emails",
+   "Close the ticket as resolved",
+   "Order a new computer"
+  ],
+  "ex": "The mailbox isn't full, so the theory is ruled out. The technician should develop a new theory."
+ },
+ {
+  "q": "A technician suspects a smartphone app is draining the battery. She checks the battery usage screen, which shows the app used 60 percent of the battery today.\nWhich of the following does this check do?",
+  "correct": [
+   "Confirms the theory with evidence"
+  ],
+  "wrong": [
+   "Rules out the theory with evidence",
+   "Implements the final solution",
+   "Documents the lessons learned"
+  ],
+  "ex": "The battery usage screen provides evidence that the app is the cause, which confirms the theory."
+ },
+ {
+  "q": "Which of the following is MOST likely to happen if a technician changes several settings at once while testing?",
+  "correct": [
+   "It will be unclear which change fixed it"
+  ],
+  "wrong": [
+   "The problem will always be fixed faster",
+   "Documentation will no longer be needed",
+   "The theory will be confirmed automatically"
+  ],
+  "ex": "Changing several things at once makes it hard to tell which change made the difference."
+ },
+ {
+  "q": "A technician suspects a computer's slow performance is caused by too little RAM.\nWhich of the following would help test this theory? (Choose two.)",
+  "correct": [
+   "Check memory usage in Task Manager",
+   "Temporarily close memory-heavy apps"
+  ],
+  "wrong": [
+   "Replace the monitor with a larger one",
+   "Reinstall the web browser",
+   "Update the printer's firmware"
+  ],
+  "ex": "Checking memory usage and closing memory-heavy apps show whether limited RAM is causing the slowness."
+ },
+ {
+  "q": "A technician suspects a monitor is faulty. She connects it to a different computer, and it works perfectly.\nWhich of the following does this test show?",
+  "correct": [
+   "The monitor is likely not the cause"
+  ],
+  "wrong": [
+   "The monitor is definitely the cause",
+   "Both computers are now broken",
+   "The problem was fully resolved"
+  ],
+  "ex": "The monitor works with another computer, so the problem is more likely the original computer, its video output, or the cable."
+ },
+ {
+  "q": "Which of the following describes when a technician should stop testing and escalate?",
+  "correct": [
+   "When the cause is outside their scope"
+  ],
+  "wrong": [
+   "When the first test confirms the theory",
+   "When the user is satisfied with the result",
+   "When documentation has been completed"
+  ],
+  "ex": "Escalation is the right move when the problem is outside the technician's scope, skills, or permissions."
+ },
+ {
+  "q": "A user's laptop speakers are silent. The technician suspects a muted setting and finds the volume is muted. She unmutes it, and sound plays.\nWhich of the following BEST describes this?",
+  "correct": [
+   "The theory was tested and confirmed"
+  ],
+  "wrong": [
+   "The theory was tested and ruled out",
+   "The problem should be escalated now",
+   "The problem was never identified"
+  ],
+  "ex": "Unmuting restored sound, which confirms the theory that the volume was muted."
+ },
+ {
+  "q": "A technician suspects a game console can't connect online because of the home router. She connects the console directly to the modem, and it connects.\nWhich of the following does this test MOST likely show?",
+  "correct": [
+   "The router is likely the cause"
+  ],
+  "wrong": [
+   "The modem is likely the cause",
+   "The console is definitely broken",
+   "The internet service is down"
+  ],
+  "ex": "The console connects when the router is bypassed, which points to the router or its settings as the cause."
+ },
+ {
+  "q": "Which of the following is TRUE about testing a theory?",
+  "correct": [
+   "It can confirm or rule out the cause"
+  ],
+  "wrong": [
+   "It always confirms the first theory",
+   "It replaces the need to fix the issue",
+   "It is done after documentation"
+  ],
+  "ex": "A test can either confirm the theory or rule it out. If ruled out, the technician forms a new theory or escalates."
+ },
+ {
+  "q": "A technician suspects a full print queue is stopping a printer. She checks the queue and finds it empty.\nWhat should the technician do NEXT?",
+  "correct": [
+   "Form a different theory"
+  ],
+  "wrong": [
+   "Clear the empty queue again",
+   "Close the ticket as fixed",
+   "Replace the printer now"
+  ],
+  "ex": "An empty queue rules out the theory, so the technician should form a different theory."
+ },
+ {
+  "q": "A technician confirmed that a failed hard drive is causing a computer not to boot.\nWhich of the following are appropriate next steps? (Choose two.)",
+  "correct": [
+   "Plan how to replace the drive",
+   "Consider how to restore the user's data"
+  ],
+  "wrong": [
+   "Form a new theory about the cause",
+   "Escalate because the theory was confirmed",
+   "Close the ticket without any repair"
+  ],
+  "ex": "With the cause confirmed, the technician plans the repair, including how to replace the drive and restore data from backup."
+ },
+ {
+  "q": "A technician suspects a user's slow internet is caused by Wi-Fi interference. She connects the laptop with an Ethernet cable, and speeds become normal.\nWhich of the following BEST describes the result?",
+  "correct": [
+   "It supports the Wi-Fi theory"
+  ],
+  "wrong": [
+   "It rules out the Wi-Fi theory",
+   "It shows the ISP is the cause",
+   "It shows the laptop is broken"
+  ],
+  "ex": "Speeds are normal on a wired connection, which supports the theory that the Wi-Fi connection is causing the slowdown."
+ },
+ {
+  "q": "Which of the following BEST describes a test that rules out a theory?",
+  "correct": [
+   "The suspected fix doesn't change the problem"
+  ],
+  "wrong": [
+   "The suspected fix completely solves the problem",
+   "The user says the problem is now gone",
+   "The problem disappears after the change"
+  ],
+  "ex": "When the suspected cause is addressed and nothing changes, the theory is ruled out."
+ },
+ {
+  "q": "A technician is testing whether a corrupted user profile causes a sign-in error. She signs in as a different test user on the same computer, and it works.\nWhich of the following does this result suggest?",
+  "correct": [
+   "The original user profile is likely the cause"
+  ],
+  "wrong": [
+   "The computer's hardware has failed completely",
+   "The network is down for every user",
+   "The test user's account is the problem"
+  ],
+  "ex": "Another account works on the same computer, which suggests the problem is with the original user's profile."
+ },
+ {
+  "q": "A technician suspects a user's slow file saves are caused by a nearly full network share. She saves the same file to the local drive, and it saves instantly.\nWhich of the following does this result MOST likely show?",
+  "correct": [
+   "The problem is related to the network share"
+  ],
+  "wrong": [
+   "The local drive is the cause of the slow saves",
+   "The file itself is corrupted and must be deleted",
+   "The user's keyboard is causing the slow saves"
+  ],
+  "ex": "Saving locally is fast, so the computer and file are fine. That supports the theory that the network share is the cause."
+ },
+ {
+  "q": "Which of the following is the BEST description of a confirmed theory?",
+  "correct": [
+   "A test showed the suspected cause is real"
+  ],
+  "wrong": [
+   "The user agreed with the technician's guess",
+   "The technician wrote the theory in the ticket",
+   "The theory was the first one the technician had"
+  ],
+  "ex": "A theory is confirmed only when a test shows the suspected cause is actually behind the problem."
+ },
+ {
+  "q": "A technician suspects a scanner's USB cable is bad. She tries a new cable, and the scanner still isn't detected. She then tries the scanner on another PC, and it works.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The first PC's port or driver"
+  ],
+  "wrong": [
+   "The scanner's original USB cable",
+   "The scanner's glass is too dirty",
+   "The second PC's operating system"
+  ],
+  "ex": "The new cable didn't help, but the scanner works on another PC, so the first PC's USB port or scanner driver is the most likely cause."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "An engineering firm needs computers for staff who run 3D modeling and simulation software all day at their desks.\nWhich of the following device types BEST meets this need?",
+  "correct": [
+   "Workstation"
+  ],
+  "wrong": [
+   "E-reader with a large E Ink screen",
+   "Basic tablet with a stylus accessory",
+   "Smart speaker with a voice assistant"
+  ],
+  "ex": "Workstations are powerful desktop computers with strong CPUs, GPUs, and lots of RAM for demanding tasks like 3D modeling."
+ },
+ {
+  "q": "Which of the following BEST describes a workstation?",
+  "correct": [
+   "A powerful desktop computer used by one person"
+  ],
+  "wrong": [
+   "A portable device for reading digital books",
+   "A server that hosts websites for many users",
+   "A small sensor that reports room temperatures"
+  ],
+  "ex": "A workstation is a high-performance desktop computer used by one person for demanding work."
+ },
+ {
+  "q": "A video production company is buying workstations for editors who work with 8K footage.\nWhich of the following components are MOST important? (Choose two.)",
+  "correct": [
+   "A powerful GPU",
+   "Large amounts of RAM"
+  ],
+  "wrong": [
+   "A small e-reader display",
+   "A built-in cellular modem",
+   "A low-power tablet processor"
+  ],
+  "ex": "Editing 8K video needs a powerful GPU and plenty of RAM, along with a strong CPU and fast storage."
+ },
+ {
+  "q": "A data analyst's workstation crashes during large calculations. A technician finds a memory error logged each time.\nWhich of the following workstation features would BEST help prevent this?",
+  "correct": [
+   "ECC memory"
+  ],
+  "wrong": [
+   "A faster GPU",
+   "A larger SSD",
+   "Extra USB ports"
+  ],
+  "ex": "Error-correcting code (ECC) memory detects and fixes many memory errors, which improves stability for critical calculations."
+ },
+ {
+  "q": "Which of the following is a common difference between a workstation and a basic office PC?",
+  "correct": [
+   "Higher-end components"
+  ],
+  "wrong": [
+   "Smaller amounts of RAM",
+   "No dedicated graphics option",
+   "Built-in E Ink display"
+  ],
+  "ex": "Workstations use higher-end CPUs, GPUs, and more RAM than basic office PCs."
+ },
+ {
+  "q": "An architect works at a desk with three large monitors and runs rendering software overnight.\nWhich of the following devices BEST fits her needs?",
+  "correct": [
+   "Workstation"
+  ],
+  "wrong": [
+   "Smartphone",
+   "E-reader",
+   "Smartwatch with a heart-rate sensor"
+  ],
+  "ex": "A workstation supports multiple monitors and has the power to render large projects."
+ },
+ {
+  "q": "Which of the following describes a workstation's typical location?",
+  "correct": [
+   "On or under a user's desk"
+  ],
+  "wrong": [
+   "In a pocket or purse",
+   "In a server room rack",
+   "On a user's wrist like a watch"
+  ],
+  "ex": "Workstations are desktop computers that sit on or under a user's desk."
+ },
+ {
+  "q": "A scientist needs to add a second high-end graphics card to her computer for a research project.\nWhich device type MOST likely supports this upgrade?",
+  "correct": [
+   "Tower workstation"
+  ],
+  "wrong": [
+   "Ultrathin laptop",
+   "Basic tablet with a keyboard case",
+   "E-reader"
+  ],
+  "ex": "Tower workstations have expansion slots and power supplies that can handle multiple graphics cards."
+ },
+ {
+  "q": "A company is deciding between workstations and laptops for its CAD designers, who never travel.\nWhich of the following are advantages of workstations? (Choose two.)",
+  "correct": [
+   "More expansion and upgrade options",
+   "Better cooling for long, heavy tasks"
+  ],
+  "wrong": [
+   "Better portability between offices",
+   "Built-in batteries for power outages",
+   "Smaller size for carrying in a bag"
+  ],
+  "ex": "Workstations offer more upgrade options and better cooling for sustained heavy work. Laptops are better for portability and batteries."
+ },
+ {
+  "q": "A workstation user reports her computer is slow when working on very large files. Her storage is a 7,200 RPM hard drive.\nWhich of the following upgrades would MOST likely help?",
+  "correct": [
+   "An NVMe SSD"
+  ],
+  "wrong": [
+   "A new keyboard",
+   "A larger monitor",
+   "A new mouse pad"
+  ],
+  "ex": "An NVMe SSD loads and saves large files much faster than a spinning hard drive."
+ },
+ {
+  "q": "Which of the following tasks is MOST suited to a workstation?",
+  "correct": [
+   "Rendering 3D animation"
+  ],
+  "wrong": [
+   "Reading a novel outdoors",
+   "Paying at a store checkout",
+   "Tracking daily step counts"
+  ],
+  "ex": "3D rendering needs the power of a workstation. Reading, paying, and step tracking are done on mobile devices."
+ },
+ {
+  "q": "A workstation runs 24/7 rendering jobs, and the room gets hot. The computer sometimes shuts down unexpectedly.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Overheating"
+  ],
+  "wrong": [
+   "Low disk space",
+   "A weak Wi-Fi signal",
+   "An old mouse driver"
+  ],
+  "ex": "Long heavy workloads in a hot room can cause overheating shutdowns. Better cooling and airflow help."
+ },
+ {
+  "q": "Which of the following is MOST likely included in a workstation but NOT in a basic tablet?",
+  "correct": [
+   "Expansion slots"
+  ],
+  "wrong": [
+   "A touchscreen display",
+   "A battery",
+   "Wi-Fi"
+  ],
+  "ex": "Workstations have internal expansion slots for upgrades. Tablets have touchscreens, batteries, and Wi-Fi, but no expansion slots."
+ },
+ {
+  "q": "A technician is setting up a new workstation for a video editor.\nWhich of the following steps are appropriate? (Choose two.)",
+  "correct": [
+   "Install the GPU vendor's latest driver",
+   "Connect it to a UPS"
+  ],
+  "wrong": [
+   "Remove the case fans to reduce noise",
+   "Disable all security updates permanently",
+   "Block the front air intake"
+  ],
+  "ex": "Current GPU drivers improve performance, and a UPS protects work during power problems. Removing fans or blocking airflow causes overheating."
+ },
+ {
+  "q": "A financial analyst wants to view many spreadsheets and charts at once at her desk.\nWhich of the following workstation setups BEST supports this?",
+  "correct": [
+   "Multiple monitors"
+  ],
+  "wrong": [
+   "A smaller single screen",
+   "A tablet stand",
+   "An e-reader"
+  ],
+  "ex": "Workstations often support several monitors, which gives more screen space for multitasking."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason a workstation costs more than a basic office PC?",
+  "correct": [
+   "More powerful, reliable parts"
+  ],
+  "wrong": [
+   "A built-in cellular plan",
+   "A smaller power supply",
+   "Fewer memory slots on the board"
+  ],
+  "ex": "Workstations use more powerful and reliable components, such as professional GPUs and ECC memory."
+ },
+ {
+  "q": "A workstation used for audio production has crackling sound only when the CPU is very busy.\nWhich of the following upgrades would MOST likely help?",
+  "correct": [
+   "A faster CPU or more RAM"
+  ],
+  "wrong": [
+   "A larger monitor",
+   "A longer mouse cable",
+   "A different keyboard layout"
+  ],
+  "ex": "Audio glitches under heavy load suggest the system can't keep up. More processing power or RAM helps."
+ },
+ {
+  "q": "Which of the following BEST describes a \"tower\" workstation?",
+  "correct": [
+   "An upright desktop case"
+  ],
+  "wrong": [
+   "A rack-mounted server",
+   "A wall-mounted router",
+   "A wearable fitness device"
+  ],
+  "ex": "A tower is an upright desktop case that sits on or under a desk."
+ },
+ {
+  "q": "An office manager asks why the design team uses workstations instead of the same laptops as everyone else.\nWhich of the following is the BEST answer?",
+  "correct": [
+   "Their design software needs much more power"
+  ],
+  "wrong": [
+   "Workstations are easier to carry around offices",
+   "Workstations have a much longer battery life",
+   "Laptops can't connect to any office network"
+  ],
+  "ex": "Design software often needs more processing power, RAM, and graphics capability than standard laptops provide."
+ },
+ {
+  "q": "A research lab is buying workstations for running simulations that take days.\nWhich features would help reliability? (Choose two.)",
+  "correct": [
+   "ECC memory",
+   "Strong cooling"
+  ],
+  "wrong": [
+   "An E Ink display",
+   "A tiny battery",
+   "A phone SIM slot"
+  ],
+  "ex": "ECC memory reduces errors, and strong cooling keeps components stable during long jobs."
+ },
+ {
+  "q": "A workstation's video output goes black when the user starts a 3D program, but basic apps work.\nWhich of the following should the technician check FIRST?",
+  "correct": [
+   "The graphics driver"
+  ],
+  "wrong": [
+   "The keyboard batteries",
+   "The printer queue",
+   "The webcam privacy cover"
+  ],
+  "ex": "Problems that appear only with 3D programs point to the graphics driver or GPU."
+ },
+ {
+  "q": "Which of the following is NOT a typical workstation use?",
+  "correct": [
+   "Carrying it on a jog"
+  ],
+  "wrong": [
+   "Engineering design and drafting",
+   "Video editing",
+   "Data analysis"
+  ],
+  "ex": "Workstations are stationary computers for demanding work, not portable fitness devices."
+ },
+ {
+  "q": "A company wants workstations to keep running long enough to save work during a short power outage.\nWhich of the following should be added?",
+  "correct": [
+   "A UPS"
+  ],
+  "wrong": [
+   "A Wi-Fi extender",
+   "A larger monitor",
+   "A keyboard tray"
+  ],
+  "ex": "An uninterruptible power supply provides battery power so users can save work and shut down safely."
+ },
+ {
+  "q": "Which of the following describes why workstations often have large power supplies?",
+  "correct": [
+   "To power high-end components"
+  ],
+  "wrong": [
+   "To charge nearby smartphones",
+   "To run the office lighting",
+   "To power the building's elevator"
+  ],
+  "ex": "Powerful CPUs and GPUs need more power, so workstations have larger power supplies."
+ },
+ {
+  "q": "A software developer compiles large programs many times a day and waits minutes each time.\nWhich of the following would MOST likely reduce wait time?",
+  "correct": [
+   "A workstation with many more CPU cores"
+  ],
+  "wrong": [
+   "A smartphone with a much larger screen",
+   "A tablet that comes with a stylus pen",
+   "An e-reader with a built-in front light"
+  ],
+  "ex": "Compiling code benefits from many CPU cores and fast storage, which workstations provide."
+ },
+ {
+  "q": "A designer is choosing monitors for her new workstation.\nWhich of the following features are MOST important for color-accurate design work? (Choose two.)",
+  "correct": [
+   "Wide color gamut support",
+   "Color calibration support"
+  ],
+  "wrong": [
+   "A built-in tape drive",
+   "A phone charging dock only",
+   "A tiny 10-inch display"
+  ],
+  "ex": "Wide color gamut and calibration help designers see accurate colors."
+ },
+ {
+  "q": "An engineer's workstation has 16 GB of RAM and slows down when she opens large assemblies. Task Manager shows memory almost full.\nWhich upgrade is MOST appropriate?",
+  "correct": [
+   "More RAM"
+  ],
+  "wrong": [
+   "A new mouse",
+   "A second monitor",
+   "More speakers"
+  ],
+  "ex": "Memory nearly full means more RAM would help her work with large models."
+ },
+ {
+  "q": "Which of the following describes a workstation's storage?",
+  "correct": [
+   "Often fast SSDs, plus extra drives for data"
+  ],
+  "wrong": [
+   "Only a single magnetic tape reel inside",
+   "Only cloud storage with no local disk",
+   "Only an optical disc for all files"
+  ],
+  "ex": "Workstations commonly use fast SSDs for the OS and projects, and may add drives for more capacity."
+ },
+ {
+  "q": "A school's media lab workstations are being replaced. Students used them for video editing projects.\nWhich of the following should the technician do with the old drives?",
+  "correct": [
+   "Securely wipe them"
+  ],
+  "wrong": [
+   "Leave all files on them",
+   "Give them to students",
+   "Throw them in the trash"
+  ],
+  "ex": "Securely wiping the drives protects students' and the school's data before disposal or reuse."
+ },
+ {
+  "q": "Which of the following describes a professional graphics card in a workstation?",
+  "correct": [
+   "A GPU built for design apps"
+  ],
+  "wrong": [
+   "A card that adds cellular data",
+   "A card that adds an E Ink screen",
+   "A card that charges phones"
+  ],
+  "ex": "Professional GPUs are tested and certified for design, engineering, and content-creation software."
+ },
+ {
+  "q": "A workstation's fans are loud and the case is very dusty inside.\nWhich of the following should the technician do?",
+  "correct": [
+   "Clean dust with compressed air"
+  ],
+  "wrong": [
+   "Remove the fans to stop the noise",
+   "Cover the vents with plastic",
+   "Run it with the side panel taped shut"
+  ],
+  "ex": "Cleaning dust improves airflow and cooling, which often quiets fans."
+ },
+ {
+  "q": "A company is buying workstations for 3D artists.\nWhich components should the company prioritize? (Choose two.)",
+  "correct": [
+   "GPU",
+   "RAM"
+  ],
+  "wrong": [
+   "E Ink panel",
+   "SIM card",
+   "Smartwatch band"
+  ],
+  "ex": "3D work depends on a strong GPU and plenty of RAM."
+ },
+ {
+  "q": "A workstation user reports that her external drive is slow when copying large video files. It is connected to an old USB 2.0 port.\nWhich of the following should she try FIRST?",
+  "correct": [
+   "A faster USB port"
+  ],
+  "wrong": [
+   "A different USB cable color",
+   "A different printer",
+   "A larger monitor"
+  ],
+  "ex": "USB 2.0 is slow for large files. A USB 3.x or USB-C port is much faster."
+ },
+ {
+  "q": "Which of the following BEST describes the main user of a workstation?",
+  "correct": [
+   "One professional at a time"
+  ],
+  "wrong": [
+   "Hundreds of users at once",
+   "A wearable fitness tracker",
+   "A city's traffic lights"
+  ],
+  "ex": "A workstation is used by one person at a time. Servers serve many users."
+ },
+ {
+  "q": "A workstation is used to train machine learning models with large datasets.\nWhich component is MOST important?",
+  "correct": [
+   "A powerful GPU"
+  ],
+  "wrong": [
+   "A webcam",
+   "A fingerprint reader",
+   "A smaller monitor"
+  ],
+  "ex": "Machine learning training relies heavily on GPU processing."
+ },
+ {
+  "q": "Which of the following is MOST likely true about upgrading a workstation?",
+  "correct": [
+   "Parts are often easy to replace"
+  ],
+  "wrong": [
+   "Parts are always soldered in place",
+   "It can never take more RAM",
+   "It has no internal slots at all"
+  ],
+  "ex": "Workstations usually have accessible slots and bays, making upgrades easier than on laptops or tablets."
+ },
+ {
+  "q": "A photographer edits RAW images on a workstation and wants faster previews.\nWhich upgrade is MOST likely to help?",
+  "correct": [
+   "Faster SSD, more RAM"
+  ],
+  "wrong": [
+   "A higher-res monitor",
+   "A new keyboard",
+   "A better sound card"
+  ],
+  "ex": "Faster storage and more RAM speed up loading and previewing large RAW files."
+ },
+ {
+  "q": "A technician is planning workstation placement in an office.\nWhich of the following are good practices? (Choose two.)",
+  "correct": [
+   "Leave space for airflow",
+   "Use surge protection or a UPS"
+  ],
+  "wrong": [
+   "Place it in an enclosed cabinet",
+   "Put it next to a space heater",
+   "Stack papers on its vents"
+  ],
+  "ex": "Airflow prevents overheating, and power protection guards against surges and outages."
+ },
+ {
+  "q": "An accountant only uses email, a browser, and spreadsheets. Her manager suggests buying her a high-end workstation.\nWhich of the following is the BEST response?",
+  "correct": [
+   "A standard office PC is enough"
+  ],
+  "wrong": [
+   "She needs two high-end workstations",
+   "She needs a rack-mounted server",
+   "She needs a professional GPU"
+  ],
+  "ex": "Basic office tasks don't need workstation-level power. A standard PC saves money."
+ },
+ {
+  "q": "Which of the following describes a \"small form factor\" workstation?",
+  "correct": [
+   "A compact desktop with fewer slots"
+  ],
+  "wrong": [
+   "A server chassis that holds many drives",
+   "A wearable fitness band",
+   "A portable e-reader"
+  ],
+  "ex": "Small form factor desktops save space but usually have fewer expansion slots."
+ },
+ {
+  "q": "A workstation user wants to connect three monitors. Her graphics card has three DisplayPort outputs.\nWhich of the following does she need?",
+  "correct": [
+   "Three DisplayPort cables"
+  ],
+  "wrong": [
+   "Three Ethernet cables",
+   "Three VGA splitters",
+   "Three USB flash drives with drivers"
+  ],
+  "ex": "Each monitor connects to one DisplayPort output with its own cable."
+ },
+ {
+  "q": "Which of the following describes why workstations are often connected by wired Ethernet?",
+  "correct": [
+   "Fast, stable network access"
+  ],
+  "wrong": [
+   "To charge the workstation",
+   "To show video on monitors",
+   "To replace the power supply"
+  ],
+  "ex": "Wired Ethernet gives fast, reliable network access for large files and remote resources."
+ },
+ {
+  "q": "A data scientist asks whether a workstation or a server should run her personal analysis tools.\nWhich of the following is the BEST answer?",
+  "correct": [
+   "A workstation, since it handles one user's tasks"
+  ],
+  "wrong": [
+   "A server, since only servers run apps",
+   "An e-reader, since it saves more power",
+   "A router, since it handles network data"
+  ],
+  "ex": "Workstations are designed for one user's demanding tasks. Servers provide services to many users."
+ },
+ {
+  "q": "A technician is troubleshooting a workstation that randomly restarts during heavy rendering.\nWhich of the following are likely causes? (Choose two.)",
+  "correct": [
+   "Overheating",
+   "A weak PSU"
+  ],
+  "wrong": [
+   "A failing keyboard",
+   "A slow mouse speed",
+   "A loose USB cable"
+  ],
+  "ex": "Heavy loads can cause overheating or draw more power than the supply can deliver, leading to restarts."
+ },
+ {
+  "q": "A designer's workstation monitor shows colors differently from the printed brochures.\nWhich of the following should be done?",
+  "correct": [
+   "Calibrate the monitor"
+  ],
+  "wrong": [
+   "Replace the keyboard",
+   "Add more RAM",
+   "Turn off the Wi-Fi adapter"
+  ],
+  "ex": "Monitor calibration makes on-screen colors match printed output more closely."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to choose a workstation over a laptop?",
+  "correct": [
+   "Sustained high performance"
+  ],
+  "wrong": [
+   "Built-in battery for travel",
+   "Smaller size for backpacks",
+   "Lighter weight for commuting"
+  ],
+  "ex": "Workstations can sustain high performance for long periods with better cooling and power."
+ },
+ {
+  "q": "A company needs computers that can be easily repaired by its own IT staff with standard parts.\nWhich of the following is the BEST choice?",
+  "correct": [
+   "Tower workstations"
+  ],
+  "wrong": [
+   "Sealed ultrathin laptops",
+   "Basic e-readers",
+   "Smartwatches"
+  ],
+  "ex": "Tower workstations use standard, accessible parts that IT can replace."
+ },
+ {
+  "q": "Which of the following BEST describes the relationship between workstations and servers?",
+  "correct": [
+   "Workstations serve one user; servers serve many users"
+  ],
+  "wrong": [
+   "Workstations and servers are always identical machines",
+   "Servers are only used by one person at a time",
+   "Workstations host websites for the general public"
+  ],
+  "ex": "A workstation serves one user's work. A server provides services, such as files or websites, to many users."
+ },
+ {
+  "q": "A workstation used by an animator has one SSD that is almost full of old projects.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Add a second drive for archived projects"
+  ],
+  "wrong": [
+   "Delete the operating system to free space",
+   "Turn off the graphics card for good",
+   "Remove the case fans to make room"
+  ],
+  "ex": "Adding a second drive provides space for archiving old projects while keeping the fast SSD free for current work."
+ },
+ {
+  "q": "A GIS analyst works with very large map datasets and needs a computer that can hold several large internal drives.\nWhich of the following is the BEST choice?",
+  "correct": [
+   "A tower workstation"
+  ],
+  "wrong": [
+   "A thin-and-light tablet",
+   "A basic e-reader",
+   "A smart speaker"
+  ],
+  "ex": "Tower workstations have drive bays and room for several internal drives."
+ }
+]

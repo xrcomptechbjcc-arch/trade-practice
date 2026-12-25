@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which USB connector is small, oval-shaped, and can be plugged in either way up?",
+  "correct": [
+   "USB-C"
+  ],
+  "wrong": [
+   "USB Type-A",
+   "USB Type-B",
+   "USB Micro-B"
+  ],
+  "ex": "USB-C is reversible and oval-shaped. Type-A is the flat rectangular connector, and Type-B is squarer."
+ },
+ {
+  "q": "A user's new printer came with a cable that has a flat rectangular plug on one end and a squarer plug on the other.\nWhich connector MOST likely goes into the printer?",
+  "correct": [
+   "USB Type-B"
+  ],
+  "wrong": [
+   "USB Type-A",
+   "RJ11 telephone",
+   "HDMI Type A"
+  ],
+  "ex": "Printers often use USB Type-B, while the computer end uses Type-A."
+ },
+ {
+  "q": "Which of the following describes USB Type-A?",
+  "correct": [
+   "The flat rectangular host connector"
+  ],
+  "wrong": [
+   "The small reversible oval connector",
+   "The square connector on printers",
+   "A video-only display connector"
+  ],
+  "ex": "USB-A is the familiar flat rectangular connector found on computers and chargers."
+ },
+ {
+  "q": "A designer needs to connect a high-speed external SSD and a 4K monitor through a single port on her laptop.\nWhich port is BEST suited?",
+  "correct": [
+   "Thunderbolt"
+  ],
+  "wrong": [
+   "USB 2.0 Type-A port",
+   "VGA analog video port",
+   "RJ45 Ethernet port"
+  ],
+  "ex": "Thunderbolt over a USB-C connector carries fast data, video, and power through one port."
+ },
+ {
+  "q": "A technician is comparing USB-C and Thunderbolt.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Thunderbolt uses USB-C",
+   "Not all USB-C is Thunderbolt"
+  ],
+  "wrong": [
+   "Thunderbolt uses an RJ45 connector",
+   "USB-C ports can't carry any power",
+   "Thunderbolt is slower than USB 2.0"
+  ],
+  "ex": "Thunderbolt 3 and later use the USB-C shape, but a USB-C port only supports Thunderbolt if it's built for it (often marked with a lightning bolt)."
+ },
+ {
+  "q": "Which of the following is MOST likely to charge a modern laptop?",
+  "correct": [
+   "USB-C PD"
+  ],
+  "wrong": [
+   "USB 2.0 Type-B cable",
+   "VGA analog video cable",
+   "RJ11 telephone cable"
+  ],
+  "ex": "Many laptops charge through USB-C with power delivery."
+ },
+ {
+  "q": "A user plugs a USB 3.0 external drive into a USB 2.0 port. It works, but transfers are slow.\nWhich statement BEST explains this?",
+  "correct": [
+   "It works, but only at the slower USB 2.0 speed"
+  ],
+  "wrong": [
+   "USB 3.0 drives can't work in USB 2.0 ports",
+   "The drive will speed up over time",
+   "USB 2.0 is faster than USB 3.0"
+  ],
+  "ex": "USB is backward compatible, but the connection runs at the slower port's speed."
+ },
+ {
+  "q": "Which of the following describes Thunderbolt?",
+  "correct": [
+   "A fast data and video interface"
+  ],
+  "wrong": [
+   "A wireless standard for headphones",
+   "A fiber standard for building links",
+   "A storage standard for SATA drives"
+  ],
+  "ex": "Thunderbolt is a high-speed interface that carries data, video, and power."
+ },
+ {
+  "q": "A laptop has only USB-C ports, but the user's mouse uses USB-A.\nWhich accessory does she need?",
+  "correct": [
+   "A USB-C to USB-A adapter"
+  ],
+  "wrong": [
+   "An HDMI to VGA video adapter",
+   "An RJ45 to RJ11 coupler",
+   "A SATA to IDE drive converter"
+  ],
+  "ex": "A USB-C to USB-A adapter or hub lets USB-A devices connect to USB-C ports."
+ },
+ {
+  "q": "A technician is setting up a docking station for a laptop.\nWhich connections can a Thunderbolt dock usually provide through one cable? (Choose two.)",
+  "correct": [
+   "Video to external monitors",
+   "Power to charge the laptop"
+  ],
+  "wrong": [
+   "Fiber backbone between buildings",
+   "Cellular service to the laptop",
+   "Analog phone service to the desk"
+  ],
+  "ex": "Thunderbolt docks can carry video, data, network, and power over one cable."
+ },
+ {
+  "q": "Which of the following BEST describes USB's main purpose?",
+  "correct": [
+   "Connecting peripherals to computers"
+  ],
+  "wrong": [
+   "Connecting buildings with light",
+   "Connecting phones to cell towers",
+   "Connecting monitors with analog VGA"
+  ],
+  "ex": "USB connects keyboards, mice, drives, printers, and many other peripherals."
+ },
+ {
+  "q": "An older phone uses a small, trapezoid-shaped charging port. A user asks which cable to buy.\nWhich connector is MOST likely needed?",
+  "correct": [
+   "USB Micro-B"
+  ],
+  "wrong": [
+   "USB-C",
+   "USB Type-B",
+   "Thunderbolt 4"
+  ],
+  "ex": "Many older phones used Micro-B. Most newer phones use USB-C."
+ },
+ {
+  "q": "Which of the following is MOST likely to require a USB Type-B connection?",
+  "correct": [
+   "A desktop printer"
+  ],
+  "wrong": [
+   "A smartphone",
+   "A modern laptop",
+   "A wireless earbud"
+  ],
+  "ex": "Many printers and some scanners use USB Type-B ports."
+ },
+ {
+  "q": "A user's external SSD is rated for 10 Gbps but transfers at about 480 Mbps.\nWhich is the MOST likely cause?",
+  "correct": [
+   "It's plugged into a slow USB 2.0 port"
+  ],
+  "wrong": [
+   "The SSD is really a hard disk drive",
+   "The monitor is set to a 60 Hz refresh",
+   "The keyboard is connected wirelessly by Bluetooth"
+  ],
+  "ex": "USB 2.0 tops out at 480 Mbps, which limits faster drives."
+ },
+ {
+  "q": "A student is listing USB connector types.\nWhich are USB connectors? (Choose two.)",
+  "correct": [
+   "Type-A",
+   "Type-C"
+  ],
+  "wrong": [
+   "RJ45 (8P8C)",
+   "LC fiber",
+   "DVI-D video"
+  ],
+  "ex": "Type-A and Type-C are USB connectors. RJ45 is Ethernet, LC is fiber, and DVI is video."
+ },
+ {
+  "q": "Which of the following describes \"backward compatibility\" in USB?",
+  "correct": [
+   "Newer ports still work with older devices"
+  ],
+  "wrong": [
+   "Older ports can't work with any devices",
+   "USB only works with one device type",
+   "USB-C can't ever connect to USB-A ports"
+  ],
+  "ex": "USB versions are generally backward compatible, running at the slower device's speed."
+ },
+ {
+  "q": "A video editor wants to daisy-chain two external drives and a monitor from one port.\nWhich interface supports daisy-chaining?",
+  "correct": [
+   "Thunderbolt"
+  ],
+  "wrong": [
+   "USB 2.0 Type-A",
+   "VGA",
+   "RJ11"
+  ],
+  "ex": "Thunderbolt supports daisy-chaining multiple devices."
+ },
+ {
+  "q": "Which of the following is MOST likely the symbol for a Thunderbolt port?",
+  "correct": [
+   "A lightning bolt"
+  ],
+  "wrong": [
+   "A trident with three prongs",
+   "A telephone handset",
+   "A small monitor icon"
+  ],
+  "ex": "Thunderbolt ports are usually marked with a lightning bolt."
+ },
+ {
+  "q": "A user plugs a USB-C cable into her laptop to connect a monitor, but nothing displays. The cable charges her phone fine.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The cable or port doesn't support video output"
+  ],
+  "wrong": [
+   "The monitor needs an RJ45 network cable",
+   "The laptop needs a SATA drive added",
+   "The phone charger is draining the laptop"
+  ],
+  "ex": "Some USB-C cables and ports support only charging or data, not video."
+ },
+ {
+  "q": "A technician is buying a USB-C cable for a laptop dock.\nWhich features should be checked? (Choose two.)",
+  "correct": [
+   "Data and video speed",
+   "Power delivery rating"
+  ],
+  "wrong": [
+   "The cable jacket's color",
+   "The brand logo on the plug",
+   "The cable's length only"
+  ],
+  "ex": "USB-C cables vary in data speed, video support, and power rating."
+ },
+ {
+  "q": "Which of the following describes USB power delivery (USB PD)?",
+  "correct": [
+   "Higher power charging over USB-C"
+  ],
+  "wrong": [
+   "Wireless charging for earbuds",
+   "Power from an Ethernet port only",
+   "Battery backup for servers"
+  ],
+  "ex": "USB PD allows higher power levels over USB-C, enough to charge laptops."
+ },
+ {
+  "q": "A user's keyboard stopped working after she moved it from a USB 3.0 port to a USB hub with many devices.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The new hub doesn't supply enough power to it"
+  ],
+  "wrong": [
+   "The keyboard needs a fiber optic cable",
+   "The hub converts USB signals to HDMI",
+   "The keyboard is too new for USB"
+  ],
+  "ex": "Unpowered hubs can run out of power when many devices are attached."
+ },
+ {
+  "q": "Which of the following is NOT a USB connector?",
+  "correct": [
+   "RJ45"
+  ],
+  "wrong": [
+   "Type-A",
+   "Type-C",
+   "Micro-B"
+  ],
+  "ex": "RJ45 is an Ethernet connector."
+ },
+ {
+  "q": "A designer's Thunderbolt dock works on her new laptop but not on her older laptop, which has a USB-C port without the lightning bolt.\nWhich BEST explains this?",
+  "correct": [
+   "The older laptop's USB-C port lacks Thunderbolt support"
+  ],
+  "wrong": [
+   "The dock needs a VGA cable instead",
+   "The older laptop has too much RAM",
+   "The dock requires a separate SATA connection"
+  ],
+  "ex": "USB-C ports without Thunderbolt support may not work with Thunderbolt-only docks."
+ },
+ {
+  "q": "A school is choosing laptops for students who will use various peripherals.\nWhich port considerations matter? (Choose two.)",
+  "correct": [
+   "Number of USB ports",
+   "USB-C charging support"
+  ],
+  "wrong": [
+   "Number of RJ11 phone jacks",
+   "Number of PS/2 legacy ports",
+   "Number of floppy disk drives"
+  ],
+  "ex": "Enough USB ports and USB-C charging improve flexibility."
+ },
+ {
+  "q": "Which of the following describes why USB-C is popular?",
+  "correct": [
+   "It's reversible and supports data, video, and power"
+  ],
+  "wrong": [
+   "It only works with printers and scanners",
+   "It carries no power to any devices",
+   "It is larger than older USB-A connectors"
+  ],
+  "ex": "USB-C is reversible and can carry data, video, and power."
+ },
+ {
+  "q": "A technician needs to connect an external drive that uses a USB Micro-B 3.0 connector to a laptop with only USB-C.\nWhich cable is needed?",
+  "correct": [
+   "USB-C to Micro-B 3.0"
+  ],
+  "wrong": [
+   "HDMI to DisplayPort cable",
+   "RJ45 Ethernet patch cable",
+   "SATA power splitter cable"
+  ],
+  "ex": "A cable with the right connector on each end is needed."
+ },
+ {
+  "q": "Which of the following is MOST likely powered entirely over a USB cable?",
+  "correct": [
+   "A webcam"
+  ],
+  "wrong": [
+   "A laser printer",
+   "A desktop tower",
+   "A large UPS"
+  ],
+  "ex": "Small devices like webcams draw power from USB."
+ },
+ {
+  "q": "A gamer wants the fastest possible connection for an external drive. His PC has USB 2.0, USB 3.2, and Thunderbolt 4 ports.\nWhich port should he use?",
+  "correct": [
+   "Thunderbolt 4"
+  ],
+  "wrong": [
+   "USB 2.0",
+   "USB 3.2 Gen 1",
+   "PS/2"
+  ],
+  "ex": "Thunderbolt 4 offers the highest bandwidth of these options."
+ },
+ {
+  "q": "A user's phone charges slowly from her laptop's USB-A port.\nWhich options could charge it faster? (Choose two.)",
+  "correct": [
+   "A USB-C PD charger",
+   "A higher-power port"
+  ],
+  "wrong": [
+   "A longer VGA video cable",
+   "An RJ45 Ethernet adapter",
+   "A slower USB 2.0 hub"
+  ],
+  "ex": "Higher-power chargers and ports, such as USB-C PD, charge faster."
+ },
+ {
+  "q": "Which of the following describes a USB hub?",
+  "correct": [
+   "A device that adds more USB ports"
+  ],
+  "wrong": [
+   "A device that adds Wi-Fi to a router",
+   "A device that converts fiber to copper",
+   "A device that stores backups in the cloud"
+  ],
+  "ex": "A USB hub expands one USB port into several."
+ },
+ {
+  "q": "A teacher plugs a USB flash drive into a classroom PC, and it isn't recognized. The drive works on another PC.\nWhich should be checked?",
+  "correct": [
+   "That PC's USB port or policy"
+  ],
+  "wrong": [
+   "The drive's file system label",
+   "The projector's lamp hours",
+   "The classroom's Wi-Fi channel"
+  ],
+  "ex": "The drive works elsewhere, so the first PC's port or policy may be the problem."
+ },
+ {
+  "q": "Which of the following is MOST likely to use Thunderbolt?",
+  "correct": [
+   "Fast external storage"
+  ],
+  "wrong": [
+   "A wired office mouse",
+   "A basic USB keyboard",
+   "A phone's basic wall charger cable"
+  ],
+  "ex": "High-speed storage often uses Thunderbolt for its bandwidth."
+ },
+ {
+  "q": "A laptop's USB-C port is loose, and the charger only works at certain angles.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A worn or damaged port"
+  ],
+  "wrong": [
+   "A full storage drive",
+   "A slow Wi-Fi network",
+   "An outdated web browser"
+  ],
+  "ex": "A loose port connection causes intermittent charging."
+ },
+ {
+  "q": "A technician is helping a user choose a USB-C hub.\nWhich ports might the hub add? (Choose two.)",
+  "correct": [
+   "HDMI video",
+   "USB-A ports"
+  ],
+  "wrong": [
+   "A CPU socket",
+   "A RAM slot",
+   "A SATA power plug"
+  ],
+  "ex": "USB-C hubs commonly add HDMI, USB-A, Ethernet, and card readers."
+ },
+ {
+  "q": "Which of the following describes USB 2.0's maximum speed?",
+  "correct": [
+   "480 Mbps"
+  ],
+  "wrong": [
+   "10 Gbps (10,000 Mbps)",
+   "40 Gbps (40,000 Mbps)",
+   "56 Kbps (0.056 Mbps)"
+  ],
+  "ex": "USB 2.0 is limited to 480 Mbps."
+ },
+ {
+  "q": "A user wants to connect a USB-C monitor that also charges her laptop with one cable.\nWhich laptop feature is needed?",
+  "correct": [
+   "USB-C with video and PD"
+  ],
+  "wrong": [
+   "A VGA analog output port",
+   "An RJ11 telephone modem jack",
+   "A PS/2 keyboard and mouse port"
+  ],
+  "ex": "The laptop's USB-C port must support video output and power delivery."
+ },
+ {
+  "q": "Which of the following is the correct description of USB-A and USB-C compatibility?",
+  "correct": [
+   "They connect via an adapter"
+  ],
+  "wrong": [
+   "They can never be connected",
+   "They are the exact same connector",
+   "They connect only through fiber"
+  ],
+  "ex": "Adapters and cables can connect USB-A and USB-C devices."
+ },
+ {
+  "q": "A technician is advising a creative team that moves large video files between workstations daily.\nWhich external connection is BEST for speed?",
+  "correct": [
+   "Thunderbolt"
+  ],
+  "wrong": [
+   "USB 2.0 Type-A",
+   "Bluetooth 5.0",
+   "NFC tap transfer"
+  ],
+  "ex": "Thunderbolt offers very high transfer speeds for large files."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason a device works on one USB port but not another on the same PC?",
+  "correct": [
+   "The port is disabled or faulty"
+  ],
+  "wrong": [
+   "The device's cable is too long",
+   "The PC's driver is too new",
+   "The device needs Wi-Fi"
+  ],
+  "ex": "A disabled or damaged port can stop a device from working."
+ },
+ {
+  "q": "A student is comparing Thunderbolt and USB 2.0.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Thunderbolt is much faster",
+   "Thunderbolt can carry video"
+  ],
+  "wrong": [
+   "USB 2.0 is faster than Thunderbolt",
+   "USB 2.0 can drive 8K displays",
+   "Thunderbolt uses RJ45"
+  ],
+  "ex": "Thunderbolt is much faster and can carry video."
+ },
+ {
+  "q": "A user's USB-C phone won't connect to a laptop for file transfer, but it charges.\nWhich setting should she check on the phone?",
+  "correct": [
+   "File transfer mode"
+  ],
+  "wrong": [
+   "Airplane mode setting",
+   "Dark mode setting",
+   "Battery saver setting"
+  ],
+  "ex": "Phones often default to charging only. Choosing file transfer mode allows data access."
+ },
+ {
+  "q": "Which of the following BEST describes a USB-C port marked with a DisplayPort logo?",
+  "correct": [
+   "It supports video output"
+  ],
+  "wrong": [
+   "It only supports charging",
+   "It only supports audio",
+   "It only supports Ethernet"
+  ],
+  "ex": "A DisplayPort logo indicates the USB-C port can output video."
+ },
+ {
+  "q": "A technician is connecting an older scanner with USB Type-B to a laptop with only USB-C.\nWhich cable is BEST?",
+  "correct": [
+   "USB-C to USB Type-B"
+  ],
+  "wrong": [
+   "USB-C to HDMI",
+   "USB-A to RJ45",
+   "USB-C to DisplayPort"
+  ],
+  "ex": "A USB-C to Type-B cable connects the scanner to the laptop."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to prefer USB-C over USB-A?",
+  "correct": [
+   "Reversible, more features"
+  ],
+  "wrong": [
+   "Its larger connector size",
+   "Its lower power capability",
+   "Its support for older devices only"
+  ],
+  "ex": "USB-C is reversible and supports higher data, video, and power."
+ },
+ {
+  "q": "An office wants one cable from each laptop to a desk dock with monitor, keyboard, mouse, and Ethernet.\nWhich solution is BEST?",
+  "correct": [
+   "A USB-C/Thunderbolt dock"
+  ],
+  "wrong": [
+   "A VGA video splitter",
+   "An RJ11 telephone adapter",
+   "A SATA port multiplier"
+  ],
+  "ex": "USB-C and Thunderbolt docks connect many peripherals through one cable."
+ },
+ {
+  "q": "Which of the following is MOST likely to use USB Micro-B?",
+  "correct": [
+   "An older external hard drive"
+  ],
+  "wrong": [
+   "A modern Thunderbolt monitor",
+   "A server's fiber card",
+   "A desktop's RAM module"
+  ],
+  "ex": "Many older external drives and phones used Micro-B connectors."
+ },
+ {
+  "q": "A user's USB webcam disconnects whenever her external drive is copying files, both on the same unpowered hub.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The hub can't power both"
+  ],
+  "wrong": [
+   "The webcam needs an RJ45 cable",
+   "The drive is a fiber device",
+   "The monitor's cable is loose"
+  ],
+  "ex": "Unpowered hubs share limited power. A powered hub or separate ports fix this."
+ },
+ {
+  "q": "Which of the following describes USB-C?",
+  "correct": [
+   "A reversible USB connector"
+  ],
+  "wrong": [
+   "A wired Ethernet connector",
+   "A fiber optic connector",
+   "An analog video connector"
+  ],
+  "ex": "USB-C is a reversible connector used for data, video, and power."
+ },
+ {
+  "q": "A technician connects a USB 3.x device to a USB-A port with a blue insert.\nWhat does the blue insert usually indicate?",
+  "correct": [
+   "A USB 3.x port"
+  ],
+  "wrong": [
+   "A charging-only port",
+   "A Thunderbolt 4 port",
+   "A VGA video port"
+  ],
+  "ex": "Blue inserts commonly mark USB 3.x ports."
+ }
+]

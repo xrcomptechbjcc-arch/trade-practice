@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A user plugs a new USB mouse into her laptop. Within seconds it works with no setup.\nWhich of the following BEST describes this installation?",
+  "correct": [
+   "Plug-and-play"
+  ],
+  "wrong": [
+   "Manual driver installation from a disc",
+   "Web-based configuration through a browser",
+   "IP-based setup with a static address"
+  ],
+  "ex": "Plug-and-play devices are detected and configured automatically by the operating system."
+ },
+ {
+  "q": "Which of the following BEST describes plug-and-play?",
+  "correct": [
+   "The OS sets up the device automatically"
+  ],
+  "wrong": [
+   "The user must type the device's IP address",
+   "The device must be set up in a web browser",
+   "The device works only after a BIOS update"
+  ],
+  "ex": "With plug-and-play, the OS detects the device and loads a suitable driver automatically."
+ },
+ {
+  "q": "A new office printer prints only basic text from a laptop. Duplex printing and tray selection are missing.\nWhich of the following should the technician do?",
+  "correct": [
+   "Install the manufacturer's driver"
+  ],
+  "wrong": [
+   "Replace the printer's network cable",
+   "Increase the laptop's RAM",
+   "Reinstall the operating system"
+  ],
+  "ex": "Basic generic drivers may lack advanced features. The full manufacturer driver adds options like duplex and tray selection."
+ },
+ {
+  "q": "Which of the following describes a device driver?",
+  "correct": [
+   "Software that lets the OS control the hardware"
+  ],
+  "wrong": [
+   "A cable that carries power to the device",
+   "A web page used to change device settings",
+   "A battery that keeps the device running"
+  ],
+  "ex": "A driver lets the operating system communicate with and control a hardware device."
+ },
+ {
+  "q": "A network printer is shared by 30 employees. Each computer connects to it by entering its IP address.\nWhich type of peripheral is this?",
+  "correct": [
+   "An IP-based peripheral"
+  ],
+  "wrong": [
+   "A plug-and-play USB-only device",
+   "An internal expansion card",
+   "A Bluetooth-only accessory"
+  ],
+  "ex": "IP-based peripherals connect to the network and are reached by their IP address or hostname."
+ },
+ {
+  "q": "A technician is installing a new network printer for an office.\nWhich steps are typically required? (Choose two.)",
+  "correct": [
+   "Give the printer a network address",
+   "Add the printer on each computer"
+  ],
+  "wrong": [
+   "Install the printer into a PCIe slot",
+   "Connect it to each PC with a VGA cable",
+   "Replace each PC's keyboard driver"
+  ],
+  "ex": "Network printers need an IP address, and each computer must add the printer (and its driver)."
+ },
+ {
+  "q": "Which of the following is MOST commonly used to change a network printer's settings remotely?",
+  "correct": [
+   "Its web-based interface"
+  ],
+  "wrong": [
+   "Its USB-A charging port",
+   "Its paper tray adjustment",
+   "Its power button only"
+  ],
+  "ex": "Many IP-based devices have a built-in web page for configuration, reached by typing their IP address into a browser."
+ },
+ {
+  "q": "A technician types 192.168.1.50 into a browser and sees a login page for the office's network printer.\nWhich kind of configuration is she using?",
+  "correct": [
+   "Web-based configuration"
+  ],
+  "wrong": [
+   "Plug-and-play configuration",
+   "Optical disc configuration",
+   "BIOS/UEFI configuration"
+  ],
+  "ex": "Typing a device's IP address into a browser opens its web-based configuration page."
+ },
+ {
+  "q": "Which of the following should be done FIRST when logging in to a new device's web interface?",
+  "correct": [
+   "Change the default password"
+  ],
+  "wrong": [
+   "Share the password with all users",
+   "Disable the device's encryption",
+   "Open the interface to the internet"
+  ],
+  "ex": "Default passwords are widely known, so they should be changed right away."
+ },
+ {
+  "q": "An older scanner isn't recognized when plugged into a new laptop. Windows shows it as an unknown device.\nWhat should the technician do FIRST?",
+  "correct": [
+   "Install the scanner's driver"
+  ],
+  "wrong": [
+   "Replace the laptop's monitor",
+   "Reset the laptop's Wi-Fi settings",
+   "Clean the scanner's glass surface"
+  ],
+  "ex": "An unknown device usually means the OS lacks a driver for it."
+ },
+ {
+  "q": "A student is comparing plug-and-play and manual driver installation.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Plug-and-play needs little user effort",
+   "Some devices need a vendor driver"
+  ],
+  "wrong": [
+   "Plug-and-play devices never need drivers",
+   "Manual installs are always automatic",
+   "Drivers are only for network devices"
+  ],
+  "ex": "Plug-and-play is automatic, but some devices or features need the manufacturer's driver."
+ },
+ {
+  "q": "Where is the BEST place to download a device driver?",
+  "correct": [
+   "The manufacturer's website"
+  ],
+  "wrong": [
+   "A random file-sharing site",
+   "An email from an unknown sender",
+   "A pop-up ad offering \"free drivers\""
+  ],
+  "ex": "Drivers from the manufacturer are the safest and most compatible."
+ },
+ {
+  "q": "A new wireless printer needs to join the office Wi-Fi. It has a small touchscreen and a web interface.\nWhich of the following is a likely setup step?",
+  "correct": [
+   "Join it to the Wi-Fi network"
+  ],
+  "wrong": [
+   "Install the printer in a PCIe slot",
+   "Connect it with a VGA video cable",
+   "Replace the office's router first"
+  ],
+  "ex": "Wireless printers must be connected to the Wi-Fi network using its name and password."
+ },
+ {
+  "q": "Which of the following is an example of an IP-based peripheral?",
+  "correct": [
+   "A network security camera"
+  ],
+  "wrong": [
+   "A wired USB keyboard",
+   "A USB flash drive with files",
+   "A PS/2 mouse on an old PC"
+  ],
+  "ex": "IP cameras connect to the network and are reached by IP address."
+ },
+ {
+  "q": "After a printer's IP address changed, no one in the office can print to it.\nWhich of the following is the BEST long-term fix?",
+  "correct": [
+   "Give the printer a reserved IP address"
+  ],
+  "wrong": [
+   "Replace every computer in the whole office",
+   "Turn off the printer's network port for good",
+   "Reinstall the web browser on each user's PC"
+  ],
+  "ex": "A static or reserved address keeps the printer at the same IP so computers can always find it."
+ },
+ {
+  "q": "Which of the following BEST describes why drivers need updates?",
+  "correct": [
+   "To fix bugs and add support"
+  ],
+  "wrong": [
+   "To make the device physically larger",
+   "To change the device's case color",
+   "To increase the device's weight"
+  ],
+  "ex": "Driver updates fix bugs, improve compatibility, and sometimes add features."
+ },
+ {
+  "q": "A user plugs in a USB headset, and Windows says \"Setting up a device,\" then the headset works.\nWhich of the following happened?",
+  "correct": [
+   "Windows found and loaded a driver for the headset"
+  ],
+  "wrong": [
+   "The headset updated the computer's BIOS firmware",
+   "The headset set itself a static IP address",
+   "The user configured it in a web page"
+  ],
+  "ex": "Plug-and-play detected the headset and installed a driver automatically."
+ },
+ {
+  "q": "A technician is securing a new IP camera.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Change the default admin password",
+   "Update the camera's firmware"
+  ],
+  "wrong": [
+   "Expose its web page to the internet",
+   "Use the same password as the Wi-Fi",
+   "Disable logging to save space"
+  ],
+  "ex": "Changing the default password and updating firmware secure IP devices."
+ },
+ {
+  "q": "Which of the following describes a \"generic\" driver?",
+  "correct": [
+   "A basic driver built into the OS"
+  ],
+  "wrong": [
+   "A driver made for one exact model only",
+   "A driver that only works on servers",
+   "A driver that controls the BIOS"
+  ],
+  "ex": "Generic drivers provide basic functionality for many devices but may lack advanced features."
+ },
+ {
+  "q": "A graphics tablet works for basic pointing, but pressure sensitivity doesn't work in drawing apps.\nWhich of the following is the MOST likely fix?",
+  "correct": [
+   "Install the vendor's full driver for the tablet"
+  ],
+  "wrong": [
+   "Replace the tablet's USB cable and port",
+   "Add more RAM to the computer's motherboard",
+   "Change the monitor's video input source setting"
+  ],
+  "ex": "Advanced features like pressure sensitivity often need the manufacturer's driver."
+ },
+ {
+  "q": "Which of the following devices would MOST likely be configured through a web browser?",
+  "correct": [
+   "A wireless router"
+  ],
+  "wrong": [
+   "A wired mouse",
+   "A USB flash drive",
+   "A wired keyboard"
+  ],
+  "ex": "Routers and many network devices are configured through a browser-based interface."
+ },
+ {
+  "q": "A technician installed a new printer driver, and now the printer prints garbled characters.\nWhich of the following should she do?",
+  "correct": [
+   "Install the correct driver"
+  ],
+  "wrong": [
+   "Replace the printer's power cable",
+   "Increase the monitor's resolution",
+   "Reset the office internet modem"
+  ],
+  "ex": "Garbled output often means the wrong driver. Rolling back or installing the correct one fixes it."
+ },
+ {
+  "q": "Which of the following is required to reach a device's web-based configuration?",
+  "correct": [
+   "Its IP address or hostname"
+  ],
+  "wrong": [
+   "Its paper tray size setting",
+   "Its warranty registration number",
+   "Its original retail price"
+  ],
+  "ex": "You type the device's IP address or hostname into a browser to open its configuration page."
+ },
+ {
+  "q": "A small business wants all staff to print to one printer without each person plugging in a cable.\nWhich setup BEST fits?",
+  "correct": [
+   "A shared network printer that everyone can use"
+  ],
+  "wrong": [
+   "A USB printer on one person's desk",
+   "A printer that has no network ports",
+   "A printer connected by a VGA cable"
+  ],
+  "ex": "A network printer can be shared by everyone over the LAN or Wi-Fi."
+ },
+ {
+  "q": "A user's new USB webcam isn't working.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Check Device Manager",
+   "Try another USB port"
+  ],
+  "wrong": [
+   "Change the default printer setting",
+   "Replace the monitor's video cable",
+   "Reset the router's admin password"
+  ],
+  "ex": "Device Manager shows driver problems, and a different port tests the connection."
+ },
+ {
+  "q": "Which Windows tool shows installed hardware and driver status?",
+  "correct": [
+   "Device Manager"
+  ],
+  "wrong": [
+   "Task Scheduler",
+   "Disk Cleanup",
+   "Notepad"
+  ],
+  "ex": "Device Manager lists hardware and shows driver problems."
+ },
+ {
+  "q": "An admin wants to set up a network-attached scanner so it saves scans to a shared folder.\nWhere would she MOST likely set this up?",
+  "correct": [
+   "In its web interface"
+  ],
+  "wrong": [
+   "In the PC's BIOS/UEFI settings",
+   "In the monitor's on-screen menu",
+   "In the keyboard's settings app"
+  ],
+  "ex": "Network scanners usually have a web interface for configuring scan destinations."
+ },
+ {
+  "q": "Which of the following describes a risk of downloading drivers from untrusted sites?",
+  "correct": [
+   "They may contain malware"
+  ],
+  "wrong": [
+   "They always run faster",
+   "They improve battery life",
+   "They free storage space"
+  ],
+  "ex": "Untrusted downloads can contain malware or the wrong drivers."
+ },
+ {
+  "q": "A Bluetooth speaker isn't showing up on a laptop.\nWhich of the following should the user do FIRST?",
+  "correct": [
+   "Put the speaker in pairing mode"
+  ],
+  "wrong": [
+   "Assign the speaker an IP address",
+   "Install the speaker in a PCIe slot",
+   "Open the speaker's web interface"
+  ],
+  "ex": "Bluetooth devices must be in pairing mode to be discovered."
+ },
+ {
+  "q": "Which of the following is MOST likely plug-and-play?",
+  "correct": [
+   "A USB flash drive"
+  ],
+  "wrong": [
+   "A network-wide printer setup",
+   "A firewall's rule configuration",
+   "A router's VPN settings"
+  ],
+  "ex": "USB flash drives are recognized automatically."
+ },
+ {
+  "q": "A printer's web interface uses HTTP, and the admin is concerned about passwords being sent in plain text.\nWhich of the following is BEST?",
+  "correct": [
+   "Enable HTTPS on the interface"
+  ],
+  "wrong": [
+   "Turn off the printer's password",
+   "Share the password by email",
+   "Open the interface to the internet"
+  ],
+  "ex": "HTTPS encrypts traffic to the web interface, protecting the admin password."
+ },
+ {
+  "q": "A technician is installing a printer driver on 50 computers.\nWhich approaches are efficient? (Choose two.)",
+  "correct": [
+   "Deploy it with management tools",
+   "Use a print server to share it"
+  ],
+  "wrong": [
+   "Install it by hand one at a time",
+   "Email the driver to every user",
+   "Skip installing any drivers"
+  ],
+  "ex": "Management tools and print servers distribute drivers to many computers efficiently."
+ },
+ {
+  "q": "Which of the following describes \"rolling back\" a driver?",
+  "correct": [
+   "Restoring the previous driver"
+  ],
+  "wrong": [
+   "Moving the device to a new port",
+   "Updating the motherboard's BIOS firmware",
+   "Uninstalling the device"
+  ],
+  "ex": "Rolling back restores the previously installed driver, often after an update causes problems."
+ },
+ {
+  "q": "A user plugs in a USB printer at home and it prints, but the scan button doesn't work.\nWhich of the following is the MOST likely fix?",
+  "correct": [
+   "Install the full software"
+  ],
+  "wrong": [
+   "Replace the printer's USB cable",
+   "Turn off the computer's firewall",
+   "Reset the home internet router"
+  ],
+  "ex": "Printing may use a basic driver, but scanning often needs the full manufacturer software."
+ },
+ {
+  "q": "Which of the following describes why IP-based peripherals are useful in offices?",
+  "correct": [
+   "Many users can share them"
+  ],
+  "wrong": [
+   "They don't need any network connection",
+   "They connect only to one computer",
+   "They never need any configuration"
+  ],
+  "ex": "IP-based devices can be shared by many users on the network."
+ },
+ {
+  "q": "A new smart TV in a conference room needs to be set up to accept screen casting.\nWhich of the following is MOST likely required?",
+  "correct": [
+   "Connect it to the network"
+  ],
+  "wrong": [
+   "Install it in a server rack",
+   "Connect it with a SATA cable",
+   "Install a PCIe driver"
+  ],
+  "ex": "Casting devices must be on the same network as the devices sending content."
+ },
+ {
+  "q": "Which of the following is MOST likely needed for a device to be plug-and-play?",
+  "correct": [
+   "OS support for the device"
+  ],
+  "wrong": [
+   "A static IP address on the network",
+   "A built-in web interface",
+   "A firewall rule allowing it"
+  ],
+  "ex": "Plug-and-play works when the operating system recognizes the device and has a suitable driver."
+ },
+ {
+  "q": "An admin is configuring an office printer through its web interface.\nWhich settings might she change? (Choose two.)",
+  "correct": [
+   "Default paper size",
+   "Admin password"
+  ],
+  "wrong": [
+   "The PC's wallpaper",
+   "The user's email signature",
+   "The PC's DNS cache"
+  ],
+  "ex": "Printer web interfaces include settings like paper size and admin credentials."
+ },
+ {
+  "q": "A technician updates a network card driver and loses network connectivity.\nWhich of the following is the BEST first step?",
+  "correct": [
+   "Roll back the driver"
+  ],
+  "wrong": [
+   "Replace the network switch",
+   "Reinstall the web browser",
+   "Change the monitor cable"
+  ],
+  "ex": "Rolling back to the previous driver often restores connectivity after a bad update."
+ },
+ {
+  "q": "Which of the following describes \"driver signing\"?",
+  "correct": [
+   "Verifying that a driver comes from a trusted source"
+  ],
+  "wrong": [
+   "Writing a name on a driver disc",
+   "Signing a warranty card for a printer",
+   "Adding a signature line to an email"
+  ],
+  "ex": "Driver signing confirms that a driver comes from a trusted publisher and wasn't altered."
+ },
+ {
+  "q": "An admin can't open a printer's web page from home, only from the office.\nWhich of the following BEST explains this?",
+  "correct": [
+   "It's on the private LAN"
+  ],
+  "wrong": [
+   "The printer's toner cartridge is empty",
+   "The printer's paper tray is open",
+   "The printer's driver is unsigned"
+  ],
+  "ex": "Devices on a private LAN aren't reachable from the internet unless remote access (such as a VPN) is set up."
+ },
+ {
+  "q": "Which of the following is MOST likely configured by typing an IP address into a browser?",
+  "correct": [
+   "A network switch"
+  ],
+  "wrong": [
+   "A USB mouse",
+   "A wired keyboard",
+   "A flash drive"
+  ],
+  "ex": "Managed switches and other network devices often have web interfaces."
+ },
+ {
+  "q": "A user's new monitor works but shows the wrong resolution until a technician installs a driver.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The display needed a better driver"
+  ],
+  "wrong": [
+   "The monitor needed an IP address",
+   "The monitor needed a firmware disc",
+   "The monitor needed a paper tray"
+  ],
+  "ex": "Correct graphics and display drivers enable proper resolutions and features."
+ },
+ {
+  "q": "A student is listing ways peripherals can be installed.\nWhich are valid methods? (Choose two.)",
+  "correct": [
+   "Plug-and-play detection",
+   "Manual driver installation"
+  ],
+  "wrong": [
+   "Installing through the CPU socket",
+   "Installing through RAM slots",
+   "Installing through a power outlet"
+  ],
+  "ex": "Devices can install automatically or with a manual driver installation."
+ },
+ {
+  "q": "An office's network printer shows \"IP conflict\" on its screen.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Another device has the same IP"
+  ],
+  "wrong": [
+   "The printer is out of paper",
+   "The printer's toner is low",
+   "The printer's driver is outdated"
+  ],
+  "ex": "An IP conflict means two devices are using the same address."
+ },
+ {
+  "q": "Which of the following describes a print server?",
+  "correct": [
+   "It manages print jobs for shared printers"
+  ],
+  "wrong": [
+   "A printer that has no network port",
+   "A driver that controls the computer's mouse",
+   "A web browser used for printing pages"
+  ],
+  "ex": "A print server manages queues and drivers for shared printers."
+ },
+ {
+  "q": "A technician wants a new IP camera to always use the same address for the recording system.\nWhich of the following should she configure?",
+  "correct": [
+   "A static or reserved IP"
+  ],
+  "wrong": [
+   "Disable the camera's Wi-Fi",
+   "A larger SD card in the camera",
+   "A new camera firmware PIN"
+  ],
+  "ex": "A fixed address lets the recording system always find the camera."
+ },
+ {
+  "q": "Which of the following is MOST likely to happen if a required driver is missing?",
+  "correct": [
+   "The device won't work fully"
+  ],
+  "wrong": [
+   "The device runs faster",
+   "The device gets more storage",
+   "The device prints in color"
+  ],
+  "ex": "Without the right driver, the device may not work or may lack features."
+ },
+ {
+  "q": "A teacher plugs a document camera into a classroom PC. It appears instantly as a camera in the video app.\nWhich installation type is this?",
+  "correct": [
+   "Plug-and-play"
+  ],
+  "wrong": [
+   "Manual driver install",
+   "Web-based setup",
+   "Static IP setup"
+  ],
+  "ex": "The OS detected the camera and loaded a driver automatically."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason to update a printer's firmware?",
+  "correct": [
+   "To fix bugs or security issues"
+  ],
+  "wrong": [
+   "To refill the printer's toner supply",
+   "To clear a paper jam",
+   "To change the paper size"
+  ],
+  "ex": "Firmware updates fix bugs, close security holes, and sometimes add features."
+ }
+]

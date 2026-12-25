@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A restaurant wants servers to take orders at the table on a device with a larger screen than a phone, but lighter than a laptop.\nWhich of the following devices BEST meets this need?",
+  "correct": [
+   "Tablet"
+  ],
+  "wrong": [
+   "Tower workstation with a large monitor",
+   "Rack-mounted server with a KVM switch",
+   "Gaming console connected to a TV"
+  ],
+  "ex": "Tablets have larger touchscreens than phones and are lighter and easier to carry than laptops, which suits table-side ordering."
+ },
+ {
+  "q": "Which of the following BEST describes a tablet?",
+  "correct": [
+   "A portable computer with a touchscreen display"
+  ],
+  "wrong": [
+   "A large, stationary desktop computer for an office",
+   "A server that hosts websites for users",
+   "A device that only reads e-book files"
+  ],
+  "ex": "A tablet is a portable, battery-powered computer that uses a touchscreen as its main input."
+ },
+ {
+  "q": "An art student wants to sketch digital drawings on a portable device with natural pen strokes.\nWhich of the following setups BEST meets this need?",
+  "correct": [
+   "A tablet paired with a pressure-sensitive stylus"
+  ],
+  "wrong": [
+   "A smartphone paired with a game controller",
+   "A desktop with a basic optical mouse",
+   "An e-reader that has a page-turn button"
+  ],
+  "ex": "Many tablets support pressure-sensitive styluses, which are good for drawing."
+ },
+ {
+  "q": "A school is buying tablets for students to use in class.\nWhich of the following are common tablet features? (Choose two.)",
+  "correct": [
+   "Touchscreen input",
+   "Built-in Wi-Fi"
+  ],
+  "wrong": [
+   "A built-in optical disc drive",
+   "A rack-mount chassis",
+   "A full-size desktop power supply"
+  ],
+  "ex": "Tablets use touchscreens and Wi-Fi. They don't include optical drives, rack-mount chassis, or desktop power supplies."
+ },
+ {
+  "q": "A sales manager needs a tablet that can get internet access in places without Wi-Fi.\nWhich of the following features should the tablet have?",
+  "correct": [
+   "Built-in cellular data connectivity"
+  ],
+  "wrong": [
+   "An optical disc drive",
+   "A VGA video port",
+   "A larger storage card"
+  ],
+  "ex": "A tablet with cellular service (or a SIM/eSIM) can connect to mobile data networks where there is no Wi-Fi."
+ },
+ {
+  "q": "Which of the following is a common advantage of a tablet over a smartphone?",
+  "correct": [
+   "A larger screen"
+  ],
+  "wrong": [
+   "Better pocket portability",
+   "Always includes phone calling",
+   "Smaller overall size"
+  ],
+  "ex": "Tablets have larger screens, which help with reading, drawing, and viewing documents. Smartphones are smaller and more pocketable."
+ },
+ {
+  "q": "An employee wants to type long reports on her tablet but finds the on-screen keyboard slow.\nWhich of the following would BEST help?",
+  "correct": [
+   "A Bluetooth keyboard"
+  ],
+  "wrong": [
+   "A larger power adapter",
+   "A thicker screen protector",
+   "A second SIM card"
+  ],
+  "ex": "A Bluetooth or attached keyboard makes long typing tasks faster and more comfortable on a tablet."
+ },
+ {
+  "q": "Which of the following is MOST commonly the primary input method on a tablet?",
+  "correct": [
+   "Touchscreen"
+  ],
+  "wrong": [
+   "Trackball",
+   "Joystick",
+   "Barcode scanner"
+  ],
+  "ex": "Tablets are designed around touchscreen input. Keyboards and styluses are optional accessories."
+ },
+ {
+  "q": "A hospital wants doctors to view patient charts and X-ray images while walking between rooms.\nWhich device type BEST fits this need?",
+  "correct": [
+   "Tablet"
+  ],
+  "wrong": [
+   "Tower server",
+   "Desktop workstation",
+   "Gaming console"
+  ],
+  "ex": "A tablet is portable and has a screen large enough to view charts and images comfortably."
+ },
+ {
+  "q": "A teacher's tablet won't charge with a cable that came with a friend's phone, but it charges with its own charger.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The friend's charger lacks enough power"
+  ],
+  "wrong": [
+   "The tablet's touchscreen has failed completely",
+   "The tablet's Wi-Fi radio is turned off",
+   "The tablet's storage is nearly full"
+  ],
+  "ex": "Tablets often need more power than phone chargers provide. The tablet charges with its own charger, so it's working."
+ },
+ {
+  "q": "A company is choosing between laptops and tablets for field inspectors who mostly fill out forms and take photos.\nWhich of the following are advantages of tablets for this work? (Choose two.)",
+  "correct": [
+   "Light and easy to carry",
+   "Built-in camera for photos"
+  ],
+  "wrong": [
+   "More internal expansion slots",
+   "A built-in DVD burner",
+   "A larger desktop power supply"
+  ],
+  "ex": "Tablets are lightweight and have built-in cameras. They don't offer expansion slots, DVD burners, or desktop power supplies."
+ },
+ {
+  "q": "Which of the following operating systems is commonly used on tablets?",
+  "correct": [
+   "iPadOS"
+  ],
+  "wrong": [
+   "Windows Server",
+   "A router's firmware",
+   "A NAS operating system"
+  ],
+  "ex": "iPadOS and Android are common tablet operating systems. Windows Server, router firmware, and NAS operating systems run on other device types."
+ },
+ {
+  "q": "A museum wants a self-guided tour device that visitors carry, with audio, images, and maps.\nWhich of the following devices BEST meets this need?",
+  "correct": [
+   "Tablet with a tour app"
+  ],
+  "wrong": [
+   "Desktop computer in the lobby",
+   "Rack server in the back office",
+   "Gaming console with a controller"
+  ],
+  "ex": "A tablet with a tour app is portable and can play audio, show images, and display maps."
+ },
+ {
+  "q": "A user's tablet runs slowly after a year of use. Storage is nearly full of downloaded videos.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Delete or offload old videos"
+  ],
+  "wrong": [
+   "Clear the browser cache",
+   "Restart the tablet daily",
+   "Replace the tablet's charger"
+  ],
+  "ex": "Freeing storage space helps the tablet run normally again."
+ },
+ {
+  "q": "Which of the following describes a 2-in-1 device?",
+  "correct": [
+   "A laptop that can work as a tablet"
+  ],
+  "wrong": [
+   "A smartphone that holds two SIM cards",
+   "A server with two power supplies",
+   "A console with two controllers"
+  ],
+  "ex": "A 2-in-1 has a detachable or fold-back keyboard, so it can be used as a laptop or a tablet."
+ },
+ {
+  "q": "A technician is securing tablets that will be shared by employees in a warehouse.\nWhich of the following are good practices? (Choose two.)",
+  "correct": [
+   "Manage them with MDM software",
+   "Require a screen lock"
+  ],
+  "wrong": [
+   "Disable all operating system updates",
+   "Install apps from unknown websites",
+   "Remove encryption to speed them up"
+  ],
+  "ex": "MDM lets IT manage settings and apps centrally, and a screen lock prevents unauthorized use."
+ },
+ {
+  "q": "A teacher wants to show a tablet's screen on the classroom projector without cables.\nWhich of the following should she use?",
+  "correct": [
+   "Screen mirroring or casting"
+  ],
+  "wrong": [
+   "A wired Ethernet adapter only",
+   "Airplane mode on the tablet",
+   "The tablet's ambient light sensor"
+  ],
+  "ex": "Screen mirroring or casting sends the tablet's display wirelessly to a compatible receiver."
+ },
+ {
+  "q": "Which of the following is a common way to connect a tablet to a wireless network?",
+  "correct": [
+   "Wi-Fi"
+  ],
+  "wrong": [
+   "Fiber SFP",
+   "VGA",
+   "Serial port"
+  ],
+  "ex": "Tablets connect to wireless networks using Wi-Fi."
+ },
+ {
+  "q": "An employee needs a device mainly for reading reports, joining video calls, and light email on the couch.\nWhich of the following devices is the BEST fit?",
+  "correct": [
+   "Tablet"
+  ],
+  "wrong": [
+   "Server",
+   "Workstation",
+   "Network switch"
+  ],
+  "ex": "A tablet handles reading, video calls, and light email comfortably and is easy to use away from a desk."
+ },
+ {
+  "q": "A child's tablet has apps that let her make in-app purchases. Her parents want to prevent unexpected charges.\nWhich of the following should they configure?",
+  "correct": [
+   "Parental controls"
+  ],
+  "wrong": [
+   "A new Wi-Fi channel",
+   "Screen time limits only",
+   "A guest Wi-Fi network"
+  ],
+  "ex": "Parental controls can require approval for purchases and limit apps and content."
+ },
+ {
+  "q": "Which of the following is a limitation of most tablets compared with desktop workstations?",
+  "correct": [
+   "Fewer hardware upgrade options"
+  ],
+  "wrong": [
+   "No support for touch input",
+   "No battery for portability",
+   "No support for Wi-Fi networks"
+  ],
+  "ex": "Tablets usually can't have their RAM, storage, or processor upgraded. They do support touch, batteries, and Wi-Fi."
+ },
+ {
+  "q": "A store owner is setting up a tablet as a point-of-sale register.\nWhich accessories would MOST likely be added? (Choose two.)",
+  "correct": [
+   "A card reader",
+   "A receipt printer"
+  ],
+  "wrong": [
+   "A tape backup drive",
+   "A rack-mount rail kit",
+   "A server RAID controller"
+  ],
+  "ex": "Card readers and receipt printers turn a tablet into a point-of-sale system. Tape drives, rail kits, and RAID controllers are for servers."
+ },
+ {
+  "q": "A traveling nurse's tablet keeps rotating the screen while she enters notes, which is distracting.\nWhich of the following settings should she change?",
+  "correct": [
+   "Rotation lock"
+  ],
+  "wrong": [
+   "Airplane mode",
+   "Cellular data",
+   "Bluetooth pairing"
+  ],
+  "ex": "Rotation lock keeps the screen in one orientation even when the tablet moves."
+ },
+ {
+  "q": "Which of the following is the BEST description of tablet storage?",
+  "correct": [
+   "Built-in flash storage"
+  ],
+  "wrong": [
+   "Spinning hard disk platters",
+   "Optical disc cartridges",
+   "Magnetic tape reels"
+  ],
+  "ex": "Tablets use built-in flash storage, which is small, quiet, and resistant to shock."
+ },
+ {
+  "q": "A field technician's tablet keeps losing Wi-Fi at job sites. She needs reliable internet.\nWhich of the following would BEST help?",
+  "correct": [
+   "A tablet with cellular data"
+  ],
+  "wrong": [
+   "A tablet with a larger screen",
+   "A tablet with more storage",
+   "A tablet with Bluetooth 5.3"
+  ],
+  "ex": "A cellular-enabled tablet can use mobile data where Wi-Fi is unavailable or unreliable."
+ },
+ {
+  "q": "A designer wants to use her tablet as a second screen for her laptop.\nWhich of the following features would support this?",
+  "correct": [
+   "Extended display support"
+  ],
+  "wrong": [
+   "Airplane mode support",
+   "Parental control support",
+   "NFC payment support"
+  ],
+  "ex": "Some tablets and laptops support using the tablet as an extended display over a cable or wireless connection."
+ },
+ {
+  "q": "Which of the following describes why tablets are popular in classrooms?",
+  "correct": [
+   "They are portable and easy to use"
+  ],
+  "wrong": [
+   "They need a constant wired network connection",
+   "They only work with one app at a time",
+   "They require mounting on a server rack"
+  ],
+  "ex": "Tablets are lightweight, portable, and use simple touch interfaces, which suits classroom use."
+ },
+ {
+  "q": "A technician is preparing a used tablet to give to a new employee.\nWhich of the following should be done first? (Choose two.)",
+  "correct": [
+   "Factory reset the tablet",
+   "Install current updates"
+  ],
+  "wrong": [
+   "Keep the old user's accounts signed in",
+   "Turn off the tablet's screen lock",
+   "Remove the tablet's battery"
+  ],
+  "ex": "A factory reset removes the previous user's data, and updates fix security issues before the new employee uses it."
+ },
+ {
+  "q": "A business traveler wants to watch downloaded movies on a long flight without internet.\nWhich tablet feature is MOST important?",
+  "correct": [
+   "Enough local storage for the movies"
+  ],
+  "wrong": [
+   "A fast cellular modem",
+   "A large Wi-Fi antenna",
+   "An NFC payment chip"
+  ],
+  "ex": "Downloaded movies are stored on the tablet, so enough local storage matters more than network features on a flight."
+ },
+ {
+  "q": "Which of the following is an input accessory commonly used with tablets for precise drawing?",
+  "correct": [
+   "Stylus"
+  ],
+  "wrong": [
+   "Projector",
+   "Speaker",
+   "Router"
+  ],
+  "ex": "A stylus allows precise drawing and handwriting on a tablet's touchscreen."
+ },
+ {
+  "q": "A school's tablets must only run approved learning apps during class.\nWhich of the following BEST enforces this?",
+  "correct": [
+   "MDM restrictions"
+  ],
+  "wrong": [
+   "A shared Apple ID for all",
+   "Removing the tablets' cameras",
+   "A shared tablet passcode"
+  ],
+  "ex": "Device management tools can limit tablets to approved apps."
+ },
+ {
+  "q": "An elderly user finds the text on her tablet too small to read.\nWhich of the following should she change?",
+  "correct": [
+   "Font size settings"
+  ],
+  "wrong": [
+   "Cellular data plan",
+   "Bluetooth device name",
+   "App store region"
+  ],
+  "ex": "Accessibility settings such as larger font sizes make text easier to read."
+ },
+ {
+  "q": "Which of the following is MOST likely to describe a tablet's battery?",
+  "correct": [
+   "Rechargeable lithium-ion"
+  ],
+  "wrong": [
+   "Disposable alkaline cells",
+   "A large desktop power supply",
+   "A rack-mounted UPS"
+  ],
+  "ex": "Tablets use built-in rechargeable lithium-ion batteries."
+ },
+ {
+  "q": "A company is deciding whether tablets can replace some laptops.\nWhich tasks are tablets generally well suited for? (Choose two.)",
+  "correct": [
+   "Reading documents",
+   "Video conferencing"
+  ],
+  "wrong": [
+   "Compiling large software projects",
+   "Running a company database server",
+   "Rendering complex 3D animations"
+  ],
+  "ex": "Tablets handle reading and video calls well. Heavy development, server workloads, and 3D rendering need more powerful computers."
+ },
+ {
+  "q": "A tablet user can't download a large app because the device says storage is full, even though she rarely saves files.\nWhich of the following is MOST likely using the space?",
+  "correct": [
+   "Photos, videos, apps"
+  ],
+  "wrong": [
+   "The operating system files",
+   "Cached Wi-Fi settings",
+   "The charging history"
+  ],
+  "ex": "Photos, videos, and cached app data commonly fill up storage over time."
+ },
+ {
+  "q": "Which of the following is a common wired port on modern tablets?",
+  "correct": [
+   "USB-C"
+  ],
+  "wrong": [
+   "VGA",
+   "PS/2",
+   "Parallel port"
+  ],
+  "ex": "Many modern tablets use USB-C for charging and data. VGA, PS/2, and parallel ports are older desktop connectors."
+ },
+ {
+  "q": "A teacher wants students' tablets to back up their work automatically.\nWhich of the following is the BEST option?",
+  "correct": [
+   "Cloud backup"
+  ],
+  "wrong": [
+   "Printed copies",
+   "A screen protector",
+   "A tablet stand"
+  ],
+  "ex": "Cloud backup automatically saves copies of students' work off the device."
+ },
+ {
+  "q": "A delivery company wants drivers to capture customer signatures on a device mounted in the truck.\nWhich of the following devices BEST fits?",
+  "correct": [
+   "Rugged tablet"
+  ],
+  "wrong": [
+   "Tower server",
+   "Desktop PC",
+   "Gaming console"
+  ],
+  "ex": "A rugged tablet has a touchscreen for signatures and can handle the bumps of a delivery truck."
+ },
+ {
+  "q": "Which of the following is an example of a tablet peripheral?",
+  "correct": [
+   "Keyboard case"
+  ],
+  "wrong": [
+   "Server rack",
+   "Network switch",
+   "Patch panel"
+  ],
+  "ex": "A keyboard case adds a physical keyboard to a tablet. Server racks, switches, and patch panels are network infrastructure."
+ },
+ {
+  "q": "A user's tablet battery drains quickly.\nWhich of the following actions can extend battery life? (Choose two.)",
+  "correct": [
+   "Lower the screen brightness",
+   "Close apps running in the background"
+  ],
+  "wrong": [
+   "Turn on every wireless radio",
+   "Set the screen so it never turns off at all",
+   "Play videos at maximum brightness"
+  ],
+  "ex": "Lower brightness and fewer background apps reduce power use."
+ },
+ {
+  "q": "A tablet used at a store's front counter was stolen. It had the store's customer list on it.\nWhich of the following would have BEST protected the data?",
+  "correct": [
+   "Encryption and a passcode"
+  ],
+  "wrong": [
+   "Remote backup to a PC",
+   "A larger storage capacity",
+   "A thicker protective case"
+  ],
+  "ex": "Encryption and a passcode keep data unreadable to the thief."
+ },
+ {
+  "q": "Which of the following describes the difference between a Wi-Fi-only tablet and a cellular tablet?",
+  "correct": [
+   "Only one of them can use mobile data networks"
+  ],
+  "wrong": [
+   "Only one of them has a touchscreen display",
+   "Only one of them can run downloaded apps",
+   "Only one of them has a rechargeable battery"
+  ],
+  "ex": "Cellular tablets can connect to mobile data networks. Both types have touchscreens, run apps, and use batteries."
+ },
+ {
+  "q": "A technician is setting up tablets for a conference check-in desk. Each tablet will run only the check-in app.\nWhich of the following features BEST supports this?",
+  "correct": [
+   "Kiosk mode"
+  ],
+  "wrong": [
+   "Airplane mode",
+   "Dark mode",
+   "Battery saver"
+  ],
+  "ex": "Kiosk mode (single-app mode) locks the tablet to one app so attendees can't use others."
+ },
+ {
+  "q": "A student says her tablet can't run a desktop-only video editing program the class uses.\nWhich of the following is the MOST likely reason?",
+  "correct": [
+   "The app isn't made for the tablet's operating system"
+  ],
+  "wrong": [
+   "The tablet's Wi-Fi radio is turned off now",
+   "The tablet's screen brightness is set too high",
+   "The tablet's protective case is too thick"
+  ],
+  "ex": "Many desktop programs aren't available for tablet operating systems. A tablet version or a laptop may be needed."
+ },
+ {
+  "q": "Which of the following describes why tablets use flash storage instead of hard drives?",
+  "correct": [
+   "It is small and resists shock"
+  ],
+  "wrong": [
+   "It is the cheapest per terabyte",
+   "It needs a spinning platter",
+   "It only works when plugged in"
+  ],
+  "ex": "Flash storage is compact, quiet, and handles movement well, which suits portable devices."
+ },
+ {
+  "q": "A small business wants tablets for staff to read and sign contracts with clients.\nWhich of the following features are MOST useful? (Choose two.)",
+  "correct": [
+   "A stylus for signing",
+   "A PDF annotation app"
+  ],
+  "wrong": [
+   "A server-grade RAID controller",
+   "A VGA output port",
+   "An optical disc drive"
+  ],
+  "ex": "A stylus and a PDF app let staff review and sign contracts on the tablet."
+ },
+ {
+  "q": "A teacher reports that tablets in her room won't connect to the school Wi-Fi after a password change. Other rooms are fine.\nWhat should the technician do FIRST?",
+  "correct": [
+   "Update the saved Wi-Fi password"
+  ],
+  "wrong": [
+   "Replace every tablet in the room",
+   "Reset the school's internet service",
+   "Install a new tablet operating system"
+  ],
+  "ex": "After a password change, the tablets need the new Wi-Fi password saved."
+ },
+ {
+  "q": "Which of the following describes tablet \"rotation\"?",
+  "correct": [
+   "The display turns with the device"
+  ],
+  "wrong": [
+   "The battery spins inside the case",
+   "The storage rotates like a hard drive",
+   "The apps change languages"
+  ],
+  "ex": "Tablets use orientation sensors to turn the display between portrait and landscape."
+ },
+ {
+  "q": "A user needs to print a document from her tablet to an office printer on the same Wi-Fi network.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Use the tablet's built-in wireless printing feature"
+  ],
+  "wrong": [
+   "Connect a VGA cable to the printer",
+   "Insert the tablet into the printer tray",
+   "Email the document to the printer's ink"
+  ],
+  "ex": "Many printers support wireless printing from tablets on the same network."
+ },
+ {
+  "q": "A company wants tablets used in a factory to keep working even if they are dropped on concrete.\nWhich of the following should the company look for?",
+  "correct": [
+   "A rugged tablet that has been drop-tested"
+  ],
+  "wrong": [
+   "A tablet with the thinnest glass back",
+   "A tablet with the largest color screen",
+   "A tablet with the most speaker volume"
+  ],
+  "ex": "Rugged, drop-tested tablets are built to survive falls and tough work environments."
+ }
+]

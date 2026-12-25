@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following is the FINAL step of the CompTIA troubleshooting methodology?",
+  "correct": [
+   "Document findings"
+  ],
+  "wrong": [
+   "Verify full system functionality and add prevention",
+   "Establish a plan of action and implement it",
+   "Identify the problem and gather information"
+  ],
+  "ex": "The last step is to document findings, actions, outcomes, and lessons learned."
+ },
+ {
+  "q": "A technician fixed a recurring printer error by updating its firmware. She closes the ticket without writing anything.\nWhich of the following is the BEST reason she should have documented the fix?",
+  "correct": [
+   "Other technicians can solve it faster next time"
+  ],
+  "wrong": [
+   "Documentation makes the fix itself work better",
+   "Documentation is only needed for billing purposes",
+   "It allows her to skip verifying the fix later"
+  ],
+  "ex": "Documentation helps other technicians, and her future self, resolve the same problem quickly."
+ },
+ {
+  "q": "Which of the following should be included in troubleshooting documentation?",
+  "correct": [
+   "Actions taken and the outcome"
+  ],
+  "wrong": [
+   "The user's favorite applications",
+   "The technician's work schedule",
+   "Unrelated tickets from last year"
+  ],
+  "ex": "Good documentation records the findings, actions taken, outcomes, and lessons learned."
+ },
+ {
+  "q": "A help desk team notices that many tickets about the same VPN error take hours to solve because each technician starts from scratch.\nWhich of the following would BEST help?",
+  "correct": [
+   "A knowledge base article on the fix"
+  ],
+  "wrong": [
+   "Asking users to stop reporting the VPN error",
+   "Closing all VPN tickets without any notes",
+   "Replacing every laptop that uses the VPN"
+  ],
+  "ex": "A knowledge base article documents the solution so technicians can resolve the issue quickly every time."
+ },
+ {
+  "q": "A technician is documenting a resolved issue in the ticket system.\nWhich of the following should she record? (Choose two.)",
+  "correct": [
+   "The root cause she found",
+   "The steps she took to fix it"
+  ],
+  "wrong": [
+   "Her opinion of the user's personality",
+   "Her guess about unrelated issues",
+   "A copy of the user's password"
+  ],
+  "ex": "Recording the cause and the steps taken gives a useful history. Personal opinions, guesses, and passwords don't belong in documentation."
+ },
+ {
+  "q": "Which of the following BEST describes \"lessons learned\"?",
+  "correct": [
+   "What to do better next time"
+  ],
+  "wrong": [
+   "A list of the user's symptoms",
+   "The theory being tested now",
+   "The parts ordered for the repair"
+  ],
+  "ex": "Lessons learned capture what worked, what didn't, and what could be done better in the future."
+ },
+ {
+  "q": "A technician spent two hours on a problem before discovering the cause was a known issue already listed in the vendor's support site.\nWhich of the following lessons learned is MOST useful to document?",
+  "correct": [
+   "Check vendor support sites earlier"
+  ],
+  "wrong": [
+   "Never use vendor support sites again",
+   "Skip questioning users to save time",
+   "Replace hardware first in the future"
+  ],
+  "ex": "Recording that the answer was on the vendor site helps the team research known issues sooner next time."
+ },
+ {
+  "q": "When should a technician document a troubleshooting session?",
+  "correct": [
+   "At the end, after verifying the fix"
+  ],
+  "wrong": [
+   "Only before identifying the problem",
+   "Only if the user asks for it",
+   "Never, if the problem was easy"
+  ],
+  "ex": "Documentation is the final step, completed after the fix is verified. Notes taken along the way help make it accurate."
+ },
+ {
+  "q": "A user calls back a week later with the same problem. A different technician takes the call.\nWhich of the following would MOST help the new technician?",
+  "correct": [
+   "Notes from the first ticket"
+  ],
+  "wrong": [
+   "A new laptop for the user right away",
+   "A guess based on the user's mood",
+   "Restarting the user's computer twice"
+  ],
+  "ex": "Documentation from the first ticket shows what was found and done, so the new technician doesn't repeat work."
+ },
+ {
+  "q": "Which of the following is a common place to document troubleshooting work?",
+  "correct": [
+   "A ticketing system"
+  ],
+  "wrong": [
+   "A sticky note on the monitor",
+   "A personal text message",
+   "An email to a coworker only"
+  ],
+  "ex": "Ticketing systems store documentation in one place where other technicians can find it."
+ },
+ {
+  "q": "An IT manager wants to improve the team's documentation.\nWhich of the following are benefits of good documentation? (Choose two.)",
+  "correct": [
+   "Faster fixes for repeat problems",
+   "Records of changes made to systems"
+  ],
+  "wrong": [
+   "Fewer steps needed in testing theories",
+   "No need to talk to users anymore",
+   "Automatic repair of future problems"
+  ],
+  "ex": "Documentation speeds up future troubleshooting and keeps a record of what was changed. It doesn't replace testing, user contact, or repairs."
+ },
+ {
+  "q": "A technician replaced a network switch and changed several settings. A month later, another technician needs to know what was configured.\nWhich of the following would provide this information?",
+  "correct": [
+   "The documented change notes"
+  ],
+  "wrong": [
+   "The original switch's box",
+   "The user who reported the issue",
+   "The building's floor plan"
+  ],
+  "ex": "Documenting changes, such as settings applied, gives later technicians the information they need."
+ },
+ {
+  "q": "Which of the following describes \"outcomes\" in troubleshooting documentation?",
+  "correct": [
+   "The result of the actions taken"
+  ],
+  "wrong": [
+   "The theory being tested right now",
+   "The user's description of symptoms",
+   "The list of parts on order"
+  ],
+  "ex": "Outcomes describe what happened as a result of the actions, such as whether the problem was resolved."
+ },
+ {
+  "q": "A technician solved a problem by trying three fixes. Only the third one worked.\nWhat should she document?",
+  "correct": [
+   "All of the attempts and which one worked"
+  ],
+  "wrong": [
+   "Only the first attempt she tried that day",
+   "Nothing at all, since it's now fixed",
+   "Only the parts that she used up"
+  ],
+  "ex": "Documenting all attempts and which one worked helps others avoid repeating unsuccessful steps."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to document even simple fixes?",
+  "correct": [
+   "Patterns of repeat problems appear"
+  ],
+  "wrong": [
+   "Simple fixes are always forgotten right away",
+   "It makes the fix take effect",
+   "It replaces the testing step"
+  ],
+  "ex": "Documenting simple fixes can reveal patterns, such as the same issue on many devices, that point to a bigger cause."
+ },
+ {
+  "q": "A technician resolved a problem caused by a bad update. She notices three other tickets with the same symptoms.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Document the fix and share it with the whole team"
+  ],
+  "wrong": [
+   "Keep the fix to herself for later use",
+   "Close the other tickets without checking them",
+   "Delete all of her notes about the update"
+  ],
+  "ex": "Sharing the documented fix helps the team solve related tickets quickly."
+ },
+ {
+  "q": "A new technician asks what to write in the \"lessons learned\" section of a ticket.\nWhich of the following are good examples? (Choose two.)",
+  "correct": [
+   "\"Check cables before swapping parts.\"",
+   "\"Back up the profile before resetting it.\""
+  ],
+  "wrong": [
+   "\"The user was very hard to work with today.\"",
+   "\"I don't want to do this again.\"",
+   "\"Ticket closed.\""
+  ],
+  "ex": "Lessons learned give practical advice for future troubleshooting. Complaints and \"ticket closed\" don't help anyone next time."
+ },
+ {
+  "q": "Which of the following is NOT a purpose of troubleshooting documentation?",
+  "correct": [
+   "Assigning blame to the user"
+  ],
+  "wrong": [
+   "Helping solve future problems",
+   "Recording changes to systems",
+   "Sharing knowledge with the team"
+  ],
+  "ex": "Documentation is for sharing knowledge and keeping records, not for blaming users."
+ },
+ {
+  "q": "An auditor asks a company to show when and why a firewall setting was changed last year.\nWhich of the following would provide this information?",
+  "correct": [
+   "Documentation of the change"
+  ],
+  "wrong": [
+   "The firewall's packaging materials",
+   "The memory of whoever is on shift",
+   "The user who first noticed it"
+  ],
+  "ex": "Documented changes provide a reliable record of what was changed, when, and why."
+ },
+ {
+  "q": "Which of the following describes \"findings\" in troubleshooting documentation?",
+  "correct": [
+   "What the technician discovered"
+  ],
+  "wrong": [
+   "What the user wants to buy",
+   "What the manager thinks of the user",
+   "What the next ticket will be"
+  ],
+  "ex": "Findings are what the technician discovered, such as the symptoms and confirmed cause."
+ },
+ {
+  "q": "A technician finds that a recurring issue is caused by an outdated driver on 30 computers. She fixed one computer.\nWhich of the following should she document?",
+  "correct": [
+   "The cause and that 29 PCs need it"
+  ],
+  "wrong": [
+   "Only that one computer was fixed",
+   "Nothing until all 30 are fixed",
+   "The user's complaint and nothing more"
+  ],
+  "ex": "Documenting the cause and the remaining affected computers helps the team plan the rest of the fix."
+ },
+ {
+  "q": "Which of the following is the BEST practice for writing documentation?",
+  "correct": [
+   "Clear, specific details"
+  ],
+  "wrong": [
+   "Vague one-word notes",
+   "Private abbreviations",
+   "Notes written weeks later"
+  ],
+  "ex": "Clear, specific documentation is easier for others to understand and use. Notes written long after the work are often incomplete."
+ },
+ {
+  "q": "A technician is writing documentation for a fix that involved changing a server setting.\nWhich of the following details are important to include? (Choose two.)",
+  "correct": [
+   "The old and new setting values",
+   "The date and time of the change"
+  ],
+  "wrong": [
+   "The technician's home address and phone",
+   "Admin passwords for the server",
+   "Unrelated server gossip"
+  ],
+  "ex": "Recording the old and new values and the date and time makes it possible to understand or reverse the change later. Passwords should never be written in tickets."
+ },
+ {
+  "q": "A technician fixed a laptop issue but wrote only \"Fixed it\" in the ticket.\nWhich of the following is the MAIN problem with this documentation?",
+  "correct": [
+   "It doesn't say what was done"
+  ],
+  "wrong": [
+   "It is too long to read quickly",
+   "It includes too many technical details",
+   "It reveals the user's password"
+  ],
+  "ex": "\"Fixed it\" doesn't record the cause, the actions taken, or the outcome, so it won't help anyone later."
+ },
+ {
+  "q": "Which of the following describes a knowledge base?",
+  "correct": [
+   "A library of documented solutions"
+  ],
+  "wrong": [
+   "A list of all of the users' passwords",
+   "A backup of the user's files",
+   "A diagram of the office layout"
+  ],
+  "ex": "A knowledge base is a searchable collection of documented problems and solutions."
+ },
+ {
+  "q": "A technician documents that a recurring Wi-Fi problem happens near the break room microwave.\nHow could this documentation help in the future?",
+  "correct": [
+   "It points to a likely interference cause"
+  ],
+  "wrong": [
+   "It proves Wi-Fi never works at all",
+   "It means the microwave must be thrown out",
+   "It removes the need for any testing"
+  ],
+  "ex": "Recording the pattern helps future technicians quickly suspect interference when the problem returns."
+ },
+ {
+  "q": "Which of the following is MOST likely to happen when documentation is skipped?",
+  "correct": [
+   "Others repeat the same work"
+  ],
+  "wrong": [
+   "Problems fix themselves sooner",
+   "Users stop reporting problems",
+   "Systems run faster afterward"
+  ],
+  "ex": "Without documentation, other technicians may spend time rediscovering the same solution."
+ },
+ {
+  "q": "A technician resolved an issue by escalating it to the network team, which fixed it.\nWhich of the following should the technician document?",
+  "correct": [
+   "The escalation and the team's fix"
+  ],
+  "wrong": [
+   "Only that the user called the help desk",
+   "Nothing, since another team fixed it",
+   "Only the time the call was received"
+  ],
+  "ex": "Documenting the escalation and the final fix creates a complete record for the ticket."
+ },
+ {
+  "q": "A company is creating a documentation policy for its help desk.\nWhich of the following should the policy require? (Choose two.)",
+  "correct": [
+   "Recording the cause of each issue",
+   "Recording the steps taken to fix it"
+  ],
+  "wrong": [
+   "Writing all notes on paper only",
+   "Including each user's password in tickets",
+   "Deleting notes after closing tickets"
+  ],
+  "ex": "Recording causes and steps creates a useful history. Paper-only notes, passwords, and deleting notes undermine documentation."
+ },
+ {
+  "q": "Which of the following describes why documentation is the LAST step?",
+  "correct": [
+   "It records the full process and outcome"
+  ],
+  "wrong": [
+   "It must happen before the fix is applied",
+   "It replaces verifying the fix",
+   "It is optional for most problems"
+  ],
+  "ex": "Documentation comes last so it can capture the whole process, including the outcome and lessons learned."
+ },
+ {
+  "q": "A technician notices that the same printer jams every month and each fix is documented by different technicians.\nWhich of the following does this documentation make possible?",
+  "correct": [
+   "Spotting a recurring problem"
+  ],
+  "wrong": [
+   "Avoiding any future repairs",
+   "Blaming the printer's users",
+   "Skipping printer maintenance"
+  ],
+  "ex": "Documentation across tickets reveals the recurring pattern, which may lead to a permanent fix or replacement."
+ },
+ {
+  "q": "Which of the following should NOT be written in a support ticket?",
+  "correct": [
+   "A user's password"
+  ],
+  "wrong": [
+   "The error message shown",
+   "The steps the technician took",
+   "The date the issue was fixed"
+  ],
+  "ex": "Passwords should never be stored in tickets because others can read them. Error messages, steps, and dates are useful details."
+ },
+ {
+  "q": "A senior technician reviews tickets to train new staff.\nWhich of the following makes old tickets MOST useful for training?",
+  "correct": [
+   "Detailed notes on causes and fixes"
+  ],
+  "wrong": [
+   "Short notes that only say \"done\" or \"fixed\"",
+   "Notes about users' personalities",
+   "Notes added months after the fix"
+  ],
+  "ex": "Detailed notes on causes and fixes teach new staff how problems were solved."
+ },
+ {
+  "q": "Which of the following BEST describes the documentation step?",
+  "correct": [
+   "Recording what happened and why"
+  ],
+  "wrong": [
+   "Testing what might be the cause",
+   "Gathering details from the user",
+   "Applying the fix to the system"
+  ],
+  "ex": "The documentation step records the findings, actions, outcomes, and lessons learned."
+ },
+ {
+  "q": "A technician solved a problem by restoring a server from backup after a failed update.\nWhich of the following lessons learned would be MOST useful? (Choose two.)",
+  "correct": [
+   "Test updates before production",
+   "Confirm backups before updating"
+  ],
+  "wrong": [
+   "Never update any of the servers again",
+   "Turn off backups to save space",
+   "Skip documentation next time"
+  ],
+  "ex": "Testing updates first and confirming backups before updating help prevent and recover from similar failures."
+ },
+ {
+  "q": "A technician resolves a ticket and writes clear notes, but she stores them in a personal notebook instead of the ticket system.\nWhich of the following is the MAIN problem?",
+  "correct": [
+   "The team can't find or use the notes"
+  ],
+  "wrong": [
+   "The notes are too detailed to be useful",
+   "The notes make the fix stop working",
+   "The notes reveal the theory too early"
+  ],
+  "ex": "Documentation should be stored where the whole team can find it, such as the ticket system or knowledge base."
+ },
+ {
+  "q": "Which of the following BEST describes the benefit of documenting outcomes?",
+  "correct": [
+   "It shows whether the fix worked"
+  ],
+  "wrong": [
+   "It identifies the user's symptoms",
+   "It replaces testing theories",
+   "It forms a plan of action"
+  ],
+  "ex": "Documenting outcomes shows whether the actions resolved the problem."
+ },
+ {
+  "q": "A technician resolved a problem that only happens when a specific app runs with a certain monitor setting.\nWhich of the following should she document?",
+  "correct": [
+   "The exact conditions causing it"
+  ],
+  "wrong": [
+   "Only the user's department name",
+   "Only that the problem was weird",
+   "Only the time the ticket closed"
+  ],
+  "ex": "Recording the exact conditions helps others reproduce and resolve the problem quickly."
+ },
+ {
+  "q": "Which of the following describes how documentation supports change management?",
+  "correct": [
+   "It records what was changed and why"
+  ],
+  "wrong": [
+   "It prevents all changes from happening",
+   "It replaces approval for changes",
+   "It hides changes from auditors"
+  ],
+  "ex": "Documentation provides a record of changes, which supports change management and audits."
+ },
+ {
+  "q": "Months after a fix, a similar problem appears on a different computer. The technician searches the ticket system and finds the earlier notes.\nWhich of the following BEST describes the value of the documentation?",
+  "correct": [
+   "It speeds up troubleshooting"
+  ],
+  "wrong": [
+   "It makes the theory unnecessary",
+   "It proves the user caused it",
+   "It fixes the computer by itself"
+  ],
+  "ex": "Earlier documentation gives the technician a likely cause and fix, which speeds up troubleshooting."
+ },
+ {
+  "q": "A help desk lead is reviewing a ticket's documentation.\nWhich of the following show the ticket was documented well? (Choose two.)",
+  "correct": [
+   "It lists the confirmed cause",
+   "It states how the fix was verified"
+  ],
+  "wrong": [
+   "It says only \"user error\" and nothing else",
+   "It includes the user's password",
+   "It lists unrelated complaints"
+  ],
+  "ex": "Listing the confirmed cause and how the fix was verified makes the ticket useful. Vague notes, passwords, and unrelated complaints don't."
+ },
+ {
+  "q": "Which of the following describes a ticket's \"resolution\" notes?",
+  "correct": [
+   "How the problem was solved"
+  ],
+  "wrong": [
+   "What browser the user prefers",
+   "Which theory was tested first",
+   "When the user first logged in"
+  ],
+  "ex": "Resolution notes describe how the problem was solved."
+ },
+ {
+  "q": "A technician solved a printer issue by changing a setting the user would need to know about.\nWhich of the following should ALSO be done?",
+  "correct": [
+   "Explain the change to the user"
+  ],
+  "wrong": [
+   "Hide the change from the user completely",
+   "Undo the change after closing",
+   "Delete the ticket afterward"
+  ],
+  "ex": "Explaining the change helps the user understand the fix and avoid confusion later. It should also be noted in the ticket."
+ },
+ {
+  "q": "Which of the following is MOST important when documenting for other technicians?",
+  "correct": [
+   "Writing so others can understand"
+  ],
+  "wrong": [
+   "Using only personal shorthand and codes",
+   "Writing as little as possible",
+   "Leaving out the actual cause"
+  ],
+  "ex": "Documentation is useful only if others can understand it."
+ },
+ {
+  "q": "A school's IT team keeps getting tickets about students forgetting to switch the projector input. The fix is always the same.\nWhich of the following is the BEST use of documentation?",
+  "correct": [
+   "A quick how-to guide for teachers"
+  ],
+  "wrong": [
+   "Closing these tickets with no notes",
+   "Replacing every projector in school",
+   "Blocking teachers from using inputs"
+  ],
+  "ex": "A how-to guide based on the documented fix lets teachers solve the problem themselves and reduces repeat tickets."
+ },
+ {
+  "q": "A technician is adding a new article to the team knowledge base.\nWhich of the following should the article include? (Choose two.)",
+  "correct": [
+   "The symptoms users report",
+   "The steps to resolve the issue"
+  ],
+  "wrong": [
+   "The names of users who caused it",
+   "Admin passwords for testing",
+   "Personal opinions about the user"
+  ],
+  "ex": "Symptoms help technicians find the article, and resolution steps tell them what to do."
+ },
+ {
+  "q": "Which of the following BEST describes the relationship between documentation and future troubleshooting?",
+  "correct": [
+   "Notes speed up similar fixes"
+  ],
+  "wrong": [
+   "Notes slow down future work",
+   "Notes replace troubleshooting",
+   "Notes are unrelated to fixes"
+  ],
+  "ex": "Documentation makes similar problems faster to solve in the future."
+ },
+ {
+  "q": "A technician discovers that a problem was caused by a setting another technician changed without telling anyone.\nWhich lesson learned should be documented?",
+  "correct": [
+   "Record setting changes in tickets"
+  ],
+  "wrong": [
+   "Never change any settings again",
+   "Blame the other technician by name",
+   "Stop documenting setting changes"
+  ],
+  "ex": "Recording setting changes in tickets helps prevent confusion and makes future troubleshooting easier."
+ },
+ {
+  "q": "A technician is about to close a ticket for a fixed laptop. She has verified the fix with the user.\nWhich of the following should she do BEFORE closing the ticket?",
+  "correct": [
+   "Write up the cause, fix, and outcome"
+  ],
+  "wrong": [
+   "Delete the notes she took during the fix",
+   "Ask the user to write the documentation",
+   "Reopen the laptop to test another theory"
+  ],
+  "ex": "Documenting the findings, actions, and outcomes is the final step before the ticket is closed."
+ },
+ {
+  "q": "Which of the following lists the last three troubleshooting steps in the correct order?",
+  "correct": [
+   "Implement, verify, document"
+  ],
+  "wrong": [
+   "Document, implement, verify",
+   "Verify, document, implement",
+   "Implement, document, verify"
+  ],
+  "ex": "The methodology ends with implementing the solution, verifying full functionality, and then documenting findings, actions, outcomes, and lessons learned."
+ }
+]

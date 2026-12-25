@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes a GPU?",
+  "correct": [
+   "A processor designed for graphics and image work"
+  ],
+  "wrong": [
+   "A chip that stores startup firmware settings",
+   "A card that connects the PC to a wired network",
+   "A drive that stores the operating system files"
+  ],
+  "ex": "The graphics processing unit (GPU) renders images, video, and 3D graphics. Many GPUs also speed up other parallel tasks."
+ },
+ {
+  "q": "A gamer's new game runs at a very low frame rate. The CPU is at 40 percent, but the GPU is at 100 percent.\nWhich component is MOST likely the bottleneck?",
+  "correct": [
+   "The GPU, since the CPU is only partly busy"
+  ],
+  "wrong": [
+   "The CPU, which is only partly busy",
+   "The storage drive that is holding the game",
+   "The wireless network adapter in the PC"
+  ],
+  "ex": "The GPU is fully busy while the CPU has room to spare, so the GPU is limiting performance."
+ },
+ {
+  "q": "Which of the following describes a dedicated (discrete) GPU?",
+  "correct": [
+   "A separate graphics card with its own memory"
+  ],
+  "wrong": [
+   "Graphics built into the CPU that share RAM",
+   "A monitor that has a computer built inside",
+   "A driver that controls the keyboard backlight"
+  ],
+  "ex": "A dedicated GPU is a separate card (or chip) with its own video memory (VRAM). Integrated graphics share system RAM."
+ },
+ {
+  "q": "An office worker only uses email, web browsing, and spreadsheets on one monitor.\nWhich graphics option is MOST likely sufficient?",
+  "correct": [
+   "Integrated graphics built into the CPU"
+  ],
+  "wrong": [
+   "Two high-end gaming graphics cards",
+   "A professional GPU for 3D rendering",
+   "A separate GPU with liquid cooling"
+  ],
+  "ex": "Integrated graphics handle basic office tasks well, which saves cost and power."
+ },
+ {
+  "q": "A video editor is choosing a graphics card.\nWhich specifications are MOST important? (Choose two.)",
+  "correct": [
+   "Amount of VRAM",
+   "GPU processing power"
+  ],
+  "wrong": [
+   "The color of the card's fans",
+   "The brand of the PC's case",
+   "The card's warranty length"
+  ],
+  "ex": "VRAM and GPU performance affect how well the card handles high-resolution video and effects."
+ },
+ {
+  "q": "Which of the following describes VRAM?",
+  "correct": [
+   "Memory dedicated to the graphics card"
+  ],
+  "wrong": [
+   "Memory used to store firmware settings",
+   "Virtual memory stored on the hard drive",
+   "Memory used only by the network card"
+  ],
+  "ex": "VRAM is fast memory on a graphics card that stores textures, frames, and other graphics data."
+ },
+ {
+  "q": "A designer connects her monitor to the motherboard's HDMI port, but her computer has a dedicated graphics card. 3D apps run poorly.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The cable is plugged into the wrong port"
+  ],
+  "wrong": [
+   "The GPU driver is outdated",
+   "The keyboard is plugged into the GPU",
+   "The monitor's resolution is too high"
+  ],
+  "ex": "If the monitor uses the motherboard's video port, the system may use integrated graphics instead of the dedicated card."
+ },
+ {
+  "q": "Which expansion slot is MOST commonly used for graphics cards?",
+  "correct": [
+   "PCIe x16"
+  ],
+  "wrong": [
+   "PCIe x1 slot",
+   "DIMM memory slot",
+   "M.2 storage slot"
+  ],
+  "ex": "Graphics cards use PCIe x16 slots for maximum bandwidth."
+ },
+ {
+  "q": "After installing a new graphics card, a technician notices the computer won't power on when the card is installed.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "The GPU's power connectors"
+  ],
+  "wrong": [
+   "The monitor's refresh rate setting",
+   "The router's wireless channel",
+   "The printer's paper tray"
+  ],
+  "ex": "Many graphics cards need extra power cables from the PSU. A missing connector or an undersized PSU can stop the PC from starting."
+ },
+ {
+  "q": "Which of the following tasks commonly uses GPU acceleration?",
+  "correct": [
+   "Machine learning training"
+  ],
+  "wrong": [
+   "Reading a plain text file",
+   "Typing a short email message",
+   "Saving a small document"
+  ],
+  "ex": "GPUs process many calculations in parallel, which speeds up machine learning, video encoding, and 3D rendering."
+ },
+ {
+  "q": "A technician is installing a new graphics card.\nWhich of the following steps are appropriate? (Choose two.)",
+  "correct": [
+   "Install the latest GPU driver",
+   "Confirm the PSU has enough power"
+  ],
+  "wrong": [
+   "Install the card in a DIMM slot",
+   "Skip connecting the power cables",
+   "Remove the case's exhaust fans"
+  ],
+  "ex": "A current driver and enough power from the PSU are needed for a graphics card to work properly."
+ },
+ {
+  "q": "A user's screen flickers and shows strange colored lines only when playing games. The GPU temperature is very high.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The GPU is overheating or starting to fail"
+  ],
+  "wrong": [
+   "The keyboard needs new batteries",
+   "The internet plan is too slow",
+   "The printer needs more toner"
+  ],
+  "ex": "Overheating GPUs can produce visual artifacts and crashes. Cleaning dust and improving airflow helps."
+ },
+ {
+  "q": "Which of the following is the BEST description of a graphics driver?",
+  "correct": [
+   "Software that lets the OS use the GPU"
+  ],
+  "wrong": [
+   "A cable that connects the GPU to power",
+   "A fan that cools the graphics card",
+   "A screw that holds the card in place"
+  ],
+  "ex": "The graphics driver lets the operating system and apps communicate with the GPU."
+ },
+ {
+  "q": "A game displays an error saying the graphics driver is out of date.\nWhich of the following should the user do?",
+  "correct": [
+   "Update the GPU driver"
+  ],
+  "wrong": [
+   "Replace the computer's mouse",
+   "Lower the speaker volume",
+   "Restart the home router"
+  ],
+  "ex": "Updating the driver from the GPU maker usually fixes compatibility issues with new games."
+ },
+ {
+  "q": "Which of the following is MOST likely to require a powerful GPU?",
+  "correct": [
+   "3D animation rendering"
+  ],
+  "wrong": [
+   "Word processing documents",
+   "Sending plain-text emails",
+   "Reading e-books in a browser"
+  ],
+  "ex": "3D rendering is graphics-intensive and benefits from a strong GPU."
+ },
+ {
+  "q": "An engineer wants to connect four monitors to his workstation for monitoring dashboards.\nWhich component determines how many monitors can connect?",
+  "correct": [
+   "The number of outputs on the graphics card"
+  ],
+  "wrong": [
+   "The power supply's fan size",
+   "The keyboard's number of keys",
+   "The RAM modules' heat spreaders"
+  ],
+  "ex": "The number of video outputs on the GPU (and what it supports) limits how many displays can connect."
+ },
+ {
+  "q": "A student is comparing integrated and dedicated graphics.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Integrated graphics share system RAM",
+   "Dedicated GPUs have their own VRAM"
+  ],
+  "wrong": [
+   "Integrated graphics are always faster",
+   "Dedicated GPUs never need drivers",
+   "Integrated graphics require a PCIe slot"
+  ],
+  "ex": "Integrated graphics use system memory, while dedicated GPUs have their own VRAM and are usually faster."
+ },
+ {
+  "q": "Which of the following describes the purpose of a GPU in video streaming?",
+  "correct": [
+   "Encoding and decoding the video stream"
+  ],
+  "wrong": [
+   "Storing videos permanently on disk",
+   "Connecting the PC to the internet",
+   "Supplying power to the monitor"
+  ],
+  "ex": "Many GPUs have hardware encoders and decoders that make video playback and streaming more efficient."
+ },
+ {
+  "q": "A laptop has both integrated and dedicated graphics. The battery drains fast even during light browsing.\nWhich of the following could help?",
+  "correct": [
+   "Use integrated graphics for light tasks"
+  ],
+  "wrong": [
+   "Use the dedicated GPU for every task",
+   "Increase the screen's refresh rate",
+   "Turn off the laptop's power settings"
+  ],
+  "ex": "Integrated graphics use less power. Setting light apps to use them saves battery."
+ },
+ {
+  "q": "Which of the following is MOST likely a sign that a GPU is failing?",
+  "correct": [
+   "Artifacts or lines on the screen"
+  ],
+  "wrong": [
+   "A dirty keyboard with sticky keys",
+   "A slow printer on the network",
+   "A full email inbox on the server"
+  ],
+  "ex": "Visual artifacts, crashes, or black screens under load can point to GPU failure."
+ },
+ {
+  "q": "A data scientist's training jobs take days on the CPU. The workstation has a compatible slot and enough power.\nWhich upgrade would MOST likely speed up training?",
+  "correct": [
+   "A compute-capable GPU for training"
+  ],
+  "wrong": [
+   "A larger, higher-resolution monitor",
+   "A faster mechanical keyboard",
+   "A larger SATA hard disk drive"
+  ],
+  "ex": "GPUs accelerate machine learning by running many calculations in parallel."
+ },
+ {
+  "q": "Which of the following describes GPU \"frame rate\"?",
+  "correct": [
+   "Frames drawn per second"
+  ],
+  "wrong": [
+   "Files stored per second",
+   "Pages printed per minute",
+   "Packets sent per second"
+  ],
+  "ex": "Frame rate (FPS) measures how many images the GPU renders each second."
+ },
+ {
+  "q": "A gamer's PC crashes only during games after installing a powerful GPU.\nWhich of the following are likely causes? (Choose two.)",
+  "correct": [
+   "An undersized power supply",
+   "Overheating in the case"
+  ],
+  "wrong": [
+   "A loose USB mouse cable on the desk",
+   "An outdated web browser",
+   "A full Downloads folder"
+  ],
+  "ex": "A powerful GPU can draw more power than the PSU provides and add heat to the case. The mouse cable, browser, and inbox wouldn't cause crashes only in games."
+ },
+ {
+  "q": "A technician is choosing between two graphics cards. One has 4 GB of VRAM and the other has 12 GB. The user edits 8K video.\nWhich card is the BETTER choice?",
+  "correct": [
+   "The 12 GB card"
+  ],
+  "wrong": [
+   "The 4 GB card",
+   "Neither card works",
+   "Both work the same"
+  ],
+  "ex": "High-resolution video uses lots of VRAM, so the 12 GB card is better suited."
+ },
+ {
+  "q": "Which of the following describes \"GPU acceleration\" in an app?",
+  "correct": [
+   "Using the GPU to speed up tasks"
+  ],
+  "wrong": [
+   "Using the GPU to store files",
+   "Using the GPU to send email",
+   "Using the GPU to charge devices"
+  ],
+  "ex": "GPU acceleration offloads suitable work, like video effects, to the GPU."
+ },
+ {
+  "q": "A user's display goes black when she opens a 3D design app, but other apps work. The GPU driver is two years old.\nWhich of the following should she try FIRST?",
+  "correct": [
+   "Update the GPU driver"
+  ],
+  "wrong": [
+   "Replace the monitor with a new one",
+   "Reinstall the operating system",
+   "Replace the PC's power cable"
+  ],
+  "ex": "An outdated driver often causes problems with demanding apps. Updating it is a quick first step."
+ },
+ {
+  "q": "Which of the following is NOT typically a function of a GPU?",
+  "correct": [
+   "Storing files long-term"
+  ],
+  "wrong": [
+   "Rendering 3D graphics",
+   "Decoding video streams",
+   "Driving connected monitors"
+  ],
+  "ex": "GPUs render graphics, decode video, and drive displays. Long-term file storage is done by drives."
+ },
+ {
+  "q": "A company buys workstations for CAD designers. The CAD software vendor lists certified graphics cards.\nWhich of the following should the company choose?",
+  "correct": [
+   "A certified professional GPU for CAD"
+  ],
+  "wrong": [
+   "The cheapest consumer gaming GPU",
+   "Integrated graphics with shared memory",
+   "Any GPU with the most RGB lighting"
+  ],
+  "ex": "Certified professional GPUs are tested with the software for stability and accuracy."
+ },
+ {
+  "q": "Which of the following BEST describes the role of the GPU in the IPOS model?",
+  "correct": [
+   "Graphics processing"
+  ],
+  "wrong": [
+   "Input from keyboards and mice",
+   "Storage of saved documents",
+   "Output to printers and speakers"
+  ],
+  "ex": "The GPU performs specialized processing for graphics."
+ },
+ {
+  "q": "A technician is cleaning a dusty graphics card.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Power off and unplug the PC",
+   "Use compressed air on the fans"
+  ],
+  "wrong": [
+   "Spray water on the card",
+   "Clean it while a game is running",
+   "Block the fans with tape afterward"
+  ],
+  "ex": "Powering off and using compressed air safely removes dust."
+ },
+ {
+  "q": "A teacher wants to project her laptop to a classroom display. The laptop only has integrated graphics.\nWhich of the following is TRUE?",
+  "correct": [
+   "Integrated graphics can easily handle the display"
+  ],
+  "wrong": [
+   "A dedicated GPU is always required",
+   "The projector needs a CPU upgrade",
+   "The laptop must be replaced first"
+  ],
+  "ex": "Integrated graphics easily handle presentations and projectors."
+ },
+ {
+  "q": "Which of the following describes a GPU's thermal design?",
+  "correct": [
+   "Its heat output and the cooling it needs"
+  ],
+  "wrong": [
+   "How much storage the card can hold",
+   "How many monitors it can connect to",
+   "How fast its video memory is clocked"
+  ],
+  "ex": "Thermal design covers heat output and cooling, which affects case airflow and power needs."
+ },
+ {
+  "q": "A gamer upgrades to a high-refresh-rate monitor but still sees choppy motion in games.\nWhich component is MOST likely limiting frame rate?",
+  "correct": [
+   "The GPU"
+  ],
+  "wrong": [
+   "The mouse",
+   "The RAM",
+   "The router"
+  ],
+  "ex": "If the GPU can't render enough frames, a high-refresh-rate monitor won't help."
+ },
+ {
+  "q": "Which of the following is MOST likely included in a GPU's specifications?",
+  "correct": [
+   "VRAM amount"
+  ],
+  "wrong": [
+   "Printer speed",
+   "Keyboard layout",
+   "Wi-Fi range"
+  ],
+  "ex": "GPU specifications include VRAM, core counts, and clock speeds."
+ },
+ {
+  "q": "A video streamer's CPU is overloaded while encoding a live stream.\nWhich of the following could reduce CPU load?",
+  "correct": [
+   "Use the GPU's hardware encoder"
+  ],
+  "wrong": [
+   "Turn the monitor refresh rate up",
+   "Add more RAM",
+   "Use a faster SSD"
+  ],
+  "ex": "GPU hardware encoders take video encoding work off the CPU."
+ },
+ {
+  "q": "Which of the following describes how a GPU differs from a CPU?",
+  "correct": [
+   "It runs many tasks in parallel"
+  ],
+  "wrong": [
+   "It only stores data permanently",
+   "It replaces the motherboard entirely",
+   "It can only run one task at a time"
+  ],
+  "ex": "GPUs have many smaller cores designed for parallel work, while CPUs have fewer, more general-purpose cores."
+ },
+ {
+  "q": "A school is buying PCs for a game design class.\nWhich components should be prioritized? (Choose two.)",
+  "correct": [
+   "A capable GPU",
+   "Enough RAM"
+  ],
+  "wrong": [
+   "A tape drive",
+   "A fax modem",
+   "A floppy drive"
+  ],
+  "ex": "Game design needs graphics power and enough memory for large projects."
+ },
+ {
+  "q": "A laptop's external monitor shows a lower resolution than the monitor supports.\nWhich of the following should be checked?",
+  "correct": [
+   "Display settings and GPU driver"
+  ],
+  "wrong": [
+   "The laptop's battery health",
+   "The laptop's keyboard backlight",
+   "The laptop's webcam privacy cover"
+  ],
+  "ex": "Resolution is controlled by display settings and the graphics driver."
+ },
+ {
+  "q": "Which of the following describes why GPUs are used for cryptocurrency mining and AI?",
+  "correct": [
+   "They handle very large amounts of parallel math well"
+  ],
+  "wrong": [
+   "They store very large amounts of data",
+   "They need no electricity at all to operate",
+   "They connect directly to the internet themselves"
+  ],
+  "ex": "These tasks involve many repetitive calculations that GPUs can run in parallel."
+ },
+ {
+  "q": "A user's new graphics card is longer than the space inside her small case.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Choose a smaller card or larger case"
+  ],
+  "wrong": [
+   "Cut the end off the graphics card",
+   "Install the card in a DIMM slot",
+   "Run the card outside the case loosely"
+  ],
+  "ex": "Graphics cards must physically fit the case, so a smaller card or bigger case is needed."
+ },
+ {
+  "q": "Which of the following describes a GPU's video outputs?",
+  "correct": [
+   "HDMI and DisplayPort"
+  ],
+  "wrong": [
+   "Ports like SATA and Molex power",
+   "Ports like RJ11 and RS-232 serial",
+   "Ports like PS/2 and parallel printer"
+  ],
+  "ex": "GPUs commonly have HDMI and DisplayPort outputs for monitors."
+ },
+ {
+  "q": "An architect's renders look correct, but the screen colors look washed out compared with prints.\nWhich of the following should she check?",
+  "correct": [
+   "Monitor calibration"
+  ],
+  "wrong": [
+   "The GPU's power cable connection",
+   "The PC's Wi-Fi channel setting",
+   "The GPU's fan speed"
+  ],
+  "ex": "Color appearance depends on monitor calibration and display color settings."
+ },
+ {
+  "q": "Which of the following is MOST likely to happen if a GPU driver is missing?",
+  "correct": [
+   "Low resolution and no graphics acceleration"
+  ],
+  "wrong": [
+   "The computer prints faster than before",
+   "The hard drive gains extra space",
+   "The internet connection speeds up"
+  ],
+  "ex": "Without the proper driver, the OS uses a basic display driver with limited resolution and no acceleration."
+ },
+ {
+  "q": "A company wants to run AI image tools on a server.\nWhich component should be added?",
+  "correct": [
+   "A data center GPU"
+  ],
+  "wrong": [
+   "A larger rack-mounted monitor",
+   "A redundant power supply only",
+   "A faster USB 3.2 hub"
+  ],
+  "ex": "AI workloads benefit greatly from GPUs designed for servers."
+ },
+ {
+  "q": "A technician is troubleshooting graphics artifacts.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Check GPU temperatures",
+   "Reinstall the GPU driver"
+  ],
+  "wrong": [
+   "Replace the printer toner",
+   "Reset the router",
+   "Change the email password"
+  ],
+  "ex": "Temperature checks and driver reinstalls address common causes of artifacts."
+ },
+ {
+  "q": "Which of the following describes the term \"render\"?",
+  "correct": [
+   "Creating an image or frame"
+  ],
+  "wrong": [
+   "Deleting a file permanently",
+   "Sending a file by email",
+   "Charging a laptop battery"
+  ],
+  "ex": "Rendering is generating images or frames from data, which GPUs do quickly."
+ },
+ {
+  "q": "A gamer's laptop uses the integrated GPU for a game instead of the dedicated GPU.\nWhich of the following should he change?",
+  "correct": [
+   "The app's graphics setting"
+  ],
+  "wrong": [
+   "The laptop's Wi-Fi network password",
+   "The laptop's keyboard language layout",
+   "The laptop's screen saver timeout"
+  ],
+  "ex": "Graphics settings let users choose which GPU each app uses."
+ },
+ {
+  "q": "Which of the following describes the benefit of a GPU for video playback?",
+  "correct": [
+   "Efficient decoding"
+  ],
+  "wrong": [
+   "More storage space for saved videos",
+   "Faster email delivery to the inbox",
+   "Better Wi-Fi range in the room"
+  ],
+  "ex": "Hardware decoding on the GPU makes playback smooth and reduces CPU use."
+ },
+ {
+  "q": "A user plugs her second monitor into the graphics card, but Windows only shows one display.\nWhich of the following should she check FIRST?",
+  "correct": [
+   "The display settings"
+  ],
+  "wrong": [
+   "The printer driver version",
+   "The router's firmware version",
+   "The keyboard's repeat rate"
+  ],
+  "ex": "Windows display settings control whether a second monitor is detected and whether it extends or duplicates the desktop."
+ },
+ {
+  "q": "Which of the following describes an integrated GPU?",
+  "correct": [
+   "Graphics that are built into the CPU itself"
+  ],
+  "wrong": [
+   "A separate card in a PCIe x16 slot",
+   "A monitor that has its own processor",
+   "A cloud service that renders images remotely"
+  ],
+  "ex": "Integrated graphics are built into the CPU (or chipset) and share system memory."
+ }
+]

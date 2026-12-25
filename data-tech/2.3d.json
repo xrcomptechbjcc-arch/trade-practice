@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A social worker must carry 12 GB of case files between two offices that aren't on the same network. The storage must fit in a pocket.\nWhich option is BEST?",
+  "correct": [
+   "USB flash drive"
+  ],
+  "wrong": [
+   "Dual-layer DVD-R disc",
+   "Desktop NAS with two drive bays",
+   "Additional laptop RAM module"
+  ],
+  "ex": "A USB flash drive is pocket-sized and easily holds 12 GB. A dual-layer DVD holds only about 8.5 GB, and RAM is volatile."
+ },
+ {
+  "q": "Which of the following BEST describes an external flash drive?",
+  "correct": [
+   "Portable flash storage over USB"
+  ],
+  "wrong": [
+   "A spinning drive inside a desktop",
+   "A laser-read disc for movies",
+   "Volatile memory for running apps"
+  ],
+  "ex": "External flash drives store data on flash memory and connect through a port such as USB."
+ },
+ {
+  "q": "A teacher's flash drive with student grades was left on a city bus.\nWhich precaution would BEST have protected the data?",
+  "correct": [
+   "Encrypting the flash drive with a password"
+  ],
+  "wrong": [
+   "Formatting the drive with the FAT32 file system",
+   "Buying a drive that has more capacity",
+   "Labeling the drive with her full name"
+  ],
+  "ex": "Encryption makes the data unreadable without the key or password."
+ },
+ {
+  "q": "A user tries to copy a 6 GB video onto an empty 32 GB flash drive and gets a \"file too large\" error.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The drive is formatted with FAT32, which limits file size"
+  ],
+  "wrong": [
+   "The drive's flash cells are worn out",
+   "Videos can't be stored on flash drives",
+   "The drive needs an updated device driver"
+  ],
+  "ex": "FAT32 limits single files to 4 GB. Reformatting as exFAT or NTFS fixes it."
+ },
+ {
+  "q": "An organization allows flash drives only if data stays protected when a drive is lost.\nWhich measures support this? (Choose two.)",
+  "correct": [
+   "Encrypt the drive",
+   "Require a password to unlock"
+  ],
+  "wrong": [
+   "Buy a higher-capacity flash drive",
+   "Format the drive with FAT32 only",
+   "Use a brightly colored drive case"
+  ],
+  "ex": "Encryption and a password keep data unreadable if the drive is lost."
+ },
+ {
+  "q": "Which file system is BEST for a flash drive shared between Windows and macOS with large files?",
+  "correct": [
+   "exFAT"
+  ],
+  "wrong": [
+   "FAT32",
+   "ext4",
+   "HFS"
+  ],
+  "ex": "exFAT supports large files and works on both Windows and macOS."
+ },
+ {
+  "q": "An employee finds a USB flash drive labeled \"Payroll\" in the parking lot.\nWhat should she do?",
+  "correct": [
+   "Give the drive to IT without opening it"
+  ],
+  "wrong": [
+   "Plug it in to find the owner",
+   "Open it on a home computer instead",
+   "Scan it, then open the files to check"
+  ],
+  "ex": "Unknown drives can carry malware and are a common social engineering trick. IT should handle it."
+ },
+ {
+  "q": "Which of the following is a common reason flash drives eventually fail?",
+  "correct": [
+   "Limited write cycles"
+  ],
+  "wrong": [
+   "Laser lens wear",
+   "Platter scratches",
+   "Magnetic tape stretch"
+  ],
+  "ex": "Flash cells wear out after many write cycles."
+ },
+ {
+  "q": "A manager plugs a USB 3.2 flash drive into his PC's only front port, a USB 2.0 port. Copying is slow.\nWhat should you suggest?",
+  "correct": [
+   "Use a USB 3.x port"
+  ],
+  "wrong": [
+   "Reformat the drive with NTFS first",
+   "Defragment the flash drive weekly",
+   "Replace the drive with a CD-RW"
+  ],
+  "ex": "A USB 3 drive in a USB 2.0 port runs at USB 2.0 speed. A USB 3.x port lets it reach its rated speed."
+ },
+ {
+  "q": "Which of the following describes an SD card?",
+  "correct": [
+   "A small removable flash card"
+  ],
+  "wrong": [
+   "A spinning drive for servers",
+   "A disc read by a laser",
+   "A memory module for desktops"
+  ],
+  "ex": "SD cards are small removable flash storage used in cameras, phones, and laptops."
+ },
+ {
+  "q": "A nurse wants to unplug a flash drive right after copying files.\nWhich step helps prevent data corruption?",
+  "correct": [
+   "Eject the drive in the operating system first"
+  ],
+  "wrong": [
+   "Pull it out while the light blinks",
+   "Format the drive before you remove it",
+   "Restart the PC so it finishes writing"
+  ],
+  "ex": "Ejecting tells the OS to finish writing and release the drive safely."
+ },
+ {
+  "q": "A business owner is choosing between flash drives and DVDs for giving clients large design files.\nWhich advantages do flash drives offer? (Choose two.)",
+  "correct": [
+   "They can be rewritten often",
+   "They hold more per device"
+  ],
+  "wrong": [
+   "They never wear out, however much they're used",
+   "They can't be lost or stolen like discs can",
+   "They don't need any port to connect"
+  ],
+  "ex": "Flash drives are rewritable and usually hold more than DVDs. They can wear out and be lost."
+ },
+ {
+  "q": "Which of the following is MOST likely to boot a laptop for an OS reinstall when it has no optical drive?",
+  "correct": [
+   "A bootable USB flash drive"
+  ],
+  "wrong": [
+   "A ROM chip with the installer",
+   "A copy saved in system RAM",
+   "A disc image file on its own"
+  ],
+  "ex": "Bootable USB drives are the standard way to install an OS without an optical drive."
+ },
+ {
+  "q": "A photographer's flash drive, used daily for years, now shows write errors.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Worn flash cells"
+  ],
+  "wrong": [
+   "It must be defragmented",
+   "Its laser lens is dirty",
+   "Its platter is failing"
+  ],
+  "ex": "Flash cells have limited write cycles and wear out with heavy use."
+ },
+ {
+  "q": "Which of the following describes \"write protection\" on some flash drives?",
+  "correct": [
+   "A switch that blocks writing"
+  ],
+  "wrong": [
+   "A feature that speeds up copying",
+   "A coating that blocks scratches",
+   "A setting that adds storage"
+  ],
+  "ex": "A write-protect switch prevents changes to the drive's contents."
+ },
+ {
+  "q": "A user gets a \"disk is write-protected\" error copying files to an SD card.\nWhat should she check FIRST?",
+  "correct": [
+   "The card's lock switch"
+  ],
+  "wrong": [
+   "The PC's monitor cable",
+   "The keyboard's Caps Lock",
+   "The router's firmware"
+  ],
+  "ex": "SD cards have a small lock switch that prevents writing."
+ },
+ {
+  "q": "A school allows students to carry projects on flash drives.\nWhich practices reduce risk? (Choose two.)",
+  "correct": [
+   "Scan drives for malware",
+   "Keep backups elsewhere"
+  ],
+  "wrong": [
+   "Share one drive among all students",
+   "Plug in any drive found on campus",
+   "Store only copies on the drive"
+  ],
+  "ex": "Scanning prevents malware spread, and backups protect against a lost or failed drive."
+ },
+ {
+  "q": "Which of the following describes an external SSD?",
+  "correct": [
+   "A fast SSD connected by USB"
+  ],
+  "wrong": [
+   "A slow tape cartridge drive",
+   "A rewritable Blu-ray disc",
+   "An internal RAM upgrade"
+  ],
+  "ex": "External SSDs connect over USB or Thunderbolt and are much faster than typical flash drives."
+ },
+ {
+  "q": "A video editor needs to move 500 GB of footage between studios quickly each week.\nWhich option is BEST?",
+  "correct": [
+   "An external SSD"
+  ],
+  "wrong": [
+   "A stack of CD-Rs",
+   "A single DVD-R",
+   "A 32 GB flash drive"
+  ],
+  "ex": "An external SSD holds large amounts of data and transfers it quickly."
+ },
+ {
+  "q": "Which of the following is MOST likely the capacity range of a typical USB flash drive?",
+  "correct": [
+   "32 GB to 1 TB"
+  ],
+  "wrong": [
+   "700 MB to 4.7 GB",
+   "1 KB to 1 MB",
+   "50 PB to 100 PB"
+  ],
+  "ex": "Common flash drives range from tens of gigabytes to about a terabyte."
+ },
+ {
+  "q": "A company's policy blocks USB storage on all PCs. An employee's flash drive isn't recognized.\nWhich BEST explains this?",
+  "correct": [
+   "USB storage is blocked by policy"
+  ],
+  "wrong": [
+   "The flash drive is formatted as NTFS",
+   "The PC's monitor is set to 4K",
+   "The PC's speakers are unplugged"
+  ],
+  "ex": "Organizations often block USB storage to prevent data theft and malware."
+ },
+ {
+  "q": "Which of the following is a security risk of flash drives?",
+  "correct": [
+   "They can spread malware"
+  ],
+  "wrong": [
+   "They are too heavy to carry",
+   "They require internet access",
+   "They can't store any files"
+  ],
+  "ex": "Infected flash drives can spread malware between computers."
+ },
+ {
+  "q": "A technician is formatting a flash drive.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Formatting erases the drive",
+   "exFAT supports large files"
+  ],
+  "wrong": [
+   "FAT32 supports 10 GB files",
+   "Formatting adds storage space",
+   "Formatting encrypts the drive"
+  ],
+  "ex": "Formatting erases data, and exFAT allows files larger than FAT32's 4 GB limit."
+ },
+ {
+  "q": "A traveler's flash drive with personal tax files was stolen. It wasn't encrypted.\nWhich BEST describes the risk?",
+  "correct": [
+   "Anyone can read the files"
+  ],
+  "wrong": [
+   "The files will be erased",
+   "The files are safe without power",
+   "The files can't be opened elsewhere"
+  ],
+  "ex": "Without encryption, anyone who plugs in the drive can read the files."
+ },
+ {
+  "q": "Which of the following describes a flash drive's role in the IPOS model?",
+  "correct": [
+   "Storage"
+  ],
+  "wrong": [
+   "Processing",
+   "Input only",
+   "Network routing"
+  ],
+  "ex": "Flash drives provide storage."
+ },
+ {
+  "q": "A user's flash drive isn't detected in one port, but works in another.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The first USB port is faulty or disabled"
+  ],
+  "wrong": [
+   "The drive is too full to be detected",
+   "The drive is encrypted with a password",
+   "The drive is formatted with the FAT32 system"
+  ],
+  "ex": "The drive works elsewhere, so the first port is likely the problem."
+ },
+ {
+  "q": "Which of the following BEST describes why flash drives are popular?",
+  "correct": [
+   "Small, portable, and rewritable"
+  ],
+  "wrong": [
+   "Large, heavy, and read-only",
+   "Slow, fragile, and write-once",
+   "Volatile and erased at shutdown"
+  ],
+  "ex": "Flash drives are compact, easy to carry, and can be rewritten many times."
+ },
+ {
+  "q": "An auditor asks a company how it would protect data on a lost flash drive.\nWhich is the BEST answer?",
+  "correct": [
+   "All drives are encrypted"
+  ],
+  "wrong": [
+   "All drives are brightly colored",
+   "All drives are formatted FAT32",
+   "All drives have large capacity"
+  ],
+  "ex": "Encryption protects data if a drive is lost."
+ },
+ {
+  "q": "A student is comparing flash drives and external HDDs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Flash drives have no moving parts",
+   "External HDDs often cost less per TB"
+  ],
+  "wrong": [
+   "External HDDs are smaller than flash drives",
+   "Flash drives use spinning platters",
+   "External HDDs never need power"
+  ],
+  "ex": "Flash drives are solid-state, while HDDs are often cheaper per terabyte."
+ },
+ {
+  "q": "Which connector type is MOST commonly used by flash drives?",
+  "correct": [
+   "USB"
+  ],
+  "wrong": [
+   "SATA",
+   "PCIe",
+   "DIMM"
+  ],
+  "ex": "Most flash drives connect through USB-A or USB-C."
+ },
+ {
+  "q": "A teacher saves her only copy of a year's lesson plans on a flash drive.\nWhich is the BIGGEST risk?",
+  "correct": [
+   "Losing all of the plans if the drive fails"
+  ],
+  "wrong": [
+   "The files will print much more slowly",
+   "The PC's monitor will start to flicker",
+   "The PC will run hotter than normal"
+  ],
+  "ex": "Flash drives can be lost or fail, so important files need backups."
+ },
+ {
+  "q": "Which of the following describes a hardware-encrypted flash drive?",
+  "correct": [
+   "It has built-in encryption"
+  ],
+  "wrong": [
+   "It stores the data on optical discs",
+   "It needs no password or PIN at all",
+   "It shares its data with every user"
+  ],
+  "ex": "Hardware-encrypted drives use built-in encryption and usually require a PIN or password."
+ },
+ {
+  "q": "A camera's SD card shows \"card error\" after being removed during a photo save.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The card was removed while data was being written"
+  ],
+  "wrong": [
+   "A dirty camera lens on the front",
+   "A low battery in the camera itself",
+   "A loose strap on the camera body"
+  ],
+  "ex": "Removing a card while writing can corrupt it."
+ },
+ {
+  "q": "Which of the following is NOT typically a flash storage device?",
+  "correct": [
+   "A DVD-R disc"
+  ],
+  "wrong": [
+   "A USB flash drive",
+   "An SD card",
+   "An external SSD"
+  ],
+  "ex": "DVDs are optical media."
+ },
+ {
+  "q": "A user wants to transfer photos from a camera to a laptop without a cable.\nWhich options could work? (Choose two.)",
+  "correct": [
+   "Use an SD card reader",
+   "Use the camera's Wi-Fi"
+  ],
+  "wrong": [
+   "Connect a VGA cable to the laptop",
+   "Use the laptop's optical disc drive",
+   "Connect a SATA data cable directly"
+  ],
+  "ex": "An SD card reader or wireless transfer can move photos without a USB cable to the camera."
+ },
+ {
+  "q": "An IT team wants to stop data theft by staff copying files to flash drives.\nWhich control is MOST effective?",
+  "correct": [
+   "Block USB storage by policy"
+  ],
+  "wrong": [
+   "Buy larger-capacity flash drives",
+   "Issue only company-branded drives",
+   "Label every drive by department"
+  ],
+  "ex": "Blocking or controlling USB storage limits unauthorized copying."
+ },
+ {
+  "q": "Which of the following describes \"safely remove hardware\"?",
+  "correct": [
+   "Ejecting before unplugging"
+  ],
+  "wrong": [
+   "Removing a drive while files copy",
+   "Formatting a drive every time it's used",
+   "Encrypting the drive every hour"
+  ],
+  "ex": "It makes sure all data is written before the drive is unplugged."
+ },
+ {
+  "q": "A user's 64 GB flash drive shows 58 GB usable.\nWhich BEST explains this?",
+  "correct": [
+   "Units and formatting"
+  ],
+  "wrong": [
+   "The drive is defective and failing",
+   "The drive is write-protected",
+   "The drive is encrypted with a PIN"
+  ],
+  "ex": "Manufacturers use decimal units, and formatting uses some space."
+ },
+ {
+  "q": "Which of the following is MOST likely used in a digital camera?",
+  "correct": [
+   "An SD card"
+  ],
+  "wrong": [
+   "An M.2 NVMe SSD",
+   "A 3.5-inch HDD",
+   "A DIMM module"
+  ],
+  "ex": "Cameras usually store photos on SD cards."
+ },
+ {
+  "q": "A student needs to share a 2 GB file with a classmate who has no internet at home.\nWhich option is BEST?",
+  "correct": [
+   "A USB flash drive"
+  ],
+  "wrong": [
+   "A CD-R disc",
+   "An email attachment",
+   "A cloud link"
+  ],
+  "ex": "A flash drive holds 2 GB and doesn't need internet access."
+ },
+ {
+  "q": "A technician is choosing a flash drive for a traveling executive.\nWhich features are MOST important? (Choose two.)",
+  "correct": [
+   "Hardware encryption",
+   "Durable casing"
+  ],
+  "wrong": [
+   "RGB lighting effects",
+   "A long USB extension cable",
+   "A large, oversized case"
+  ],
+  "ex": "Encryption protects data, and a durable case survives travel."
+ },
+ {
+  "q": "Which of the following describes why flash drives are non-volatile?",
+  "correct": [
+   "They keep data without power"
+  ],
+  "wrong": [
+   "They lose data when unplugged",
+   "They need constant power",
+   "They store data in RAM"
+  ],
+  "ex": "Flash memory keeps data without power."
+ },
+ {
+  "q": "A flash drive's files appear as shortcuts after it was used on a public PC.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Malware infection"
+  ],
+  "wrong": [
+   "Low drive capacity",
+   "Wrong file system",
+   "A dim monitor"
+  ],
+  "ex": "Some malware hides files and replaces them with shortcuts. The drive should be scanned."
+ },
+ {
+  "q": "Which of the following describes a microSD card?",
+  "correct": [
+   "A very small SD flash card"
+  ],
+  "wrong": [
+   "A large internal hard drive",
+   "A type of optical disc",
+   "A type of CPU cache"
+  ],
+  "ex": "microSD cards are small flash cards used in phones and small devices."
+ },
+ {
+  "q": "A user wants her phone to hold more photos. The phone has a microSD slot.\nWhich upgrade is BEST?",
+  "correct": [
+   "A larger microSD card"
+  ],
+  "wrong": [
+   "More system RAM installed",
+   "A new SIM card from the carrier",
+   "A faster USB charger"
+  ],
+  "ex": "A microSD card adds storage to phones that support it."
+ },
+ {
+  "q": "Which of the following describes flash drive \"capacity\"?",
+  "correct": [
+   "How much data it holds"
+  ],
+  "wrong": [
+   "How fast its platters spin",
+   "How bright its status light is",
+   "How heavy the drive's case is"
+  ],
+  "ex": "Capacity is the amount of data the drive can store."
+ },
+ {
+  "q": "A company issues encrypted flash drives. An employee forgets the drive's password.\nWhich is the MOST likely outcome?",
+  "correct": [
+   "The data can't be accessed"
+  ],
+  "wrong": [
+   "The drive unlocks after a reboot",
+   "The data moves to the cloud",
+   "The drive becomes unencrypted"
+  ],
+  "ex": "Without the password or a recovery key, encrypted data stays inaccessible."
+ },
+ {
+  "q": "A technician needs to give a contractor a 200 MB file. The contractor's laptop has only USB-C ports.\nWhich drive should the technician use?",
+  "correct": [
+   "A USB-C flash drive"
+  ],
+  "wrong": [
+   "A USB-A drive with no adapter",
+   "A SATA SSD with no enclosure",
+   "A DIMM memory module"
+  ],
+  "ex": "A USB-C flash drive (or an adapter) connects directly to USB-C ports."
+ },
+ {
+  "q": "Which of the following is an advantage of external flash storage over cloud storage?",
+  "correct": [
+   "Works without internet"
+  ],
+  "wrong": [
+   "Can never be lost",
+   "Backs itself up automatically",
+   "Has unlimited capacity"
+  ],
+  "ex": "Flash drives work offline. They can be lost and need separate backups."
+ },
+ {
+  "q": "A user's flash drive says it needs to be formatted before use, but it holds important files.\nWhich should the user do FIRST?",
+  "correct": [
+   "Avoid formatting; try recovery"
+  ],
+  "wrong": [
+   "Format it immediately",
+   "Throw the drive away and buy a new one",
+   "Defragment the drive right away first"
+  ],
+  "ex": "Formatting would erase the files. Trying data recovery tools or professional help comes first."
+ }
+]

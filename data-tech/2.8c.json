@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A user is about to enter her credit card on a shopping site. The address bar shows \"http://\" and no padlock icon.\nWhich is the BEST action?",
+  "correct": [
+   "Don't enter the card on that page"
+  ],
+  "wrong": [
+   "Enter the card but use a strong password",
+   "Clear the cache and then enter the card",
+   "Enter the card in a private window"
+  ],
+  "ex": "Without HTTPS, data is sent unencrypted. Sensitive information shouldn't be entered."
+ },
+ {
+  "q": "Which of the following indicates a website connection is encrypted?",
+  "correct": [
+   "HTTPS and a padlock icon"
+  ],
+  "wrong": [
+   "A professional-looking home page",
+   "A large number of ads",
+   "A \".com\" domain ending"
+  ],
+  "ex": "HTTPS and the padlock show the connection uses TLS encryption."
+ },
+ {
+  "q": "Which of the following BEST describes a digital certificate on a website?",
+  "correct": [
+   "Proof of the site's identity for TLS"
+  ],
+  "wrong": [
+   "A file that blocks all pop-up ads",
+   "A cookie that saves the shopping cart",
+   "A plug-in that makes browsing much faster"
+  ],
+  "ex": "Certificates verify the site's identity and enable encrypted connections."
+ },
+ {
+  "q": "A browser shows \"Your connection is not private\" with a certificate error when a user visits his bank's site.\nWhich is the BEST action?",
+  "correct": [
+   "Stop and verify the address"
+  ],
+  "wrong": [
+   "Click through and log in quickly",
+   "Disable the browser's warning pages",
+   "Install a certificate-fixing extension"
+  ],
+  "ex": "Certificate errors can mean an impersonated site. Don't proceed."
+ },
+ {
+  "q": "A trainer is listing safe browsing habits.\nWhich are recommended? (Choose two.)",
+  "correct": [
+   "Check for HTTPS at logins",
+   "Keep the browser updated"
+  ],
+  "wrong": [
+   "Ignore certificate warnings",
+   "Install every extension offered",
+   "Reuse one password everywhere"
+  ],
+  "ex": "HTTPS checks and browser updates reduce risk."
+ },
+ {
+  "q": "Which of the following BEST describes a browser cookie?",
+  "correct": [
+   "Site data that the browser saves locally"
+  ],
+  "wrong": [
+   "A virus that infects the hard drive",
+   "A certificate that proves a site's identity",
+   "A plug-in that blocks all of the scripts"
+  ],
+  "ex": "Cookies store site data such as logins and preferences."
+ },
+ {
+  "q": "A user on a shared library computer wants to make sure no one can see the sites she visited or stay logged in to her accounts.\nWhich is the BEST option?",
+  "correct": [
+   "Use private browsing and log out when done"
+  ],
+  "wrong": [
+   "Use a larger screen resolution on the PC",
+   "Bookmark all of the sites she uses",
+   "Save her passwords in the browser for later"
+  ],
+  "ex": "Private browsing doesn't keep history or cookies after closing, and logging out ends sessions."
+ },
+ {
+  "q": "Which of the following does private (incognito) browsing NOT do?",
+  "correct": [
+   "Hide traffic from the network"
+  ],
+  "wrong": [
+   "Avoid saving local history",
+   "Delete its cookies when closed",
+   "Avoid saving typed form data"
+  ],
+  "ex": "Private browsing only limits what's stored locally. The network, employer, or ISP can still see traffic."
+ },
+ {
+  "q": "A pop-up says \"Your PC is infected! Call this number now\" and won't close.\nWhich is the BEST action?",
+  "correct": [
+   "Close the browser; don't call"
+  ],
+  "wrong": [
+   "Call the number for support",
+   "Enter payment info to clean it",
+   "Download the tool it offers"
+  ],
+  "ex": "This is a scareware scam. Close the browser (Task Manager if needed) and don't call."
+ },
+ {
+  "q": "Which of the following BEST describes a pop-up blocker?",
+  "correct": [
+   "A tool that stops unwanted windows from opening"
+  ],
+  "wrong": [
+   "A tool that encrypts all of the traffic",
+   "A tool that stores all of your passwords",
+   "A tool that scans every email attachment"
+  ],
+  "ex": "Pop-up blockers prevent sites from opening unwanted windows."
+ },
+ {
+  "q": "A technician is reviewing browser extension risks.\nWhich are valid concerns? (Choose two.)",
+  "correct": [
+   "Extensions may read page data",
+   "Fake extensions can carry malware"
+  ],
+  "wrong": [
+   "Extensions always speed up browsing",
+   "Extensions can't be removed",
+   "Extensions only change colors"
+  ],
+  "ex": "Extensions may access data on pages, and malicious ones can steal information."
+ },
+ {
+  "q": "A user received a link to \"secure-paypa1.com/login\" and was asked to log in to fix her account.\nWhich sign MOST clearly indicates a phishing site?",
+  "correct": [
+   "The misspelled domain name"
+  ],
+  "wrong": [
+   "The page uses an HTTPS address",
+   "The page shows a familiar logo",
+   "The page asks for a login"
+  ],
+  "ex": "Lookalike domains with swapped characters are common phishing tricks."
+ },
+ {
+  "q": "Which of the following is the BEST way to confirm a site's real address?",
+  "correct": [
+   "Check the domain shown in the address bar"
+  ],
+  "wrong": [
+   "Check the page's logo and its colors",
+   "Check the page's contact and support links",
+   "Check the copyright year on the page"
+  ],
+  "ex": "The domain in the address bar shows which site you're actually on."
+ },
+ {
+  "q": "An office wants to stop staff browsers from saving passwords on shared PCs.\nWhich setting should be changed?",
+  "correct": [
+   "Turn off password saving"
+  ],
+  "wrong": [
+   "Increase the screen timeout",
+   "Turn on pop-ups for all sites",
+   "Change the default search engine"
+  ],
+  "ex": "Disabling saved passwords on shared PCs prevents others from using stored logins."
+ },
+ {
+  "q": "Which of the following describes clearing the browser cache?",
+  "correct": [
+   "Removing stored site files"
+  ],
+  "wrong": [
+   "Removing installed programs",
+   "Removing saved Wi-Fi networks",
+   "Removing browser extensions"
+  ],
+  "ex": "The cache stores copies of pages and images; clearing it can fix display issues."
+ },
+ {
+  "q": "A website looks broken after an update, but it works for coworkers.\nWhich should the user try FIRST?",
+  "correct": [
+   "Clear the browser cache"
+  ],
+  "wrong": [
+   "Reinstall the operating system",
+   "Replace the network card",
+   "Buy a new monitor"
+  ],
+  "ex": "Old cached files can cause display problems after a site update."
+ },
+ {
+  "q": "A user wants to protect her privacy when browsing.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Block third-party cookies",
+   "Review site permissions"
+  ],
+  "wrong": [
+   "Allow all pop-ups",
+   "Turn off browser updates",
+   "Accept every cookie prompt"
+  ],
+  "ex": "Blocking third-party cookies and limiting permissions reduce tracking."
+ },
+ {
+  "q": "Which of the following describes a third-party cookie?",
+  "correct": [
+   "A cookie that comes from a different domain"
+  ],
+  "wrong": [
+   "A cookie that encrypts all the site data",
+   "A cookie saved by the OS vendor",
+   "A cookie that blocks all online advertising"
+  ],
+  "ex": "Third-party cookies come from other domains, often used for tracking across sites."
+ },
+ {
+  "q": "A website asks to use the camera and microphone, but the user only wanted to read an article.\nWhich is the BEST response?",
+  "correct": [
+   "Block the request"
+  ],
+  "wrong": [
+   "Allow it permanently",
+   "Allow it for all sites",
+   "Disable the antivirus"
+  ],
+  "ex": "Only grant permissions that a site actually needs."
+ },
+ {
+  "q": "Which protocol provides the encryption for HTTPS?",
+  "correct": [
+   "TLS"
+  ],
+  "wrong": [
+   "FTP",
+   "DNS",
+   "DHCP"
+  ],
+  "ex": "HTTPS is HTTP over TLS."
+ },
+ {
+  "q": "A user connects to free coffee shop Wi-Fi and wants to check his bank balance.\nWhich is the SAFEST approach?",
+  "correct": [
+   "Use a VPN or cellular data"
+  ],
+  "wrong": [
+   "Use any open hotspot nearby",
+   "Turn off the device firewall",
+   "Share the hotspot connection"
+  ],
+  "ex": "Public Wi-Fi can be monitored. A VPN or cellular data adds protection."
+ },
+ {
+  "q": "Which of the following is a sign of a browser hijacker?",
+  "correct": [
+   "The homepage changes on its own"
+  ],
+  "wrong": [
+   "The browser updates automatically",
+   "Websites load with a padlock",
+   "Bookmarks stay the same"
+  ],
+  "ex": "Hijackers change homepages, search engines, and add unwanted toolbars."
+ },
+ {
+  "q": "A technician is cleaning up a hijacked browser.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Remove unknown extensions",
+   "Reset browser settings"
+  ],
+  "wrong": [
+   "Add a search toolbar",
+   "Disable the antivirus",
+   "Allow all site notifications"
+  ],
+  "ex": "Removing extensions and resetting settings undo hijacker changes."
+ },
+ {
+  "q": "Which of the following BEST describes browser autofill?",
+  "correct": [
+   "Saving form data for reuse"
+  ],
+  "wrong": [
+   "Blocking all pop-up windows",
+   "Encrypting web traffic",
+   "Updating the browser"
+  ],
+  "ex": "Autofill stores data like addresses to fill forms faster."
+ },
+ {
+  "q": "A user wants to know whether a download link is safe before clicking it.\nWhich is the BEST action?",
+  "correct": [
+   "Hover to check the real URL"
+  ],
+  "wrong": [
+   "Click it to see what happens",
+   "Forward it to coworkers",
+   "Disable the browser's warnings"
+  ],
+  "ex": "Hovering shows the link's actual destination before clicking."
+ },
+ {
+  "q": "Which of the following BEST describes a secure password manager?",
+  "correct": [
+   "An app storing encrypted logins"
+  ],
+  "wrong": [
+   "A sticky note on the monitor",
+   "A spreadsheet saved on the desktop",
+   "A text file named \"passwords\""
+  ],
+  "ex": "Password managers store credentials in an encrypted vault."
+ },
+ {
+  "q": "A user keeps getting site notifications on her desktop advertising \"prizes.\"\nWhich is the MOST likely cause?",
+  "correct": [
+   "She allowed site notifications"
+  ],
+  "wrong": [
+   "Her antivirus definitions are old",
+   "Her browser cache is too full",
+   "Her pop-up blocker is enabled"
+  ],
+  "ex": "Sites can send desktop notifications once allowed. Revoke them in browser settings."
+ },
+ {
+  "q": "Which of the following is the BEST practice when downloading software?",
+  "correct": [
+   "Download from the official site"
+  ],
+  "wrong": [
+   "Download from pop-up ads",
+   "Download from email from strangers",
+   "Download from any search result"
+  ],
+  "ex": "Official sources reduce the risk of malware."
+ },
+ {
+  "q": "A student is learning about HTTPS.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "It encrypts data in transit",
+   "It uses port 443 by default"
+  ],
+  "wrong": [
+   "It guarantees the site is honest",
+   "It blocks all viruses",
+   "It uses port 80 by default"
+  ],
+  "ex": "HTTPS encrypts traffic on port 443. A padlock doesn't prove a site is trustworthy."
+ },
+ {
+  "q": "A phishing site uses HTTPS and shows a padlock.\nWhich BEST explains this?",
+  "correct": [
+   "Padlocks don't prove honesty"
+  ],
+  "wrong": [
+   "The site must be legitimate",
+   "The bank must own this site",
+   "Phishing sites can't use HTTPS"
+  ],
+  "ex": "Attackers can get certificates too. The padlock only means the connection is encrypted."
+ },
+ {
+  "q": "Which of the following describes a browser's \"Do Not Track\" or tracking protection setting?",
+  "correct": [
+   "Limits tracking by sites"
+  ],
+  "wrong": [
+   "Removes all viruses",
+   "Blocks all websites",
+   "Speeds up all file downloads"
+  ],
+  "ex": "Tracking protection reduces tracking scripts and cookies."
+ },
+ {
+  "q": "An employee leaves her browser logged in to email on a shared computer and walks away.\nWhich is the BEST habit to prevent this risk?",
+  "correct": [
+   "Log out and close it"
+  ],
+  "wrong": [
+   "Clear only the history",
+   "Leave the tab minimized",
+   "Clear only the cache"
+  ],
+  "ex": "Logging out ends the session so others can't use it."
+ },
+ {
+  "q": "Which of the following BEST describes a malicious script on a website?",
+  "correct": [
+   "Code that runs to harm the visitor"
+  ],
+  "wrong": [
+   "A certificate that proves identity",
+   "A cookie that saves preferences",
+   "A bookmark saved by the user"
+  ],
+  "ex": "Malicious scripts can steal data or redirect users."
+ },
+ {
+  "q": "A school wants students to browse more safely.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "Content filtering",
+   "Updated browsers"
+  ],
+  "wrong": [
+   "Disabled firewalls",
+   "Shared passwords",
+   "Ignored warnings"
+  ],
+  "ex": "Filtering and updated browsers reduce exposure to harmful sites."
+ },
+ {
+  "q": "A user sees a download start automatically after visiting a strange site.\nWhich is the BEST action?",
+  "correct": [
+   "Cancel and delete the file"
+  ],
+  "wrong": [
+   "Open the file to check it",
+   "Share the file with coworkers",
+   "Disable the antivirus"
+  ],
+  "ex": "Unexpected downloads may be malware. Cancel and delete without opening."
+ },
+ {
+  "q": "Which of the following BEST describes \"secure web browsing\"?",
+  "correct": [
+   "Safe habits and secure sites"
+  ],
+  "wrong": [
+   "Using any site that loads quickly",
+   "Using public Wi-Fi without a VPN",
+   "Using one password for all sites"
+  ],
+  "ex": "Secure browsing combines encrypted connections, updates, and careful habits."
+ },
+ {
+  "q": "A user wants to see which sites have access to her location.\nWhere should she look?",
+  "correct": [
+   "The browser's site settings"
+  ],
+  "wrong": [
+   "The computer's BIOS settings",
+   "The router's admin page",
+   "The OS firewall settings"
+  ],
+  "ex": "Browsers list site permissions such as location, camera, and notifications."
+ },
+ {
+  "q": "Which of the following is MOST likely to keep a browser protected from known flaws?",
+  "correct": [
+   "Installing updates"
+  ],
+  "wrong": [
+   "Clearing cookies daily",
+   "Changing the theme",
+   "Adding toolbars"
+  ],
+  "ex": "Updates patch security vulnerabilities."
+ },
+ {
+  "q": "A user wants to keep shopping cart items when she returns to a store site later.\nWhich browser feature makes this possible?",
+  "correct": [
+   "Cookies"
+  ],
+  "wrong": [
+   "Pop-up blocker",
+   "Private browsing",
+   "Certificate errors"
+  ],
+  "ex": "Cookies store session data like cart contents."
+ },
+ {
+  "q": "Which of the following is a risk of saving passwords in a shared browser?",
+  "correct": [
+   "Others can use saved logins"
+  ],
+  "wrong": [
+   "Websites load more slowly",
+   "Cookies become encrypted",
+   "Certificates expire much sooner"
+  ],
+  "ex": "Anyone on that profile can use stored credentials."
+ },
+ {
+  "q": "A technician is checking whether a site is safe for a login.\nWhich checks are useful? (Choose two.)",
+  "correct": [
+   "Expected domain",
+   "HTTPS in use"
+  ],
+  "wrong": [
+   "The page has a nice design",
+   "The page has many pop-ups",
+   "The page has a logo"
+  ],
+  "ex": "The correct domain and HTTPS are basic checks before logging in."
+ },
+ {
+  "q": "A user clicked \"Allow\" on a page asking to install a browser extension she didn't search for.\nWhich should she do NEXT?",
+  "correct": [
+   "Remove the extension"
+  ],
+  "wrong": [
+   "Give it more permissions",
+   "Share it with coworkers",
+   "Ignore it permanently"
+  ],
+  "ex": "Unrequested extensions can be malicious; remove them."
+ },
+ {
+  "q": "Which of the following describes a VPN?",
+  "correct": [
+   "An encrypted traffic tunnel"
+  ],
+  "wrong": [
+   "A program that blocks pop-ups",
+   "A list of saved bookmarks",
+   "A type of web cookie"
+  ],
+  "ex": "VPNs encrypt traffic between the device and the VPN server."
+ },
+ {
+  "q": "A user wants to compare prices without the site remembering her previous visits.\nWhich is the BEST option?",
+  "correct": [
+   "Use a private window"
+  ],
+  "wrong": [
+   "Increase screen resolution",
+   "Install a toolbar",
+   "Use a USB keyboard"
+  ],
+  "ex": "Private windows don't use stored cookies from earlier sessions."
+ },
+ {
+  "q": "Which of the following is NOT a secure browsing practice?",
+  "correct": [
+   "Ignoring certificate errors"
+  ],
+  "wrong": [
+   "Checking for HTTPS",
+   "Updating the browser regularly",
+   "Logging out on shared PCs"
+  ],
+  "ex": "Certificate warnings shouldn't be ignored."
+ },
+ {
+  "q": "A company sets browsers to block downloads of executable files from unknown sites.\nWhich BEST describes the goal?",
+  "correct": [
+   "Preventing malware installs"
+  ],
+  "wrong": [
+   "Making web pages load faster",
+   "Reducing bandwidth costs",
+   "Improving screen colors"
+  ],
+  "ex": "Blocking unknown executables reduces malware risk."
+ },
+ {
+  "q": "Which of the following describes clearing browsing history?",
+  "correct": [
+   "Removing the visited-site list"
+  ],
+  "wrong": [
+   "Removing saved passwords only",
+   "Removing all installed extensions",
+   "Removing the antivirus"
+  ],
+  "ex": "Clearing history removes the record of visited pages on that device."
+ },
+ {
+  "q": "A user's browser is very slow and shows many ads.\nWhich are MOST likely causes? (Choose two.)",
+  "correct": [
+   "Adware extensions",
+   "A hijacked homepage"
+  ],
+  "wrong": [
+   "A new monitor",
+   "A wired keyboard",
+   "A full printer tray"
+  ],
+  "ex": "Adware and hijackers commonly slow browsers and show ads."
+ },
+ {
+  "q": "A website asks for a user's full Social Security number to sign up for a newsletter.\nWhich is the BEST response?",
+  "correct": [
+   "Don't provide it"
+  ],
+  "wrong": [
+   "Provide it if the site has HTTPS",
+   "Provide only half",
+   "Email it instead"
+  ],
+  "ex": "A newsletter has no need for that data. Sharing it risks identity theft."
+ },
+ {
+  "q": "Which of the following describes a secure website's URL?",
+  "correct": [
+   "It begins with https://"
+  ],
+  "wrong": [
+   "It begins with ftp://",
+   "It ends with .exe",
+   "It begins with http://www"
+  ],
+  "ex": "Secure sites use https:// in the URL."
+ }
+]

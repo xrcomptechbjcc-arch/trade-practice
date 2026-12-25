@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A dental office must send 20 GB of X-ray images to a specialist on one disc that the specialist can read but not change.\nWhich disc type is the BEST fit?",
+  "correct": [
+   "BD-R"
+  ],
+  "wrong": [
+   "DVD-R single layer",
+   "CD-RW rewritable",
+   "DVD-RW rewritable"
+  ],
+  "ex": "A single-layer BD-R holds about 25 GB and can be written once. DVDs hold 4.7–8.5 GB, CDs about 700 MB, and RW discs can be erased."
+ },
+ {
+  "q": "Which of the following BEST describes optical storage?",
+  "correct": [
+   "Discs read and written by a laser"
+  ],
+  "wrong": [
+   "Drives with spinning magnetic platters",
+   "Flash chips with no moving parts",
+   "Memory that loses data without power"
+  ],
+  "ex": "Optical drives use a laser to read and write CDs, DVDs, and Blu-ray discs."
+ },
+ {
+  "q": "A music teacher wants discs she can erase and reuse every week for a new song list.\nWhich type of disc should she buy?",
+  "correct": [
+   "CD-RW"
+  ],
+  "wrong": [
+   "CD-R",
+   "CD-ROM",
+   "BD-ROM"
+  ],
+  "ex": "RW discs can be rewritten many times. R discs are write-once, and ROM discs can't be written."
+ },
+ {
+  "q": "Approximately how much data does a standard CD hold?",
+  "correct": [
+   "700 MB"
+  ],
+  "wrong": [
+   "4.7 GB",
+   "25 GB",
+   "128 GB"
+  ],
+  "ex": "A standard CD holds about 700 MB. A single-layer DVD holds 4.7 GB, and a single-layer Blu-ray holds 25 GB."
+ },
+ {
+  "q": "A librarian's new thin laptop has no optical drive, but she often reads reference material shipped on DVDs.\nWhich is the simplest solution?",
+  "correct": [
+   "An external USB DVD drive for the laptop"
+  ],
+  "wrong": [
+   "A DVD driver installed in Windows Settings",
+   "Copying DVDs onto a flash drive first",
+   "A Blu-ray player shared on the network"
+  ],
+  "ex": "An external USB optical drive gives the laptop the hardware it needs. Copying the DVDs would itself require a drive."
+ },
+ {
+  "q": "A small law firm wants removable discs that hold at least 20 GB each for archiving closed cases.\nWhich disc types meet this need? (Choose two.)",
+  "correct": [
+   "BD-R",
+   "BD-RE"
+  ],
+  "wrong": [
+   "DVD-R DL",
+   "CD-RW",
+   "DVD+RW"
+  ],
+  "ex": "Single-layer Blu-ray discs hold about 25 GB. DVD-R DL holds about 8.5 GB, and CDs and single-layer DVDs hold less."
+ },
+ {
+  "q": "Approximately how much data does a single-layer DVD hold?",
+  "correct": [
+   "4.7 GB"
+  ],
+  "wrong": [
+   "700 MB",
+   "25 GB",
+   "1 TB"
+  ],
+  "ex": "A single-layer DVD holds about 4.7 GB. Dual-layer DVDs hold about 8.5 GB."
+ },
+ {
+  "q": "A records office's DVDs were left unprotected in a stack, and several now fail to read.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Scratches on the data side"
+  ],
+  "wrong": [
+   "Magnetic fields from nearby PCs",
+   "Electrical charge leaking from cells",
+   "The discs' memory losing power"
+  ],
+  "ex": "Optical discs are read by a laser, so scratches commonly cause read errors. They aren't magnetic and don't need power."
+ },
+ {
+  "q": "Which of the following disc markings means the disc can be written only once?",
+  "correct": [
+   "R"
+  ],
+  "wrong": [
+   "RW",
+   "RE",
+   "RAM"
+  ],
+  "ex": "R (recordable) discs are write-once. RW, RE, and RAM discs are rewritable."
+ },
+ {
+  "q": "A user puts a Blu-ray movie into a computer's DVD drive. Nothing plays, though DVDs work fine.\nWhich is the MOST likely reason?",
+  "correct": [
+   "DVD drives can't read Blu-ray"
+  ],
+  "wrong": [
+   "The Blu-ray disc must be formatted",
+   "The drive needs a larger RAM cache",
+   "Blu-ray only works in USB drives"
+  ],
+  "ex": "Blu-ray uses a different laser and denser data than DVD, so a DVD-only drive can't read it."
+ },
+ {
+  "q": "Approximately how much data does a single-layer Blu-ray disc hold?",
+  "correct": [
+   "25 GB"
+  ],
+  "wrong": [
+   "700 MB",
+   "4.7 GB",
+   "8.5 GB"
+  ],
+  "ex": "A single-layer Blu-ray disc holds about 25 GB, and dual-layer holds about 50 GB."
+ },
+ {
+  "q": "A company sends a 3.5 GB training installer to remote sites without internet.\nWhat is the smallest common optical disc that can hold it on one disc?",
+  "correct": [
+   "Single-layer DVD"
+  ],
+  "wrong": [
+   "Standard CD-R",
+   "Dual-layer Blu-ray",
+   "Mini CD-R"
+  ],
+  "ex": "A single-layer DVD holds 4.7 GB, which fits 3.5 GB. CDs hold under 1 GB, and dual-layer Blu-ray is much larger than needed."
+ },
+ {
+  "q": "A school is phasing out optical drives. A teacher asks what disadvantages discs have compared with USB flash drives.\nWhich disadvantages should you mention? (Choose two.)",
+  "correct": [
+   "Lower capacity than flash drives",
+   "Many laptops lack disc drives"
+  ],
+  "wrong": [
+   "Discs are erased by strong magnets",
+   "Discs need power to keep their data",
+   "Discs can't be read by any laser drive"
+  ],
+  "ex": "Discs usually hold less than flash drives, and many laptops have no optical drive. Discs aren't magnetic and don't need power."
+ },
+ {
+  "q": "Which of the following describes a \"ROM\" disc such as a CD-ROM?",
+  "correct": [
+   "Factory-pressed and read-only"
+  ],
+  "wrong": [
+   "Rewritable many times by home users",
+   "Writable once by a home disc burner",
+   "Stored on a spinning magnetic platter"
+  ],
+  "ex": "ROM discs are manufactured with data already on them and can't be written by users."
+ },
+ {
+  "q": "A photographer wants to archive finished albums on discs that can't be changed after writing.\nWhich marking should she look for?",
+  "correct": [
+   "R (recordable)"
+  ],
+  "wrong": [
+   "RW (rewritable)",
+   "RE (rewritable)",
+   "RAM (random access)"
+  ],
+  "ex": "R discs are write-once, which suits permanent archives."
+ },
+ {
+  "q": "Which of the following describes how optical discs store data?",
+  "correct": [
+   "Pits and lands read by a laser"
+  ],
+  "wrong": [
+   "Magnetic charges on spinning platters",
+   "Electrical charges in flash cells",
+   "Holes punched in paper cards"
+  ],
+  "ex": "Optical discs store data as pits and lands that reflect a laser differently."
+ },
+ {
+  "q": "A teacher's old laptop has a DVD drive. She wants to burn a 6 GB video onto a single disc.\nWhich disc type should she use?",
+  "correct": [
+   "DVD-R DL (dual-layer)"
+  ],
+  "wrong": [
+   "Standard single-layer DVD-R",
+   "Standard CD-R",
+   "Mini CD-RW"
+  ],
+  "ex": "A dual-layer DVD holds about 8.5 GB, enough for 6 GB. A single-layer DVD holds 4.7 GB."
+ },
+ {
+  "q": "Which of the following drives can MOST likely read CDs, DVDs, and Blu-ray discs?",
+  "correct": [
+   "A Blu-ray drive"
+  ],
+  "wrong": [
+   "A CD-only drive",
+   "A DVD-only drive",
+   "An NVMe SSD"
+  ],
+  "ex": "Most Blu-ray drives can also read DVDs and CDs."
+ },
+ {
+  "q": "A technician is advising a client who still stores backups on optical discs.\nWhich care practices protect the discs? (Choose two.)",
+  "correct": [
+   "Store discs in cases",
+   "Keep them out of heat and sun"
+  ],
+  "wrong": [
+   "Write on the data side with a pen",
+   "Stack them without cases",
+   "Leave them on a car dashboard"
+  ],
+  "ex": "Cases prevent scratches, and avoiding heat and sun protects the disc layers."
+ },
+ {
+  "q": "A user tries to burn files to a CD-R but the burn fails because the files total 1.2 GB.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Use a DVD instead"
+  ],
+  "wrong": [
+   "Use a different CD-R brand",
+   "Burn the CD-R twice",
+   "Compress it onto a floppy"
+  ],
+  "ex": "A CD holds about 700 MB, so 1.2 GB needs a DVD or a larger medium."
+ },
+ {
+  "q": "Which of the following is an advantage of write-once optical discs for archives?",
+  "correct": [
+   "The data can't be changed after it is written"
+  ],
+  "wrong": [
+   "Data can be erased at any time",
+   "They never wear out or degrade at all",
+   "They hold more data than SSDs do"
+  ],
+  "ex": "Write-once discs can't be altered, which protects archive integrity."
+ },
+ {
+  "q": "An optical drive won't open its tray, and the computer has no eject button response.\nWhich of the following could open it?",
+  "correct": [
+   "The manual eject hole"
+  ],
+  "wrong": [
+   "A firmware ROM update",
+   "A larger RAM module",
+   "A different monitor"
+  ],
+  "ex": "Many optical drives have a small manual eject hole for when the tray won't open."
+ },
+ {
+  "q": "Which of the following is MOST likely still distributed on optical discs today?",
+  "correct": [
+   "Movies and some console games"
+  ],
+  "wrong": [
+   "Most operating system updates",
+   "Most mobile phone apps",
+   "Most website content"
+  ],
+  "ex": "Movies and some games are still sold on discs, while most updates and apps are downloaded."
+ },
+ {
+  "q": "A user asks why her computer can read a DVD but can't burn one.\nWhich of the following is the MOST likely reason?",
+  "correct": [
+   "The drive is read-only"
+  ],
+  "wrong": [
+   "The DVD is too large to read",
+   "The laser is magnetic only",
+   "DVDs can't store data"
+  ],
+  "ex": "Some drives can only read discs (ROM drives), not write them."
+ },
+ {
+  "q": "A student is comparing optical disc types by capacity.\nWhich are listed from SMALLEST to LARGEST? (Choose two.)",
+  "correct": [
+   "CD, DVD, Blu-ray",
+   "DVD, DVD DL, Blu-ray"
+  ],
+  "wrong": [
+   "Blu-ray, DVD, CD",
+   "DVD, CD, Blu-ray",
+   "Blu-ray DL, Blu-ray, CD"
+  ],
+  "ex": "CDs hold about 700 MB, DVDs 4.7 GB (8.5 GB dual-layer), and Blu-ray 25 GB or more."
+ },
+ {
+  "q": "Which of the following describes BD-RE?",
+  "correct": [
+   "A rewritable Blu-ray disc"
+  ],
+  "wrong": [
+   "A read-only Blu-ray movie",
+   "A write-once Blu-ray disc",
+   "A rewritable CD"
+  ],
+  "ex": "BD-RE discs can be erased and rewritten. BD-R is write-once."
+ },
+ {
+  "q": "A company archives contracts on DVDs. After 15 years, some discs can't be read.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Discs can degrade over time"
+  ],
+  "wrong": [
+   "DVDs lose data without power",
+   "DVD lasers erase discs over time",
+   "DVDs need yearly formatting"
+  ],
+  "ex": "Optical discs can degrade from age, heat, and light, so long-term archives should be checked and migrated."
+ },
+ {
+  "q": "Which of the following is NOT an optical disc type?",
+  "correct": [
+   "SSD"
+  ],
+  "wrong": [
+   "CD",
+   "DVD",
+   "Blu-ray"
+  ],
+  "ex": "SSDs use flash memory. CDs, DVDs, and Blu-ray are optical."
+ },
+ {
+  "q": "A school wants to give each student a copy of a 400 MB project on a disc.\nWhich is the MOST cost-effective disc?",
+  "correct": [
+   "CD-R"
+  ],
+  "wrong": [
+   "BD-R",
+   "BD-RE",
+   "DVD-R DL"
+  ],
+  "ex": "A CD-R holds about 700 MB, enough for 400 MB, and is inexpensive."
+ },
+ {
+  "q": "Which of the following BEST describes an optical drive's role in the IPOS model?",
+  "correct": [
+   "Storage and input"
+  ],
+  "wrong": [
+   "Processing data only",
+   "Routing network traffic",
+   "Display output to monitors"
+  ],
+  "ex": "Optical drives read data in (input) and can store data on writable discs."
+ },
+ {
+  "q": "A disc burns successfully on one computer, but another computer can't read it.\nWhich of the following should be checked?",
+  "correct": [
+   "Whether the second drive supports that disc type"
+  ],
+  "wrong": [
+   "Whether the monitor is set to 4K output",
+   "Whether the printer has paper loaded in it",
+   "Whether the mouse is wired or wireless"
+  ],
+  "ex": "Older drives may not support some disc types, such as DVD+R DL or Blu-ray."
+ },
+ {
+  "q": "A technician is explaining \"R\" and \"RW\" discs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "R discs are write-once",
+   "RW discs can be rewritten"
+  ],
+  "wrong": [
+   "R discs can be rewritten",
+   "RW discs are read-only",
+   "Both need power to keep data"
+  ],
+  "ex": "R discs are write-once, and RW discs can be erased and rewritten."
+ },
+ {
+  "q": "Which of the following describes a dual-layer disc?",
+  "correct": [
+   "A disc with two data layers"
+  ],
+  "wrong": [
+   "A disc with two labels",
+   "A disc that holds two drives",
+   "A disc that uses two lasers at once"
+  ],
+  "ex": "Dual-layer discs store data on two layers, nearly doubling capacity."
+ },
+ {
+  "q": "A user wants to make a backup of 20 GB of photos to discs using her DVD burner.\nAbout how many single-layer DVDs are needed?",
+  "correct": [
+   "5"
+  ],
+  "wrong": [
+   "2",
+   "20",
+   "1"
+  ],
+  "ex": "20 GB ÷ 4.7 GB per disc ≈ 4.3, so 5 discs are needed."
+ },
+ {
+  "q": "Which of the following is a disadvantage of optical media compared with cloud backup?",
+  "correct": [
+   "Discs can be lost or damaged"
+  ],
+  "wrong": [
+   "Discs require an internet connection",
+   "Discs can't store any files",
+   "Discs need constant power"
+  ],
+  "ex": "Physical discs can be lost, scratched, or damaged, while cloud backups are stored off-site."
+ },
+ {
+  "q": "A gamer's console disc is scratched, and the game freezes at the same spot.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The scratch blocks the laser"
+  ],
+  "wrong": [
+   "The console's Wi-Fi is too slow",
+   "The TV's resolution is too high",
+   "The controller's battery is low"
+  ],
+  "ex": "Scratches can stop the laser from reading data at that spot."
+ },
+ {
+  "q": "Which of the following describes how long optical discs last?",
+  "correct": [
+   "Varies with quality and care"
+  ],
+  "wrong": [
+   "Forever, under any conditions",
+   "Exactly one year from burning",
+   "Until the computer is turned off"
+  ],
+  "ex": "Disc lifespan depends on quality, storage conditions, and handling."
+ },
+ {
+  "q": "A business needs to send a 3 GB file to a client who has no internet at the site but has a DVD drive.\nWhich of the following is the BEST option?",
+  "correct": [
+   "Burn it to a DVD"
+  ],
+  "wrong": [
+   "Burn it to a CD",
+   "Email it as an attachment",
+   "Upload it to a website"
+  ],
+  "ex": "A DVD holds 4.7 GB, and the client can read it without internet."
+ },
+ {
+  "q": "A technician is choosing media for a long-term, unchangeable archive.\nWhich options are suitable? (Choose two.)",
+  "correct": [
+   "BD-R discs",
+   "DVD-R discs"
+  ],
+  "wrong": [
+   "CD-RW discs",
+   "BD-RE discs",
+   "DVD-RW discs"
+  ],
+  "ex": "Write-once discs (BD-R, DVD-R) can't be altered after writing."
+ },
+ {
+  "q": "Which of the following describes why optical drives are less common in new laptops?",
+  "correct": [
+   "Downloads and streaming replaced most physical discs"
+  ],
+  "wrong": [
+   "They are faster than any solid-state drive",
+   "They hold more data than SSDs do",
+   "They are required by every OS today"
+  ],
+  "ex": "Most software and media are now downloaded or carried on flash drives, so optical drives are often left out."
+ },
+ {
+  "q": "A user can't close a disc session, so other computers can't read the disc.\nWhich of the following should she do?",
+  "correct": [
+   "Finalize the disc"
+  ],
+  "wrong": [
+   "Format the SSD",
+   "Update the RAM",
+   "Replace the monitor"
+  ],
+  "ex": "Finalizing a disc closes it so other drives can read it."
+ },
+ {
+  "q": "Which of the following is MOST likely to damage an optical disc?",
+  "correct": [
+   "Direct sunlight and heat over long periods"
+  ],
+  "wrong": [
+   "Being kept inside its own protective case",
+   "Being read by a drive that works properly",
+   "Being labeled with a soft-tip marker pen"
+  ],
+  "ex": "Heat and sunlight can warp discs and damage their data layer."
+ },
+ {
+  "q": "A library still lends audiobooks on CDs. A patron's new car has no CD player.\nWhich is the BEST option for the patron?",
+  "correct": [
+   "A digital download"
+  ],
+  "wrong": [
+   "A new rewritable BD-RE disc",
+   "A rewritable CD-RW copy",
+   "A dual-layer DVD-R DL copy"
+  ],
+  "ex": "A digital download works without a disc player."
+ },
+ {
+  "q": "Which of the following describes an optical drive's laser?",
+  "correct": [
+   "It reads and writes discs"
+  ],
+  "wrong": [
+   "It cools the drive's motor",
+   "It powers the computer",
+   "It connects to the network"
+  ],
+  "ex": "The laser reads pits and lands and, in burners, writes data to writable discs."
+ },
+ {
+  "q": "A student is listing optical media.\nWhich of the following are optical media? (Choose two.)",
+  "correct": [
+   "DVD-R",
+   "BD-ROM"
+  ],
+  "wrong": [
+   "NVMe SSD",
+   "SD card",
+   "LTO tape"
+  ],
+  "ex": "DVD-R and BD-ROM are optical discs. SSDs, SD cards, and tapes aren't."
+ },
+ {
+  "q": "A technician is copying a software install disc for safekeeping on a laptop with no optical drive.\nWhich approach is BEST?",
+  "correct": [
+   "Create an ISO image file of the install disc"
+  ],
+  "wrong": [
+   "Copy the disc's contents to the clipboard",
+   "Save the disc's contents to RAM only",
+   "Print out a list of the disc's files"
+  ],
+  "ex": "An ISO image is a single file that holds a disc's full contents."
+ },
+ {
+  "q": "Which of the following file types is commonly used to store a disc image?",
+  "correct": [
+   "ISO"
+  ],
+  "wrong": [
+   "DOCX",
+   "MP3",
+   "XLSX"
+  ],
+  "ex": "An ISO file contains an exact copy of an optical disc."
+ },
+ {
+  "q": "A teacher has a stack of DVDs labeled with permanent marker on the label side.\nWhich of the following is TRUE?",
+  "correct": [
+   "Soft markers on the label are safe"
+  ],
+  "wrong": [
+   "Any marker will erase the disc's data",
+   "Labels always make discs unreadable",
+   "Writing on the data side is the best"
+  ],
+  "ex": "Soft-tip markers on the label side are generally safe. Writing on the data side can damage the disc."
+ },
+ {
+  "q": "An IT manager is choosing between DVDs and an external hard drive for weekly 500 GB backups.\nWhich is the BETTER choice?",
+  "correct": [
+   "The external hard drive"
+  ],
+  "wrong": [
+   "About 100 single-layer DVDs",
+   "About 700 standard CD-Rs",
+   "A few dual-layer DVD-R discs"
+  ],
+  "ex": "500 GB would need over 100 DVDs. An external drive holds it all on one device."
+ },
+ {
+  "q": "Which of the following BEST describes a Blu-ray drive?",
+  "correct": [
+   "An optical drive with a blue laser"
+  ],
+  "wrong": [
+   "A hard disk drive with blue-tinted platters",
+   "A flash drive with a blue case",
+   "A RAM module made for gaming PCs"
+  ],
+  "ex": "Blu-ray drives use a blue-violet laser that can read much denser data than DVD drives."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which device connects a home network to the ISP's network signal, such as cable or DSL?",
+  "correct": [
+   "Modem"
+  ],
+  "wrong": [
+   "Network switch",
+   "Wireless access point",
+   "Ethernet patch panel"
+  ],
+  "ex": "A modem converts the ISP's signal into a form the home network can use."
+ },
+ {
+  "q": "Which device forwards traffic between different networks, such as a LAN and the internet?",
+  "correct": [
+   "Router"
+  ],
+  "wrong": [
+   "Unmanaged switch",
+   "Wireless repeater",
+   "Cable modem only"
+  ],
+  "ex": "Routers move packets between networks using IP addresses."
+ },
+ {
+  "q": "Which device connects many wired devices within the same LAN and forwards frames by MAC address?",
+  "correct": [
+   "Switch"
+  ],
+  "wrong": [
+   "Modem",
+   "Firewall",
+   "Router"
+  ],
+  "ex": "Switches connect devices on a LAN and forward frames to the right port by MAC address."
+ },
+ {
+  "q": "Which device lets wireless devices join a wired network?",
+  "correct": [
+   "Access point"
+  ],
+  "wrong": [
+   "Cable modem",
+   "Patch panel",
+   "Network switch"
+  ],
+  "ex": "An access point (AP) provides Wi-Fi connectivity to a wired network."
+ },
+ {
+  "q": "Which of the following BEST describes a firewall?",
+  "correct": [
+   "It filters network traffic based on a set of rules"
+  ],
+  "wrong": [
+   "It converts ISP signals for the LAN",
+   "It provides Wi-Fi access to mobile devices",
+   "It connects wired PCs within a LAN"
+  ],
+  "ex": "Firewalls allow or block traffic according to security rules."
+ },
+ {
+  "q": "A small office has 20 wired PCs and needs more Ethernet ports than the router provides.\nWhich device should be added?",
+  "correct": [
+   "A switch"
+  ],
+  "wrong": [
+   "A modem",
+   "A second ISP",
+   "A firewall only"
+  ],
+  "ex": "A switch adds Ethernet ports for wired devices on the LAN."
+ },
+ {
+  "q": "Users in a warehouse's back corner have weak Wi-Fi, though wired Ethernet reaches that area.\nWhich device is the BEST fix?",
+  "correct": [
+   "Another access point"
+  ],
+  "wrong": [
+   "A second cable modem",
+   "A larger network switch",
+   "A new firewall appliance"
+  ],
+  "ex": "An access point wired into the network extends Wi-Fi coverage."
+ },
+ {
+  "q": "A home user's \"Wi-Fi router\" from the ISP is a single box.\nWhich functions does it MOST likely combine? (Choose two.)",
+  "correct": [
+   "Routing",
+   "Wireless access point"
+  ],
+  "wrong": [
+   "Print server spooling",
+   "Web page hosting",
+   "Email storage"
+  ],
+  "ex": "Home routers usually combine a router, switch, access point, and often a modem and firewall."
+ },
+ {
+  "q": "A cable modem's lights are all off, and no devices in the home can reach the internet. The Wi-Fi network still appears.\nWhich device should be checked FIRST?",
+  "correct": [
+   "The modem"
+  ],
+  "wrong": [
+   "The switch",
+   "The laptop",
+   "The printer"
+  ],
+  "ex": "The Wi-Fi can work locally while the modem's connection to the ISP is down."
+ },
+ {
+  "q": "Which of the following describes a host-based firewall?",
+  "correct": [
+   "Firewall software running on a single device"
+  ],
+  "wrong": [
+   "A box between the LAN and ISP",
+   "A switch that has extra network ports",
+   "A cable modem that also provides Wi-Fi"
+  ],
+  "ex": "Host-based firewalls, like Windows Defender Firewall, protect individual devices."
+ },
+ {
+  "q": "A company wants to block all incoming traffic from the internet except to its web server on port 443.\nWhich device should be configured?",
+  "correct": [
+   "The network firewall"
+  ],
+  "wrong": [
+   "The wireless access point",
+   "The ISP's cable modem",
+   "The core network switch"
+  ],
+  "ex": "Firewall rules control which traffic is allowed in."
+ },
+ {
+  "q": "Which of the following describes a network-based firewall?",
+  "correct": [
+   "A device that guards an entire network"
+  ],
+  "wrong": [
+   "An app that protects only one laptop",
+   "A cable that connects two network switches",
+   "A modem that also provides wireless access"
+  ],
+  "ex": "Network firewalls sit at the network edge and protect all devices behind them."
+ },
+ {
+  "q": "A student is matching devices with functions.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Switch: connects LAN devices",
+   "Router: connects networks"
+  ],
+  "wrong": [
+   "Modem: filters traffic by rules",
+   "Access point: assigns MAC addresses",
+   "Firewall: converts cable signals"
+  ],
+  "ex": "Switches connect LAN devices, and routers connect different networks."
+ },
+ {
+  "q": "A technician plugs two PCs into an unmanaged switch with no router, and they can communicate but can't reach the internet.\nWhich device is missing?",
+  "correct": [
+   "Router"
+  ],
+  "wrong": [
+   "Switch",
+   "NIC",
+   "Cable"
+  ],
+  "ex": "Without a router (and modem), the LAN has no path to the internet."
+ },
+ {
+  "q": "Which device usually acts as the default gateway for a home network?",
+  "correct": [
+   "The router"
+  ],
+  "wrong": [
+   "The switch",
+   "The modem only",
+   "The printer"
+  ],
+  "ex": "The router is the gateway devices use to reach other networks."
+ },
+ {
+  "q": "A school adds 10 access points across a building, all using the same network name.\nWhat will MOST likely happen as students move around?",
+  "correct": [
+   "Devices roam between APs"
+  ],
+  "wrong": [
+   "Devices lose IP addresses",
+   "The modem shuts down",
+   "The switch blocks traffic"
+  ],
+  "ex": "With the same SSID, devices roam to the strongest AP."
+ },
+ {
+  "q": "Which device is MOST likely to use NAT so many devices share one public IP?",
+  "correct": [
+   "Router"
+  ],
+  "wrong": [
+   "Switch",
+   "Access point",
+   "Patch panel"
+  ],
+  "ex": "Routers commonly perform NAT for home and small office networks."
+ },
+ {
+  "q": "A small office is designing its network.\nWhich devices does it need to connect wired PCs to the internet? (Choose two.)",
+  "correct": [
+   "A switch",
+   "A router"
+  ],
+  "wrong": [
+   "A wireless mouse",
+   "A KVM switch",
+   "A label printer"
+  ],
+  "ex": "A switch connects the PCs, and a router (with modem) connects to the internet."
+ },
+ {
+  "q": "A user's laptop can connect to Wi-Fi but gets no internet, while wired desktops work fine.\nWhich device should be checked FIRST?",
+  "correct": [
+   "The access point"
+  ],
+  "wrong": [
+   "The modem",
+   "The ISP line",
+   "The desktop switch"
+  ],
+  "ex": "Since wired devices work, the problem is likely the wireless access point."
+ },
+ {
+  "q": "Which of the following describes a switch compared to a hub?",
+  "correct": [
+   "It sends frames only to the destination port"
+  ],
+  "wrong": [
+   "It sends all data to every port",
+   "It converts the ISP's signal for the LAN",
+   "It filters all internet traffic using rules"
+  ],
+  "ex": "Switches forward frames to the correct port by MAC address. Hubs send to all ports."
+ },
+ {
+  "q": "A network admin wants to block a specific app's traffic from leaving the office network.\nWhich device is BEST for this?",
+  "correct": [
+   "Firewall"
+  ],
+  "wrong": [
+   "Switch",
+   "Modem",
+   "Access point"
+  ],
+  "ex": "Firewalls can block traffic by port, address, or application."
+ },
+ {
+  "q": "Which of the following is the role of a modem?",
+  "correct": [
+   "Converting signals for the ISP link"
+  ],
+  "wrong": [
+   "Forwarding frames by MAC address",
+   "Filtering traffic by security rules",
+   "Providing Wi-Fi to phones"
+  ],
+  "ex": "Modems convert between the ISP's signal (cable, DSL, fiber) and Ethernet."
+ },
+ {
+  "q": "A home user replaced her ISP's combo box with a separate router and modem.\nWhich connection is correct?",
+  "correct": [
+   "Modem to router WAN port"
+  ],
+  "wrong": [
+   "Router to modem LAN port only",
+   "Switch to modem only",
+   "PC to modem coax port"
+  ],
+  "ex": "The modem connects to the router's WAN (internet) port, and devices connect to the router."
+ },
+ {
+  "q": "A technician is setting up a new wireless access point.\nWhich settings are typically configured? (Choose two.)",
+  "correct": [
+   "SSID",
+   "Wi-Fi passphrase"
+  ],
+  "wrong": [
+   "DNS cache size",
+   "Printer paper size",
+   "Keyboard layout"
+  ],
+  "ex": "APs need a network name (SSID) and security such as WPA3 with a passphrase."
+ },
+ {
+  "q": "Which of the following BEST describes a managed switch?",
+  "correct": [
+   "A switch that can be configured and monitored"
+  ],
+  "wrong": [
+   "A switch whose settings can't be changed",
+   "A modem that also offers Wi-Fi access",
+   "A firewall that has no rules set"
+  ],
+  "ex": "Managed switches support settings like VLANs and port monitoring."
+ },
+ {
+  "q": "A building needs its office and guest devices kept separate on the same switches.\nWhich managed switch feature helps?",
+  "correct": [
+   "VLANs"
+  ],
+  "wrong": [
+   "Daisy chaining",
+   "Port mirroring only",
+   "Hubs"
+  ],
+  "ex": "VLANs logically separate traffic on the same switch hardware."
+ },
+ {
+  "q": "Which device connects devices using radio signals?",
+  "correct": [
+   "Access point"
+  ],
+  "wrong": [
+   "Patch panel",
+   "Network switch",
+   "Cable modem"
+  ],
+  "ex": "Access points use radio (Wi-Fi) to connect wireless devices."
+ },
+ {
+  "q": "A user can't reach any websites. The technician finds the router can ping its LAN devices but not the ISP's gateway.\nWhich is the MOST likely issue?",
+  "correct": [
+   "The modem or ISP link is down"
+  ],
+  "wrong": [
+   "The laptop needs a new keyboard",
+   "The switch has too many ports",
+   "The access point is too close"
+  ],
+  "ex": "If the router can't reach the ISP, the problem is the modem or ISP connection."
+ },
+ {
+  "q": "Which of the following is a function of a firewall?",
+  "correct": [
+   "Blocking unwanted traffic"
+  ],
+  "wrong": [
+   "Extending Wi-Fi range",
+   "Adding more Ethernet ports",
+   "Converting cable signals"
+  ],
+  "ex": "Firewalls block unauthorized traffic."
+ },
+ {
+  "q": "A technician is explaining routers.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "They use IP addresses",
+   "They connect networks"
+  ],
+  "wrong": [
+   "Routers forward only by MAC",
+   "Routers provide the ISP signal",
+   "Routers are the same as hubs"
+  ],
+  "ex": "Routers forward packets between networks using IP addresses."
+ },
+ {
+  "q": "A home user wants to stop strangers from connecting to her Wi-Fi.\nWhich device setting should she change?",
+  "correct": [
+   "The Wi-Fi security settings"
+  ],
+  "wrong": [
+   "The modem's coax connection",
+   "The switch's port speed setting",
+   "The printer's sharing settings"
+  ],
+  "ex": "Strong Wi-Fi security on the AP or router keeps unauthorized users off."
+ },
+ {
+  "q": "Which device would MOST likely be found in a wiring closet connecting many office PCs?",
+  "correct": [
+   "Switch"
+  ],
+  "wrong": [
+   "Modem",
+   "Wireless mouse",
+   "Webcam"
+  ],
+  "ex": "Switches in wiring closets connect many wired devices."
+ },
+ {
+  "q": "An office's internet works, but two departments on different subnets can't reach each other.\nWhich device is needed to connect them?",
+  "correct": [
+   "Router"
+  ],
+  "wrong": [
+   "Switch",
+   "Hub",
+   "Access point"
+  ],
+  "ex": "Routing is needed for traffic between different subnets."
+ },
+ {
+  "q": "Which of the following describes a mesh Wi-Fi system?",
+  "correct": [
+   "Nodes forming one network"
+  ],
+  "wrong": [
+   "One switch with many ports",
+   "A modem for fiber service",
+   "A firewall with no rules"
+  ],
+  "ex": "Mesh systems use multiple nodes that work together for wider coverage."
+ },
+ {
+  "q": "A large home has Wi-Fi dead zones on its upper floor, and there's no Ethernet wiring.\nWhich option is BEST?",
+  "correct": [
+   "A mesh Wi-Fi system"
+  ],
+  "wrong": [
+   "A larger network switch",
+   "A second cable modem",
+   "A hardware firewall"
+  ],
+  "ex": "Mesh nodes connect wirelessly to extend coverage without new cables."
+ },
+ {
+  "q": "A small business wants better security at its internet connection.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "Enable the firewall",
+   "Change default passwords"
+  ],
+  "wrong": [
+   "Turn off all Wi-Fi security",
+   "Share the admin password",
+   "Disable router updates"
+  ],
+  "ex": "Firewalls and changed default passwords improve security."
+ },
+ {
+  "q": "Which of the following describes the WAN port on a router?",
+  "correct": [
+   "The port that connects to the ISP's modem"
+  ],
+  "wrong": [
+   "The port used only for local printers",
+   "The port used for a USB keyboard",
+   "The port used for a monitor cable"
+  ],
+  "ex": "The WAN port connects to the modem or ISP network."
+ },
+ {
+  "q": "A technician plugs a new PC into an empty switch port, and the link light stays off.\nWhich should be checked FIRST?",
+  "correct": [
+   "The Ethernet cable"
+  ],
+  "wrong": [
+   "The ISP's line",
+   "The router's firewall",
+   "The modem's signal"
+  ],
+  "ex": "No link light usually means a cable or port problem."
+ },
+ {
+  "q": "Which of the following BEST describes an all-in-one home gateway?",
+  "correct": [
+   "A modem and a router combined in one box"
+  ],
+  "wrong": [
+   "A switch with no uplink ports at all",
+   "A firewall that has no rules configured",
+   "A cable that is used for fiber runs"
+  ],
+  "ex": "Gateways combine modem, router, switch, and Wi-Fi functions."
+ },
+ {
+  "q": "A network admin wants a log of blocked connection attempts from the internet.\nWhich device MOST likely provides this?",
+  "correct": [
+   "Firewall"
+  ],
+  "wrong": [
+   "Switch",
+   "Modem",
+   "Access point"
+  ],
+  "ex": "Firewalls log allowed and blocked traffic."
+ },
+ {
+  "q": "Which of the following is NOT a function of a router?",
+  "correct": [
+   "Converting coax cable signals"
+  ],
+  "wrong": [
+   "Forwarding packets between networks",
+   "Performing NAT",
+   "Acting as a default gateway"
+  ],
+  "ex": "Modems convert ISP signals. Routers route and often perform NAT."
+ },
+ {
+  "q": "A student is identifying devices that work mostly within one LAN.\nWhich devices fit? (Choose two.)",
+  "correct": [
+   "Switch",
+   "Access point"
+  ],
+  "wrong": [
+   "Modem",
+   "ISP router",
+   "Satellite dish"
+  ],
+  "ex": "Switches and APs connect devices within the local network."
+ },
+ {
+  "q": "A coffee shop wants guests on Wi-Fi without access to its point-of-sale system.\nWhich setup is BEST?",
+  "correct": [
+   "A separate guest network"
+  ],
+  "wrong": [
+   "One shared password for all",
+   "No Wi-Fi security",
+   "A hub for all devices"
+  ],
+  "ex": "A guest network isolates customers from business systems."
+ },
+ {
+  "q": "Which of the following describes Power over Ethernet (PoE)?",
+  "correct": [
+   "Power and data on one cable"
+  ],
+  "wrong": [
+   "Data sent over power lines",
+   "Wi-Fi powered by batteries",
+   "Ethernet powered by USB ports"
+  ],
+  "ex": "PoE lets switches power devices like APs and cameras over Ethernet."
+ },
+ {
+  "q": "An admin wants to mount access points on the ceiling where there are no power outlets.\nWhich feature helps?",
+  "correct": [
+   "PoE switches"
+  ],
+  "wrong": [
+   "Fiber modems",
+   "Wireless mice",
+   "USB hubs"
+  ],
+  "ex": "PoE supplies power through the Ethernet cable."
+ },
+ {
+  "q": "Which device is MOST likely to provide DHCP on a home network?",
+  "correct": [
+   "The router"
+  ],
+  "wrong": [
+   "The switch",
+   "The modem only",
+   "The printer"
+  ],
+  "ex": "Home routers usually run DHCP to give devices IP addresses."
+ },
+ {
+  "q": "A user moved her Wi-Fi router into a metal cabinet, and the signal got much weaker.\nWhich is the BEST fix?",
+  "correct": [
+   "Move it to an open area"
+  ],
+  "wrong": [
+   "Add a second modem",
+   "Replace the switch",
+   "Change the firewall rules"
+  ],
+  "ex": "Metal blocks radio signals. Open, central placement improves coverage."
+ },
+ {
+  "q": "A technician is troubleshooting slow internet for all devices in a home.\nWhich devices should be checked? (Choose two.)",
+  "correct": [
+   "Modem",
+   "Router"
+  ],
+  "wrong": [
+   "Keyboard",
+   "Monitor",
+   "Speakers"
+  ],
+  "ex": "Modem and router problems affect all devices."
+ },
+ {
+  "q": "Which device in a network is MOST responsible for security policy at the internet edge?",
+  "correct": [
+   "Firewall"
+  ],
+  "wrong": [
+   "Switch",
+   "Access point",
+   "Hub"
+  ],
+  "ex": "Firewalls enforce security policy at the network edge."
+ },
+ {
+  "q": "A teacher needs to connect a lab of 24 PCs and two printers to the school network in one room.\nWhich device is BEST?",
+  "correct": [
+   "A 48-port switch"
+  ],
+  "wrong": [
+   "A cable modem",
+   "A single access point",
+   "A USB hub"
+  ],
+  "ex": "A switch with enough ports connects all wired devices."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A consultant needs a computer she can carry between client offices to run full office software, type long reports, and join video calls.\nWhich of the following devices BEST meets these needs?",
+  "correct": [
+   "Laptop"
+  ],
+  "wrong": [
+   "Rack-mounted server in a data center",
+   "Basic e-reader with an E Ink screen",
+   "Smart thermostat with a touchscreen"
+  ],
+  "ex": "A laptop is portable and runs full desktop software with a built-in keyboard, screen, and webcam."
+ },
+ {
+  "q": "Which of the following BEST describes a laptop?",
+  "correct": [
+   "A portable computer with a built-in screen and keyboard"
+  ],
+  "wrong": [
+   "A large computer that stays in a rack",
+   "A device that only reads digital books",
+   "A device that only plays console games"
+  ],
+  "ex": "A laptop combines the screen, keyboard, touchpad, and battery in one portable unit that runs a full operating system."
+ },
+ {
+  "q": "A remote employee wants to use a large monitor, full keyboard, mouse, and wired network at home with her laptop, while connecting everything with one cable.\nWhich of the following accessories BEST meets this need?",
+  "correct": [
+   "Docking station"
+  ],
+  "wrong": [
+   "Optical disc drive",
+   "Wireless access point",
+   "Second laptop battery"
+  ],
+  "ex": "A docking station connects a laptop to monitors, peripherals, power, and the network through a single connection."
+ },
+ {
+  "q": "A school is choosing laptops for teachers who move between classrooms all day.\nWhich of the following features matter MOST? (Choose two.)",
+  "correct": [
+   "Long battery life",
+   "Light weight"
+  ],
+  "wrong": [
+   "Multiple internal drive bays",
+   "A rack-mount chassis",
+   "A server-grade power supply"
+  ],
+  "ex": "Long battery life and light weight make laptops easy to use throughout the day. Drive bays, rack chassis, and server power supplies are for other devices."
+ },
+ {
+  "q": "A traveler's laptop shuts off suddenly whenever it is unplugged, even though the battery shows 80 percent.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A failing battery"
+  ],
+  "wrong": [
+   "A failing webcam",
+   "A full storage drive",
+   "A loose keyboard key"
+  ],
+  "ex": "A battery that reports a charge but can't hold power under load is likely failing and should be replaced."
+ },
+ {
+  "q": "Which of the following is a pointing device built into most laptops?",
+  "correct": [
+   "Touchpad"
+  ],
+  "wrong": [
+   "Joystick",
+   "Trackball stand",
+   "Graphics tablet"
+  ],
+  "ex": "Most laptops have a built-in touchpad (trackpad) for moving the pointer."
+ },
+ {
+  "q": "A user's laptop gets very hot and its fan runs loudly when she uses it on her bed.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Blocked air vents"
+  ],
+  "wrong": [
+   "A low battery level",
+   "A slow Wi-Fi signal",
+   "An outdated web browser"
+  ],
+  "ex": "Soft surfaces like beds can block a laptop's air vents, causing overheating. Using it on a hard surface helps airflow."
+ },
+ {
+  "q": "Which of the following is an advantage of a laptop over a desktop workstation?",
+  "correct": [
+   "Portability"
+  ],
+  "wrong": [
+   "More upgrade slots",
+   "Larger built-in screen",
+   "Higher maximum power"
+  ],
+  "ex": "Laptops are portable. Desktops usually offer more upgrade options, larger screens, and more power."
+ },
+ {
+  "q": "A company issues laptops to employees who travel often. IT is worried about data if a laptop is stolen.\nWhich of the following is the BEST protection?",
+  "correct": [
+   "Full disk encryption"
+  ],
+  "wrong": [
+   "A BIOS password only",
+   "A larger hard drive",
+   "A screen privacy filter"
+  ],
+  "ex": "Full disk encryption keeps data unreadable without the user's credentials if the laptop is stolen."
+ },
+ {
+  "q": "A help desk technician is setting up a new laptop for a remote employee.\nWhich of the following should be configured before shipping it? (Choose two.)",
+  "correct": [
+   "Disk encryption",
+   "Current OS updates"
+  ],
+  "wrong": [
+   "A sticky note with the password",
+   "Disabled screen lock",
+   "Disabled antivirus"
+  ],
+  "ex": "Encryption and current updates protect the laptop and its data. Writing down passwords or disabling security creates risks."
+ },
+ {
+  "q": "A designer's laptop has an HDMI port, but the conference room projector only has a VGA input.\nWhich of the following should she use?",
+  "correct": [
+   "An HDMI-to-VGA adapter"
+  ],
+  "wrong": [
+   "A USB flash drive with her slides",
+   "A longer Wi-Fi network cable",
+   "A second laptop charger"
+  ],
+  "ex": "An HDMI-to-VGA adapter converts the laptop's digital video signal for the projector's VGA input."
+ },
+ {
+  "q": "Which of the following laptop components is MOST commonly upgradable by a user?",
+  "correct": [
+   "RAM in some models"
+  ],
+  "wrong": [
+   "The built-in screen hinge",
+   "The processor on most models",
+   "The keyboard's backlight color"
+  ],
+  "ex": "Many laptops allow RAM or storage upgrades, though some have soldered parts. Processors are usually not replaceable."
+ },
+ {
+  "q": "A student wants a laptop that can also work as a tablet for taking handwritten notes.\nWhich of the following should she choose?",
+  "correct": [
+   "A 2-in-1 laptop"
+  ],
+  "wrong": [
+   "A rack server",
+   "A tower PC",
+   "A gaming console"
+  ],
+  "ex": "A 2-in-1 laptop has a touchscreen and folds or detaches into a tablet, and many support a stylus."
+ },
+ {
+  "q": "A sales rep's laptop won't connect to hotel Wi-Fi, but his phone connects fine. The laptop shows an airplane icon.\nWhich of the following should he do FIRST?",
+  "correct": [
+   "Turn off airplane mode"
+  ],
+  "wrong": [
+   "Replace the laptop's Wi-Fi card",
+   "Reinstall the operating system",
+   "Call the hotel to replace the router"
+  ],
+  "ex": "The airplane icon shows wireless radios are off. Turning off airplane mode is the obvious first step."
+ },
+ {
+  "q": "Which of the following is commonly used to charge modern laptops?",
+  "correct": [
+   "USB-C power delivery"
+  ],
+  "wrong": [
+   "VGA analog video cable",
+   "RJ45 network cable",
+   "SATA data cable"
+  ],
+  "ex": "Many modern laptops charge through USB-C with power delivery. VGA, RJ45, and SATA cables don't charge laptops."
+ },
+ {
+  "q": "A manager's laptop screen is blank, but an external monitor connected to it shows the desktop normally.\nWhich of the following is the MOST likely problem?",
+  "correct": [
+   "The built-in display or its internal cable connection"
+  ],
+  "wrong": [
+   "The laptop's operating system has become corrupt",
+   "The laptop's processor has completely failed now",
+   "The laptop's Wi-Fi card needs replacing soon"
+  ],
+  "ex": "The laptop produces video for the external monitor, so the problem is the built-in screen, its backlight, or its cable."
+ },
+ {
+  "q": "A traveling employee wants to extend his laptop's battery life during a long flight.\nWhich of the following actions would help? (Choose two.)",
+  "correct": [
+   "Lower the screen brightness",
+   "Use a battery saver mode"
+  ],
+  "wrong": [
+   "Run video encoding in the background",
+   "Turn keyboard backlight to maximum",
+   "Disable sleep mode entirely"
+  ],
+  "ex": "Lower brightness and battery saver modes reduce power use. Heavy tasks, bright backlights, and disabling sleep drain the battery faster."
+ },
+ {
+  "q": "A teacher's laptop runs slowly when she has many browser tabs and a video call open. Task Manager shows memory at 95 percent.\nWhich of the following upgrades would MOST likely help?",
+  "correct": [
+   "More RAM"
+  ],
+  "wrong": [
+   "A bigger screen",
+   "A new keyboard",
+   "A faster Wi-Fi card"
+  ],
+  "ex": "High memory usage shows the laptop needs more RAM for her workload, if the model allows upgrades."
+ },
+ {
+  "q": "Which of the following describes a laptop's battery?",
+  "correct": [
+   "Rechargeable lithium-ion pack"
+  ],
+  "wrong": [
+   "A disposable alkaline cell set",
+   "A large external UPS unit",
+   "A desktop power supply unit"
+  ],
+  "ex": "Laptops use rechargeable lithium-ion batteries."
+ },
+ {
+  "q": "An employee leaves her laptop unattended in a coffee shop for a few minutes.\nWhich of the following would BEST protect it from quick theft?",
+  "correct": [
+   "A cable lock"
+  ],
+  "wrong": [
+   "A BIOS password",
+   "Full-disk encryption",
+   "A screen lock timer"
+  ],
+  "ex": "A cable lock physically secures the laptop to a fixed object."
+ },
+ {
+  "q": "A user's laptop keyboard has several broken keys. She needs to keep working today.\nWhich of the following is the BEST short-term solution?",
+  "correct": [
+   "Use an external USB keyboard"
+  ],
+  "wrong": [
+   "Reinstall the operating system",
+   "Replace the laptop's battery",
+   "Turn off the touchpad driver"
+  ],
+  "ex": "An external keyboard lets her keep working until the built-in keyboard is repaired."
+ },
+ {
+  "q": "Which of the following is NOT typically built into a laptop?",
+  "correct": [
+   "A rack-mount rail kit"
+  ],
+  "wrong": [
+   "A built-in webcam for video calls",
+   "A touchpad",
+   "A battery"
+  ],
+  "ex": "Laptops include a webcam, touchpad, and battery. Rack-mount rail kits are for servers."
+ },
+ {
+  "q": "A company is comparing laptops and desktops for its call center, where staff never leave their desks.\nWhich of the following are advantages of desktops in this case? (Choose two.)",
+  "correct": [
+   "Lower cost for similar performance",
+   "Easier to upgrade and repair"
+  ],
+  "wrong": [
+   "Better portability between rooms and sites",
+   "Built-in battery for travel",
+   "Smaller travel size"
+  ],
+  "ex": "Desktops usually cost less for the same performance and are easier to upgrade. Portability and batteries matter less when staff stay at their desks."
+ },
+ {
+  "q": "A remote worker's laptop shows \"Plugged in, not charging.\"\nWhich of the following should a technician check FIRST?",
+  "correct": [
+   "The charger and its connection"
+  ],
+  "wrong": [
+   "The laptop's webcam settings",
+   "The laptop's paired Bluetooth mouse",
+   "The laptop's printer driver"
+  ],
+  "ex": "Questioning the obvious, check the charger, cable, and port first."
+ },
+ {
+  "q": "Which of the following is MOST likely the purpose of a laptop's sleep mode?",
+  "correct": [
+   "To save power while keeping open work ready"
+  ],
+  "wrong": [
+   "To erase all unsaved work for privacy",
+   "To run the CPU at full speed",
+   "To make it act like a server"
+  ],
+  "ex": "Sleep mode uses little power while keeping open work in memory for a quick resume."
+ },
+ {
+  "q": "A student's laptop is running out of storage. It has a USB-C port and no room for another internal drive.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "An external USB-C drive"
+  ],
+  "wrong": [
+   "A second power adapter",
+   "A docking station",
+   "A USB-C to HDMI adapter"
+  ],
+  "ex": "An external drive adds storage through a USB port without opening the laptop."
+ },
+ {
+  "q": "A graphic designer wants a laptop for 3D rendering and video editing while traveling.\nWhich of the following specifications is MOST important?",
+  "correct": [
+   "A strong dedicated GPU"
+  ],
+  "wrong": [
+   "The lightest possible weight only",
+   "A built-in optical disc drive",
+   "A small 11-inch screen"
+  ],
+  "ex": "3D rendering and video editing rely heavily on a powerful GPU, along with a strong CPU and enough RAM."
+ },
+ {
+  "q": "Which of the following describes why laptops often run slower on battery?",
+  "correct": [
+   "Power-saving settings lower performance"
+  ],
+  "wrong": [
+   "Batteries make the storage drive smaller",
+   "Batteries disconnect the Wi-Fi radio",
+   "Batteries lower the screen resolution"
+  ],
+  "ex": "Laptops often reduce CPU speed and brightness on battery to save power."
+ },
+ {
+  "q": "A technician is cleaning a dusty laptop that overheats.\nWhich of the following steps are appropriate? (Choose two.)",
+  "correct": [
+   "Power off and unplug it first",
+   "Use compressed air on the vents"
+  ],
+  "wrong": [
+   "Pour water into the fan to rinse it",
+   "Block the vents with tape afterward",
+   "Run it on a pillow to test cooling"
+  ],
+  "ex": "Power off before cleaning, then use compressed air to remove dust from vents and fans."
+ },
+ {
+  "q": "A laptop's touchpad stopped working, but an external mouse works.\nWhich of the following should the user check FIRST?",
+  "correct": [
+   "Whether the touchpad was disabled"
+  ],
+  "wrong": [
+   "Whether the laptop's battery is new",
+   "Whether the laptop's RAM failed",
+   "Whether the router needs a reset"
+  ],
+  "ex": "Many laptops have a key or setting that turns off the touchpad, which is easy to toggle by accident."
+ },
+ {
+  "q": "Which of the following connections lets a laptop join a wired network?",
+  "correct": [
+   "Ethernet"
+  ],
+  "wrong": [
+   "HDMI",
+   "Bluetooth",
+   "NFC"
+  ],
+  "ex": "An Ethernet port or adapter connects a laptop to a wired network."
+ },
+ {
+  "q": "A company replaces employees' laptops every four years. A technician is preparing old laptops for donation.\nWhich of the following should be done FIRST?",
+  "correct": [
+   "Securely wipe the drives"
+  ],
+  "wrong": [
+   "Leave the user accounts signed in",
+   "Remove the laptop keyboards",
+   "Reinstall the same apps"
+  ],
+  "ex": "Securely wiping the drives removes company and personal data before donation."
+ },
+ {
+  "q": "A video editor's laptop has a fast SSD, plenty of RAM, and a strong GPU, but exports are still slow.\nWhich component is MOST likely limiting performance?",
+  "correct": [
+   "The CPU"
+  ],
+  "wrong": [
+   "The touchpad",
+   "The webcam",
+   "The speakers"
+  ],
+  "ex": "Video exports rely heavily on processing power. If the SSD, RAM, and GPU are strong, the CPU may be the bottleneck."
+ },
+ {
+  "q": "Which of the following is the MOST common display type on modern laptops?",
+  "correct": [
+   "LCD or OLED panel"
+  ],
+  "wrong": [
+   "CRT tube display",
+   "E Ink paper display",
+   "Projection screen"
+  ],
+  "ex": "Modern laptops use LCD (often LED-backlit) or OLED panels."
+ },
+ {
+  "q": "A user wants to present slides from her laptop on a large TV in a conference room.\nWhich of the following connection methods could work? (Choose two.)",
+  "correct": [
+   "HDMI cable",
+   "Wireless casting"
+  ],
+  "wrong": [
+   "SATA cable",
+   "RJ11 phone cable",
+   "PS/2 cable"
+  ],
+  "ex": "HDMI cables and wireless casting send the laptop's display to a TV. SATA, RJ11, and PS/2 cables don't carry video."
+ },
+ {
+  "q": "An employee drops her laptop and now it clicks loudly and won't boot. It has a spinning hard drive.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A damaged hard drive"
+  ],
+  "wrong": [
+   "An expired Wi-Fi password",
+   "A dim screen backlight",
+   "A loose touchpad cable"
+  ],
+  "ex": "Hard drives have moving parts that can be damaged in a fall, and clicking is a common failure sign. SSDs resist drops better."
+ },
+ {
+  "q": "Which of the following is MOST likely to describe an ultrabook?",
+  "correct": [
+   "A thin, light laptop"
+  ],
+  "wrong": [
+   "A rack-mounted server",
+   "A large gaming tower",
+   "A network switch"
+  ],
+  "ex": "Ultrabooks are thin, lightweight laptops designed for portability and battery life."
+ },
+ {
+  "q": "A student's laptop battery now lasts one hour, down from six hours when new.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The battery has aged and lost capacity"
+  ],
+  "wrong": [
+   "The laptop's screen size has somehow changed",
+   "The laptop's storage drive is too large",
+   "The Wi-Fi network is using the battery"
+  ],
+  "ex": "Lithium-ion batteries lose capacity as they age and go through many charge cycles."
+ },
+ {
+  "q": "An employee wants to connect a USB-A flash drive to her new laptop, which only has USB-C ports.\nWhich of the following does she need?",
+  "correct": [
+   "A USB-C to USB-A adapter"
+  ],
+  "wrong": [
+   "A VGA to HDMI adapter",
+   "A Bluetooth headset",
+   "An Ethernet coupler and patch cable"
+  ],
+  "ex": "A USB-C to USB-A adapter or hub lets older USB-A devices connect to USB-C ports."
+ },
+ {
+  "q": "Which of the following is the BEST reason to keep a laptop's operating system updated?",
+  "correct": [
+   "To fix security vulnerabilities"
+  ],
+  "wrong": [
+   "To make the battery physically larger",
+   "To change the laptop's case color",
+   "To increase the screen's physical size"
+  ],
+  "ex": "Updates patch security issues and fix bugs."
+ },
+ {
+  "q": "A traveling employee will use her laptop on public Wi-Fi.\nWhich of the following should she use to protect her connection? (Choose two.)",
+  "correct": [
+   "A VPN",
+   "A firewall"
+  ],
+  "wrong": [
+   "A shared password",
+   "An open file share",
+   "A disabled screen lock"
+  ],
+  "ex": "A VPN encrypts her traffic and a firewall blocks unwanted connections. Shared passwords, open shares, and no screen lock increase risk."
+ },
+ {
+  "q": "A laptop's screen shows the desktop, but it is very dim. Shining a flashlight on it makes the image clearer.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A failed backlight or a very low brightness setting"
+  ],
+  "wrong": [
+   "A failed hard disk drive in the laptop",
+   "A full memory module in the laptop",
+   "A corrupt web browser profile on the laptop"
+  ],
+  "ex": "An image visible only with a flashlight means the panel is working but not lit. Check brightness first, then the backlight."
+ },
+ {
+  "q": "Which of the following describes a common laptop form factor feature?",
+  "correct": [
+   "A hinged screen and keyboard"
+  ],
+  "wrong": [
+   "A rack ear and rail kit",
+   "A separate tower case on the floor",
+   "An E Ink screen only"
+  ],
+  "ex": "Most laptops have a screen hinged to a keyboard base."
+ },
+ {
+  "q": "A teacher's laptop can't see the school's 5 GHz Wi-Fi network, but sees the 2.4 GHz one.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Its Wi-Fi card lacks 5 GHz support"
+  ],
+  "wrong": [
+   "Its battery is too weak to connect",
+   "Its screen is set to the wrong size",
+   "Its keyboard layout is set to the wrong language"
+  ],
+  "ex": "Older Wi-Fi cards may support only 2.4 GHz, so they can't see 5 GHz networks."
+ },
+ {
+  "q": "Which of the following laptop features helps protect privacy during video calls?",
+  "correct": [
+   "A webcam shutter"
+  ],
+  "wrong": [
+   "A larger trackpad",
+   "A backlit keyboard",
+   "A fingerprint reader"
+  ],
+  "ex": "A privacy shutter physically covers the webcam when it's not in use."
+ },
+ {
+  "q": "A manager is choosing laptops for staff who travel internationally.\nWhich of the following features are MOST useful? (Choose two.)",
+  "correct": [
+   "Long battery life",
+   "A universal power adapter"
+  ],
+  "wrong": [
+   "A built-in rack mount",
+   "A heavy desktop-style metal chassis",
+   "An internal tape drive"
+  ],
+  "ex": "Long battery life and a charger that works with different voltages help international travelers."
+ },
+ {
+  "q": "A laptop's fan is constantly loud even when only a word processor is open. The vents are clean.\nWhich of the following should a technician check?",
+  "correct": [
+   "Background processes using the CPU"
+  ],
+  "wrong": [
+   "The laptop's screen protector",
+   "The laptop's keyboard layout and language",
+   "The laptop's webcam resolution"
+  ],
+  "ex": "Background processes using a lot of CPU can keep the laptop warm and the fan running."
+ },
+ {
+  "q": "Which of the following BEST describes why laptops use SSDs more often than HDDs today?",
+  "correct": [
+   "SSDs are faster and handle shocks better"
+  ],
+  "wrong": [
+   "SSDs hold much less data per dollar than tapes",
+   "SSDs need spinning parts to store data",
+   "SSDs only work inside desktop tower cases"
+  ],
+  "ex": "SSDs have no moving parts, so they are faster and more durable for portable devices."
+ },
+ {
+  "q": "An employee's laptop will be used in a field office with no wired network.\nWhich component is REQUIRED for network access there?",
+  "correct": [
+   "Wi-Fi or cellular adapter"
+  ],
+  "wrong": [
+   "An optical disc drive",
+   "A second keyboard",
+   "A larger, higher-resolution screen"
+  ],
+  "ex": "Without a wired network, the laptop needs a Wi-Fi or cellular adapter to connect."
+ },
+ {
+  "q": "A remote worker's laptop speakers are quiet during video calls, and coworkers say her voice sounds muffled.\nWhich accessory would BEST improve call quality?",
+  "correct": [
+   "A USB headset"
+  ],
+  "wrong": [
+   "A larger battery",
+   "A cable lock",
+   "A cooling pad"
+  ],
+  "ex": "A headset with a microphone improves both what she hears and how clearly others hear her."
+ }
+]

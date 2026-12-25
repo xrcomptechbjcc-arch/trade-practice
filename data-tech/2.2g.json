@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes a network interface card (NIC)?",
+  "correct": [
+   "Hardware that connects a device to a network"
+  ],
+  "wrong": [
+   "Software that blocks unwanted websites on a PC",
+   "A chip that stores the computer's startup firmware",
+   "A card that sends video to an external monitor"
+  ],
+  "ex": "A NIC connects a computer to a network, either with a cable (wired) or by radio (wireless)."
+ },
+ {
+  "q": "A desktop PC's built-in Ethernet port stopped working after a power surge. The rest of the computer works fine.\nWhich of the following is the MOST cost-effective fix?",
+  "correct": [
+   "Install a PCIe network card in a free slot"
+  ],
+  "wrong": [
+   "Replace the entire motherboard and the CPU",
+   "Buy a new monitor and keyboard set",
+   "Reinstall every program on the computer again"
+  ],
+  "ex": "An expansion NIC in a free PCIe slot (or a USB adapter) restores networking without replacing the motherboard."
+ },
+ {
+  "q": "Which of the following describes an onboard NIC?",
+  "correct": [
+   "A network adapter that is built into the motherboard"
+  ],
+  "wrong": [
+   "A network card installed in a PCIe slot",
+   "A USB adapter plugged into a front port",
+   "A router that sits next to the computer"
+  ],
+  "ex": "Onboard NICs are built into the motherboard. Expansion NICs are added through slots or USB."
+ },
+ {
+  "q": "A workstation needs a 10 Gbps wired connection to a file server, but its onboard port supports only 1 Gbps.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Add a 10 Gb expansion NIC"
+  ],
+  "wrong": [
+   "Replace the monitor with a 4K model",
+   "Use a longer 1 Gbps patch cable",
+   "Turn off the computer's Wi-Fi radio"
+  ],
+  "ex": "An expansion NIC that supports 10 Gbps upgrades the workstation's wired speed."
+ },
+ {
+  "q": "A technician is comparing wired and wireless NICs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Wired NICs use an Ethernet cable",
+   "Wireless NICs use radio signals"
+  ],
+  "wrong": [
+   "Wireless NICs always need a fiber cable",
+   "Wired NICs connect only by Bluetooth",
+   "Neither type can reach the internet"
+  ],
+  "ex": "Wired NICs connect with Ethernet cables, and wireless NICs use Wi-Fi radio signals."
+ },
+ {
+  "q": "Which of the following connectors is MOST commonly found on a wired NIC?",
+  "correct": [
+   "RJ45"
+  ],
+  "wrong": [
+   "HDMI",
+   "VGA",
+   "DVI"
+  ],
+  "ex": "Wired Ethernet NICs use RJ45 jacks. HDMI, VGA, and DVI are video connectors."
+ },
+ {
+  "q": "A laptop's Wi-Fi card can't see the office's 5 GHz network. Other laptops see it.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Its NIC doesn't support 5 GHz"
+  ],
+  "wrong": [
+   "Its screen resolution is too high",
+   "Its keyboard layout is incorrect",
+   "Its storage drive is too large"
+  ],
+  "ex": "Older wireless NICs may only support 2.4 GHz. A newer NIC or USB adapter would fix it."
+ },
+ {
+  "q": "Which of the following uniquely identifies a NIC on a local network at the hardware level?",
+  "correct": [
+   "MAC address"
+  ],
+  "wrong": [
+   "Screen resolution",
+   "Drive letter",
+   "Printer name"
+  ],
+  "ex": "Each NIC has a MAC address, a hardware identifier used on the local network."
+ },
+ {
+  "q": "A desktop has no Wi-Fi, and the user wants to connect wirelessly without opening the case.\nWhich of the following is the BEST option?",
+  "correct": [
+   "A USB Wi-Fi adapter"
+  ],
+  "wrong": [
+   "A PCIe graphics card",
+   "A SATA hard drive",
+   "A DIMM memory module"
+  ],
+  "ex": "A USB Wi-Fi adapter adds wireless networking without opening the computer."
+ },
+ {
+  "q": "A technician is troubleshooting a PC with no wired network connection.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "The NIC's link lights",
+   "The network cable"
+  ],
+  "wrong": [
+   "The monitor's input",
+   "The printer's paper tray",
+   "The mouse's batteries"
+  ],
+  "ex": "Link lights show whether the NIC sees a connection, and the cable may be unplugged or damaged."
+ },
+ {
+  "q": "Which of the following describes the link light on a wired NIC?",
+  "correct": [
+   "Physical link"
+  ],
+  "wrong": [
+   "It shows the battery level",
+   "It shows data speed only",
+   "It shows Wi-Fi strength"
+  ],
+  "ex": "A lit link light means the NIC detects a physical connection to a switch or router."
+ },
+ {
+  "q": "After a Windows update, a laptop's Wi-Fi no longer works, and Device Manager shows a warning on the wireless adapter.\nWhich of the following should the technician do FIRST?",
+  "correct": [
+   "Reinstall or roll back the NIC driver"
+  ],
+  "wrong": [
+   "Replace the laptop's screen panel",
+   "Buy a new wireless router immediately",
+   "Reinstall the operating system"
+  ],
+  "ex": "A driver problem after an update is a common cause. Rolling back or reinstalling the driver often fixes it."
+ },
+ {
+  "q": "Which of the following is an advantage of a wired NIC connection over Wi-Fi?",
+  "correct": [
+   "Faster and more stable"
+  ],
+  "wrong": [
+   "Works without any cable",
+   "Better for moving around",
+   "Uses no network ports"
+  ],
+  "ex": "Wired connections are usually faster, more reliable, and less affected by interference."
+ },
+ {
+  "q": "A server needs two network connections so it stays online if one cable or switch fails.\nWhich of the following should be added?",
+  "correct": [
+   "A second NIC"
+  ],
+  "wrong": [
+   "A second monitor",
+   "A second keyboard",
+   "A second webcam"
+  ],
+  "ex": "Two NICs connected to different switches provide redundancy."
+ },
+ {
+  "q": "Which of the following is MOST likely to require a wireless NIC?",
+  "correct": [
+   "Connecting to Wi-Fi"
+  ],
+  "wrong": [
+   "Connecting a VGA monitor",
+   "Connecting a USB printer",
+   "Connecting a SATA drive"
+  ],
+  "ex": "A wireless NIC is needed to join Wi-Fi networks."
+ },
+ {
+  "q": "A teacher's laptop connects to Wi-Fi, but speeds are slow. The laptop's NIC supports only an old Wi-Fi standard.\nWhich upgrade would MOST likely help?",
+  "correct": [
+   "A newer wireless adapter"
+  ],
+  "wrong": [
+   "A bigger laptop screen",
+   "A faster USB flash drive",
+   "A louder speaker set"
+  ],
+  "ex": "A newer adapter that supports current Wi-Fi standards can greatly improve speed."
+ },
+ {
+  "q": "A student is learning where NICs can be found.\nWhich of the following are common NIC forms? (Choose two.)",
+  "correct": [
+   "Onboard",
+   "A USB adapter"
+  ],
+  "wrong": [
+   "A DIMM memory module",
+   "A SATA power connector",
+   "A CPU cooler fan header"
+  ],
+  "ex": "NICs can be onboard (built into the motherboard), added through expansion slots, or connected as USB adapters."
+ },
+ {
+  "q": "Which of the following describes an expansion NIC?",
+  "correct": [
+   "A network card added to a slot"
+  ],
+  "wrong": [
+   "A network port built into the board",
+   "A router installed in a closet",
+   "A cable that runs to a switch"
+  ],
+  "ex": "An expansion NIC is installed in a slot, such as PCIe, to add or upgrade networking."
+ },
+ {
+  "q": "An office needs desktops to connect to a fiber network connection at the desk.\nWhich NIC type is needed?",
+  "correct": [
+   "A fiber NIC, often with SFP"
+  ],
+  "wrong": [
+   "A Bluetooth headset adapter",
+   "A VGA video card",
+   "A USB audio interface"
+  ],
+  "ex": "Fiber connections require NICs with fiber ports or SFP modules."
+ },
+ {
+  "q": "Which of the following describes how to disable a NIC in Windows?",
+  "correct": [
+   "In Device Manager"
+  ],
+  "wrong": [
+   "Through the printer's control panel",
+   "Through the monitor's on-screen menu",
+   "Through the BIOS clock settings only"
+  ],
+  "ex": "NICs can be enabled or disabled in Network Connections or Device Manager."
+ },
+ {
+  "q": "A computer's NIC shows \"Cable unplugged,\" but the cable is connected.\nWhich of the following should the technician try NEXT?",
+  "correct": [
+   "A known-good cable"
+  ],
+  "wrong": [
+   "A static IP address",
+   "A new DNS server",
+   "A different browser"
+  ],
+  "ex": "The cable may be damaged. Swapping in a known-good cable tests that theory."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause a wireless NIC to drop connections?",
+  "correct": [
+   "Radio interference or a weak wireless signal"
+  ],
+  "wrong": [
+   "A full print queue on the PC",
+   "A dirty keyboard that has sticky keys",
+   "A dim brightness setting on the laptop screen"
+  ],
+  "ex": "Wireless connections are affected by interference, distance, and obstacles."
+ },
+ {
+  "q": "A technician is installing a PCIe NIC in a desktop.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Power off and unplug the PC",
+   "Install the NIC's driver"
+  ],
+  "wrong": [
+   "Install the card in a DIMM slot",
+   "Force the card into the slot",
+   "Skip securing the bracket screw"
+  ],
+  "ex": "Power off before installing, then install the driver so the OS can use the card."
+ },
+ {
+  "q": "A gamer wants the lowest latency possible for online play.\nWhich connection is BEST?",
+  "correct": [
+   "Wired Ethernet NIC"
+  ],
+  "wrong": [
+   "Wi-Fi in another room",
+   "Bluetooth tethering",
+   "Cellular hotspot"
+  ],
+  "ex": "A wired connection typically has the lowest and most consistent latency."
+ },
+ {
+  "q": "Which of the following describes Wake-on-LAN?",
+  "correct": [
+   "Starting a PC through its NIC"
+  ],
+  "wrong": [
+   "Waking the user with an alarm",
+   "Turning on the monitor's backlight",
+   "Charging the laptop over Wi-Fi"
+  ],
+  "ex": "Wake-on-LAN lets a network message power on a computer through its NIC, if enabled in firmware and the OS."
+ },
+ {
+  "q": "A technician wants to update all office PCs overnight, even if they are powered off.\nWhich feature could help?",
+  "correct": [
+   "Wake-on-LAN"
+  ],
+  "wrong": [
+   "Screen mirroring",
+   "Airplane mode",
+   "Dark mode"
+  ],
+  "ex": "Wake-on-LAN can power on PCs remotely for overnight maintenance."
+ },
+ {
+  "q": "Which of the following describes the role of a NIC in the IPOS model?",
+  "correct": [
+   "It moves data over a network"
+  ],
+  "wrong": [
+   "It permanently stores the user's files",
+   "It calculates spreadsheet formulas",
+   "It displays images on the monitor"
+  ],
+  "ex": "A NIC sends and receives data, acting as a path for input and output over the network."
+ },
+ {
+  "q": "An employee's laptop has both Wi-Fi and Ethernet. When docked, she wants it to use the faster wired connection.\nWhich of the following should she do?",
+  "correct": [
+   "Plug Ethernet into the dock"
+  ],
+  "wrong": [
+   "Turn off the laptop's built-in screen",
+   "Remove the laptop's internal battery",
+   "Plug in a USB flash drive at the dock"
+  ],
+  "ex": "When docked with Ethernet connected, the OS typically prefers the wired connection."
+ },
+ {
+  "q": "A technician is checking a NIC's settings.\nWhich of the following details can usually be viewed? (Choose two.)",
+  "correct": [
+   "The MAC address",
+   "The link speed"
+  ],
+  "wrong": [
+   "The monitor's serial number",
+   "The printer's toner level",
+   "The keyboard's language"
+  ],
+  "ex": "NIC properties show its MAC address and current link speed."
+ },
+ {
+  "q": "Which of the following describes a NIC's link speed, such as 1 Gbps?",
+  "correct": [
+   "Its maximum data rate on the link"
+  ],
+  "wrong": [
+   "Its storage capacity in gigabytes",
+   "Its processor clock speed",
+   "Its screen resolution"
+  ],
+  "ex": "Link speed is the rate at which the NIC communicates with the network device it connects to."
+ },
+ {
+  "q": "A desktop's NIC links at 100 Mbps instead of 1 Gbps, even though the switch supports 1 Gbps.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A damaged or low-grade cable"
+  ],
+  "wrong": [
+   "A monitor set to 60 Hz",
+   "A keyboard with no number pad",
+   "A printer with low toner"
+  ],
+  "ex": "Damaged cables or older cable types can force a lower link speed."
+ },
+ {
+  "q": "Which of the following is NOT a typical NIC type?",
+  "correct": [
+   "A DIMM memory NIC"
+  ],
+  "wrong": [
+   "An onboard Ethernet NIC",
+   "A PCIe Wi-Fi card",
+   "A USB Ethernet adapter"
+  ],
+  "ex": "NICs come onboard, as expansion cards, or as USB adapters. DIMM slots are for memory."
+ },
+ {
+  "q": "A thin laptop has no Ethernet port, but the user needs a wired connection for a training lab.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "A USB-C to Ethernet adapter for the laptop"
+  ],
+  "wrong": [
+   "A VGA to HDMI video adapter cable",
+   "A SATA to USB cable for drives",
+   "A USB-C to 3.5 mm audio adapter"
+  ],
+  "ex": "A USB-C Ethernet adapter adds a wired NIC to laptops without an Ethernet port."
+ },
+ {
+  "q": "Which of the following BEST describes why servers often use multiple NICs?",
+  "correct": [
+   "Redundancy and bandwidth"
+  ],
+  "wrong": [
+   "To supply power to the server's fans",
+   "To store more files on local disks",
+   "To connect more monitors to the server"
+  ],
+  "ex": "Multiple NICs can provide failover and combine bandwidth."
+ },
+ {
+  "q": "A wireless NIC shows connected to Wi-Fi, but the computer has no internet. Other devices work.\nWhich of the following should be checked?",
+  "correct": [
+   "The computer's IP settings"
+  ],
+  "wrong": [
+   "The computer's monitor cable",
+   "The computer's speaker volume",
+   "The computer's webcam cover"
+  ],
+  "ex": "If the NIC is connected but has no internet, its IP configuration may be wrong."
+ },
+ {
+  "q": "A school is choosing laptops for classrooms with crowded Wi-Fi.\nWhich wireless NIC features help? (Choose two.)",
+  "correct": [
+   "Newer Wi-Fi standards",
+   "5 GHz or 6 GHz support"
+  ],
+  "wrong": [
+   "Support for only the 2.4 GHz band",
+   "Support for older dial-up modems",
+   "Support for a VGA video output"
+  ],
+  "ex": "Newer standards and less crowded bands improve performance in busy environments."
+ },
+ {
+  "q": "Which of the following describes a NIC driver?",
+  "correct": [
+   "Software that lets the OS use the NIC"
+  ],
+  "wrong": [
+   "A cable that connects the NIC to power",
+   "A screw that holds the NIC in a slot",
+   "A label on the back of the NIC"
+  ],
+  "ex": "The driver lets the operating system communicate with the network adapter."
+ },
+ {
+  "q": "A technician replaced a motherboard, and the new onboard NIC has a different MAC address.\nWhich of the following might need updating?",
+  "correct": [
+   "MAC-based reservations"
+  ],
+  "wrong": [
+   "The monitor's color profile settings",
+   "The keyboard's key mapping settings",
+   "The printer's default paper size"
+  ],
+  "ex": "Systems that rely on MAC addresses, such as DHCP reservations, may need updating."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason for a wireless NIC's antenna?",
+  "correct": [
+   "Sending and receiving signals"
+  ],
+  "wrong": [
+   "Cooling the computer's processor",
+   "Storing the computer's saved files",
+   "Displaying images on a screen"
+  ],
+  "ex": "Antennas transmit and receive Wi-Fi radio signals."
+ },
+ {
+  "q": "A desktop with an expansion Wi-Fi card has weak signal. The card's antennas were not attached after installation.\nWhich of the following should be done?",
+  "correct": [
+   "Attach the antennas"
+  ],
+  "wrong": [
+   "Replace the monitor",
+   "Remove the RAM",
+   "Unplug the keyboard"
+  ],
+  "ex": "Wi-Fi cards need their antennas attached to receive a good signal."
+ },
+ {
+  "q": "Which of the following BEST describes a NIC's MAC address?",
+  "correct": [
+   "A hardware network identifier"
+  ],
+  "wrong": [
+   "A user's email address",
+   "A computer's serial number sticker",
+   "A website's domain name"
+  ],
+  "ex": "A MAC address is a unique hardware identifier for a network interface."
+ },
+ {
+  "q": "An IT team wants to stop a lost laptop's Wi-Fi card from connecting to company Wi-Fi.\nWhich of the following could they block?",
+  "correct": [
+   "The laptop's MAC address"
+  ],
+  "wrong": [
+   "The laptop's screen size",
+   "The laptop's battery serial",
+   "The laptop's keyboard layout"
+  ],
+  "ex": "Wi-Fi systems can block specific MAC addresses, though MAC filtering alone isn't strong security."
+ },
+ {
+  "q": "A technician is deciding between onboard and expansion NICs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Onboard NICs add no extra cost",
+   "Expansion NICs can add new features"
+  ],
+  "wrong": [
+   "Onboard NICs can't connect to networks",
+   "Expansion NICs never need drivers",
+   "Both must use VGA cables"
+  ],
+  "ex": "Onboard NICs come with the motherboard, while expansion NICs can add faster speeds, fiber, or Wi-Fi."
+ },
+ {
+  "q": "Which of the following describes Bluetooth on a laptop?",
+  "correct": [
+   "A short-range wireless adapter"
+  ],
+  "wrong": [
+   "A long-range fiber connection",
+   "A wired Gigabit Ethernet port",
+   "A video output for external displays"
+  ],
+  "ex": "Bluetooth adapters provide short-range wireless connections to devices like headsets and mice."
+ },
+ {
+  "q": "A user's laptop Wi-Fi was turned off with a keyboard shortcut by accident.\nWhich of the following should she do?",
+  "correct": [
+   "Turn wireless back on"
+  ],
+  "wrong": [
+   "Replace the Wi-Fi card",
+   "Reset the router",
+   "Reinstall the OS"
+  ],
+  "ex": "Turning wireless back on with the key or settings restores the connection."
+ },
+ {
+  "q": "Which of the following is MOST important when choosing a NIC for a server?",
+  "correct": [
+   "Speed and reliability"
+  ],
+  "wrong": [
+   "The RGB lighting colors on the card",
+   "The card's weight in grams",
+   "The size of the retail box"
+  ],
+  "ex": "Servers need fast, reliable NICs to serve many users."
+ },
+ {
+  "q": "A remote employee's USB Wi-Fi adapter works in one USB port but not another.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A faulty or limited USB port"
+  ],
+  "wrong": [
+   "A faulty monitor video cable",
+   "A faulty key on the keyboard",
+   "A faulty driver for the printer"
+  ],
+  "ex": "The adapter works elsewhere, so the second USB port is likely the problem."
+ },
+ {
+  "q": "Which of the following describes a \"dual-band\" wireless NIC?",
+  "correct": [
+   "It supports both the 2.4 GHz and 5 GHz bands"
+  ],
+  "wrong": [
+   "It has two Ethernet ports on the back",
+   "It uses two separate power cables to run",
+   "It can connect two monitors at once"
+  ],
+  "ex": "Dual-band NICs support both 2.4 GHz and 5 GHz Wi-Fi."
+ },
+ {
+  "q": "A technician opens Device Manager and sees no wireless adapter listed on a laptop that should have Wi-Fi.\nWhich of the following should she check FIRST?",
+  "correct": [
+   "Whether Wi-Fi is disabled in UEFI"
+  ],
+  "wrong": [
+   "Whether the monitor's cable is loose",
+   "Whether the printer's queue is full",
+   "Whether the keyboard needs cleaning"
+  ],
+  "ex": "Some laptops let you disable the wireless adapter in firmware, which hides it from the operating system."
+ },
+ {
+  "q": "Which of the following BEST describes a wireless NIC?",
+  "correct": [
+   "An adapter that connects by Wi-Fi"
+  ],
+  "wrong": [
+   "A port that accepts Ethernet cables",
+   "A chip that stores network passwords",
+   "A cable that connects to a router"
+  ],
+  "ex": "A wireless NIC uses radio signals to connect to Wi-Fi networks."
+ }
+]

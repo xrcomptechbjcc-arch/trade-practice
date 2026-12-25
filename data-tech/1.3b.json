@@ -1,0 +1,608 @@
+[
+ {
+  "q": "Which of the following does the unit Mbps measure?",
+  "correct": [
+   "Data transfer speed"
+  ],
+  "wrong": [
+   "Total storage capacity",
+   "Processor speed",
+   "Screen resolution"
+  ],
+  "ex": "Mbps means megabits per second, a measure of how fast data moves across a connection. Storage uses bytes, processor speed uses hertz, and resolution uses pixels."
+ },
+ {
+  "q": "An internet provider advertises a plan with download speeds of 300 Mbps.\nWhich of the following does \"300 Mbps\" mean?",
+  "correct": [
+   "300 megabits per second"
+  ],
+  "wrong": [
+   "300 megabytes per second",
+   "300 megahertz per second",
+   "300 megabytes of storage"
+  ],
+  "ex": "The lowercase b in Mbps stands for bits, so the plan is 300 megabits per second. Megabytes per second would be written MBps."
+ },
+ {
+  "q": "Which of the following lists throughput units from SLOWEST to FASTEST?",
+  "correct": [
+   "Kbps, Mbps, Gbps, Tbps"
+  ],
+  "wrong": [
+   "Mbps, Kbps, Gbps, Tbps",
+   "Gbps, Mbps, Kbps, Tbps",
+   "Kbps, Gbps, Mbps, Tbps"
+  ],
+  "ex": "Each unit is 1,000 times the one before: kilobits, megabits, gigabits, and terabits per second."
+ },
+ {
+  "q": "A user's speed test shows 1 Gbps on a wired connection, while her old plan was 100 Mbps.\nHow much faster is the new connection?",
+  "correct": [
+   "10 times faster"
+  ],
+  "wrong": [
+   "About 100 times faster",
+   "About 2 times faster",
+   "About the same speed"
+  ],
+  "ex": "1 Gbps is 1,000 Mbps, which is 10 times 100 Mbps."
+ },
+ {
+  "q": "How many bits per second are in 1 Kbps?",
+  "correct": [
+   "1,000"
+  ],
+  "wrong": [
+   "1,024",
+   "8",
+   "1,000,000"
+  ],
+  "ex": "Network speeds use decimal prefixes, so 1 Kbps is 1,000 bits per second. 1,000,000 bps is 1 Mbps."
+ },
+ {
+  "q": "A user's internet connection is 80 Mbps. She wants to estimate the speed in megabytes per second for a large download.\nWhich of the following is the BEST estimate?",
+  "correct": [
+   "About 10 MBps"
+  ],
+  "wrong": [
+   "About 80 MBps",
+   "About 640 MBps",
+   "About 1 MBps"
+  ],
+  "ex": "There are 8 bits in a byte, so 80 Mbps ÷ 8 = 10 megabytes per second, before overhead."
+ },
+ {
+  "q": "Which of the following is the BEST definition of throughput?",
+  "correct": [
+   "The amount of data moved per second"
+  ],
+  "wrong": [
+   "The amount of data a drive can hold",
+   "The number of cycles a CPU completes",
+   "The number of pixels on a display"
+  ],
+  "ex": "Throughput is how much data is transferred in a given time, usually measured in bits per second. Capacity, clock speed, and resolution are different measures."
+ },
+ {
+  "q": "A small office's internet is 50 Mbps download. Ten employees stream HD video calls at the same time, each using about 4 Mbps.\nWhich of the following BEST describes the situation?",
+  "correct": [
+   "The calls use about 40 Mbps, which fits"
+  ],
+  "wrong": [
+   "The calls need about 400 Mbps, which won't fit",
+   "The calls use about 4 Gbps, which won't fit",
+   "The calls use about 4 Kbps, which barely registers"
+  ],
+  "ex": "10 calls × 4 Mbps = 40 Mbps, which is under the 50 Mbps connection, though it leaves little room for other traffic."
+ },
+ {
+  "q": "A student is ordering network speeds for a quiz.\nWhich of the following are listed from SLOWEST to FASTEST? (Choose two.)",
+  "correct": [
+   "56 Kbps, 25 Mbps, 1 Gbps",
+   "100 Mbps, 10 Gbps, 1 Tbps"
+  ],
+  "wrong": [
+   "1 Gbps, 500 Mbps, 2 Tbps",
+   "10 Mbps, 900 Kbps, 5 Gbps",
+   "2 Tbps, 1 Gbps, 50 Mbps"
+  ],
+  "ex": "Converting to the same unit shows that 56 Kbps < 25 Mbps < 1 Gbps and 100 Mbps < 10 Gbps < 1 Tbps. The other lists are out of order."
+ },
+ {
+  "q": "Which of the following does the abbreviation Gbps stand for?",
+  "correct": [
+   "Gigabits per second"
+  ],
+  "wrong": [
+   "Gigabytes per second",
+   "Gigahertz per second",
+   "Gigabits per storage"
+  ],
+  "ex": "Gbps means gigabits per second. The lowercase b is for bits; gigabytes per second would be GBps."
+ },
+ {
+  "q": "A network technician sees that a switch port is rated for 1 Gbps, but the connected PC reports a link speed of 100 Mbps.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The cable or PC adapter only supports 100 Mbps"
+  ],
+  "wrong": [
+   "The switch port is running 10 times faster",
+   "The PC has too little storage space",
+   "The PC has too little free storage space available"
+  ],
+  "ex": "A link runs at the highest speed both ends and the cable support. An older adapter or damaged cable can limit it to 100 Mbps. Storage and CPU speed don't set the link speed."
+ },
+ {
+  "q": "Which of the following is equal to 1,000 Mbps?",
+  "correct": [
+   "1 Gbps"
+  ],
+  "wrong": [
+   "1 Kbps",
+   "1 Tbps",
+   "10 Gbps"
+  ],
+  "ex": "1,000 megabits per second equals 1 gigabit per second."
+ },
+ {
+  "q": "A rural customer's satellite connection provides 25 Mbps. She wants to download a 5 GB game.\nAbout how long will the download take under ideal conditions?",
+  "correct": [
+   "About 27 minutes"
+  ],
+  "wrong": [
+   "About 3 minutes",
+   "About 4 hours",
+   "About 20 seconds"
+  ],
+  "ex": "5 GB is about 40,000 megabits (5 × 1,000 × 8). At 25 Mbps, that takes about 1,600 seconds, or about 27 minutes."
+ },
+ {
+  "q": "Which of the following measures is MOST appropriate for describing an internet connection's speed?",
+  "correct": [
+   "Mbps"
+  ],
+  "wrong": [
+   "MB",
+   "GHz",
+   "Pixels"
+  ],
+  "ex": "Internet speeds are described in bits per second, such as Mbps. MB measures storage, GHz measures processor speed, and pixels measure screen resolution."
+ },
+ {
+  "q": "A gamer upgrades from a 200 Mbps plan to a 1 Gbps plan, but downloads through his Wi-Fi only reach about 300 Mbps.\nWhich of the following is the MOST likely limiting factor?",
+  "correct": [
+   "The Wi-Fi connection's throughput"
+  ],
+  "wrong": [
+   "The game console's total storage size",
+   "The monitor's refresh rate",
+   "The controller's battery level"
+  ],
+  "ex": "The wireless link can be slower than the internet plan, so it limits throughput. A wired connection or newer Wi-Fi equipment would likely be faster."
+ },
+ {
+  "q": "How many Kbps are in 1 Mbps?",
+  "correct": [
+   "1,000"
+  ],
+  "wrong": [
+   "100",
+   "8",
+   "1,000,000"
+  ],
+  "ex": "Each prefix step for network speed is 1,000, so 1 Mbps = 1,000 Kbps."
+ },
+ {
+  "q": "A teacher asks students to compare a 10 Gbps data center link with a 1 Tbps backbone link.\nHow many times faster is the backbone link?",
+  "correct": [
+   "100 times"
+  ],
+  "wrong": [
+   "10 times",
+   "1,000 times",
+   "2 times"
+  ],
+  "ex": "1 Tbps = 1,000 Gbps, and 1,000 ÷ 10 = 100."
+ },
+ {
+  "q": "A help desk technician is explaining units on a customer's internet bill.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "Internet speeds are measured in bits per second",
+   "8 megabits equal 1 megabyte"
+  ],
+  "wrong": [
+   "Internet speeds are measured in gigahertz units",
+   "1 megabyte equals 1 megabit",
+   "Mbps and MBps always mean the same thing"
+  ],
+  "ex": "Internet speeds use bits per second, and 8 bits make a byte. Gigahertz measures frequency, and Mbps (bits) and MBps (bytes) differ by a factor of 8."
+ },
+ {
+  "q": "Which of the following describes the unit bps?",
+  "correct": [
+   "Bits per second"
+  ],
+  "wrong": [
+   "Bytes per second",
+   "Blocks per second",
+   "Bits per storage"
+  ],
+  "ex": "bps stands for bits per second, the basic unit of data transfer speed."
+ },
+ {
+  "q": "A dial-up modem connected at 56 Kbps. A user's new fiber connection runs at 1 Gbps.\nAbout how many times faster is the fiber connection?",
+  "correct": [
+   "About 18,000 times"
+  ],
+  "wrong": [
+   "About 18 times",
+   "About 180 times",
+   "About 1.8 million times"
+  ],
+  "ex": "1 Gbps = 1,000,000 Kbps, and 1,000,000 ÷ 56 ≈ 17,857, or about 18,000 times faster."
+ },
+ {
+  "q": "Which of the following is the FASTEST speed?",
+  "correct": [
+   "2 Gbps"
+  ],
+  "wrong": [
+   "900 Mbps",
+   "50,000 Kbps",
+   "1,500 Mbps"
+  ],
+  "ex": "2 Gbps is 2,000 Mbps. The others are 900 Mbps, 50 Mbps, and 1,500 Mbps."
+ },
+ {
+  "q": "An office uploads a 2 GB backup every night over a connection with 20 Mbps upload speed.\nAbout how long does the upload take under ideal conditions?",
+  "correct": [
+   "About 13 minutes"
+  ],
+  "wrong": [
+   "About 2 minutes",
+   "About 2 hours",
+   "About 13 seconds"
+  ],
+  "ex": "2 GB ≈ 16,000 megabits. At 20 Mbps, that's 800 seconds, or about 13 minutes."
+ },
+ {
+  "q": "Which of the following network speeds is typical for a home Ethernet connection on modern equipment?",
+  "correct": [
+   "1 Gbps"
+  ],
+  "wrong": [
+   "1 Kbps",
+   "1 Tbps",
+   "1 bps"
+  ],
+  "ex": "Modern home Ethernet ports commonly run at 1 Gbps. 1 Kbps is far too slow, and 1 Tbps is used only in large backbone networks."
+ },
+ {
+  "q": "A user's video calls stutter. A speed test shows 3 Mbps download and 0.5 Mbps upload.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Low throughput, especially on the 3 Mbps upload"
+  ],
+  "wrong": [
+   "Too little free storage on the laptop",
+   "A slow processor clock speed on the laptop",
+   "A low screen resolution on the laptop"
+  ],
+  "ex": "0.5 Mbps (500 Kbps) upload is too little for smooth video calls, which need a few Mbps in each direction. Storage, CPU speed, and resolution aren't measured by the speed test."
+ },
+ {
+  "q": "A student is converting network speeds.\nWhich of the following conversions are correct? (Choose two.)",
+  "correct": [
+   "2,500 Kbps = 2.5 Mbps",
+   "3 Gbps = 3,000 Mbps"
+  ],
+  "wrong": [
+   "1 Tbps = 100 Gbps",
+   "500 Mbps = 5 Gbps",
+   "10 Kbps = 10 Mbps total"
+  ],
+  "ex": "Each step is 1,000, so 2,500 Kbps = 2.5 Mbps and 3 Gbps = 3,000 Mbps. 1 Tbps is 1,000 Gbps, 500 Mbps is 0.5 Gbps, and 10 Kbps is 0.01 Mbps."
+ },
+ {
+  "q": "Which of the following is NOT a unit of throughput?",
+  "correct": [
+   "GB"
+  ],
+  "wrong": [
+   "Gbps",
+   "Mbps",
+   "Kbps"
+  ],
+  "ex": "GB (gigabyte) measures storage capacity. Gbps, Mbps, and Kbps measure data transfer speed."
+ },
+ {
+  "q": "An ISP advertises \"up to 500 Mbps,\" but a user consistently gets about 450 Mbps over a wired connection.\nWhich of the following BEST describes this result?",
+  "correct": [
+   "This is normal; overhead lowers real throughput"
+  ],
+  "wrong": [
+   "The ISP is delivering 10 times too little",
+   "The user's drive is too small for the plan",
+   "The CPU must be replaced to reach 500"
+  ],
+  "ex": "Real-world throughput is usually a bit below the advertised maximum because of protocol overhead and network conditions. 450 Mbps is close to the rated speed."
+ },
+ {
+  "q": "How many bits are transferred each second on a 1 Mbps connection?",
+  "correct": [
+   "1,000,000"
+  ],
+  "wrong": [
+   "1,000",
+   "1,024",
+   "8,000,000"
+  ],
+  "ex": "Mega means million, so 1 Mbps is 1,000,000 bits per second."
+ },
+ {
+  "q": "A video streaming service recommends 25 Mbps for 4K streaming. A household has a 100 Mbps connection.\nHow many 4K streams could the connection support at the same time, at most?",
+  "correct": [
+   "4"
+  ],
+  "wrong": [
+   "25",
+   "2",
+   "100"
+  ],
+  "ex": "100 Mbps ÷ 25 Mbps = 4 streams, assuming nothing else is using the connection."
+ },
+ {
+  "q": "Which of the following describes a terabit per second?",
+  "correct": [
+   "1,000 Gbps"
+  ],
+  "wrong": [
+   "1,000 Mbps",
+   "1,000 Kbps",
+   "1,000 bps"
+  ],
+  "ex": "A terabit per second (Tbps) equals 1,000 gigabits per second."
+ },
+ {
+  "q": "A school's network administrator is planning a link between two buildings that must carry 5 Gbps of traffic.\nWhich of the following link speeds is the MINIMUM that would meet the need?",
+  "correct": [
+   "10 Gbps"
+  ],
+  "wrong": [
+   "1 Gbps",
+   "100 Mbps",
+   "500 Mbps"
+  ],
+  "ex": "A 10 Gbps link can carry 5 Gbps of traffic. 1 Gbps, 500 Mbps, and 100 Mbps are all too slow."
+ },
+ {
+  "q": "A technician is reviewing measurements in a network report.\nWhich of the following describe throughput? (Choose two.)",
+  "correct": [
+   "750 Mbps",
+   "40 Gbps"
+  ],
+  "wrong": [
+   "2 TB",
+   "3.2 GHz",
+   "1920 × 1080"
+  ],
+  "ex": "Mbps and Gbps measure data transfer speed, which is throughput. 2 TB is storage, 3.2 GHz is processor speed, and 1920 × 1080 is a screen resolution."
+ },
+ {
+  "q": "A connection rated at 8 Mbps can transfer about how many megabytes per second?",
+  "correct": [
+   "1"
+  ],
+  "wrong": [
+   "8",
+   "64",
+   "0.1"
+  ],
+  "ex": "Divide bits by 8 to get bytes: 8 Mbps ÷ 8 = 1 MBps."
+ },
+ {
+  "q": "A user compares two plans: Plan A is 0.5 Gbps and Plan B is 400 Mbps.\nWhich plan is faster?",
+  "correct": [
+   "Plan A, at 500 Mbps, is faster"
+  ],
+  "wrong": [
+   "Plan B, at 400 Mbps",
+   "Both plans are equal",
+   "Plan B, at 4 Gbps"
+  ],
+  "ex": "0.5 Gbps is 500 Mbps, which is faster than 400 Mbps."
+ },
+ {
+  "q": "Which of the following is MOST likely measured in Kbps today?",
+  "correct": [
+   "A low-bandwidth IoT sensor link"
+  ],
+  "wrong": [
+   "A data center backbone link",
+   "A home fiber connection",
+   "A 4K movie stream to a smart TV in a home"
+  ],
+  "ex": "Small sensors may send data at only a few Kbps. Backbones use Gbps or Tbps, and fiber and 4K streams use Mbps or more."
+ },
+ {
+  "q": "A photographer uploads 500 MB of photos at 50 Mbps.\nAbout how long will the upload take under ideal conditions?",
+  "correct": [
+   "About 80 seconds"
+  ],
+  "wrong": [
+   "About 10 seconds",
+   "About 8 minutes",
+   "About 1 second"
+  ],
+  "ex": "500 MB = 4,000 megabits. At 50 Mbps, that takes 80 seconds."
+ },
+ {
+  "q": "Which of the following is TRUE about the units Mbps and MBps?",
+  "correct": [
+   "MBps is 8 times larger than Mbps, since 8 bits make a byte"
+  ],
+  "wrong": [
+   "Mbps is 8 times larger than megabytes per second",
+   "They are always the same value",
+   "MBps measures storage capacity only"
+  ],
+  "ex": "MBps is megabytes per second and Mbps is megabits per second. A byte is 8 bits, so 1 MBps = 8 Mbps."
+ },
+ {
+  "q": "An office has a 100 Mbps connection. The owner says a file of 100 MB should download in one second.\nWhy is the owner MOST likely wrong?",
+  "correct": [
+   "100 MB is 800 megabits, so it takes about 8 seconds"
+  ],
+  "wrong": [
+   "100 MB is 100 megabits, so it's correct",
+   "100 MB is 1 megabit, so it's even faster",
+   "Downloads are measured in gigahertz instead of bits"
+  ],
+  "ex": "100 megabytes is 800 megabits, which takes about 8 seconds at 100 Mbps."
+ },
+ {
+  "q": "A student is learning about units of measure.\nWhich of the following are units of throughput? (Choose two.)",
+  "correct": [
+   "Kbps",
+   "Tbps"
+  ],
+  "wrong": [
+   "KB",
+   "TB",
+   "Hertz"
+  ],
+  "ex": "Kbps and Tbps are bits per second, which measure throughput. KB and TB measure storage, and hertz measures frequency."
+ },
+ {
+  "q": "Which of the following equals 1,000,000 Kbps?",
+  "correct": [
+   "1 Gbps"
+  ],
+  "wrong": [
+   "1 Mbps",
+   "1 Tbps",
+   "10 Gbps"
+  ],
+  "ex": "1,000 Kbps = 1 Mbps, and 1,000 Mbps = 1 Gbps, so 1,000,000 Kbps = 1 Gbps."
+ },
+ {
+  "q": "A gamer notices downloads go faster on a wired connection than on Wi-Fi in the same room.\nWhich measure would BEST show this difference?",
+  "correct": [
+   "Throughput in Mbps"
+  ],
+  "wrong": [
+   "Storage in GB",
+   "Clock speed in GHz",
+   "Resolution in pixels"
+  ],
+  "ex": "A speed test that shows throughput in Mbps would show how much faster the wired connection is."
+ },
+ {
+  "q": "Which of the following prefixes means \"one billion\" when describing network speed?",
+  "correct": [
+   "Giga"
+  ],
+  "wrong": [
+   "Mega",
+   "Kilo",
+   "Tera"
+  ],
+  "ex": "Giga means billion, so 1 Gbps is one billion bits per second. Mega is million, kilo is thousand, and tera is trillion."
+ },
+ {
+  "q": "A company's two data centers are connected by a 400 Gbps link.\nWhich of the following is another way to write this speed?",
+  "correct": [
+   "0.4 Tbps"
+  ],
+  "wrong": [
+   "4 Tbps",
+   "40 Tbps",
+   "400 Tbps"
+  ],
+  "ex": "1 Tbps = 1,000 Gbps, so 400 Gbps = 0.4 Tbps."
+ },
+ {
+  "q": "Which of the following is the BEST unit to describe a 10 billion bits per second link?",
+  "correct": [
+   "10 Gbps"
+  ],
+  "wrong": [
+   "10 Mbps",
+   "10 GB",
+   "10 GHz"
+  ],
+  "ex": "10 billion bits per second is 10 Gbps. 10 GB is storage, and 10 GHz is frequency."
+ },
+ {
+  "q": "A user is choosing between a 25 Mbps DSL plan and a 300 Mbps cable plan for working from home with frequent large uploads and downloads.\nWhich of the following BEST describes the difference?",
+  "correct": [
+   "The cable plan offers 12 times the DSL throughput"
+  ],
+  "wrong": [
+   "The DSL plan offers 12 times the throughput",
+   "Both plans offer the same throughput to users",
+   "The cable plan offers 300 times the throughput"
+  ],
+  "ex": "300 ÷ 25 = 12, so the cable plan's download speed is 12 times higher. Upload speeds should be checked separately."
+ },
+ {
+  "q": "A technician is explaining why speed tests often show less than an advertised speed.\nWhich of the following factors can reduce measured throughput? (Choose two.)",
+  "correct": [
+   "Wireless interference",
+   "Other devices using the connection"
+  ],
+  "wrong": [
+   "A larger-capacity internal storage drive",
+   "A higher-resolution monitor",
+   "A newer keyboard"
+  ],
+  "ex": "Interference and other devices sharing the connection both reduce measured throughput. Storage size, monitors, and keyboards don't affect network speed."
+ },
+ {
+  "q": "How many Mbps are in 0.25 Gbps?",
+  "correct": [
+   "250"
+  ],
+  "wrong": [
+   "25",
+   "2,500",
+   "0.25"
+  ],
+  "ex": "1 Gbps = 1,000 Mbps, so 0.25 Gbps = 250 Mbps."
+ },
+ {
+  "q": "A teacher streams a lesson that needs 5 Mbps to 30 students in separate rooms over the school's 100 Mbps link.\nWhich of the following is TRUE?",
+  "correct": [
+   "The streams need 150 Mbps, so the link is too slow"
+  ],
+  "wrong": [
+   "The streams need 50 Mbps, so the link has room",
+   "The streams need 5 Mbps total, so the link has room",
+   "The streams need 3 Gbps, so the link is too slow"
+  ],
+  "ex": "30 × 5 Mbps = 150 Mbps, which exceeds the 100 Mbps link."
+ },
+ {
+  "q": "Which of the following is the SLOWEST speed?",
+  "correct": [
+   "750 Kbps"
+  ],
+  "wrong": [
+   "1 Mbps",
+   "0.5 Gbps",
+   "5 Mbps"
+  ],
+  "ex": "750 Kbps is 0.75 Mbps, which is slower than 1 Mbps, 5 Mbps, and 0.5 Gbps (500 Mbps)."
+ },
+ {
+  "q": "A remote employee needs to upload large design files every day. His plan is 500 Mbps download and 20 Mbps upload.\nWhich of the following BEST describes his situation?",
+  "correct": [
+   "Uploads will be much slower than his downloads"
+  ],
+  "wrong": [
+   "Uploads and downloads will run at the same speed",
+   "Uploads will be faster because files are large",
+   "Upload speed doesn't affect sending files at all"
+  ],
+  "ex": "His upload throughput is 20 Mbps, only 1/25 of the download speed, so sending large files will take much longer. Upload speed is what matters when sending files."
+ }
+]

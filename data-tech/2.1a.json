@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A field sales rep needs one device to make calls, check email, use maps, and take photos of customer sites while traveling.\nWhich of the following devices BEST meets these needs?",
+  "correct": [
+   "Smartphone"
+  ],
+  "wrong": [
+   "Desktop workstation with dual monitors",
+   "E-reader with a black-and-white screen",
+   "Rack-mounted server in the data center"
+  ],
+  "ex": "A smartphone combines calling, email, GPS navigation, and a camera in one portable device. The other choices aren't portable or can't do all of these tasks."
+ },
+ {
+  "q": "Which of the following BEST describes a smartphone?",
+  "correct": [
+   "A mobile phone that can also run many apps"
+  ],
+  "wrong": [
+   "A device used only for reading e-books",
+   "A stationary computer for heavy design work",
+   "A server that shares files on a network"
+  ],
+  "ex": "A smartphone is a mobile phone with a full operating system that runs apps, browses the web, and uses cellular and Wi-Fi networks."
+ },
+ {
+  "q": "A delivery driver's phone shows his location on a map even when he is far from any Wi-Fi network.\nWhich of the following smartphone features makes this possible?",
+  "correct": [
+   "GPS"
+  ],
+  "wrong": [
+   "NFC",
+   "Bluetooth headset pairing",
+   "The phone's ambient light sensor"
+  ],
+  "ex": "GPS receives signals from satellites to determine the phone's location anywhere with a clear view of the sky. NFC and Bluetooth are short-range, and the light sensor adjusts brightness."
+ },
+ {
+  "q": "A new employee asks which connections a typical smartphone uses.\nWhich of the following are common smartphone network connections? (Choose two.)",
+  "correct": [
+   "Cellular",
+   "Wi-Fi"
+  ],
+  "wrong": [
+   "Fiber optic SFP port",
+   "VGA display connector",
+   "RJ45 Ethernet jack"
+  ],
+  "ex": "Smartphones connect through cellular networks and Wi-Fi. Fiber SFP ports, VGA connectors, and RJ45 jacks are found on computers and network equipment, not phones."
+ },
+ {
+  "q": "A manager wants her laptop to get internet access through her smartphone while she is at an airport with no Wi-Fi.\nWhich of the following smartphone features should she use?",
+  "correct": [
+   "Mobile hotspot"
+  ],
+  "wrong": [
+   "Airplane mode",
+   "Screen mirroring to a TV",
+   "Do Not Disturb scheduling"
+  ],
+  "ex": "A mobile hotspot shares the phone's cellular data connection with other devices. Airplane mode turns off the radios, and mirroring and Do Not Disturb don't share internet access."
+ },
+ {
+  "q": "Which of the following is the PRIMARY way a smartphone connects to a mobile carrier's network?",
+  "correct": [
+   "Cellular radio"
+  ],
+  "wrong": [
+   "Ethernet cable",
+   "Optical disc drive",
+   "HDMI display port"
+  ],
+  "ex": "Smartphones use a cellular radio to connect to the carrier's network for calls, texts, and mobile data."
+ },
+ {
+  "q": "A user's phone screen rotates when she turns the phone sideways to watch a video.\nWhich of the following components detects the change in position?",
+  "correct": [
+   "Accelerometer"
+  ],
+  "wrong": [
+   "Cellular modem",
+   "Fingerprint reader",
+   "Storage controller chip"
+  ],
+  "ex": "The accelerometer (often with a gyroscope) senses movement and orientation, so the phone knows when to rotate the screen."
+ },
+ {
+  "q": "A company wants employees to use their own smartphones for work email but needs to protect company data on them.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Mobile device management"
+  ],
+  "wrong": [
+   "Turning off all phone passcodes",
+   "Sharing one phone among all staff",
+   "Allowing any app from any website"
+  ],
+  "ex": "Mobile device management (MDM) lets the company enforce passcodes, encryption, and remote wipe for work data on personal phones."
+ },
+ {
+  "q": "Which of the following smartphone features allows tap-to-pay at a store's checkout terminal?",
+  "correct": [
+   "NFC"
+  ],
+  "wrong": [
+   "GPS",
+   "LTE",
+   "USB-C"
+  ],
+  "ex": "Near-field communication (NFC) works at very short range and is used for contactless payments. GPS is for location, LTE is cellular data, and USB-C is a wired port."
+ },
+ {
+  "q": "A school is deciding whether to let students bring smartphones on field trips for learning activities.\nWhich of the following smartphone capabilities would be MOST useful for recording observations? (Choose two.)",
+  "correct": [
+   "Built-in camera",
+   "Voice recorder app"
+  ],
+  "wrong": [
+   "Ethernet port",
+   "Optical disc drive",
+   "Internal power supply fan"
+  ],
+  "ex": "The camera and voice recorder let students capture photos, video, and audio notes. Smartphones don't have Ethernet ports, disc drives, or cooling fans."
+ },
+ {
+  "q": "A user's phone battery drains by noon every day. She has GPS, Bluetooth, and Wi-Fi on, and the screen at full brightness.\nWhich of the following is the BEST first step to extend battery life?",
+  "correct": [
+   "Lower the screen brightness and shorten timeouts"
+  ],
+  "wrong": [
+   "Replace the phone's SIM card with a new one",
+   "Install a larger storage card in the phone",
+   "Increase the screen timeout to 30 minutes"
+  ],
+  "ex": "The screen is one of the biggest power users, so lowering brightness is a simple first step. Turning off unused radios also helps. A longer timeout would use more power."
+ },
+ {
+  "q": "Which of the following identifies a smartphone's subscriber account on a cellular network?",
+  "correct": [
+   "SIM card"
+  ],
+  "wrong": [
+   "HDMI cable",
+   "Wi-Fi password",
+   "Screen protector"
+  ],
+  "ex": "The SIM (or eSIM) stores the subscriber identity that connects the phone to the carrier's account."
+ },
+ {
+  "q": "An employee travels abroad and wants to avoid unexpected data roaming charges but still use hotel Wi-Fi.\nWhich of the following should she do?",
+  "correct": [
+   "Turn off cellular data"
+  ],
+  "wrong": [
+   "Turn on mobile hotspot",
+   "Turn off Wi-Fi entirely",
+   "Remove the phone's battery"
+  ],
+  "ex": "Turning off cellular data (or roaming) stops mobile data use while still allowing Wi-Fi connections."
+ },
+ {
+  "q": "A smartphone user wants to listen to music on wireless earbuds.\nWhich of the following wireless technologies will the phone MOST likely use?",
+  "correct": [
+   "Bluetooth"
+  ],
+  "wrong": [
+   "NFC",
+   "GPS",
+   "Infrared remote"
+  ],
+  "ex": "Bluetooth connects phones to wireless audio devices over short distances. NFC is for very short-range taps, and GPS is for location."
+ },
+ {
+  "q": "Which of the following is an advantage of a smartphone compared with a laptop?",
+  "correct": [
+   "Greater portability"
+  ],
+  "wrong": [
+   "Larger screen for long documents",
+   "More powerful processing for 3D work",
+   "Full-size keyboard for heavy typing"
+  ],
+  "ex": "Smartphones are small and easy to carry everywhere. Laptops have larger screens, more processing power, and full keyboards."
+ },
+ {
+  "q": "A help desk technician is securing a manager's new smartphone.\nWhich of the following are good security settings? (Choose two.)",
+  "correct": [
+   "A strong screen lock",
+   "Automatic updates"
+  ],
+  "wrong": [
+   "Disabling encryption",
+   "Installing apps from unknown sites",
+   "Sharing the passcode with coworkers"
+  ],
+  "ex": "A strong screen lock and automatic updates protect the phone. Disabling encryption, installing unknown apps, and sharing the passcode increase risk."
+ },
+ {
+  "q": "A user drops her phone in a lake and can't recover it. She is worried about her photos and contacts.\nWhich of the following would have BEST protected this data?",
+  "correct": [
+   "A cloud backup of the phone's data"
+  ],
+  "wrong": [
+   "A screen lock passcode",
+   "A thicker phone case",
+   "A faster processor"
+  ],
+  "ex": "Cloud backup keeps copies of photos and contacts off the phone, so they can be restored to a new device."
+ },
+ {
+  "q": "Which of the following operating systems is commonly used on smartphones?",
+  "correct": [
+   "Android"
+  ],
+  "wrong": [
+   "Windows Server",
+   "macOS Server tools",
+   "Linux desktop distribution"
+  ],
+  "ex": "Android and iOS are the most common smartphone operating systems. Windows Server is a server OS."
+ },
+ {
+  "q": "A hospital wants nurses to scan patient wristband barcodes with a device they can carry in a pocket.\nWhich device type BEST fits this need?",
+  "correct": [
+   "Smartphone"
+  ],
+  "wrong": [
+   "Desktop workstation",
+   "Gaming console",
+   "Tower server"
+  ],
+  "ex": "A smartphone (or a rugged smartphone-like device) is pocket-sized and can scan barcodes with its camera or an attached scanner."
+ },
+ {
+  "q": "A user's smartphone shows \"No Service\" in a basement office, but Wi-Fi works fine there.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A weak cellular signal in the basement"
+  ],
+  "wrong": [
+   "A failed Wi-Fi adapter",
+   "A full storage drive",
+   "An expired app license"
+  ],
+  "ex": "Basements often block cellular signals. Wi-Fi works, so the phone itself is fine. Wi-Fi calling can help in this situation."
+ },
+ {
+  "q": "Which of the following is a typical way to add a work app to a company-managed smartphone?",
+  "correct": [
+   "From an approved app store"
+  ],
+  "wrong": [
+   "From any file-sharing website",
+   "From an email attachment link",
+   "From an unknown USB drive"
+  ],
+  "ex": "Approved app stores, or apps pushed through MDM, reduce the risk of installing malicious software."
+ },
+ {
+  "q": "A company is choosing smartphones for warehouse staff who work in a dusty, wet environment.\nWhich of the following features should the company look for? (Choose two.)",
+  "correct": [
+   "Rugged, drop-resistant design",
+   "High IP dust and water rating"
+  ],
+  "wrong": [
+   "A glass back without a case",
+   "The thinnest possible frame",
+   "A removable optical disc drive bay"
+  ],
+  "ex": "Rugged designs and a high IP (ingress protection) rating help phones survive drops, dust, and water."
+ },
+ {
+  "q": "A traveler's smartphone is lost at an airport. It contains company email.\nWhich of the following should IT do FIRST?",
+  "correct": [
+   "Remotely lock or wipe the phone"
+  ],
+  "wrong": [
+   "Wait a week to see if it's returned",
+   "Post the phone's passcode online",
+   "Disable the user's desktop computer"
+  ],
+  "ex": "Remote lock or wipe protects the company data on the lost phone. Waiting gives an attacker time to access it."
+ },
+ {
+  "q": "Which of the following describes a smartphone's touchscreen?",
+  "correct": [
+   "Both an input and output device"
+  ],
+  "wrong": [
+   "Only an input device, never output",
+   "Only a storage device",
+   "Only a network device"
+  ],
+  "ex": "A touchscreen displays content (output) and accepts touch (input)."
+ },
+ {
+  "q": "A user wants to make calls over Wi-Fi in a building where cellular service is poor.\nWhich of the following phone features should she turn on?",
+  "correct": [
+   "Wi-Fi calling"
+  ],
+  "wrong": [
+   "Airplane mode only",
+   "Mobile hotspot",
+   "Battery saver mode"
+  ],
+  "ex": "Wi-Fi calling routes calls over a Wi-Fi network when cellular coverage is weak."
+ },
+ {
+  "q": "A student's smartphone is running slowly and shows a \"Storage almost full\" warning.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Remove unused apps"
+  ],
+  "wrong": [
+   "Turn on airplane mode",
+   "Clear the browser history",
+   "Restart the phone every week"
+  ],
+  "ex": "Freeing storage space by deleting unused apps and large files helps the phone run normally again."
+ },
+ {
+  "q": "Which of the following BEST describes biometric unlocking on a smartphone?",
+  "correct": [
+   "Using a fingerprint or face to unlock"
+  ],
+  "wrong": [
+   "Using a four-digit numeric code to unlock",
+   "Using a pattern drawn on the screen",
+   "Using a long typed password to unlock"
+  ],
+  "ex": "Biometric unlocking uses a physical characteristic, such as a fingerprint or face. PINs, patterns, and passwords are knowledge-based."
+ },
+ {
+  "q": "A manager asks how her smartphone can stay in sync with her work laptop.\nWhich of the following services commonly keep data in sync between devices? (Choose two.)",
+  "correct": [
+   "Cloud email accounts",
+   "Cloud file storage apps"
+  ],
+  "wrong": [
+   "The phone's flashlight",
+   "The phone's vibration motor",
+   "The phone's SIM tray"
+  ],
+  "ex": "Cloud email and file storage keep messages and files the same on every device. The flashlight, vibration motor, and SIM tray don't sync data."
+ },
+ {
+  "q": "An employee asks why his company smartphone installs updates automatically overnight.\nWhich of the following is the BEST explanation?",
+  "correct": [
+   "Updates fix security problems and software bugs"
+  ],
+  "wrong": [
+   "Updates delete all of the user's photos",
+   "Updates slow the phone down on purpose",
+   "Updates only change the wallpaper and icons"
+  ],
+  "ex": "Updates patch security vulnerabilities and fix bugs. Installing them overnight avoids interrupting work."
+ },
+ {
+  "q": "Which of the following is a common physical port on modern smartphones for charging and data?",
+  "correct": [
+   "USB-C"
+  ],
+  "wrong": [
+   "VGA",
+   "RJ-45 Ethernet",
+   "DVI"
+  ],
+  "ex": "Many modern smartphones use USB-C for charging and data. VGA and DVI are video ports, and RJ45 is for Ethernet."
+ },
+ {
+  "q": "A real estate agent wants to show clients a home's photos on a large TV from her smartphone.\nWhich of the following features would she MOST likely use?",
+  "correct": [
+   "Screen casting"
+  ],
+  "wrong": [
+   "Airplane mode",
+   "NFC payments",
+   "A SIM card swap"
+  ],
+  "ex": "Screen casting or mirroring sends the phone's display wirelessly to a compatible TV or streaming device."
+ },
+ {
+  "q": "A technician notices a company phone has many apps that request access to contacts, location, and the microphone.\nWhich of the following should the technician recommend?",
+  "correct": [
+   "Review and limit app permissions"
+  ],
+  "wrong": [
+   "Grant every app full permissions",
+   "Turn off the phone's screen lock",
+   "Delete the phone's operating system"
+  ],
+  "ex": "Limiting app permissions to what each app needs protects the user's privacy and company data."
+ },
+ {
+  "q": "Which of the following is MOST likely to drain a smartphone's battery quickly?",
+  "correct": [
+   "Streaming video for hours at full screen brightness"
+  ],
+  "wrong": [
+   "Leaving the phone locked overnight at home",
+   "Turning on airplane mode during long flights",
+   "Using dark mode in a dim room"
+  ],
+  "ex": "Video streaming keeps the screen, processor, and radios busy, which uses a lot of battery."
+ },
+ {
+  "q": "A sales team wants to accept card payments at trade shows using smartphones.\nWhich of the following would MOST likely be needed? (Choose two.)",
+  "correct": [
+   "A payment app",
+   "A card reader or NFC support"
+  ],
+  "wrong": [
+   "A tower server set up at the booth",
+   "A VGA projector cable",
+   "A desktop sound card"
+  ],
+  "ex": "A payment app plus a card reader or NFC tap-to-pay lets smartphones accept card payments."
+ },
+ {
+  "q": "A user reports her smartphone gets hot and the battery is swollen, pushing up the screen.\nWhich of the following should she do?",
+  "correct": [
+   "Stop using it and get it serviced"
+  ],
+  "wrong": [
+   "Keep charging it overnight as usual",
+   "Press the screen back down firmly",
+   "Put it in a freezer to cool it down"
+  ],
+  "ex": "A swollen battery is a safety hazard. She should stop using and charging the phone and have it serviced or replaced."
+ },
+ {
+  "q": "Which of the following describes an eSIM?",
+  "correct": [
+   "A digital SIM built into the phone"
+  ],
+  "wrong": [
+   "A SIM card for e-readers only",
+   "An external storage card for photos",
+   "A Bluetooth accessory for calls"
+  ],
+  "ex": "An eSIM is a SIM built into the phone that can be set up digitally instead of inserting a physical card."
+ },
+ {
+  "q": "A teacher wants to scan a printed handout into a PDF using only her smartphone.\nWhich of the following smartphone features makes this possible?",
+  "correct": [
+   "The camera with a scanning app"
+  ],
+  "wrong": [
+   "The cellular radio and SIM card",
+   "The vibration motor and speaker",
+   "The ambient light sensor alone"
+  ],
+  "ex": "Scanning apps use the phone's camera to capture documents and save them as PDFs."
+ },
+ {
+  "q": "An IT manager is comparing smartphones and tablets for staff who mainly make calls and send short messages on the go.\nWhich of the following is the BEST choice?",
+  "correct": [
+   "Smartphones"
+  ],
+  "wrong": [
+   "Large tablets",
+   "Workstations",
+   "Servers"
+  ],
+  "ex": "Smartphones are designed for calls and messaging and fit in a pocket. Tablets are larger and often lack cellular calling."
+ },
+ {
+  "q": "Which of the following is a smartphone sensor that adjusts screen brightness automatically?",
+  "correct": [
+   "Ambient light sensor"
+  ],
+  "wrong": [
+   "GPS receiver",
+   "NFC chip",
+   "Cellular radio antenna"
+  ],
+  "ex": "The ambient light sensor measures surrounding light and adjusts screen brightness to match."
+ },
+ {
+  "q": "A traveler wants to use her smartphone safely on public Wi-Fi at a coffee shop.\nWhich of the following are good practices? (Choose two.)",
+  "correct": [
+   "Use a VPN app",
+   "Use HTTPS websites"
+  ],
+  "wrong": [
+   "Share files with everyone nearby",
+   "Turn off the screen lock",
+   "Accept every pop-up prompt"
+  ],
+  "ex": "A VPN and HTTPS encrypt traffic on untrusted networks. Sharing files openly, removing the lock, and accepting prompts increase risk."
+ },
+ {
+  "q": "A user wants her smartphone to connect automatically to her car's audio system for hands-free calls.\nWhich technology does this MOST commonly use?",
+  "correct": [
+   "Bluetooth"
+  ],
+  "wrong": [
+   "NFC only",
+   "Fiber optics",
+   "Infrared"
+  ],
+  "ex": "Bluetooth pairing is the common way phones connect to car audio systems for hands-free calls and music."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of a smartphone's app store?",
+  "correct": [
+   "A trusted source for installing and updating apps"
+  ],
+  "wrong": [
+   "A place to store the phone's battery",
+   "A cloud backup for system files only",
+   "A tool for changing the phone's SIM"
+  ],
+  "ex": "App stores provide a central, vetted source for downloading and updating apps."
+ },
+ {
+  "q": "An employee says her smartphone can't connect to the office Wi-Fi, but coworkers' phones connect fine. Airplane mode is off.\nWhich of the following should a technician check FIRST?",
+  "correct": [
+   "Whether Wi-Fi is turned on"
+  ],
+  "wrong": [
+   "Whether the office router has failed",
+   "Whether the cellular carrier is down",
+   "Whether the phone's camera works"
+  ],
+  "ex": "Questioning the obvious, the technician should check that Wi-Fi is turned on. Coworkers connect, so the router is working."
+ },
+ {
+  "q": "A small business owner wants to accept customer calls on a smartphone and still have them ring when she is in a meeting with Do Not Disturb on.\nWhich of the following should she configure?",
+  "correct": [
+   "Do Not Disturb exceptions"
+  ],
+  "wrong": [
+   "Airplane mode for meetings",
+   "Silent mode for all calls",
+   "A new SIM card for each call"
+  ],
+  "ex": "Do Not Disturb exceptions allow calls from chosen contacts to ring through."
+ },
+ {
+  "q": "Which of the following is an example of a smartphone peripheral?",
+  "correct": [
+   "Wireless earbuds"
+  ],
+  "wrong": [
+   "A UPS",
+   "A RAID card",
+   "A PCIe slot"
+  ],
+  "ex": "Wireless earbuds connect to smartphones. A rack UPS, RAID card, and PCIe slot belong to servers and desktops."
+ },
+ {
+  "q": "A technician is helping a user move to a new smartphone.\nWhich of the following should be done before the old phone is recycled? (Choose two.)",
+  "correct": [
+   "Back up the user's data",
+   "Factory reset the old phone"
+  ],
+  "wrong": [
+   "Leave the user's accounts signed in",
+   "Keep the SIM card inside the old phone",
+   "Write the passcode on the old phone"
+  ],
+  "ex": "Backing up data protects it, and a factory reset removes personal data before recycling. Leaving accounts signed in or writing down the passcode is a security risk."
+ },
+ {
+  "q": "A user's smartphone warns that an app \"wants to access your location at all times.\"\nWhich of the following is the BEST choice if the app only needs location while in use?",
+  "correct": [
+   "Allow only while using the app"
+  ],
+  "wrong": [
+   "Allow all the time, always",
+   "Uninstall the operating system",
+   "Turn off the phone's screen lock"
+  ],
+  "ex": "Allowing location only while the app is in use limits tracking and protects privacy."
+ },
+ {
+  "q": "Which of the following describes why smartphones are considered mobile devices?",
+  "correct": [
+   "They are small and run on batteries"
+  ],
+  "wrong": [
+   "They require a constant wired power connection",
+   "They must be mounted in a server rack",
+   "They work only when plugged into a monitor"
+  ],
+  "ex": "Smartphones are portable, battery-powered devices that work anywhere there is a signal."
+ },
+ {
+  "q": "A technician is setting up a new company smartphone that will be used by field inspectors to fill in forms and upload photos.\nWhich of the following would MOST likely be installed?",
+  "correct": [
+   "A mobile forms app"
+  ],
+  "wrong": [
+   "A server operating system",
+   "A desktop CAD suite",
+   "A gaming console emulator"
+  ],
+  "ex": "A mobile forms app lets inspectors fill in forms and attach photos from the field."
+ },
+ {
+  "q": "A user wants her smartphone to stop showing message previews on the lock screen so others can't read them.\nWhich of the following settings should she change?",
+  "correct": [
+   "The notification settings for the lock screen"
+  ],
+  "wrong": [
+   "The cellular network mode on the phone",
+   "The Bluetooth device name on the phone",
+   "The camera resolution setting on the phone"
+  ],
+  "ex": "Notification settings control whether message content appears on the lock screen. Hiding previews protects privacy."
+ }
+]

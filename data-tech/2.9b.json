@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following lists Wi-Fi standards from oldest to newest?",
+  "correct": [
+   "802.11b, 802.11g, 802.11n, 802.11ac, 802.11ax"
+  ],
+  "wrong": [
+   "802.11ax, 802.11ac, 802.11n, 802.11g, 802.11b",
+   "802.11n, 802.11b, 802.11ax, 802.11g, 802.11ac",
+   "802.11g, 802.11ax, 802.11b, 802.11ac, 802.11n"
+  ],
+  "ex": "The order is 802.11b (1999), 802.11g (2003), 802.11n (2009), 802.11ac (2013), and 802.11ax (2019)."
+ },
+ {
+  "q": "Which of the following describes 802.11b?",
+  "correct": [
+   "An old 2.4 GHz standard up to 11 Mbps"
+  ],
+  "wrong": [
+   "A modern 6 GHz standard up to 9.6 Gbps",
+   "A 5 GHz-only standard up to 3.5 Gbps",
+   "A dual-band standard up to 600 Mbps"
+  ],
+  "ex": "802.11b was an early 2.4 GHz standard with a top speed of 11 Mbps."
+ },
+ {
+  "q": "Which of the following describes 802.11g?",
+  "correct": [
+   "A 2.4 GHz standard up to 54 Mbps"
+  ],
+  "wrong": [
+   "A 6 GHz standard up to 9.6 Gbps",
+   "A 5 GHz standard up to 3.5 Gbps",
+   "A dual-band standard up to 600 Mbps"
+  ],
+  "ex": "802.11g used 2.4 GHz at up to 54 Mbps and was backward compatible with 802.11b."
+ },
+ {
+  "q": "Which of the following describes 802.11a?",
+  "correct": [
+   "An early 5 GHz standard up to 54 Mbps"
+  ],
+  "wrong": [
+   "An early 2.4 GHz standard up to 11 Mbps",
+   "A modern 6 GHz standard up to 9.6 Gbps",
+   "A dual-band standard up to 600 Mbps"
+  ],
+  "ex": "802.11a was an early 5 GHz standard with up to 54 Mbps."
+ },
+ {
+  "q": "A warehouse still uses handheld scanners that support only 802.11b/g. The company is replacing its APs.\nWhich requirement should the new APs meet?",
+  "correct": [
+   "Support 2.4 GHz legacy clients"
+  ],
+  "wrong": [
+   "Support only 6 GHz connections",
+   "Support 5 GHz only with no 2.4",
+   "Support only wired connections"
+  ],
+  "ex": "802.11b/g devices need 2.4 GHz support on the AP."
+ },
+ {
+  "q": "A technician is comparing older and newer Wi-Fi standards.\nWhich are improvements in newer standards? (Choose two.)",
+  "correct": [
+   "Higher maximum speeds",
+   "Better handling of many clients"
+  ],
+  "wrong": [
+   "Shorter battery life by design",
+   "Support for only one antenna",
+   "Removal of all security options"
+  ],
+  "ex": "Newer standards add speed and efficiency in crowded environments."
+ },
+ {
+  "q": "A home user's 2008 laptop connects at 54 Mbps to a new Wi-Fi 6 router, while her new phone connects at 1.2 Gbps.\nWhich BEST explains this?",
+  "correct": [
+   "The laptop supports only 802.11g"
+  ],
+  "wrong": [
+   "The router is using the wrong cable",
+   "The phone is closer to a microwave",
+   "The laptop has more antennas"
+  ],
+  "ex": "Each device connects at the highest standard it supports."
+ },
+ {
+  "q": "Which of the following is MOST likely a benefit of upgrading from 802.11n to 802.11ax?",
+  "correct": [
+   "Faster speeds and much more efficient use of airtime"
+  ],
+  "wrong": [
+   "Support for only the old 802.11b clients",
+   "Weaker security options for all of the clients",
+   "Removal of the 5 GHz band entirely"
+  ],
+  "ex": "Wi-Fi 6 improves speed and efficiency over Wi-Fi 4."
+ },
+ {
+  "q": "Which Wi-Fi security protocol is the newest and MOST secure?",
+  "correct": [
+   "WPA3"
+  ],
+  "wrong": [
+   "WPA2",
+   "WPA",
+   "WEP"
+  ],
+  "ex": "WPA3 is the newest. WEP is outdated and easily cracked."
+ },
+ {
+  "q": "An old printer only supports WEP security, and the office wants to use WPA3 on its Wi-Fi.\nWhich is the BEST approach?",
+  "correct": [
+   "Connect the printer by Ethernet"
+  ],
+  "wrong": [
+   "Set the whole network to WEP",
+   "Disable all Wi-Fi security",
+   "Share the WPA3 password with guests"
+  ],
+  "ex": "WEP is insecure, so the printer should use a wired connection instead of weakening the network."
+ },
+ {
+  "q": "A student is learning about Wi-Fi security history.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "WEP is outdated and insecure",
+   "WPA3 is newer than WPA2"
+  ],
+  "wrong": [
+   "WEP is more secure than WPA3",
+   "WPA2 came after WPA3",
+   "WPA3 has no encryption"
+  ],
+  "ex": "WEP is insecure, and WPA3 is the newest standard."
+ },
+ {
+  "q": "Which of the following describes Wi-Fi 6E?",
+  "correct": [
+   "Wi-Fi 6 extended into 6 GHz"
+  ],
+  "wrong": [
+   "Wi-Fi 4 with extra antennas",
+   "Wi-Fi 5 limited to 2.4 GHz",
+   "A wired Ethernet standard"
+  ],
+  "ex": "Wi-Fi 6E adds the 6 GHz band to Wi-Fi 6."
+ },
+ {
+  "q": "Which of the following describes Wi-Fi 7?",
+  "correct": [
+   "802.11be, after Wi-Fi 6E"
+  ],
+  "wrong": [
+   "The original 802.11b standard",
+   "A newer name for the 802.11g standard",
+   "A wired standard for long cable runs"
+  ],
+  "ex": "Wi-Fi 7 (802.11be) is the newer standard after Wi-Fi 6/6E."
+ },
+ {
+  "q": "A company has a mix of 802.11n, 802.11ac, and 802.11ax laptops and is buying new APs.\nWhich AP choice is BEST?",
+  "correct": [
+   "Wi-Fi 6 APs that also support legacy clients"
+  ],
+  "wrong": [
+   "802.11b APs for the maximum compatibility possible",
+   "802.11g APs to match the old printers",
+   "APs that support only the 6 GHz band"
+  ],
+  "ex": "Wi-Fi 6 APs are backward compatible while giving newer clients better speeds."
+ },
+ {
+  "q": "Which of the following BEST describes backward compatibility in Wi-Fi?",
+  "correct": [
+   "Newer APs can still serve older clients"
+  ],
+  "wrong": [
+   "Older APs give clients newer standard speeds",
+   "Newer clients can't use any older APs",
+   "Wi-Fi standards can't work together at all"
+  ],
+  "ex": "Newer APs support older standards at their original speeds."
+ },
+ {
+  "q": "A user buys a Wi-Fi 6 laptop but her home router is 802.11n.\nWhich speed standard will the connection MOST likely use?",
+  "correct": [
+   "802.11n"
+  ],
+  "wrong": [
+   "802.11ax",
+   "802.11ac",
+   "802.11be"
+  ],
+  "ex": "The connection uses the highest standard both devices support."
+ },
+ {
+  "q": "A technician is matching standards with bands.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "802.11b: 2.4 GHz",
+   "802.11ac: 5 GHz"
+  ],
+  "wrong": [
+   "802.11a: 2.4 GHz",
+   "802.11g: 5 GHz",
+   "802.11b: 6 GHz"
+  ],
+  "ex": "802.11b uses 2.4 GHz, and 802.11ac uses 5 GHz."
+ },
+ {
+  "q": "Which of the following standards supports both 2.4 GHz and 5 GHz?",
+  "correct": [
+   "802.11n"
+  ],
+  "wrong": [
+   "802.11b",
+   "802.11g",
+   "802.11a"
+  ],
+  "ex": "802.11n (Wi-Fi 4) works on both 2.4 and 5 GHz."
+ },
+ {
+  "q": "An admin disables 802.11b support on the company APs.\nWhich is the MOST likely benefit?",
+  "correct": [
+   "Better overall performance"
+  ],
+  "wrong": [
+   "Older devices connect faster",
+   "More WEP-only clients join",
+   "The APs use more power"
+  ],
+  "ex": "Legacy clients use more airtime. Disabling them can improve performance for others."
+ },
+ {
+  "q": "Which of the following is NOT a reason to retire older Wi-Fi standards?",
+  "correct": [
+   "They offer the newest speeds"
+  ],
+  "wrong": [
+   "They lack modern security",
+   "They slow mixed networks",
+   "They have lower maximum speeds"
+  ],
+  "ex": "Older standards are slower and less secure."
+ },
+ {
+  "q": "An office's old 802.11g APs can't keep up with video calls for 25 employees.\nWhich upgrade is BEST?",
+  "correct": [
+   "Replace with Wi-Fi 6 APs"
+  ],
+  "wrong": [
+   "Add more 802.11g APs",
+   "Switch to 802.11b APs",
+   "Use WEP for faster speeds"
+  ],
+  "ex": "Modern APs offer much more capacity and speed."
+ },
+ {
+  "q": "A school is planning a Wi-Fi refresh.\nWhich are good reasons to upgrade from 802.11n? (Choose two.)",
+  "correct": [
+   "More devices per room",
+   "Higher speeds needed"
+  ],
+  "wrong": [
+   "To use WEP security",
+   "To support fewer clients",
+   "To remove the 5 GHz band"
+  ],
+  "ex": "Upgrades handle more clients and higher speeds."
+ },
+ {
+  "q": "Which of the following describes the maximum speed of 802.11ac?",
+  "correct": [
+   "About 3.5 Gbps"
+  ],
+  "wrong": [
+   "About 11 Mbps",
+   "About 54 Mbps",
+   "About 600 Mbps total"
+  ],
+  "ex": "802.11ac Wave 2 can reach about 3.5 Gbps (up to 6.9 Gbps in theory)."
+ },
+ {
+  "q": "A user wants to know whether her phone supports Wi-Fi 6.\nWhich spec should she look for?",
+  "correct": [
+   "802.11ax"
+  ],
+  "wrong": [
+   "802.11ac",
+   "802.11n",
+   "802.11g"
+  ],
+  "ex": "Wi-Fi 6 is 802.11ax."
+ },
+ {
+  "q": "Which of the following describes MU-MIMO?",
+  "correct": [
+   "Sending data to several clients at the same time"
+  ],
+  "wrong": [
+   "Sending to one client at a time only",
+   "Encrypting all of the data with WEP",
+   "Using only the 2.4 GHz band's channels"
+  ],
+  "ex": "MU-MIMO lets an AP send to multiple clients at the same time. It arrived with 802.11ac Wave 2."
+ },
+ {
+  "q": "A family has many devices streaming at once, and the old router serves them one at a time.\nWhich feature in newer routers helps MOST?",
+  "correct": [
+   "MU-MIMO"
+  ],
+  "wrong": [
+   "WEP encryption",
+   "802.11b mode",
+   "A single antenna"
+  ],
+  "ex": "MU-MIMO serves multiple devices simultaneously."
+ },
+ {
+  "q": "A technician is listing Wi-Fi generation names.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Wi-Fi 5: 802.11ac",
+   "Wi-Fi 6: 802.11ax"
+  ],
+  "wrong": [
+   "Wi-Fi 5: 802.11n",
+   "Wi-Fi 4: 802.11ax",
+   "Wi-Fi 6: 802.11g"
+  ],
+  "ex": "Wi-Fi 5 is 802.11ac, and Wi-Fi 6 is 802.11ax."
+ },
+ {
+  "q": "Which of the following BEST describes why Wi-Fi generation numbers were introduced?",
+  "correct": [
+   "To make them easier to know"
+  ],
+  "wrong": [
+   "To make older devices slower",
+   "To remove older standards",
+   "To replace wired Ethernet"
+  ],
+  "ex": "Names like Wi-Fi 6 are simpler than 802.11ax."
+ },
+ {
+  "q": "A store's point-of-sale tablets only support 802.11ac. The IT team wants to set up a 6 GHz-only network.\nWhich problem will occur?",
+  "correct": [
+   "The tablets can't connect"
+  ],
+  "wrong": [
+   "The tablets connect faster",
+   "The network uses WEP only",
+   "The tablets switch to Ethernet"
+  ],
+  "ex": "802.11ac devices don't support 6 GHz."
+ },
+ {
+  "q": "Which Wi-Fi standards can use the 6 GHz band?",
+  "correct": [
+   "Wi-Fi 6E and Wi-Fi 7"
+  ],
+  "wrong": [
+   "Wi-Fi 4 and Wi-Fi 5",
+   "802.11b and 802.11g",
+   "802.11ac and 802.11n"
+  ],
+  "ex": "Only Wi-Fi 6E and newer support 6 GHz."
+ },
+ {
+  "q": "A technician is helping a business choose AP features.\nWhich features are found in newer standards? (Choose two.)",
+  "correct": [
+   "OFDMA",
+   "WPA3 support"
+  ],
+  "wrong": [
+   "WEP-only security",
+   "11 Mbps maximum speed",
+   "No 5 GHz support"
+  ],
+  "ex": "Newer APs offer OFDMA and WPA3."
+ },
+ {
+  "q": "An admin finds a forgotten 802.11b access point still running in a storage room with WEP.\nWhich is the BEST action?",
+  "correct": [
+   "Remove or replace it"
+  ],
+  "wrong": [
+   "Leave it as a backup network",
+   "Share its WEP key with staff",
+   "Connect more devices to it"
+  ],
+  "ex": "Outdated, insecure APs create security risks."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason older devices can't use the newest Wi-Fi?",
+  "correct": [
+   "Adapters lack newer standards"
+  ],
+  "wrong": [
+   "Their screens are too small",
+   "Their storage drives are too full",
+   "Their batteries are too big"
+  ],
+  "ex": "The Wi-Fi adapter determines supported standards."
+ },
+ {
+  "q": "A user wants an old desktop to use Wi-Fi 6 without replacing the whole PC.\nWhich is the BEST solution?",
+  "correct": [
+   "Install a Wi-Fi 6 adapter"
+  ],
+  "wrong": [
+   "Install a larger monitor",
+   "Install more system RAM",
+   "Install a newer graphics card"
+  ],
+  "ex": "A new Wi-Fi adapter adds support for newer standards."
+ },
+ {
+  "q": "Which of the following BEST describes WPA2?",
+  "correct": [
+   "An older, common standard"
+  ],
+  "wrong": [
+   "The newest Wi-Fi security standard",
+   "An insecure standard from the 1990s",
+   "A wired Ethernet security standard"
+  ],
+  "ex": "WPA2 is widely used but older than WPA3."
+ },
+ {
+  "q": "A student is ordering Wi-Fi security protocols.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "WEP came before WPA",
+   "WPA2 came before WPA3"
+  ],
+  "wrong": [
+   "WPA3 came before WEP",
+   "WPA came after WPA3",
+   "WEP is the newest protocol"
+  ],
+  "ex": "The order is WEP, WPA, WPA2, and WPA3."
+ },
+ {
+  "q": "A company needs IoT sensors to keep working, but they only support WPA2 while laptops support WPA3.\nWhich approach is BEST?",
+  "correct": [
+   "WPA3 transition or another SSID"
+  ],
+  "wrong": [
+   "Downgrade everything to WEP",
+   "Disable Wi-Fi security entirely",
+   "Remove all laptops from Wi-Fi"
+  ],
+  "ex": "Transition mode or a separate network keeps older devices working without lowering security for all."
+ },
+ {
+  "q": "Which of the following describes 802.11ac Wave 2?",
+  "correct": [
+   "An update adding MU-MIMO"
+  ],
+  "wrong": [
+   "The original 802.11b release",
+   "A 2.4 GHz-only standard",
+   "A WEP security update"
+  ],
+  "ex": "Wave 2 of 802.11ac added MU-MIMO and higher speeds."
+ },
+ {
+  "q": "A technician compares speed tests: 802.11g at 20 Mbps and 802.11ac at 400 Mbps in the same room.\nWhich BEST explains the difference?",
+  "correct": [
+   "802.11ac is newer and faster"
+  ],
+  "wrong": [
+   "802.11g is newer than 802.11ac",
+   "802.11ac uses 2.4 GHz only",
+   "The 802.11g device is closer"
+  ],
+  "ex": "802.11ac offers much higher speeds than 802.11g."
+ },
+ {
+  "q": "Which of the following is the BEST reason to avoid mixed-mode networks with very old clients?",
+  "correct": [
+   "They can slow down newer clients"
+  ],
+  "wrong": [
+   "They make newer clients faster",
+   "They remove the need for security",
+   "They increase channel width"
+  ],
+  "ex": "Legacy clients use more airtime and reduce performance."
+ },
+ {
+  "q": "A home user is buying a new router.\nWhich features suggest a newer standard? (Choose two.)",
+  "correct": [
+   "Wi-Fi 6 or 6E label",
+   "WPA3 support"
+  ],
+  "wrong": [
+   "802.11b-only radios",
+   "WEP-only security",
+   "54 Mbps maximum speed"
+  ],
+  "ex": "Wi-Fi 6/6E and WPA3 indicate modern equipment."
+ },
+ {
+  "q": "An office's old 802.11n AP supports only 2 spatial streams, while new laptops support 4.\nWhich will MOST likely happen?",
+  "correct": [
+   "Laptops are limited to 2 streams"
+  ],
+  "wrong": [
+   "Laptops use 4 streams anyway",
+   "The AP gets faster automatically",
+   "The laptops switch to Ethernet"
+  ],
+  "ex": "Connections are limited by the device with fewer streams."
+ },
+ {
+  "q": "Which of the following describes \"legacy\" Wi-Fi devices?",
+  "correct": [
+   "Devices on older standards"
+  ],
+  "wrong": [
+   "Devices using Wi-Fi 7 only",
+   "Devices that are wired only",
+   "Devices with no wireless adapters"
+  ],
+  "ex": "Legacy devices use older standards like 802.11b/g."
+ },
+ {
+  "q": "A school's library has a mix of Wi-Fi 4 and Wi-Fi 6 laptops. Students on Wi-Fi 6 laptops report faster speeds.\nWhich BEST explains this?",
+  "correct": [
+   "Wi-Fi 6 adds newer features"
+  ],
+  "wrong": [
+   "Wi-Fi 4 laptops sit closer",
+   "Wi-Fi 6 uses only 2.4 GHz",
+   "Wi-Fi 4 uses WPA3 security only"
+  ],
+  "ex": "Wi-Fi 6 clients benefit from newer standard features."
+ },
+ {
+  "q": "Which of the following BEST describes 802.11n's maximum speed compared to 802.11g?",
+  "correct": [
+   "Much faster"
+  ],
+  "wrong": [
+   "Much slower",
+   "Exactly the same",
+   "Only slightly slower"
+  ],
+  "ex": "802.11n reaches about 600 Mbps, versus 54 Mbps for 802.11g."
+ },
+ {
+  "q": "An IT team is replacing APs that only support WEP and WPA.\nWhich security standard should the new APs support?",
+  "correct": [
+   "WPA3"
+  ],
+  "wrong": [
+   "WEP",
+   "WPA",
+   "None"
+  ],
+  "ex": "WPA3 is the most secure current Wi-Fi standard."
+ },
+ {
+  "q": "A technician explains why 802.11b is rarely used today.\nWhich reasons are valid? (Choose two.)",
+  "correct": [
+   "Very low speed",
+   "Crowded 2.4 GHz only"
+  ],
+  "wrong": [
+   "Uses the 6 GHz band",
+   "Fastest standard available",
+   "Requires fiber cabling"
+  ],
+  "ex": "802.11b is slow and limited to the crowded 2.4 GHz band."
+ },
+ {
+  "q": "Which of the following BEST describes the main trend across Wi-Fi standards?",
+  "correct": [
+   "Faster and more efficient"
+  ],
+  "wrong": [
+   "Slower speeds and less security",
+   "Fewer bands and fewer channels",
+   "Removal of wireless security"
+  ],
+  "ex": "Each generation improves speed, efficiency, and capacity."
+ },
+ {
+  "q": "Which of the following describes 802.11ax compared to 802.11ac?",
+  "correct": [
+   "Newer, with better efficiency"
+  ],
+  "wrong": [
+   "Older, with lower maximum speed",
+   "Limited to the 2.4 GHz band only",
+   "Unable to support WPA3 security"
+  ],
+  "ex": "802.11ax (Wi-Fi 6) is newer and adds efficiency features like OFDMA."
+ },
+ {
+  "q": "A technician finds a laptop connected at 144 Mbps to a dual-band AP, though the AP supports Wi-Fi 6.\nWhich should she check FIRST?",
+  "correct": [
+   "The laptop's Wi-Fi adapter"
+  ],
+  "wrong": [
+   "The AP's PoE switch port speed",
+   "The AP's admin password length",
+   "The AP's firmware version"
+  ],
+  "ex": "The client adapter's standard often limits the connection speed."
+ }
+]

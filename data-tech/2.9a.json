@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which Wi-Fi standard is also known as Wi-Fi 6?",
+  "correct": [
+   "802.11ax"
+  ],
+  "wrong": [
+   "802.11ac",
+   "802.11n",
+   "802.11g"
+  ],
+  "ex": "802.11ax is Wi-Fi 6. 802.11ac is Wi-Fi 5, and 802.11n is Wi-Fi 4."
+ },
+ {
+  "q": "Which Wi-Fi standard is also known as Wi-Fi 5?",
+  "correct": [
+   "802.11ac"
+  ],
+  "wrong": [
+   "802.11ax",
+   "802.11n",
+   "802.11b"
+  ],
+  "ex": "802.11ac is Wi-Fi 5."
+ },
+ {
+  "q": "Which Wi-Fi standard is also known as Wi-Fi 4?",
+  "correct": [
+   "802.11n"
+  ],
+  "wrong": [
+   "802.11ac",
+   "802.11ax",
+   "802.11a"
+  ],
+  "ex": "802.11n is Wi-Fi 4 and works on both 2.4 GHz and 5 GHz."
+ },
+ {
+  "q": "A school is buying new access points for crowded classrooms with 35 devices each and wants the best performance with many users.\nWhich standard should the APs support?",
+  "correct": [
+   "802.11ax"
+  ],
+  "wrong": [
+   "802.11ac",
+   "802.11g",
+   "802.11b"
+  ],
+  "ex": "Wi-Fi 6 (802.11ax) handles many devices more efficiently with OFDMA and other features."
+ },
+ {
+  "q": "A technician is comparing Wi-Fi standards.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "802.11ac uses the 5 GHz band",
+   "802.11ax is faster than 802.11n"
+  ],
+  "wrong": [
+   "802.11n is newer than 802.11ax",
+   "802.11ac uses only 2.4 GHz",
+   "802.11ax is slower than 802.11g"
+  ],
+  "ex": "802.11ac operates on 5 GHz, and 802.11ax is newer and faster than 802.11n."
+ },
+ {
+  "q": "Which of the following BEST describes attenuation?",
+  "correct": [
+   "Signal weakening over distance"
+  ],
+  "wrong": [
+   "Extra signals from nearby networks",
+   "Encryption of wireless traffic",
+   "Assigning IP addresses to devices"
+  ],
+  "ex": "Attenuation is the loss of signal strength as it travels or passes through materials."
+ },
+ {
+  "q": "Which of the following BEST describes interference?",
+  "correct": [
+   "Other radio signals disrupting the Wi-Fi connection"
+  ],
+  "wrong": [
+   "A signal that gets weaker over distance",
+   "A password that is much too short",
+   "A cable that has a bent connector"
+  ],
+  "ex": "Interference is disruption from other radio sources, such as microwaves or nearby networks."
+ },
+ {
+  "q": "A user's Wi-Fi drops every time someone uses the break room microwave next to the access point.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Interference"
+  ],
+  "wrong": [
+   "Attenuation from distance",
+   "A wrong IP address",
+   "An expired password"
+  ],
+  "ex": "Microwaves emit 2.4 GHz energy that interferes with Wi-Fi."
+ },
+ {
+  "q": "A user's laptop has a strong signal near the access point but weak Wi-Fi at the far end of the building, behind several concrete walls.\nWhich BEST explains this?",
+  "correct": [
+   "Attenuation"
+  ],
+  "wrong": [
+   "Packet filtering",
+   "DHCP exhaustion",
+   "DNS failure"
+  ],
+  "ex": "Distance and walls weaken the signal."
+ },
+ {
+  "q": "A technician is listing common sources of Wi-Fi interference.\nWhich are common sources? (Choose two.)",
+  "correct": [
+   "Microwave ovens",
+   "Nearby Wi-Fi networks"
+  ],
+  "wrong": [
+   "Ethernet patch cables",
+   "Printed paper documents",
+   "Wired USB keyboards"
+  ],
+  "ex": "Microwaves and other Wi-Fi networks commonly interfere, especially on 2.4 GHz."
+ },
+ {
+  "q": "Which of the following materials MOST weakens Wi-Fi signals?",
+  "correct": [
+   "Concrete and metal"
+  ],
+  "wrong": [
+   "Open air in a room",
+   "Glass with no coating",
+   "Thin wooden doors"
+  ],
+  "ex": "Dense materials like concrete and metal cause significant attenuation."
+ },
+ {
+  "q": "An apartment user sees 25 other Wi-Fi networks on the 2.4 GHz band, and her connection is slow in the evenings.\nWhich change is MOST likely to help?",
+  "correct": [
+   "Use the 5 GHz band"
+  ],
+  "wrong": [
+   "Move closer to the microwave",
+   "Use a longer patch cable",
+   "Turn off WPA3 security"
+  ],
+  "ex": "5 GHz has more channels and less congestion than 2.4 GHz."
+ },
+ {
+  "q": "Which of the following describes MIMO?",
+  "correct": [
+   "Using several antennas at once to send and receive"
+  ],
+  "wrong": [
+   "A single antenna operating on one channel",
+   "A cable used for wired Ethernet runs",
+   "A security protocol used for Wi-Fi networks"
+  ],
+  "ex": "MIMO (multiple input, multiple output) uses several antennas to boost throughput. It was introduced with 802.11n."
+ },
+ {
+  "q": "Which Wi-Fi standard first introduced MIMO?",
+  "correct": [
+   "802.11n"
+  ],
+  "wrong": [
+   "802.11b",
+   "802.11g",
+   "802.11a"
+  ],
+  "ex": "802.11n introduced MIMO."
+ },
+ {
+  "q": "A Wi-Fi 6 router is advertised at 2.4 Gbps, but a user only gets 300 Mbps on her laptop.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Real speeds are lower than rated"
+  ],
+  "wrong": [
+   "The router is using a wired link only",
+   "Wi-Fi 6 can't exceed 50 Mbps",
+   "The laptop's keyboard is slow"
+  ],
+  "ex": "Rated speeds are theoretical maximums. Distance, interference, and client capability lower real speeds."
+ },
+ {
+  "q": "A technician is troubleshooting slow Wi-Fi speeds.\nWhich factors can reduce speed? (Choose two.)",
+  "correct": [
+   "Distance from the AP",
+   "Interference"
+  ],
+  "wrong": [
+   "A newer Wi-Fi standard",
+   "A clear line of sight",
+   "Fewer nearby networks"
+  ],
+  "ex": "Distance and interference both lower Wi-Fi speeds."
+ },
+ {
+  "q": "Which of the following BEST describes throughput?",
+  "correct": [
+   "The actual data rate that a connection achieves"
+  ],
+  "wrong": [
+   "The maximum speed printed on the box",
+   "The distance that a signal can travel",
+   "The number of antennas on the AP"
+  ],
+  "ex": "Throughput is the real-world speed, usually lower than the rated speed."
+ },
+ {
+  "q": "A home's Wi-Fi works well downstairs, but a basement office gets very slow speeds.\nWhich is the BEST solution?",
+  "correct": [
+   "Add a nearby AP or node"
+  ],
+  "wrong": [
+   "Switch to an older standard",
+   "Move the AP into a metal box",
+   "Lower the router's security"
+  ],
+  "ex": "Adding coverage near the office reduces attenuation."
+ },
+ {
+  "q": "Which of the following is MOST likely the cause of a Wi-Fi signal dropping when a cordless phone is used?",
+  "correct": [
+   "Interference"
+  ],
+  "wrong": [
+   "Attenuation",
+   "Encryption",
+   "DHCP exhaustion"
+  ],
+  "ex": "Some cordless phones use 2.4 GHz and interfere with Wi-Fi."
+ },
+ {
+  "q": "An office has two APs on the same 2.4 GHz channel near each other, and users have slow speeds.\nWhich change is BEST?",
+  "correct": [
+   "Put the APs on non-overlapping channels like 1 and 6"
+  ],
+  "wrong": [
+   "Use the same password on both of them",
+   "Turn off both APs every day at noon",
+   "Move both of the APs closer together"
+  ],
+  "ex": "On 2.4 GHz, channels 1, 6, and 11 don't overlap."
+ },
+ {
+  "q": "Which of the following are the non-overlapping 2.4 GHz channels in North America?",
+  "correct": [
+   "1, 6, and 11"
+  ],
+  "wrong": [
+   "2, 4, and 8",
+   "3, 7, and 12",
+   "5, 10, and 13"
+  ],
+  "ex": "Channels 1, 6, and 11 don't overlap on 2.4 GHz."
+ },
+ {
+  "q": "A user wants better Wi-Fi speeds at her desk.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Move closer to the AP",
+   "Use a newer standard"
+  ],
+  "wrong": [
+   "Add metal shelves between",
+   "Use the microwave more",
+   "Use an older laptop adapter"
+  ],
+  "ex": "Shorter distance and newer standards improve speed."
+ },
+ {
+  "q": "Which of the following describes OFDMA in Wi-Fi 6?",
+  "correct": [
+   "Serving many clients at once"
+  ],
+  "wrong": [
+   "Sending data over copper cables",
+   "Encrypting traffic end to end",
+   "Blocking all older devices"
+  ],
+  "ex": "OFDMA lets an AP serve multiple clients in one transmission, improving efficiency."
+ },
+ {
+  "q": "A stadium needs Wi-Fi for thousands of fans in one area.\nWhich feature is MOST helpful?",
+  "correct": [
+   "Wi-Fi 6 efficiency features"
+  ],
+  "wrong": [
+   "802.11b compatibility mode",
+   "One AP for the whole stadium",
+   "Longer patch cables"
+  ],
+  "ex": "Wi-Fi 6 features like OFDMA improve performance in dense areas."
+ },
+ {
+  "q": "Which of the following BEST describes signal strength measured in dBm?",
+  "correct": [
+   "Closer to 0 is stronger"
+  ],
+  "wrong": [
+   "Higher negative is stronger",
+   "It measures only cable length",
+   "It measures encryption strength"
+  ],
+  "ex": "For example, -50 dBm is stronger than -80 dBm."
+ },
+ {
+  "q": "A technician measures -45 dBm near the AP and -85 dBm in a far office.\nWhich BEST describes the far office?",
+  "correct": [
+   "Weak signal from attenuation"
+  ],
+  "wrong": [
+   "Strong signal from interference",
+   "Perfect signal with no loss",
+   "No change from near the AP"
+  ],
+  "ex": "-85 dBm is a weak signal, likely from distance and walls."
+ },
+ {
+  "q": "Which of the following describes beamforming?",
+  "correct": [
+   "Focusing signals toward clients"
+  ],
+  "wrong": [
+   "Spreading signals equally everywhere",
+   "Turning off the AP's radio",
+   "Sending data over cables"
+  ],
+  "ex": "Beamforming directs signals toward clients for better strength."
+ },
+ {
+  "q": "A technician is comparing interference and attenuation.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Attenuation is signal loss",
+   "Interference is signal disruption"
+  ],
+  "wrong": [
+   "Attenuation is from microwaves only",
+   "Interference makes signals stronger",
+   "Neither affects Wi-Fi speed"
+  ],
+  "ex": "Attenuation weakens signals, and interference disrupts them."
+ },
+ {
+  "q": "A warehouse with tall metal racks has dead spots between aisles.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The metal racks are blocking and reflecting the signal"
+  ],
+  "wrong": [
+   "There are too few Ethernet patch cables",
+   "The users' passwords are much too long",
+   "The DHCP lease time is set too short"
+  ],
+  "ex": "Metal reflects and blocks radio signals."
+ },
+ {
+  "q": "Which of the following is MOST likely to increase Wi-Fi interference?",
+  "correct": [
+   "Many networks on one channel"
+  ],
+  "wrong": [
+   "Using non-overlapping channels",
+   "Using the less crowded 5 GHz band",
+   "Placing APs centrally in rooms"
+  ],
+  "ex": "Crowded channels cause more interference."
+ },
+ {
+  "q": "A user's Bluetooth headset and Wi-Fi both seem slower when used together.\nWhich BEST explains this?",
+  "correct": [
+   "Both share the 2.4 GHz band"
+  ],
+  "wrong": [
+   "Bluetooth uses fiber cables",
+   "Wi-Fi blocks all Bluetooth",
+   "The headset uses 6 GHz only"
+  ],
+  "ex": "Bluetooth and 2.4 GHz Wi-Fi can interfere with each other."
+ },
+ {
+  "q": "Which of the following describes 802.11ac's frequency band?",
+  "correct": [
+   "5 GHz only"
+  ],
+  "wrong": [
+   "2.4 GHz only",
+   "6 GHz only",
+   "900 MHz only"
+  ],
+  "ex": "802.11ac operates only in the 5 GHz band."
+ },
+ {
+  "q": "A technician is choosing AP placement.\nWhich practices improve coverage? (Choose two.)",
+  "correct": [
+   "Place APs centrally",
+   "Mount APs high"
+  ],
+  "wrong": [
+   "Hide APs in metal cabinets",
+   "Place APs behind microwaves",
+   "Place APs in the basement only"
+  ],
+  "ex": "Central, high placement reduces obstructions."
+ },
+ {
+  "q": "A manager asks why her phone shows full bars but web pages load slowly.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Network congestion or interference on the channel"
+  ],
+  "wrong": [
+   "The Wi-Fi signal is much too strong",
+   "The Wi-Fi password is far too short",
+   "A keyboard driver is missing from the phone"
+  ],
+  "ex": "Signal bars show strength, not throughput. Congestion and interference reduce speed."
+ },
+ {
+  "q": "Which of the following is NOT a factor that affects Wi-Fi speed?",
+  "correct": [
+   "The desktop wallpaper"
+  ],
+  "wrong": [
+   "Distance from the AP",
+   "Interference from devices",
+   "The Wi-Fi standard in use"
+  ],
+  "ex": "Distance, interference, and standard all affect speed."
+ },
+ {
+  "q": "A company upgrades APs to Wi-Fi 6, but older laptops with 802.11n adapters see no improvement.\nWhich BEST explains this?",
+  "correct": [
+   "Each client connects using its own best standard"
+  ],
+  "wrong": [
+   "Wi-Fi 6 is slower than Wi-Fi 4",
+   "The APs only support the 2.4 GHz band",
+   "Old laptops can't connect to Wi-Fi 6 APs"
+  ],
+  "ex": "Devices connect at their own adapter's highest supported standard."
+ },
+ {
+  "q": "Which of the following describes channel width?",
+  "correct": [
+   "Spectrum used by a channel"
+  ],
+  "wrong": [
+   "How long the AP's antenna is",
+   "How many users share a password",
+   "How thick a network cable is"
+  ],
+  "ex": "Wider channels (40, 80, 160 MHz) allow higher speeds."
+ },
+ {
+  "q": "An admin sets 160 MHz channels in a crowded office, but performance gets worse.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Wide channels overlap more"
+  ],
+  "wrong": [
+   "Wide channels are always slower",
+   "Wide channels block 5 GHz",
+   "Wide channels need cables"
+  ],
+  "ex": "Wider channels use more spectrum, increasing overlap in dense areas."
+ },
+ {
+  "q": "A school is planning Wi-Fi for 30 classrooms.\nWhich steps help avoid interference? (Choose two.)",
+  "correct": [
+   "Plan channels for each AP",
+   "Do a site survey"
+  ],
+  "wrong": [
+   "Use one channel for all APs",
+   "Put APs next to microwaves",
+   "Use only 802.11b"
+  ],
+  "ex": "Channel planning and site surveys reduce interference."
+ },
+ {
+  "q": "Which of the following describes a site survey?",
+  "correct": [
+   "Mapping Wi-Fi coverage"
+  ],
+  "wrong": [
+   "Counting the number of APs owned",
+   "Listing all client device brands",
+   "Checking AP firmware versions only"
+  ],
+  "ex": "Site surveys map signal strength and interference to plan APs."
+ },
+ {
+  "q": "A technician uses a Wi-Fi analyzer app and sees most networks crowded on channel 6.\nWhich channel choice is BEST on 2.4 GHz?",
+  "correct": [
+   "Channel 1 or 11"
+  ],
+  "wrong": [
+   "Channel 6 only",
+   "Channel 5 or 7 only",
+   "Channel 3 or 9"
+  ],
+  "ex": "Channels 1 and 11 avoid overlap with crowded channel 6."
+ },
+ {
+  "q": "Which of the following BEST describes the maximum theoretical speed of 802.11n?",
+  "correct": [
+   "About 600 Mbps"
+  ],
+  "wrong": [
+   "About 11 Mbps",
+   "About 54 Mbps",
+   "About 9.6 Gbps"
+  ],
+  "ex": "802.11n reaches up to about 600 Mbps with four streams."
+ },
+ {
+  "q": "Which of the following BEST describes the maximum theoretical speed of 802.11ax?",
+  "correct": [
+   "About 9.6 Gbps"
+  ],
+  "wrong": [
+   "About 11 Mbps",
+   "About 54 Mbps",
+   "About 600 Mbps"
+  ],
+  "ex": "Wi-Fi 6 reaches up to about 9.6 Gbps in theory."
+ },
+ {
+  "q": "A user moves her laptop from the next room to right beside the AP, and speeds triple.\nWhich factor changed MOST?",
+  "correct": [
+   "Attenuation decreased"
+  ],
+  "wrong": [
+   "Interference increased",
+   "Encryption was removed",
+   "The standard got older"
+  ],
+  "ex": "Moving closer reduced signal loss."
+ },
+ {
+  "q": "A technician is explaining Wi-Fi standards to students.\nWhich pairings are correct? (Choose two.)",
+  "correct": [
+   "Wi-Fi 4: 802.11n",
+   "Wi-Fi 6: 802.11ax"
+  ],
+  "wrong": [
+   "Wi-Fi 5: 802.11n",
+   "Wi-Fi 6: 802.11ac",
+   "Wi-Fi 4: 802.11ax"
+  ],
+  "ex": "Wi-Fi 4 is 802.11n, Wi-Fi 5 is 802.11ac, and Wi-Fi 6 is 802.11ax."
+ },
+ {
+  "q": "Users in a glass-walled conference room get good Wi-Fi, but users in a nearby elevator lose it.\nWhich BEST explains the difference?",
+  "correct": [
+   "Metal in the elevator blocks it"
+  ],
+  "wrong": [
+   "Glass blocks more than metal",
+   "Elevators use 6 GHz only",
+   "Users' Wi-Fi passwords had expired"
+  ],
+  "ex": "Metal elevator shafts block radio signals."
+ },
+ {
+  "q": "Which of the following describes Wi-Fi backward compatibility?",
+  "correct": [
+   "New APs support older clients"
+  ],
+  "wrong": [
+   "New clients can't use old APs",
+   "Old standards block new devices",
+   "Each standard needs new cables"
+  ],
+  "ex": "Newer APs typically support older standards, though at older speeds."
+ },
+ {
+  "q": "An office has many old 802.11g devices on a new AP, and overall speeds drop.\nWhich BEST explains this?",
+  "correct": [
+   "Older clients slow the network"
+  ],
+  "wrong": [
+   "New APs can't use 2.4 GHz",
+   "802.11g is faster than 802.11ax",
+   "The AP needs an Ethernet hub"
+  ],
+  "ex": "Slow legacy clients use more airtime, reducing overall performance."
+ },
+ {
+  "q": "Which of the following is MOST likely to reduce attenuation?",
+  "correct": [
+   "Less distance and fewer walls"
+  ],
+  "wrong": [
+   "Adding more metal walls",
+   "Adding more microwave ovens",
+   "Using thicker concrete walls nearby"
+  ],
+  "ex": "Fewer obstacles and shorter distances mean less signal loss."
+ },
+ {
+  "q": "A teacher's classroom AP is behind a filing cabinet on the floor, and students in the back row get weak signals.\nWhich is the BEST fix?",
+  "correct": [
+   "Mount the AP high and clear"
+  ],
+  "wrong": [
+   "Add a second microwave nearby",
+   "Use a longer patch cable only",
+   "Change the Wi-Fi password"
+  ],
+  "ex": "Mounting the AP high and away from obstructions reduces attenuation."
+ }
+]

@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A graphic designer's computer slows to a crawl when several large images are open. Memory usage shows 98 percent.\nWhich upgrade would MOST directly help?",
+  "correct": [
+   "More RAM"
+  ],
+  "wrong": [
+   "A second hard disk drive for archives",
+   "A firmware update for the ROM chip",
+   "An external Blu-ray drive for backups"
+  ],
+  "ex": "Memory usage near 100 percent shows she needs more RAM. Extra drives add storage, not working memory."
+ },
+ {
+  "q": "Several older office desktops take three minutes to start. Each has a 7,200 RPM hard disk drive.\nWhich upgrade would MOST improve startup time?",
+  "correct": [
+   "Replace the HDD in each desktop with an SSD"
+  ],
+  "wrong": [
+   "Add a second 7,200 RPM hard disk drive",
+   "Update the firmware on the ROM chip",
+   "Install a faster DVD drive in each PC"
+  ],
+  "ex": "SSDs read data much faster than spinning hard drives, which shortens startup time."
+ },
+ {
+  "q": "Which of the following BEST describes an HDD?",
+  "correct": [
+   "Spinning magnetic platters"
+  ],
+  "wrong": [
+   "Storage using flash memory chips only",
+   "Memory that loses data without power",
+   "Firmware stored on the motherboard"
+  ],
+  "ex": "Hard disk drives store data on spinning magnetic platters read by moving heads."
+ },
+ {
+  "q": "A video producer's motherboard has an M.2 slot that supports PCIe. He needs the fastest internal storage for 4K editing.\nWhich drive should you recommend?",
+  "correct": [
+   "NVMe SSD"
+  ],
+  "wrong": [
+   "SATA SSD in a 2.5-inch bay",
+   "7,200 RPM hard disk drive",
+   "External USB 2.0 flash drive"
+  ],
+  "ex": "NVMe SSDs use PCIe and are much faster than SATA SSDs and HDDs."
+ },
+ {
+  "q": "Which of the following describes an SSD?",
+  "correct": [
+   "Storage using flash memory"
+  ],
+  "wrong": [
+   "Storage using spinning platters",
+   "Memory that is cleared at shutdown",
+   "A disc read by a laser"
+  ],
+  "ex": "Solid-state drives store data in flash memory with no moving parts."
+ },
+ {
+  "q": "A user knocked her running laptop off a desk. It now clicks repeatedly and won't start.\nWhich storage type is MOST likely installed?",
+  "correct": [
+   "Hard disk drive"
+  ],
+  "wrong": [
+   "Solid-state drive",
+   "NVMe SSD on an M.2 slot",
+   "eMMC flash on the board"
+  ],
+  "ex": "Hard drives have moving heads and platters that can be damaged by drops. Clicking is a classic failure sign."
+ },
+ {
+  "q": "A student is comparing local storage and memory types.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "NVMe SSDs beat HDDs on speed",
+   "ROM keeps data without power"
+  ],
+  "wrong": [
+   "RAM keeps its data without power",
+   "HDDs have no moving parts inside",
+   "SSDs store data on spinning platters"
+  ],
+  "ex": "NVMe SSDs are far faster than HDDs, and ROM is non-volatile."
+ },
+ {
+  "q": "Which of the following is MOST likely stored in ROM?",
+  "correct": [
+   "Firmware"
+  ],
+  "wrong": [
+   "Open documents",
+   "Browser tabs",
+   "Clipboard text"
+  ],
+  "ex": "ROM holds firmware, such as the BIOS/UEFI. Documents, tabs, and clipboard data are in RAM or on drives."
+ },
+ {
+  "q": "A manager is buying storage for a 40 TB archive of rarely opened files on a tight budget.\nWhich option gives the most capacity for the money?",
+  "correct": [
+   "Hard disk drives"
+  ],
+  "wrong": [
+   "NVMe solid-state drives",
+   "SATA solid-state drives",
+   "Additional RAM modules"
+  ],
+  "ex": "HDDs have the lowest cost per terabyte, which suits large archives. RAM is volatile and can't serve as archive storage."
+ },
+ {
+  "q": "Which of the following is the fastest type of local storage listed?",
+  "correct": [
+   "NVMe SSD"
+  ],
+  "wrong": [
+   "SATA SSD",
+   "7,200 RPM HDD",
+   "5,400 RPM HDD"
+  ],
+  "ex": "NVMe SSDs use PCIe lanes and outperform SATA SSDs and HDDs."
+ },
+ {
+  "q": "A field sales rep's laptop gets bumped often in his car. He wants storage least likely to be damaged by movement.\nWhich should you recommend?",
+  "correct": [
+   "Solid-state drive"
+  ],
+  "wrong": [
+   "Hard disk drive",
+   "Optical disc drive",
+   "External tape drive"
+  ],
+  "ex": "SSDs have no moving parts, so they handle shock and vibration better."
+ },
+ {
+  "q": "Which of the following describes RAM's role compared with an SSD?",
+  "correct": [
+   "RAM is fast working memory"
+  ],
+  "wrong": [
+   "RAM is long-term file storage",
+   "RAM holds the firmware code",
+   "RAM replaces the SSD entirely"
+  ],
+  "ex": "RAM holds data in active use, while an SSD stores files long-term."
+ },
+ {
+  "q": "A customer wants to install a second operating system on another internal drive.\nWhich devices could hold the installed OS? (Choose two.)",
+  "correct": [
+   "NVMe SSD",
+   "Hard disk drive"
+  ],
+  "wrong": [
+   "System RAM modules",
+   "The firmware ROM chip",
+   "The CPU's cache memory"
+  ],
+  "ex": "Operating systems are installed on non-volatile drives. RAM and cache are volatile, and ROM holds firmware."
+ },
+ {
+  "q": "A student asks why a computer with a 1 TB SSD and 16 GB of RAM can't just use the SSD in place of RAM.\nWhich of the following is the BEST answer?",
+  "correct": [
+   "RAM is much faster to access than an SSD"
+  ],
+  "wrong": [
+   "SSDs can't hold any of the program files",
+   "RAM holds more data than an SSD",
+   "SSDs lose all of their data at shutdown"
+  ],
+  "ex": "RAM is much faster than even the quickest SSD, so the CPU uses it for active data."
+ },
+ {
+  "q": "Which of the following measures an HDD's spindle speed?",
+  "correct": [
+   "RPM"
+  ],
+  "wrong": [
+   "GHz",
+   "MB/s only",
+   "dpi"
+  ],
+  "ex": "HDD platter speed is measured in revolutions per minute."
+ },
+ {
+  "q": "A technician needs to update the instructions a motherboard uses to start the hardware.\nWhere are these instructions stored?",
+  "correct": [
+   "Firmware chip"
+  ],
+  "wrong": [
+   "System RAM",
+   "Primary hard drive",
+   "Processor cache"
+  ],
+  "ex": "Startup instructions (BIOS/UEFI) are stored in a non-volatile firmware chip."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason SSDs replaced HDDs in many laptops?",
+  "correct": [
+   "Speed and durability"
+  ],
+  "wrong": [
+   "Lower cost per terabyte",
+   "Larger physical size",
+   "Need for spinning parts"
+  ],
+  "ex": "SSDs are faster and more durable. HDDs still cost less per terabyte."
+ },
+ {
+  "q": "A gamer's game loads slowly from a SATA SSD. His motherboard has an unused M.2 PCIe slot.\nWhich upgrade is MOST likely to help?",
+  "correct": [
+   "An NVMe SSD"
+  ],
+  "wrong": [
+   "More system RAM",
+   "A second monitor",
+   "A new keyboard"
+  ],
+  "ex": "An NVMe SSD in the M.2 PCIe slot can load games faster than a SATA SSD."
+ },
+ {
+  "q": "A technician is choosing storage for a quiet, shock-resistant ultralight laptop.\nWhich options meet these needs? (Choose two.)",
+  "correct": [
+   "NVMe SSD",
+   "SATA SSD"
+  ],
+  "wrong": [
+   "5,400 RPM HDD",
+   "7,200 RPM HDD",
+   "3.5-inch HDD"
+  ],
+  "ex": "SSDs are silent and shock-resistant. HDDs have spinning parts."
+ },
+ {
+  "q": "Which of the following is an example of local storage?",
+  "correct": [
+   "An internal SSD"
+  ],
+  "wrong": [
+   "A cloud drive account",
+   "A website's server",
+   "A remote file share"
+  ],
+  "ex": "Local storage is inside or directly attached to the device."
+ },
+ {
+  "q": "An office PC's 256 GB SSD is full, and the user needs space for large media files.\nWhich upgrade is MOST cost-effective for bulk storage?",
+  "correct": [
+   "Add a large HDD"
+  ],
+  "wrong": [
+   "Install more RAM modules",
+   "Update the firmware ROM",
+   "Add a dedicated GPU card"
+  ],
+  "ex": "A large HDD adds lots of space at a low cost per terabyte."
+ },
+ {
+  "q": "Which of the following describes NVMe?",
+  "correct": [
+   "A protocol that lets SSDs use the PCIe bus"
+  ],
+  "wrong": [
+   "A type of spinning hard disk drive",
+   "A type of rewritable optical disc format",
+   "A type of DDR memory module for laptops"
+  ],
+  "ex": "NVMe is designed for SSDs connected over PCIe."
+ },
+ {
+  "q": "A server's RAID array uses HDDs. The administrator wants faster database performance.\nWhich change would MOST likely help?",
+  "correct": [
+   "Move the database to SSDs"
+  ],
+  "wrong": [
+   "Add more monitors to the server",
+   "Replace the server's keyboard",
+   "Turn off the server's cooling"
+  ],
+  "ex": "SSDs provide much faster random access, which improves database performance."
+ },
+ {
+  "q": "Which of the following is MOST likely to be measured in GB for a laptop's working memory?",
+  "correct": [
+   "RAM"
+  ],
+  "wrong": [
+   "ROM",
+   "RPM",
+   "dpi"
+  ],
+  "ex": "Working memory (RAM) is measured in GB, such as 16 GB."
+ },
+ {
+  "q": "A user's laptop has 8 GB of RAM and a 512 GB SSD. She says it has \"512 GB of memory.\"\nWhich of the following BEST corrects this?",
+  "correct": [
+   "512 GB is storage; 8 GB is RAM"
+  ],
+  "wrong": [
+   "512 GB is RAM; 8 GB is storage",
+   "Both values describe RAM",
+   "Both values describe ROM"
+  ],
+  "ex": "The SSD provides 512 GB of storage, and the 8 GB is RAM."
+ },
+ {
+  "q": "A technician is diagnosing slow performance.\nWhich signs suggest the storage drive is the bottleneck? (Choose two.)",
+  "correct": [
+   "Disk usage at 100 percent",
+   "Slow file opening on an HDD"
+  ],
+  "wrong": [
+   "CPU usage at 5 percent and fast loads",
+   "Plenty of free RAM and fast disk",
+   "A bright, clear display"
+  ],
+  "ex": "Constant 100 percent disk use and slow file access point to the drive."
+ },
+ {
+  "q": "Which of the following is NOT local storage?",
+  "correct": [
+   "A cloud storage service"
+  ],
+  "wrong": [
+   "An internal hard disk drive",
+   "An internal SATA solid-state drive",
+   "An M.2 NVMe drive in the laptop"
+  ],
+  "ex": "Cloud storage is remote. The others are inside the computer."
+ },
+ {
+  "q": "A gaming console uses an NVMe SSD. A user asks if adding a USB hard drive will make games load faster.\nWhich of the following is the BEST answer?",
+  "correct": [
+   "No; the USB HDD is slower"
+  ],
+  "wrong": [
+   "Yes; USB HDDs are faster than NVMe",
+   "Yes; HDDs have no moving parts",
+   "No; consoles can't use any USB"
+  ],
+  "ex": "A USB hard drive is much slower than the internal NVMe SSD."
+ },
+ {
+  "q": "Which of the following describes why HDDs are still used?",
+  "correct": [
+   "They offer low cost for very large capacity"
+  ],
+  "wrong": [
+   "They are much faster than NVMe SSDs",
+   "They resist shock much better than SSDs",
+   "They are physically smaller than M.2 drives"
+  ],
+  "ex": "HDDs remain popular for large, inexpensive storage."
+ },
+ {
+  "q": "A video editor wants to keep active projects on the fastest drive and archives on cheaper storage.\nWhich setup is BEST?",
+  "correct": [
+   "NVMe for projects, HDD for archives"
+  ],
+  "wrong": [
+   "HDD for projects, NVMe for archives",
+   "RAM for archives, HDD for projects",
+   "ROM for projects, RAM for archives"
+  ],
+  "ex": "Fast NVMe storage suits active work, and HDDs are cost-effective for archives."
+ },
+ {
+  "q": "Which of the following is MOST likely to have the lowest latency?",
+  "correct": [
+   "RAM"
+  ],
+  "wrong": [
+   "NVMe SSD",
+   "SATA SSD",
+   "HDD"
+  ],
+  "ex": "RAM has the lowest latency, followed by NVMe SSDs, SATA SSDs, and HDDs."
+ },
+ {
+  "q": "A technician installs an M.2 SATA SSD but expected NVMe speeds.\nWhich of the following BEST explains the speed?",
+  "correct": [
+   "It uses the slower SATA interface, not NVMe"
+  ],
+  "wrong": [
+   "M.2 SATA drives use spinning magnetic platters",
+   "M.2 SATA drives are a type of RAM",
+   "M.2 SATA drives always connect through USB"
+  ],
+  "ex": "M.2 is a form factor. An M.2 SATA drive runs at SATA speeds, not NVMe speeds."
+ },
+ {
+  "q": "A school is choosing storage for lab PCs that must boot quickly.\nWhich options are suitable? (Choose two.)",
+  "correct": [
+   "SATA SSD",
+   "NVMe SSD"
+  ],
+  "wrong": [
+   "5,400 RPM HDD",
+   "Tape drive",
+   "Optical disc"
+  ],
+  "ex": "SSDs boot much faster than HDDs, tapes, or discs."
+ },
+ {
+  "q": "Which of the following describes a 2.5-inch drive?",
+  "correct": [
+   "A common drive size used in many laptops"
+  ],
+  "wrong": [
+   "A type of RAM module used in laptops",
+   "A type of CPU socket on a board",
+   "A size of optical disc for archives"
+  ],
+  "ex": "2.5-inch is a common size for laptop HDDs and SATA SSDs."
+ },
+ {
+  "q": "A technician wants to reuse an old HDD as extra storage in a desktop.\nWhich connections are needed?",
+  "correct": [
+   "SATA data and power"
+  ],
+  "wrong": [
+   "HDMI and DisplayPort",
+   "RJ45 and RJ11",
+   "VGA and DVI"
+  ],
+  "ex": "SATA drives need a data cable to the motherboard and a power cable from the PSU."
+ },
+ {
+  "q": "Which of the following describes eMMC storage?",
+  "correct": [
+   "Flash soldered onto a board"
+  ],
+  "wrong": [
+   "A spinning drive used in servers",
+   "A type of rewritable optical disc",
+   "A magnetic tape cartridge format"
+  ],
+  "ex": "eMMC is flash storage soldered to the board, common in low-cost laptops and tablets."
+ },
+ {
+  "q": "A low-cost laptop has 64 GB of eMMC storage that can't be upgraded and is nearly full.\nWhich of the following is the BEST way to add space?",
+  "correct": [
+   "Use external or cloud storage"
+  ],
+  "wrong": [
+   "Add more RAM to the laptop",
+   "Update the laptop's firmware ROM",
+   "Install a faster wireless adapter"
+  ],
+  "ex": "Since internal storage can't be upgraded, external drives or cloud storage add space."
+ },
+ {
+  "q": "Which of the following is MOST likely the slowest at reading random small files?",
+  "correct": [
+   "HDD"
+  ],
+  "wrong": [
+   "NVMe SSD",
+   "SATA SSD",
+   "RAM"
+  ],
+  "ex": "HDDs must move heads to each location, which is slow for random reads."
+ },
+ {
+  "q": "A technician is explaining ROM.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "ROM is non-volatile",
+   "ROM often holds firmware"
+  ],
+  "wrong": [
+   "ROM is cleared at shutdown",
+   "ROM holds open documents",
+   "ROM is a type of HDD"
+  ],
+  "ex": "ROM keeps data without power and commonly stores firmware."
+ },
+ {
+  "q": "An administrator wants to know how healthy a server's SSDs are.\nWhich data should she check?",
+  "correct": [
+   "S.M.A.R.T. and wear data"
+  ],
+  "wrong": [
+   "The monitor's refresh rate",
+   "The printer's toner level",
+   "The server's keyboard layout"
+  ],
+  "ex": "S.M.A.R.T. data shows drive health, including SSD wear."
+ },
+ {
+  "q": "Which of the following BEST describes an SSD's lifespan?",
+  "correct": [
+   "Limited by write cycles"
+  ],
+  "wrong": [
+   "Limited by platter speed",
+   "Limited by laser wear",
+   "Unlimited, with no wear"
+  ],
+  "ex": "Flash cells wear out after many writes, though modern SSDs last for years of typical use."
+ },
+ {
+  "q": "A laptop has a 1 TB HDD. The user mainly needs speed, and 500 GB is enough space.\nWhich replacement is BEST?",
+  "correct": [
+   "A 500 GB SSD"
+  ],
+  "wrong": [
+   "A 2 TB HDD",
+   "A 1 TB tape drive",
+   "A DVD-RW drive"
+  ],
+  "ex": "A 500 GB SSD meets her space needs and is much faster."
+ },
+ {
+  "q": "Which of the following is MOST likely included in a computer's \"local storage\"?",
+  "correct": [
+   "Its internal drives"
+  ],
+  "wrong": [
+   "Its cloud email mailbox",
+   "Its website hosting account",
+   "Its off-site remote backups"
+  ],
+  "ex": "Local storage refers to drives inside or directly attached to the computer."
+ },
+ {
+  "q": "A designer has RAM at 40 percent use and a fast NVMe SSD, but renders are still slow.\nWhich component is MOST likely the bottleneck?",
+  "correct": [
+   "The CPU or GPU"
+  ],
+  "wrong": [
+   "The RAM capacity",
+   "The SSD speed",
+   "The ROM chip"
+  ],
+  "ex": "With RAM and storage not limiting, processing power is the likely bottleneck."
+ },
+ {
+  "q": "A technician is building a budget PC with fast boot and lots of space.\nWhich combination is BEST? (Choose two.)",
+  "correct": [
+   "An SSD for the OS",
+   "An HDD for bulk files"
+  ],
+  "wrong": [
+   "RAM for long-term file storage",
+   "ROM for the operating system",
+   "An HDD for the boot drive"
+  ],
+  "ex": "An SSD gives fast boot, and an HDD gives inexpensive space."
+ },
+ {
+  "q": "Which of the following describes why NVMe SSDs are faster than SATA SSDs?",
+  "correct": [
+   "They use the faster PCIe bus"
+  ],
+  "wrong": [
+   "They use spinning platters",
+   "They connect through USB 2.0",
+   "They store data on optical discs"
+  ],
+  "ex": "NVMe uses PCIe lanes with much higher bandwidth than SATA."
+ },
+ {
+  "q": "A user's PC beeps at startup after RAM was removed for cleaning and reinstalled.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "That the RAM is seated"
+  ],
+  "wrong": [
+   "That the HDD platters are spinning",
+   "That the SSD has been formatted",
+   "That the ROM firmware is updated"
+  ],
+  "ex": "Memory beep codes often mean the RAM isn't seated correctly."
+ },
+ {
+  "q": "Which of the following describes where installed applications are kept?",
+  "correct": [
+   "On a storage drive"
+  ],
+  "wrong": [
+   "In the CPU cache",
+   "In system RAM only",
+   "In the monitor"
+  ],
+  "ex": "Applications are installed on storage drives and loaded into RAM when run."
+ },
+ {
+  "q": "A technician is replacing a laptop's HDD with an SSD and wants to keep the OS, apps, and files exactly as they are.\nWhich method should she use?",
+  "correct": [
+   "Clone the drive"
+  ],
+  "wrong": [
+   "Copy only the Documents folder",
+   "Reinstall only the web browser",
+   "Move the files into RAM first"
+  ],
+  "ex": "Cloning copies the entire drive, including the OS and apps, to the new SSD."
+ },
+ {
+  "q": "Which of the following describes why RAM is not used for long-term storage?",
+  "correct": [
+   "It loses all of its data without power"
+  ],
+  "wrong": [
+   "It is much slower than an HDD",
+   "It can't be read by the CPU",
+   "It is a type of optical disc"
+  ],
+  "ex": "RAM is volatile, so it can't keep data when the computer is off."
+ }
+]
