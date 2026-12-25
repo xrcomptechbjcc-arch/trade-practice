@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following ports does SFTP use by default?",
+  "correct": [
+   "TCP 22"
+  ],
+  "wrong": [
+   "TCP 21",
+   "TCP 990",
+   "UDP 69"
+  ],
+  "ex": "SFTP runs as an SSH subsystem on TCP 22."
+ },
+ {
+  "q": "Which of the following protocols provides the encryption for SFTP?",
+  "correct": [
+   "SSH"
+  ],
+  "wrong": [
+   "TLS",
+   "IPsec ESP",
+   "WPA3"
+  ],
+  "ex": "SFTP is the SSH File Transfer Protocol and relies on SSH for security."
+ },
+ {
+  "q": "A server administrator must give vendors a secure way to upload files. Only TCP 22 is permitted through the firewall.\nWhich of the following protocols should the administrator use?",
+  "correct": [
+   "SFTP"
+  ],
+  "wrong": [
+   "FTPS",
+   "FTP",
+   "TFTP"
+  ],
+  "ex": "SFTP works over SSH on port 22; FTPS uses 21/990."
+ },
+ {
+  "q": "A security analyst compares SFTP to standard FTP.\nWhich of the following are advantages of SFTP? (Choose two.)",
+  "correct": [
+   "Encrypted credentials",
+   "Single port used"
+  ],
+  "wrong": [
+   "Uses UDP for faster transfer",
+   "Supports anonymous logins",
+   "Uses ports 20 and 21 together"
+  ],
+  "ex": "SFTP encrypts everything and uses only TCP 22."
+ },
+ {
+  "q": "Which of the following statements BEST describes the difference between SFTP and FTPS?",
+  "correct": [
+   "SFTP runs over SSH, while FTPS adds TLS to the FTP protocol."
+  ],
+  "wrong": [
+   "SFTP adds TLS to FTP, while FTPS runs inside an SSH session.",
+   "Both protocols send files over UDP port 69 without a session.",
+   "Neither protocol encrypts credentials or file contents in transit."
+  ],
+  "ex": "SFTP runs over SSH; FTPS is FTP over SSL/TLS."
+ },
+ {
+  "q": "A firewall administrator wants a secure file transfer protocol that avoids separate data channels and passive port ranges.\nWhich of the following is BEST?",
+  "correct": [
+   "SFTP"
+  ],
+  "wrong": [
+   "Active FTP",
+   "Explicit FTPS",
+   "Passive FTP"
+  ],
+  "ex": "SFTP multiplexes everything over one SSH connection."
+ },
+ {
+  "q": "Which of the following transport protocols does SFTP use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "SFTP runs over SSH, which uses TCP."
+ },
+ {
+  "q": "A user connects to an SFTP server for the first time and is warned that the server's host key is unknown.\nWhich of the following should the user do?",
+  "correct": [
+   "Verify the key fingerprint"
+  ],
+  "wrong": [
+   "Accept and ignore all future warnings",
+   "Switch to plain FTP for now",
+   "Disable host key checking"
+  ],
+  "ex": "Verify the fingerprint out of band before trusting it."
+ },
+ {
+  "q": "An SFTP client that has connected for months suddenly warns that the server's host key has changed.\nWhich of the following is the MOST likely concern?",
+  "correct": [
+   "The host key changed, which could indicate an on-path attack."
+  ],
+  "wrong": [
+   "The user's password expired on the server last night.",
+   "The server's disk is full and cannot accept files.",
+   "The client's DNS cache holds an outdated record."
+  ],
+  "ex": "Unexpected host-key changes can indicate interception (or a rebuilt server)."
+ },
+ {
+  "q": "An administrator sets up authentication for automated SFTP transfers.\nWhich of the following methods are supported? (Choose two.)",
+  "correct": [
+   "Password",
+   "Public key"
+  ],
+  "wrong": [
+   "MAC address",
+   "VLAN ID",
+   "DHCP lease"
+  ],
+  "ex": "SSH supports password and key-based authentication."
+ },
+ {
+  "q": "Which of the following is the MOST secure SFTP authentication method for scripts?",
+  "correct": [
+   "Key pair authentication"
+  ],
+  "wrong": [
+   "Password stored in the script",
+   "Anonymous login with logging",
+   "Shared guest account password"
+  ],
+  "ex": "Keys avoid storing passwords in scripts."
+ },
+ {
+  "q": "A nightly script uploads payroll files using SFTP. The password is stored in plain text in the script.\nWhich of the following is the BEST improvement?",
+  "correct": [
+   "Use SSH key authentication"
+  ],
+  "wrong": [
+   "Switch to FTP for speed",
+   "Store password in a comment",
+   "Use TFTP instead"
+  ],
+  "ex": "Key-based auth removes the plaintext password."
+ },
+ {
+  "q": "Which of the following can SFTP do that TFTP cannot?",
+  "correct": [
+   "Encrypt and authenticate"
+  ],
+  "wrong": [
+   "Use UDP port 69 for transfers",
+   "Boot diskless network devices",
+   "Run without any TCP session"
+  ],
+  "ex": "TFTP has no authentication or encryption."
+ },
+ {
+  "q": "A network engineer scans a Linux server and sees TCP 22 open. The team wants to confirm SFTP is available.\nWhich of the following BEST explains why SFTP may work on this port?",
+  "correct": [
+   "SFTP runs as a subsystem of the SSH service on TCP 22."
+  ],
+  "wrong": [
+   "SFTP always uses TCP 21 for its control channel.",
+   "SFTP requires a separate UDP data port to transfer files.",
+   "SFTP is the same as Telnet running on port 22."
+  ],
+  "ex": "If SSH is running with the SFTP subsystem enabled, SFTP is available on 22."
+ },
+ {
+  "q": "Which of the following statements BEST describes a chroot for SFTP users?",
+  "correct": [
+   "It locks each user into one directory so they cannot browse elsewhere."
+  ],
+  "wrong": [
+   "It encrypts the user's home directory on the server's disk.",
+   "It opens a passive port range for the user's data transfers.",
+   "It forces the user to change passwords at every login."
+  ],
+  "ex": "Chroot jails restrict users to a specific directory."
+ },
+ {
+  "q": "An organization wants SFTP users to upload files but not browse the rest of the server or get a shell.\nWhich of the following is the BEST configuration?",
+  "correct": [
+   "SFTP-only chroot jail"
+  ],
+  "wrong": [
+   "Full shell access with sudo",
+   "Anonymous FTP with uploads",
+   "Telnet access to a home folder"
+  ],
+  "ex": "Restricting users to SFTP inside a chroot limits access."
+ },
+ {
+  "q": "A security engineer hardens an SFTP server.\nWhich of the following steps improve security? (Choose two.)",
+  "correct": [
+   "Disable password logins",
+   "Restrict allowed users"
+  ],
+  "wrong": [
+   "Allow direct root login",
+   "Enable Telnet for fallback",
+   "Open TCP 21 for old clients"
+  ],
+  "ex": "Key-only auth and allow-lists reduce attack surface."
+ },
+ {
+  "q": "Which of the following does SFTP provide in addition to file transfer?",
+  "correct": [
+   "Remote file management"
+  ],
+  "wrong": [
+   "Remote shell execution",
+   "Directory sync over UDP",
+   "Web-based file sharing"
+  ],
+  "ex": "SFTP supports listing, renaming, and deleting files."
+ },
+ {
+  "q": "A firewall log shows thousands of failed connections to TCP 22 from many internet addresses.\nWhich of the following is MOST likely occurring?",
+  "correct": [
+   "Brute-force attempts to guess SSH/SFTP login credentials"
+  ],
+  "wrong": [
+   "A DHCP starvation attack",
+   "A DNS zone transfer",
+   "An ARP poisoning attack"
+  ],
+  "ex": "Exposed SSH/SFTP is a common brute-force target."
+ },
+ {
+  "q": "Which of the following tools can block IPs after repeated failed SFTP logins?",
+  "correct": [
+   "fail2ban"
+  ],
+  "wrong": [
+   "nslookup",
+   "tracert",
+   "ipconfig"
+  ],
+  "ex": "fail2ban bans IPs after too many failures."
+ },
+ {
+  "q": "A company wants to move an SFTP server from port 22 to a non-standard port.\nWhich of the following BEST describes the benefit?",
+  "correct": [
+   "Fewer automated scans hit the service"
+  ],
+  "wrong": [
+   "Strong encryption is added",
+   "Transfers become faster",
+   "Passwords are no longer needed"
+  ],
+  "ex": "Changing ports reduces noise but isn't true security."
+ },
+ {
+  "q": "Which of the following OSI layers does SFTP operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Session layer",
+   "Presentation layer"
+  ],
+  "ex": "SFTP is an application-layer protocol."
+ },
+ {
+  "q": "A developer asks whether SFTP is just FTP running through an SSH tunnel.\nWhich of the following is the BEST answer?",
+  "correct": [
+   "No, SFTP is a separate protocol that runs over SSH."
+  ],
+  "wrong": [
+   "Yes, SFTP uses the identical FTP command set over a tunnel.",
+   "Yes, SFTP is FTP with TLS added on port 990.",
+   "No, SFTP is a version of TFTP that adds passwords."
+  ],
+  "ex": "SFTP is its own protocol designed for SSH, not tunneled FTP."
+ },
+ {
+  "q": "Which of the following is a common command-line SFTP client?",
+  "correct": [
+   "sftp"
+  ],
+  "wrong": [
+   "nslookup",
+   "ping",
+   "arp"
+  ],
+  "ex": "The OpenSSH sftp client connects to SFTP servers."
+ },
+ {
+  "q": "A student matches secure file transfer options.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "SFTP – TCP 22",
+   "FTPS – TLS"
+  ],
+  "wrong": [
+   "SFTP – UDP 69",
+   "FTPS – SSH",
+   "SFTP – TCP 21"
+  ],
+  "ex": "SFTP uses SSH on 22; FTPS uses TLS."
+ },
+ {
+  "q": "Which of the following protocols also uses SSH to copy files?",
+  "correct": [
+   "SCP"
+  ],
+  "wrong": [
+   "TFTP",
+   "SNMP",
+   "LDAP"
+  ],
+  "ex": "SCP (secure copy) uses SSH as well."
+ },
+ {
+  "q": "An SFTP server's firewall rule allows TCP 22 only from a partner's public IP.\nWhich of the following security principles does this demonstrate?",
+  "correct": [
+   "Least privilege"
+  ],
+  "wrong": [
+   "Defense removal",
+   "Open access",
+   "Implicit allow"
+  ],
+  "ex": "Restricting source addresses limits exposure."
+ },
+ {
+  "q": "Which of the following is MOST likely required on the client to use SFTP key authentication?",
+  "correct": [
+   "Private key file"
+  ],
+  "wrong": [
+   "Public DNS record",
+   "DHCP reservation",
+   "SNMP community"
+  ],
+  "ex": "The client holds the private key; the server has the public key."
+ },
+ {
+  "q": "An SFTP user's key-based login fails after a server rebuild, while password login still works.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Public key not reinstalled"
+  ],
+  "wrong": [
+   "TCP port 22 is now blocked",
+   "The server's DNS record is missing",
+   "The client's private key expired"
+  ],
+  "ex": "The authorized_keys file must contain the user's public key."
+ },
+ {
+  "q": "Where is a user's public key typically stored on a Linux SFTP server?",
+  "correct": [
+   "~/.ssh/authorized_keys"
+  ],
+  "wrong": [
+   "/etc/ssh/sshd_config",
+   "/etc/ssh/ssh_host_rsa_key",
+   "~/.ssh/known_hosts"
+  ],
+  "ex": "authorized_keys lists keys allowed to log in."
+ },
+ {
+  "q": "An auditor requires that file transfers to a bank partner be encrypted and use a single firewall rule.\nWhich of the following BEST meets this requirement?",
+  "correct": [
+   "SFTP on TCP 22"
+  ],
+  "wrong": [
+   "FTP on 20/21",
+   "TFTP on UDP 69",
+   "HTTP on TCP 80"
+  ],
+  "ex": "SFTP is encrypted and uses one port."
+ },
+ {
+  "q": "A help desk technician troubleshoots an SFTP connection that times out.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "Firewall TCP 22",
+   "SSH service running"
+  ],
+  "wrong": [
+   "UDP 69 open on the server",
+   "SNMP community string",
+   "Passive port range on the server"
+  ],
+  "ex": "Timeouts suggest the port is blocked or the service isn't listening."
+ },
+ {
+  "q": "Which of the following error messages BEST indicates an SFTP authentication problem?",
+  "correct": [
+   "Permission denied (publickey)"
+  ],
+  "wrong": [
+   "Connection timed out on port 22",
+   "Network is unreachable",
+   "No route to host found"
+  ],
+  "ex": "\"Permission denied\" means the server rejected credentials."
+ },
+ {
+  "q": "An SFTP client returns \"Connection refused\" when connecting to a server.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "No service listening on 22"
+  ],
+  "wrong": [
+   "Wrong password was entered",
+   "Server host key has changed",
+   "Server disk is completely full"
+  ],
+  "ex": "Refused means the host responded but nothing listens on the port."
+ },
+ {
+  "q": "Which of the following file transfer protocols is MOST appropriate for transferring sensitive data across the internet?",
+  "correct": [
+   "SFTP"
+  ],
+  "wrong": [
+   "TFTP",
+   "FTP",
+   "HTTP"
+  ],
+  "ex": "SFTP encrypts data in transit."
+ },
+ {
+  "q": "A company migrates from FTP to SFTP. Users ask whether they need to open additional firewall ports for data.\nWhich of the following is CORRECT?",
+  "correct": [
+   "No, only TCP 22 needed"
+  ],
+  "wrong": [
+   "Yes, open TCP 20 outbound",
+   "Yes, open UDP 69 both ways",
+   "Yes, open ports 1024-65535"
+  ],
+  "ex": "SFTP uses one connection for control and data."
+ },
+ {
+  "q": "Which of the following is a disadvantage of SFTP compared with FTPS for some legacy systems?",
+  "correct": [
+   "SFTP does not use FTP commands, so legacy FTP software cannot use it."
+  ],
+  "wrong": [
+   "SFTP sends passwords in cleartext",
+   "SFTP requires UDP port 69",
+   "SFTP provides no encryption"
+  ],
+  "ex": "SFTP is a different protocol, so FTP-only clients can't use it."
+ },
+ {
+  "q": "A network team documents secure file transfer protocols.\nWhich protocols encrypt data in transit? (Choose two.)",
+  "correct": [
+   "SFTP",
+   "SCP"
+  ],
+  "wrong": [
+   "TFTP",
+   "FTP",
+   "Telnet"
+  ],
+  "ex": "Both SFTP and SCP use SSH encryption."
+ },
+ {
+  "q": "A Windows administrator needs a GUI tool to transfer files to a Linux server using SFTP.\nWhich of the following could be used?",
+  "correct": [
+   "WinSCP"
+  ],
+  "wrong": [
+   "nslookup",
+   "PuTTYgen only",
+   "Event Viewer"
+  ],
+  "ex": "WinSCP is a common SFTP/SCP GUI client."
+ },
+ {
+  "q": "Which of the following statements BEST describes the SSH host key used by an SFTP server?",
+  "correct": [
+   "It identifies the server so clients can confirm they reached the right host."
+  ],
+  "wrong": [
+   "It identifies the user account that is logging in to the server.",
+   "It encrypts DNS queries that the client sends to the server.",
+   "It digitally signs every file stored on the SFTP server."
+  ],
+  "ex": "Host keys let clients verify the server's identity."
+ },
+ {
+  "q": "An SFTP transfer of a 10 GB file is slow compared with the same file over FTP on the LAN.\nWhich of the following BEST explains the difference?",
+  "correct": [
+   "The encryption and decryption add processing overhead."
+  ],
+  "wrong": [
+   "UDP packet loss",
+   "A slow DNS server",
+   "A duplex mismatch"
+  ],
+  "ex": "Encrypting data adds CPU and protocol overhead."
+ },
+ {
+  "q": "Which of the following is required for SFTP to work on a Linux server?",
+  "correct": [
+   "SSH server running"
+  ],
+  "wrong": [
+   "TFTP server running",
+   "DHCP server running",
+   "SNMP agent running"
+  ],
+  "ex": "SFTP depends on the SSH daemon."
+ },
+ {
+  "q": "An administrator wants to monitor SFTP use for audits.\nWhich of the following should be logged? (Choose two.)",
+  "correct": [
+   "Login attempts",
+   "Files transferred"
+  ],
+  "wrong": [
+   "Switch port speeds",
+   "Client MAC addresses",
+   "Interface error counters"
+  ],
+  "ex": "Logs of logins and file operations support auditing."
+ },
+ {
+  "q": "A vendor says it supports \"secure FTP\" and asks the company to open TCP 21 and TCP 990.\nWhich protocol is the vendor MOST likely using?",
+  "correct": [
+   "FTPS"
+  ],
+  "wrong": [
+   "SFTP",
+   "SCP",
+   "TFTP"
+  ],
+  "ex": "Ports 21/990 indicate FTPS, not SFTP."
+ },
+ {
+  "q": "Which of the following is MOST similar to SFTP in terms of port and security?",
+  "correct": [
+   "SCP"
+  ],
+  "wrong": [
+   "TFTP",
+   "FTP",
+   "HTTP"
+  ],
+  "ex": "SCP also runs over SSH on port 22."
+ },
+ {
+  "q": "A network technician must allow SFTP from the internal network to a cloud server. The firewall uses outbound filtering.\nWhich of the following rules is needed?",
+  "correct": [
+   "Allow outbound TCP 22"
+  ],
+  "wrong": [
+   "Allow outbound UDP 69",
+   "Allow inbound TCP 21",
+   "Allow outbound TCP 23"
+  ],
+  "ex": "Clients connect outbound to port 22."
+ },
+ {
+  "q": "A student lists facts about SFTP.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Uses TCP 22",
+   "Encrypts file contents"
+  ],
+  "wrong": [
+   "Uses TCP 21",
+   "Sends passwords in cleartext",
+   "Requires a data channel on 20"
+  ],
+  "ex": "SFTP runs on 22 and encrypts all traffic."
+ },
+ {
+  "q": "Which of the following statements BEST explains why SFTP is easier to firewall than FTP?",
+  "correct": [
+   "SFTP uses a single TCP connection on port 22 for commands and data."
+  ],
+  "wrong": [
+   "SFTP sends all file data over UDP, which firewalls always allow.",
+   "SFTP needs no authentication step, so no rules are required.",
+   "SFTP shares TCP port 80 with web traffic on every server."
+  ],
+  "ex": "FTP needs a separate data connection; SFTP doesn't."
+ },
+ {
+  "q": "A compliance policy requires removing all cleartext file transfer protocols. The team still uses FTP and TFTP.\nWhich protocol should replace FTP for user file transfers?",
+  "correct": [
+   "SFTP"
+  ],
+  "wrong": [
+   "TFTP",
+   "Telnet",
+   "HTTP"
+  ],
+  "ex": "SFTP provides encrypted file transfer."
+ },
+ {
+  "q": "A company replaces an FTP server with SFTP and updates its firewall documentation.\nWhich of the following rules can be REMOVED? (Choose two.)",
+  "correct": [
+   "Inbound TCP 21",
+   "Inbound passive data range"
+  ],
+  "wrong": [
+   "Inbound TCP 22",
+   "Return traffic for TCP 22 sessions",
+   "Logging rule for TCP 22"
+  ],
+  "ex": "SFTP needs only TCP 22; FTP control and data rules are no longer required."
+ }
+]

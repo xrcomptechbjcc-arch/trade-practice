@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following is the standard Ethernet MTU?",
+  "correct": [
+   "1500 bytes"
+  ],
+  "wrong": [
+   "9000 bytes per frame",
+   "576 bytes per packet",
+   "65535 bytes per frame"
+  ],
+  "ex": "Standard Ethernet payload MTU is 1,500 bytes."
+ },
+ {
+  "q": "Which of the following statements BEST describes jumbo frames?",
+  "correct": [
+   "Jumbo frames carry payloads larger than the standard 1500-byte MTU."
+  ],
+  "wrong": [
+   "Jumbo frames are smaller than the 64-byte Ethernet minimum.",
+   "Jumbo frames carry two VLAN tags instead of one.",
+   "Jumbo frames are always sent as broadcasts to every port."
+  ],
+  "ex": "Jumbo frames commonly carry up to about 9,000 bytes of payload."
+ },
+ {
+  "q": "A storage network moves large iSCSI blocks between servers and a SAN, and the team wants to reduce per-frame overhead.\nWhich of the following should be enabled end to end?",
+  "correct": [
+   "Jumbo frames"
+  ],
+  "wrong": [
+   "Half duplex",
+   "PortFast",
+   "DHCP snooping"
+  ],
+  "ex": "Larger frames reduce header and CPU overhead for bulk transfers."
+ },
+ {
+  "q": "A network engineer plans to enable jumbo frames for a storage VLAN.\nWhich of the following are required? (Choose two.)",
+  "correct": [
+   "Same MTU on every hop",
+   "NICs support jumbo"
+  ],
+  "wrong": [
+   "Jumbo on internet uplink",
+   "Half duplex on servers",
+   "Disable VLAN tagging"
+  ],
+  "ex": "Every device in the path must support and be configured for the larger MTU."
+ },
+ {
+  "q": "After enabling 9000-byte MTU on servers, small pings work but large transfers to the SAN stall. One switch in the path still uses 1500.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "MTU mismatch in path"
+  ],
+  "wrong": [
+   "Duplex mismatch on NICs",
+   "Wrong VLAN on servers",
+   "DNS server failure"
+  ],
+  "ex": "Oversized frames are dropped at the hop with the smaller MTU."
+ },
+ {
+  "q": "Which of the following is a benefit of jumbo frames?",
+  "correct": [
+   "Less overhead per byte"
+  ],
+  "wrong": [
+   "Lower latency for VoIP",
+   "Better Wi-Fi roaming",
+   "More VLAN IDs"
+  ],
+  "ex": "Fewer frames are needed to move the same data."
+ },
+ {
+  "q": "Which of the following is a risk of enabling jumbo frames inconsistently?",
+  "correct": [
+   "Large frames may be dropped or fragmented along the path."
+  ],
+  "wrong": [
+   "More VLANs required",
+   "Faster STP",
+   "Fewer CRC errors"
+  ],
+  "ex": "Mismatched MTUs cause drops or fragmentation."
+ },
+ {
+  "q": "An engineer wants to verify a path supports 9000-byte frames between two Windows servers.\nWhich of the following commands is BEST?",
+  "correct": [
+   "ping -f -l 8972 host"
+  ],
+  "wrong": [
+   "ping -t host (continuous)",
+   "tracert -d host to the SAN",
+   "pathping -n host to the SAN"
+  ],
+  "ex": "Don't-fragment with an 8972-byte payload (plus 28 bytes of headers) tests a 9000 MTU."
+ },
+ {
+  "q": "Which of the following statements BEST describes the IP Don't Fragment bit?",
+  "correct": [
+   "When set, routers must not fragment the packet and drop it if it is too large."
+  ],
+  "wrong": [
+   "When set, every router on the path must fragment the packet.",
+   "When set, the packet is marked as voice traffic for priority.",
+   "When set, the packet is marked for encryption by the next router."
+  ],
+  "ex": "With DF set, routers drop oversized packets and send ICMP messages."
+ },
+ {
+  "q": "Which of the following ICMP messages is used by path MTU discovery?",
+  "correct": [
+   "Fragmentation needed"
+  ],
+  "wrong": [
+   "Echo reply (type 0)",
+   "Time exceeded (TTL)",
+   "Redirect to better gateway"
+  ],
+  "ex": "Routers report \"fragmentation needed\" with the next-hop MTU."
+ },
+ {
+  "q": "VPN users can browse some sites but large pages hang. A firewall blocks all ICMP.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "PMTUD blocked"
+  ],
+  "wrong": [
+   "DNS failure",
+   "DHCP failure",
+   "Duplex mismatch"
+  ],
+  "ex": "Without ICMP \"fragmentation needed,\" senders don't learn the smaller MTU."
+ },
+ {
+  "q": "Which of the following reduces MTU problems for TCP across tunnels?",
+  "correct": [
+   "TCP MSS clamping on the tunnel interface"
+  ],
+  "wrong": [
+   "A larger DHCP scope",
+   "A shorter DNS TTL",
+   "BPDU guard"
+  ],
+  "ex": "Adjusting MSS keeps TCP segments small enough for the tunnel."
+ },
+ {
+  "q": "A network engineer troubleshoots large-packet failures over a GRE/IPsec tunnel.\nWhich of the following fixes may help? (Choose two.)",
+  "correct": [
+   "Lower tunnel MTU",
+   "Adjust TCP MSS"
+  ],
+  "wrong": [
+   "Enable half duplex",
+   "Disable ARP",
+   "Raise DNS TTL"
+  ],
+  "ex": "Reducing MTU/MSS accounts for tunnel overhead."
+ },
+ {
+  "q": "Which of the following overheads makes a VXLAN underlay need a larger MTU?",
+  "correct": [
+   "~50-byte encapsulation"
+  ],
+  "wrong": [
+   "4-byte CRC trailer only",
+   "2-byte VLAN ID field only",
+   "No extra overhead at all"
+  ],
+  "ex": "VXLAN adds about 50 bytes."
+ },
+ {
+  "q": "Which of the following statements BEST describes baby giant frames?",
+  "correct": [
+   "They are frames slightly larger than 1500 bytes, often from added tags."
+  ],
+  "wrong": [
+   "They are frames shorter than the 64-byte Ethernet minimum.",
+   "They are full 9000-byte jumbo frames used in data centers.",
+   "They are frames that fail the CRC check at the receiver."
+  ],
+  "ex": "Extra tags (e.g., QinQ, MPLS) push frames slightly above standard size."
+ },
+ {
+  "q": "A switch counts many \"giants\" on a port connected to a server configured for jumbo frames.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Switch port MTU too small"
+  ],
+  "wrong": [
+   "Patch cable is too short",
+   "Duplex is set to auto",
+   "Port is assigned to VLAN 1"
+  ],
+  "ex": "The switch sees frames larger than its configured MTU."
+ },
+ {
+  "q": "Which of the following does a \"giant\" counter on a switch interface indicate?",
+  "correct": [
+   "Frames above max size"
+  ],
+  "wrong": [
+   "Frames below 64 bytes",
+   "Frames with VLAN tags",
+   "Frames with no errors"
+  ],
+  "ex": "Giants exceed the configured maximum frame size."
+ },
+ {
+  "q": "A student lists MTU facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Ethernet MTU is 1500",
+   "Jumbo is often 9000"
+  ],
+  "wrong": [
+   "Jumbo is 576",
+   "Ethernet MTU is 9000",
+   "MTU only applies to Wi-Fi"
+  ],
+  "ex": "Standard 1500; jumbo commonly 9000."
+ },
+ {
+  "q": "A data center enables jumbo frames on the storage VLAN only, while user VLANs keep 1500.\nWhich of the following BEST describes this design?",
+  "correct": [
+   "Jumbo only where useful"
+  ],
+  "wrong": [
+   "A misconfigured design that will fail",
+   "A design that requires routing changes",
+   "A design that disables storage traffic"
+  ],
+  "ex": "Jumbo frames are typically limited to specific segments."
+ },
+ {
+  "q": "Which of the following traffic types benefits LEAST from jumbo frames?",
+  "correct": [
+   "Small VoIP packets"
+  ],
+  "wrong": [
+   "Bulk storage transfers",
+   "VM migration traffic",
+   "Backup streams"
+  ],
+  "ex": "VoIP packets are small; jumbo frames don't help."
+ },
+ {
+  "q": "An engineer enables 9216-byte MTU on a core switch but forgets the router uplink, which uses 1500.\nWhich of the following will MOST likely happen to large packets routed to the internet?",
+  "correct": [
+   "Large packets will be fragmented or dropped at the router."
+  ],
+  "wrong": [
+   "They will be sent faster",
+   "They will be encrypted",
+   "They will be broadcast"
+  ],
+  "ex": "The router must fragment (or drop with DF set)."
+ },
+ {
+  "q": "Which of the following Windows command shows interface MTU values?",
+  "correct": [
+   "netsh int ipv4 show subint"
+  ],
+  "wrong": [
+   "ipconfig /flushdns",
+   "arp -a on the server",
+   "route print -4 on the host"
+  ],
+  "ex": "netsh shows MTU per interface."
+ },
+ {
+  "q": "Which of the following Linux commands sets an interface MTU to 9000?",
+  "correct": [
+   "ip link set eth0 mtu 9000"
+  ],
+  "wrong": [
+   "ip route add default mtu 9000",
+   "ifconfig eth0 vlan 9000 up",
+   "arp -s eth0 mtu 9000"
+  ],
+  "ex": "ip link sets link parameters such as MTU."
+ },
+ {
+  "q": "A PPPoE DSL connection has an MTU of 1492. Some websites fail to load fully.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Adjust MSS for 1492"
+  ],
+  "wrong": [
+   "Raise the WAN MTU to 9000",
+   "Disable DNS on the router",
+   "Enable PortFast on the LAN"
+  ],
+  "ex": "PPPoE adds 8 bytes of overhead, so MTU/MSS must account for it."
+ },
+ {
+  "q": "Which of the following is the default MSS for TCP over standard Ethernet?",
+  "correct": [
+   "1460 bytes"
+  ],
+  "wrong": [
+   "1500 bytes",
+   "9000 bytes",
+   "576 bytes"
+  ],
+  "ex": "1500 − 20 (IP) − 20 (TCP) = 1460."
+ },
+ {
+  "q": "A network technician troubleshoots an MTU issue.\nWhich symptoms are typical? (Choose two.)",
+  "correct": [
+   "Small pings work",
+   "Large transfers hang"
+  ],
+  "wrong": [
+   "No link light on the port",
+   "APIPA address on the host",
+   "Host is in the wrong VLAN"
+  ],
+  "ex": "Small packets fit; large ones get dropped."
+ },
+ {
+  "q": "Which of the following statements BEST describes fragmentation?",
+  "correct": [
+   "A packet is split into smaller pieces so it fits the next link's MTU."
+  ],
+  "wrong": [
+   "Several frames are combined into one larger frame for speed.",
+   "Frames are tagged with VLAN IDs before they cross a trunk.",
+   "Packet payloads are encrypted before they leave the router."
+  ],
+  "ex": "Routers (IPv4) can split packets that exceed the next MTU."
+ },
+ {
+  "q": "Which of the following statements about IPv6 fragmentation is TRUE?",
+  "correct": [
+   "Only the source host fragments packets; routers do not fragment them."
+  ],
+  "wrong": [
+   "Routers fragment IPv6 packets freely whenever the MTU is smaller.",
+   "IPv6 packets can never be fragmented by any device.",
+   "IPv6 uses the IPv4 Don't Fragment bit to control fragmentation."
+  ],
+  "ex": "IPv6 routers don't fragment; hosts use PMTUD."
+ },
+ {
+  "q": "An IPv6 path has a smaller MTU, and a firewall blocks ICMPv6 Packet Too Big messages.\nWhich of the following will MOST likely occur?",
+  "correct": [
+   "Large packets black-holed"
+  ],
+  "wrong": [
+   "Routers fragment the packets",
+   "Transfers become faster",
+   "Only DNS lookups fail"
+  ],
+  "ex": "IPv6 depends on PTB messages for PMTUD."
+ },
+ {
+  "q": "Which of the following is the minimum IPv6 MTU?",
+  "correct": [
+   "1280 bytes"
+  ],
+  "wrong": [
+   "576 bytes",
+   "1500 bytes",
+   "9000 bytes"
+  ],
+  "ex": "IPv6 links must support at least 1,280 bytes."
+ },
+ {
+  "q": "An engineer plans a jumbo-frame vMotion network.\nWhich items must be set to 9000? (Choose two.)",
+  "correct": [
+   "Host vmkernel ports",
+   "Physical switch ports"
+  ],
+  "wrong": [
+   "Internet edge router WAN",
+   "User laptop NIC drivers",
+   "Office printer interfaces"
+  ],
+  "ex": "All devices on the vMotion path need matching MTU."
+ },
+ {
+  "q": "A vMotion network has MTU 9000 on hosts and switches, but the distributed vSwitch uses 1500.\nWhich of the following will happen?",
+  "correct": [
+   "Large frames dropped"
+  ],
+  "wrong": [
+   "Migrations become faster",
+   "No effect on migrations",
+   "VLANs disappear from hosts"
+  ],
+  "ex": "Every layer must match."
+ },
+ {
+  "q": "Which of the following frames would be considered a \"runt\"?",
+  "correct": [
+   "Under 64 bytes"
+  ],
+  "wrong": [
+   "Over 1518 bytes",
+   "Exactly 1500 bytes",
+   "9000 bytes"
+  ],
+  "ex": "Runts are smaller than the Ethernet minimum."
+ },
+ {
+  "q": "An engineer sets MTU 9000 on a server but leaves the switch port at 1500. The server sends large frames to another server.\nWhich counter MOST likely increments on the switch?",
+  "correct": [
+   "Giants/input errors"
+  ],
+  "wrong": [
+   "Runts on the port only",
+   "Late collisions on the port",
+   "Output drops on the uplink"
+  ],
+  "ex": "Frames bigger than the port's MTU are counted as giants."
+ },
+ {
+  "q": "Which of the following statements BEST describes MTU in general?",
+  "correct": [
+   "MTU is the largest payload a frame or packet can carry on a link."
+  ],
+  "wrong": [
+   "MTU is the smallest frame size that a link will accept.",
+   "MTU is the number of VLANs that a link can carry.",
+   "MTU is the speed that two devices negotiate for a link."
+  ],
+  "ex": "Maximum transmission unit limits packet size."
+ },
+ {
+  "q": "A student compares jumbo frames and standard frames.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Jumbo lowers overhead",
+   "Needs end-to-end support"
+  ],
+  "wrong": [
+   "Jumbo works across the internet",
+   "Standard MTU is 9000 bytes",
+   "Jumbo needs no switch configuration"
+  ],
+  "ex": "Jumbo frames need consistent support."
+ },
+ {
+  "q": "A storage team asks for jumbo frames to be enabled on the internet-facing firewall too.\nWhich of the following is the BEST response?",
+  "correct": [
+   "Jumbo frames are not needed on internet links, since the internet uses 1500."
+  ],
+  "wrong": [
+   "Required for faster internet",
+   "Required by the ISP",
+   "Required for DNS"
+  ],
+  "ex": "Internet paths generally use 1500-byte MTU."
+ },
+ {
+  "q": "Which of the following technologies is MOST likely to require a larger underlay MTU?",
+  "correct": [
+   "VXLAN overlays"
+  ],
+  "wrong": [
+   "Plain access ports",
+   "DHCP clients",
+   "DNS queries"
+  ],
+  "ex": "Encapsulation adds headers."
+ },
+ {
+  "q": "A technician runs \"ping -f -l 1472 10.0.0.1\" successfully and \"ping -f -l 1473 10.0.0.1\" fails.\nWhat is the path MTU?",
+  "correct": [
+   "1500"
+  ],
+  "wrong": [
+   "1472",
+   "1473",
+   "9000"
+  ],
+  "ex": "1472 + 28 = 1500."
+ },
+ {
+  "q": "Which of the following header sizes are subtracted from MTU to calculate the max ping payload in IPv4?",
+  "correct": [
+   "28 bytes (IP+ICMP)"
+  ],
+  "wrong": [
+   "40 bytes (TCP+IP)",
+   "14 bytes (Ethernet)",
+   "50 bytes (VXLAN)"
+  ],
+  "ex": "20-byte IP header plus 8-byte ICMP header."
+ },
+ {
+  "q": "A network engineer enables jumbo frames on a Cisco switch.\nWhich of the following considerations apply? (Choose two.)",
+  "correct": [
+   "May need reload",
+   "Verify with DF ping"
+  ],
+  "wrong": [
+   "It changes the VLAN IDs",
+   "It disables spanning tree",
+   "It removes trunk ports"
+  ],
+  "ex": "Some platforms need a global setting and reload; test afterward."
+ },
+ {
+  "q": "An iSCSI SAN shows poor throughput, and packet captures reveal many fragmented packets.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "MTU mismatch"
+  ],
+  "wrong": [
+   "VLAN mismatch",
+   "DNS mismatch",
+   "PoE mismatch"
+  ],
+  "ex": "Fragmentation indicates inconsistent MTU."
+ },
+ {
+  "q": "Which of the following statements BEST describes path MTU?",
+  "correct": [
+   "Path MTU is the smallest MTU of any link between the source and destination."
+  ],
+  "wrong": [
+   "Path MTU is the largest MTU found on any link along the path.",
+   "Path MTU is the average of all the link MTUs on the path.",
+   "Path MTU is the MTU of the first hop from the source only."
+  ],
+  "ex": "The smallest link MTU limits the whole path."
+ },
+ {
+  "q": "Traffic crosses links with MTUs of 9000, 1500, and 9000.\nWhat is the path MTU?",
+  "correct": [
+   "1500"
+  ],
+  "wrong": [
+   "9000",
+   "19500",
+   "6500"
+  ],
+  "ex": "The smallest MTU determines the path MTU."
+ },
+ {
+  "q": "Which of the following network types commonly uses jumbo frames?",
+  "correct": [
+   "Storage LANs"
+  ],
+  "wrong": [
+   "Guest Wi-Fi networks",
+   "Internet WAN links",
+   "Home DSL connections"
+  ],
+  "ex": "Jumbo frames are common in storage and data center networks."
+ },
+ {
+  "q": "A help desk technician explains MTU problems to a user.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Oversized may drop",
+   "All hops must match"
+  ],
+  "wrong": [
+   "MTU only affects Wi-Fi",
+   "A bigger MTU always helps",
+   "MTU sets the IP address"
+  ],
+  "ex": "Consistent MTU prevents drops."
+ },
+ {
+  "q": "After enabling jumbo frames, an engineer wants to confirm the switch interface MTU.\nWhich of the following commands is BEST?",
+  "correct": [
+   "show interfaces"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show ip route summary",
+   "show spanning-tree detail"
+  ],
+  "ex": "show interfaces lists MTU."
+ },
+ {
+  "q": "A technician is told that backup traffic between two servers on the same switch will use jumbo frames. Both servers are set to 9000, but backups fail while normal file shares work.\nWhich of the following should the technician check NEXT?",
+  "correct": [
+   "Switch port MTU"
+  ],
+  "wrong": [
+   "Server DNS settings",
+   "DHCP lease times",
+   "Wi-Fi channel width"
+  ],
+  "ex": "The switch must also allow jumbo frames."
+ },
+ {
+  "q": "A network technician writes a checklist for enabling jumbo frames on a storage VLAN.\nWhich steps belong on the checklist? (Choose two.)",
+  "correct": [
+   "Set MTU on all hops",
+   "Test with DF pings"
+  ],
+  "wrong": [
+   "Enable on internet edge",
+   "Set half duplex",
+   "Remove VLAN tags"
+  ],
+  "ex": "Configure every device in the path and verify."
+ },
+ {
+  "q": "Which of the following is MOST likely the MTU of a typical jumbo frame setting?",
+  "correct": [
+   "9000"
+  ],
+  "wrong": [
+   "1500",
+   "576",
+   "64"
+  ],
+  "ex": "Many devices use 9000 (some 9216) for jumbo frames."
+ }
+]

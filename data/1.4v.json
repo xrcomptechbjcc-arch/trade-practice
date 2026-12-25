@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following traffic types is sent from one host to one specific host?",
+  "correct": [
+   "Unicast"
+  ],
+  "wrong": [
+   "Broadcast",
+   "Multicast",
+   "Anycast to a group"
+  ],
+  "ex": "Unicast is one-to-one communication."
+ },
+ {
+  "q": "Which of the following traffic types is sent to all hosts in a broadcast domain?",
+  "correct": [
+   "Broadcast"
+  ],
+  "wrong": [
+   "Unicast",
+   "Anycast",
+   "Multicast to a group"
+  ],
+  "ex": "Broadcasts reach every host on the local segment."
+ },
+ {
+  "q": "Which of the following traffic types is sent to a group of subscribed hosts?",
+  "correct": [
+   "Multicast"
+  ],
+  "wrong": [
+   "Broadcast",
+   "Unicast",
+   "Anycast"
+  ],
+  "ex": "Multicast delivers one stream to hosts that joined the group."
+ },
+ {
+  "q": "Which of the following traffic types delivers packets to the nearest of several hosts sharing one address?",
+  "correct": [
+   "Anycast"
+  ],
+  "wrong": [
+   "Multicast",
+   "Broadcast",
+   "Unicast to all"
+  ],
+  "ex": "Anycast routes to the closest node advertising the address."
+ },
+ {
+  "q": "A company streams a live training video to 300 employees. The network team wants to send one stream that only interested hosts receive.\nWhich of the following traffic types is BEST?",
+  "correct": [
+   "Multicast"
+  ],
+  "wrong": [
+   "Broadcast",
+   "Unicast",
+   "Anycast"
+  ],
+  "ex": "Multicast avoids duplicate streams and limits delivery to subscribers."
+ },
+ {
+  "q": "Public DNS providers announce the same IP address from many data centers worldwide so users reach the closest server.\nWhich of the following addressing methods is being used?",
+  "correct": [
+   "Anycast"
+  ],
+  "wrong": [
+   "Multicast",
+   "Broadcast",
+   "Unicast"
+  ],
+  "ex": "Anycast routes each user to the nearest instance."
+ },
+ {
+  "q": "A student lists characteristics of broadcast traffic.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Stays in the local subnet",
+   "Received by all hosts"
+  ],
+  "wrong": [
+   "Crosses routers by default",
+   "Sent only to subscribers",
+   "Used only by IPv6"
+  ],
+  "ex": "Broadcasts reach all local hosts and are not routed by default."
+ },
+ {
+  "q": "Which of the following IPv4 addresses is the limited broadcast address?",
+  "correct": [
+   "255.255.255.255"
+  ],
+  "wrong": [
+   "0.0.0.0",
+   "127.0.0.1",
+   "224.0.0.1"
+  ],
+  "ex": "255.255.255.255 is the limited broadcast."
+ },
+ {
+  "q": "Which of the following IPv4 address ranges is reserved for multicast?",
+  "correct": [
+   "224.0.0.0–239.255.255.255"
+  ],
+  "wrong": [
+   "10.0.0.0–10.255.255.255",
+   "169.254.0.0–169.254.255.255",
+   "240.0.0.0–255.255.255.254"
+  ],
+  "ex": "Class D (224.0.0.0/4) is multicast."
+ },
+ {
+  "q": "A DHCP client sends a Discover message before it has an IP address.\nWhich of the following traffic types does it use?",
+  "correct": [
+   "Broadcast"
+  ],
+  "wrong": [
+   "Unicast to the server",
+   "Multicast to a group",
+   "Anycast to the nearest"
+  ],
+  "ex": "DHCP Discover is a broadcast because the client doesn't know the server's address."
+ },
+ {
+  "q": "Which of the following protocols uses broadcasts to find a MAC address for a known IPv4 address?",
+  "correct": [
+   "ARP"
+  ],
+  "wrong": [
+   "DNS",
+   "NTP",
+   "SNMP"
+  ],
+  "ex": "ARP requests are broadcast on the local segment."
+ },
+ {
+  "q": "Which of the following does IPv6 use instead of broadcast?",
+  "correct": [
+   "Multicast"
+  ],
+  "wrong": [
+   "Anycast only",
+   "Unicast only",
+   "Broadcast ARP"
+  ],
+  "ex": "IPv6 has no broadcast; it uses multicast (e.g., for Neighbor Discovery)."
+ },
+ {
+  "q": "A network engineer explains IPv6 traffic types.\nWhich of the following does IPv6 support? (Choose two.)",
+  "correct": [
+   "Multicast",
+   "Anycast"
+  ],
+  "wrong": [
+   "Broadcast",
+   "ARP broadcasts",
+   "Limited broadcast 255.255.255.255"
+  ],
+  "ex": "IPv6 supports unicast, multicast, and anycast but not broadcast."
+ },
+ {
+  "q": "Users on a large flat network with 2,000 hosts report slow performance. Packet captures show heavy ARP and other broadcast traffic.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Split into VLANs"
+  ],
+  "wrong": [
+   "Increase the DNS TTL",
+   "Add more DHCP servers",
+   "Use longer cables"
+  ],
+  "ex": "Smaller broadcast domains reduce broadcast load."
+ },
+ {
+  "q": "Which of the following devices separates broadcast domains by default?",
+  "correct": [
+   "Router"
+  ],
+  "wrong": [
+   "Hub",
+   "Unmanaged switch",
+   "Wireless bridge"
+  ],
+  "ex": "Routers don't forward broadcasts."
+ },
+ {
+  "q": "Which of the following protocols allows hosts to join multicast groups on IPv4 networks?",
+  "correct": [
+   "IGMP"
+  ],
+  "wrong": [
+   "ICMP",
+   "ARP",
+   "DHCP"
+  ],
+  "ex": "Internet Group Management Protocol manages multicast membership."
+ },
+ {
+  "q": "A switch floods multicast video to every port, even ports with no viewers.\nWhich of the following features should be enabled?",
+  "correct": [
+   "IGMP snooping"
+  ],
+  "wrong": [
+   "Port mirroring",
+   "DHCP snooping",
+   "Spanning tree"
+  ],
+  "ex": "IGMP snooping forwards multicast only to interested ports."
+ },
+ {
+  "q": "Which of the following routing protocols is used to route multicast traffic between subnets?",
+  "correct": [
+   "PIM"
+  ],
+  "wrong": [
+   "RIP",
+   "STP",
+   "VRRP"
+  ],
+  "ex": "Protocol Independent Multicast builds multicast distribution trees."
+ },
+ {
+  "q": "A network engineer deploys multicast for IPTV across several VLANs.\nWhich of the following are typically required? (Choose two.)",
+  "correct": [
+   "IGMP on hosts/switches",
+   "PIM on routers"
+  ],
+  "wrong": [
+   "Broadcast forwarding",
+   "ARP proxy on all ports",
+   "DHCP relay for video"
+  ],
+  "ex": "Hosts join with IGMP; routers use PIM."
+ },
+ {
+  "q": "Which of the following is MOST likely a unicast communication?",
+  "correct": [
+   "Web page download"
+  ],
+  "wrong": [
+   "DHCP Discover",
+   "ARP request",
+   "Routing hello to 224.0.0.5"
+  ],
+  "ex": "Browsing is one client to one server."
+ },
+ {
+  "q": "OSPF routers send hello packets to 224.0.0.5.\nWhich of the following traffic types is this?",
+  "correct": [
+   "Multicast"
+  ],
+  "wrong": [
+   "Broadcast to all hosts",
+   "Unicast to one router",
+   "Anycast to the nearest"
+  ],
+  "ex": "224.0.0.5 is the OSPF all-routers multicast group."
+ },
+ {
+  "q": "Which of the following statements BEST describes a directed broadcast?",
+  "correct": [
+   "A packet is sent to the broadcast address of a specific remote subnet."
+  ],
+  "wrong": [
+   "A packet is sent to every network on the internet at once.",
+   "A unicast packet is sent to the local default router only.",
+   "A multicast packet is sent to one subscribed host group."
+  ],
+  "ex": "A directed broadcast targets another subnet's broadcast address."
+ },
+ {
+  "q": "A security team disables directed broadcasts on routers.\nWhich of the following attacks does this MOST help prevent?",
+  "correct": [
+   "Smurf attacks that use broadcast amplification"
+  ],
+  "wrong": [
+   "TCP SYN flood attacks on servers",
+   "DNS cache poisoning on resolvers",
+   "DHCP starvation on the LAN"
+  ],
+  "ex": "Smurf attacks send ICMP to directed broadcasts to amplify traffic."
+ },
+ {
+  "q": "Which of the following is the broadcast address of 192.168.10.0/24?",
+  "correct": [
+   "192.168.10.255"
+  ],
+  "wrong": [
+   "192.168.10.0",
+   "192.168.10.1",
+   "192.168.255.255"
+  ],
+  "ex": "The last address in the subnet is the broadcast."
+ },
+ {
+  "q": "A student matches traffic types to examples.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "ARP request – broadcast",
+   "IPTV stream – multicast"
+  ],
+  "wrong": [
+   "Web browsing – broadcast",
+   "DHCP Discover – anycast",
+   "ARP request – multicast"
+  ],
+  "ex": "ARP requests are broadcast; IPTV uses multicast."
+ },
+ {
+  "q": "Which of the following traffic types uses the MOST network resources when sending the same data to many hosts?",
+  "correct": [
+   "Sending a separate unicast stream to every host"
+  ],
+  "wrong": [
+   "Sending one multicast stream to the group",
+   "Sending one anycast packet to the nearest host",
+   "Sending one broadcast frame to the subnet"
+  ],
+  "ex": "Sending separate unicast copies multiplies bandwidth use."
+ },
+ {
+  "q": "A CDN uses the same IP address in many cities, and routing directs each user to the closest edge.\nWhich benefit does this provide?",
+  "correct": [
+   "Users reach the nearest site, which lowers latency."
+  ],
+  "wrong": [
+   "It creates more broadcasts on the network.",
+   "It requires larger subnets in each city.",
+   "It reduces the number of routes on the internet."
+  ],
+  "ex": "Anycast shortens paths to users."
+ },
+ {
+  "q": "Which of the following IPv6 address prefixes identifies multicast?",
+  "correct": [
+   "ff00::/8"
+  ],
+  "wrong": [
+   "fe80::/10",
+   "fc00::/7",
+   "2000::/3"
+  ],
+  "ex": "IPv6 multicast addresses begin with ff."
+ },
+ {
+  "q": "An IPv6 host needs to find the MAC address of a neighbor.\nWhich of the following does it use?",
+  "correct": [
+   "NDP multicast NS"
+  ],
+  "wrong": [
+   "ARP broadcast request",
+   "DHCPv6 broadcast discover",
+   "Anycast DNS lookup"
+  ],
+  "ex": "NDP uses solicited-node multicast instead of ARP broadcasts."
+ },
+ {
+  "q": "A network engineer reduces unnecessary traffic on access switches.\nWhich of the following help? (Choose two.)",
+  "correct": [
+   "IGMP snooping",
+   "Smaller VLANs"
+  ],
+  "wrong": [
+   "Disable all routing",
+   "Use hubs",
+   "Flood all multicast"
+  ],
+  "ex": "Limiting multicast flooding and broadcast domains reduces traffic."
+ },
+ {
+  "q": "Which of the following statements BEST describes a broadcast storm?",
+  "correct": [
+   "Broadcast frames loop endlessly and multiply until they consume the network."
+  ],
+  "wrong": [
+   "A single unicast frame is sent repeatedly to one server.",
+   "A multicast group join request is sent by several hosts.",
+   "An anycast route is withdrawn from the internet routing table."
+  ],
+  "ex": "Loops cause broadcasts to multiply endlessly."
+ },
+ {
+  "q": "After someone connects two switch ports with a patch cable, the network slows to a crawl and switch CPU hits 100%.\nWhich of the following is MOST likely occurring?",
+  "correct": [
+   "A broadcast storm caused by a switching loop"
+  ],
+  "wrong": [
+   "A multicast join flood",
+   "A DHCP outage",
+   "A DNS failure"
+  ],
+  "ex": "A loop without STP causes a broadcast storm."
+ },
+ {
+  "q": "Which of the following protocols prevents broadcast storms caused by switching loops?",
+  "correct": [
+   "STP"
+  ],
+  "wrong": [
+   "IGMP",
+   "PIM",
+   "ARP"
+  ],
+  "ex": "Spanning Tree blocks redundant paths."
+ },
+ {
+  "q": "A student lists facts about multicast.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "One-to-many delivery",
+   "Uses 224.0.0.0/4 in IPv4"
+  ],
+  "wrong": [
+   "Reaches every host",
+   "Uses 255.255.255.255",
+   "Requires a separate copy per host"
+  ],
+  "ex": "Multicast sends one stream to subscribed hosts."
+ },
+ {
+  "q": "Which of the following traffic types does DHCP relay convert broadcasts into?",
+  "correct": [
+   "Unicast packets addressed to the DHCP server"
+  ],
+  "wrong": [
+   "Multicast packets sent to all routers on the link",
+   "Anycast packets sent to the nearest server",
+   "Broadcast storms on the remote network segment"
+  ],
+  "ex": "The relay forwards client broadcasts as unicast to the server."
+ },
+ {
+  "q": "A routing protocol advertisement is sent to all routers on a link using 224.0.0.9.\nWhich protocol is MOST likely sending this?",
+  "correct": [
+   "RIPv2"
+  ],
+  "wrong": [
+   "OSPF",
+   "EIGRP",
+   "BGP"
+  ],
+  "ex": "RIPv2 uses multicast 224.0.0.9."
+ },
+ {
+  "q": "Which of the following is MOST likely an anycast use case?",
+  "correct": [
+   "Root DNS servers that share one address worldwide"
+  ],
+  "wrong": [
+   "ARP requests on the LAN",
+   "DHCP discovery messages",
+   "Point-to-point VoIP calls"
+  ],
+  "ex": "Root DNS servers use anycast for resilience and speed."
+ },
+ {
+  "q": "Users stream a multicast video, but viewers in another VLAN can't receive it, while local viewers can.\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "Multicast routing (PIM) between the VLANs"
+  ],
+  "wrong": [
+   "IGMP on the video source",
+   "Port security",
+   "A DHCP relay"
+  ],
+  "ex": "Routers need PIM to forward multicast between subnets."
+ },
+ {
+  "q": "A network administrator chooses traffic types for applications.\nWhich matches are BEST? (Choose two.)",
+  "correct": [
+   "Stock ticker feed – multicast",
+   "File download – unicast"
+  ],
+  "wrong": [
+   "File download – broadcast",
+   "Stock feed – broadcast across WAN",
+   "ARP – anycast"
+  ],
+  "ex": "Feeds to many subscribers suit multicast; downloads are unicast."
+ },
+ {
+  "q": "Which of the following statements BEST describes unicast flooding on a switch?",
+  "correct": [
+   "Frames for an unknown destination MAC are sent out every port in the VLAN."
+  ],
+  "wrong": [
+   "Multicast frames are sent only to ports with subscribed hosts.",
+   "Broadcast frames are blocked at the router interface.",
+   "Anycast packets are delivered to the nearest host only."
+  ],
+  "ex": "Switches flood frames for unknown destination MACs."
+ },
+ {
+  "q": "A switch's MAC address table is full, and it begins sending unicast frames out every port.\nWhich of the following attacks may have caused this?",
+  "correct": [
+   "An attacker flooded the switch with fake MAC addresses."
+  ],
+  "wrong": [
+   "An attacker sent ICMP echoes to a broadcast address.",
+   "An attacker abused open DNS resolvers to amplify replies.",
+   "An attacker exhausted the DHCP scope with fake requests."
+  ],
+  "ex": "MAC flooding overflows the table, forcing flooding."
+ },
+ {
+  "q": "Which of the following IPv4 multicast addresses means \"all hosts on this subnet\"?",
+  "correct": [
+   "224.0.0.1"
+  ],
+  "wrong": [
+   "224.0.0.5",
+   "224.0.0.9",
+   "239.0.0.1"
+  ],
+  "ex": "224.0.0.1 is all hosts."
+ },
+ {
+  "q": "A firewall blocks all traffic to 255.255.255.255 from a segment.\nWhich of the following services on that segment will MOST likely be affected?",
+  "correct": [
+   "DHCP client discovery"
+  ],
+  "wrong": [
+   "HTTPS browsing",
+   "SMTP relay",
+   "SSH sessions"
+  ],
+  "ex": "DHCP discovery uses limited broadcasts."
+ },
+ {
+  "q": "A student compares anycast and multicast.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Anycast: nearest node",
+   "Multicast: group members"
+  ],
+  "wrong": [
+   "Anycast reaches every node",
+   "Multicast reaches one node",
+   "Both are types of broadcast"
+  ],
+  "ex": "Anycast delivers to one nearest member; multicast delivers to all group members."
+ },
+ {
+  "q": "Which of the following traffic types is MOST likely used by a host sending a file to a printer?",
+  "correct": [
+   "Unicast"
+  ],
+  "wrong": [
+   "Broadcast to all hosts",
+   "Multicast to a group",
+   "Anycast to the nearest"
+  ],
+  "ex": "Print jobs go to one destination."
+ },
+ {
+  "q": "A network has many IoT devices that send discovery broadcasts every second.\nWhich of the following would BEST limit the impact on other devices?",
+  "correct": [
+   "Use an IoT VLAN"
+  ],
+  "wrong": [
+   "Increase the DNS TTL",
+   "Add DHCP servers",
+   "Use longer cables"
+  ],
+  "ex": "Isolating them contains broadcasts."
+ },
+ {
+  "q": "Which of the following IPv6 traffic types allows several routers to share one address so clients reach the nearest?",
+  "correct": [
+   "Anycast"
+  ],
+  "wrong": [
+   "Multicast",
+   "Broadcast",
+   "Link-local only"
+  ],
+  "ex": "IPv6 anycast addresses are shared by multiple nodes."
+ },
+ {
+  "q": "A network engineer documents traffic that does NOT cross routers by default.\nWhich of the following stay local? (Choose two.)",
+  "correct": [
+   "Limited broadcasts",
+   "ARP requests"
+  ],
+  "wrong": [
+   "Unicast to remote IPs",
+   "Routed multicast with PIM",
+   "Anycast DNS queries"
+  ],
+  "ex": "Broadcasts and ARP stay in the local segment."
+ },
+ {
+  "q": "Two branch offices need to receive the same multicast video from headquarters over the WAN.\nWhich of the following must the WAN routers support?",
+  "correct": [
+   "Multicast routing"
+  ],
+  "wrong": [
+   "Broadcast forwarding",
+   "Anycast DNS",
+   "Directed broadcasts"
+  ],
+  "ex": "Multicast must be routed across the WAN (or tunneled)."
+ },
+ {
+  "q": "A help desk technician notices that a new PC cannot get an IP address on a VLAN whose DHCP server is on a different subnet, although PCs on the server's own subnet work fine.\nWhich of the following BEST explains the problem?",
+  "correct": [
+   "Broadcasts don't cross routers"
+  ],
+  "wrong": [
+   "Unicast is blocked by routers",
+   "The DNS server is down",
+   "The patch cable is bad"
+  ],
+  "ex": "DHCP Discover is a broadcast; without a relay it stays in the local subnet."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following is the PRIMARY purpose of Spanning Tree Protocol?",
+  "correct": [
+   "To prevent Layer 2 switching loops on redundant links"
+  ],
+  "wrong": [
+   "To route traffic between VLANs on a switch",
+   "To bundle several links for more speed",
+   "To assign IP addresses to switch ports"
+  ],
+  "ex": "STP blocks redundant paths to prevent switching loops."
+ },
+ {
+  "q": "Which IEEE standard defines the original Spanning Tree Protocol?",
+  "correct": [
+   "802.1D"
+  ],
+  "wrong": [
+   "802.1Q VLAN tagging",
+   "802.1X port authentication",
+   "802.3ad link aggregation"
+  ],
+  "ex": "802.1D is classic STP."
+ },
+ {
+  "q": "Which of the following statements BEST describes Rapid Spanning Tree Protocol?",
+  "correct": [
+   "RSTP (802.1w) converges much faster than classic 802.1D spanning tree."
+  ],
+  "wrong": [
+   "RSTP is classic 802.1D spanning tree with longer timers added.",
+   "RSTP is a routing protocol used to move traffic between VLANs.",
+   "RSTP is a wireless roaming protocol for moving between APs."
+  ],
+  "ex": "RSTP converges in seconds instead of 30–50 seconds."
+ },
+ {
+  "q": "A switched network takes about 50 seconds to restore connectivity after a link failure.\nWhich of the following would MOST improve convergence time?",
+  "correct": [
+   "Use RSTP"
+  ],
+  "wrong": [
+   "Use longer STP timers",
+   "Disable all redundancy",
+   "Add more VLANs"
+  ],
+  "ex": "Rapid STP converges much faster than legacy 802.1D."
+ },
+ {
+  "q": "Which of the following is elected first in a spanning tree topology?",
+  "correct": [
+   "Root bridge"
+  ],
+  "wrong": [
+   "Designated router",
+   "Backup bridge",
+   "Edge port"
+  ],
+  "ex": "All path calculations are made relative to the root bridge."
+ },
+ {
+  "q": "Which of the following determines the root bridge in STP?",
+  "correct": [
+   "Lowest bridge ID"
+  ],
+  "wrong": [
+   "Highest MAC address",
+   "Highest port count",
+   "Newest software version"
+  ],
+  "ex": "Bridge ID = priority + MAC; lowest wins."
+ },
+ {
+  "q": "An old access switch in a closet became the STP root bridge because all switches use default priority and it has the lowest MAC address.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Lower core switch priority"
+  ],
+  "wrong": [
+   "Raise the access switch MAC",
+   "Disable STP on the core",
+   "Remove the uplinks"
+  ],
+  "ex": "Set the core's priority lower so it wins the root election."
+ },
+ {
+  "q": "A network engineer explains STP port roles.\nWhich of the following are STP/RSTP port roles? (Choose two.)",
+  "correct": [
+   "Root port",
+   "Designated port"
+  ],
+  "wrong": [
+   "Trunk port",
+   "Access port",
+   "Voice VLAN port"
+  ],
+  "ex": "Port roles include root, designated, alternate and backup."
+ },
+ {
+  "q": "Which of the following port roles is the best path toward the root bridge on a non-root switch?",
+  "correct": [
+   "Root port"
+  ],
+  "wrong": [
+   "Designated port",
+   "Alternate port",
+   "Edge port"
+  ],
+  "ex": "Each non-root switch has one root port."
+ },
+ {
+  "q": "Which of the following is the default STP bridge priority?",
+  "correct": [
+   "32768"
+  ],
+  "wrong": [
+   "0",
+   "4096",
+   "65535"
+  ],
+  "ex": "Priority defaults to 32768 and is set in increments of 4096."
+ },
+ {
+  "q": "Which of the following priority values would MOST likely make a switch the root bridge?",
+  "correct": [
+   "4096"
+  ],
+  "wrong": [
+   "32768",
+   "61440",
+   "36864"
+  ],
+  "ex": "Lower priority values win."
+ },
+ {
+  "q": "An engineer wants a specific core switch to be root for all VLANs.\nWhich of the following commands is BEST?",
+  "correct": [
+   "spanning-tree vlan 1-4094 priority 4096"
+  ],
+  "wrong": [
+   "spanning-tree portfast default on all",
+   "spanning-tree bpduguard enable globally",
+   "spanning-tree vlan 1-4094 cost 4096 now"
+  ],
+  "ex": "Setting a low priority makes it root."
+ },
+ {
+  "q": "Which of the following does STP exchange to build the topology?",
+  "correct": [
+   "BPDUs"
+  ],
+  "wrong": [
+   "LSAs",
+   "Hellos from HSRP",
+   "DHCP offers"
+  ],
+  "ex": "Bridge Protocol Data Units carry STP information."
+ },
+ {
+  "q": "Which of the following legacy STP port states forwards traffic?",
+  "correct": [
+   "Forwarding"
+  ],
+  "wrong": [
+   "Blocking",
+   "Listening",
+   "Learning only"
+  ],
+  "ex": "Only forwarding ports send and receive user frames."
+ },
+ {
+  "q": "A student lists legacy 802.1D port states.\nWhich are valid states? (Choose two.)",
+  "correct": [
+   "Listening",
+   "Learning"
+  ],
+  "wrong": [
+   "Flooding",
+   "Trunking",
+   "Bundling state"
+  ],
+  "ex": "States: disabled, blocking, listening, learning, forwarding."
+ },
+ {
+  "q": "Which of the following RSTP port states replaces blocking and listening?",
+  "correct": [
+   "Discarding"
+  ],
+  "wrong": [
+   "Learning",
+   "Forwarding",
+   "Disabled"
+  ],
+  "ex": "RSTP has discarding, learning and forwarding."
+ },
+ {
+  "q": "Which of the following features lets an access port skip listening and learning?",
+  "correct": [
+   "PortFast"
+  ],
+  "wrong": [
+   "BPDU guard",
+   "Root guard",
+   "Loop guard"
+  ],
+  "ex": "PortFast moves edge ports directly to forwarding."
+ },
+ {
+  "q": "PCs on access ports get APIPA addresses at boot because the port takes 30 seconds to forward.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Enable PortFast"
+  ],
+  "wrong": [
+   "Disable DHCP",
+   "Raise STP priority",
+   "Use half duplex"
+  ],
+  "ex": "PortFast avoids the forwarding delay on edge ports."
+ },
+ {
+  "q": "Which of the following features shuts down a PortFast port if it receives a BPDU?",
+  "correct": [
+   "BPDU guard"
+  ],
+  "wrong": [
+   "Root guard",
+   "PortFast trunk",
+   "UplinkFast"
+  ],
+  "ex": "BPDU guard err-disables ports that receive BPDUs."
+ },
+ {
+  "q": "A user plugs a small switch into a desk port, and the port immediately goes err-disabled.\nWhich of the following features MOST likely triggered?",
+  "correct": [
+   "BPDU guard"
+  ],
+  "wrong": [
+   "Port security",
+   "DHCP snooping",
+   "LACP"
+  ],
+  "ex": "The new switch sent BPDUs on a guarded edge port."
+ },
+ {
+  "q": "Which of the following features prevents a downstream switch from becoming root?",
+  "correct": [
+   "Root guard"
+  ],
+  "wrong": [
+   "PortFast",
+   "BPDU filter",
+   "Voice VLAN"
+  ],
+  "ex": "Root guard blocks superior BPDUs on designated ports."
+ },
+ {
+  "q": "A network engineer hardens STP at the access layer.\nWhich features should be enabled on user ports? (Choose two.)",
+  "correct": [
+   "PortFast",
+   "BPDU guard"
+  ],
+  "wrong": [
+   "Root bridge priority 0",
+   "Trunk negotiation",
+   "BPDU forwarding to all"
+  ],
+  "ex": "Edge ports should forward quickly and reject BPDUs."
+ },
+ {
+  "q": "Which of the following variants runs a separate spanning tree per VLAN (Cisco)?",
+  "correct": [
+   "PVST+"
+  ],
+  "wrong": [
+   "MSTP single instance",
+   "CST",
+   "802.1D only"
+  ],
+  "ex": "Per-VLAN Spanning Tree Plus runs one instance per VLAN."
+ },
+ {
+  "q": "Which of the following standards maps multiple VLANs to a few spanning tree instances?",
+  "correct": [
+   "MSTP (802.1s)"
+  ],
+  "wrong": [
+   "PVST+ (Cisco)",
+   "802.1D (classic)",
+   "802.1w (RSTP only)"
+  ],
+  "ex": "Multiple Spanning Tree groups VLANs into instances."
+ },
+ {
+  "q": "An engineer wants VLANs 10–20 to forward on uplink A and VLANs 30–40 on uplink B to use both links.\nWhich of the following is BEST?",
+  "correct": [
+   "Root per VLAN group"
+  ],
+  "wrong": [
+   "Disable STP on both uplinks",
+   "One root for every VLAN",
+   "Replace the switches with hubs"
+  ],
+  "ex": "Per-VLAN root placement load-balances across uplinks."
+ },
+ {
+  "q": "Which of the following does STP use to choose between equal paths to root?",
+  "correct": [
+   "Path cost, then bridge ID"
+  ],
+  "wrong": [
+   "VLAN number only",
+   "Neighbor MAC address only",
+   "Port speed label only"
+  ],
+  "ex": "Lowest cost wins; ties use sender bridge ID and port ID."
+ },
+ {
+  "q": "Which of the following STP path costs is LOWER?",
+  "correct": [
+   "10 Gbps link"
+  ],
+  "wrong": [
+   "1 Gbps link",
+   "100 Mbps link",
+   "10 Mbps link"
+  ],
+  "ex": "Faster links have lower cost."
+ },
+ {
+  "q": "A switch has two uplinks to the root: a 1 Gbps and a 10 Gbps link.\nWhich uplink will become the root port by default?",
+  "correct": [
+   "10 Gbps link"
+  ],
+  "wrong": [
+   "1 Gbps link",
+   "Both forward equally",
+   "Neither link"
+  ],
+  "ex": "Lower cost (faster) path wins."
+ },
+ {
+  "q": "A student compares STP and RSTP.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "RSTP converges faster",
+   "RSTP is 802.1w"
+  ],
+  "wrong": [
+   "STP is 802.1w",
+   "RSTP uses learning only",
+   "STP converges faster"
+  ],
+  "ex": "RSTP (802.1w) improves convergence."
+ },
+ {
+  "q": "Two switches are connected by two cables without STP. Within seconds, the network slows and switch CPUs spike.\nWhich of the following is occurring?",
+  "correct": [
+   "A broadcast storm caused by the switching loop"
+  ],
+  "wrong": [
+   "Duplex mismatch",
+   "DHCP exhaustion",
+   "DNS failure"
+  ],
+  "ex": "Without STP, the loop multiplies broadcasts."
+ },
+ {
+  "q": "Which of the following statements BEST describes a designated port?",
+  "correct": [
+   "It is the port that forwards traffic for a segment toward the root bridge."
+  ],
+  "wrong": [
+   "It is a blocked backup port that waits for another port to fail.",
+   "It is the port on a non-root switch that faces toward the root.",
+   "It is a port that an administrator has disabled with shutdown."
+  ],
+  "ex": "Each segment has one designated port that forwards toward it."
+ },
+ {
+  "q": "Which of the following RSTP roles is a blocked backup path to the root?",
+  "correct": [
+   "Alternate port"
+  ],
+  "wrong": [
+   "Root port",
+   "Designated port",
+   "Edge port"
+  ],
+  "ex": "Alternate ports provide a backup to the root port."
+ },
+ {
+  "q": "An engineer runs \"show spanning-tree vlan 10\" and sees \"This bridge is the root.\"\nWhich of the following is TRUE about the switch's ports in VLAN 10?",
+  "correct": [
+   "All ports designated"
+  ],
+  "wrong": [
+   "All ports are root ports",
+   "All ports are blocking",
+   "All ports are alternate"
+  ],
+  "ex": "The root bridge has no root port; its ports are designated."
+ },
+ {
+  "q": "Which of the following commands displays STP status per VLAN?",
+  "correct": [
+   "show spanning-tree"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show ip route",
+   "show interfaces trunk"
+  ],
+  "ex": "It shows root, roles and states."
+ },
+ {
+  "q": "A technician investigates a suspected switching loop.\nWhich symptoms are typical? (Choose two.)",
+  "correct": [
+   "MAC flapping",
+   "Broadcast storm"
+  ],
+  "wrong": [
+   "Faster throughput on links",
+   "Fewer interface errors",
+   "Lower switch CPU usage"
+  ],
+  "ex": "Loops cause MAC flapping and storms."
+ },
+ {
+  "q": "Which of the following does a loop cause in switch MAC tables?",
+  "correct": [
+   "The same MAC addresses keep flapping between ports."
+  ],
+  "wrong": [
+   "The MAC table freezes in place and stops learning.",
+   "The MAC addresses in the table become encrypted.",
+   "The MAC addresses are removed from the table forever."
+  ],
+  "ex": "The same MAC is learned on different ports repeatedly."
+ },
+ {
+  "q": "A switch logs \"MAC address flapping between Gi1/0/1 and Gi1/0/2.\" A new patch cable connects those two ports.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Remove the cable that is creating the loop"
+  ],
+  "wrong": [
+   "Increase MAC table size",
+   "Disable MAC learning",
+   "Add a VLAN"
+  ],
+  "ex": "The cable created a loop."
+ },
+ {
+  "q": "Which of the following describes BPDU filter?",
+  "correct": [
+   "Suppresses BPDUs"
+  ],
+  "wrong": [
+   "Err-disables the port on a BPDU",
+   "Blocks superior BPDUs only",
+   "Speeds up convergence on trunks"
+  ],
+  "ex": "BPDU filter suppresses BPDUs and can create loops if misused."
+ },
+ {
+  "q": "Which of the following feature protects against unidirectional links causing loops?",
+  "correct": [
+   "Loop guard/UDLD"
+  ],
+  "wrong": [
+   "PortFast on edge ports",
+   "Voice VLAN on access ports",
+   "LACP on uplink bundles"
+  ],
+  "ex": "Loop guard and UDLD detect missing BPDUs or one-way links."
+ },
+ {
+  "q": "A fiber uplink fails in one direction, and a blocked port starts forwarding, causing a loop.\nWhich of the following would MOST likely prevent this?",
+  "correct": [
+   "UDLD or loop guard on the fiber uplinks"
+  ],
+  "wrong": [
+   "PortFast on the uplink",
+   "A shorter STP timer",
+   "BPDU filter"
+  ],
+  "ex": "These detect unidirectional failures."
+ },
+ {
+  "q": "An engineer designs STP for a three-tier campus.\nWhich choices are BEST? (Choose two.)",
+  "correct": [
+   "Root at distribution/core",
+   "Backup root configured"
+  ],
+  "wrong": [
+   "Root at an access switch",
+   "STP disabled on uplinks",
+   "Default priority everywhere"
+  ],
+  "ex": "Place root and secondary root deliberately."
+ },
+ {
+  "q": "Which of the following statements BEST describes how a port channel looks to STP?",
+  "correct": [
+   "STP treats the whole bundle as one logical link, so no member is blocked."
+  ],
+  "wrong": [
+   "STP treats each member as a separate link and blocks all but one.",
+   "STP treats the bundle as a blocked link until a member fails.",
+   "STP treats the bundle as a trunk that leads only to the root."
+  ],
+  "ex": "STP treats the bundle as a single interface."
+ },
+ {
+  "q": "An engineer wants to use two uplinks without STP blocking one.\nWhich of the following is BEST?",
+  "correct": [
+   "Bundle with LACP"
+  ],
+  "wrong": [
+   "Disable STP on both uplinks",
+   "Connect them through hubs",
+   "Remove VLANs from the uplinks"
+  ],
+  "ex": "An EtherChannel avoids blocking."
+ },
+ {
+  "q": "Which of the following statements BEST describes the STP timers in 802.1D?",
+  "correct": [
+   "Hello, max age, and forward delay control how STP detects changes and converges."
+  ],
+  "wrong": [
+   "Lease, renew, and rebind timers control how STP assigns addresses.",
+   "TTL, MTU, and MSS values control how STP forwards frames.",
+   "Hello, dead, and wait timers control how STP forms adjacencies."
+  ],
+  "ex": "Classic STP uses these three timers."
+ },
+ {
+  "q": "Which of the following is the default forward delay in 802.1D?",
+  "correct": [
+   "15 seconds"
+  ],
+  "wrong": [
+   "2 seconds",
+   "20 seconds",
+   "60 seconds"
+  ],
+  "ex": "Listening and learning each last 15 seconds."
+ },
+ {
+  "q": "A student lists STP facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Lowest bridge ID is root",
+   "BPDUs share topology"
+  ],
+  "wrong": [
+   "Highest priority becomes root",
+   "STP routes IP packets",
+   "STP assigns VLANs to ports"
+  ],
+  "ex": "Lowest bridge ID wins; BPDUs carry STP data."
+ },
+ {
+  "q": "A new switch with priority 0 is added to the network and causes traffic to reroute through it as root.\nWhich of the following would have prevented this?",
+  "correct": [
+   "Root guard on ports"
+  ],
+  "wrong": [
+   "PortFast on the uplinks",
+   "BPDU filter on access ports",
+   "A higher STP priority everywhere"
+  ],
+  "ex": "Root guard blocks unexpected root claims."
+ },
+ {
+  "q": "Which of the following statements BEST describes an STP edge port?",
+  "correct": [
+   "An edge port connects to an end host and moves directly to forwarding."
+  ],
+  "wrong": [
+   "An edge port faces toward the root bridge on a non-root switch.",
+   "An edge port is a trunk that connects to another switch.",
+   "An edge port stays in the blocking state to prevent loops."
+  ],
+  "ex": "Edge ports connect to non-switch devices."
+ },
+ {
+  "q": "An access port connected to a PC shows \"BLK\" for 30 seconds after link up, then \"FWD.\"\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "PortFast"
+  ],
+  "wrong": [
+   "BPDU guard",
+   "Root guard",
+   "Loop guard"
+  ],
+  "ex": "Without PortFast, the port goes through legacy states."
+ },
+ {
+  "q": "A technician is preparing new access switch ports for classroom PCs.\nWhich spanning tree features should be enabled on these ports? (Choose two.)",
+  "correct": [
+   "PortFast",
+   "BPDU guard"
+  ],
+  "wrong": [
+   "Root guard on uplinks only",
+   "BPDU filter globally",
+   "Priority 0 on access"
+  ],
+  "ex": "Edge ports should come up fast and shut down if a switch is attached."
+ }
+]

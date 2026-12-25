@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following is the RFC 1918 private range for a Class A-sized block?",
+  "correct": [
+   "10.0.0.0/8"
+  ],
+  "wrong": [
+   "100.64.0.0/10",
+   "127.0.0.0/8",
+   "169.254.0.0/16"
+  ],
+  "ex": "10.0.0.0–10.255.255.255 is private."
+ },
+ {
+  "q": "Which of the following is the RFC 1918 private range that covers 16 Class B-sized networks?",
+  "correct": [
+   "172.16.0.0/12"
+  ],
+  "wrong": [
+   "172.16.0.0/16",
+   "172.0.0.0/8",
+   "172.32.0.0/12"
+  ],
+  "ex": "172.16.0.0–172.31.255.255 is private."
+ },
+ {
+  "q": "Which of the following is the RFC 1918 private range commonly used in home networks?",
+  "correct": [
+   "192.168.0.0/16"
+  ],
+  "wrong": [
+   "192.0.0.0/8",
+   "192.168.0.0/24 only",
+   "192.169.0.0/16"
+  ],
+  "ex": "192.168.0.0–192.168.255.255 is private."
+ },
+ {
+  "q": "A student lists RFC 1918 ranges.\nWhich of the following are RFC 1918 private ranges? (Choose two.)",
+  "correct": [
+   "10.0.0.0/8",
+   "172.16.0.0/12"
+  ],
+  "wrong": [
+   "169.254.0.0/16",
+   "100.64.0.0/10",
+   "127.0.0.0/8"
+  ],
+  "ex": "RFC 1918 covers 10/8, 172.16/12, and 192.168/16."
+ },
+ {
+  "q": "Which of the following is the LAST address in the 172.16.0.0/12 private range?",
+  "correct": [
+   "172.31.255.255"
+  ],
+  "wrong": [
+   "172.16.255.255",
+   "172.32.255.255",
+   "172.255.255.255"
+  ],
+  "ex": "A /12 starting at 172.16 ends at 172.31.255.255."
+ },
+ {
+  "q": "A technician configures 172.33.10.5 on an internal server believing it's private. The server receives unexpected internet traffic responses.\nWhich of the following BEST explains the issue?",
+  "correct": [
+   "172.33.x.x is outside 172.16.0.0/12, so it is public."
+  ],
+  "wrong": [
+   "172.33.x.x is an APIPA address used when DHCP fails.",
+   "172.33.x.x is part of the loopback range on every host.",
+   "172.33.x.x is a multicast range used by routing protocols."
+  ],
+  "ex": "Only 172.16–172.31 is private."
+ },
+ {
+  "q": "Which of the following addresses is in an RFC 1918 range?",
+  "correct": [
+   "172.30.1.1"
+  ],
+  "wrong": [
+   "172.15.1.1",
+   "172.32.1.1",
+   "171.30.1.1"
+  ],
+  "ex": "172.30 falls within 172.16–172.31."
+ },
+ {
+  "q": "Which of the following addresses is NOT private?",
+  "correct": [
+   "192.169.1.1"
+  ],
+  "wrong": [
+   "192.168.1.1",
+   "10.255.0.1",
+   "172.20.0.1"
+  ],
+  "ex": "192.169 is outside 192.168.0.0/16."
+ },
+ {
+  "q": "A company with 40,000 devices across many sites needs a private range with the most room for subnetting.\nWhich of the following ranges is BEST?",
+  "correct": [
+   "10.0.0.0/8"
+  ],
+  "wrong": [
+   "192.168.0.0/16",
+   "172.16.0.0/12",
+   "169.254.0.0/16"
+  ],
+  "ex": "10/8 provides over 16 million addresses."
+ },
+ {
+  "q": "A network engineer chooses private ranges for different sites.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "10/8 is the largest",
+   "192.168/16 is smallest"
+  ],
+  "wrong": [
+   "172.16/12 is the largest",
+   "192.168/16 is Class A space",
+   "10/8 is publicly routable"
+  ],
+  "ex": "10/8 has the most addresses; 192.168/16 the fewest."
+ },
+ {
+  "q": "How many total addresses does 172.16.0.0/12 contain?",
+  "correct": [
+   "1,048,576"
+  ],
+  "wrong": [
+   "65,536",
+   "16,777,216",
+   "4,096"
+  ],
+  "ex": "2²⁰ = 1,048,576."
+ },
+ {
+  "q": "How many total addresses does 192.168.0.0/16 contain?",
+  "correct": [
+   "65,536"
+  ],
+  "wrong": [
+   "256",
+   "1,048,576",
+   "16,777,216"
+  ],
+  "ex": "2¹⁶ = 65,536."
+ },
+ {
+  "q": "An admin needs a private /24 for a lab and wants to avoid conflicts with common home networks used by VPN users.\nWhich of the following choices is BEST?",
+  "correct": [
+   "10.250.73.0/24, an uncommon private block"
+  ],
+  "wrong": [
+   "192.168.0.0/24",
+   "192.168.1.0/24",
+   "10.0.0.0/24"
+  ],
+  "ex": "Uncommon ranges reduce overlaps with home networks."
+ },
+ {
+  "q": "Which RFC defines the private IPv4 address ranges?",
+  "correct": [
+   "RFC 1918"
+  ],
+  "wrong": [
+   "RFC 3927",
+   "RFC 6598",
+   "RFC 791"
+  ],
+  "ex": "RFC 1918 defines private addressing."
+ },
+ {
+  "q": "Which of the following RFCs defines APIPA (169.254.0.0/16)?",
+  "correct": [
+   "RFC 3927"
+  ],
+  "wrong": [
+   "RFC 1918",
+   "RFC 6598",
+   "RFC 2460"
+  ],
+  "ex": "RFC 3927 covers IPv4 link-local addressing."
+ },
+ {
+  "q": "A firewall's internet-facing ACL blocks inbound packets with source 172.20.0.0/16.\nWhich of the following BEST explains why this rule is useful?",
+  "correct": [
+   "It drops spoofed packets that claim private source addresses."
+  ],
+  "wrong": [
+   "It blocks all DNS traffic that arrives from the internet.",
+   "It blocks DHCP replies that are sent from external servers.",
+   "It blocks NTP replies that come from public time servers."
+  ],
+  "ex": "RFC 1918 sources from the internet are spoofed."
+ },
+ {
+  "q": "A security engineer writes anti-spoofing ACLs for the internet edge.\nWhich sources should be denied inbound? (Choose two.)",
+  "correct": [
+   "192.168.0.0/16",
+   "172.16.0.0/12"
+  ],
+  "wrong": [
+   "8.8.8.0/24",
+   "151.101.0.0/16",
+   "104.16.0.0/12"
+  ],
+  "ex": "Private source ranges should never arrive from the internet."
+ },
+ {
+  "q": "Which of the following is the first usable host in 10.0.0.0/8?",
+  "correct": [
+   "10.0.0.1"
+  ],
+  "wrong": [
+   "10.0.0.0",
+   "10.255.255.255",
+   "10.0.1.0"
+  ],
+  "ex": "10.0.0.0 is the network address."
+ },
+ {
+  "q": "A technician sees 172.16.0.0/12 summarized in a route table.\nWhich of the following addresses does this route include?",
+  "correct": [
+   "172.24.100.5"
+  ],
+  "wrong": [
+   "172.32.0.5",
+   "172.15.255.5",
+   "173.16.0.5"
+  ],
+  "ex": "172.24 is within 172.16–172.31."
+ },
+ {
+  "q": "Which of the following subnet masks corresponds to /12?",
+  "correct": [
+   "255.240.0.0"
+  ],
+  "wrong": [
+   "255.255.0.0",
+   "255.0.0.0",
+   "255.248.0.0"
+  ],
+  "ex": "/12 = 255.240.0.0."
+ },
+ {
+  "q": "Which of the following is MOST likely a private IP for a corporate server?",
+  "correct": [
+   "10.20.30.40"
+  ],
+  "wrong": [
+   "20.30.40.50",
+   "172.40.1.1",
+   "193.168.1.1"
+  ],
+  "ex": "10.x.x.x is private."
+ },
+ {
+  "q": "Two branch offices both use 192.168.1.0/24, and now need a site-to-site VPN.\nWhich of the following is the BEST long-term solution?",
+  "correct": [
+   "Re-address one site so the two subnets no longer overlap."
+  ],
+  "wrong": [
+   "Configure APIPA addressing at both of the branch sites.",
+   "Point both sites to the same default gateway address.",
+   "Add more DNS servers at each site to resolve names."
+  ],
+  "ex": "Unique private subnets avoid overlap."
+ },
+ {
+  "q": "A network planner designs a private addressing scheme.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Unique subnets per site",
+   "Leave room for growth"
+  ],
+  "wrong": [
+   "Reuse same /24 everywhere",
+   "Use public ranges internally",
+   "Use 169.254 for servers"
+  ],
+  "ex": "Plan unique, scalable private ranges."
+ },
+ {
+  "q": "Which of the following ranges is NOT private but is often confused with RFC 1918?",
+  "correct": [
+   "100.64.0.0/10 (CGNAT shared space)"
+  ],
+  "wrong": [
+   "10.0.0.0/8",
+   "172.16.0.0/12",
+   "192.168.0.0/16"
+  ],
+  "ex": "100.64/10 is CGNAT shared space, not RFC 1918."
+ },
+ {
+  "q": "An engineer notices that a cloud VPC was created with 192.168.0.0/16, and the on-premises network uses 192.168.10.0/24.\nWhich of the following problems will occur when connecting them?",
+  "correct": [
+   "Overlapping routes"
+  ],
+  "wrong": [
+   "DNS service outages",
+   "DHCP address conflicts",
+   "Slow NTP synchronization"
+  ],
+  "ex": "The VPC range contains the on-prem subnet."
+ },
+ {
+  "q": "Which of the following is the network address of the 10.0.0.0/8 block?",
+  "correct": [
+   "10.0.0.0"
+  ],
+  "wrong": [
+   "10.0.0.1",
+   "10.255.255.255",
+   "10.0.0.255"
+  ],
+  "ex": "The first address identifies the network."
+ },
+ {
+  "q": "Which of the following is the broadcast address of 192.168.0.0/16?",
+  "correct": [
+   "192.168.255.255"
+  ],
+  "wrong": [
+   "192.168.0.255",
+   "192.168.255.0",
+   "192.255.255.255"
+  ],
+  "ex": "The last address in the /16."
+ },
+ {
+  "q": "A student checks addresses for RFC 1918 membership.\nWhich addresses are private? (Choose two.)",
+  "correct": [
+   "192.168.200.1",
+   "10.10.10.10"
+  ],
+  "wrong": [
+   "192.167.200.1",
+   "172.10.0.1",
+   "11.10.10.10"
+  ],
+  "ex": "Only addresses in the three RFC 1918 blocks are private."
+ },
+ {
+  "q": "A packet capture on the internet side of a firewall shows a source of 10.1.1.5 for outbound traffic.\nWhich of the following is MOST likely misconfigured?",
+  "correct": [
+   "The firewall's NAT rule is not translating the internal source."
+  ],
+  "wrong": [
+   "The firewall's DNS forwarders point to the wrong server.",
+   "The firewall's NTP server setting is configured incorrectly.",
+   "The DHCP scope on the firewall has run out of addresses."
+  ],
+  "ex": "Private sources should be translated before leaving."
+ },
+ {
+  "q": "Which of the following describes why RFC 1918 addresses can be reused by many organizations?",
+  "correct": [
+   "They are not routed on the public internet, so reuse never conflicts."
+  ],
+  "wrong": [
+   "They are assigned only by DHCP servers on each LAN.",
+   "They are encrypted by default whenever they leave a host.",
+   "They are used only for IPv6 traffic inside a company."
+  ],
+  "ex": "Internet routers don't carry private routes."
+ },
+ {
+  "q": "A cloud architect plans VPC ranges for 30 VPCs that will all peer with on-premises networks using 10.0.0.0/16.\nWhich of the following is BEST?",
+  "correct": [
+   "Assign each VPC its own unique /16 block"
+  ],
+  "wrong": [
+   "Same 10.0.0.0/16 in each",
+   "Public ranges in each",
+   "APIPA in each VPC"
+  ],
+  "ex": "Peered networks require unique ranges."
+ },
+ {
+  "q": "Which of the following summary routes covers all of 172.16.0.0 through 172.31.255.255?",
+  "correct": [
+   "172.16.0.0/12"
+  ],
+  "wrong": [
+   "172.16.0.0/16",
+   "172.16.0.0/11",
+   "172.0.0.0/12"
+  ],
+  "ex": "That span is exactly /12."
+ },
+ {
+  "q": "A firewall engineer creates an object group named \"RFC1918.\"\nWhich entries belong in this group? (Choose two.)",
+  "correct": [
+   "10.0.0.0/8",
+   "192.168.0.0/16"
+  ],
+  "wrong": [
+   "169.254.0.0/16",
+   "224.0.0.0/4",
+   "127.0.0.0/8"
+  ],
+  "ex": "The group should list 10/8, 172.16/12, and 192.168/16."
+ },
+ {
+  "q": "A remote user's home network is 172.16.5.0/24, and the corporate network uses 172.16.0.0/16.\nWhich of the following issues is MOST likely when the user connects to VPN?",
+  "correct": [
+   "The overlapping subnets cause a routing conflict."
+  ],
+  "wrong": [
+   "The VPN connection becomes noticeably faster for the user.",
+   "The laptop's DNS cache returns outdated records for servers.",
+   "The home router's DHCP scope runs out of addresses."
+  ],
+  "ex": "Overlapping private ranges confuse routing."
+ },
+ {
+  "q": "Which of the following is a valid private /24 inside 172.16.0.0/12?",
+  "correct": [
+   "172.31.5.0/24"
+  ],
+  "wrong": [
+   "172.32.5.0/24",
+   "172.15.5.0/24",
+   "173.16.5.0/24"
+  ],
+  "ex": "172.31 is the last private second octet in that block."
+ },
+ {
+  "q": "An organization uses 172.16.0.0/16 for HQ and wants to add branches from the same RFC 1918 block.\nWhich of the following is BEST for branch 1?",
+  "correct": [
+   "172.17.0.0/16"
+  ],
+  "wrong": [
+   "172.32.0.0/16",
+   "172.16.0.0/16",
+   "172.15.0.0/16"
+  ],
+  "ex": "172.17/16 is private and doesn't overlap HQ."
+ },
+ {
+  "q": "How many /16 networks fit in 172.16.0.0/12?",
+  "correct": [
+   "16"
+  ],
+  "wrong": [
+   "8",
+   "32",
+   "256"
+  ],
+  "ex": "2^(16−12) = 16."
+ },
+ {
+  "q": "How many /24 networks fit in 192.168.0.0/16?",
+  "correct": [
+   "256"
+  ],
+  "wrong": [
+   "16",
+   "128",
+   "65,536"
+  ],
+  "ex": "2^(24−16) = 256."
+ },
+ {
+  "q": "A student lists facts about private addressing.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Needs NAT to internet",
+   "Defined in RFC 1918"
+  ],
+  "wrong": [
+   "Unique worldwide on the internet",
+   "Routed by ISPs between sites",
+   "Defined by RFC 3927"
+  ],
+  "ex": "Private addresses need NAT and are defined in RFC 1918."
+ },
+ {
+  "q": "An engineer reviewing logs sees internal traffic from 192.168.300.5.\nWhich of the following BEST describes this address?",
+  "correct": [
+   "Invalid (octet over 255)"
+  ],
+  "wrong": [
+   "A valid private address",
+   "A valid public address",
+   "An APIPA link-local address"
+  ],
+  "ex": "Octets can't exceed 255."
+ },
+ {
+  "q": "Which of the following addresses is private?",
+  "correct": [
+   "10.0.0.255"
+  ],
+  "wrong": [
+   "9.255.255.255",
+   "11.0.0.0",
+   "101.0.0.1"
+  ],
+  "ex": "10.0.0.255 is within 10/8."
+ },
+ {
+  "q": "A security policy requires blocking any outbound packet whose source isn't from the company's private ranges 10.0.0.0/8.\nWhich of the following does this rule MOST help prevent?",
+  "correct": [
+   "It stops spoofed source addresses from leaving the network."
+  ],
+  "wrong": [
+   "It stops internal DNS lookups from reaching the DNS server.",
+   "It stops DHCP renewals from reaching the DHCP server.",
+   "It stops NTP synchronization with internal time servers."
+  ],
+  "ex": "Egress filtering stops spoofed sources leaving the network."
+ },
+ {
+  "q": "A network engineer chooses addressing for a new data center.\nWhich ranges are appropriate? (Choose two.)",
+  "correct": [
+   "10.100.0.0/16",
+   "172.20.0.0/16"
+  ],
+  "wrong": [
+   "8.8.0.0/16",
+   "169.254.0.0/16",
+   "127.0.0.0/16"
+  ],
+  "ex": "Use RFC 1918 space for internal networks."
+ },
+ {
+  "q": "Which of the following is the broadcast address of 172.16.0.0/12?",
+  "correct": [
+   "172.31.255.255"
+  ],
+  "wrong": [
+   "172.16.255.255",
+   "172.32.0.0",
+   "172.255.255.255"
+  ],
+  "ex": "The last address of the /12 block."
+ },
+ {
+  "q": "A technician must quickly decide whether 172.19.4.4 is internal-only.\nWhich statement is CORRECT?",
+  "correct": [
+   "Private (RFC 1918)"
+  ],
+  "wrong": [
+   "Public (internet routable)",
+   "APIPA link-local address",
+   "Loopback testing range"
+  ],
+  "ex": "172.19 is within 172.16–172.31."
+ },
+ {
+  "q": "Which of the following describes 10.0.0.0/8 in classful terms?",
+  "correct": [
+   "One Class A network"
+  ],
+  "wrong": [
+   "Sixteen Class B networks",
+   "256 Class C networks",
+   "A Class D multicast range"
+  ],
+  "ex": "10/8 is a single Class A-sized block."
+ },
+ {
+  "q": "Which of the following describes 192.168.0.0/16 in classful terms?",
+  "correct": [
+   "256 Class C networks"
+  ],
+  "wrong": [
+   "One Class A network",
+   "16 Class B networks",
+   "A Class E reserved range"
+  ],
+  "ex": "192.168.0.0–192.168.255.0 are 256 /24s."
+ },
+ {
+  "q": "A firewall analyst reviews a list of addresses.\nWhich addresses are public? (Choose two.)",
+  "correct": [
+   "172.15.0.1",
+   "192.169.0.1"
+  ],
+  "wrong": [
+   "172.16.0.1",
+   "192.168.0.1",
+   "10.0.0.1"
+  ],
+  "ex": "172.15 and 192.169 fall outside RFC 1918."
+ },
+ {
+  "q": "A technician is setting up a small office network and wants to use a private range that gives at least 500 host addresses in one subnet without using the 10.0.0.0/8 block.\nWhich of the following is the BEST choice?",
+  "correct": [
+   "172.16.0.0/23, a less common private block"
+  ],
+  "wrong": [
+   "192.168.1.0/24",
+   "172.32.0.0/23",
+   "192.169.1.0/24"
+  ],
+  "ex": "A /23 gives 510 usable hosts; 172.16.0.0/23 is in RFC 1918 space."
+ },
+ {
+  "q": "A network administrator lists the three RFC 1918 blocks with their prefix lengths for a training handout.\nWhich entries are CORRECT? (Choose two.)",
+  "correct": [
+   "192.168.0.0/16",
+   "172.16.0.0/12"
+  ],
+  "wrong": [
+   "10.0.0.0/16",
+   "172.16.0.0/16",
+   "192.168.0.0/24"
+  ],
+  "ex": "The blocks are 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16."
+ }
+]

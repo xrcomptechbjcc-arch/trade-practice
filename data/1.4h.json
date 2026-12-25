@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following ports does TFTP use?",
+  "correct": [
+   "UDP 69"
+  ],
+  "wrong": [
+   "TCP 69",
+   "TCP 21",
+   "UDP 161"
+  ],
+  "ex": "TFTP uses UDP port 69."
+ },
+ {
+  "q": "Which of the following statements BEST describes TFTP?",
+  "correct": [
+   "TFTP is a simple file transfer protocol with no authentication or listings."
+  ],
+  "wrong": [
+   "TFTP is an encrypted file transfer protocol that runs over SSH.",
+   "TFTP is an authenticated transfer protocol with directory listings.",
+   "TFTP is a web-based file sharing service that uses TLS."
+  ],
+  "ex": "TFTP is a lightweight UDP protocol with no authentication or encryption."
+ },
+ {
+  "q": "A network administrator needs to back up a switch configuration to a server using the simplest protocol the switch supports. Security isn't a concern on the isolated management network.\nWhich of the following protocols is MOST likely used?",
+  "correct": [
+   "TFTP"
+  ],
+  "wrong": [
+   "SFTP with keys",
+   "FTPS with TLS",
+   "HTTPS upload"
+  ],
+  "ex": "Many network devices support TFTP for config and image transfers."
+ },
+ {
+  "q": "A security analyst reviews risks of TFTP.\nWhich of the following are weaknesses of TFTP? (Choose two.)",
+  "correct": [
+   "No authentication",
+   "No encryption"
+  ],
+  "wrong": [
+   "Requires TCP sessions",
+   "Uses too many ports",
+   "Needs SSH keys"
+  ],
+  "ex": "Anyone who can reach the server can read or write files, in cleartext."
+ },
+ {
+  "q": "Which transport protocol does TFTP use?",
+  "correct": [
+   "UDP"
+  ],
+  "wrong": [
+   "TCP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "TFTP runs over UDP."
+ },
+ {
+  "q": "PXE clients get IP addresses but fail to download their boot image. The firewall between clients and the boot server allows only TCP traffic.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "UDP 69 is blocked"
+  ],
+  "wrong": [
+   "TCP 21 is blocked",
+   "TCP 22 is blocked",
+   "TCP 443 is blocked"
+  ],
+  "ex": "PXE uses TFTP over UDP 69."
+ },
+ {
+  "q": "Which of the following commonly uses TFTP?",
+  "correct": [
+   "PXE network booting"
+  ],
+  "wrong": [
+   "Secure web browsing",
+   "Email submission",
+   "Directory lookups"
+  ],
+  "ex": "PXE clients download boot files via TFTP."
+ },
+ {
+  "q": "A network engineer lists common TFTP uses.\nWhich of the following are typical? (Choose two.)",
+  "correct": [
+   "Device config backups",
+   "VoIP phone configs"
+  ],
+  "wrong": [
+   "Encrypted file sharing",
+   "User mailbox sync",
+   "Web content delivery"
+  ],
+  "ex": "Network devices and phones often use TFTP."
+ },
+ {
+  "q": "Which of the following is a key difference between FTP and TFTP?",
+  "correct": [
+   "TFTP has no login step, while FTP requires users to authenticate."
+  ],
+  "wrong": [
+   "TFTP runs over TCP port 21, while FTP runs over UDP.",
+   "FTP runs over UDP port 69, while TFTP uses TCP port 21.",
+   "FTP has no login process, while TFTP requires a password."
+  ],
+  "ex": "TFTP has no authentication; FTP requires credentials."
+ },
+ {
+  "q": "An administrator runs \"copy running-config tftp:\" on a router, but the transfer times out.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "TFTP server reachable"
+  ],
+  "wrong": [
+   "DNS MX records for the domain",
+   "NTP server time on the router",
+   "SNMP community on the router"
+  ],
+  "ex": "Verify the TFTP server is reachable and running."
+ },
+ {
+  "q": "A TFTP server is exposed to the internet, and attackers download device configurations from it.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Restrict TFTP so only the management network can reach it."
+  ],
+  "wrong": [
+   "Move the TFTP service to TCP port 69 on the same server.",
+   "Add a password to the TFTP service for each device.",
+   "Increase the TFTP block size to speed up transfers."
+  ],
+  "ex": "TFTP has no auth; limit access by network."
+ },
+ {
+  "q": "Which of the following does TFTP NOT support?",
+  "correct": [
+   "Directory listing"
+  ],
+  "wrong": [
+   "Reading a named file",
+   "Writing a named file",
+   "Transfers over UDP 69"
+  ],
+  "ex": "TFTP supports only get and put of named files."
+ },
+ {
+  "q": "Which of the following statements BEST describes TFTP's reliability mechanism?",
+  "correct": [
+   "The receiver acknowledges each data block before the next one is sent."
+  ],
+  "wrong": [
+   "TFTP relies on TCP retransmissions to recover lost data.",
+   "TFTP provides no reliability, so lost blocks are never resent.",
+   "TFTP uses SSH channel integrity checks to detect errors."
+  ],
+  "ex": "TFTP uses its own lock-step ACKs for each data block."
+ },
+ {
+  "q": "Large firmware transfers via TFTP over a WAN link are very slow.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Each block must be acknowledged before the next is sent, so WAN latency slows it."
+  ],
+  "wrong": [
+   "TLS encryption overhead",
+   "SSH key negotiation",
+   "DNS lookups per block"
+  ],
+  "ex": "TFTP waits for each block's ACK, which suffers on high-latency links."
+ },
+ {
+  "q": "A technician compares secure alternatives to TFTP for device backups.\nWhich of the following protocols could be used instead? (Choose two.)",
+  "correct": [
+   "SCP",
+   "SFTP"
+  ],
+  "wrong": [
+   "FTP",
+   "Telnet",
+   "HTTP"
+  ],
+  "ex": "SCP and SFTP encrypt and authenticate transfers."
+ },
+ {
+  "q": "Which of the following OSI layers does TFTP operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Session layer",
+   "Presentation layer"
+  ],
+  "ex": "TFTP is an application-layer protocol."
+ },
+ {
+  "q": "VoIP phones boot and receive DHCP addresses but show \"Configuring...\" indefinitely.\nWhich of the following is the MOST likely issue?",
+  "correct": [
+   "TFTP server unreachable"
+  ],
+  "wrong": [
+   "SMTP relay server is offline",
+   "LDAP directory bind failing",
+   "NTP server is unreachable"
+  ],
+  "ex": "Phones download configs from a TFTP server (via DHCP option 66/150)."
+ },
+ {
+  "q": "Which DHCP option commonly tells phones the TFTP server address?",
+  "correct": [
+   "66 or 150"
+  ],
+  "wrong": [
+   "3 and 6",
+   "15 and 44",
+   "67 and 82"
+  ],
+  "ex": "Options 66 and 150 point to TFTP servers."
+ },
+ {
+  "q": "A firewall administrator must allow switches to back up configs to a TFTP server.\nWhich of the following rules is needed?",
+  "correct": [
+   "UDP 69 to TFTP server"
+  ],
+  "wrong": [
+   "TCP 69 to TFTP server",
+   "TCP 21 to TFTP server",
+   "UDP 161 to TFTP server"
+  ],
+  "ex": "TFTP requests go to UDP 69."
+ },
+ {
+  "q": "Which of the following describes why TFTP can be difficult through stateful firewalls?",
+  "correct": [
+   "The server replies from a new port, not the original UDP 69 session."
+  ],
+  "wrong": [
+   "It uses TCP port 69 only",
+   "It encrypts every payload",
+   "It requires SSH host keys"
+  ],
+  "ex": "The server replies from a new ephemeral port, so firewalls need TFTP helpers."
+ },
+ {
+  "q": "TFTP read requests reach the server, but responses never arrive at the client through the firewall.\nWhich of the following is the MOST likely fix?",
+  "correct": [
+   "Enable TFTP inspection"
+  ],
+  "wrong": [
+   "Open TCP port 21 to server",
+   "Block all UDP to the server",
+   "Enable SSH on the TFTP server"
+  ],
+  "ex": "TFTP data comes from a different port; inspection tracks it."
+ },
+ {
+  "q": "A student compares TFTP and FTP.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "TFTP uses UDP 69",
+   "FTP uses TCP 20/21"
+  ],
+  "wrong": [
+   "TFTP uses TCP 21",
+   "FTP uses UDP 69",
+   "TFTP requires login"
+  ],
+  "ex": "TFTP is UDP 69; FTP is TCP 20/21."
+ },
+ {
+  "q": "Which of the following TFTP operations uploads a file to the server?",
+  "correct": [
+   "Write request (WRQ)"
+  ],
+  "wrong": [
+   "Read request (RRQ)",
+   "Option ACK (OACK)",
+   "Error packet (ERROR)"
+  ],
+  "ex": "WRQ writes a file; RRQ reads one."
+ },
+ {
+  "q": "Which of the following TFTP operations downloads a file?",
+  "correct": [
+   "Read request (RRQ)"
+  ],
+  "wrong": [
+   "Write request (WRQ)",
+   "Delete request",
+   "Rename request"
+  ],
+  "ex": "RRQ retrieves a file from the server."
+ },
+ {
+  "q": "An administrator wants to upgrade a switch's IOS image during a maintenance window using the switch's built-in tools.\nWhich protocol is MOST commonly supported?",
+  "correct": [
+   "TFTP"
+  ],
+  "wrong": [
+   "SMTP",
+   "LDAP",
+   "RDP"
+  ],
+  "ex": "Network devices commonly copy images via TFTP."
+ },
+ {
+  "q": "Which of the following is the BEST place to run a TFTP server?",
+  "correct": [
+   "Isolated mgmt network"
+  ],
+  "wrong": [
+   "The public internet edge",
+   "Guest Wi-Fi VLAN",
+   "Screened subnet for web"
+  ],
+  "ex": "Restrict TFTP to trusted management segments."
+ },
+ {
+  "q": "A security team reduces TFTP risk.\nWhich of the following controls help? (Choose two.)",
+  "correct": [
+   "ACL limiting sources",
+   "Read-only server dirs"
+  ],
+  "wrong": [
+   "Open UDP 69 to all networks",
+   "Allow writes from any client",
+   "Publish the server on the internet"
+  ],
+  "ex": "Limit who can reach it and what they can write."
+ },
+ {
+  "q": "A rogue user uploaded a large file to a TFTP server, filling its disk.\nWhich of the following would BEST prevent this?",
+  "correct": [
+   "Disable TFTP writes"
+  ],
+  "wrong": [
+   "Enable TFTP passwords",
+   "Move to TCP 69",
+   "Shorten filenames"
+  ],
+  "ex": "TFTP has no auth; disabling writes prevents uploads."
+ },
+ {
+  "q": "Which of the following BEST describes the \"T\" in TFTP?",
+  "correct": [
+   "Trivial"
+  ],
+  "wrong": [
+   "Trusted",
+   "Transport",
+   "Tunneled"
+  ],
+  "ex": "Trivial File Transfer Protocol."
+ },
+ {
+  "q": "A packet capture shows UDP packets from a switch to 10.1.1.50:69 containing a filename \"switch1-confg.\"\nWhich of the following is occurring?",
+  "correct": [
+   "TFTP request"
+  ],
+  "wrong": [
+   "DNS query",
+   "DHCP offer",
+   "Syslog event"
+  ],
+  "ex": "A TFTP request on UDP 69 names the file."
+ },
+ {
+  "q": "Which of the following is MOST likely included in a TFTP request?",
+  "correct": [
+   "Filename and mode"
+  ],
+  "wrong": [
+   "Username and password",
+   "SSH key fingerprint",
+   "TLS certificate"
+  ],
+  "ex": "Requests specify the filename and transfer mode."
+ },
+ {
+  "q": "An engineer wants a TFTP alternative that still works with network devices but authenticates and encrypts.\nWhich of the following is BEST if supported?",
+  "correct": [
+   "SCP"
+  ],
+  "wrong": [
+   "FTP",
+   "HTTP",
+   "Telnet"
+  ],
+  "ex": "SCP runs over SSH and is supported by many devices."
+ },
+ {
+  "q": "A network team documents protocols that use UDP.\nWhich of the following are UDP-based? (Choose two.)",
+  "correct": [
+   "TFTP",
+   "DHCP"
+  ],
+  "wrong": [
+   "FTP",
+   "SSH",
+   "SMTP"
+  ],
+  "ex": "TFTP and DHCP run on UDP."
+ },
+ {
+  "q": "Which of the following file transfer protocols has the smallest footprint and is often in device firmware?",
+  "correct": [
+   "TFTP"
+  ],
+  "wrong": [
+   "FTPS",
+   "SFTP",
+   "HTTPS"
+  ],
+  "ex": "TFTP's simplicity suits boot ROMs and embedded devices."
+ },
+ {
+  "q": "A thin client fails to boot from the network. A packet capture shows DHCP succeeds, then repeated TFTP RRQs with no response.\nWhich of the following should be checked?",
+  "correct": [
+   "TFTP service on server"
+  ],
+  "wrong": [
+   "DNS forward lookup zone",
+   "DHCP option 3 router",
+   "NTP time source on server"
+  ],
+  "ex": "No response to RRQs means the TFTP service isn't answering."
+ },
+ {
+  "q": "Which of the following is the default TFTP block size?",
+  "correct": [
+   "512 bytes"
+  ],
+  "wrong": [
+   "64 KB",
+   "1500 bytes",
+   "9000 bytes"
+  ],
+  "ex": "The original TFTP block size is 512 bytes (can be negotiated larger)."
+ },
+ {
+  "q": "An admin increases the TFTP block size option to speed up firmware transfers.\nWhich of the following does this MOST directly reduce?",
+  "correct": [
+   "The number of ACK round trips needed for the transfer"
+  ],
+  "wrong": [
+   "Encryption overhead per block of data sent",
+   "The time spent negotiating SSH session keys",
+   "The number of DNS lookups made for each block"
+  ],
+  "ex": "Larger blocks mean fewer lock-step ACKs."
+ },
+ {
+  "q": "A security auditor finds TFTP in use.\nWhich of the following findings are MOST concerning? (Choose two.)",
+  "correct": [
+   "Configs in cleartext",
+   "Server reachable by all"
+  ],
+  "wrong": [
+   "Uses the well-known port 69",
+   "Default 512-byte block size",
+   "Uses UDP instead of TCP"
+  ],
+  "ex": "Exposure of configs and broad access are the main risks."
+ },
+ {
+  "q": "Which of the following statements BEST describes a TFTP error packet?",
+  "correct": [
+   "It tells the other side that a transfer failed and gives a reason code."
+  ],
+  "wrong": [
+   "It encrypts the data blocks sent during a transfer.",
+   "It lists the files in a directory on the server.",
+   "It authenticates the user before a transfer begins."
+  ],
+  "ex": "Error packets signal problems like file not found."
+ },
+ {
+  "q": "A TFTP client reports \"File not found\" when requesting \"router.cfg.\"\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Wrong filename or path"
+  ],
+  "wrong": [
+   "UDP port 69 is blocked",
+   "TFTP server is offline",
+   "DNS lookup for server failed"
+  ],
+  "ex": "The server responded, so the file name or path is wrong."
+ },
+ {
+  "q": "Which of the following protocols does PXE use to obtain an IP before TFTP?",
+  "correct": [
+   "DHCP"
+  ],
+  "wrong": [
+   "DNS",
+   "NTP",
+   "SNMP"
+  ],
+  "ex": "PXE gets an address and boot info from DHCP, then uses TFTP."
+ },
+ {
+  "q": "A network administrator must allow PXE boot across VLANs.\nWhich of the following are needed?",
+  "correct": [
+   "DHCP relay and UDP 69"
+  ],
+  "wrong": [
+   "TCP 21 and TCP 22 between VLANs",
+   "TCP 443 and TCP 80 between VLANs",
+   "UDP 161 and 162 between VLANs"
+  ],
+  "ex": "Relay DHCP and allow TFTP."
+ },
+ {
+  "q": "Which of the following BEST explains why TFTP is unsuitable for user file sharing?",
+  "correct": [
+   "TFTP has no authentication and cannot list directories."
+  ],
+  "wrong": [
+   "It requires TLS certificates",
+   "It uses TCP sessions only",
+   "It is too complex for clients"
+  ],
+  "ex": "It lacks user accounts and directory browsing."
+ },
+ {
+  "q": "An admin configures a TFTP server for network gear.\nWhich settings are commonly configured? (Choose two.)",
+  "correct": [
+   "Root directory",
+   "Allowed client IPs"
+  ],
+  "wrong": [
+   "SSH host key pair",
+   "User account passwords",
+   "TLS server certificate"
+  ],
+  "ex": "TFTP servers define a root folder and permitted clients."
+ },
+ {
+  "q": "A firewall team blocks all UDP from user VLANs. PXE imaging stops working.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Both DHCP and TFTP rely on UDP"
+  ],
+  "wrong": [
+   "FTP data channels need UDP",
+   "SSH key exchange uses UDP",
+   "HTTP downloads use UDP"
+  ],
+  "ex": "Both PXE components rely on UDP."
+ },
+ {
+  "q": "Which of the following is MOST similar to TFTP in transport protocol?",
+  "correct": [
+   "DNS queries"
+  ],
+  "wrong": [
+   "SSH sessions",
+   "HTTPS sessions",
+   "SMTP relay"
+  ],
+  "ex": "Both typically use UDP."
+ },
+ {
+  "q": "A network administrator wants to verify a TFTP server is listening.\nWhich of the following commands on the server is BEST?",
+  "correct": [
+   "netstat -an"
+  ],
+  "wrong": [
+   "ipconfig /all",
+   "nslookup tftpserver",
+   "tracert tftpserver"
+  ],
+  "ex": "netstat shows UDP 69 listening."
+ },
+ {
+  "q": "Which of the following is a reason network admins still use TFTP?",
+  "correct": [
+   "Almost every network device can boot or load files with it."
+  ],
+  "wrong": [
+   "It has strong built-in encryption for device configurations.",
+   "It supports per-user authentication for every file transfer.",
+   "It supports directory browsing so administrators can find files."
+  ],
+  "ex": "Almost all network devices support TFTP."
+ },
+ {
+  "q": "A student lists facts about TFTP.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Uses UDP port 69",
+   "Used for PXE boot"
+  ],
+  "wrong": [
+   "Encrypts data in transit",
+   "Requires a user login",
+   "Uses TCP port 69"
+  ],
+  "ex": "TFTP is UDP 69, unauthenticated, and used by PXE."
+ },
+ {
+  "q": "A network technician must choose a protocol for loading firmware onto 40 new access points over the management VLAN. The access points support only TFTP and HTTP for image downloads, and the VLAN is isolated from user traffic.\nWhich of the following is the BEST choice?",
+  "correct": [
+   "TFTP from a mgmt server"
+  ],
+  "wrong": [
+   "HTTP from a public website",
+   "FTP with anonymous logins",
+   "SMTP attachment delivery"
+  ],
+  "ex": "TFTP is widely supported for firmware loads and is acceptable on an isolated management network."
+ }
+]

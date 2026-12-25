@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following ports does FTP use for its control connection?",
+  "correct": [
+   "TCP 21"
+  ],
+  "wrong": [
+   "TCP 20",
+   "TCP 22",
+   "UDP 69"
+  ],
+  "ex": "FTP control (commands) uses TCP port 21."
+ },
+ {
+  "q": "Which of the following ports does FTP use for data transfer in active mode?",
+  "correct": [
+   "TCP 20"
+  ],
+  "wrong": [
+   "TCP 21",
+   "TCP 23",
+   "UDP 69"
+  ],
+  "ex": "In active mode the server sends data from TCP port 20."
+ },
+ {
+  "q": "A firewall administrator must allow a legacy FTP server in active mode.\nWhich of the following ports are required? (Choose two.)",
+  "correct": [
+   "TCP 20",
+   "TCP 21"
+  ],
+  "wrong": [
+   "TCP 22",
+   "UDP 69",
+   "TCP 23"
+  ],
+  "ex": "Active FTP uses 21 for control and 20 for data."
+ },
+ {
+  "q": "A user can log in to an FTP server and list commands are accepted, but directory listings and file downloads time out.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The firewall is blocking the separate FTP data connection."
+  ],
+  "wrong": [
+   "The user entered the wrong username during login.",
+   "The FTP server's DNS name does not resolve correctly.",
+   "The server's control port is configured on TCP 22."
+  ],
+  "ex": "Login uses port 21; listings and transfers need the separate data channel."
+ },
+ {
+  "q": "Which of the following statements BEST describes FTP passive mode?",
+  "correct": [
+   "The client opens the data connection to a port the server provides."
+  ],
+  "wrong": [
+   "The server opens the data connection back to a port on the client.",
+   "Data and control traffic share the same connection on TCP 21.",
+   "Data is sent over UDP port 69 instead of a TCP connection."
+  ],
+  "ex": "In passive mode, the client initiates both connections, which works better through NAT and firewalls."
+ },
+ {
+  "q": "Remote users behind home NAT routers can't download files from the company's FTP server, but office users can.\nWhich of the following changes would MOST likely fix the issue?",
+  "correct": [
+   "Configure the clients and server to use passive mode"
+  ],
+  "wrong": [
+   "Use active mode only",
+   "Switch to TFTP",
+   "Open UDP 69"
+  ],
+  "ex": "Passive mode avoids inbound connections to clients behind NAT."
+ },
+ {
+  "q": "Which of the following is the PRIMARY security weakness of FTP?",
+  "correct": [
+   "Cleartext credentials"
+  ],
+  "wrong": [
+   "Uses UDP transport",
+   "No file transfer support",
+   "Requires port 443"
+  ],
+  "ex": "FTP sends usernames, passwords and data unencrypted."
+ },
+ {
+  "q": "A security analyst captures traffic and sees a user's password in plain text in packets sent to TCP port 21.\nWhich of the following protocols was the user MOST likely using?",
+  "correct": [
+   "FTP"
+  ],
+  "wrong": [
+   "SFTP",
+   "FTPS",
+   "HTTPS"
+  ],
+  "ex": "FTP transmits credentials in cleartext on port 21."
+ },
+ {
+  "q": "A company must replace FTP with a secure file transfer method.\nWhich of the following are secure alternatives? (Choose two.)",
+  "correct": [
+   "SFTP",
+   "FTPS"
+  ],
+  "wrong": [
+   "TFTP",
+   "Telnet",
+   "HTTP"
+  ],
+  "ex": "SFTP (over SSH) and FTPS (FTP over TLS) encrypt transfers."
+ },
+ {
+  "q": "Which transport protocol does FTP use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "FTP relies on TCP for reliable delivery."
+ },
+ {
+  "q": "Which of the following statements BEST describes FTPS?",
+  "correct": [
+   "FTPS is FTP with TLS added to encrypt the control and data channels."
+  ],
+  "wrong": [
+   "FTPS is FTP tunneled inside an SSH session on TCP port 22.",
+   "FTPS is FTP that runs over UDP port 69 for faster transfers.",
+   "FTPS is FTP configured to allow logins without any passwords."
+  ],
+  "ex": "FTPS adds SSL/TLS encryption to FTP."
+ },
+ {
+  "q": "A web hosting customer needs to upload site files. The provider supports only SSH-based transfers on port 22.\nWhich client protocol should the customer use?",
+  "correct": [
+   "SFTP"
+  ],
+  "wrong": [
+   "FTP",
+   "FTPS",
+   "TFTP"
+  ],
+  "ex": "SFTP runs over SSH on port 22."
+ },
+ {
+  "q": "Which of the following FTP commands is used to upload a file?",
+  "correct": [
+   "PUT/STOR"
+  ],
+  "wrong": [
+   "GET/RETR",
+   "LIST",
+   "QUIT"
+  ],
+  "ex": "PUT (STOR) uploads; GET (RETR) downloads."
+ },
+ {
+  "q": "Which of the following FTP commands retrieves a file from the server?",
+  "correct": [
+   "GET/RETR"
+  ],
+  "wrong": [
+   "PUT/STOR",
+   "MKDIR",
+   "PASV"
+  ],
+  "ex": "RETR downloads a file from the server."
+ },
+ {
+  "q": "A technician runs a packet capture and sees the command \"PASV\" followed by the server responding with an IP address and port.\nWhich of the following is happening?",
+  "correct": [
+   "Passive data setup"
+  ],
+  "wrong": [
+   "Active data connection setup",
+   "Failed user authentication",
+   "Explicit TLS negotiation"
+  ],
+  "ex": "PASV asks the server for a port for the client to connect to."
+ },
+ {
+  "q": "Which of the following FTP modes is MOST firewall-friendly for clients?",
+  "correct": [
+   "Passive"
+  ],
+  "wrong": [
+   "Active",
+   "Binary",
+   "Stream mode"
+  ],
+  "ex": "Passive mode avoids server-to-client inbound connections."
+ },
+ {
+  "q": "A network administrator allows only TCP 21 inbound to an FTP server. Passive-mode clients connect but transfers fail.\nWhich additional rule is needed?",
+  "correct": [
+   "Passive port range open"
+  ],
+  "wrong": [
+   "Allow TCP 20 inbound to server",
+   "Allow UDP 69 inbound to server",
+   "Allow TCP 22 inbound to server"
+  ],
+  "ex": "Passive mode uses a configurable range of high ports for data."
+ },
+ {
+  "q": "An administrator configures a firewall for a passive-mode FTP server.\nWhich of the following must be allowed inbound? (Choose two.)",
+  "correct": [
+   "TCP 21",
+   "Passive data port range"
+  ],
+  "wrong": [
+   "TCP 20 from the client",
+   "UDP 69",
+   "TCP 22 for SSH sessions"
+  ],
+  "ex": "Control on 21 plus the server's passive data range."
+ },
+ {
+  "q": "Which of the following transfer modes should be used for executable files in FTP?",
+  "correct": [
+   "Binary"
+  ],
+  "wrong": [
+   "ASCII",
+   "Passive",
+   "Active"
+  ],
+  "ex": "Binary (image) mode transfers files byte-for-byte."
+ },
+ {
+  "q": "Image files downloaded over FTP open as corrupted, while text files work fine.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The files were transferred in ASCII mode, which altered the binary data."
+  ],
+  "wrong": [
+   "Passive mode was used for the data connection.",
+   "Port 21 is filtered by the client firewall.",
+   "The server requires TLS for image files."
+  ],
+  "ex": "ASCII mode alters line endings and corrupts binary files."
+ },
+ {
+  "q": "Which of the following does anonymous FTP allow?",
+  "correct": [
+   "Login without an account"
+  ],
+  "wrong": [
+   "Encrypted file transfers",
+   "Mutual certificate logins",
+   "Access over TCP port 22"
+  ],
+  "ex": "Anonymous FTP accepts a generic login, often for public downloads."
+ },
+ {
+  "q": "A security audit finds an internal FTP server allows anonymous logins with write access.\nWhich of the following is the GREATEST risk?",
+  "correct": [
+   "Unauthorized users could upload or download files without being identified."
+  ],
+  "wrong": [
+   "Session cookies could be read in cleartext by attackers.",
+   "The passive port range could be exhausted by clients.",
+   "The server could run out of available TCP control ports."
+  ],
+  "ex": "Anonymous write access lets anyone store files, including malware."
+ },
+ {
+  "q": "Which of the following protocols would be used to transfer files securely using the same port as SSH?",
+  "correct": [
+   "SFTP"
+  ],
+  "wrong": [
+   "FTP",
+   "TFTP",
+   "FTPS"
+  ],
+  "ex": "SFTP is a subsystem of SSH on port 22."
+ },
+ {
+  "q": "Which of the following ports does implicit FTPS commonly use for control?",
+  "correct": [
+   "TCP 990"
+  ],
+  "wrong": [
+   "TCP 21",
+   "TCP 22",
+   "TCP 989"
+  ],
+  "ex": "Implicit FTPS uses 990; explicit FTPS starts on 21 with AUTH TLS."
+ },
+ {
+  "q": "A firewall team sees FTP clients connect on port 21 and then issue \"AUTH TLS\" before logging in.\nWhich of the following is in use?",
+  "correct": [
+   "Explicit FTPS"
+  ],
+  "wrong": [
+   "Implicit FTPS",
+   "SFTP",
+   "TFTP"
+  ],
+  "ex": "Explicit FTPS upgrades the port 21 session with AUTH TLS."
+ },
+ {
+  "q": "A student compares FTP and TFTP.\nWhich of the following are TRUE about FTP? (Choose two.)",
+  "correct": [
+   "Uses TCP",
+   "Requires authentication"
+  ],
+  "wrong": [
+   "Uses UDP 69",
+   "Has no directory listing",
+   "Has no login process"
+  ],
+  "ex": "FTP uses TCP and normally requires a username and password."
+ },
+ {
+  "q": "Which of the following statements BEST describes an FTP data channel?",
+  "correct": [
+   "It is a separate connection used only to transfer files and listings."
+  ],
+  "wrong": [
+   "It is the session used to send commands such as USER and PASS.",
+   "It is an encrypted SSH tunnel that FTP uses on TCP port 22.",
+   "It is a TLS-only control session that replaces port 21."
+  ],
+  "ex": "FTP uses a second connection for listings and files."
+ },
+ {
+  "q": "An engineer reviews a firewall log: client 192.168.1.10:50122 → server 203.0.113.5:21, then server 203.0.113.5:20 → client 192.168.1.10:50124.\nWhich FTP mode is being used?",
+  "correct": [
+   "Active"
+  ],
+  "wrong": [
+   "Passive",
+   "Implicit FTPS",
+   "SFTP"
+  ],
+  "ex": "In active mode the server initiates the data connection from port 20."
+ },
+ {
+  "q": "Which of the following FTP commands tells the server which client port to connect to in active mode?",
+  "correct": [
+   "PORT"
+  ],
+  "wrong": [
+   "PASV",
+   "RETR",
+   "USER"
+  ],
+  "ex": "The PORT command specifies the client's data port."
+ },
+ {
+  "q": "A company still uses FTP for vendor file exchange. The CISO wants to keep the same workflow but encrypt credentials and data.\nWhich of the following is the BEST change?",
+  "correct": [
+   "Move to FTPS"
+  ],
+  "wrong": [
+   "Move to TFTP",
+   "Move to Telnet",
+   "Move to HTTP"
+  ],
+  "ex": "FTPS keeps FTP commands but adds TLS."
+ },
+ {
+  "q": "Which of the following describes the FTP response code 530?",
+  "correct": [
+   "Login failed"
+  ],
+  "wrong": [
+   "File transferred",
+   "Service ready",
+   "Entering passive"
+  ],
+  "ex": "530 means \"Not logged in.\""
+ },
+ {
+  "q": "Which of the following FTP response codes indicates the server is ready for a new user?",
+  "correct": [
+   "220"
+  ],
+  "wrong": [
+   "530",
+   "550",
+   "425"
+  ],
+  "ex": "220 is \"Service ready for new user.\""
+ },
+ {
+  "q": "An FTP client receives \"425 Can't open data connection\" after a LIST command.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "The firewall rules for the FTP data ports"
+  ],
+  "wrong": [
+   "User password policy",
+   "Server control port",
+   "DNS records"
+  ],
+  "ex": "425 points to a blocked or failed data connection."
+ },
+ {
+  "q": "A network technician troubleshoots FTP transfers that fail after login.\nWhich of the following are LIKELY causes? (Choose two.)",
+  "correct": [
+   "Passive ports blocked",
+   "NAT breaking active mode"
+  ],
+  "wrong": [
+   "Wrong username entered",
+   "Port 21 closed at firewall",
+   "Server hostname misspelled"
+  ],
+  "ex": "Data-channel issues appear after a successful login."
+ },
+ {
+  "q": "Which OSI layer does FTP operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Session layer",
+   "Presentation layer"
+  ],
+  "ex": "FTP is a Layer 7 protocol."
+ },
+ {
+  "q": "A firewall with an FTP application inspection (helper) is disabled, and active-mode FTP stops working through NAT.\nWhich of the following BEST explains why?",
+  "correct": [
+   "The NAT device no longer rewrites the IP addresses embedded in FTP commands."
+  ],
+  "wrong": [
+   "Port 21 is now closed by the NAT device for all clients.",
+   "TLS is now required for every FTP control session.",
+   "The server's passive port range was deleted."
+  ],
+  "ex": "FTP helpers rewrite IP/port info inside PORT/PASV commands for NAT."
+ },
+ {
+  "q": "Which of the following is an advantage of FTP over TFTP?",
+  "correct": [
+   "Authentication support"
+  ],
+  "wrong": [
+   "Smaller code footprint",
+   "Uses UDP for speed",
+   "No ports needed"
+  ],
+  "ex": "FTP supports logins and directory operations; TFTP doesn't."
+ },
+ {
+  "q": "A server administrator wants to stop FTP from listening on the network after migrating to SFTP.\nWhich port should no longer be listening?",
+  "correct": [
+   "TCP 21"
+  ],
+  "wrong": [
+   "TCP 22",
+   "TCP 443",
+   "UDP 123"
+  ],
+  "ex": "Closing 21 removes the FTP service."
+ },
+ {
+  "q": "Which of the following tools can display open FTP control ports on a server?",
+  "correct": [
+   "netstat"
+  ],
+  "wrong": [
+   "ipconfig",
+   "tracert",
+   "arp"
+  ],
+  "ex": "netstat lists listening ports such as 21."
+ },
+ {
+  "q": "A technician runs a port scan and finds TCP 21 open on a printer.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Disable unused FTP"
+  ],
+  "wrong": [
+   "Open TCP 20 too",
+   "Enable anonymous login",
+   "Change to UDP 21"
+  ],
+  "ex": "Disable unneeded services to reduce attack surface."
+ },
+ {
+  "q": "A security analyst reviews risks of running FTP on the internet.\nWhich of the following are risks? (Choose two.)",
+  "correct": [
+   "Credential sniffing",
+   "Brute-force logins"
+  ],
+  "wrong": [
+   "Packet fragmentation",
+   "DNS cache poisoning",
+   "ARP spoofing on WAN"
+  ],
+  "ex": "Cleartext credentials can be captured or guessed."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of TCP port 20 in FTP?",
+  "correct": [
+   "Active data transfer"
+  ],
+  "wrong": [
+   "Control commands",
+   "Implicit FTPS login",
+   "Passive mode replies"
+  ],
+  "ex": "Port 20 carries data in active mode."
+ },
+ {
+  "q": "A developer wants to script uploads to an FTP server without typing commands manually.\nWhich of the following is an FTP command used to change remote directories?",
+  "correct": [
+   "CWD"
+  ],
+  "wrong": [
+   "PASV",
+   "RETR",
+   "STOR"
+  ],
+  "ex": "CWD changes the working directory."
+ },
+ {
+  "q": "Which of the following protocols was designed to replace FTP for secure transfers over SSH?",
+  "correct": [
+   "SFTP"
+  ],
+  "wrong": [
+   "TFTP",
+   "SCP over UDP",
+   "FTPS"
+  ],
+  "ex": "SFTP is the SSH File Transfer Protocol."
+ },
+ {
+  "q": "A cloud firewall allows TCP 21 and 1024–65535 inbound to an FTP server.\nWhich of the following BEST describes the security concern?",
+  "correct": [
+   "Overly broad port range"
+  ],
+  "wrong": [
+   "UDP 69 is not permitted",
+   "TCP 990 is not permitted",
+   "TCP 22 is not permitted"
+  ],
+  "ex": "Narrow the passive range instead of opening all high ports."
+ },
+ {
+  "q": "Which of the following is typically configured on an FTP server to limit passive data ports?",
+  "correct": [
+   "Passive port range"
+  ],
+  "wrong": [
+   "Control port number",
+   "Anonymous login",
+   "Transfer type"
+  ],
+  "ex": "Servers can restrict PASV ports to a small range."
+ },
+ {
+  "q": "A student matches FTP terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "21 – control",
+   "20 – active data"
+  ],
+  "wrong": [
+   "21 – active data",
+   "22 – FTP control",
+   "69 – FTP data"
+  ],
+  "ex": "21 carries commands and 20 carries active-mode data."
+ },
+ {
+  "q": "An organization's policy prohibits protocols that send passwords in cleartext.\nWhich of the following must be disabled?",
+  "correct": [
+   "FTP"
+  ],
+  "wrong": [
+   "SFTP",
+   "FTPS",
+   "HTTPS"
+  ],
+  "ex": "Plain FTP violates the policy."
+ },
+ {
+  "q": "Which of the following is MOST likely to use FTP today?",
+  "correct": [
+   "Legacy file exchange with older systems and partners"
+  ],
+  "wrong": [
+   "Secure web browsing",
+   "Encrypted mail submission",
+   "Remote shell sessions"
+  ],
+  "ex": "FTP remains in some legacy integrations."
+ },
+ {
+  "q": "A network engineer is asked which ports to block to stop plain FTP.\nWhich of the following ports should be blocked? (Choose two.)",
+  "correct": [
+   "TCP 20",
+   "TCP 21"
+  ],
+  "wrong": [
+   "TCP 22",
+   "TCP 443",
+   "UDP 123"
+  ],
+  "ex": "Blocking 20 and 21 stops standard FTP."
+ }
+]

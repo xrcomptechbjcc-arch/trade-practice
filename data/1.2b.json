@@ -1,0 +1,607 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a content delivery network (CDN)?",
+  "correct": [
+   "It is a distributed set of servers that cache content close to users."
+  ],
+  "wrong": [
+   "It is a single central file server that every user connects to.",
+   "It is a cluster of controllers that manages wireless access points.",
+   "It is a block-level storage fabric that connects servers to disks."
+  ],
+  "ex": "CDNs place cached content on servers close to users."
+ },
+ {
+  "q": "A video streaming company has users in Asia, Europe, and North America. Users far from its single data center report slow start times.\nWhich of the following would BEST improve performance for all regions?",
+  "correct": [
+   "Use a CDN"
+  ],
+  "wrong": [
+   "Add a proxy",
+   "Add server RAM",
+   "Add a NAS"
+  ],
+  "ex": "CDN edge servers serve content from nearby locations."
+ },
+ {
+  "q": "A web team is evaluating the benefits of a CDN.\nWhich of the following are benefits of using a CDN? (Choose two.)",
+  "correct": [
+   "Lower latency for users",
+   "Reduced origin server load"
+  ],
+  "wrong": [
+   "Eliminates the need for DNS",
+   "Removes all security risks",
+   "Replaces the company firewall"
+  ],
+  "ex": "CDNs cache content near users and offload the origin."
+ },
+ {
+  "q": "Which of the following is the term for the server that holds the original content behind a CDN?",
+  "correct": [
+   "Origin server"
+  ],
+  "wrong": [
+   "Edge node",
+   "Point of presence",
+   "Shield cache"
+  ],
+  "ex": "CDN edges fetch content from the origin."
+ },
+ {
+  "q": "Which of the following BEST describes a CDN edge server?",
+  "correct": [
+   "Caches content near users"
+  ],
+  "wrong": [
+   "Holds the master database",
+   "Routes between ISPs only",
+   "Issues IP leases to clients"
+  ],
+  "ex": "Edge servers are located close to end users."
+ },
+ {
+  "q": "After a CDN is deployed, users still see an old version of the company logo for several hours after it was updated on the origin.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Edge servers are still serving cached copies until their TTL expires."
+  ],
+  "wrong": [
+   "The origin server is down and cannot serve new pages.",
+   "The users' DNS caches are full and must be cleared.",
+   "The WAF is blocking all requests for the updated pages."
+  ],
+  "ex": "Edge caches serve stored content until it expires or is purged."
+ },
+ {
+  "q": "A marketing team replaces a product image and needs the change visible worldwide immediately.\nWhich of the following should the web administrator do?",
+  "correct": [
+   "Purge the CDN cache"
+  ],
+  "wrong": [
+   "Restart the origin web server",
+   "Lower the DNS record TTL",
+   "Clear each user's cookies"
+  ],
+  "ex": "Purging forces edges to fetch the new content."
+ },
+ {
+  "q": "Which of the following does a CDN commonly use to direct users to the nearest edge?",
+  "correct": [
+   "DNS-based routing"
+  ],
+  "wrong": [
+   "Round-robin origins",
+   "Client-side balancing",
+   "Static ISP routes"
+  ],
+  "ex": "CDNs use DNS responses or anycast to steer users."
+ },
+ {
+  "q": "Users in Brazil and Japan both browse www.example.com, but each resolves the name to a different IP address that is close to them.\nWhich of the following BEST explains this?",
+  "correct": [
+   "CDN geo-based DNS"
+  ],
+  "wrong": [
+   "DNS poisoning attack",
+   "Duplicate IP conflict",
+   "Expired TLS certificate"
+  ],
+  "ex": "CDNs return nearby edge addresses."
+ },
+ {
+  "q": "Which of the following traffic types do CDNs commonly use to advertise one IP from many locations?",
+  "correct": [
+   "Anycast"
+  ],
+  "wrong": [
+   "Broadcast",
+   "Multicast",
+   "Unicast flood"
+  ],
+  "ex": "Anycast routes users to the nearest site advertising the address."
+ },
+ {
+  "q": "A security engineer is reviewing how a CDN protects a public website.\nWhich of the following protections can a CDN provide? (Choose two.)",
+  "correct": [
+   "DDoS absorption",
+   "Web application firewall"
+  ],
+  "wrong": [
+   "Full-disk encryption on endpoints",
+   "WPA3 wireless encryption",
+   "802.1X port authentication"
+  ],
+  "ex": "Many CDNs offer DDoS mitigation and WAF services."
+ },
+ {
+  "q": "A retail site experiences a large DDoS attack during a holiday sale. The site stays online because traffic is spread across hundreds of edge locations.\nWhich of the following provided this protection?",
+  "correct": [
+   "The CDN"
+  ],
+  "wrong": [
+   "The origin firewall",
+   "The DNS registrar",
+   "The web server"
+  ],
+  "ex": "CDNs distribute and absorb attack traffic."
+ },
+ {
+  "q": "Which of the following content types are BEST suited for CDN caching?",
+  "correct": [
+   "Static images and video"
+  ],
+  "wrong": [
+   "Account balances",
+   "Payment authorizations",
+   "Admin sessions"
+  ],
+  "ex": "Static, widely shared content caches well."
+ },
+ {
+  "q": "An e-commerce site caches its product pages on a CDN, but customers sometimes see another customer's cart.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Personalized pages are being cached and served to other customers."
+  ],
+  "wrong": [
+   "The edge servers do not have enough bandwidth for the traffic.",
+   "The certificate on the edge servers has expired.",
+   "The origin database responds too slowly to page requests."
+  ],
+  "ex": "Personalized pages should not be cached publicly."
+ },
+ {
+  "q": "Which of the following CDN metrics shows how often content is served from cache?",
+  "correct": [
+   "Cache hit ratio"
+  ],
+  "wrong": [
+   "Origin response time",
+   "Edge request count",
+   "Bandwidth per PoP"
+  ],
+  "ex": "A higher hit ratio means fewer origin requests."
+ },
+ {
+  "q": "A CDN report shows a 30% cache hit ratio, and the origin servers are overloaded.\nWhich of the following should be improved?",
+  "correct": [
+   "The CDN caching rules"
+  ],
+  "wrong": [
+   "Origin RAM",
+   "DNS TTLs",
+   "Edge TLS versions"
+  ],
+  "ex": "Better cache rules raise the hit ratio."
+ },
+ {
+  "q": "Which of the following statements BEST describes a cache miss at a CDN edge?",
+  "correct": [
+   "The edge does not have the object, so it fetches it from the origin."
+  ],
+  "wrong": [
+   "The edge drops the request because the object is too large.",
+   "The edge returns a 404 error to the user for every miss.",
+   "The edge redirects the user to a different CDN provider."
+  ],
+  "ex": "On a miss, the edge retrieves content from the origin."
+ },
+ {
+  "q": "A company moves its software downloads to a CDN. Download speeds improve for remote users, and the company's internet circuit usage drops.\nWhich of the following BEST explains the reduced circuit usage?",
+  "correct": [
+   "Edges serve the files"
+  ],
+  "wrong": [
+   "Files are smaller now",
+   "Users stopped downloading",
+   "The DNS was disabled"
+  ],
+  "ex": "Edges deliver files instead of the origin."
+ },
+ {
+  "q": "Which of the following is a CDN commonly integrated with to secure content in transit?",
+  "correct": [
+   "TLS certificates"
+  ],
+  "wrong": [
+   "IPsec tunnels",
+   "802.1X profiles",
+   "SNMPv3 users"
+  ],
+  "ex": "CDNs terminate HTTPS with certificates at the edge."
+ },
+ {
+  "q": "A company enables HTTPS on its CDN but forgets to install a certificate for its custom domain on the CDN.\nWhich of the following will users MOST likely see?",
+  "correct": [
+   "A browser certificate warning"
+  ],
+  "wrong": [
+   "A 404 error",
+   "An NXDOMAIN",
+   "A 502 error"
+  ],
+  "ex": "The edge presents a certificate that doesn't match the domain."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of a CDN in network design?",
+  "correct": [
+   "Speed content delivery"
+  ],
+  "wrong": [
+   "Assign IP addresses",
+   "Segment broadcast domains",
+   "Power IP phones"
+  ],
+  "ex": "CDNs accelerate delivery of content."
+ },
+ {
+  "q": "A news site's origin server goes offline briefly, but users can still read recently published articles.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Edge servers continued serving cached copies of the pages."
+  ],
+  "wrong": [
+   "DNS automatically failed over to a backup data center.",
+   "The load balancer restarted the origin server for them.",
+   "The origin server's RAM kept the pages online by itself."
+  ],
+  "ex": "Cached content can still be served during short origin outages."
+ },
+ {
+  "q": "Which of the following describes a CDN point of presence (PoP)?",
+  "correct": [
+   "An edge location"
+  ],
+  "wrong": [
+   "A purge request",
+   "An origin group",
+   "A DNS record"
+  ],
+  "ex": "PoPs are data centers that host edge servers."
+ },
+ {
+  "q": "An administrator compares a CDN with a forward proxy.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "CDNs serve site visitors",
+   "Forward proxies serve internal users"
+  ],
+  "wrong": [
+   "CDNs filter employee web browsing",
+   "Forward proxies host public websites",
+   "Both are used to replace routers"
+  ],
+  "ex": "CDNs front websites for visitors; forward proxies act for internal clients."
+ },
+ {
+  "q": "An online game company wants game patches to download quickly for millions of players worldwide on release day.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "A CDN"
+  ],
+  "wrong": [
+   "A larger origin",
+   "A faster firewall",
+   "A second ISP"
+  ],
+  "ex": "CDNs scale delivery for large audiences."
+ },
+ {
+  "q": "Which of the following is NOT a typical CDN feature?",
+  "correct": [
+   "DHCP scopes"
+  ],
+  "wrong": [
+   "Edge caching",
+   "DDoS mitigation",
+   "TLS termination"
+  ],
+  "ex": "DHCP is a LAN addressing service."
+ },
+ {
+  "q": "A company's website uses a CDN. An administrator notices the origin server logs show only CDN IP addresses, not real visitor IPs.\nWhich of the following should be checked to find real client IPs?",
+  "correct": [
+   "X-Forwarded-For header"
+  ],
+  "wrong": [
+   "The CDN's access-control list",
+   "The origin's ARP cache",
+   "The DNS server's PTR records"
+  ],
+  "ex": "CDNs pass the client IP in headers such as X-Forwarded-For."
+ },
+ {
+  "q": "Which of the following statements BEST describes TTL for cached CDN content?",
+  "correct": [
+   "It sets how long an edge keeps an object before checking the origin."
+  ],
+  "wrong": [
+   "It sets how many router hops a packet can take to the edge.",
+   "It sets how long a DNS record stays valid in a resolver.",
+   "It sets how long a TLS session remains open with a client."
+  ],
+  "ex": "Cache TTL sets how long edges keep content."
+ },
+ {
+  "q": "An administrator sets a cache TTL of 30 days for a page that changes hourly.\nWhich problem is MOST likely?",
+  "correct": [
+   "Stale content"
+  ],
+  "wrong": [
+   "Packet loss",
+   "Duplicate IPs",
+   "Link flaps"
+  ],
+  "ex": "Long TTLs keep outdated content."
+ },
+ {
+  "q": "Which of the following is MOST likely to benefit from a CDN?",
+  "correct": [
+   "A global public website"
+  ],
+  "wrong": [
+   "A one-site intranet",
+   "A branch file share",
+   "A local print server"
+  ],
+  "ex": "CDNs help geographically spread audiences."
+ },
+ {
+  "q": "A school hosts a small internal wiki used only by staff in one building.\nIs a CDN needed?",
+  "correct": [
+   "No, users are local"
+  ],
+  "wrong": [
+   "Yes, for every site",
+   "Yes, to assign IPs",
+   "Yes, to replace DNS"
+  ],
+  "ex": "CDNs benefit dispersed users, not one local site."
+ },
+ {
+  "q": "Which of the following BEST describes how a CDN reduces latency?",
+  "correct": [
+   "Shorter distance to users"
+  ],
+  "wrong": [
+   "It increases link bandwidth",
+   "It compresses all TCP headers",
+   "It shortens DNS lookup times"
+  ],
+  "ex": "Proximity reduces round-trip time."
+ },
+ {
+  "q": "A company's CDN bill rises sharply after it starts serving uncompressed 4K video.\nWhich of the following would MOST reduce CDN costs?",
+  "correct": [
+   "Compress or optimize media"
+  ],
+  "wrong": [
+   "Lower the cache TTL values",
+   "Add more origin servers",
+   "Disable the WAF feature"
+  ],
+  "ex": "Smaller files reduce data transfer charges."
+ },
+ {
+  "q": "Which of the following describes origin shielding?",
+  "correct": [
+   "Edge tier protects origin"
+  ],
+  "wrong": [
+   "A WAF blocks all user traffic",
+   "DNS hides the origin's name",
+   "Edges refuse uncached requests"
+  ],
+  "ex": "A shield layer reduces requests reaching the origin."
+ },
+ {
+  "q": "Many edge servers all request the same new file from the origin at once, overloading it.\nWhich CDN feature would help?",
+  "correct": [
+   "Origin shield"
+  ],
+  "wrong": [
+   "Cache purging",
+   "Lower edge TTLs",
+   "Geo-blocking"
+  ],
+  "ex": "An origin shield consolidates edge requests."
+ },
+ {
+  "q": "Which of the following describes dynamic content acceleration on a CDN?",
+  "correct": [
+   "Optimized routes to origin"
+  ],
+  "wrong": [
+   "Caching every API response",
+   "Broadcasting to all users",
+   "Storing data in browser cache"
+  ],
+  "ex": "CDNs can speed uncachable traffic with better paths."
+ },
+ {
+  "q": "A network technician must explain CDN terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Edge – near users",
+   "Origin – source content"
+  ],
+  "wrong": [
+   "Edge – stores the master copy",
+   "Origin – caches near users",
+   "PoP – a DNS record type"
+  ],
+  "ex": "Edges serve users; the origin holds the source."
+ },
+ {
+  "q": "A company wants its website to stay fast during a viral marketing campaign without buying new servers.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Front the site with a CDN"
+  ],
+  "wrong": [
+   "Add a second NAS array",
+   "Upgrade the origin's CPU",
+   "Disable HTTPS on the site"
+  ],
+  "ex": "CDNs absorb traffic spikes."
+ },
+ {
+  "q": "Which of the following is a security consideration when using a CDN?",
+  "correct": [
+   "Third party handles traffic"
+  ],
+  "wrong": [
+   "CDN removes all encryption",
+   "CDN disables origin firewalls",
+   "CDN blocks all search engines"
+  ],
+  "ex": "Content and TLS are entrusted to the provider."
+ },
+ {
+  "q": "A healthcare company considers putting patient portal pages behind a public CDN.\nWhich of the following should be reviewed FIRST?",
+  "correct": [
+   "Privacy and compliance requirements for patient data"
+  ],
+  "wrong": [
+   "Edge cache hit ratio",
+   "CDN video pricing",
+   "Number of PoPs"
+  ],
+  "ex": "Regulated data needs compliance review with providers."
+ },
+ {
+  "q": "Which of the following describes \"edge computing\" in relation to CDNs?",
+  "correct": [
+   "Processing near users"
+  ],
+  "wrong": [
+   "Processing on the origin",
+   "Browser-only processing",
+   "Single-region processing"
+  ],
+  "ex": "Some CDNs run code at edge locations."
+ },
+ {
+  "q": "An app checks user location and resizes images at edge locations before delivery.\nWhich capability is being used?",
+  "correct": [
+   "Edge compute"
+  ],
+  "wrong": [
+   "Origin shielding",
+   "Cache purging",
+   "Geo-DNS routing"
+  ],
+  "ex": "Edge functions run logic close to users."
+ },
+ {
+  "q": "Which of the following is MOST likely the first step when onboarding a site to a CDN?",
+  "correct": [
+   "Point DNS to the CDN"
+  ],
+  "wrong": [
+   "Purge every cached object",
+   "Lower the origin server TTL",
+   "Install a WAF on the origin"
+  ],
+  "ex": "DNS records are updated so users reach the CDN."
+ },
+ {
+  "q": "After moving a website to a CDN, users in one region get errors, but others work.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "That region's edge status"
+  ],
+  "wrong": [
+   "The origin server's disk space",
+   "Every user's browser cache",
+   "The company's internal DNS"
+  ],
+  "ex": "Regional issues point to a specific PoP."
+ },
+ {
+  "q": "Which of the following statements BEST describes a multi-CDN strategy?",
+  "correct": [
+   "Content is delivered through more than one CDN provider for resilience."
+  ],
+  "wrong": [
+   "Each user is assigned a dedicated edge server of their own.",
+   "No caching is performed at any edge location in the network.",
+   "A single point of presence serves every region worldwide."
+  ],
+  "ex": "Multiple CDNs add redundancy and performance."
+ },
+ {
+  "q": "A streaming service wants to avoid an outage if its single CDN provider has a major failure.\nWhich of the following is BEST?",
+  "correct": [
+   "A multi-CDN setup"
+  ],
+  "wrong": [
+   "Larger origin disk",
+   "More origins",
+   "Longer DNS TTLs"
+  ],
+  "ex": "Multiple providers avoid a single point of failure."
+ },
+ {
+  "q": "A content team asks which items should NOT be cached publicly on a CDN.\nWhich of the following should NOT be cached? (Choose two.)",
+  "correct": [
+   "Personal account pages",
+   "Checkout pages"
+  ],
+  "wrong": [
+   "Product photos",
+   "CSS stylesheets",
+   "Public marketing videos"
+  ],
+  "ex": "Personalized and transactional pages are private."
+ },
+ {
+  "q": "Which of the following is MOST closely related to a CDN in the N10-009 objectives?",
+  "correct": [
+   "Applications"
+  ],
+  "wrong": [
+   "Physical appliances",
+   "Transmission media",
+   "Cabling issues"
+  ],
+  "ex": "CDN is listed under applications in objective 1.2."
+ },
+ {
+  "q": "A web administrator sees high latency for images but low latency for the main HTML page.\nWhich of the following should be done?",
+  "correct": [
+   "Serve images from a CDN"
+  ],
+  "wrong": [
+   "Add web server CPU",
+   "Lower the HTML TTL",
+   "Move DNS to origin"
+  ],
+  "ex": "Offloading heavy static assets to a CDN improves load time."
+ },
+ {
+  "q": "Which of the following describes cache invalidation?",
+  "correct": [
+   "Marking cached content as outdated so it is refetched"
+  ],
+  "wrong": [
+   "Deleting the origin server",
+   "Releasing edge IPs",
+   "Resetting the DNS zone"
+  ],
+  "ex": "Invalidation tells edges to refresh content."
+ }
+]

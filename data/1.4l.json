@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following ports does LDAP use by default?",
+  "correct": [
+   "389"
+  ],
+  "wrong": [
+   "636",
+   "3268 only",
+   "1433"
+  ],
+  "ex": "LDAP uses port 389 (TCP, and UDP for some operations)."
+ },
+ {
+  "q": "Which of the following statements BEST describes LDAP?",
+  "correct": [
+   "LDAP is a protocol used to query and modify entries in a directory service."
+  ],
+  "wrong": [
+   "LDAP is an encrypted remote desktop protocol for Windows hosts.",
+   "LDAP synchronizes device clocks with a central time server.",
+   "LDAP shares files and printers between Windows computers."
+  ],
+  "ex": "LDAP queries and modifies directory services such as Active Directory."
+ },
+ {
+  "q": "A network administrator configures a VPN concentrator to authenticate users against Active Directory using port 389.\nWhich protocol is the concentrator using?",
+  "correct": [
+   "LDAP"
+  ],
+  "wrong": [
+   "RADIUS",
+   "TACACS+",
+   "Kerberos"
+  ],
+  "ex": "Port 389 is LDAP."
+ },
+ {
+  "q": "A security analyst reviews risks of plain LDAP on port 389.\nWhich of the following are concerns? (Choose two.)",
+  "correct": [
+   "Credentials in simple bind",
+   "Directory data in cleartext"
+  ],
+  "wrong": [
+   "Uses only UDP datagrams to query",
+   "Cannot look up user accounts",
+   "Requires TCP 3389 to be open"
+  ],
+  "ex": "Unencrypted LDAP exposes simple bind passwords and directory data."
+ },
+ {
+  "q": "Which of the following is the secure version of LDAP over TLS on its own port?",
+  "correct": [
+   "LDAPS on 636"
+  ],
+  "wrong": [
+   "LDAP on 389 only",
+   "SLDAP on 3389",
+   "LDAP over UDP 53"
+  ],
+  "ex": "LDAPS uses port 636."
+ },
+ {
+  "q": "An application binds to a directory server using LDAP on 389. Policy now requires encrypted directory traffic without changing ports.\nWhich of the following should be used?",
+  "correct": [
+   "StartTLS"
+  ],
+  "wrong": [
+   "LDAPS on 389",
+   "SNMPv3",
+   "Telnet"
+  ],
+  "ex": "StartTLS upgrades an LDAP session on 389 to TLS."
+ },
+ {
+  "q": "Which of the following statements BEST describes an LDAP bind?",
+  "correct": [
+   "A client authenticates to the directory server before running operations."
+  ],
+  "wrong": [
+   "A client adds a new host record to a DNS zone on the server.",
+   "A client is assigned an IP address by the directory server.",
+   "A client synchronizes its clock with the domain controller."
+  ],
+  "ex": "A bind authenticates the client to the directory."
+ },
+ {
+  "q": "Which of the following is an example of an LDAP distinguished name (DN)?",
+  "correct": [
+   "CN=Ana,OU=Sales,DC=corp,DC=com"
+  ],
+  "wrong": [
+   "\\\\fileserver\\shares\\sales\\ana",
+   "https://corp.com/users/sales/ana",
+   "10.0.0.5:389/users/sales/ana"
+  ],
+  "ex": "DNs identify entries by their position in the tree."
+ },
+ {
+  "q": "In an LDAP DN, what does \"OU\" stand for?",
+  "correct": [
+   "Organizational unit"
+  ],
+  "wrong": [
+   "Object user",
+   "Owner of unit",
+   "Organizational user"
+  ],
+  "ex": "OUs group objects such as users and computers."
+ },
+ {
+  "q": "In an LDAP DN, what does \"DC\" represent?",
+  "correct": [
+   "Domain component"
+  ],
+  "wrong": [
+   "Domain controller",
+   "Directory cache",
+   "Data center"
+  ],
+  "ex": "DC components represent parts of the domain name."
+ },
+ {
+  "q": "A web application fails to authenticate users against Active Directory. Logs show \"invalid credentials\" for the service account used for binding.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "The service account password"
+  ],
+  "wrong": [
+   "DNS MX records",
+   "NTP settings",
+   "The DHCP scope"
+  ],
+  "ex": "The bind account's credentials may be wrong or expired."
+ },
+ {
+  "q": "A firewall administrator allows an application server to query Active Directory.\nWhich ports may be required? (Choose two.)",
+  "correct": [
+   "TCP 389",
+   "TCP 636"
+  ],
+  "wrong": [
+   "TCP 3389",
+   "UDP 69",
+   "TCP 25"
+  ],
+  "ex": "LDAP (389) and LDAPS (636)."
+ },
+ {
+  "q": "Which of the following directory services is MOST commonly queried using LDAP in Windows environments?",
+  "correct": [
+   "Active Directory"
+  ],
+  "wrong": [
+   "DHCP Server",
+   "IIS web server",
+   "Windows Update"
+  ],
+  "ex": "AD supports LDAP queries."
+ },
+ {
+  "q": "An attacker on the LAN captures a packet showing a username and password during an LDAP simple bind to port 389.\nWhich of the following would have prevented this?",
+  "correct": [
+   "LDAPS or StartTLS encryption"
+  ],
+  "wrong": [
+   "Longer passwords",
+   "More OUs",
+   "A new search base"
+  ],
+  "ex": "Encryption protects the bind credentials."
+ },
+ {
+  "q": "Which of the following transport protocols does LDAP primarily use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP only",
+   "ICMP messages",
+   "GRE tunnels"
+  ],
+  "ex": "LDAP primarily uses TCP 389 (CLDAP uses UDP for some lookups)."
+ },
+ {
+  "q": "Which of the following describes an LDAP search base?",
+  "correct": [
+   "The starting point in the directory tree for the query"
+  ],
+  "wrong": [
+   "The server's IP",
+   "The bind password",
+   "The query port"
+  ],
+  "ex": "The base DN sets where the search begins."
+ },
+ {
+  "q": "An LDAP query for users returns no results, though users exist in OU=Staff.\nWhich of the following is the MOST likely issue?",
+  "correct": [
+   "Wrong search base DN"
+  ],
+  "wrong": [
+   "LDAP port set to 636",
+   "Base DN set too broadly",
+   "Anonymous binds disabled"
+  ],
+  "ex": "The search may start in the wrong part of the tree."
+ },
+ {
+  "q": "Which of the following ports is used by the Active Directory Global Catalog over LDAP?",
+  "correct": [
+   "3268"
+  ],
+  "wrong": [
+   "389",
+   "445",
+   "3269 cleartext"
+  ],
+  "ex": "The Global Catalog uses 3268 (3269 over TLS)."
+ },
+ {
+  "q": "A student matches directory ports.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "LDAP – 389",
+   "LDAPS – 636"
+  ],
+  "wrong": [
+   "LDAP – 636",
+   "LDAPS – 389",
+   "LDAP – 443"
+  ],
+  "ex": "LDAP 389, LDAPS 636."
+ },
+ {
+  "q": "Which of the following LDAP operations retrieves entries matching a filter?",
+  "correct": [
+   "Search"
+  ],
+  "wrong": [
+   "Bind operation",
+   "Unbind operation",
+   "Delete operation"
+  ],
+  "ex": "Search queries the directory."
+ },
+ {
+  "q": "A network device uses LDAP for admin logins. When the directory server is down, no one can log in to the device.\nWhich of the following is the BEST mitigation?",
+  "correct": [
+   "A local fallback admin account"
+  ],
+  "wrong": [
+   "Disable LDAP",
+   "Open more ports",
+   "Use anonymous binds"
+  ],
+  "ex": "A local emergency account provides access during outages."
+ },
+ {
+  "q": "Which of the following is MOST likely stored in an LDAP directory?",
+  "correct": [
+   "User, group, and computer objects with their attributes"
+  ],
+  "wrong": [
+   "Web page content for the company intranet site",
+   "Email message bodies stored for every user",
+   "Video files used for new staff training"
+  ],
+  "ex": "Directories store identities, groups, and attributes."
+ },
+ {
+  "q": "An admin wants a network switch to grant admin access only to users in an AD group called NetAdmins.\nWhich of the following does the switch MOST likely check via LDAP?",
+  "correct": [
+   "Group membership"
+  ],
+  "wrong": [
+   "MAC table",
+   "ARP cache",
+   "VLAN ID"
+  ],
+  "ex": "LDAP can check memberOf attributes."
+ },
+ {
+  "q": "A security team hardens LDAP use by applications.\nWhich of the following are recommended? (Choose two.)",
+  "correct": [
+   "Use LDAPS/StartTLS",
+   "Least-privilege bind account"
+  ],
+  "wrong": [
+   "Allow anonymous binds for apps",
+   "Domain admin bind account",
+   "Plain LDAP 389 across internet"
+  ],
+  "ex": "Encrypt traffic and limit the bind account's rights."
+ },
+ {
+  "q": "Which of the following statements BEST describes an anonymous LDAP bind?",
+  "correct": [
+   "A client queries the directory without supplying any credentials."
+  ],
+  "wrong": [
+   "A client binds to the directory by presenting a certificate.",
+   "A client binds to the directory with a Kerberos ticket.",
+   "A client binds over a session encrypted with StartTLS."
+  ],
+  "ex": "Anonymous binds can expose directory data and should be restricted."
+ },
+ {
+  "q": "A penetration tester enumerates all usernames from a directory without credentials.\nWhich of the following misconfigurations allowed this?",
+  "correct": [
+   "Anonymous LDAP binds"
+  ],
+  "wrong": [
+   "LDAPS enabled",
+   "Strong passwords",
+   "Disabled guest account"
+  ],
+  "ex": "Anonymous binds allow unauthenticated queries."
+ },
+ {
+  "q": "Which of the following OSI layers does LDAP operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Session layer",
+   "Presentation layer"
+  ],
+  "ex": "LDAP is an application-layer protocol."
+ },
+ {
+  "q": "An application connects to ldaps://dc1.corp.com:636 but fails with a certificate error.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The client does not trust the certificate presented by the domain controller."
+  ],
+  "wrong": [
+   "TCP port 389 is blocked between the app and the DC.",
+   "The wrong search base was configured in the application.",
+   "The service account is locked out in Active Directory."
+  ],
+  "ex": "LDAPS requires the client to trust the server's certificate."
+ },
+ {
+  "q": "Which of the following DNS records do clients use to locate LDAP servers in a domain?",
+  "correct": [
+   "SRV records"
+  ],
+  "wrong": [
+   "MX records",
+   "PTR records",
+   "CNAME records"
+  ],
+  "ex": "_ldap._tcp SRV records point to directory servers."
+ },
+ {
+  "q": "A network technician troubleshoots LDAP authentication on a firewall.\nWhich settings should be verified? (Choose two.)",
+  "correct": [
+   "Base DN",
+   "Bind account credentials"
+  ],
+  "wrong": [
+   "DHCP lease length",
+   "NTP stratum level",
+   "Syslog server IP address"
+  ],
+  "ex": "Incorrect base DN or bind credentials cause failures."
+ },
+ {
+  "q": "Which of the following describes the LDAP attribute \"sAMAccountName\" in Active Directory?",
+  "correct": [
+   "User logon name"
+  ],
+  "wrong": [
+   "User's email server",
+   "Computer IP address",
+   "Group SID value"
+  ],
+  "ex": "sAMAccountName is the pre-Windows 2000 logon name."
+ },
+ {
+  "q": "An organization's Linux servers authenticate users against Active Directory.\nWhich of the following protocols are MOST likely used?",
+  "correct": [
+   "LDAP and Kerberos"
+  ],
+  "wrong": [
+   "SMTP and POP3",
+   "TFTP and SNMP",
+   "RADIUS and TACACS+"
+  ],
+  "ex": "AD integration commonly uses LDAP for lookups and Kerberos for auth."
+ },
+ {
+  "q": "Which of the following is NOT a standard LDAP port?",
+  "correct": [
+   "3389"
+  ],
+  "wrong": [
+   "389",
+   "636",
+   "3268"
+  ],
+  "ex": "3389 is RDP."
+ },
+ {
+  "q": "A firewall rule allows TCP 389 but not 636 from an app server to the DCs. The app is configured for LDAPS.\nWhich of the following will occur?",
+  "correct": [
+   "Connections fail"
+  ],
+  "wrong": [
+   "Falls back to TCP 25",
+   "Uses UDP 636",
+   "Works normally"
+  ],
+  "ex": "LDAPS requires 636 to be permitted."
+ },
+ {
+  "q": "An auditor reviews directory access logs.\nWhich of the following events are MOST important? (Choose two.)",
+  "correct": [
+   "Failed binds",
+   "Privileged group changes"
+  ],
+  "wrong": [
+   "DHCP lease renewals",
+   "NTP sync events",
+   "Successful print job records"
+  ],
+  "ex": "Failed binds and admin group changes indicate attacks or misuse."
+ },
+ {
+  "q": "Which of the following statements BEST describes a directory schema?",
+  "correct": [
+   "The schema defines the object classes and attributes the directory can store."
+  ],
+  "wrong": [
+   "The schema lists the DNS servers that the domain controllers use.",
+   "The schema stores the audit logs for every directory change.",
+   "The schema assigns IP addresses to computers that join the domain."
+  ],
+  "ex": "The schema defines classes and attributes."
+ },
+ {
+  "q": "A help desk technician needs to quickly look up a user's department attribute from a Windows PC.\nWhich of the following tools can query LDAP?",
+  "correct": [
+   "ldp.exe or PowerShell"
+  ],
+  "wrong": [
+   "ping -a",
+   "tracert",
+   "ipconfig /all"
+  ],
+  "ex": "LDP and AD PowerShell cmdlets query directory attributes."
+ },
+ {
+  "q": "Which of the following protocols is commonly paired with LDAP for single sign-on in AD?",
+  "correct": [
+   "Kerberos"
+  ],
+  "wrong": [
+   "RADIUS",
+   "TACACS+",
+   "NTLMv1/v2"
+  ],
+  "ex": "Kerberos provides ticket-based authentication."
+ },
+ {
+  "q": "A company integrates a cloud app with on-premises AD and must not expose port 389 to the internet.\nWhich of the following is BEST?",
+  "correct": [
+   "A federation service or identity proxy"
+  ],
+  "wrong": [
+   "Open TCP 389",
+   "Allow anonymous binds",
+   "Use LDAP over UDP"
+  ],
+  "ex": "Federation avoids exposing LDAP directly."
+ },
+ {
+  "q": "A student lists LDAP facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Default port is 389",
+   "Queries directory data"
+  ],
+  "wrong": [
+   "Default port is 3389",
+   "Assigns IP addresses to hosts",
+   "Uses UDP 69 for queries"
+  ],
+  "ex": "LDAP runs on 389 and queries directories."
+ },
+ {
+  "q": "Which of the following LDAP operations modifies an existing entry?",
+  "correct": [
+   "Modify"
+  ],
+  "wrong": [
+   "Bind operation",
+   "Search operation",
+   "Compare operation"
+  ],
+  "ex": "Modify changes attributes of an entry."
+ },
+ {
+  "q": "An LDAP connection from a NAS to a domain controller times out, but ping works.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A firewall is blocking TCP 389/636 between the NAS and the DC."
+  ],
+  "wrong": [
+   "The NAS has the wrong subnet mask",
+   "The DC's clock is wrong",
+   "DNS has no MX record"
+  ],
+  "ex": "Ping works, so the LDAP port is likely filtered."
+ },
+ {
+  "q": "Which of the following statements BEST describes LDAP injection?",
+  "correct": [
+   "An attacker inserts crafted input that changes the meaning of an LDAP filter."
+  ],
+  "wrong": [
+   "An attacker floods TCP port 389 with thousands of bind requests.",
+   "An attacker uses ARP spoofing to impersonate a domain controller.",
+   "An attacker poisons the DNS SRV records used to find LDAP servers."
+  ],
+  "ex": "Unsanitized input can change LDAP query logic."
+ },
+ {
+  "q": "A login form passes user input directly into an LDAP filter. A tester enters \"*\" and logs in without a valid password.\nWhich of the following vulnerabilities exists?",
+  "correct": [
+   "LDAP injection"
+  ],
+  "wrong": [
+   "SQL injection",
+   "Cross-site scripting",
+   "Command injection"
+  ],
+  "ex": "Unsanitized input altered the LDAP filter."
+ },
+ {
+  "q": "Which of the following is MOST likely to use LDAP for address book lookups?",
+  "correct": [
+   "Email clients"
+  ],
+  "wrong": [
+   "DHCP clients",
+   "Syslog collectors",
+   "TFTP clients"
+  ],
+  "ex": "Mail clients search directories for contacts."
+ },
+ {
+  "q": "A network admin configures a wireless controller to use AD for 802.1X users.\nWhich components are typically involved? (Choose two.)",
+  "correct": [
+   "RADIUS server",
+   "AD via LDAP/Kerberos"
+  ],
+  "wrong": [
+   "TFTP server for configs",
+   "Syslog server only",
+   "SNMP trap receiver"
+  ],
+  "ex": "The controller uses RADIUS, which checks AD credentials."
+ },
+ {
+  "q": "A security team wants to detect brute-force attempts against directory accounts.\nWhich of the following should be monitored?",
+  "correct": [
+   "Repeated failed binds"
+  ],
+  "wrong": [
+   "DHCP lease counts",
+   "NTP drift",
+   "Switch CPU load"
+  ],
+  "ex": "Failed bind spikes indicate password attacks."
+ },
+ {
+  "q": "Which of the following is the BEST description of port 636?",
+  "correct": [
+   "LDAP over SSL/TLS"
+  ],
+  "wrong": [
+   "LDAP cleartext",
+   "Global catalog cleartext",
+   "Kerberos"
+  ],
+  "ex": "636 is LDAPS."
+ },
+ {
+  "q": "A firewall team documents directory traffic for a DC.\nWhich of the following ports carry LDAP-related traffic? (Choose two.)",
+  "correct": [
+   "389",
+   "3268"
+  ],
+  "wrong": [
+   "3389",
+   "445 only",
+   "1433"
+  ],
+  "ex": "389 (LDAP) and 3268 (Global Catalog)."
+ },
+ {
+  "q": "A systems administrator configures a firewall appliance to authenticate VPN users against Active Directory and must protect the credentials in transit.\nWhich of the following configurations meet this requirement? (Choose two.)",
+  "correct": [
+   "LDAPS on TCP 636",
+   "StartTLS on TCP 389"
+  ],
+  "wrong": [
+   "Simple bind on TCP 389",
+   "Anonymous bind on 389",
+   "LDAP over UDP 389"
+  ],
+  "ex": "Both LDAPS and StartTLS encrypt the LDAP session, protecting bind credentials."
+ }
+]

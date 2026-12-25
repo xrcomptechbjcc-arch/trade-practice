@@ -1,0 +1,613 @@
+[
+ {
+  "q": "Which of the following statements BEST describes north-south traffic in a data center?",
+  "correct": [
+   "Traffic that enters or leaves the data center, such as between users and servers."
+  ],
+  "wrong": [
+   "Traffic that moves between servers inside the same data center.",
+   "Traffic that moves between VMs running on one hypervisor host.",
+   "Traffic that moves between storage arrays in the same rack."
+  ],
+  "ex": "North-south flows cross the data center boundary to clients or the internet."
+ },
+ {
+  "q": "Which of the following BEST describes east-west traffic?",
+  "correct": [
+   "Server-to-server traffic inside the data center"
+  ],
+  "wrong": [
+   "Client to an internet site",
+   "Remote user into the DC",
+   "Branch to cloud"
+  ],
+  "ex": "East-west flows move laterally between internal systems."
+ },
+ {
+  "q": "A web server in a data center queries an internal database server for each customer request.\nWhich of the following traffic flows does the web-to-database traffic represent?",
+  "correct": [
+   "East-west"
+  ],
+  "wrong": [
+   "North-south",
+   "Out-of-band",
+   "Broadcast"
+  ],
+  "ex": "Traffic between internal servers is east-west."
+ },
+ {
+  "q": "Internet customers connect to a company's website hosted in its data center.\nWhich of the following traffic flows does this represent?",
+  "correct": [
+   "North-south"
+  ],
+  "wrong": [
+   "East-west",
+   "Lateral movement",
+   "Multicast"
+  ],
+  "ex": "Client traffic entering the data center is north-south."
+ },
+ {
+  "q": "A data center architect explains why spine-and-leaf designs became popular.\nWhich of the following are reasons? (Choose two.)",
+  "correct": [
+   "East-west traffic grew",
+   "Uniform low latency"
+  ],
+  "wrong": [
+   "North-south traffic only",
+   "Fewer servers in DCs",
+   "Spanning tree efficiency"
+  ],
+  "ex": "Microservices and virtualization increased server-to-server traffic."
+ },
+ {
+  "q": "Which of the following security control is MOST associated with inspecting east-west traffic?",
+  "correct": [
+   "Microsegmentation"
+  ],
+  "wrong": [
+   "Perimeter firewall",
+   "Edge router ACLs",
+   "ISP filtering"
+  ],
+  "ex": "Microsegmentation enforces policy between internal workloads."
+ },
+ {
+  "q": "An attacker compromised one web server and then moved to other servers in the same data center.\nWhich of the following traffic flows did the attacker MOST likely exploit?",
+  "correct": [
+   "East-west"
+  ],
+  "wrong": [
+   "North-south",
+   "Out-of-band",
+   "Anycast"
+  ],
+  "ex": "Lateral movement uses east-west paths."
+ },
+ {
+  "q": "A company has a strong perimeter firewall but no controls between internal servers.\nWhich of the following is the BEST improvement to limit lateral movement?",
+  "correct": [
+   "Internal segmentation between server groups"
+  ],
+  "wrong": [
+   "A bigger perimeter firewall",
+   "More internet bandwidth",
+   "Longer DNS TTLs"
+  ],
+  "ex": "Segmentation controls east-west traffic."
+ },
+ {
+  "q": "Which of the following devices typically inspects north-south traffic?",
+  "correct": [
+   "Perimeter firewall"
+  ],
+  "wrong": [
+   "Top-of-rack leaf switch",
+   "Hypervisor vSwitch",
+   "Storage controller"
+  ],
+  "ex": "Edge firewalls sit on the north-south path."
+ },
+ {
+  "q": "A security engineer plans data center protections.\nWhich controls BEST address east-west traffic? (Choose two.)",
+  "correct": [
+   "Distributed firewalls",
+   "Microsegmentation policies"
+  ],
+  "wrong": [
+   "Internet edge IPS only",
+   "ISP DDoS scrubbing service",
+   "Perimeter NAT at the edge"
+  ],
+  "ex": "Controls close to workloads protect lateral flows."
+ },
+ {
+  "q": "Which of the following describes the traditional assumption of three-tier data center designs?",
+  "correct": [
+   "Most traffic was expected to flow north-south between users and servers."
+  ],
+  "wrong": [
+   "Most traffic was expected to flow east-west between servers.",
+   "No significant traffic was expected to flow at all.",
+   "Only multicast traffic was expected inside the data center."
+  ],
+  "ex": "Older designs optimized for client-to-server traffic."
+ },
+ {
+  "q": "A virtualized environment sends most traffic between VMs on different hosts, and a three-tier design causes bottlenecks at aggregation switches.\nWhich of the following changes is BEST?",
+  "correct": [
+   "Spine-and-leaf fabric"
+  ],
+  "wrong": [
+   "Add a bigger internet link",
+   "Use a single hub",
+   "Remove all VLANs"
+  ],
+  "ex": "Spine-leaf optimizes east-west bandwidth."
+ },
+ {
+  "q": "Which of the following is an example of east-west traffic?",
+  "correct": [
+   "App server to DB server"
+  ],
+  "wrong": [
+   "User to a SaaS website",
+   "Partner VPN into the DC",
+   "Customer to the web portal"
+  ],
+  "ex": "Internal tier-to-tier traffic is east-west."
+ },
+ {
+  "q": "Which of the following is an example of north-south traffic?",
+  "correct": [
+   "Internet user to web server"
+  ],
+  "wrong": [
+   "Web server to app server",
+   "VM to VM backup",
+   "DB replication between racks"
+  ],
+  "ex": "External client traffic is north-south."
+ },
+ {
+  "q": "A student matches traffic flows to examples.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "VM migration – east-west",
+   "Remote user login – north-south"
+  ],
+  "wrong": [
+   "Database query – north-south",
+   "Internet download – east-west",
+   "Storage replication – north-south"
+  ],
+  "ex": "Internal movement is east-west; external access is north-south."
+ },
+ {
+  "q": "A monitoring team sees huge traffic spikes between storage and compute racks during nightly backups.\nWhich traffic flow does this represent?",
+  "correct": [
+   "East-west"
+  ],
+  "wrong": [
+   "North-south",
+   "Out-of-band",
+   "Broadcast storm"
+  ],
+  "ex": "Rack-to-rack internal traffic is east-west."
+ },
+ {
+  "q": "Which of the following is MOST likely to increase east-west traffic?",
+  "correct": [
+   "A microservices architecture"
+  ],
+  "wrong": [
+   "More internet users",
+   "A larger WAN link",
+   "Fewer servers"
+  ],
+  "ex": "Microservices communicate heavily with each other."
+ },
+ {
+  "q": "A cloud architect places a web application firewall in front of a public application.\nWhich traffic flow is the WAF MOST directly inspecting?",
+  "correct": [
+   "North-south"
+  ],
+  "wrong": [
+   "East-west",
+   "Storage replication",
+   "Hypervisor heartbeat"
+  ],
+  "ex": "The WAF inspects incoming client requests."
+ },
+ {
+  "q": "Which of the following statements BEST describes lateral movement?",
+  "correct": [
+   "An attacker moves from one compromised internal host to other internal hosts."
+  ],
+  "wrong": [
+   "An attacker scans public internet addresses looking for open ports.",
+   "A user moves from one office to another office in the building.",
+   "A wireless client roams from one access point to another."
+  ],
+  "ex": "Lateral movement travels east-west."
+ },
+ {
+  "q": "A SOC wants visibility into internal server-to-server traffic.\nWhich of the following could provide this? (Choose two.)",
+  "correct": [
+   "Leaf switch NetFlow",
+   "Hypervisor virtual taps"
+  ],
+  "wrong": [
+   "Edge firewall logs only",
+   "ISP traffic usage reports",
+   "DNS TTL values for servers"
+  ],
+  "ex": "Internal flow data and virtual taps reveal east-west traffic."
+ },
+ {
+  "q": "A firewall in the data center's core inspects all east-west traffic and has become a bottleneck.\nWhich of the following is the BEST alternative?",
+  "correct": [
+   "Distributed firewalls"
+  ],
+  "wrong": [
+   "No internal inspection",
+   "A bigger core firewall",
+   "Longer cables"
+  ],
+  "ex": "Distributed enforcement scales with workloads."
+ },
+ {
+  "q": "Which of the following is MOST likely to carry north-south traffic out of a data center?",
+  "correct": [
+   "Border/edge routers"
+  ],
+  "wrong": [
+   "Top-of-rack leaf switches",
+   "Hypervisor vSwitches",
+   "Storage fabric switches"
+  ],
+  "ex": "Edge routers connect the DC to outside networks."
+ },
+ {
+  "q": "A company moves an internal application's database to a cloud provider while keeping the app servers on-premises.\nWhich of the following BEST describes the change in traffic flow?",
+  "correct": [
+   "East-west becomes north-south"
+  ],
+  "wrong": [
+   "North-south becomes east-west",
+   "No change in flow",
+   "Traffic becomes broadcast"
+  ],
+  "ex": "Internal flows now cross the data center boundary."
+ },
+ {
+  "q": "Which of the following is a zero trust principle related to east-west traffic?",
+  "correct": [
+   "Every internal flow is authenticated and authorized instead of trusted by default."
+  ],
+  "wrong": [
+   "All internal traffic is trusted once it passes the perimeter.",
+   "Traffic is inspected only at the internet perimeter firewall.",
+   "Any internal host is allowed to reach any other host."
+  ],
+  "ex": "Zero trust doesn't assume internal traffic is safe."
+ },
+ {
+  "q": "A student lists facts about north-south traffic.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Crosses DC boundary",
+   "Often hits perimeter FW"
+  ],
+  "wrong": [
+   "Stays between internal VMs",
+   "Never leaves the server rack",
+   "Includes only storage traffic"
+  ],
+  "ex": "North-south traffic enters or leaves the data center."
+ },
+ {
+  "q": "Users at a branch office access an application hosted in the company data center over SD-WAN.\nFrom the data center's perspective, which traffic flow is this?",
+  "correct": [
+   "North-south"
+  ],
+  "wrong": [
+   "East-west only",
+   "Lateral (east-west)",
+   "Intra-host traffic"
+  ],
+  "ex": "It enters from outside the data center."
+ },
+ {
+  "q": "Which of the following describes traffic between two VMs on the same hypervisor host?",
+  "correct": [
+   "East-west (intra-host)"
+  ],
+  "wrong": [
+   "North-south (edge)",
+   "Anycast to the host",
+   "Broadcast storm traffic"
+  ],
+  "ex": "VM-to-VM traffic is east-west, possibly never leaving the host."
+ },
+ {
+  "q": "Two VMs on the same host communicate, and a physical firewall never sees the traffic.\nWhich of the following BEST addresses this visibility gap?",
+  "correct": [
+   "A virtual firewall"
+  ],
+  "wrong": [
+   "Larger uplinks",
+   "A new VLAN",
+   "More RAM"
+  ],
+  "ex": "Virtual controls inspect intra-host traffic."
+ },
+ {
+  "q": "Which of the following statements BEST describes hairpinning east-west traffic through a central firewall?",
+  "correct": [
+   "Traffic between nearby servers leaves the rack, passes the firewall, and returns."
+  ],
+  "wrong": [
+   "Traffic is sent to an anycast address shared by several firewalls.",
+   "Traffic is broadcast to every server so the firewall can see it.",
+   "Traffic is encrypted end to end so the firewall cannot inspect it."
+  ],
+  "ex": "Hairpinning adds latency by sending internal traffic through a central device."
+ },
+ {
+  "q": "A network architect designs for heavy east-west traffic.\nWhich of the following help? (Choose two.)",
+  "correct": [
+   "Spine-leaf with ECMP",
+   "High-speed leaf uplinks"
+  ],
+  "wrong": [
+   "Single aggregation switch",
+   "STP-blocked links",
+   "Hub-based access"
+  ],
+  "ex": "Multipath fabrics and high-speed uplinks support lateral traffic."
+ },
+ {
+  "q": "A company's backups run between servers in different racks and saturate the uplinks of one aggregation switch in its three-tier data center.\nWhich of the following is the MOST likely root cause?",
+  "correct": [
+   "The design was built for north-south traffic, not heavy east-west flows."
+  ],
+  "wrong": [
+   "Too much internet traffic",
+   "A DNS failure",
+   "A DHCP failure"
+  ],
+  "ex": "Three-tier designs bottleneck east-west at aggregation."
+ },
+ {
+  "q": "Which of the following BEST describes the direction of traffic from a data center to an internet user downloading a file?",
+  "correct": [
+   "North-south"
+  ],
+  "wrong": [
+   "East-west only",
+   "Intra-host traffic",
+   "Lateral (east-west)"
+  ],
+  "ex": "Outbound to external clients is north-south."
+ },
+ {
+  "q": "Auditors want to ensure that payment servers can only talk to specific application servers inside the data center.\nWhich of the following controls is BEST?",
+  "correct": [
+   "Microsegmentation rules"
+  ],
+  "wrong": [
+   "Internet perimeter ACL",
+   "Public DNS record changes",
+   "ISP upstream filtering"
+  ],
+  "ex": "East-west policies restrict internal communication."
+ },
+ {
+  "q": "Which of the following describes the \"north\" in north-south?",
+  "correct": [
+   "Toward users and the internet"
+  ],
+  "wrong": [
+   "Toward storage",
+   "Toward hypervisors",
+   "Toward leaf switches"
+  ],
+  "ex": "Diagrams typically place external networks at the top (north)."
+ },
+ {
+  "q": "A security engineer classifies traffic for monitoring.\nWhich flows are east-west? (Choose two.)",
+  "correct": [
+   "Web tier to app tier",
+   "DB replication in DC"
+  ],
+  "wrong": [
+   "Customer to the web tier",
+   "Remote VPN user to the app",
+   "Internet user to the DNS server"
+  ],
+  "ex": "Internal tier and replication traffic is east-west."
+ },
+ {
+  "q": "A threat actor exfiltrates data from a database server directly to an internet host.\nWhich traffic flow should detect the exfiltration?",
+  "correct": [
+   "North-south egress"
+  ],
+  "wrong": [
+   "East-west only",
+   "Intra-host only",
+   "Broadcast flooding"
+  ],
+  "ex": "Data leaving the data center is north-south egress."
+ },
+ {
+  "q": "Which of the following is MOST likely the bottleneck for north-south traffic?",
+  "correct": [
+   "Internet/WAN edge links"
+  ],
+  "wrong": [
+   "Leaf-to-spine fabric links",
+   "Hypervisor vSwitch links",
+   "Storage fabric links"
+  ],
+  "ex": "Edge capacity limits north-south throughput."
+ },
+ {
+  "q": "A company's internet link is fine, but internal application response is slow because microservices call each other thousands of times per second.\nWhich traffic flow should the network team optimize?",
+  "correct": [
+   "East-west"
+  ],
+  "wrong": [
+   "North-south",
+   "Out-of-band",
+   "Broadcast"
+  ],
+  "ex": "Inter-service traffic is east-west."
+ },
+ {
+  "q": "Which of the following technologies commonly provides east-west segmentation in virtualized environments?",
+  "correct": [
+   "Distributed firewall"
+  ],
+  "wrong": [
+   "Edge NAT router",
+   "ISP DDoS scrubbing service",
+   "Public DNS service"
+  ],
+  "ex": "Hypervisor-level firewalls segment VM traffic."
+ },
+ {
+  "q": "A student compares north-south and east-west security.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Perimeter for north-south",
+   "Segmentation for east-west"
+  ],
+  "wrong": [
+   "Perimeter stops all lateral moves",
+   "East-west never needs inspection",
+   "North-south never leaves the DC"
+  ],
+  "ex": "Different controls fit each flow."
+ },
+ {
+  "q": "An organization adopts zero trust and wants every server-to-server connection authenticated and authorized.\nWhich traffic flow does this MOST directly affect?",
+  "correct": [
+   "East-west"
+  ],
+  "wrong": [
+   "North-south only",
+   "Broadcast only",
+   "Multicast only"
+  ],
+  "ex": "Zero trust extends controls to internal flows."
+ },
+ {
+  "q": "Which of the following is MOST likely to generate north-south traffic in a cloud VPC?",
+  "correct": [
+   "Users calling a public API"
+  ],
+  "wrong": [
+   "Containers calling each other",
+   "DB replicas syncing",
+   "Cache-to-app lookups"
+  ],
+  "ex": "External API calls cross the boundary."
+ },
+ {
+  "q": "A network diagram shows the internet at the top, the firewall below, and servers at the bottom connected side by side.\nWhich of the following describes traffic moving horizontally between the servers?",
+  "correct": [
+   "East-west"
+  ],
+  "wrong": [
+   "North-south",
+   "Upstream",
+   "Downstream"
+  ],
+  "ex": "Horizontal movement between peers is east-west."
+ },
+ {
+  "q": "A network team improves visibility of data center flows.\nWhich data sources help with north-south visibility? (Choose two.)",
+  "correct": [
+   "Edge firewall logs",
+   "Internet router NetFlow"
+  ],
+  "wrong": [
+   "Hypervisor VM-to-VM logs only",
+   "Storage array stats",
+   "Leaf port LEDs"
+  ],
+  "ex": "Edge devices see traffic entering and leaving."
+ },
+ {
+  "q": "Which of the following statements BEST describes a flat internal network from a security perspective?",
+  "correct": [
+   "Internal hosts can reach each other freely, so east-west access is wide open."
+  ],
+  "wrong": [
+   "Strong microsegmentation limits which hosts can talk to each other.",
+   "No internal host is allowed to reach the internet at all.",
+   "Only north-south traffic is permitted inside the network."
+  ],
+  "ex": "Flat networks allow lateral movement."
+ },
+ {
+  "q": "Ransomware spreads from one infected server to hundreds of others in a flat data center network.\nWhich of the following would MOST limit future spread?",
+  "correct": [
+   "Segment east-west traffic"
+  ],
+  "wrong": [
+   "Increase internet bandwidth",
+   "Add more public IPs",
+   "Shorten DNS TTL"
+  ],
+  "ex": "Segmentation stops lateral propagation."
+ },
+ {
+  "q": "Which of the following is MOST likely to be east-west traffic in a campus?",
+  "correct": [
+   "A PC connecting to an internal file server"
+  ],
+  "wrong": [
+   "A PC reaching a cloud-hosted email service",
+   "A PC browsing a public website on the internet",
+   "A remote user connecting to the VPN gateway"
+  ],
+  "ex": "Internal client-to-server traffic stays inside."
+ },
+ {
+  "q": "A cloud architect places controls for an application in a VPC.\nWhich controls inspect north-south traffic? (Choose two.)",
+  "correct": [
+   "Internet-facing load balancer WAF",
+   "Perimeter firewall at the IGW"
+  ],
+  "wrong": [
+   "Security group between app and DB",
+   "Service mesh mTLS between pods",
+   "Host firewall between VMs"
+  ],
+  "ex": "Edge controls see traffic entering from outside."
+ },
+ {
+  "q": "A technician is asked which firewall will see traffic when an accounting server in the data center copies reports to a file server in the next rack. There is an internet edge firewall and a separate internal segmentation firewall between the server zones.\nWhich of the following firewalls will MOST likely inspect this traffic?",
+  "correct": [
+   "Internal segmentation FW"
+  ],
+  "wrong": [
+   "Internet edge firewall",
+   "ISP upstream firewall",
+   "Both of the edge firewalls"
+  ],
+  "ex": "Rack-to-rack server traffic is east-west and passes internal segmentation, not the edge."
+ },
+ {
+  "q": "A cloud team reviews traffic for a three-tier web app in a VPC.\nWhich of the following are north-south flows? (Choose two.)",
+  "correct": [
+   "Internet users to web tier",
+   "App tier to public SaaS"
+  ],
+  "wrong": [
+   "Web tier to the app tier",
+   "App tier to the database tier",
+   "DB replication between zones"
+  ],
+  "ex": "Flows that cross the VPC boundary are north-south."
+ }
+]

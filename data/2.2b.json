@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following standards defines VLAN tagging on trunk links?",
+  "correct": [
+   "802.1Q"
+  ],
+  "wrong": [
+   "802.3af",
+   "802.11ax",
+   "802.1X"
+  ],
+  "ex": "802.1Q inserts a 4-byte tag carrying the VLAN ID."
+ },
+ {
+  "q": "Which of the following BEST describes the native VLAN on an 802.1Q trunk?",
+  "correct": [
+   "Sent untagged"
+  ],
+  "wrong": [
+   "Sent with two tags",
+   "Used only for voice",
+   "Blocked by spanning tree"
+  ],
+  "ex": "Frames in the native VLAN cross the trunk without a tag."
+ },
+ {
+  "q": "Two switches are connected by a trunk. Switch A uses native VLAN 1 and switch B uses native VLAN 99. Users report traffic leaking between VLANs, and CDP logs a mismatch.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Match native VLANs"
+  ],
+  "wrong": [
+   "Disable all trunking",
+   "Add a voice VLAN on both",
+   "Increase the trunk speed"
+  ],
+  "ex": "Native VLANs must match on both ends."
+ },
+ {
+  "q": "A security engineer hardens 802.1Q trunks.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Unused native VLAN",
+   "Prune unneeded VLANs"
+  ],
+  "wrong": [
+   "Native VLAN 1 for users",
+   "Allow all VLANs everywhere",
+   "Auto-negotiate trunking on access ports"
+  ],
+  "ex": "Use a dedicated unused native VLAN and allow only required VLANs."
+ },
+ {
+  "q": "Which of the following commands sets a port to trunk mode on a Cisco switch?",
+  "correct": [
+   "switchport mode trunk"
+  ],
+  "wrong": [
+   "switchport mode access",
+   "switchport voice vlan",
+   "channel-group 1 mode on"
+  ],
+  "ex": "Trunk mode carries multiple VLANs."
+ },
+ {
+  "q": "Which of the following commands limits a trunk to VLANs 10, 20, and 30?",
+  "correct": [
+   "switchport trunk allowed vlan 10,20,30"
+  ],
+  "wrong": [
+   "switchport access vlan 10,20,30 mode",
+   "vlan 10,20,30 allowed on the trunk port",
+   "switchport voice vlan 10,20,30 tagged"
+  ],
+  "ex": "The allowed list restricts VLANs on the trunk."
+ },
+ {
+  "q": "VLAN 40 works on switch A but hosts in VLAN 40 on switch B can't reach the gateway on switch A. The trunk shows \"allowed vlan 10,20,30.\"\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Add VLAN 40 to trunk"
+  ],
+  "wrong": [
+   "Change the native to 40",
+   "Enable PortFast on trunk",
+   "Set duplex to half"
+  ],
+  "ex": "VLAN 40 must be permitted on the trunk."
+ },
+ {
+  "q": "Which of the following statements BEST describes a voice VLAN?",
+  "correct": [
+   "It is a separate VLAN that carries IP phone traffic on an access port."
+  ],
+  "wrong": [
+   "It is a VLAN that gives guest wireless users internet access.",
+   "It is a VLAN that connects storage arrays to servers.",
+   "It is the untagged native VLAN used on every trunk link."
+  ],
+  "ex": "A voice VLAN separates phone traffic, often on the same access port as a PC."
+ },
+ {
+  "q": "An IP phone and a PC share one switch port. Phone traffic should be in VLAN 100 and PC traffic in VLAN 20.\nWhich of the following should be configured on the port?",
+  "correct": [
+   "Access 20, voice 100"
+  ],
+  "wrong": [
+   "Access 100, voice 20",
+   "Trunk with native 100",
+   "Two separate cables"
+  ],
+  "ex": "The access VLAN carries PC data and the voice VLAN carries phone traffic."
+ },
+ {
+  "q": "Which of the following command configures VLAN 100 as the voice VLAN on an access port?",
+  "correct": [
+   "switchport voice vlan 100"
+  ],
+  "wrong": [
+   "switchport access vlan 100",
+   "switchport trunk native vlan 100",
+   "vlan 100 voice enable"
+  ],
+  "ex": "The voice VLAN command tags phone traffic."
+ },
+ {
+  "q": "Which of the following statements BEST describes link aggregation?",
+  "correct": [
+   "Several physical links are bundled to act as one logical link."
+  ],
+  "wrong": [
+   "One physical link is split into two separate logical links.",
+   "Frames are tagged with VLAN IDs as they cross a trunk.",
+   "Redundant links are blocked to prevent switching loops."
+  ],
+  "ex": "Aggregation combines ports for bandwidth and redundancy."
+ },
+ {
+  "q": "Which of the following protocols negotiates link aggregation in an open standard?",
+  "correct": [
+   "LACP"
+  ],
+  "wrong": [
+   "PAgP (Cisco)",
+   "STP",
+   "CDP"
+  ],
+  "ex": "LACP (802.3ad/802.1AX) is the standards-based negotiation protocol."
+ },
+ {
+  "q": "Two switches are connected with four 1 Gbps links. Only one link forwards because spanning tree blocks the others.\nWhich of the following would allow all four links to be used?",
+  "correct": [
+   "Configure an LACP bundle"
+  ],
+  "wrong": [
+   "Enable PortFast",
+   "Add a VLAN",
+   "Lower STP cost"
+  ],
+  "ex": "An EtherChannel appears as one logical link to STP."
+ },
+ {
+  "q": "A network engineer configures an LACP port channel.\nWhich of the following must match on member ports? (Choose two.)",
+  "correct": [
+   "Speed and duplex",
+   "Switchport settings"
+  ],
+  "wrong": [
+   "Port description text",
+   "LACP system priority",
+   "Interface number order"
+  ],
+  "ex": "Members must share speed, duplex and switchport configuration."
+ },
+ {
+  "q": "Which of the following LACP mode actively sends negotiation packets?",
+  "correct": [
+   "Active"
+  ],
+  "wrong": [
+   "Passive",
+   "Auto",
+   "Desirable"
+  ],
+  "ex": "Active initiates LACP; passive only responds."
+ },
+ {
+  "q": "An engineer sets LACP to \"passive\" on both switches, and the port channel never forms.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Set one side active"
+  ],
+  "wrong": [
+   "Set both sides to mode on",
+   "Set both ports to half duplex",
+   "Disable trunking on members"
+  ],
+  "ex": "At least one side must be active."
+ },
+ {
+  "q": "Which of the following describes a port speed/duplex mismatch symptom?",
+  "correct": [
+   "Late collisions"
+  ],
+  "wrong": [
+   "Higher throughput on the link",
+   "Fewer CRC errors on the port",
+   "More PoE power available"
+  ],
+  "ex": "Duplex mismatches cause errors and poor performance."
+ },
+ {
+  "q": "A server link shows full duplex on the switch, but the server NIC is hard-set to half duplex. Users complain of slow file transfers.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Match duplex settings"
+  ],
+  "wrong": [
+   "Add VLANs",
+   "Change the IP",
+   "Use a trunk"
+  ],
+  "ex": "Both sides should auto-negotiate or match."
+ },
+ {
+  "q": "Which of the following is the recommended speed/duplex setting for most modern Ethernet ports?",
+  "correct": [
+   "Auto-negotiation on both sides of the link"
+  ],
+  "wrong": [
+   "Hard-coded half duplex",
+   "Hard-code one side only",
+   "Disable negotiation"
+  ],
+  "ex": "Auto-negotiation on both ends avoids mismatches."
+ },
+ {
+  "q": "A technician troubleshoots a slow switch port.\nWhich interface counters suggest a duplex mismatch? (Choose two.)",
+  "correct": [
+   "Late collisions",
+   "CRC/FCS errors"
+  ],
+  "wrong": [
+   "Unicast packets out",
+   "Broadcast packets in",
+   "Interface description"
+  ],
+  "ex": "Late collisions and CRC errors are classic mismatch signs."
+ },
+ {
+  "q": "Which of the following commands shows trunk ports and allowed VLANs?",
+  "correct": [
+   "show interfaces trunk"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show ip route",
+   "show mac address-table"
+  ],
+  "ex": "It lists trunking ports, native VLAN, and allowed VLANs."
+ },
+ {
+  "q": "Which of the following commands shows port channel status?",
+  "correct": [
+   "show etherchannel summary"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show interfaces trunk",
+   "show spanning-tree summary"
+  ],
+  "ex": "It lists bundles and member port states."
+ },
+ {
+  "q": "An EtherChannel shows one member port as \"suspended\" (s). It has a different allowed VLAN list than the other members.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Match member configs"
+  ],
+  "wrong": [
+   "Increase the member MTU",
+   "Shut down the channel",
+   "Add a new VLAN"
+  ],
+  "ex": "Inconsistent members are suspended."
+ },
+ {
+  "q": "Which of the following does 802.1Q add to an Ethernet frame?",
+  "correct": [
+   "4-byte tag"
+  ],
+  "wrong": [
+   "8-byte preamble",
+   "20-byte header",
+   "50-byte header"
+  ],
+  "ex": "The 802.1Q tag is 4 bytes."
+ },
+ {
+  "q": "Which of the following bits in the 802.1Q tag carries the VLAN ID?",
+  "correct": [
+   "12-bit VID"
+  ],
+  "wrong": [
+   "3-bit PCP",
+   "1-bit DEI",
+   "16-bit TPID"
+  ],
+  "ex": "The VLAN ID field is 12 bits."
+ },
+ {
+  "q": "Which of the following 802.1Q fields is used for Layer 2 QoS priority?",
+  "correct": [
+   "PCP (CoS)"
+  ],
+  "wrong": [
+   "VID field",
+   "TPID field",
+   "DEI bit only"
+  ],
+  "ex": "The 3-bit priority code point marks class of service."
+ },
+ {
+  "q": "A student compares access and trunk ports.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Access ports carry one VLAN",
+   "Trunks carry many VLANs"
+  ],
+  "wrong": [
+   "Access ports tag all frames",
+   "Trunks carry one VLAN only",
+   "Access ports need LACP"
+  ],
+  "ex": "Access ports are untagged single-VLAN ports; trunks carry tagged traffic."
+ },
+ {
+  "q": "A wireless AP needs to carry three SSIDs mapped to VLANs 10, 20, and 30 back to the switch.\nWhich port configuration is BEST for the AP's switch port?",
+  "correct": [
+   "Trunk with VLANs 10–30"
+  ],
+  "wrong": [
+   "Access port in VLAN 10",
+   "Voice VLAN 20",
+   "Routed port"
+  ],
+  "ex": "Multiple VLANs require a trunk."
+ },
+ {
+  "q": "Which of the following statements BEST describes DTP?",
+  "correct": [
+   "DTP is a Cisco protocol that negotiates whether a link becomes a trunk."
+  ],
+  "wrong": [
+   "DTP is an open-standard protocol that bundles several links.",
+   "DTP synchronizes the VLAN database between switches.",
+   "DTP authenticates devices before a port will forward traffic."
+  ],
+  "ex": "Dynamic Trunking Protocol auto-negotiates trunks; disable it on access ports."
+ },
+ {
+  "q": "An attacker connects a device that negotiates a trunk with a user-facing switch port.\nWhich of the following would BEST prevent this?",
+  "correct": [
+   "Static access, no DTP"
+  ],
+  "wrong": [
+   "Set DTP to desirable",
+   "Use native VLAN 1",
+   "Trunk all user ports"
+  ],
+  "ex": "Hard-set access mode and disable negotiation."
+ },
+ {
+  "q": "Which of the following describes \"switchport nonegotiate\"?",
+  "correct": [
+   "Disables DTP"
+  ],
+  "wrong": [
+   "Disables LACP",
+   "Disables STP",
+   "Disables CDP"
+  ],
+  "ex": "It stops DTP frames on the port."
+ },
+ {
+  "q": "A network engineer configures a server with two NICs to a switch for redundancy and bandwidth.\nWhich options are appropriate? (Choose two.)",
+  "correct": [
+   "LACP port channel",
+   "NIC teaming on server"
+  ],
+  "wrong": [
+   "Two separate VLANs per NIC",
+   "Half duplex on both",
+   "Disable STP globally"
+  ],
+  "ex": "NIC teaming with LACP bundles the links."
+ },
+ {
+  "q": "Which of the following is a benefit of link aggregation?",
+  "correct": [
+   "It adds bandwidth and keeps the link up if one member fails."
+  ],
+  "wrong": [
+   "It lowers the latency of every frame sent across the link.",
+   "It raises the MTU of the bundled link automatically.",
+   "It increases the number of VLAN IDs a switch can use."
+  ],
+  "ex": "Traffic spreads across members and survives a link failure."
+ },
+ {
+  "q": "A 4-link port channel loses one member link.\nWhich of the following happens?",
+  "correct": [
+   "Remaining links carry it"
+  ],
+  "wrong": [
+   "The entire channel goes down",
+   "STP blocks the channel",
+   "All traffic is dropped"
+  ],
+  "ex": "The bundle continues with fewer members."
+ },
+ {
+  "q": "Which of the following statements BEST describes how a single flow is handled over a port channel?",
+  "correct": [
+   "A hash places each flow on one member link, so a single flow uses one link."
+  ],
+  "wrong": [
+   "Each flow is split evenly across all member links at once.",
+   "Each flow is copied onto every member link for redundancy.",
+   "Each flow is sent over the link with the lowest MAC address."
+  ],
+  "ex": "Load balancing is per-flow, so one flow uses one link."
+ },
+ {
+  "q": "A single large file transfer over a 4 × 1 Gbps port channel never exceeds 1 Gbps.\nWhich of the following BEST explains this?",
+  "correct": [
+   "One flow uses one link"
+  ],
+  "wrong": [
+   "Duplex mismatch on a member",
+   "Native VLAN is wrong on trunk",
+   "LACP is disabled on one side"
+  ],
+  "ex": "Per-flow hashing limits one flow to one member's speed."
+ },
+ {
+  "q": "Which of the following commands sets a port to 1000 Mbps full duplex manually?",
+  "correct": [
+   "speed 1000; duplex full"
+  ],
+  "wrong": [
+   "duplex 1000 full",
+   "speed full 1000",
+   "mtu 1000 with duplex full"
+  ],
+  "ex": "Speed and duplex are set separately."
+ },
+ {
+  "q": "A student lists 802.1Q facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Native VLAN is untagged",
+   "Tag holds 12-bit VLAN ID"
+  ],
+  "wrong": [
+   "Native VLAN is double-tagged",
+   "Tag is 50 bytes",
+   "Access ports send tags"
+  ],
+  "ex": "Native traffic is untagged; VID is 12 bits."
+ },
+ {
+  "q": "An IP phone receives its voice VLAN information automatically when connected to the switch.\nWhich of the following protocols MOST likely provided it?",
+  "correct": [
+   "CDP or LLDP-MED"
+  ],
+  "wrong": [
+   "DHCP option 3 (router)",
+   "DNS SRV records",
+   "NTP broadcast messages"
+  ],
+  "ex": "Discovery protocols advertise the voice VLAN to phones."
+ },
+ {
+  "q": "Which of the following port type typically connects a switch to an end-user PC?",
+  "correct": [
+   "Access"
+  ],
+  "wrong": [
+   "Trunk",
+   "Routed",
+   "Port channel"
+  ],
+  "ex": "End devices usually connect to access ports."
+ },
+ {
+  "q": "A firewall connects to a core switch and must route for 15 VLANs.\nWhich of the following switch port configurations is BEST?",
+  "correct": [
+   "A trunk to the firewall"
+  ],
+  "wrong": [
+   "An access port",
+   "A routed port",
+   "A voice port"
+  ],
+  "ex": "The firewall needs tagged VLANs on one link."
+ },
+ {
+  "q": "Which of the following does the \"switchport trunk native vlan 999\" command do?",
+  "correct": [
+   "Untagged VLAN is 999"
+  ],
+  "wrong": [
+   "It blocks VLAN 999 on the trunk",
+   "It tags all VLANs as 999",
+   "It creates SVI 999"
+  ],
+  "ex": "It defines the native VLAN on the trunk."
+ },
+ {
+  "q": "A technician configures a new access port for a desk PC and phone.\nWhich commands are appropriate? (Choose two.)",
+  "correct": [
+   "switchport mode access",
+   "switchport voice vlan 100"
+  ],
+  "wrong": [
+   "switchport mode trunk",
+   "channel-group 1 mode active",
+   "switchport trunk native vlan 100"
+  ],
+  "ex": "Access mode with a voice VLAN supports a PC and phone."
+ },
+ {
+  "q": "Which of the following is the IEEE standard for link aggregation?",
+  "correct": [
+   "802.1AX (802.3ad)"
+  ],
+  "wrong": [
+   "802.1Q tagging",
+   "802.1X auth",
+   "802.3af PoE power"
+  ],
+  "ex": "LACP was defined in 802.3ad, now 802.1AX."
+ },
+ {
+  "q": "An engineer bundles ports with \"channel-group 1 mode on\" on one switch and \"mode active\" on the other. The bundle doesn't form.\nWhich of the following BEST explains this?",
+  "correct": [
+   "On vs. LACP mismatch"
+  ],
+  "wrong": [
+   "A duplex mismatch on one side",
+   "A speed mismatch on one side",
+   "A VLAN mismatch on one side"
+  ],
+  "ex": "\"On\" doesn't run LACP, so the active side never gets a partner."
+ },
+ {
+  "q": "Which of the following statements BEST describes interface speed settings?",
+  "correct": [
+   "The speed setting controls the data rate at which the link runs."
+  ],
+  "wrong": [
+   "The speed setting controls which VLAN the port belongs to.",
+   "The speed setting controls whether the link is full or half duplex.",
+   "The speed setting controls the maximum frame size on the port."
+  ],
+  "ex": "Speed sets rate such as 100/1000 Mbps."
+ },
+ {
+  "q": "A network engineer secures access ports.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "Access mode, nonegotiate",
+   "Unused ports shut down"
+  ],
+  "wrong": [
+   "Trunk on user ports",
+   "Native VLAN 1 everywhere",
+   "DTP desirable on users"
+  ],
+  "ex": "Prevent trunk negotiation and disable unused ports."
+ },
+ {
+  "q": "A trunk between two switches shows VLAN 20 traffic arriving in VLAN 1 on the other side.\nWhich of the following is MOST likely misconfigured?",
+  "correct": [
+   "Native VLAN mismatch"
+  ],
+  "wrong": [
+   "Speed mismatch on trunk",
+   "PoE budget exceeded",
+   "Port description mismatch"
+  ],
+  "ex": "Untagged traffic lands in each side's native VLAN."
+ },
+ {
+  "q": "Which of the following statements BEST describes duplex?",
+  "correct": [
+   "Duplex sets whether a link can send and receive at the same time."
+  ],
+  "wrong": [
+   "Duplex sets the link speed in megabits per second.",
+   "Duplex sets the number of VLANs allowed on a trunk.",
+   "Duplex sets the maximum frame size on an interface."
+  ],
+  "ex": "Full duplex sends and receives simultaneously."
+ },
+ {
+  "q": "A technician connects two switches with a new trunk, but VLAN 30 traffic does not pass. The other VLANs work.\nWhich of the following should the technician check? (Choose two.)",
+  "correct": [
+   "Allowed VLAN list",
+   "VLAN 30 exists on both"
+  ],
+  "wrong": [
+   "PoE class on the port",
+   "Host DNS suffix settings",
+   "Port description text"
+  ],
+  "ex": "The VLAN must exist on both switches and be allowed on the trunk."
+ }
+]

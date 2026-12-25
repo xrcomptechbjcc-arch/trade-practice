@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following ports does SSH use by default?",
+  "correct": [
+   "TCP 22"
+  ],
+  "wrong": [
+   "TCP 23",
+   "TCP 3389",
+   "UDP 161"
+  ],
+  "ex": "SSH listens on TCP port 22."
+ },
+ {
+  "q": "A network administrator needs to manage a remote switch's CLI securely over the network.\nWhich of the following protocols should be used?",
+  "correct": [
+   "SSH"
+  ],
+  "wrong": [
+   "Telnet sessions",
+   "TFTP transfers",
+   "HTTP browsing"
+  ],
+  "ex": "SSH encrypts remote command-line sessions."
+ },
+ {
+  "q": "A security team replaces Telnet with SSH on all network devices.\nWhich of the following benefits does SSH provide? (Choose two.)",
+  "correct": [
+   "Encrypted session",
+   "Server authentication"
+  ],
+  "wrong": [
+   "Faster transfers over UDP",
+   "Logins without any account",
+   "Uses the Telnet port, TCP 23"
+  ],
+  "ex": "SSH encrypts traffic and verifies the server with host keys."
+ },
+ {
+  "q": "Which of the following statements BEST describes SSH?",
+  "correct": [
+   "SSH provides an encrypted remote shell and command-line session."
+  ],
+  "wrong": [
+   "SSH provides a cleartext remote shell for legacy terminals.",
+   "SSH is the protocol used to transfer web pages to browsers.",
+   "SSH synchronizes device clocks across the network."
+  ],
+  "ex": "SSH provides secure remote access to a command line."
+ },
+ {
+  "q": "A technician tries to SSH to a new router and receives \"Connection refused.\"\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "SSH server not enabled"
+  ],
+  "wrong": [
+   "Wrong enable password",
+   "Expired host certificate",
+   "Duplicate MAC address"
+  ],
+  "ex": "Refused means no service is listening on TCP 22."
+ },
+ {
+  "q": "A Cisco switch has SSH configured, but clients cannot connect. The administrator never created cryptographic keys.\nWhich of the following must be done?",
+  "correct": [
+   "Generate RSA keys"
+  ],
+  "wrong": [
+   "Enable Telnet first",
+   "Disable the VTY lines",
+   "Set a DHCP pool"
+  ],
+  "ex": "SSH on Cisco devices requires generated RSA keys."
+ },
+ {
+  "q": "Which of the following SSH versions should be used for security?",
+  "correct": [
+   "SSHv2"
+  ],
+  "wrong": [
+   "SSHv1",
+   "SSHv1.5 only",
+   "SSHv0"
+  ],
+  "ex": "SSHv1 has known weaknesses; use SSHv2."
+ },
+ {
+  "q": "A network engineer hardens SSH access on routers.\nWhich of the following steps improve security? (Choose two.)",
+  "correct": [
+   "Use SSHv2 only",
+   "Restrict source IPs"
+  ],
+  "wrong": [
+   "Allow SSHv1 fallback",
+   "Enable Telnet backup",
+   "Use default passwords"
+  ],
+  "ex": "Disable older versions and limit who can connect."
+ },
+ {
+  "q": "Which of the following does the SSH host key allow a client to verify?",
+  "correct": [
+   "It lets the client confirm it is talking to the genuine server."
+  ],
+  "wrong": [
+   "It lets the server check the user's password strength.",
+   "It lets the client find the address of the DNS server.",
+   "It lets the client see how long its DHCP lease will last."
+  ],
+  "ex": "Host keys authenticate the server to the client."
+ },
+ {
+  "q": "An administrator receives \"WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED\" when connecting to a server via SSH.\nWhich of the following should the administrator do FIRST?",
+  "correct": [
+   "Confirm the key change"
+  ],
+  "wrong": [
+   "Delete all known_hosts",
+   "Switch to Telnet",
+   "Disable host checking"
+  ],
+  "ex": "Verify whether the server was rebuilt before trusting the new key."
+ },
+ {
+  "q": "Which of the following client files stores trusted SSH server keys on Linux?",
+  "correct": [
+   "~/.ssh/known_hosts"
+  ],
+  "wrong": [
+   "~/.ssh/authorized_keys",
+   "/etc/resolv.conf",
+   "/etc/hostname"
+  ],
+  "ex": "known_hosts stores fingerprints of servers the client trusts."
+ },
+ {
+  "q": "Which of the following statements BEST describes SSH key-based authentication?",
+  "correct": [
+   "The user proves identity with a private key that matches a stored public key."
+  ],
+  "wrong": [
+   "The user enters a shared Wi-Fi passphrase to unlock the session.",
+   "The server grants access based on the client's DHCP reservation.",
+   "The device checks the SNMP community string sent by the client."
+  ],
+  "ex": "The server holds the public key; the user proves possession of the private key."
+ },
+ {
+  "q": "An admin wants to log in to 50 Linux servers without typing a password each time but still securely.\nWhich of the following is BEST?",
+  "correct": [
+   "SSH keys with passphrase"
+  ],
+  "wrong": [
+   "Same password everywhere",
+   "Telnet with no password",
+   "Anonymous logins"
+  ],
+  "ex": "Keys with an agent provide secure, convenient authentication."
+ },
+ {
+  "q": "Which of the following statements BEST describes SSH port forwarding?",
+  "correct": [
+   "It tunnels other TCP traffic through an encrypted SSH connection."
+  ],
+  "wrong": [
+   "It changes the port the SSH server listens on each day.",
+   "It blocks TCP port 22 at the perimeter firewall.",
+   "It rotates the server's host keys automatically each week."
+  ],
+  "ex": "SSH can tunnel other TCP traffic through the encrypted session."
+ },
+ {
+  "q": "A remote admin must reach a database on TCP 1433 that's only accessible from a jump server. Only SSH to the jump server is allowed.\nWhich of the following is BEST?",
+  "correct": [
+   "SSH local port forward"
+  ],
+  "wrong": [
+   "Telnet to the database",
+   "Open 1433 to internet",
+   "Use TFTP instead"
+  ],
+  "ex": "Local forwarding tunnels 1433 through the SSH session."
+ },
+ {
+  "q": "Which of the following statements BEST describes a jump box (bastion host)?",
+  "correct": [
+   "It is a hardened host that admins SSH into before reaching internal systems."
+  ],
+  "wrong": [
+   "It is a public-facing web server that hosts the company website.",
+   "It is an internal DHCP relay agent that forwards address requests.",
+   "It is a load balancer that spreads SSH traffic across servers."
+  ],
+  "ex": "Admins connect to the bastion first, then to internal systems."
+ },
+ {
+  "q": "An architect designs secure admin access to cloud servers.\nWhich of the following are recommended? (Choose two.)",
+  "correct": [
+   "Bastion host for SSH",
+   "Key-based logins"
+  ],
+  "wrong": [
+   "SSH open to all IPs",
+   "Root password login",
+   "Telnet on every server"
+  ],
+  "ex": "Bastions and keys reduce exposure."
+ },
+ {
+  "q": "A firewall log shows constant failed SSH logins from many countries to a public server.\nWhich of the following would BEST reduce risk?",
+  "correct": [
+   "Disable password logins"
+  ],
+  "wrong": [
+   "Enable SSHv1 for compatibility",
+   "Add Telnet as a backup method",
+   "Lower the login retry limit only"
+  ],
+  "ex": "Key-only logins defeat password brute-force."
+ },
+ {
+  "q": "Which of the following OSI layer does SSH operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer only",
+   "Network layer",
+   "Data link layer"
+  ],
+  "ex": "SSH is an application-layer protocol over TCP."
+ },
+ {
+  "q": "Which of the following transport protocols does SSH use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP datagrams",
+   "ICMP messages",
+   "GRE tunnels"
+  ],
+  "ex": "SSH requires a reliable TCP connection."
+ },
+ {
+  "q": "A Windows administrator needs a common SSH client to connect to network devices.\nWhich of the following tools is MOST commonly used?",
+  "correct": [
+   "PuTTY"
+  ],
+  "wrong": [
+   "Event Viewer",
+   "nslookup",
+   "Task Manager"
+  ],
+  "ex": "PuTTY is a widely used SSH/Telnet client; Windows also includes OpenSSH."
+ },
+ {
+  "q": "Which of the following commands opens an SSH session as user admin to 10.1.1.1?",
+  "correct": [
+   "ssh admin@10.1.1.1"
+  ],
+  "wrong": [
+   "telnet admin 10.1.1.1",
+   "ftp admin@10.1.1.1",
+   "ping admin@10.1.1.1"
+  ],
+  "ex": "The ssh client uses user@host syntax."
+ },
+ {
+  "q": "An engineer must connect to a server running SSH on port 2222.\nWhich of the following commands is correct?",
+  "correct": [
+   "ssh -p 2222 user@host"
+  ],
+  "wrong": [
+   "ssh -t 2222 user@host",
+   "ssh user@host:2222:tcp",
+   "ssh -u 2222 user@host"
+  ],
+  "ex": "The -p option specifies the port."
+ },
+ {
+  "q": "A student compares SSH and Telnet.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "SSH uses TCP 22",
+   "Telnet is cleartext"
+  ],
+  "wrong": [
+   "SSH uses TCP 23",
+   "Telnet is encrypted",
+   "SSH uses UDP"
+  ],
+  "ex": "SSH (22) encrypts; Telnet (23) doesn't."
+ },
+ {
+  "q": "Which of the following protocols use SSH for transport? (Select the BEST answer.)",
+  "correct": [
+   "SFTP and SCP"
+  ],
+  "wrong": [
+   "FTP and TFTP",
+   "HTTP and FTPS",
+   "SNMP and LDAP"
+  ],
+  "ex": "SFTP and SCP both run over SSH."
+ },
+ {
+  "q": "A switch's VTY lines are configured with \"transport input telnet.\" Security policy requires encrypted management.\nWhich of the following changes is needed?",
+  "correct": [
+   "transport input ssh"
+  ],
+  "wrong": [
+   "transport input all",
+   "transport input none",
+   "transport output telnet"
+  ],
+  "ex": "Allow only SSH on VTY lines."
+ },
+ {
+  "q": "Network devices are being managed with SSH, but a packet capture shows management traffic in cleartext on TCP 23.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Telnet is still enabled on the devices, and some sessions are using it."
+  ],
+  "wrong": [
+   "The SSH host keys on the devices have expired.",
+   "The devices negotiated SSHv1 instead of SSHv2.",
+   "The capture tool cannot decode encrypted traffic."
+  ],
+  "ex": "Devices still accept Telnet connections."
+ },
+ {
+  "q": "Which of the following does SSH agent forwarding allow?",
+  "correct": [
+   "Use local keys on remote hops"
+  ],
+  "wrong": [
+   "Forwarding X11 graphical apps",
+   "Forwarding a local TCP port",
+   "Forwarding a SOCKS proxy"
+  ],
+  "ex": "The agent lets remote sessions use keys held locally."
+ },
+ {
+  "q": "Which of the following is a risk of enabling SSH root login?",
+  "correct": [
+   "Root becomes a direct, well-known target"
+  ],
+  "wrong": [
+   "Slower SFTP transfers",
+   "More host key rotation",
+   "No agent forwarding"
+  ],
+  "ex": "Attackers target root directly; use named accounts and sudo."
+ },
+ {
+  "q": "An auditor finds that all admins log in to Linux servers as root via SSH with a shared password.\nWhich of the following is the BEST improvement?",
+  "correct": [
+   "Individual accounts with sudo"
+  ],
+  "wrong": [
+   "A longer shared root password",
+   "Telnet with session logging",
+   "Root login from a jump host only"
+  ],
+  "ex": "Named accounts provide accountability."
+ },
+ {
+  "q": "An admin troubleshoots an SSH session that connects but drops after being idle.\nWhich of the following settings could help? (Choose two.)",
+  "correct": [
+   "Client keepalive interval",
+   "Server ClientAlive settings"
+  ],
+  "wrong": [
+   "Larger SSH key length",
+   "Disable the session encryption",
+   "Lower MaxAuthTries value"
+  ],
+  "ex": "Keepalives prevent idle timeouts on firewalls and servers."
+ },
+ {
+  "q": "Which of the following SSH features verifies data hasn't been altered in transit?",
+  "correct": [
+   "Message auth codes (HMAC)"
+  ],
+  "wrong": [
+   "Host key fingerprints",
+   "Diffie-Hellman key exchange",
+   "Password authentication"
+  ],
+  "ex": "MACs (HMAC) provide integrity."
+ },
+ {
+  "q": "A firewall must allow administrators to SSH from the management subnet 10.0.99.0/24 to devices in 10.0.0.0/16.\nWhich rule is MOST appropriate?",
+  "correct": [
+   "Allow TCP 22 from 10.0.99.0/24"
+  ],
+  "wrong": [
+   "Allow TCP 23 from 10.0.99.0/24",
+   "Allow UDP 22 from any source",
+   "Allow TCP 22 from any source"
+  ],
+  "ex": "Limit SSH to the management subnet."
+ },
+ {
+  "q": "Which of the following file permissions are recommended for a private SSH key on Linux?",
+  "correct": [
+   "600 (owner read/write)"
+  ],
+  "wrong": [
+   "777 (everyone full access)",
+   "644 (world readable)",
+   "666 (world writable)"
+  ],
+  "ex": "SSH refuses keys that others can read."
+ },
+ {
+  "q": "A user's SSH key login fails with \"UNPROTECTED PRIVATE KEY FILE.\"\nWhich of the following is the BEST fix?",
+  "correct": [
+   "chmod 600 on the key"
+  ],
+  "wrong": [
+   "Regenerate host keys",
+   "Open TCP 23",
+   "Disable SSHv2"
+  ],
+  "ex": "Tighten permissions on the private key file."
+ },
+ {
+  "q": "Which of the following key types is commonly generated with ssh-keygen?",
+  "correct": [
+   "Ed25519 or RSA"
+  ],
+  "wrong": [
+   "WEP or WPA",
+   "MD5 or SHA1 only",
+   "DES or 3DES only"
+  ],
+  "ex": "ssh-keygen creates key pairs such as Ed25519 and RSA."
+ },
+ {
+  "q": "A network technician cannot SSH to a router from a laptop.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "ACL on VTY lines",
+   "IP reachability"
+  ],
+  "wrong": [
+   "Telnet disabled on device",
+   "SNMP community string",
+   "NTP sync on the router"
+  ],
+  "ex": "VTY ACLs or routing problems can block SSH."
+ },
+ {
+  "q": "A server administrator wants to see whether SSH is listening on a Linux server.\nWhich of the following commands is BEST?",
+  "correct": [
+   "ss -tlnp"
+  ],
+  "wrong": [
+   "ipconfig /all",
+   "nslookup",
+   "arp -a"
+  ],
+  "ex": "ss (or netstat) shows listening TCP ports."
+ },
+ {
+  "q": "Which of the following is a common SSH server daemon on Linux?",
+  "correct": [
+   "sshd"
+  ],
+  "wrong": [
+   "dhcpd service",
+   "named (BIND)",
+   "ntpd daemon"
+  ],
+  "ex": "sshd is the OpenSSH server."
+ },
+ {
+  "q": "An SSH session to a cloud VM times out, while ping works.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The cloud security group is not allowing TCP 22 from the admin's IP."
+  ],
+  "wrong": [
+   "The VM's DNS name is not resolving for the client.",
+   "The VM's host key changed after the last reboot.",
+   "The VM's disk is full and cannot accept new sessions."
+  ],
+  "ex": "Ping works, so TCP 22 is likely filtered."
+ },
+ {
+  "q": "Which of the following BEST describes the SSH configuration file for the server on Linux?",
+  "correct": [
+   "/etc/ssh/sshd_config"
+  ],
+  "wrong": [
+   "/etc/ssh/ssh_known",
+   "/etc/hosts.allow only",
+   "/etc/resolv.conf"
+  ],
+  "ex": "sshd_config controls server behavior."
+ },
+ {
+  "q": "An admin edits sshd_config to harden a server.\nWhich settings improve security? (Choose two.)",
+  "correct": [
+   "PermitRootLogin no",
+   "PasswordAuthentication no"
+  ],
+  "wrong": [
+   "Protocol 1",
+   "PermitEmptyPasswords yes",
+   "AllowTcpForwarding everyone"
+  ],
+  "ex": "Disable root and password logins."
+ },
+ {
+  "q": "A network engineer must securely copy a config file from a router to a Linux server.\nWhich of the following protocols is BEST?",
+  "correct": [
+   "SCP"
+  ],
+  "wrong": [
+   "TFTP",
+   "FTP",
+   "Telnet"
+  ],
+  "ex": "SCP copies files over SSH."
+ },
+ {
+  "q": "Which of the following describes \"dynamic\" SSH port forwarding?",
+  "correct": [
+   "SOCKS proxy over SSH"
+  ],
+  "wrong": [
+   "Changing SSH ports daily",
+   "DHCP over SSH",
+   "SSH over UDP"
+  ],
+  "ex": "ssh -D creates a SOCKS proxy."
+ },
+ {
+  "q": "A security analyst notices an employee using SSH tunnels to bypass the web proxy.\nWhich of the following is the BEST control?",
+  "correct": [
+   "Restrict outbound TCP 22"
+  ],
+  "wrong": [
+   "Block all outbound ICMP",
+   "Disable internal DNS lookups",
+   "Force the web proxy via DHCP"
+  ],
+  "ex": "Limit outbound SSH to approved destinations."
+ },
+ {
+  "q": "Which of the following provides centralized authentication for SSH logins on network devices?",
+  "correct": [
+   "TACACS+ or RADIUS"
+  ],
+  "wrong": [
+   "Local accounts on each device",
+   "SNMPv3 user-based security",
+   "Syslog server logging"
+  ],
+  "ex": "AAA servers centralize device logins."
+ },
+ {
+  "q": "A network admin sets up SSH on a new Cisco switch.\nWhich of the following are required? (Choose two.)",
+  "correct": [
+   "Hostname and domain name",
+   "Local or AAA user account"
+  ],
+  "wrong": [
+   "Telnet enabled on VTY lines",
+   "SNMPv1 community string",
+   "TFTP server for keys"
+  ],
+  "ex": "Key generation needs hostname/domain; logins need an account."
+ },
+ {
+  "q": "An admin configured SSH on a switch, but the \"crypto key generate rsa\" command fails asking for a domain name.\nWhich of the following should be configured?",
+  "correct": [
+   "ip domain-name"
+  ],
+  "wrong": [
+   "ip ssh version 1",
+   "ntp server",
+   "snmp-server"
+  ],
+  "ex": "RSA key generation requires a domain name."
+ },
+ {
+  "q": "Which of the following is the BEST reason to use SSH instead of a web GUI on network devices?",
+  "correct": [
+   "It provides a secure command line that can be scripted and automated."
+  ],
+  "wrong": [
+   "It shows graphical dashboards",
+   "It allows logins without credentials",
+   "It has lower latency than HTTP"
+  ],
+  "ex": "SSH supports automation and secure CLI management."
+ },
+ {
+  "q": "An organization wants to automate config backups from 200 switches every night.\nWhich access method is MOST appropriate?",
+  "correct": [
+   "SSH-based scripts"
+  ],
+  "wrong": [
+   "Telnet-based scripts",
+   "Console cable sessions",
+   "TFTP pushes with no auth"
+  ],
+  "ex": "SSH automation is secure and scalable."
+ }
+]

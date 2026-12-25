@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following is the PDU at Layer 2 of the OSI model?",
+  "correct": [
+   "Frame"
+  ],
+  "wrong": [
+   "Packet header",
+   "Segment header",
+   "Bit stream"
+  ],
+  "ex": "The Data link layer encapsulates data into frames."
+ },
+ {
+  "q": "A technician needs to identify which device sent a broadcast flood on a single VLAN. Only switch logs are available.\nWhich of the following identifiers will the switch logs MOST likely show?",
+  "correct": [
+   "MAC address"
+  ],
+  "wrong": [
+   "Destination IP address",
+   "TCP port number",
+   "Fully qualified domain name"
+  ],
+  "ex": "Switches operate at Layer 2 and track MAC addresses."
+ },
+ {
+  "q": "A network administrator is reviewing which addresses and devices operate at the Data link layer.\nWhich of the following operate at Layer 2? (Choose two.)",
+  "correct": [
+   "Switches",
+   "Bridges"
+  ],
+  "wrong": [
+   "Routers",
+   "Repeaters",
+   "Proxy servers"
+  ],
+  "ex": "Switches and bridges forward frames by MAC address."
+ },
+ {
+  "q": "Which of the following statements BEST describes a MAC address?",
+  "correct": [
+   "It is a 48-bit hardware address burned into or assigned to a NIC."
+  ],
+  "wrong": [
+   "It is a 32-bit logical address assigned by a DHCP server.",
+   "It is a 128-bit routing prefix used to reach remote networks.",
+   "It is a 24-bit vendor code with no device-specific portion."
+  ],
+  "ex": "MAC addresses are 48 bits, usually written in hexadecimal."
+ },
+ {
+  "q": "A switch receives a frame for a destination MAC address that is not in its MAC address table.\nWhich of the following will the switch do?",
+  "correct": [
+   "Flood it"
+  ],
+  "wrong": [
+   "Drop it silently",
+   "Send it to the router",
+   "Return it to the sender"
+  ],
+  "ex": "Unknown unicast frames are flooded out all ports in the VLAN except the source port."
+ },
+ {
+  "q": "Which portion of a MAC address identifies the manufacturer?",
+  "correct": [
+   "OUI"
+  ],
+  "wrong": [
+   "Host ID",
+   "Subnet ID",
+   "Port ID"
+  ],
+  "ex": "The first 24 bits are the Organizationally Unique Identifier."
+ },
+ {
+  "q": "A security analyst sees the MAC address 00:1A:2B appearing on many company laptops and wants to confirm the vendor.\nWhich of the following should the analyst look up?",
+  "correct": [
+   "The OUI"
+  ],
+  "wrong": [
+   "The default gateway",
+   "The DNS PTR record",
+   "The DHCP option 66"
+  ],
+  "ex": "The first three bytes of a MAC address map to the vendor."
+ },
+ {
+  "q": "Which of the following error-checking fields is found in an Ethernet frame trailer?",
+  "correct": [
+   "FCS"
+  ],
+  "wrong": [
+   "TTL",
+   "Checksum of IP header",
+   "Window size"
+  ],
+  "ex": "The Frame Check Sequence uses a CRC to detect errors."
+ },
+ {
+  "q": "A switch interface shows a rising number of CRC errors, but the attached server reports no application errors.\nWhich of the following BEST describes what the switch is doing with these frames?",
+  "correct": [
+   "It discards the frames because the FCS check failed."
+  ],
+  "wrong": [
+   "It forwards the frames normally to the destination port.",
+   "It routes the frames to a different VLAN for inspection.",
+   "It encrypts the frames before sending them to the uplink."
+  ],
+  "ex": "Frames that fail the FCS check are dropped at Layer 2."
+ },
+ {
+  "q": "Which of the following are Data link sublayers? (Choose two.)",
+  "correct": [
+   "LLC",
+   "MAC"
+  ],
+  "wrong": [
+   "TCP",
+   "ARP",
+   "ICMP"
+  ],
+  "ex": "Layer 2 has the Logical Link Control and Media Access Control sublayers."
+ },
+ {
+  "q": "An instructor asks students to identify functions of the Data link layer.\nWhich of the following are Layer 2 functions? (Choose two.)",
+  "correct": [
+   "Framing",
+   "MAC addressing"
+  ],
+  "wrong": [
+   "Path selection",
+   "Session control",
+   "Data encryption"
+  ],
+  "ex": "Layer 2 builds frames and uses MAC addresses."
+ },
+ {
+  "q": "Two hosts on the same VLAN can ping each other by IP. The technician wants to see which MAC address is mapped to the other host's IP.\nWhich of the following commands should be used?",
+  "correct": [
+   "arp -a"
+  ],
+  "wrong": [
+   "nslookup",
+   "tracert",
+   "netstat -r"
+  ],
+  "ex": "The ARP cache maps IP addresses to MAC addresses."
+ },
+ {
+  "q": "Which of the following protocols resolves an IPv4 address to a MAC address?",
+  "correct": [
+   "ARP"
+  ],
+  "wrong": [
+   "DNS",
+   "DHCP",
+   "NTP"
+  ],
+  "ex": "Address Resolution Protocol finds the MAC address for a known IP."
+ },
+ {
+  "q": "A switch has learned 8,000 MAC addresses on one port connected to a single desktop. The table is now full, and the switch floods all traffic.\nWhich of the following attacks is MOST likely occurring?",
+  "correct": [
+   "MAC flooding (CAM table overflow)"
+  ],
+  "wrong": [
+   "DNS poisoning",
+   "Evil twin",
+   "VLAN hopping"
+  ],
+  "ex": "Filling the CAM table forces the switch to act like a hub."
+ },
+ {
+  "q": "Which of the following does a switch use to decide where to forward a frame?",
+  "correct": [
+   "MAC address table"
+  ],
+  "wrong": [
+   "Routing table",
+   "DNS resolver cache",
+   "NAT translation table"
+  ],
+  "ex": "Switches look up destination MACs in their CAM/MAC table."
+ },
+ {
+  "q": "An administrator wants to see which switch port a specific laptop is connected to.\nWhich of the following commands is BEST?",
+  "correct": [
+   "show mac address-table"
+  ],
+  "wrong": [
+   "show ip route",
+   "show running-config dns",
+   "show ip dhcp binding"
+  ],
+  "ex": "The MAC address table maps MAC addresses to ports."
+ },
+ {
+  "q": "Which of the following standards defines VLAN tagging at Layer 2?",
+  "correct": [
+   "802.1Q"
+  ],
+  "wrong": [
+   "802.11ax",
+   "802.3af",
+   "802.1X"
+  ],
+  "ex": "802.1Q inserts a VLAN tag into Ethernet frames."
+ },
+ {
+  "q": "A technician is classifying protocols and standards by OSI layer.\nWhich of the following operate at Layer 2? (Choose two.)",
+  "correct": [
+   "Ethernet",
+   "802.1Q"
+  ],
+  "wrong": [
+   "IPv4 header",
+   "OSPF",
+   "HTTPS"
+  ],
+  "ex": "Ethernet and VLAN tagging are Data link technologies."
+ },
+ {
+  "q": "Two switches are connected by multiple links, and broadcast storms begin after a new cable is added.\nWhich Layer 2 protocol should prevent this?",
+  "correct": [
+   "STP"
+  ],
+  "wrong": [
+   "OSPF",
+   "BGP",
+   "RIP"
+  ],
+  "ex": "Spanning Tree Protocol blocks redundant Layer 2 paths."
+ },
+ {
+  "q": "Which of the following BEST describes a broadcast MAC address?",
+  "correct": [
+   "FF:FF:FF:FF:FF:FF"
+  ],
+  "wrong": [
+   "00:00:00:00:00:00",
+   "01:00:5E:00:00:01",
+   "127:0:0:1:00:00"
+  ],
+  "ex": "All-ones is the Layer 2 broadcast address."
+ },
+ {
+  "q": "A packet capture shows a frame with destination MAC 01:00:5E:7F:00:05.\nWhich of the following traffic types does this indicate?",
+  "correct": [
+   "Multicast"
+  ],
+  "wrong": [
+   "Unicast",
+   "Broadcast",
+   "Anycast"
+  ],
+  "ex": "01:00:5E is the IPv4 multicast MAC prefix."
+ },
+ {
+  "q": "Which of the following collision detection methods is used by wired Ethernet?",
+  "correct": [
+   "CSMA/CD"
+  ],
+  "wrong": [
+   "CSMA/CA",
+   "Token passing",
+   "TDMA slots"
+  ],
+  "ex": "Classic Ethernet uses carrier sense with collision detection."
+ },
+ {
+  "q": "Which of the following is used by 802.11 wireless at Layer 2 to avoid collisions?",
+  "correct": [
+   "CSMA/CA"
+  ],
+  "wrong": [
+   "CSMA/CD",
+   "Token passing",
+   "Spanning tree"
+  ],
+  "ex": "Wireless uses collision avoidance because it cannot detect collisions."
+ },
+ {
+  "q": "A switch port is configured for full duplex, but the attached old hub uses half duplex. Users see late collisions.\nWhich of the following BEST resolves the issue?",
+  "correct": [
+   "Match the duplex"
+  ],
+  "wrong": [
+   "Add a new VLAN",
+   "Change the subnet mask",
+   "Enable DNSSEC"
+  ],
+  "ex": "Duplex mismatches cause late collisions."
+ },
+ {
+  "q": "Which of the following divides collision domains at Layer 2?",
+  "correct": [
+   "A switch"
+  ],
+  "wrong": [
+   "A hub",
+   "A repeater",
+   "A media converter"
+  ],
+  "ex": "Each switch port is its own collision domain."
+ },
+ {
+  "q": "Which of the following does NOT divide broadcast domains?",
+  "correct": [
+   "Switch"
+  ],
+  "wrong": [
+   "Router",
+   "Layer 3 switch",
+   "Firewall interface"
+  ],
+  "ex": "A switch forwards broadcasts within the VLAN; routers separate broadcast domains."
+ },
+ {
+  "q": "A network has 400 hosts in one VLAN, and ARP broadcasts are consuming noticeable bandwidth.\nWhich of the following is the BEST way to reduce broadcast traffic?",
+  "correct": [
+   "Divide the hosts into several smaller VLANs."
+  ],
+  "wrong": [
+   "Connect additional hubs to spread the broadcast load.",
+   "Increase the MTU on every access port in the VLAN.",
+   "Replace the patch cords with longer cable runs."
+  ],
+  "ex": "VLANs create smaller broadcast domains."
+ },
+ {
+  "q": "Which of the following statements BEST describes how a switch learns MAC addresses?",
+  "correct": [
+   "It records the source MAC of each frame with its arrival port."
+  ],
+  "wrong": [
+   "It records the destination IP address of each received packet.",
+   "It queries DNS to map hostnames to its physical ports.",
+   "It records the TCP port numbers used by each connected host."
+  ],
+  "ex": "Switches learn from the source MAC of incoming frames."
+ },
+ {
+  "q": "A security policy requires that only one known device connect to each conference room port.\nWhich of the following Layer 2 features should be enabled?",
+  "correct": [
+   "Port security"
+  ],
+  "wrong": [
+   "DHCP relay agent",
+   "Static NAT entry",
+   "QoS marking"
+  ],
+  "ex": "Port security limits the MAC addresses allowed on a port."
+ },
+ {
+  "q": "Which of the following frame types exceeds 1,518 bytes on standard Ethernet?",
+  "correct": [
+   "Giant"
+  ],
+  "wrong": [
+   "Runt",
+   "Jumbo-safe",
+   "Fragment-free"
+  ],
+  "ex": "Giants are frames larger than the maximum; runts are under 64 bytes."
+ },
+ {
+  "q": "Interface counters on a switch show many runts. The NIC on the other end is old and failing.\nWhich of the following BEST describes runts?",
+  "correct": [
+   "Undersized frames"
+  ],
+  "wrong": [
+   "Oversized frames",
+   "Duplicate packets",
+   "Encrypted frames"
+  ],
+  "ex": "Runts are frames smaller than 64 bytes, often from collisions or bad NICs."
+ },
+ {
+  "q": "Which of the following technologies operate at Layer 2? (Choose two.)",
+  "correct": [
+   "Spanning tree",
+   "LACP"
+  ],
+  "wrong": [
+   "OSPF routing",
+   "DNS caching",
+   "TLS encryption"
+  ],
+  "ex": "STP and LACP manage Layer 2 links."
+ },
+ {
+  "q": "An administrator bundles two switch uplinks to increase bandwidth and provide redundancy.\nWhich of the following protocols is being used?",
+  "correct": [
+   "LACP"
+  ],
+  "wrong": [
+   "HSRP",
+   "OSPF",
+   "SNMP"
+  ],
+  "ex": "Link Aggregation Control Protocol bonds links at Layer 2."
+ },
+ {
+  "q": "Which of the following BEST describes a MAC address table entry?",
+  "correct": [
+   "MAC, VLAN, port"
+  ],
+  "wrong": [
+   "IP, mask, gateway",
+   "Name, IP, TTL",
+   "Port, protocol, state"
+  ],
+  "ex": "Switches map MAC addresses to VLANs and ports."
+ },
+ {
+  "q": "A user moves a laptop from one desk to another. Traffic still briefly goes to the old port.\nWhich of the following explains this behavior?",
+  "correct": [
+   "The switch still has a stale MAC table entry for the old port."
+  ],
+  "wrong": [
+   "The DNS server has an outdated A record for the laptop.",
+   "The laptop's certificate expired during the move.",
+   "The default route on the core router points to the old desk."
+  ],
+  "ex": "Entries age out or update when the MAC appears on a new port."
+ },
+ {
+  "q": "Which of the following are Layer 2 address formats? (Choose two.)",
+  "correct": [
+   "00-1B-63-84-45-E6",
+   "001b.6384.45e6"
+  ],
+  "wrong": [
+   "192.168.100.254",
+   "fe80::21b:63ff:fe84",
+   "10.0.0.0/8"
+  ],
+  "ex": "MAC addresses can be written with dashes, colons, or dotted groups."
+ },
+ {
+  "q": "An attacker sends gratuitous ARP replies claiming to be the default gateway's MAC address.\nWhich of the following attacks is this?",
+  "correct": [
+   "ARP poisoning"
+  ],
+  "wrong": [
+   "MAC flooding",
+   "DNS spoofing",
+   "VLAN hopping attack"
+  ],
+  "ex": "Forged ARP replies redirect traffic to the attacker."
+ },
+ {
+  "q": "Which of the following switch features protects against ARP poisoning?",
+  "correct": [
+   "DAI"
+  ],
+  "wrong": [
+   "Jumbo frame support",
+   "PoE+ power budget",
+   "Port mirroring"
+  ],
+  "ex": "DAI validates ARP packets against trusted bindings."
+ },
+ {
+  "q": "A frame enters a switch on VLAN 20. The destination MAC is on VLAN 30 on the same switch.\nWhich of the following is required for the frame's data to reach the destination?",
+  "correct": [
+   "A router or Layer 3 switch must route the traffic between VLANs."
+  ],
+  "wrong": [
+   "The switch needs a larger MAC address table to hold both VLANs.",
+   "A second hub must be added to join the two VLANs together.",
+   "A media converter must translate the frame between VLANs."
+  ],
+  "ex": "Traffic between VLANs must be routed."
+ },
+ {
+  "q": "Which of the following is the maximum standard Ethernet payload size?",
+  "correct": [
+   "1,500 bytes"
+  ],
+  "wrong": [
+   "9,000 bytes",
+   "64 bytes",
+   "512 bytes"
+  ],
+  "ex": "The standard MTU is 1,500 bytes; jumbo frames are larger."
+ },
+ {
+  "q": "A storage network uses 9,000-byte frames, but one switch in the path is set to the default MTU.\nWhich of the following symptoms is MOST likely?",
+  "correct": [
+   "Jumbo frames are dropped by that switch"
+  ],
+  "wrong": [
+   "DNS names not resolving",
+   "DHCP scopes exhausted",
+   "Duplicate IP warnings"
+  ],
+  "ex": "Jumbo frames must be enabled end to end."
+ },
+ {
+  "q": "Which of the following describes a NIC at the OSI model?",
+  "correct": [
+   "Layers 1 and 2"
+  ],
+  "wrong": [
+   "Layers 3 and 4",
+   "Layers 5 and 6",
+   "Layer 7 only"
+  ],
+  "ex": "NICs handle signaling and framing."
+ },
+ {
+  "q": "A technician changes a laptop's NIC. Now the DHCP reservation no longer applies.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The reservation is tied to the old NIC's MAC address."
+  ],
+  "wrong": [
+   "The subnet mask on the new NIC is set incorrectly.",
+   "The DNS suffix of the laptop was changed by the swap.",
+   "The default gateway on the laptop no longer responds."
+  ],
+  "ex": "DHCP reservations are tied to MAC addresses."
+ },
+ {
+  "q": "Which of the following Layer 2 protocols discovers neighboring devices? (Choose two.)",
+  "correct": [
+   "LLDP",
+   "CDP"
+  ],
+  "wrong": [
+   "DHCP",
+   "SMTP",
+   "NTP"
+  ],
+  "ex": "LLDP and CDP advertise device information to neighbors."
+ },
+ {
+  "q": "A technician must identify which switch and port an IP phone is plugged into without tracing cables.\nWhich of the following is BEST?",
+  "correct": [
+   "LLDP neighbor info"
+  ],
+  "wrong": [
+   "An nslookup query",
+   "A traceroute output",
+   "A DNS zone transfer"
+  ],
+  "ex": "LLDP shows neighbor device and port details."
+ },
+ {
+  "q": "Which of the following BEST describes a bridge?",
+  "correct": [
+   "Joins segments by MAC"
+  ],
+  "wrong": [
+   "Routes between networks",
+   "Repeats all bits",
+   "Translates addresses"
+  ],
+  "ex": "Bridges forward frames using MAC addresses."
+ },
+ {
+  "q": "A network technician sees high interface error counters and wants to focus on Layer 2 problems.\nWhich of the following counters relate to frames? (Choose two.)",
+  "correct": [
+   "Runts",
+   "Giants"
+  ],
+  "wrong": [
+   "TTL expired",
+   "DNS timeouts",
+   "TCP resets"
+  ],
+  "ex": "Runts and giants are frame-size errors at Layer 2."
+ },
+ {
+  "q": "An attacker on an access port sends frames double-tagged with the native VLAN and a target VLAN.\nWhich of the following attacks is this?",
+  "correct": [
+   "VLAN hopping"
+  ],
+  "wrong": [
+   "MAC flooding",
+   "DNS poisoning",
+   "Smurf attack"
+  ],
+  "ex": "Double tagging can let frames reach another VLAN."
+ },
+ {
+  "q": "Which of the following is MOST likely to be found in a Layer 2 header?",
+  "correct": [
+   "Destination MAC"
+  ],
+  "wrong": [
+   "Destination port",
+   "Source IP address",
+   "Time to live value"
+  ],
+  "ex": "Ethernet headers hold MAC addresses and type."
+ },
+ {
+  "q": "A troubleshooting checklist says \"Verify the host appears in the switch MAC table\" after confirming link lights.\nWhich OSI layer is this step testing?",
+  "correct": [
+   "Data link"
+  ],
+  "wrong": [
+   "Physical",
+   "Network",
+   "Transport"
+  ],
+  "ex": "MAC learning confirms Layer 2 operation."
+ }
+]

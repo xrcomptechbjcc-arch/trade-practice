@@ -1,0 +1,613 @@
+[
+ {
+  "q": "Which of the following ports do email clients use to submit outgoing mail securely to their mail server?",
+  "correct": [
+   "TCP 587"
+  ],
+  "wrong": [
+   "TCP 25 relay",
+   "TCP 110 POP3",
+   "TCP 143 IMAP"
+  ],
+  "ex": "Message submission uses TCP 587 with authentication and STARTTLS."
+ },
+ {
+  "q": "A remote user's email client fails to send mail on port 25 from a hotel network, but receiving works.\nWhich of the following client changes is MOST likely to fix the issue?",
+  "correct": [
+   "Use port 587 with auth"
+  ],
+  "wrong": [
+   "Use port 110 for sending",
+   "Use port 143 for sending",
+   "Disable TLS on the client"
+  ],
+  "ex": "Many networks block outbound 25; submission on 587 is the standard for clients."
+ },
+ {
+  "q": "A mail administrator configures secure submission for client devices.\nWhich of the following are typically required on port 587? (Choose two.)",
+  "correct": [
+   "SMTP authentication",
+   "STARTTLS encryption"
+  ],
+  "wrong": [
+   "Anonymous relaying",
+   "UDP transport only",
+   "POP3 login before send"
+  ],
+  "ex": "Submission requires users to authenticate and normally uses STARTTLS."
+ },
+ {
+  "q": "Which of the following statements BEST describes the difference between ports 25 and 587?",
+  "correct": [
+   "Port 25 relays mail between servers, while port 587 accepts mail from clients."
+  ],
+  "wrong": [
+   "Port 25 accepts mail from clients, while port 587 relays between servers.",
+   "Port 25 uses UDP, while port 587 uses TCP for every session.",
+   "Both ports are used only to retrieve mail from mailboxes."
+  ],
+  "ex": "Port 25 is for server-to-server relay; 587 is for client submission."
+ },
+ {
+  "q": "Which of the following commands upgrades an SMTP session on port 587 to an encrypted connection?",
+  "correct": [
+   "STARTTLS"
+  ],
+  "wrong": [
+   "EHLO host",
+   "AUTH LOGIN",
+   "MAIL FROM"
+  ],
+  "ex": "STARTTLS negotiates TLS on the existing connection."
+ },
+ {
+  "q": "Which of the following ports is used for SMTP over implicit TLS (SMTPS)?",
+  "correct": [
+   "465"
+  ],
+  "wrong": [
+   "25",
+   "110",
+   "993"
+  ],
+  "ex": "Port 465 uses TLS from the start; 587 uses STARTTLS."
+ },
+ {
+  "q": "A firewall administrator must allow employees' laptops to send email through the company's cloud mail service from anywhere.\nWhich outbound port is MOST important?",
+  "correct": [
+   "TCP 587"
+  ],
+  "wrong": [
+   "TCP 25",
+   "UDP 587",
+   "TCP 110"
+  ],
+  "ex": "Clients submit mail on 587."
+ },
+ {
+  "q": "A student compares SMTP-related ports.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "587 – submission",
+   "465 – implicit TLS"
+  ],
+  "wrong": [
+   "587 – POP3 retrieval",
+   "465 – IMAP retrieval",
+   "25 – client-only submission"
+  ],
+  "ex": "587 is submission with STARTTLS; 465 is implicit TLS."
+ },
+ {
+  "q": "Which of the following transport protocols does SMTP submission on 587 use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "SMTP runs over TCP."
+ },
+ {
+  "q": "An email client connects to the server on 587, but sending fails with \"530 Must issue a STARTTLS command first.\"\nWhich of the following client settings should be enabled?",
+  "correct": [
+   "STARTTLS (TLS) for the connection"
+  ],
+  "wrong": [
+   "Plain POP3",
+   "IMAP IDLE",
+   "SMTP on 25"
+  ],
+  "ex": "The server requires encryption before authentication."
+ },
+ {
+  "q": "A user's email client authenticates on 587 but receives \"535 Authentication failed.\"\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Wrong username or password"
+  ],
+  "wrong": [
+   "TCP port 587 is blocked",
+   "MX record is missing",
+   "Server does not support TLS"
+  ],
+  "ex": "535 indicates credential rejection."
+ },
+ {
+  "q": "Which of the following is the PRIMARY benefit of requiring authentication on the submission port?",
+  "correct": [
+   "Prevents open relaying"
+  ],
+  "wrong": [
+   "Speeds up delivery",
+   "Removes the need for DNS",
+   "Allows UDP transport"
+  ],
+  "ex": "Only authenticated users can send through the server."
+ },
+ {
+  "q": "A security engineer hardens the mail submission service.\nWhich of the following steps are recommended? (Choose two.)",
+  "correct": [
+   "Require TLS before auth",
+   "Enforce MFA/app passwords"
+  ],
+  "wrong": [
+   "Allow plaintext AUTH logins",
+   "Allow anonymous sending on 587",
+   "Disable submission logging"
+  ],
+  "ex": "Encrypt credentials and strengthen authentication."
+ },
+ {
+  "q": "Which of the following statements BEST describes SMTP AUTH?",
+  "correct": [
+   "The client logs in with credentials before the server accepts its mail."
+  ],
+  "wrong": [
+   "The server encrypts mail that is stored in each mailbox.",
+   "The server checks the SPF records of every incoming sender.",
+   "The server signs outbound mail with a DKIM private key."
+  ],
+  "ex": "SMTP AUTH verifies the sender's credentials."
+ },
+ {
+  "q": "A multifunction printer must send scanned documents via Microsoft 365, which requires authenticated, encrypted submission.\nWhich of the following settings should the printer use?",
+  "correct": [
+   "Port 587 with TLS and authentication"
+  ],
+  "wrong": [
+   "Port 25, no TLS",
+   "Port 110",
+   "Port 143"
+  ],
+  "ex": "Cloud mail services typically require 587 with TLS and credentials."
+ },
+ {
+  "q": "Which of the following OSI layers does SMTP submission operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Session layer",
+   "Presentation layer"
+  ],
+  "ex": "SMTP is an application-layer protocol."
+ },
+ {
+  "q": "A network technician runs \"telnet smtp.example.com 587\" and receives a 220 banner.\nWhich of the following does this indicate?",
+  "correct": [
+   "Submission port is reachable"
+  ],
+  "wrong": [
+   "Mail is already encrypted end-to-end",
+   "POP3 is running on port 587",
+   "The domain's MX record is wrong"
+  ],
+  "ex": "The banner shows the service is listening on 587."
+ },
+ {
+  "q": "Which of the following tools can test an SMTP STARTTLS session on port 587?",
+  "correct": [
+   "openssl s_client -starttls smtp"
+  ],
+  "wrong": [
+   "nslookup -type=mx example.com",
+   "ipconfig /flushdns /registerdns",
+   "tracert -d -h 30 smtp.example.com"
+  ],
+  "ex": "OpenSSL can negotiate STARTTLS and show the certificate."
+ },
+ {
+  "q": "A help desk technician troubleshoots a client that cannot send email.\nWhich of the following should be verified? (Choose two.)",
+  "correct": [
+   "Outgoing server port 587",
+   "Authentication enabled"
+  ],
+  "wrong": [
+   "DHCP lease length on the PC",
+   "NTP stratum on the client",
+   "SNMP community on the server"
+  ],
+  "ex": "Port and authentication settings are common causes."
+ },
+ {
+  "q": "An ISP blocks outbound 25 for residential customers to reduce spam. A home user's mail client stops sending.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Switch client to 587"
+  ],
+  "wrong": [
+   "Ask ISP to open 25 for all",
+   "Use POP3 for sending",
+   "Disable encryption"
+  ],
+  "ex": "The submission port is intended for clients."
+ },
+ {
+  "q": "Which of the following statements BEST describes implicit TLS for SMTP?",
+  "correct": [
+   "The TLS session starts immediately when the client connects, before any SMTP."
+  ],
+  "wrong": [
+   "TLS starts only after the client sends the STARTTLS command.",
+   "No TLS is used at any point during the SMTP session.",
+   "TLS is used only to protect the DNS lookups for the server."
+  ],
+  "ex": "Implicit TLS (port 465) negotiates encryption at connection start."
+ },
+ {
+  "q": "A company's security policy prefers encryption from the very first byte of the connection for mail submission.\nWhich of the following ports matches this preference?",
+  "correct": [
+   "465"
+  ],
+  "wrong": [
+   "25",
+   "110",
+   "143"
+  ],
+  "ex": "Port 465 uses implicit TLS."
+ },
+ {
+  "q": "Which of the following is a risk if a mail client sends credentials on 587 without STARTTLS?",
+  "correct": [
+   "Credentials exposed"
+  ],
+  "wrong": [
+   "Mail delivery faster",
+   "DNS cache poisoned",
+   "DHCP conflicts"
+  ],
+  "ex": "Without TLS, AUTH can be sniffed."
+ },
+ {
+  "q": "A firewall team documents mail-related firewall rules for client networks.\nWhich outbound ports may be needed for clients? (Choose two.)",
+  "correct": [
+   "TCP 587",
+   "TCP 993"
+  ],
+  "wrong": [
+   "TCP 25 to any host",
+   "UDP 69",
+   "TCP 23"
+  ],
+  "ex": "Clients use 587 to send and 993 (IMAPS) to retrieve."
+ },
+ {
+  "q": "Which of the following statements BEST describes a mail submission agent (MSA)?",
+  "correct": [
+   "It accepts outgoing mail from authenticated clients and hands it on for delivery."
+  ],
+  "wrong": [
+   "It relays mail between different domains over TCP port 25.",
+   "It delivers mail into each user's mailbox on the server.",
+   "It resolves the MX records for each destination domain."
+  ],
+  "ex": "The MSA listens on 587 for authenticated client submissions."
+ },
+ {
+  "q": "An administrator wants to block workstations from sending SMTP directly to the internet but still allow mail client submission to the cloud provider.\nWhich of the following rules is BEST?",
+  "correct": [
+   "Block 25; allow 587 to provider"
+  ],
+  "wrong": [
+   "Allow 25 and 587 to all hosts",
+   "Block 587; allow 25 to all hosts",
+   "Block all outbound TCP traffic"
+  ],
+  "ex": "Allow only submission to the approved service."
+ },
+ {
+  "q": "Which of the following status codes indicates the server accepted a message for delivery?",
+  "correct": [
+   "250"
+  ],
+  "wrong": [
+   "535",
+   "550",
+   "421"
+  ],
+  "ex": "250 OK means the command succeeded."
+ },
+ {
+  "q": "After an email client is changed from 587 to 465 but STARTTLS remains selected, it fails to connect.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "TLS mode mismatch"
+  ],
+  "wrong": [
+   "Wrong account password",
+   "Mailbox is over quota",
+   "DNS failure for server"
+  ],
+  "ex": "465 expects implicit TLS, not STARTTLS."
+ },
+ {
+  "q": "A student lists facts about SMTP submission.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Uses TCP 587",
+   "Requires authentication"
+  ],
+  "wrong": [
+   "Uses UDP 587",
+   "Used for mail retrieval",
+   "Replaces DNS MX records"
+  ],
+  "ex": "Submission is TCP 587 with authentication."
+ },
+ {
+  "q": "Which of the following protocols does a mobile phone use to SEND email to a company mail server?",
+  "correct": [
+   "SMTP"
+  ],
+  "wrong": [
+   "IMAP",
+   "POP3",
+   "LDAP"
+  ],
+  "ex": "Sending uses SMTP; IMAP/POP3 retrieve."
+ },
+ {
+  "q": "Users report they can receive email on their phones but cannot send.\nWhich of the following settings is MOST likely wrong?",
+  "correct": [
+   "Outgoing SMTP settings"
+  ],
+  "wrong": [
+   "Incoming IMAP settings",
+   "Wi-Fi password",
+   "DNS suffix"
+  ],
+  "ex": "Receiving works, so the outgoing configuration is suspect."
+ },
+ {
+  "q": "Which of the following statements BEST describes opportunistic TLS?",
+  "correct": [
+   "The session is encrypted if both sides support it, otherwise it stays cleartext."
+  ],
+  "wrong": [
+   "The server always refuses any encryption that the client offers.",
+   "Only the DNS queries for the mail server are encrypted.",
+   "Only UDP traffic between the client and server is encrypted."
+  ],
+  "ex": "STARTTLS is used when available."
+ },
+ {
+  "q": "A company requires that mail submission never fall back to cleartext.\nWhich of the following client settings is BEST?",
+  "correct": [
+   "Require TLS"
+  ],
+  "wrong": [
+   "Use TLS if available",
+   "Disable TLS",
+   "Use port 25"
+  ],
+  "ex": "Mandatory TLS prevents downgrade."
+ },
+ {
+  "q": "A security analyst reviews mail submission logs.\nWhich events may indicate an attack? (Choose two.)",
+  "correct": [
+   "Many failed AUTH attempts",
+   "Logins from odd countries"
+  ],
+  "wrong": [
+   "Successful TLS handshakes",
+   "Normal daily send volume",
+   "Expected mail client versions"
+  ],
+  "ex": "Credential stuffing and unusual locations are red flags."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of compromised mail credentials used on port 587?",
+  "correct": [
+   "Attackers could send spam or phishing that appears to come from the user."
+  ],
+  "wrong": [
+   "Mail delivery could become faster for every user on the server.",
+   "New MX records could be created for the company's domain.",
+   "The server could stop accepting mail on port 25 from other servers."
+  ],
+  "ex": "Attackers use stolen accounts to send spam or phishing."
+ },
+ {
+  "q": "An account sends thousands of messages overnight through the submission service after a phishing incident.\nWhich of the following should be done FIRST?",
+  "correct": [
+   "Reset the password and end sessions"
+  ],
+  "wrong": [
+   "Open TCP 25",
+   "Add an MX record",
+   "Raise quotas"
+  ],
+  "ex": "Contain the compromised account."
+ },
+ {
+  "q": "Which of the following is the BEST description of port 587 in the N10-009 objectives?",
+  "correct": [
+   "SMTP secure submission"
+  ],
+  "wrong": [
+   "LDAP over SSL/TLS",
+   "Syslog sent over TLS",
+   "SQL Server database engine"
+  ],
+  "ex": "The objectives list 587 for secure SMTP submission."
+ },
+ {
+  "q": "A firewall allows TCP 587 outbound, but clients still time out connecting to the mail service.\nWhich of the following should be checked NEXT?",
+  "correct": [
+   "The server address and its DNS resolution"
+  ],
+  "wrong": [
+   "DHCP option 66",
+   "NTP settings",
+   "SNMP strings"
+  ],
+  "ex": "Verify the clients resolve and target the correct server."
+ },
+ {
+  "q": "An admin migrates users from on-prem Exchange to a cloud mail service.\nWhich outgoing settings will clients MOST likely need? (Choose two.)",
+  "correct": [
+   "Port 587",
+   "STARTTLS with auth"
+  ],
+  "wrong": [
+   "Port 25 without auth",
+   "Port 110",
+   "UDP transport"
+  ],
+  "ex": "Cloud services use authenticated submission on 587."
+ },
+ {
+  "q": "Which of the following protocols retrieves mail securely on port 993?",
+  "correct": [
+   "IMAPS"
+  ],
+  "wrong": [
+   "SMTPS",
+   "POP3S",
+   "LDAPS"
+  ],
+  "ex": "IMAP over TLS uses 993 (POP3S uses 995)."
+ },
+ {
+  "q": "Which of the following protocols retrieves mail securely on port 995?",
+  "correct": [
+   "POP3S"
+  ],
+  "wrong": [
+   "IMAPS",
+   "SMTPS",
+   "LDAPS"
+  ],
+  "ex": "POP3 over TLS uses 995."
+ },
+ {
+  "q": "An admin must configure a phone for secure email: retrieval with IMAP and secure sending.\nWhich port pair is BEST?",
+  "correct": [
+   "993 and 587"
+  ],
+  "wrong": [
+   "143 and 25",
+   "110 and 25",
+   "995 and 110"
+  ],
+  "ex": "IMAPS 993 for retrieval; 587 for submission."
+ },
+ {
+  "q": "A technician configures secure email client settings.\nWhich ports use encryption from connection start? (Choose two.)",
+  "correct": [
+   "465",
+   "993"
+  ],
+  "wrong": [
+   "587 before STARTTLS",
+   "25",
+   "143"
+  ],
+  "ex": "465 (SMTPS) and 993 (IMAPS) use implicit TLS."
+ },
+ {
+  "q": "Which of the following BEST explains why port 587 is preferred over 25 for clients?",
+  "correct": [
+   "Port 587 is designed for authenticated client submission."
+  ],
+  "wrong": [
+   "It is faster than port 25",
+   "It uses UDP for speed",
+   "It needs no DNS"
+  ],
+  "ex": "587 is the dedicated submission port."
+ },
+ {
+  "q": "An administrator wants to monitor submission service availability.\nWhich check is BEST?",
+  "correct": [
+   "Connect to 587, check banner"
+  ],
+  "wrong": [
+   "Ping the MX host only",
+   "Check the DHCP lease table",
+   "Query the NTP server for drift"
+  ],
+  "ex": "A service check confirms the port responds."
+ },
+ {
+  "q": "Which of the following describes SMTP relay vs. submission?",
+  "correct": [
+   "Relay moves mail between servers, while submission accepts mail from users."
+  ],
+  "wrong": [
+   "Relay accepts mail from users, while submission moves mail between servers.",
+   "Relay and submission are the same process on the same port.",
+   "Neither relay nor submission uses the SMTP protocol at all."
+  ],
+  "ex": "Different roles, different ports."
+ },
+ {
+  "q": "A network engineer documents email ports.\nWhich of the following are client-facing ports? (Choose two.)",
+  "correct": [
+   "587",
+   "993"
+  ],
+  "wrong": [
+   "25 relay",
+   "53",
+   "123"
+  ],
+  "ex": "Clients use 587 and 993; 25 is for server relay."
+ },
+ {
+  "q": "A firewall inspection policy breaks STARTTLS on port 587, and clients fall back to cleartext.\nWhich of the following is the GREATEST risk?",
+  "correct": [
+   "Credentials exposed in cleartext"
+  ],
+  "wrong": [
+   "Faster delivery",
+   "Smaller messages",
+   "Fewer DNS lookups"
+  ],
+  "ex": "Downgrade exposes AUTH credentials."
+ },
+ {
+  "q": "A school's staff use a hosted email service. After a firewall upgrade, staff can read email in their desktop clients but every attempt to send fails with a connection timeout.\nWhich of the following firewall rules was MOST likely removed?",
+  "correct": [
+   "Outbound TCP 587"
+  ],
+  "wrong": [
+   "Outbound TCP 993",
+   "Outbound UDP 53",
+   "Inbound TCP 25"
+  ],
+  "ex": "Reading works (993), so the submission port used for sending is blocked."
+ },
+ {
+  "q": "A technician sets up a new laptop for a user whose provider requires secure sending with STARTTLS.\nWhich of the following outgoing server settings should be entered? (Choose two.)",
+  "correct": [
+   "Port 587",
+   "Auth enabled"
+  ],
+  "wrong": [
+   "Port 110",
+   "No encryption at all",
+   "Port 143"
+  ],
+  "ex": "STARTTLS submission uses port 587 with authentication."
+ }
+]

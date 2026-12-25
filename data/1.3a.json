@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following statements BEST describes network functions virtualization (NFV)?",
+  "correct": [
+   "NFV runs network functions such as firewalls as software on standard servers."
+  ],
+  "wrong": [
+   "NFV requires a dedicated hardware appliance for every network function.",
+   "NFV is a wireless controller technology for managing access points.",
+   "NFV replaces routing protocols with physically wired static paths."
+  ],
+  "ex": "NFV runs functions such as firewalls and routers as virtual machines or containers."
+ },
+ {
+  "q": "A service provider wants to replace dozens of dedicated firewall and load balancer boxes with software running on standard x86 servers.\nWhich of the following technologies should it adopt?",
+  "correct": [
+   "Network functions virtualization (NFV)"
+  ],
+  "wrong": [
+   "Spanning tree",
+   "More appliances",
+   "Port mirroring"
+  ],
+  "ex": "NFV decouples network functions from proprietary hardware."
+ },
+ {
+  "q": "A data center architect is listing benefits of NFV.\nWhich of the following are benefits of NFV? (Choose two.)",
+  "correct": [
+   "Faster deployment of services",
+   "Less dedicated hardware"
+  ],
+  "wrong": [
+   "No need for any servers at all",
+   "Guaranteed zero added latency",
+   "Elimination of all software licensing"
+  ],
+  "ex": "Virtual functions deploy quickly on shared commodity hardware."
+ },
+ {
+  "q": "Which of the following is a virtual network function (VNF)?",
+  "correct": [
+   "A virtual firewall"
+  ],
+  "wrong": [
+   "A ToR switch",
+   "An HSM",
+   "A hardware LB"
+  ],
+  "ex": "VNFs are software versions of network functions."
+ },
+ {
+  "q": "A company needs a new firewall at a cloud-connected branch within an hour, but shipping hardware takes a week.\nWhich of the following is the BEST option?",
+  "correct": [
+   "Deploy a virtual firewall"
+  ],
+  "wrong": [
+   "Wait for a physical appliance",
+   "Use an unmanaged switch",
+   "Disable the existing ACLs"
+  ],
+  "ex": "VNFs can be spun up in minutes."
+ },
+ {
+  "q": "Which of the following runs on a hypervisor to host VNFs?",
+  "correct": [
+   "VMs"
+  ],
+  "wrong": [
+   "Bare-metal appliances",
+   "Network taps",
+   "Physical ASICs"
+  ],
+  "ex": "VNFs typically run as VMs or containers on hypervisors."
+ },
+ {
+  "q": "An engineer is identifying functions that are commonly virtualized with NFV.\nWhich of the following can be deployed as VNFs? (Choose two.)",
+  "correct": [
+   "Routers",
+   "Load balancers"
+  ],
+  "wrong": [
+   "Structured cabling",
+   "Rack PDUs",
+   "Optical transceivers"
+  ],
+  "ex": "Routing and load balancing functions can run as software."
+ },
+ {
+  "q": "A virtual router VNF is underperforming during peak hours. The host has spare CPU and RAM.\nWhich of the following is the BEST first step?",
+  "correct": [
+   "Assign more vCPU/RAM"
+  ],
+  "wrong": [
+   "Replace the physical NIC",
+   "Move it to a public cloud",
+   "Reinstall the hypervisor"
+  ],
+  "ex": "VNF resources can be adjusted on the host."
+ },
+ {
+  "q": "Which of the following statements BEST describes a drawback of NFV?",
+  "correct": [
+   "VNFs share host resources, so one busy VNF can slow others."
+  ],
+  "wrong": [
+   "VNFs cannot be automated with scripts or APIs of any kind.",
+   "VNFs require custom chips that must be ordered from vendors.",
+   "VNFs cannot provide firewall functions for the network."
+  ],
+  "ex": "VNFs compete with other workloads on shared hardware."
+ },
+ {
+  "q": "Two VNFs on the same server both slow down during a busy period.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Both VNFs are competing for the same host CPU and memory."
+  ],
+  "wrong": [
+   "The service chain sends traffic through the VNFs in the wrong order.",
+   "The license for one VNF expired during the busy period.",
+   "The VLAN assigned to one VNF does not match the upstream switch."
+  ],
+  "ex": "VNFs on one host compete for CPU, memory, and I/O."
+ },
+ {
+  "q": "Which of the following describes service chaining in NFV?",
+  "correct": [
+   "Linking VNFs in order"
+  ],
+  "wrong": [
+   "Stacking physical switches",
+   "Bonding uplinks with LACP",
+   "Clustering two hypervisors"
+  ],
+  "ex": "Traffic passes through a sequence of VNFs (e.g., firewall then IPS)."
+ },
+ {
+  "q": "Traffic must pass through a virtual firewall, then a virtual IPS, then a virtual load balancer before reaching web servers.\nWhich NFV concept is this?",
+  "correct": [
+   "Service chaining"
+  ],
+  "wrong": [
+   "Link aggregation",
+   "Microsegmentation",
+   "Port mirroring"
+  ],
+  "ex": "Ordered VNFs form a service chain."
+ },
+ {
+  "q": "A provider compares NFV with traditional appliances.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "NFV uses commodity servers",
+   "Appliances use dedicated hardware"
+  ],
+  "wrong": [
+   "NFV requires proprietary hardware boxes",
+   "Appliances always run as virtual machines",
+   "NFV functions cannot scale out"
+  ],
+  "ex": "NFV moves functions onto general-purpose servers."
+ },
+ {
+  "q": "Which of the following is MOST closely related to NFV?",
+  "correct": [
+   "SDN"
+  ],
+  "wrong": [
+   "Spanning Tree Protocol",
+   "802.1X authentication",
+   "VRRP redundancy"
+  ],
+  "ex": "NFV and software-defined networking complement each other."
+ },
+ {
+  "q": "A cloud customer launches a vendor's firewall image from the cloud marketplace into its virtual network.\nWhich of the following has the customer deployed?",
+  "correct": [
+   "A virtual appliance"
+  ],
+  "wrong": [
+   "A physical appliance",
+   "A colocated server",
+   "A hardware module"
+  ],
+  "ex": "Marketplace images run as virtual appliances."
+ },
+ {
+  "q": "Which of the following organizations created the NFV architecture framework?",
+  "correct": [
+   "ETSI"
+  ],
+  "wrong": [
+   "IEEE",
+   "IETF",
+   "TIA"
+  ],
+  "ex": "The European Telecommunications Standards Institute defined NFV."
+ },
+ {
+  "q": "An NFV environment needs a component to start, stop, and scale VNFs automatically.\nWhich of the following provides this function?",
+  "correct": [
+   "An NFV orchestrator"
+  ],
+  "wrong": [
+   "A Type 2 hypervisor",
+   "A virtual switch",
+   "A hardware ASIC"
+  ],
+  "ex": "MANO orchestration manages VNF life cycles."
+ },
+ {
+  "q": "Which of the following describes NFV MANO?",
+  "correct": [
+   "Management and orchestration"
+  ],
+  "wrong": [
+   "Multi-access network overlay",
+   "Managed appliance node operator",
+   "Media access and network operations"
+  ],
+  "ex": "MANO handles VNF management and orchestration."
+ },
+ {
+  "q": "A team plans an NFV deployment.\nWhich of the following are needed? (Choose two.)",
+  "correct": [
+   "Hypervisor or container host",
+   "Standard servers"
+  ],
+  "wrong": [
+   "Proprietary ASIC-based routers",
+   "Dedicated hardware firewalls",
+   "Separate physical IPS appliances"
+  ],
+  "ex": "NFV runs on virtualization platforms and commodity hardware."
+ },
+ {
+  "q": "A telecom company needs to add capacity for a holiday traffic spike and remove it afterward.\nWhich benefit of NFV makes this easier?",
+  "correct": [
+   "Elastic scaling"
+  ],
+  "wrong": [
+   "Fixed capacity",
+   "Manual installs",
+   "Long contracts"
+  ],
+  "ex": "Virtual functions can be added or removed on demand."
+ },
+ {
+  "q": "Which of the following does NFV reduce for an organization?",
+  "correct": [
+   "Hardware sprawl"
+  ],
+  "wrong": [
+   "Software updates",
+   "Need for security",
+   "Need for routing"
+  ],
+  "ex": "Fewer dedicated boxes are needed."
+ },
+ {
+  "q": "A virtual firewall needs high packet throughput, and the host supports SR-IOV.\nWhich of the following is the purpose of enabling SR-IOV?",
+  "correct": [
+   "Near-native NIC speed"
+  ],
+  "wrong": [
+   "Better wireless roaming",
+   "Lower hypervisor licensing",
+   "Automatic VNF patching"
+  ],
+  "ex": "SR-IOV lets VMs access NIC hardware directly for speed."
+ },
+ {
+  "q": "Which of the following BEST describes a virtual switch?",
+  "correct": [
+   "Software switch in a hypervisor"
+  ],
+  "wrong": [
+   "Physical switch with VLANs",
+   "Wireless access point in bridge mode",
+   "Router with NAT enabled on it"
+  ],
+  "ex": "vSwitches connect VMs on a host."
+ },
+ {
+  "q": "Two VMs on the same host communicate without traffic leaving the physical server.\nWhich component forwards their traffic?",
+  "correct": [
+   "Virtual switch"
+  ],
+  "wrong": [
+   "Top-of-rack switch",
+   "Core router",
+   "Physical firewall"
+  ],
+  "ex": "The vSwitch handles intra-host traffic."
+ },
+ {
+  "q": "A security engineer worries about traffic between VMs on one host.\nWhich of the following can inspect that traffic? (Choose two.)",
+  "correct": [
+   "Virtual firewall",
+   "Distributed firewall"
+  ],
+  "wrong": [
+   "A physical perimeter firewall",
+   "An optical tap on the uplink",
+   "A hardware IPS at the edge"
+  ],
+  "ex": "Intra-host traffic never reaches physical devices."
+ },
+ {
+  "q": "Which of the following describes \"east-west\" traffic in an NFV data center?",
+  "correct": [
+   "Server to server"
+  ],
+  "wrong": [
+   "User to internet",
+   "Internet to user",
+   "Branch to headquarters"
+  ],
+  "ex": "East-west traffic flows within the data center."
+ },
+ {
+  "q": "An organization uses NFV and must patch a vulnerability in its virtual router software.\nWhich of the following is a typical advantage over hardware routers?",
+  "correct": [
+   "A patched image can be deployed quickly across all instances."
+  ],
+  "wrong": [
+   "Virtual routers never need security updates of any kind.",
+   "Patches can only be installed by replacing the server hardware.",
+   "Each patch requires an on-site visit by the vendor's engineer."
+  ],
+  "ex": "VNFs can be updated by replacing images."
+ },
+ {
+  "q": "Which of the following is NOT a typical VNF?",
+  "correct": [
+   "Ethernet cable"
+  ],
+  "wrong": [
+   "Virtual router",
+   "Virtual firewall",
+   "Virtual load balancer"
+  ],
+  "ex": "Cables are physical media."
+ },
+ {
+  "q": "A small business uses a cloud-hosted SD-WAN appliance instead of buying a router for each site.\nWhich concept does this represent?",
+  "correct": [
+   "NFV"
+  ],
+  "wrong": [
+   "Colocation",
+   "Bare-metal hosting",
+   "Physical CPE"
+  ],
+  "ex": "Virtualized network functions deliver the service."
+ },
+ {
+  "q": "Which of the following describes a container-based network function (CNF)?",
+  "correct": [
+   "Network function in a container"
+  ],
+  "wrong": [
+   "Function running on bare metal",
+   "Function inside a dedicated ASIC",
+   "Function inside a hypervisor kernel"
+  ],
+  "ex": "CNFs are cloud-native versions of VNFs."
+ },
+ {
+  "q": "A network architect lists risks of NFV.\nWhich of the following are valid risks? (Choose two.)",
+  "correct": [
+   "Hypervisor vulnerabilities",
+   "Performance contention"
+  ],
+  "wrong": [
+   "No need for any monitoring",
+   "Cannot run on x86 servers",
+   "Unlimited free throughput"
+  ],
+  "ex": "Shared platforms add security and performance concerns."
+ },
+ {
+  "q": "A VNF crashes, and the orchestrator automatically launches a replacement on another host.\nWhich of the following benefits does this demonstrate?",
+  "correct": [
+   "Automated resilience"
+  ],
+  "wrong": [
+   "Manual recovery",
+   "Hardware failover",
+   "Cold standby"
+  ],
+  "ex": "Orchestration restores failed functions automatically."
+ },
+ {
+  "q": "Which of the following statements BEST describes NFV infrastructure (NFVI)?",
+  "correct": [
+   "NFVI is the compute, storage, and network resources that host VNFs."
+  ],
+  "wrong": [
+   "NFVI is only the VNF manager that monitors each virtual function.",
+   "NFVI is only the orchestration API used to automate deployments.",
+   "NFVI is only the physical cable plant that links the servers."
+  ],
+  "ex": "NFV Infrastructure is the compute, storage, and network layer."
+ },
+ {
+  "q": "An engineer must choose between a hardware IPS and a virtual IPS for a cloud VPC.\nWhich is MOST practical inside a public cloud?",
+  "correct": [
+   "Virtual IPS"
+  ],
+  "wrong": [
+   "Hardware IPS",
+   "On-premises IPS",
+   "Physical tap IDS"
+  ],
+  "ex": "Customers cannot install hardware in a public cloud."
+ },
+ {
+  "q": "Which of the following BEST explains why NFV supports automation well?",
+  "correct": [
+   "Software-defined via APIs"
+  ],
+  "wrong": [
+   "Requires physical changes",
+   "Uses manual consoles only",
+   "Has no configuration"
+  ],
+  "ex": "APIs allow scripted deployment and changes."
+ },
+ {
+  "q": "An ISP deploys virtual customer premises equipment (vCPE) hosted in its data center instead of boxes at each customer.\nWhich of the following does this reduce?",
+  "correct": [
+   "On-site hardware"
+  ],
+  "wrong": [
+   "Internet usage",
+   "Need for routing",
+   "Customer count"
+  ],
+  "ex": "vCPE moves functions into the provider cloud."
+ },
+ {
+  "q": "Which of the following is MOST important for VNF high availability?",
+  "correct": [
+   "Running redundant instances on separate hosts"
+  ],
+  "wrong": [
+   "One large VM",
+   "No health checks",
+   "One shared host"
+  ],
+  "ex": "Redundant VNFs avoid single points of failure."
+ },
+ {
+  "q": "A student matches NFV terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "VNF – software function",
+   "NFVI – hosting platform"
+  ],
+  "wrong": [
+   "VNF – physical appliance",
+   "NFVI – orchestration tool",
+   "MANO – hosting hardware"
+  ],
+  "ex": "VNFs run on NFVI; MANO orchestrates them."
+ },
+ {
+  "q": "A company virtualizes its firewall but keeps the same rule base and licenses.\nWhich of the following remains the company's responsibility?",
+  "correct": [
+   "Configuring the rules"
+  ],
+  "wrong": [
+   "Manufacturing hardware",
+   "Building the hypervisor chips",
+   "Designing Ethernet"
+  ],
+  "ex": "Policy configuration is still the customer's job."
+ },
+ {
+  "q": "Which of the following statements BEST describes a hypervisor's role in NFV?",
+  "correct": [
+   "It shares a server's physical hardware among multiple VNFs."
+  ],
+  "wrong": [
+   "It routes all internet traffic for the VNFs it hosts.",
+   "It orchestrates the service chain across the data center.",
+   "It licenses each VNF instance with the software vendor."
+  ],
+  "ex": "Hypervisors allocate CPU, RAM, and I/O to VMs."
+ },
+ {
+  "q": "A virtual load balancer must handle twice the traffic for one week.\nWhich of the following is the FASTEST approach?",
+  "correct": [
+   "Scale out by launching more instances"
+  ],
+  "wrong": [
+   "Order new hardware",
+   "Use a smaller host",
+   "Reboot the VNF"
+  ],
+  "ex": "Additional VNF instances can be launched quickly."
+ },
+ {
+  "q": "Which of the following BEST summarizes NFV?",
+  "correct": [
+   "Virtualized network services"
+  ],
+  "wrong": [
+   "Dedicated hardware appliances",
+   "Software-defined wireless only",
+   "Automated IP address assignment"
+  ],
+  "ex": "NFV turns appliances into software."
+ },
+ {
+  "q": "A network operations team monitors VNFs.\nWhich metrics are MOST useful? (Choose two.)",
+  "correct": [
+   "CPU utilization",
+   "Packet throughput"
+  ],
+  "wrong": [
+   "Number of rack units",
+   "Hypervisor version name",
+   "Number of admin accounts"
+  ],
+  "ex": "VNF health depends on compute and throughput."
+ },
+ {
+  "q": "An organization's VNFs run on a single host. The host fails, and all network services go down.\nWhich design flaw caused this?",
+  "correct": [
+   "Single point of failure"
+  ],
+  "wrong": [
+   "Too many VNFs in the chain",
+   "Undersized vCPU allocation",
+   "Long DNS TTL values"
+  ],
+  "ex": "VNFs should be spread across hosts."
+ },
+ {
+  "q": "Which of the following describes the relationship between NFV and cloud computing?",
+  "correct": [
+   "NFV runs on the same kind of virtualized, pooled infrastructure used in cloud computing."
+  ],
+  "wrong": [
+   "NFV prevents an organization from using any cloud services.",
+   "NFV replaces every public cloud provider entirely.",
+   "NFV runs only on dedicated physical hardware appliances."
+  ],
+  "ex": "NFV runs on virtualized, cloud-like platforms."
+ },
+ {
+  "q": "A company wants to test a new firewall vendor without buying hardware.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Trial the vendor's VNF"
+  ],
+  "wrong": [
+   "Buy three appliances",
+   "Rewire the network",
+   "Disable the current firewall"
+  ],
+  "ex": "Virtual versions are easy to test."
+ },
+ {
+  "q": "Which of the following is MOST likely licensed per vCPU or throughput?",
+  "correct": [
+   "VNF software"
+  ],
+  "wrong": [
+   "Physical appliances",
+   "Optical transceivers",
+   "Hypervisor hardware"
+  ],
+  "ex": "VNF licenses often scale by capacity."
+ },
+ {
+  "q": "A cloud engineer lists NFV deployment locations.\nWhich locations can host VNFs? (Choose two.)",
+  "correct": [
+   "Private data center",
+   "Public cloud"
+  ],
+  "wrong": [
+   "Inside a dedicated ASIC only",
+   "On an unmanaged switch",
+   "Inside a patch panel"
+  ],
+  "ex": "VNFs run on compute in data centers and clouds."
+ },
+ {
+  "q": "A VNF's throughput is limited because all traffic goes through the hypervisor's software switch.\nWhich of the following could improve performance?",
+  "correct": [
+   "DPDK or SR-IOV"
+  ],
+  "wrong": [
+   "Adding more vNICs",
+   "Larger VM disks",
+   "More VLAN tags"
+  ],
+  "ex": "These technologies bypass software-switch bottlenecks."
+ },
+ {
+  "q": "A provider is designing a service chain of VNFs for internet-bound customer traffic.\nWhich of the following functions are commonly included in such a chain? (Choose two.)",
+  "correct": [
+   "Virtual firewall",
+   "Virtual IPS"
+  ],
+  "wrong": [
+   "Virtual wireless controller",
+   "Virtual storage array",
+   "Virtual print server"
+  ],
+  "ex": "Security VNFs are often chained in front of services."
+ }
+]

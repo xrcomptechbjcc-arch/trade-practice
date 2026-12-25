@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following statements BEST describes the Application layer?",
+  "correct": [
+   "It provides network services that applications use to exchange data."
+  ],
+  "wrong": [
+   "It carries physical signals across the copper or fiber cable.",
+   "It delivers frames between switch ports using MAC addresses.",
+   "It routes packets between subnets using logical addresses."
+  ],
+  "ex": "Layer 7 provides network services that user applications call."
+ },
+ {
+  "q": "A student is classifying protocols for an OSI model worksheet.\nWhich of the following are Application layer protocols? (Choose two.)",
+  "correct": [
+   "HTTP",
+   "SNMP"
+  ],
+  "wrong": [
+   "ICMP echo requests",
+   "IGMP group joins",
+   "ARP address lookups"
+  ],
+  "ex": "HTTP and SNMP are Layer 7; ICMP and IGMP are Layer 3, and ARP is between Layers 2 and 3."
+ },
+ {
+  "q": "A user can ping a web server by IP address, and a port scan shows TCP 443 open, but the browser shows \"500 Internal Server Error.\"\nAt which OSI layer is the problem MOST likely occurring?",
+  "correct": [
+   "Layer 7"
+  ],
+  "wrong": [
+   "Layer 1",
+   "Layer 2",
+   "Layer 3"
+  ],
+  "ex": "An HTTP error code comes from the web application itself."
+ },
+ {
+  "q": "Which of the following is an Application layer service?",
+  "correct": [
+   "DNS name resolution"
+  ],
+  "wrong": [
+   "MAC address learning on switches",
+   "Signal regeneration on repeaters",
+   "Collision detection on hubs"
+  ],
+  "ex": "DNS is a Layer 7 service."
+ },
+ {
+  "q": "Users report that email sends successfully, but messages to one partner company bounce with \"550 Mailbox unavailable.\"\nWhich OSI layer generated the error?",
+  "correct": [
+   "Application"
+  ],
+  "wrong": [
+   "Data link",
+   "Network",
+   "Physical"
+  ],
+  "ex": "SMTP reply codes are Layer 7 messages."
+ },
+ {
+  "q": "Which of the following is NOT an Application layer protocol?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "HTTP",
+   "FTP",
+   "SMTP"
+  ],
+  "ex": "TCP is a Transport layer protocol."
+ },
+ {
+  "q": "A technician troubleshooting top-down starts by opening the browser and checking whether the site loads at all.\nWhich troubleshooting approach is the technician using?",
+  "correct": [
+   "Top-down"
+  ],
+  "wrong": [
+   "Bottom-up from cabling",
+   "Follow the path hop by hop",
+   "Swap components until fixed"
+  ],
+  "ex": "Top-down starts at Layer 7."
+ },
+ {
+  "q": "Which of the following describes the relationship between a web browser and Layer 7?",
+  "correct": [
+   "The browser uses Layer 7 protocols such as HTTP to request content."
+  ],
+  "wrong": [
+   "The browser acts as the Physical layer for the host.",
+   "The browser routes all IP packets leaving the host.",
+   "The browser switches Ethernet frames between local hosts."
+  ],
+  "ex": "The browser is the user app; HTTP/HTTPS is the Layer 7 protocol it uses."
+ },
+ {
+  "q": "A network administrator is listing Layer 7 protocols used for remote management.\nWhich of the following are Application layer protocols? (Choose two.)",
+  "correct": [
+   "SSH",
+   "Telnet"
+  ],
+  "wrong": [
+   "OSPF route updates",
+   "802.1Q VLAN tags",
+   "STP bridge units"
+  ],
+  "ex": "SSH and Telnet are application protocols."
+ },
+ {
+  "q": "A next-generation firewall blocks a social media app even though it uses TCP 443 like normal web traffic.\nWhich type of inspection makes this possible?",
+  "correct": [
+   "Layer 7 application inspection"
+  ],
+  "wrong": [
+   "Layer 2 MAC filtering",
+   "Layer 3 IP blocking",
+   "Layer 1 blocking"
+  ],
+  "ex": "Application-aware firewalls identify apps regardless of port."
+ },
+ {
+  "q": "Which of the following devices can make decisions based on Layer 7 data?",
+  "correct": [
+   "Application-layer firewall"
+  ],
+  "wrong": [
+   "Unmanaged Layer 2 switch",
+   "Passive copper patch panel",
+   "Fiber media converter"
+  ],
+  "ex": "Application firewalls and proxies inspect Layer 7 content."
+ },
+ {
+  "q": "A load balancer routes requests for /images to one server pool and /api to another.\nAt which layer is the load balancer making decisions?",
+  "correct": [
+   "Layer 7"
+  ],
+  "wrong": [
+   "Layer 2",
+   "Layer 3",
+   "Layer 1"
+  ],
+  "ex": "Content-based routing uses URLs, a Layer 7 element."
+ },
+ {
+  "q": "Which of the following describes a Layer 7 proxy?",
+  "correct": [
+   "Acts on app content"
+  ],
+  "wrong": [
+   "Forwards bits only",
+   "Learns MAC addresses",
+   "Detects collisions"
+  ],
+  "ex": "Proxies understand application protocols such as HTTP."
+ },
+ {
+  "q": "A company uses a web proxy to block access to gambling sites by URL category.\nWhich OSI layer is the proxy inspecting?",
+  "correct": [
+   "Application"
+  ],
+  "wrong": [
+   "Data link",
+   "Network",
+   "Physical"
+  ],
+  "ex": "URL filtering requires Layer 7 inspection."
+ },
+ {
+  "q": "Which of the following protocols transfer files at Layer 7? (Choose two.)",
+  "correct": [
+   "FTP",
+   "SFTP"
+  ],
+  "wrong": [
+   "ARP",
+   "STP",
+   "ICMP"
+  ],
+  "ex": "FTP and SFTP are file transfer applications protocols."
+ },
+ {
+  "q": "A monitoring server collects device statistics using MIBs and community strings.\nWhich Layer 7 protocol is being used?",
+  "correct": [
+   "SNMP"
+  ],
+  "wrong": [
+   "SMTP",
+   "SIP",
+   "SMB"
+  ],
+  "ex": "SNMP uses MIBs and community strings (v1/v2c)."
+ },
+ {
+  "q": "Which of the following is a Layer 7 protocol used to send email between servers?",
+  "correct": [
+   "SMTP"
+  ],
+  "wrong": [
+   "SNMP",
+   "SIP",
+   "SSH"
+  ],
+  "ex": "SMTP transfers mail between servers."
+ },
+ {
+  "q": "A technician uses a protocol analyzer and filters on \"http.request.method == GET\" to find a problem.\nWhich layer's data is the technician examining?",
+  "correct": [
+   "Layer 7"
+  ],
+  "wrong": [
+   "Layer 2",
+   "Layer 3",
+   "Layer 1"
+  ],
+  "ex": "HTTP methods are Application layer data."
+ },
+ {
+  "q": "Which of the following are Layer 7 protocols? (Choose two.)",
+  "correct": [
+   "DHCP",
+   "NTP"
+  ],
+  "wrong": [
+   "IP",
+   "UDP",
+   "Ethernet"
+  ],
+  "ex": "DHCP and NTP are application protocols that run over UDP."
+ },
+ {
+  "q": "A PC can reach websites by IP but not by name. Other PCs work normally.\nWhich Layer 7 service should be checked FIRST?",
+  "correct": [
+   "DNS settings"
+  ],
+  "wrong": [
+   "Switch port duplex",
+   "Cable continuity",
+   "VLAN trunking"
+  ],
+  "ex": "Name resolution is handled by DNS at Layer 7."
+ },
+ {
+  "q": "Which of the following describes the Application layer's interaction with users?",
+  "correct": [
+   "Closest to the user"
+  ],
+  "wrong": [
+   "Closest to the cable",
+   "Closest to the router",
+   "Closest to the switch"
+  ],
+  "ex": "Layer 7 is the user-facing layer."
+ },
+ {
+  "q": "An engineer reviews web server logs and sees many \"404 Not Found\" responses for one missing page.\nWhich layer produced these responses?",
+  "correct": [
+   "Application"
+  ],
+  "wrong": [
+   "Transport",
+   "Network",
+   "Data link"
+  ],
+  "ex": "HTTP status codes are Layer 7."
+ },
+ {
+  "q": "Which of the following BEST describes an API call over HTTPS?",
+  "correct": [
+   "Layer 7 exchange"
+  ],
+  "wrong": [
+   "Layer 2 exchange",
+   "Layer 1 exchange",
+   "Layer 3 exchange"
+  ],
+  "ex": "APIs over HTTP(S) are application-level communication."
+ },
+ {
+  "q": "A web application firewall (WAF) blocks requests containing SQL injection strings.\nWhich OSI layer is the WAF inspecting?",
+  "correct": [
+   "Layer 7 application content"
+  ],
+  "wrong": [
+   "Layer 2 frames",
+   "Layer 3 packets",
+   "Layer 4 ports"
+  ],
+  "ex": "WAFs inspect application payloads."
+ },
+ {
+  "q": "Which of the following is an example of a Layer 7 attack?",
+  "correct": [
+   "SQL injection"
+  ],
+  "wrong": [
+   "MAC flooding",
+   "ARP poisoning",
+   "VLAN hopping"
+  ],
+  "ex": "SQL injection targets the application."
+ },
+ {
+  "q": "A DDoS attack sends millions of valid-looking HTTP GET requests to overload a website's login page.\nWhich type of attack is this?",
+  "correct": [
+   "An application-layer DDoS that exhausts web server resources"
+  ],
+  "wrong": [
+   "A Layer 2 MAC flooding attack against switches",
+   "A Layer 1 radio jamming attack on wireless",
+   "An ARP spoofing attack on the local subnet"
+  ],
+  "ex": "HTTP floods target Layer 7 resources."
+ },
+ {
+  "q": "Which of the following provides directory services at Layer 7?",
+  "correct": [
+   "LDAP"
+  ],
+  "wrong": [
+   "DHCP",
+   "SNMP",
+   "SMTP"
+  ],
+  "ex": "LDAP queries directory information."
+ },
+ {
+  "q": "A help desk user cannot sign in to an app that authenticates against Active Directory through LDAP. The network path and ports test fine.\nWhich of the following should be checked NEXT?",
+  "correct": [
+   "The LDAP directory service the app authenticates against"
+  ],
+  "wrong": [
+   "The cable pinout",
+   "The switch MAC table",
+   "The router's TTL"
+  ],
+  "ex": "With lower layers working, check the application service."
+ },
+ {
+  "q": "Which of the following are Layer 7 protocols used for voice and video calls? (Choose two.)",
+  "correct": [
+   "SIP",
+   "H.323"
+  ],
+  "wrong": [
+   "RTP over Layer 2",
+   "STP",
+   "ARP"
+  ],
+  "ex": "SIP and H.323 handle call signaling."
+ },
+ {
+  "q": "An engineer explains that HTTPS is HTTP running over TLS.\nWhich component is the Application layer protocol?",
+  "correct": [
+   "HTTP"
+  ],
+  "wrong": [
+   "TLS record",
+   "TCP segment",
+   "IP packet"
+  ],
+  "ex": "HTTP is the Layer 7 protocol carried inside TLS."
+ },
+ {
+  "q": "Which of the following BEST describes a Layer 7 load balancer compared with a Layer 4 load balancer?",
+  "correct": [
+   "A Layer 7 balancer can read application content, such as URLs and headers."
+  ],
+  "wrong": [
+   "A Layer 7 balancer makes decisions using only port numbers.",
+   "A Layer 7 balancer makes decisions using only MAC addresses.",
+   "A Layer 7 balancer makes decisions using only cable paths."
+  ],
+  "ex": "Layer 7 balancers can read URLs, cookies, and headers."
+ },
+ {
+  "q": "A security team wants logs showing which URLs users visited, not just IPs and ports.\nWhich of the following provides this information?",
+  "correct": [
+   "Web proxy logs"
+  ],
+  "wrong": [
+   "Switch MAC tables",
+   "Interface counters",
+   "Cable test reports"
+  ],
+  "ex": "Proxies log Layer 7 requests."
+ },
+ {
+  "q": "Which of the following is MOST likely seen only at Layer 7?",
+  "correct": [
+   "URL paths"
+  ],
+  "wrong": [
+   "MAC addresses",
+   "IP addresses",
+   "Port numbers"
+  ],
+  "ex": "URL paths are application data."
+ },
+ {
+  "q": "A remote user's RDP session connects, but the desktop shows \"The remote computer requires Network Level Authentication.\"\nWhich layer generated this message?",
+  "correct": [
+   "Application"
+  ],
+  "wrong": [
+   "Data link",
+   "Network",
+   "Physical"
+  ],
+  "ex": "RDP authentication messages are Layer 7."
+ },
+ {
+  "q": "Which of the following statements BEST describes the OSI Application layer compared with user applications?",
+  "correct": [
+   "It provides services that applications use; it is not the application itself."
+  ],
+  "wrong": [
+   "It is the user application itself, such as the web browser.",
+   "It is the NIC driver software installed on the host.",
+   "It is the network cable that connects the host to a switch."
+  ],
+  "ex": "Layer 7 provides services that apps use, such as HTTP."
+ },
+ {
+  "q": "A technician uses \"nslookup example.com\" and receives \"Non-existent domain.\"\nWhich of the following does this indicate?",
+  "correct": [
+   "The DNS server has no record for that domain name."
+  ],
+  "wrong": [
+   "The cable is bad.",
+   "The switch is down.",
+   "The TTL expired."
+  ],
+  "ex": "NXDOMAIN means the name does not exist in DNS."
+ },
+ {
+  "q": "Which of the following protocols is used to synchronize device clocks?",
+  "correct": [
+   "NTP"
+  ],
+  "wrong": [
+   "SNMP",
+   "SMTP",
+   "SMB"
+  ],
+  "ex": "NTP synchronizes time."
+ },
+ {
+  "q": "Users' logs show different times on each server, which makes incident timelines confusing.\nWhich Layer 7 protocol should be configured?",
+  "correct": [
+   "NTP"
+  ],
+  "wrong": [
+   "FTP",
+   "TFTP",
+   "LDAP"
+  ],
+  "ex": "NTP keeps clocks consistent."
+ },
+ {
+  "q": "Which of the following statements BEST describes a Layer 7 firewall rule?",
+  "correct": [
+   "It allows or blocks traffic based on the application or its content."
+  ],
+  "wrong": [
+   "It blocks traffic based only on the source MAC address.",
+   "It blocks traffic based only on the type of cable used.",
+   "It blocks traffic based only on the VLAN tag in the frame."
+  ],
+  "ex": "Application rules match app identity or content."
+ },
+ {
+  "q": "A network technician is matching tools to layers. They need tools that test Layer 7 directly.\nWhich of the following test the Application layer? (Choose two.)",
+  "correct": [
+   "curl to a URL",
+   "nslookup"
+  ],
+  "wrong": [
+   "Cable tester",
+   "Toner probe",
+   "Loopback plug"
+  ],
+  "ex": "curl and nslookup test application services."
+ },
+ {
+  "q": "A curl request to an internal API returns \"401 Unauthorized.\"\nWhich of the following is MOST likely the cause?",
+  "correct": [
+   "The request did not include valid credentials or a token."
+  ],
+  "wrong": [
+   "A patch cable between the client and server is bad.",
+   "The client is assigned to the wrong VLAN.",
+   "There is a duplex mismatch on the server's port."
+  ],
+  "ex": "401 is an HTTP authentication error."
+ },
+ {
+  "q": "Which of the following status code classes indicates a server-side web error?",
+  "correct": [
+   "5xx"
+  ],
+  "wrong": [
+   "2xx",
+   "3xx",
+   "1xx"
+  ],
+  "ex": "5xx codes are server errors; 4xx are client errors."
+ },
+ {
+  "q": "A web page redirects permanently from HTTP to HTTPS with status code 301.\nWhich of the following does this code mean?",
+  "correct": [
+   "Moved permanently"
+  ],
+  "wrong": [
+   "Internal server error",
+   "Page not found",
+   "Unauthorized request"
+  ],
+  "ex": "301 is a permanent redirect."
+ },
+ {
+  "q": "Which of the following file-sharing protocols is used by Windows at Layer 7?",
+  "correct": [
+   "SMB"
+  ],
+  "wrong": [
+   "SIP",
+   "SNMP",
+   "SMTP"
+  ],
+  "ex": "Server Message Block shares files and printers."
+ },
+ {
+  "q": "A troubleshooting checklist asks \"Does the application respond correctly?\" as its last item after checking cables, IP, and ports.\nWhich layer does this item test?",
+  "correct": [
+   "Layer 7"
+  ],
+  "wrong": [
+   "Layer 1",
+   "Layer 2",
+   "Layer 3"
+  ],
+  "ex": "The final check is the application itself."
+ },
+ {
+  "q": "Which OSI layer is \"Layer 7\"?",
+  "correct": [
+   "Application"
+  ],
+  "wrong": [
+   "Presentation",
+   "Session",
+   "Transport"
+  ],
+  "ex": "Layer 7 is Application."
+ },
+ {
+  "q": "A company deploys an email security gateway that scans attachments and blocks phishing links.\nWhich OSI layer does the gateway primarily operate at?",
+  "correct": [
+   "Application"
+  ],
+  "wrong": [
+   "Physical",
+   "Data link",
+   "Network"
+  ],
+  "ex": "Content filtering of email is a Layer 7 function."
+ },
+ {
+  "q": "An analyst is choosing controls that inspect Application layer traffic.\nWhich of the following inspect Layer 7? (Choose two.)",
+  "correct": [
+   "WAF",
+   "NGFW"
+  ],
+  "wrong": [
+   "Unmanaged switch",
+   "Ethernet hub",
+   "Fiber patch panel"
+  ],
+  "ex": "WAFs and NGFWs perform application inspection."
+ },
+ {
+  "q": "Which of the following is MOST likely an Application layer problem?",
+  "correct": [
+   "An expired TLS certificate"
+  ],
+  "wrong": [
+   "A broken RJ45",
+   "A duplex mismatch",
+   "A duplicate MAC"
+  ],
+  "ex": "Certificate warnings arise in the application session."
+ },
+ {
+  "q": "A network administrator wants to monitor which applications use the most bandwidth, such as video streaming and cloud backup, regardless of port.\nWhich of the following provides this visibility?",
+  "correct": [
+   "Application-aware monitoring"
+  ],
+  "wrong": [
+   "Interface error counters on switches",
+   "Cable certification test reports",
+   "Static ARP table entries"
+  ],
+  "ex": "Application identification works at Layer 7."
+ }
+]

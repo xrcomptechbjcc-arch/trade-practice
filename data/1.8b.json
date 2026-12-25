@@ -1,0 +1,613 @@
+[
+ {
+  "q": "Which of the following statements BEST describes VXLAN?",
+  "correct": [
+   "VXLAN wraps Layer 2 Ethernet frames inside UDP packets that travel over an IP network."
+  ],
+  "wrong": [
+   "VXLAN wraps Layer 3 packets inside Ethernet frames on a single switch.",
+   "VXLAN carries wireless frames over fiber links between buildings.",
+   "VXLAN tunnels DNS queries inside HTTPS sessions to resolvers."
+  ],
+  "ex": "VXLAN encapsulates Ethernet frames in UDP to extend Layer 2 over Layer 3 networks."
+ },
+ {
+  "q": "Which of the following UDP ports does VXLAN use by default?",
+  "correct": [
+   "4789"
+  ],
+  "wrong": [
+   "4500",
+   "5060",
+   "1701"
+  ],
+  "ex": "IANA assigned UDP 4789 to VXLAN."
+ },
+ {
+  "q": "How many bits is the VXLAN Network Identifier (VNI)?",
+  "correct": [
+   "24"
+  ],
+  "wrong": [
+   "12",
+   "16",
+   "32"
+  ],
+  "ex": "The 24-bit VNI supports about 16 million segments."
+ },
+ {
+  "q": "A data center architect compares VXLAN with traditional VLANs.\nWhich of the following are advantages of VXLAN? (Choose two.)",
+  "correct": [
+   "~16 million segments",
+   "L2 across L3 fabric"
+  ],
+  "wrong": [
+   "Smaller frame overhead",
+   "No IP underlay needed",
+   "Works without UDP"
+  ],
+  "ex": "VXLAN scales far beyond 4,094 VLANs and stretches Layer 2 over routed networks."
+ },
+ {
+  "q": "Which of the following devices encapsulates and decapsulates VXLAN traffic?",
+  "correct": [
+   "A VTEP"
+  ],
+  "wrong": [
+   "A DHCP relay",
+   "A DNS resolver",
+   "A patch panel"
+  ],
+  "ex": "VXLAN Tunnel Endpoints add and remove VXLAN headers."
+ },
+ {
+  "q": "A cloud provider runs out of VLAN IDs while isolating thousands of tenants.\nWhich technology BEST solves this limitation?",
+  "correct": [
+   "VXLAN"
+  ],
+  "wrong": [
+   "802.1Q only",
+   "Spanning tree",
+   "Port mirroring"
+  ],
+  "ex": "VXLAN's 24-bit VNI provides millions of segment IDs."
+ },
+ {
+  "q": "A company needs VMs in two data centers to remain in the same Layer 2 segment for live migration, connected over a routed IP network.\nWhich of the following is BEST?",
+  "correct": [
+   "VXLAN for DCI"
+  ],
+  "wrong": [
+   "Single flat VLAN via STP",
+   "NAT between sites",
+   "APIPA on the VMs"
+  ],
+  "ex": "VXLAN extends Layer 2 over Layer 3 for data center interconnect."
+ },
+ {
+  "q": "Which of the following statements BEST describes Data Center Interconnect (DCI)?",
+  "correct": [
+   "DCI provides the links that connect two or more data centers together."
+  ],
+  "wrong": [
+   "DCI is the set of patch cables used inside a single rack.",
+   "DCI provides Wi-Fi coverage for staff working in a data center.",
+   "DCI copies DNS zones between servers in one location."
+  ],
+  "ex": "DCI connects multiple data centers for replication and mobility."
+ },
+ {
+  "q": "Which of the following MTU considerations applies to VXLAN?",
+  "correct": [
+   "The underlay needs a larger MTU to fit the extra headers."
+  ],
+  "wrong": [
+   "The underlay needs a smaller MTU",
+   "MTU does not matter",
+   "Only 576-byte frames work"
+  ],
+  "ex": "VXLAN adds about 50 bytes of overhead; underlay MTU should be increased."
+ },
+ {
+  "q": "After deploying VXLAN, large packets between VMs fail while small pings work.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Underlay MTU too small"
+  ],
+  "wrong": [
+   "The VNI value is too large",
+   "DNS is misconfigured",
+   "DHCP lease failure on VMs"
+  ],
+  "ex": "Encapsulation overhead exceeds the underlay MTU."
+ },
+ {
+  "q": "A network engineer prepares an underlay for VXLAN.\nWhich of the following should be configured? (Choose two.)",
+  "correct": [
+   "MTU 1550 or larger",
+   "IP routing between VTEPs"
+  ],
+  "wrong": [
+   "Disable routing on the spines",
+   "Spanning tree on all links",
+   "Block UDP 4789 at the leaves"
+  ],
+  "ex": "VTEPs need IP reachability and enough MTU for encapsulation."
+ },
+ {
+  "q": "Which of the following control-plane protocols is commonly used with VXLAN to distribute MAC and IP reachability?",
+  "correct": [
+   "BGP EVPN"
+  ],
+  "wrong": [
+   "RIPv1",
+   "STP",
+   "ARP only"
+  ],
+  "ex": "EVPN uses BGP to advertise endpoint information."
+ },
+ {
+  "q": "A VXLAN fabric relies on flood-and-learn, and broadcast traffic is high.\nWhich of the following would MOST reduce flooding?",
+  "correct": [
+   "EVPN control plane"
+  ],
+  "wrong": [
+   "Disable the VTEPs",
+   "Larger VLAN broadcast domains",
+   "Spanning tree on the overlay"
+  ],
+  "ex": "EVPN distributes MAC/IP info, reducing flooding."
+ },
+ {
+  "q": "Which of the following does VXLAN carry inside its UDP payload?",
+  "correct": [
+   "Full Ethernet frame"
+  ],
+  "wrong": [
+   "Only the IP payload",
+   "Only DNS messages",
+   "Only ARP reply messages"
+  ],
+  "ex": "VXLAN encapsulates entire Layer 2 frames."
+ },
+ {
+  "q": "Which of the following statements BEST describes the underlay in a VXLAN design?",
+  "correct": [
+   "It is the routed IP network that carries the VXLAN tunnels between VTEPs."
+  ],
+  "wrong": [
+   "It is the set of virtual Layer 2 segments that tenants use.",
+   "It is the set of tenant applications running on the VMs.",
+   "It is the table that maps each VNI to a local VLAN ID."
+  ],
+  "ex": "The routed IP fabric is the underlay."
+ },
+ {
+  "q": "Which of the following statements BEST describes the overlay in a VXLAN design?",
+  "correct": [
+   "It is the virtual Layer 2 networks that ride on top of the IP fabric."
+  ],
+  "wrong": [
+   "It is the physical cabling that connects leaf and spine switches.",
+   "It is the routed IP fabric that carries traffic between VTEPs.",
+   "It is the spine switch hardware that forwards underlay packets."
+  ],
+  "ex": "VXLAN segments form the overlay."
+ },
+ {
+  "q": "A student matches VXLAN terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "VNI – segment ID",
+   "VTEP – endpoint"
+  ],
+  "wrong": [
+   "VNI – UDP port number",
+   "VTEP – DNS server role",
+   "VNI – 12-bit VLAN tag"
+  ],
+  "ex": "VNIs identify segments; VTEPs encapsulate traffic."
+ },
+ {
+  "q": "A firewall between two data centers blocks UDP 4789. VXLAN DCI stops working.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Allow UDP 4789 to VTEPs"
+  ],
+  "wrong": [
+   "Allow TCP 4789 from anywhere",
+   "Allow UDP 53 between the VTEPs",
+   "Allow TCP 179 between the VTEPs"
+  ],
+  "ex": "VXLAN uses UDP 4789."
+ },
+ {
+  "q": "Which of the following is the maximum number of VLAN IDs available with 802.1Q?",
+  "correct": [
+   "4,094"
+  ],
+  "wrong": [
+   "16 million",
+   "256",
+   "65,536"
+  ],
+  "ex": "12-bit VLAN IDs allow 4,094 usable values."
+ },
+ {
+  "q": "A data center wants a routed spine-leaf underlay with no spanning tree, but tenants still need Layer 2 adjacency across racks.\nWhich of the following is BEST?",
+  "correct": [
+   "VXLAN overlay"
+  ],
+  "wrong": [
+   "One huge VLAN with STP",
+   "Disable routing",
+   "Use hubs"
+  ],
+  "ex": "VXLAN delivers L2 segments over a routed fabric."
+ },
+ {
+  "q": "Which of the following is MOST likely a VTEP?",
+  "correct": [
+   "Leaf or hypervisor"
+  ],
+  "wrong": [
+   "Spine switch only",
+   "Fiber patch panel",
+   "Wireless client NIC"
+  ],
+  "ex": "VTEPs run on leaf switches or virtual switches."
+ },
+ {
+  "q": "A network architect evaluates stretching Layer 2 between data centers.\nWhich of the following are risks? (Choose two.)",
+  "correct": [
+   "Bigger failure domain",
+   "Broadcast across sites"
+  ],
+  "wrong": [
+   "Fewer VLAN IDs available",
+   "No IP addressing needed",
+   "Reduced encapsulation overhead"
+  ],
+  "ex": "Stretched L2 can spread broadcast storms and failures."
+ },
+ {
+  "q": "An engineer captures packets on the underlay and sees outer IP/UDP headers with destination port 4789.\nWhich of the following is MOST likely inside?",
+  "correct": [
+   "An Ethernet frame"
+  ],
+  "wrong": [
+   "A DNS query",
+   "A TLS record",
+   "An ARP cache"
+  ],
+  "ex": "UDP 4789 carries VXLAN-encapsulated frames."
+ },
+ {
+  "q": "Which of the following does EVPN stand for?",
+  "correct": [
+   "Ethernet VPN"
+  ],
+  "wrong": [
+   "Encrypted VPN",
+   "External VPN",
+   "Enterprise VLAN"
+  ],
+  "ex": "EVPN is a BGP-based control plane for Ethernet services."
+ },
+ {
+  "q": "A VM moves from rack 1 to rack 5 in a VXLAN fabric and keeps the same IP and gateway.\nWhich feature commonly enables a consistent gateway on every leaf?",
+  "correct": [
+   "An anycast gateway"
+  ],
+  "wrong": [
+   "A DHCP relay",
+   "An STP root",
+   "A static ARP entry"
+  ],
+  "ex": "Each leaf hosts the same gateway IP/MAC."
+ },
+ {
+  "q": "Which of the following is the approximate VXLAN encapsulation overhead?",
+  "correct": [
+   "50 bytes"
+  ],
+  "wrong": [
+   "4 bytes",
+   "1,500 bytes",
+   "9,000 bytes"
+  ],
+  "ex": "Outer Ethernet, IP, UDP, and VXLAN headers add ~50 bytes."
+ },
+ {
+  "q": "An engineer troubleshoots VXLAN connectivity between two VTEPs.\nWhich should be checked? (Choose two.)",
+  "correct": [
+   "VTEP reachability",
+   "VNI mapping"
+  ],
+  "wrong": [
+   "DNS TTL on the servers",
+   "NTP stratum on the leaves",
+   "SNMP community on spines"
+  ],
+  "ex": "VTEPs must reach each other and map VLANs to the same VNI."
+ },
+ {
+  "q": "Two hosts in the same VNI on different VTEPs can't communicate, though VTEPs ping each other.\nWhich of the following is MOST likely misconfigured?",
+  "correct": [
+   "The VLAN-to-VNI mapping on one VTEP"
+  ],
+  "wrong": [
+   "Physical cabling",
+   "DNS settings",
+   "NTP settings"
+  ],
+  "ex": "Mismatched mappings place hosts in different segments."
+ },
+ {
+  "q": "Which of the following describes VXLAN as a technology for \"Layer 2 encapsulation\"?",
+  "correct": [
+   "Ethernet in IP/UDP"
+  ],
+  "wrong": [
+   "IP packets in Wi-Fi frames",
+   "DNS messages in HTTP",
+   "TCP segments in ICMP"
+  ],
+  "ex": "VXLAN wraps L2 frames for transport over L3."
+ },
+ {
+  "q": "A company must connect three data centers so applications can fail over without changing IP addresses.\nWhich of the following technologies is MOST appropriate?",
+  "correct": [
+   "VXLAN EVPN"
+  ],
+  "wrong": [
+   "APIPA on all hosts",
+   "Static NAT at each site",
+   "RIPv1 between sites"
+  ],
+  "ex": "VXLAN EVPN supports multi-site Layer 2 extension."
+ },
+ {
+  "q": "Which of the following is MOST closely compared to a VLAN ID in VXLAN?",
+  "correct": [
+   "VNI"
+  ],
+  "wrong": [
+   "VTEP",
+   "UDP port",
+   "TTL"
+  ],
+  "ex": "The VNI identifies the segment like a VLAN ID."
+ },
+ {
+  "q": "A student lists VXLAN facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Uses UDP 4789",
+   "24-bit segment ID"
+  ],
+  "wrong": [
+   "Uses TCP 4789",
+   "12-bit segment ID",
+   "Needs no underlay"
+  ],
+  "ex": "VXLAN uses UDP 4789 and a 24-bit VNI."
+ },
+ {
+  "q": "An admin sees a VXLAN deployment using multicast in the underlay to handle BUM traffic.\nWhat does \"BUM\" traffic refer to?",
+  "correct": [
+   "Broadcast, unknown unicast, and multicast traffic"
+  ],
+  "wrong": [
+   "Bandwidth, uptime, and MTU",
+   "Backup, update, and monitor",
+   "Bridge, uplink, and mesh"
+  ],
+  "ex": "BUM traffic must be replicated to all VTEPs in a segment."
+ },
+ {
+  "q": "Which of the following methods can replicate BUM traffic in VXLAN without underlay multicast?",
+  "correct": [
+   "Head-end replication"
+  ],
+  "wrong": [
+   "DHCP relay on VTEPs",
+   "DNS forwarding on VTEPs",
+   "Port security on leaves"
+  ],
+  "ex": "The source VTEP sends copies to each remote VTEP."
+ },
+ {
+  "q": "An underlay network doesn't support multicast, but VXLAN segments need BUM handling.\nWhich of the following is BEST?",
+  "correct": [
+   "Head-end replication"
+  ],
+  "wrong": [
+   "Disable VXLAN on leaves",
+   "Use STP on the underlay",
+   "Increase MTU only"
+  ],
+  "ex": "Ingress replication avoids multicast dependence."
+ },
+ {
+  "q": "A data center engineer designs a VXLAN fabric.\nWhich components are typically included? (Choose two.)",
+  "correct": [
+   "Spine-leaf IP underlay",
+   "BGP EVPN control plane"
+  ],
+  "wrong": [
+   "Spanning tree everywhere",
+   "Single flat VLAN",
+   "Hub-based access"
+  ],
+  "ex": "Routed spine-leaf with EVPN is a common design."
+ },
+ {
+  "q": "Which of the following does VXLAN help a cloud provider achieve for tenants?",
+  "correct": [
+   "Isolated Layer 2 segments for thousands of tenants at scale"
+  ],
+  "wrong": [
+   "A shared broadcast domain for every tenant",
+   "Public IP addresses for every tenant VM",
+   "No routing needed anywhere in the network"
+  ],
+  "ex": "Millions of isolated segments support multitenancy."
+ },
+ {
+  "q": "A VXLAN tunnel runs across a WAN link with a 1,500-byte MTU, and the VMs use 1,500-byte MTUs.\nWhich of the following will MOST likely occur?",
+  "correct": [
+   "Packets will be fragmented or dropped because of the added headers."
+  ],
+  "wrong": [
+   "File transfers will become faster across the WAN.",
+   "Smaller frames will be sent without any change.",
+   "The VTEPs will stop advertising their VNIs."
+  ],
+  "ex": "Encapsulated frames exceed 1,500 bytes."
+ },
+ {
+  "q": "Which of the following is MOST likely the transport protocol used by VXLAN?",
+  "correct": [
+   "UDP"
+  ],
+  "wrong": [
+   "TCP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "VXLAN uses UDP."
+ },
+ {
+  "q": "An engineer compares VXLAN to GRE.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "VXLAN carries L2 frames",
+   "VXLAN uses UDP 4789"
+  ],
+  "wrong": [
+   "GRE uses UDP 4789",
+   "VXLAN uses IP protocol 47",
+   "GRE has 24-bit VNIs"
+  ],
+  "ex": "VXLAN is UDP-based L2 encapsulation; GRE is IP protocol 47."
+ },
+ {
+  "q": "A security team asks whether VXLAN traffic between data centers is encrypted by default.\nWhich answer is CORRECT?",
+  "correct": [
+   "No; add IPsec or MACsec if encryption is required."
+  ],
+  "wrong": [
+   "Yes, VXLAN is always encrypted",
+   "Yes, UDP 4789 encrypts it",
+   "Yes, VNIs encrypt traffic"
+  ],
+  "ex": "VXLAN has no built-in encryption."
+ },
+ {
+  "q": "Which of the following BEST explains why VXLAN uses UDP?",
+  "correct": [
+   "The UDP source port varies, which lets the underlay hash flows across ECMP paths."
+  ],
+  "wrong": [
+   "UDP guarantees packet delivery",
+   "UDP encrypts tenant traffic",
+   "UDP removes outer headers"
+  ],
+  "ex": "UDP source ports vary per flow, helping load balance across paths."
+ },
+ {
+  "q": "A leaf switch maps VLAN 100 to VNI 10100. Another leaf maps VLAN 100 to VNI 20100.\nWhich of the following will happen to hosts in VLAN 100 on each leaf?",
+  "correct": [
+   "The hosts end up in different segments"
+  ],
+  "wrong": [
+   "They share one segment",
+   "They lose all IP addresses",
+   "They join VLAN 1"
+  ],
+  "ex": "The VNI defines the overlay segment."
+ },
+ {
+  "q": "A network engineer documents DCI options.\nWhich technologies can extend networks between data centers? (Choose two.)",
+  "correct": [
+   "VXLAN EVPN",
+   "Dark fiber"
+  ],
+  "wrong": [
+   "APIPA on both sides",
+   "SNMP traps between sites",
+   "DHCP relay between sites"
+  ],
+  "ex": "Overlay and dedicated links are common DCI methods."
+ },
+ {
+  "q": "Which of the following BEST describes \"multi-site\" VXLAN?",
+  "correct": [
+   "VXLAN across DCs"
+  ],
+  "wrong": [
+   "VXLAN in one rack only",
+   "VXLAN carried over Wi-Fi",
+   "VXLAN without any VTEPs"
+  ],
+  "ex": "Multi-site designs interconnect fabrics."
+ },
+ {
+  "q": "An engineer needs to verify VNI-to-VTEP mappings on a leaf switch.\nWhich of the following outputs is MOST useful?",
+  "correct": [
+   "NVE peer/VNI table"
+  ],
+  "wrong": [
+   "DHCP binding table",
+   "DNS resolver cache",
+   "ARP table on a host PC"
+  ],
+  "ex": "NVE/VXLAN commands show peers and VNIs."
+ },
+ {
+  "q": "Which of the following statements BEST describes an NVE interface on a switch?",
+  "correct": [
+   "It is the logical interface that sources and terminates VXLAN tunnels."
+  ],
+  "wrong": [
+   "It is the console port used for local management of the switch.",
+   "It is a PoE-enabled access port that powers phones and APs.",
+   "It is the out-of-band management port for remote access."
+  ],
+  "ex": "The Network Virtualization Edge interface sources VXLAN tunnels."
+ },
+ {
+  "q": "A student summarizes VXLAN's exam-relevant uses.\nWhich uses are correct? (Choose two.)",
+  "correct": [
+   "DC interconnect",
+   "L2 encapsulation"
+  ],
+  "wrong": [
+   "Email delivery between sites",
+   "Wireless client roaming",
+   "Time synchronization"
+  ],
+  "ex": "VXLAN is used for DCI and L2 encapsulation over L3."
+ },
+ {
+  "q": "A junior technician reads a design document that says the data center uses \"VLAN 30 mapped to VNI 10030 across all leaves.\"\nWhich of the following BEST explains what this means?",
+  "correct": [
+   "VLAN 30 joins overlay 10030"
+  ],
+  "wrong": [
+   "VLAN 30 uses UDP port 10030",
+   "VLAN 30 is blocked by STP",
+   "VLAN 30 gets public IPs"
+  ],
+  "ex": "Local VLAN 30 traffic is placed into VXLAN segment 10030 everywhere."
+ },
+ {
+  "q": "A technician is asked which statements about VXLAN on the exam are TRUE.\nWhich of the following are correct? (Choose two.)",
+  "correct": [
+   "Wraps Ethernet frames",
+   "Used for DCI"
+  ],
+  "wrong": [
+   "Encrypts all tenant traffic",
+   "Needs no IP underlay",
+   "Limited to 4,094 VNIs"
+  ],
+  "ex": "VXLAN wraps L2 frames over L3 and supports DCI; it doesn't encrypt."
+ }
+]

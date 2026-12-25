@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following transceiver form factors is commonly used for 1 Gbps fiber or copper modules?",
+  "correct": [
+   "SFP"
+  ],
+  "wrong": [
+   "QSFP28",
+   "QSFP+",
+   "CFP2"
+  ],
+  "ex": "Small form-factor pluggable (SFP) modules typically support 1 Gbps."
+ },
+ {
+  "q": "Which of the following transceivers is MOST commonly used for 10 Gbps links?",
+  "correct": [
+   "SFP+"
+  ],
+  "wrong": [
+   "SFP",
+   "GBIC",
+   "QSFP28"
+  ],
+  "ex": "SFP+ supports 10 Gbps in the same size as SFP."
+ },
+ {
+  "q": "Which of the following transceivers supports 40 Gbps using four lanes?",
+  "correct": [
+   "QSFP+"
+  ],
+  "wrong": [
+   "SFP",
+   "SFP+",
+   "SFP28"
+  ],
+  "ex": "Quad SFP+ combines four 10 Gbps lanes for 40 Gbps."
+ },
+ {
+  "q": "Which of the following transceivers is commonly used for 100 Gbps links?",
+  "correct": [
+   "QSFP28"
+  ],
+  "wrong": [
+   "SFP+",
+   "QSFP+",
+   "SFP28"
+  ],
+  "ex": "QSFP28 uses four 25 Gbps lanes for 100 Gbps."
+ },
+ {
+  "q": "A data center engineer matches transceivers to speeds.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "SFP28 – 25G",
+   "QSFP28 – 100G"
+  ],
+  "wrong": [
+   "SFP – 40 Gbps",
+   "QSFP+ – 1 Gbps",
+   "SFP+ – 100 Gbps max"
+  ],
+  "ex": "SFP28 is 25 Gbps; QSFP28 is 100 Gbps."
+ },
+ {
+  "q": "A technician inserts an SFP+ multimode SR module into a switch and connects single-mode fiber. The link stays down.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Module and fiber mismatch"
+  ],
+  "wrong": [
+   "Wrong VLAN on the port",
+   "Module needs a reboot",
+   "Duplex set to half on port"
+  ],
+  "ex": "SR optics require multimode fiber; single-mode needs LR modules."
+ },
+ {
+  "q": "Two switches 20 km apart need a 10 Gbps link over single-mode fiber.\nWhich of the following modules is MOST appropriate?",
+  "correct": [
+   "10GBASE-ER/ZR SFP+"
+  ],
+  "wrong": [
+   "10GBASE-SR SFP+",
+   "1000BASE-T SFP",
+   "10GBASE-T copper SFP+"
+  ],
+  "ex": "ER/ZR optics reach tens of kilometers; LR reaches about 10 km."
+ },
+ {
+  "q": "Which of the following statements BEST describes a hot-swappable transceiver?",
+  "correct": [
+   "It can be inserted or removed while the switch stays powered on and running."
+  ],
+  "wrong": [
+   "It requires a full reboot of the switch before it will work.",
+   "It is soldered directly to the switch's main circuit board.",
+   "It requires the switch to be powered off before replacement."
+  ],
+  "ex": "SFP modules can be inserted and removed while powered."
+ },
+ {
+  "q": "A network engineer chooses optics for a switch uplink.\nWhich factors must match on both ends? (Choose two.)",
+  "correct": [
+   "Wavelength/standard",
+   "Fiber type"
+  ],
+  "wrong": [
+   "Switch vendor and model",
+   "VLAN name on each port",
+   "Hostname of each switch"
+  ],
+  "ex": "Optics must use the same standard/wavelength and fiber type."
+ },
+ {
+  "q": "Which of the following statements BEST describes a BiDi (bidirectional) optical module?",
+  "correct": [
+   "It sends and receives on one fiber strand using two different wavelengths."
+  ],
+  "wrong": [
+   "It uses two fiber strands that carry the same single wavelength.",
+   "It is a copper cable that has fiber connectors on each end.",
+   "It sends signals through open air between two buildings."
+  ],
+  "ex": "BiDi optics send and receive on different wavelengths over one fiber."
+ },
+ {
+  "q": "A campus has limited spare fiber strands between buildings and needs another 10 Gbps link.\nWhich of the following options is BEST?",
+  "correct": [
+   "BiDi optics on one strand"
+  ],
+  "wrong": [
+   "Multimode SR on two strands",
+   "Copper SFP over fiber",
+   "Wireless AP bridge"
+  ],
+  "ex": "BiDi uses one strand per link."
+ },
+ {
+  "q": "Which of the following is a primary use of Fibre Channel?",
+  "correct": [
+   "Storage area networks"
+  ],
+  "wrong": [
+   "Wireless backhaul links",
+   "VoIP call signaling",
+   "Internet web hosting"
+  ],
+  "ex": "Fibre Channel connects servers to storage in SANs."
+ },
+ {
+  "q": "Which of the following devices connects a server to a Fibre Channel SAN?",
+  "correct": [
+   "Host bus adapter"
+  ],
+  "wrong": [
+   "Wireless NIC",
+   "Cable modem",
+   "Converged media converter"
+  ],
+  "ex": "An HBA provides FC connectivity."
+ },
+ {
+  "q": "A storage team needs dedicated, lossless, low-latency connections between servers and a disk array.\nWhich of the following technologies is BEST suited?",
+  "correct": [
+   "Fibre Channel"
+  ],
+  "wrong": [
+   "802.11ax Wi-Fi",
+   "DSL",
+   "Coax cable"
+  ],
+  "ex": "FC is purpose-built for SAN storage traffic."
+ },
+ {
+  "q": "A student compares Fibre Channel and iSCSI.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "FC uses dedicated fabric",
+   "iSCSI runs over IP"
+  ],
+  "wrong": [
+   "FC runs over Wi-Fi links",
+   "iSCSI requires FC switches",
+   "Both rely only on UDP"
+  ],
+  "ex": "FC uses its own fabric; iSCSI encapsulates SCSI in TCP/IP."
+ },
+ {
+  "q": "Which of the following technologies carries Fibre Channel frames over Ethernet?",
+  "correct": [
+   "FCoE"
+  ],
+  "wrong": [
+   "iSCSI",
+   "NFS",
+   "SMB"
+  ],
+  "ex": "Fibre Channel over Ethernet uses lossless Ethernet."
+ },
+ {
+  "q": "A data center wants to converge storage and data networks onto the same 10/25 Gbps Ethernet switches while keeping FC semantics.\nWhich of the following is BEST?",
+  "correct": [
+   "FCoE with DCB"
+  ],
+  "wrong": [
+   "iSCSI over Wi-Fi",
+   "SMB over DSL",
+   "NFS over coax"
+  ],
+  "ex": "FCoE runs FC over Ethernet with Data Center Bridging."
+ },
+ {
+  "q": "Which of the following is MOST likely displayed by \"show interfaces transceiver\" on a switch?",
+  "correct": [
+   "Optic power levels"
+  ],
+  "wrong": [
+   "DHCP lease bindings",
+   "DNS resolver cache",
+   "ARP table entries on VLAN"
+  ],
+  "ex": "Digital optical monitoring shows Tx/Rx power and temperature."
+ },
+ {
+  "q": "A fiber link flaps, and the switch reports receive power of -25 dBm on an SFP rated for -14 to 0 dBm.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Excess fiber loss"
+  ],
+  "wrong": [
+   "Wrong VLAN on the port",
+   "A duplex mismatch",
+   "A DHCP failure"
+  ],
+  "ex": "Received power is too low; check connectors and fiber."
+ },
+ {
+  "q": "Which of the following statements BEST describes what DDM/DOM on an SFP provides?",
+  "correct": [
+   "It reports live optic readings such as temperature and power."
+  ],
+  "wrong": [
+   "It encrypts all traffic sent across the fiber link between switches.",
+   "It supplies Power over Ethernet to devices connected through the module.",
+   "It automatically assigns VLANs to the port based on the module type."
+  ],
+  "ex": "Digital diagnostics monitor power, temperature, and voltage."
+ },
+ {
+  "q": "A technician troubleshoots a fiber link that won't come up.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "Tx/Rx polarity",
+   "Compatible optics"
+  ],
+  "wrong": [
+   "DNS records for switches",
+   "DHCP scope on the VLAN",
+   "SNMP community string"
+  ],
+  "ex": "Polarity and optics compatibility are common issues."
+ },
+ {
+  "q": "A new fiber link shows no light received at either end. Both modules are correct and clean.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Tx and Rx are reversed"
+  ],
+  "wrong": [
+   "A VLAN mismatch on the trunk",
+   "A wrong IP address",
+   "A DNS failure"
+  ],
+  "ex": "Swapping strands fixes polarity issues."
+ },
+ {
+  "q": "Which of the following copper SFP modules allows an SFP port to accept an RJ45 cable?",
+  "correct": [
+   "1000BASE-T SFP"
+  ],
+  "wrong": [
+   "10GBASE-LR SFP+",
+   "QSFP28 SR4",
+   "BiDi LX module"
+  ],
+  "ex": "Copper SFPs convert SFP ports to RJ45."
+ },
+ {
+  "q": "A switch has only SFP ports, but a new device has an RJ45 Ethernet port 20 m away.\nWhich of the following is BEST?",
+  "correct": [
+   "Copper RJ45 SFP"
+  ],
+  "wrong": [
+   "QSFP+ breakout cable",
+   "Single-mode LR module",
+   "FC host bus adapter"
+  ],
+  "ex": "A 1000BASE-T SFP provides an RJ45 interface."
+ },
+ {
+  "q": "Which of the following statements BEST describes a QSFP breakout cable?",
+  "correct": [
+   "It splits one high-speed QSFP port into four separate lower-speed links."
+  ],
+  "wrong": [
+   "It combines four separate ports into one single physical link.",
+   "It converts a copper Ethernet link into a Wi-Fi connection.",
+   "It converts a fiber connection into a coaxial cable link."
+  ],
+  "ex": "QSFP+ 40G can break out into four 10G connections."
+ },
+ {
+  "q": "A 40 Gbps QSFP+ port must connect to four servers with 10 Gbps SFP+ NICs.\nWhich of the following is BEST?",
+  "correct": [
+   "QSFP+ breakout cable"
+  ],
+  "wrong": [
+   "Four separate QSFP28 optics",
+   "Single-mode LR SFP+ module",
+   "RJ45 patch cord to each server"
+  ],
+  "ex": "Breakout cables split one 40G port into four 10G links."
+ },
+ {
+  "q": "A network engineer selects modules for a leaf-spine fabric.\nWhich of the following are common choices? (Choose two.)",
+  "correct": [
+   "SFP28 for 25G servers",
+   "QSFP28 for uplinks"
+  ],
+  "wrong": [
+   "GBIC modules for 100G uplinks",
+   "SFP modules for 400G links",
+   "RJ11 cables for spine links"
+  ],
+  "ex": "25G server and 100G uplinks are typical."
+ },
+ {
+  "q": "Which of the following is an older, larger transceiver form factor replaced by SFP?",
+  "correct": [
+   "GBIC"
+  ],
+  "wrong": [
+   "QSFP28",
+   "SFP28",
+   "OSFP"
+  ],
+  "ex": "Gigabit interface converters preceded SFP."
+ },
+ {
+  "q": "A switch rejects a third-party SFP with an \"unsupported transceiver\" message.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The switch only accepts transceivers from its own vendor."
+  ],
+  "wrong": [
+   "The fiber patch is too short",
+   "The VLAN is wrong",
+   "The port has no IP"
+  ],
+  "ex": "Some vendors restrict non-approved optics."
+ },
+ {
+  "q": "Which of the following statements BEST describes the purpose of a media converter?",
+  "correct": [
+   "It converts signals between two media types, such as copper and fiber."
+  ],
+  "wrong": [
+   "It adds VLAN tags to frames that leave a trunk port.",
+   "It caches DNS answers for clients on the local network.",
+   "It splits PoE power between two powered devices."
+  ],
+  "ex": "Media converters bridge different media types."
+ },
+ {
+  "q": "An old switch with only RJ45 ports must connect to a fiber run.\nWhich of the following is BEST?",
+  "correct": [
+   "Media converter"
+  ],
+  "wrong": [
+   "Fiber patch panel",
+   "PoE midspan injector",
+   "Unmanaged Ethernet hub"
+  ],
+  "ex": "A media converter connects copper to fiber."
+ },
+ {
+  "q": "A student lists transceiver facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "SFP+ is 10G",
+   "QSFP+ is 40G"
+  ],
+  "wrong": [
+   "SFP supports 100 Gbps",
+   "QSFP28 supports 1G only",
+   "GBIC is the newest form"
+  ],
+  "ex": "SFP+ is 10G; QSFP+ is 40G."
+ },
+ {
+  "q": "Which of the following connector types is MOST commonly used on SFP fiber modules?",
+  "correct": [
+   "LC duplex"
+  ],
+  "wrong": [
+   "SC simplex only",
+   "BNC",
+   "F-type"
+  ],
+  "ex": "Most SFP optics use LC duplex connectors."
+ },
+ {
+  "q": "Which of the following connector types is commonly used with QSFP SR4 multimode optics?",
+  "correct": [
+   "MPO/MTP"
+  ],
+  "wrong": [
+   "LC duplex",
+   "RJ45",
+   "BNC"
+  ],
+  "ex": "SR4 uses parallel fibers on MPO connectors."
+ },
+ {
+  "q": "A 100G SR4 link uses eight fibers through an MPO trunk. The link fails after a new trunk is installed.\nWhich of the following should be checked?",
+  "correct": [
+   "MPO polarity type"
+  ],
+  "wrong": [
+   "DHCP option settings",
+   "Fiber jacket color",
+   "PoE budget on switch"
+  ],
+  "ex": "MPO polarity (A/B/C) must match."
+ },
+ {
+  "q": "Which of the following describes \"SR\" in 10GBASE-SR?",
+  "correct": [
+   "Short reach over multimode fiber"
+  ],
+  "wrong": [
+   "Single-mode long reach",
+   "Satellite relay",
+   "Shielded RJ45"
+  ],
+  "ex": "SR is short reach over multimode."
+ },
+ {
+  "q": "Which of the following statements BEST describes LR in 10GBASE-LR?",
+  "correct": [
+   "LR means long reach over single-mode fiber."
+  ],
+  "wrong": [
+   "LR means a low-rate copper link used for short patch cords.",
+   "LR means LAN relay mode used between two access switches.",
+   "LR means loop reduction mode that prevents switching loops."
+  ],
+  "ex": "LR reaches ~10 km over single-mode."
+ },
+ {
+  "q": "A firewall team documents data center optics.\nWhich optics use single-mode fiber? (Choose two.)",
+  "correct": [
+   "10GBASE-LR",
+   "100G-LR4"
+  ],
+  "wrong": [
+   "10GBASE-SR",
+   "40GBASE-SR4",
+   "1000BASE-SX"
+  ],
+  "ex": "LR and LR4 optics use single-mode fiber."
+ },
+ {
+  "q": "A technician must connect two switches 300 m apart in the same building with OM4 fiber at 10 Gbps.\nWhich module is BEST?",
+  "correct": [
+   "10GBASE-SR SFP+"
+  ],
+  "wrong": [
+   "10GBASE-LR SFP+",
+   "1000BASE-T SFP",
+   "QSFP28 LR4"
+  ],
+  "ex": "SR on OM4 supports up to ~400 m."
+ },
+ {
+  "q": "Which of the following statements BEST describes what SFP28 represents?",
+  "correct": [
+   "It is an SFP form factor that runs at 25 Gbps."
+  ],
+  "wrong": [
+   "It is a QSFP module that runs at 28 Gbps over four lanes.",
+   "It is an SFP module that runs at 2.8 Gbps on copper links.",
+   "It is an SFP module that runs at 280 Mbps on legacy links."
+  ],
+  "ex": "SFP28 carries 25 Gbps (28 Gbaud with overhead)."
+ },
+ {
+  "q": "An engineer wants the HIGHEST port density for 100 Gbps uplinks on a spine switch.\nWhich of the following form factors is BEST?",
+  "correct": [
+   "QSFP28"
+  ],
+  "wrong": [
+   "SFP (1G)",
+   "GBIC (1G)",
+   "SFP+ (10G)"
+  ],
+  "ex": "QSFP28 delivers 100G in a compact form factor."
+ },
+ {
+  "q": "Which of the following describes Fibre Channel speeds?",
+  "correct": [
+   "GFC ratings"
+  ],
+  "wrong": [
+   "Mbps ratings only",
+   "Tbps ratings only",
+   "No defined speeds"
+  ],
+  "ex": "FC speeds are expressed like 16GFC, 32GFC, 64GFC."
+ },
+ {
+  "q": "A SAN administrator lists Fibre Channel components.\nWhich of the following are part of an FC SAN? (Choose two.)",
+  "correct": [
+   "HBAs in servers",
+   "FC switches"
+  ],
+  "wrong": [
+   "Wi-Fi access points",
+   "Cable modems",
+   "PoE injectors"
+  ],
+  "ex": "FC SANs use HBAs and FC switches."
+ },
+ {
+  "q": "An FC SAN uses zoning on its switches.\nWhich of the following does zoning accomplish?",
+  "correct": [
+   "Limits host access"
+  ],
+  "wrong": [
+   "Assigns IP addresses",
+   "Encrypts DNS traffic",
+   "Tags storage VLANs"
+  ],
+  "ex": "Zoning limits which devices can see each other."
+ },
+ {
+  "q": "Which of the following identifies devices in a Fibre Channel fabric?",
+  "correct": [
+   "WWN"
+  ],
+  "wrong": [
+   "MAC address",
+   "IP address",
+   "VLAN ID"
+  ],
+  "ex": "World Wide Names identify FC nodes and ports."
+ },
+ {
+  "q": "A new server's HBA can't see its storage LUNs on the SAN.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "Zoning for HBA WWPN"
+  ],
+  "wrong": [
+   "DHCP scope for the HBA",
+   "DNS A record for the HBA",
+   "PoE on the HBA's port"
+  ],
+  "ex": "The HBA's WWPN must be zoned to the storage port."
+ },
+ {
+  "q": "A technician compares transceiver speeds for a new rack.\nWhich modules provide 25 Gbps or more? (Choose two.)",
+  "correct": [
+   "SFP28",
+   "QSFP28"
+  ],
+  "wrong": [
+   "SFP",
+   "GBIC",
+   "SFP+ (10G)"
+  ],
+  "ex": "SFP28 is 25G; QSFP28 is 100G."
+ },
+ {
+  "q": "Error counters on a 10G fiber link increase steadily, and DOM shows high transmit power and very high receive power on a 2 m patch.\nWhich of the following is MOST likely?",
+  "correct": [
+   "The receiver is overloaded by too much optical power."
+  ],
+  "wrong": [
+   "The fiber run is too long",
+   "The VLAN is wrong",
+   "The port has no IP"
+  ],
+  "ex": "Long-reach optics on very short links can overload receivers."
+ },
+ {
+  "q": "A technician receives a box of optics for a new 10 Gbps link between two switches in the same rack row, 60 m apart, over existing OM3 fiber.\nWhich of the following modules would work? (Choose two.)",
+  "correct": [
+   "10GBASE-SR SFP+",
+   "10G SR AOC"
+  ],
+  "wrong": [
+   "10GBASE-LR on OM3",
+   "1000BASE-T copper SFP",
+   "1000BASE-SX SFP (1 Gbps)"
+  ],
+  "ex": "SR optics or an SR AOC support 10G over OM3 multimode at this distance."
+ },
+ {
+  "q": "A switch shows an SFP+ port as \"err-disabled\" right after a technician inserts a module from a different vendor.\nWhich of the following should the technician do FIRST?",
+  "correct": [
+   "Check optic compatibility"
+  ],
+  "wrong": [
+   "Replace the fiber trunk",
+   "Change the port VLAN",
+   "Reboot every switch in row"
+  ],
+  "ex": "Unsupported optics often trigger err-disable."
+ }
+]

@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following statements BEST describes multitenancy in cloud computing?",
+  "correct": [
+   "Many customers share the same underlying infrastructure while staying logically isolated."
+  ],
+  "wrong": [
+   "Each customer is given its own physical server with no sharing.",
+   "Each tenant is given its own data center managed by the provider.",
+   "Customers share one login and can see each other's resources."
+  ],
+  "ex": "Multitenancy lets multiple customers share the same underlying resources while remaining logically isolated."
+ },
+ {
+  "q": "Which of the following is the PRIMARY benefit of multitenancy for cloud providers?",
+  "correct": [
+   "Better resource utilization"
+  ],
+  "wrong": [
+   "Physical isolation of every tenant",
+   "No need for hypervisors at all",
+   "Each tenant buys its own hardware"
+  ],
+  "ex": "Sharing resources across tenants improves efficiency and lowers cost."
+ },
+ {
+  "q": "A security officer is concerned that another customer on the same public cloud host could access the company's data.\nWhich of the following risks is the officer describing?",
+  "correct": [
+   "Another tenant could break isolation and reach the officer's data."
+  ],
+  "wrong": [
+   "The host may limit how far the VM can scale vertically.",
+   "The region may run out of capacity during peak demand.",
+   "The provider may change the price of reserved instances."
+  ],
+  "ex": "Multitenant environments depend on strong isolation between tenants."
+ },
+ {
+  "q": "A company's cloud application slows down at certain times because another customer on the same host is consuming heavy resources.\nWhich of the following BEST describes this issue?",
+  "correct": [
+   "Noisy neighbor"
+  ],
+  "wrong": [
+   "VLAN hopping",
+   "Split horizon",
+   "Route flapping"
+  ],
+  "ex": "A noisy neighbor is a tenant whose heavy usage affects others on shared hardware."
+ },
+ {
+  "q": "A cloud architect explains how providers isolate tenants in a multitenant environment.\nWhich of the following provide tenant isolation? (Choose two.)",
+  "correct": [
+   "Hypervisor separation",
+   "Per-tenant virtual networks"
+  ],
+  "wrong": [
+   "Shared admin credentials",
+   "One flat subnet for all tenants",
+   "Shared security group for all"
+  ],
+  "ex": "Hypervisors and virtual networks (VPCs/VNets) keep tenants separate."
+ },
+ {
+  "q": "Which of the following BEST mitigates the noisy neighbor problem?",
+  "correct": [
+   "Dedicated instances or hosts"
+  ],
+  "wrong": [
+   "Larger shared subnets",
+   "Longer cooldowns",
+   "Burstable instances"
+  ],
+  "ex": "Dedicated hardware removes contention from other tenants."
+ },
+ {
+  "q": "A financial firm's compliance team requires that its cloud VMs never share physical hardware with other customers.\nWhich of the following options BEST meets this requirement?",
+  "correct": [
+   "Dedicated hosts"
+  ],
+  "wrong": [
+   "Spot instances",
+   "Shared standard instances",
+   "Burstable instances"
+  ],
+  "ex": "Dedicated hosts provide single-tenant physical servers."
+ },
+ {
+  "q": "Which of the following statements BEST describes a single-tenant architecture?",
+  "correct": [
+   "The resources are dedicated to one customer and not shared with others."
+  ],
+  "wrong": [
+   "The resources are shared by every customer of the provider.",
+   "One login is shared by all tenants of the service.",
+   "The resources are shared by every customer within a region."
+  ],
+  "ex": "Single-tenant means a dedicated stack per customer."
+ },
+ {
+  "q": "A manager compares multitenant and single-tenant SaaS offerings.\nWhich of the following are advantages of multitenant SaaS? (Choose two.)",
+  "correct": [
+   "Lower cost per customer",
+   "Faster provider updates"
+  ],
+  "wrong": [
+   "Full custom code per tenant",
+   "Physical hardware isolation",
+   "Customer controls upgrade timing"
+  ],
+  "ex": "Shared platforms reduce cost and let providers update all tenants at once."
+ },
+ {
+  "q": "A risk analyst lists concerns about multitenant public cloud.\nWhich of the following are valid concerns? (Choose two.)",
+  "correct": [
+   "Data leakage between tenants",
+   "Shared resource contention"
+  ],
+  "wrong": [
+   "Pay-per-use billing for resources",
+   "Lower cost from shared hardware",
+   "Faster provider feature updates"
+  ],
+  "ex": "Isolation failures and resource contention are key multitenancy risks."
+ },
+ {
+  "q": "A SaaS provider stores all customers' records in one database and separates them using a tenant ID column.\nWhich of the following is MOST important to prevent data leakage?",
+  "correct": [
+   "Enforced tenant ID filtering"
+  ],
+  "wrong": [
+   "Larger database server size",
+   "Faster shared disk storage",
+   "Longer user session timeouts"
+  ],
+  "ex": "Every query must be scoped to the tenant to avoid exposing other customers' data."
+ },
+ {
+  "q": "Which of the following is a common way SaaS providers separate tenant data?",
+  "correct": [
+   "Separate schemas or databases"
+  ],
+  "wrong": [
+   "Shared admin passwords",
+   "One table with no tenant key",
+   "Public read access to all data"
+  ],
+  "ex": "Separate schemas/databases or tenant keys isolate data."
+ },
+ {
+  "q": "A cloud provider encrypts each tenant's data with a unique key managed by that tenant.\nWhich of the following does this MOST improve?",
+  "correct": [
+   "Tenant data isolation"
+  ],
+  "wrong": [
+   "Network throughput per VM",
+   "Auto-scaling response speed",
+   "Database query performance"
+  ],
+  "ex": "Per-tenant keys ensure other tenants can't read the data even on shared storage."
+ },
+ {
+  "q": "Which of the following statements BEST describes bring your own key (BYOK) in multitenant clouds?",
+  "correct": [
+   "The customer creates and controls the encryption keys used for its data."
+  ],
+  "wrong": [
+   "The provider owns shared keys that protect every tenant's data.",
+   "A single key is used to encrypt the data of all tenants.",
+   "Keys are generated randomly for each request and never stored."
+  ],
+  "ex": "BYOK lets customers control the keys protecting their data."
+ },
+ {
+  "q": "Two tenants in the same public cloud both use the 10.0.0.0/16 address range in their VPCs.\nWhich of the following BEST explains why this does NOT cause a conflict?",
+  "correct": [
+   "VPCs are logically isolated"
+  ],
+  "wrong": [
+   "The provider blocks private ranges",
+   "Both tenants use NAT for all traffic",
+   "DNS keeps the two ranges apart"
+  ],
+  "ex": "Each tenant's virtual network is a separate routing domain."
+ },
+ {
+  "q": "Which of the following technologies allows overlapping tenant address spaces on shared physical networks?",
+  "correct": [
+   "A VXLAN overlay"
+  ],
+  "wrong": [
+   "STP",
+   "802.1Q VLAN tags alone",
+   "Link aggregation"
+  ],
+  "ex": "Overlays such as VXLAN segment tenant traffic over shared underlay networks."
+ },
+ {
+  "q": "Which of the following VXLAN fields identifies a tenant's network segment?",
+  "correct": [
+   "VNI"
+  ],
+  "wrong": [
+   "TTL",
+   "MAC OUI",
+   "DSCP"
+  ],
+  "ex": "The 24-bit VXLAN Network Identifier separates segments."
+ },
+ {
+  "q": "A network engineer reviews why VXLAN is used in multitenant data centers.\nWhich of the following are reasons? (Choose two.)",
+  "correct": [
+   "Millions of segment IDs",
+   "Layer 2 over Layer 3"
+  ],
+  "wrong": [
+   "Replaces all routing",
+   "Removes need for IPs",
+   "Limits to 4,094 segments"
+  ],
+  "ex": "VXLAN's 24-bit VNI supports ~16 million segments and tunnels L2 over L3."
+ },
+ {
+  "q": "A provider uses traditional VLANs to separate tenants and runs out of IDs as customer count grows.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "VXLAN overlay"
+  ],
+  "wrong": [
+   "Add more 802.1Q trunks",
+   "Use private VLANs only",
+   "Use larger MAC tables"
+  ],
+  "ex": "VLANs are limited to 4,094 IDs; VXLAN provides far more."
+ },
+ {
+  "q": "Which of the following statements BEST describes a hypervisor escape attack?",
+  "correct": [
+   "Code in a guest VM breaks out and gains access to the host."
+  ],
+  "wrong": [
+   "A host is moved onto a new VLAN by an attacker.",
+   "A tenant resets its own password through the portal.",
+   "A VM is migrated to a new region without approval."
+  ],
+  "ex": "A VM escape lets an attacker reach the host and potentially other tenants."
+ },
+ {
+  "q": "A cloud provider rushes to patch its hypervisors after a vulnerability allowing guests to access host memory is disclosed.\nWhich of the following risks does this patching address?",
+  "correct": [
+   "Cross-tenant compromise"
+  ],
+  "wrong": [
+   "VLAN trunk mismatches",
+   "Noisy neighbor contention",
+   "Tenant API rate limits"
+  ],
+  "ex": "Hypervisor flaws can break isolation between tenants."
+ },
+ {
+  "q": "A company uses a multitenant SaaS platform and wants to reduce its exposure.\nWhich of the following are the customer's responsibilities? (Choose two.)",
+  "correct": [
+   "Strong user authentication",
+   "Proper data access roles"
+  ],
+  "wrong": [
+   "Hypervisor patching",
+   "Physical host isolation",
+   "Provider's underlay network design"
+  ],
+  "ex": "Customers control identity and access within their tenant."
+ },
+ {
+  "q": "Which of the following statements BEST describes resource quotas in a multitenant environment?",
+  "correct": [
+   "Each tenant has limits on how much of the shared resources it can use."
+  ],
+  "wrong": [
+   "Every tenant has unlimited use of the provider's resources.",
+   "All tenants share one administrator quota for the platform.",
+   "Quotas apply only to the physical racks in the data center."
+  ],
+  "ex": "Quotas prevent one tenant from consuming excessive shared resources."
+ },
+ {
+  "q": "A provider sees one tenant's API calls overwhelming a shared service and degrading others' performance.\nWhich of the following controls is BEST?",
+  "correct": [
+   "Per-tenant rate limiting"
+  ],
+  "wrong": [
+   "Larger subnets",
+   "Longer cooldowns",
+   "More regions"
+  ],
+  "ex": "Rate limits keep one tenant from monopolizing shared services."
+ },
+ {
+  "q": "Which of the following is MOST closely associated with logical isolation in a multitenant network?",
+  "correct": [
+   "Per-tenant VPCs"
+  ],
+  "wrong": [
+   "One flat LAN",
+   "One broadcast domain",
+   "Shared security groups"
+  ],
+  "ex": "VPCs logically separate each tenant's resources."
+ },
+ {
+  "q": "A government agency wants public cloud benefits but must not share hardware with commercial tenants.\nWhich of the following is the BEST option?",
+  "correct": [
+   "Government cloud region"
+  ],
+  "wrong": [
+   "Standard shared region",
+   "Spot instance pool",
+   "Any public region nearby"
+  ],
+  "ex": "Government regions isolate sensitive customers from general tenants."
+ },
+ {
+  "q": "A student compares multitenancy terms.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Public cloud is multitenant",
+   "Dedicated hosts are single-tenant"
+  ],
+  "wrong": [
+   "Multitenant means shared user logins",
+   "Single-tenant always costs less",
+   "Multitenancy removes isolation"
+  ],
+  "ex": "Public cloud shares hardware; dedicated hosts serve one customer."
+ },
+ {
+  "q": "Which of the following is typically a disadvantage of single-tenant cloud resources?",
+  "correct": [
+   "Higher cost than shared resources"
+  ],
+  "wrong": [
+   "Weaker isolation",
+   "More noisy neighbors",
+   "Less control"
+  ],
+  "ex": "Dedicated resources cost more because they aren't shared."
+ },
+ {
+  "q": "A SaaS vendor offers both a shared multitenant tier and a dedicated single-tenant tier. A small nonprofit has limited budget and no special compliance needs.\nWhich tier is MOST appropriate?",
+  "correct": [
+   "Shared multitenant tier"
+  ],
+  "wrong": [
+   "Dedicated single-tenant tier",
+   "Dedicated bare-metal tier",
+   "Private on-premises copy"
+  ],
+  "ex": "Shared tiers are cheaper and sufficient for typical needs."
+ },
+ {
+  "q": "Which of the following describes \"tenant\" in cloud terminology?",
+  "correct": [
+   "A customer or account"
+  ],
+  "wrong": [
+   "A physical rack",
+   "A hypervisor host",
+   "A subnet"
+  ],
+  "ex": "A tenant is a customer, organization, or account using shared resources."
+ },
+ {
+  "q": "An auditor asks how a SaaS provider proves that tenants are isolated.\nWhich of the following provides the BEST evidence?",
+  "correct": [
+   "Third-party audit reports"
+  ],
+  "wrong": [
+   "Vendor marketing material",
+   "Customer testimonial quotes",
+   "The provider's privacy policy"
+  ],
+  "ex": "Independent audits (e.g., SOC 2) validate isolation controls."
+ },
+ {
+  "q": "Which of the following BEST describes a multitenant database model with a shared schema?",
+  "correct": [
+   "All tenants share one set of tables, and each row carries a tenant key."
+  ],
+  "wrong": [
+   "Each tenant gets its own database server.",
+   "Each tenant gets its own schema.",
+   "Each tenant gets its own region."
+  ],
+  "ex": "Shared schemas store all tenants in the same tables keyed by tenant ID."
+ },
+ {
+  "q": "A SaaS architect weighs separate databases per tenant versus a shared schema.\nWhich of the following are advantages of separate databases? (Choose two.)",
+  "correct": [
+   "Stronger isolation",
+   "Easier per-tenant restore"
+  ],
+  "wrong": [
+   "Lowest possible hosting cost",
+   "Simplest management overall",
+   "Fewest database objects"
+  ],
+  "ex": "Separate databases isolate tenants and allow per-tenant backups."
+ },
+ {
+  "q": "One tenant in a shared-schema SaaS app requests restoration of only its data from last week.\nWhich of the following is the MOST likely challenge?",
+  "correct": [
+   "Extracting one tenant's rows"
+  ],
+  "wrong": [
+   "Patching the shared hypervisor",
+   "Re-creating the tenant's VPC",
+   "Rotating the tenant's keys"
+  ],
+  "ex": "Restoring a single tenant from shared tables is complex."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause performance variability in multitenant cloud?",
+  "correct": [
+   "Shared resource contention"
+  ],
+  "wrong": [
+   "Dedicated host usage",
+   "Private circuit links",
+   "Single-tenant database design"
+  ],
+  "ex": "Tenants compete for shared CPU, storage, and network."
+ },
+ {
+  "q": "An application on shared cloud storage shows inconsistent disk latency. The provider offers a storage tier with guaranteed IOPS.\nWhich of the following does choosing that tier MOST directly address?",
+  "correct": [
+   "Noisy neighbor contention"
+  ],
+  "wrong": [
+   "Tenant identity sprawl",
+   "Data residency requirements",
+   "Shared-schema tenant keys"
+  ],
+  "ex": "Provisioned IOPS guarantee performance despite other tenants."
+ },
+ {
+  "q": "Which of the following statements BEST describes soft multitenancy in Kubernetes?",
+  "correct": [
+   "Tenants are separated by namespaces within one shared cluster."
+  ],
+  "wrong": [
+   "Each tenant receives a separate cluster of its own nodes.",
+   "Each tenant is placed in a separate data center by the provider.",
+   "Each pod is given its own dedicated physical host."
+  ],
+  "ex": "Namespaces provide logical separation within one shared cluster."
+ },
+ {
+  "q": "A company runs workloads for untrusted external customers on Kubernetes and needs strong isolation between them.\nWhich approach is BEST?",
+  "correct": [
+   "Separate clusters per tenant"
+  ],
+  "wrong": [
+   "One shared namespace for all",
+   "One pod for all the tenants",
+   "Shared service accounts"
+  ],
+  "ex": "Hard multitenancy uses separate clusters or nodes for untrusted tenants."
+ },
+ {
+  "q": "A security engineer hardens a shared Kubernetes cluster used by several internal teams.\nWhich of the following help isolate tenants? (Choose two.)",
+  "correct": [
+   "Namespace network policies",
+   "Role-based access control"
+  ],
+  "wrong": [
+   "Shared cluster-admin account",
+   "Disabled network policies",
+   "One namespace for everyone"
+  ],
+  "ex": "Network policies and RBAC limit cross-team access."
+ },
+ {
+  "q": "Which of the following is a benefit of multitenancy for customers?",
+  "correct": [
+   "Lower service cost"
+  ],
+  "wrong": [
+   "Physical hardware ownership",
+   "Full hypervisor control",
+   "Guaranteed no contention"
+  ],
+  "ex": "Shared infrastructure lowers prices."
+ },
+ {
+  "q": "A cloud customer reads that a side-channel attack can leak data between VMs sharing CPU caches.\nWhich of the following BEST reduces this specific risk?",
+  "correct": [
+   "Run the VMs on a dedicated host that no other tenant uses."
+  ],
+  "wrong": [
+   "Use a larger VPC subnet for the VMs.",
+   "Require longer passwords for the admins.",
+   "Add more DNS servers to the VPC."
+  ],
+  "ex": "Not sharing physical CPUs eliminates cross-tenant side channels."
+ },
+ {
+  "q": "Which of the following is MOST important for a multitenant provider to log for security?",
+  "correct": [
+   "Per-tenant access events"
+  ],
+  "wrong": [
+   "Host CPU temperature only",
+   "Hypervisor version strings",
+   "Total storage per region"
+  ],
+  "ex": "Access logs per tenant support auditing and incident response."
+ },
+ {
+  "q": "A SaaS customer wants to see who in its organization accessed records and when.\nWhich provider feature BEST supports this?",
+  "correct": [
+   "Tenant audit logs"
+  ],
+  "wrong": [
+   "Shared admin login",
+   "Global CDN cache",
+   "Larger storage quota"
+  ],
+  "ex": "Tenant-scoped audit logs show user activity."
+ },
+ {
+  "q": "Which of the following network constructs is used to separate tenant traffic on a shared router?",
+  "correct": [
+   "VRF instances"
+  ],
+  "wrong": [
+   "Port channels",
+   "Spanning tree",
+   "Port mirroring"
+  ],
+  "ex": "Virtual routing and forwarding keeps separate routing tables per tenant."
+ },
+ {
+  "q": "A managed service provider connects several customers to one physical router. Each customer uses 192.168.1.0/24 internally.\nWhich of the following allows this without conflict?",
+  "correct": [
+   "VRF per customer"
+  ],
+  "wrong": [
+   "One shared routing table",
+   "Static ARP entries",
+   "Spanning tree priorities"
+  ],
+  "ex": "VRFs maintain separate routing tables for overlapping ranges."
+ },
+ {
+  "q": "A network engineer designs multitenant connectivity on shared hardware.\nWhich technologies support tenant separation? (Choose two.)",
+  "correct": [
+   "VRF",
+   "VXLAN"
+  ],
+  "wrong": [
+   "Hubs",
+   "Port mirroring",
+   "Crossover links"
+  ],
+  "ex": "VRF separates routing; VXLAN separates L2 segments."
+ },
+ {
+  "q": "Which of the following is an example of a multitenant service?",
+  "correct": [
+   "Public SaaS email"
+  ],
+  "wrong": [
+   "On-premises file server",
+   "Dedicated bare-metal host",
+   "Private server room"
+  ],
+  "ex": "Public SaaS email serves many organizations on shared infrastructure."
+ },
+ {
+  "q": "A provider moves a tenant's VM to another host during maintenance without downtime.\nWhich of the following features does this use?",
+  "correct": [
+   "Live migration"
+  ],
+  "wrong": [
+   "Cold migration",
+   "Snapshot restore",
+   "Host failover reboot"
+  ],
+  "ex": "Live migration moves running VMs between hosts."
+ },
+ {
+  "q": "Which of the following describes the relationship between multitenancy and economies of scale?",
+  "correct": [
+   "Sharing infrastructure lowers the cost per customer."
+  ],
+  "wrong": [
+   "Sharing raises unit cost",
+   "No relationship exists",
+   "Only single tenancy saves"
+  ],
+  "ex": "Spreading infrastructure over many tenants reduces per-customer cost."
+ },
+ {
+  "q": "A CIO decides whether to use shared or dedicated cloud resources for a payment system.\nWhich factors favor dedicated resources? (Choose two.)",
+  "correct": [
+   "Regulatory isolation rules",
+   "Predictable performance needs"
+  ],
+  "wrong": [
+   "Very limited budget available",
+   "No compliance concerns at all",
+   "Short-lived test workloads only"
+  ],
+  "ex": "Compliance and consistent performance can justify dedicated resources."
+ }
+]

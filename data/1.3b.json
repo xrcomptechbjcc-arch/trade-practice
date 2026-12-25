@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes a virtual private cloud (VPC)?",
+  "correct": [
+   "Isolated network in a public cloud"
+  ],
+  "wrong": [
+   "Dedicated physical cloud data center",
+   "VPN client installed on each laptop",
+   "Content cache located near users"
+  ],
+  "ex": "A VPC is a logically isolated virtual network inside a public cloud provider."
+ },
+ {
+  "q": "A company moves its web servers to a public cloud and wants them in their own private address space, separate from other customers.\nWhich of the following should the cloud architect create FIRST?",
+  "correct": [
+   "A VPC"
+  ],
+  "wrong": [
+   "A CDN",
+   "A Direct Connect",
+   "A NAT gateway"
+  ],
+  "ex": "The VPC provides the isolated network where other resources are placed."
+ },
+ {
+  "q": "Which of the following is defined when a VPC is created?",
+  "correct": [
+   "An IP address range (CIDR)"
+  ],
+  "wrong": [
+   "A physical rack location",
+   "A wireless SSID and passphrase",
+   "A default user password list"
+  ],
+  "ex": "Every VPC is assigned a private CIDR block."
+ },
+ {
+  "q": "An architect creates a VPC with 10.20.0.0/16 and needs separate segments for web servers and databases.\nWhich of the following should be created inside the VPC?",
+  "correct": [
+   "Subnets"
+  ],
+  "wrong": [
+   "More VPCs",
+   "New accounts",
+   "DNS zones"
+  ],
+  "ex": "Subnets divide the VPC address range into segments."
+ },
+ {
+  "q": "A cloud engineer is designing a VPC for a three-tier application.\nWhich of the following are typical VPC components? (Choose two.)",
+  "correct": [
+   "Subnets",
+   "Route tables"
+  ],
+  "wrong": [
+   "VLAN trunks",
+   "Wireless controllers",
+   "Spanning tree roots"
+  ],
+  "ex": "VPCs use subnets and route tables to control traffic."
+ },
+ {
+  "q": "Which of the following statements BEST describes a public subnet in a VPC?",
+  "correct": [
+   "Its route table sends internet-bound traffic to an internet gateway."
+  ],
+  "wrong": [
+   "It has no route table attached to it at any time.",
+   "It can use only public IPv4 address space for its instances.",
+   "It cannot host any virtual machines or other resources."
+  ],
+  "ex": "A subnet is \"public\" because its route table points to an internet gateway."
+ },
+ {
+  "q": "Which of the following statements BEST describes a private subnet in a VPC?",
+  "correct": [
+   "It has no direct route to or from the internet gateway."
+  ],
+  "wrong": [
+   "It can only use addresses from the 192.168.0.0/16 range.",
+   "It cannot communicate with any other subnet in the VPC.",
+   "It requires a hardware firewall installed by the customer."
+  ],
+  "ex": "Private subnets lack a direct internet gateway route."
+ },
+ {
+  "q": "Database servers in a VPC must download patches from the internet but must never accept inbound connections from the internet.\nWhich of the following designs is BEST?",
+  "correct": [
+   "Place them in a private subnet that routes outbound through a NAT gateway."
+  ],
+  "wrong": [
+   "Place them in a public subnet and assign public IPs.",
+   "Place them in a public subnet with no security groups.",
+   "Place them in an isolated subnet with no routes at all."
+  ],
+  "ex": "NAT gateways allow outbound-only internet access for private subnets."
+ },
+ {
+  "q": "A web server in a VPC has a public IP but users cannot reach it from the internet. The security rules allow HTTPS.\nWhich of the following should be checked NEXT?",
+  "correct": [
+   "Subnet route to the IGW"
+  ],
+  "wrong": [
+   "The server's MAC address",
+   "The office switch VLAN",
+   "The DHCP lease time"
+  ],
+  "ex": "Without a route to the internet gateway, traffic cannot leave or enter."
+ },
+ {
+  "q": "Which of the following connects two VPCs privately within the same cloud provider?",
+  "correct": [
+   "VPC peering"
+  ],
+  "wrong": [
+   "Public internet routing",
+   "Port mirroring",
+   "DNS round robin"
+  ],
+  "ex": "Peering routes traffic privately between VPCs."
+ },
+ {
+  "q": "Two VPCs both use 10.0.0.0/16. An engineer tries to peer them, but the connection fails.\nWhich of the following is the cause?",
+  "correct": [
+   "Overlapping CIDR ranges"
+  ],
+  "wrong": [
+   "Too many availability zones",
+   "Missing CDN distributions",
+   "Expired TLS certificates"
+  ],
+  "ex": "Peered VPCs must have non-overlapping address ranges."
+ },
+ {
+  "q": "An organization plans address space for several VPCs that may later be peered or connected to on-premises networks.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Use non-overlapping CIDRs",
+   "Document an IP plan"
+  ],
+  "wrong": [
+   "Reuse 10.0.0.0/16 everywhere",
+   "Use public IPs internally",
+   "Skip subnet planning"
+  ],
+  "ex": "Unique ranges avoid conflicts when networks connect."
+ },
+ {
+  "q": "Which of the following describes VPC peering transitivity?",
+  "correct": [
+   "Not transitive"
+  ],
+  "wrong": [
+   "Fully transitive",
+   "Transitive only for DNS",
+   "Transitive only for HTTP"
+  ],
+  "ex": "If A peers with B and B with C, A cannot reach C through B."
+ },
+ {
+  "q": "VPC A peers with VPC B, and VPC B peers with VPC C. Hosts in VPC A cannot reach VPC C.\nWhich of the following BEST explains this?",
+  "correct": [
+   "VPC peering is not transitive, so A and C need their own peering."
+  ],
+  "wrong": [
+   "VPC C does not have an internet gateway attached.",
+   "The DNS TTL on the VPC A records is set too long.",
+   "VPC B is blocking A and C with its own security groups."
+  ],
+  "ex": "Each pair needs its own peering or a transit gateway."
+ },
+ {
+  "q": "Which of the following simplifies connecting many VPCs and on-premises networks in a hub-and-spoke design?",
+  "correct": [
+   "Transit gateway"
+  ],
+  "wrong": [
+   "Internet gateway",
+   "NAT gateway",
+   "Elastic IP"
+  ],
+  "ex": "A transit gateway acts as a central cloud router."
+ },
+ {
+  "q": "A company has 25 VPCs that all need to communicate, and managing individual peering links has become difficult.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "A transit gateway"
+  ],
+  "wrong": [
+   "More peering links",
+   "A larger CIDR block",
+   "A second NAT gateway"
+  ],
+  "ex": "Transit gateways scale hub-and-spoke connectivity."
+ },
+ {
+  "q": "Which of the following controls traffic flow between subnets in a VPC?",
+  "correct": [
+   "Route tables"
+  ],
+  "wrong": [
+   "Security groups",
+   "NAT gateways",
+   "DNS zones"
+  ],
+  "ex": "Route tables decide where subnet traffic goes."
+ },
+ {
+  "q": "A security architect is placing tiers of an application into a VPC.\nWhich of the following placements are BEST? (Choose two.)",
+  "correct": [
+   "Web servers in public subnets",
+   "Databases in private subnets"
+  ],
+  "wrong": [
+   "Databases in public subnets",
+   "All tiers in one public subnet",
+   "Web servers with no subnet"
+  ],
+  "ex": "Only internet-facing tiers belong in public subnets."
+ },
+ {
+  "q": "Which of the following describes an availability zone (AZ)?",
+  "correct": [
+   "Isolated data center in a region"
+  ],
+  "wrong": [
+   "A separate cloud provider company entirely",
+   "A VLAN within a subnet",
+   "A group of security rules"
+  ],
+  "ex": "AZs are separate locations within a region for redundancy."
+ },
+ {
+  "q": "An architect wants a web application in a VPC to survive the failure of an entire data center.\nWhich of the following designs is BEST?",
+  "correct": [
+   "Subnets in multiple AZs"
+  ],
+  "wrong": [
+   "One AZ subnet",
+   "More vCPU",
+   "A longer TTL"
+  ],
+  "ex": "Spreading across AZs protects against a facility outage."
+ },
+ {
+  "q": "Which of the following statements BEST describes a VPC endpoint?",
+  "correct": [
+   "It lets resources reach a provider service privately without the internet."
+  ],
+  "wrong": [
+   "It assigns a public IP address to every instance in the VPC.",
+   "It is a physical router installed inside the cloud data center.",
+   "It is a VPN client installed on each user's laptop."
+  ],
+  "ex": "Endpoints let private subnets reach provider services without the internet."
+ },
+ {
+  "q": "Servers in a private subnet must read files from the provider's object storage without sending traffic over the internet.\nWhich of the following should be configured?",
+  "correct": [
+   "A VPC endpoint"
+  ],
+  "wrong": [
+   "Public IPs",
+   "An IGW route",
+   "A larger NAT"
+  ],
+  "ex": "Endpoints keep traffic on the provider's network."
+ },
+ {
+  "q": "Which of the following tools records information about IP traffic flowing in a VPC?",
+  "correct": [
+   "Flow logs"
+  ],
+  "wrong": [
+   "DHCP lease logs",
+   "Host file entries",
+   "ARP cache dumps"
+  ],
+  "ex": "VPC flow logs capture accepted and rejected traffic metadata."
+ },
+ {
+  "q": "A security team needs to see which IP addresses tried to connect to a VPC subnet and whether they were allowed.\nWhich of the following should be enabled?",
+  "correct": [
+   "VPC flow logs"
+  ],
+  "wrong": [
+   "Host file entries",
+   "QoS markings",
+   "DNS TTL changes"
+  ],
+  "ex": "Flow logs show source, destination, port, and action."
+ },
+ {
+  "q": "A network technician compares an on-premises LAN with a VPC.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "Both use subnets",
+   "Both use route tables"
+  ],
+  "wrong": [
+   "VPCs use physical switches you manage",
+   "VPCs require hubs",
+   "LANs cannot use firewalls"
+  ],
+  "ex": "Concepts carry over, but the provider manages the hardware."
+ },
+ {
+  "q": "Which of the following does the cloud provider manage in a VPC?",
+  "correct": [
+   "The physical infrastructure, such as data centers and hardware"
+  ],
+  "wrong": [
+   "Your security groups",
+   "Your subnet design",
+   "Your OS patches"
+  ],
+  "ex": "The provider manages the underlying hardware; customers manage configuration."
+ },
+ {
+  "q": "An administrator misconfigures a VPC security group and exposes a database to the internet.\nUnder the shared responsibility model, who is responsible?",
+  "correct": [
+   "The customer"
+  ],
+  "wrong": [
+   "The cloud provider",
+   "The ISP",
+   "The hardware vendor"
+  ],
+  "ex": "Customers are responsible for their own configurations."
+ },
+ {
+  "q": "Which of the following describes a VPC's default route to the internet?",
+  "correct": [
+   "0.0.0.0/0 to the IGW"
+  ],
+  "wrong": [
+   "10.0.0.0/8 to the NAT",
+   "127.0.0.1 to a router",
+   "169.254.0.0 to a host"
+  ],
+  "ex": "The default route sends internet-bound traffic to the internet gateway."
+ },
+ {
+  "q": "A cloud engineer must connect an on-premises data center to a VPC securely over the internet within a day.\nWhich of the following is the FASTEST option?",
+  "correct": [
+   "A site-to-site VPN"
+  ],
+  "wrong": [
+   "Direct Connect",
+   "New fiber",
+   "VPC peering"
+  ],
+  "ex": "VPNs can be set up quickly over existing internet links."
+ },
+ {
+  "q": "Which of the following is a reason to use multiple VPCs instead of one?",
+  "correct": [
+   "Isolating environments such as production and development"
+  ],
+  "wrong": [
+   "Faster link speeds",
+   "Lower DNS TTLs",
+   "No IP planning"
+  ],
+  "ex": "Separate VPCs isolate production, test, and other environments."
+ },
+ {
+  "q": "A company wants production and development workloads separated so a misconfiguration in development cannot affect production.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Separate VPCs"
+  ],
+  "wrong": [
+   "One shared subnet",
+   "Same security group",
+   "Shared route table"
+  ],
+  "ex": "VPC boundaries isolate environments."
+ },
+ {
+  "q": "Which of the following IP ranges is MOST appropriate for a VPC CIDR?",
+  "correct": [
+   "10.50.0.0/16"
+  ],
+  "wrong": [
+   "8.8.8.0/24",
+   "100.64.0.0/10",
+   "224.0.0.0/4"
+  ],
+  "ex": "VPCs should use private RFC 1918 space."
+ },
+ {
+  "q": "An engineer assigns 172.16.0.0/28 to a VPC that must host 200 servers.\nWhich problem will occur?",
+  "correct": [
+   "Too few addresses"
+  ],
+  "wrong": [
+   "Too many subnets created",
+   "DNS resolution will fail",
+   "Routes will loop"
+  ],
+  "ex": "A /28 provides only 16 addresses (fewer after reservations)."
+ },
+ {
+  "q": "Which of the following is commonly reserved by cloud providers in each subnet?",
+  "correct": [
+   "A few IP addresses"
+  ],
+  "wrong": [
+   "Every even address",
+   "All /24 broadcasts only",
+   "No addresses at all"
+  ],
+  "ex": "Providers reserve several addresses per subnet for routing, DNS, and more."
+ },
+ {
+  "q": "An administrator is troubleshooting why a VM in a VPC cannot reach the internet.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "Subnet route table",
+   "Security rules"
+  ],
+  "wrong": [
+   "Office Wi-Fi channel",
+   "Instance's MAC address",
+   "Hypervisor version"
+  ],
+  "ex": "Routing and filtering are the common causes."
+ },
+ {
+  "q": "Which of the following statements BEST describes an elastic (static) public IP in a VPC?",
+  "correct": [
+   "It is a public address that stays the same when the instance restarts."
+  ],
+  "wrong": [
+   "It is a private address that changes each time the instance starts.",
+   "It is the MAC address assigned to the virtual machine's interface.",
+   "It is a DNS name automatically created for each subnet."
+  ],
+  "ex": "A static public IP stays assigned across restarts."
+ },
+ {
+  "q": "A web server's public IP changes every time it restarts, breaking a partner's firewall allow list.\nWhich of the following should be used?",
+  "correct": [
+   "Static public IP"
+  ],
+  "wrong": [
+   "A larger subnet",
+   "A new VPC",
+   "Private DNS records"
+  ],
+  "ex": "Assigning a persistent public IP keeps the address stable."
+ },
+ {
+  "q": "Which of the following statements BEST describes DNS in a VPC?",
+  "correct": [
+   "The provider supplies a managed resolver that instances use by default."
+  ],
+  "wrong": [
+   "DNS is not available to instances running in public clouds.",
+   "Instances can resolve names only by using local hosts files.",
+   "Instances can resolve names only through public internet resolvers."
+  ],
+  "ex": "Cloud VPCs include a managed DNS resolver."
+ },
+ {
+  "q": "Instances in a VPC can reach each other by IP but not by private hostname.\nWhich of the following should be checked?",
+  "correct": [
+   "VPC DNS settings"
+  ],
+  "wrong": [
+   "Fiber connector polish",
+   "Switch duplex settings",
+   "PoE power budget"
+  ],
+  "ex": "VPC DNS resolution and hostnames may need enabling."
+ },
+ {
+  "q": "Which of the following BEST describes cloud \"regions\"?",
+  "correct": [
+   "Geographic locations"
+  ],
+  "wrong": [
+   "Subnets in a VPC",
+   "AZs in a VPC",
+   "Security groups"
+  ],
+  "ex": "Regions contain multiple AZs."
+ },
+ {
+  "q": "A company must keep customer data inside one country for legal reasons.\nWhich VPC setting matters MOST?",
+  "correct": [
+   "The region"
+  ],
+  "wrong": [
+   "The CIDR size",
+   "The subnet name",
+   "Route priority"
+  ],
+  "ex": "The region determines where data is stored."
+ },
+ {
+  "q": "A cloud architect lists ways to connect a VPC to an on-premises network.\nWhich of the following are valid options? (Choose two.)",
+  "correct": [
+   "Site-to-site VPN",
+   "Direct private link"
+  ],
+  "wrong": [
+   "VPC flow logging",
+   "Port mirroring (SPAN)",
+   "ARP proxying"
+  ],
+  "ex": "VPNs and direct links are common cloud connectivity options."
+ },
+ {
+  "q": "Which of the following describes a \"default VPC\"?",
+  "correct": [
+   "Pre-created by the provider"
+  ],
+  "wrong": [
+   "Only for bare-metal servers",
+   "Has no subnets at all",
+   "Cannot ever be deleted"
+  ],
+  "ex": "Many providers create a default VPC in each region."
+ },
+ {
+  "q": "A developer launches instances in the provider's default VPC, which assigns public IPs automatically.\nWhich risk does this create?",
+  "correct": [
+   "Instances may be exposed directly to the internet."
+  ],
+  "wrong": [
+   "Slower disk performance",
+   "Less VM memory",
+   "Fewer AZs"
+  ],
+  "ex": "Default settings may expose resources publicly."
+ },
+ {
+  "q": "Which of the following is MOST similar to a VPC in an on-premises network?",
+  "correct": [
+   "A private segmented LAN"
+  ],
+  "wrong": [
+   "A single home router",
+   "A public Wi-Fi hotspot",
+   "A content delivery network"
+  ],
+  "ex": "A VPC is like a private network you design and segment."
+ },
+ {
+  "q": "An administrator wants web servers in a VPC to receive traffic only through a load balancer, not directly.\nWhich of the following designs is BEST?",
+  "correct": [
+   "Servers in private subnets"
+  ],
+  "wrong": [
+   "Servers with public IPs",
+   "Servers in the default VPC",
+   "Servers with open security rules"
+  ],
+  "ex": "The load balancer sits in public subnets and forwards to private servers."
+ },
+ {
+  "q": "Which of the following BEST summarizes a VPC?",
+  "correct": [
+   "Your network in the cloud"
+  ],
+  "wrong": [
+   "Your ISP's backbone network",
+   "Your company's on-premises data center",
+   "Your provider's DNS service"
+  ],
+  "ex": "A VPC is a customer-defined virtual network in a public cloud."
+ },
+ {
+  "q": "A security engineer reviews a VPC design.\nWhich findings are risks? (Choose two.)",
+  "correct": [
+   "Database in a public subnet",
+   "0.0.0.0/0 allowed to SSH"
+  ],
+  "wrong": [
+   "Flow logs enabled on subnets",
+   "Private subnets for app servers",
+   "Multiple AZs in use"
+  ],
+  "ex": "Exposed databases and open SSH are common cloud risks."
+ },
+ {
+  "q": "A team needs on-premises users to resolve names of private servers in a VPC.\nWhich of the following should be configured?",
+  "correct": [
+   "Conditional forwarding"
+  ],
+  "wrong": [
+   "A public A record",
+   "A larger CIDR",
+   "A second NAT"
+  ],
+  "ex": "Conditional forwarding lets on-premises DNS query the VPC resolver."
+ },
+ {
+  "q": "Which of the following VPC components provides outbound-only internet access for private instances?",
+  "correct": [
+   "NAT gateway"
+  ],
+  "wrong": [
+   "Internet gateway",
+   "VPC peering",
+   "Transit gateway"
+  ],
+  "ex": "NAT gateways allow private instances to initiate outbound connections."
+ }
+]

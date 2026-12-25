@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes the function of the Presentation layer?",
+  "correct": [
+   "It formats, translates, encrypts, or compresses data for the application."
+  ],
+  "wrong": [
+   "It chooses the best path for packets between networks.",
+   "It moves frames between switch ports using MAC addresses.",
+   "It sets up, manages, and tears down dialogs between hosts."
+  ],
+  "ex": "Layer 6 handles data format, translation, encryption, and compression."
+ },
+ {
+  "q": "A file sent from a mainframe using EBCDIC is unreadable on a PC that expects ASCII. A gateway converts the character set so the PC can read it.\nAt which OSI layer is the conversion taking place?",
+  "correct": [
+   "Presentation"
+  ],
+  "wrong": [
+   "Session",
+   "Transport",
+   "Network"
+  ],
+  "ex": "Character-set translation is a Layer 6 function."
+ },
+ {
+  "q": "An instructor lists services commonly associated with Layer 6.\nWhich of the following are Presentation layer functions? (Choose two.)",
+  "correct": [
+   "Encryption",
+   "Compression"
+  ],
+  "wrong": [
+   "Routing between subnets",
+   "MAC address learning",
+   "Port number assignment"
+  ],
+  "ex": "Layer 6 encrypts, compresses, and formats data."
+ },
+ {
+  "q": "Which of the following is an example of data translation at Layer 6?",
+  "correct": [
+   "ASCII to EBCDIC"
+  ],
+  "wrong": [
+   "IP to MAC",
+   "Name to IP",
+   "VLAN to port"
+  ],
+  "ex": "Converting character sets is translation."
+ },
+ {
+  "q": "A web browser receives a JPEG image and a page encoded in UTF-8, then renders both correctly.\nWhich OSI layer is responsible for understanding these data formats?",
+  "correct": [
+   "Presentation"
+  ],
+  "wrong": [
+   "Transport",
+   "Data link",
+   "Physical"
+  ],
+  "ex": "File and character formats are handled at Layer 6."
+ },
+ {
+  "q": "Which of the following file formats are typically associated with the Presentation layer? (Choose two.)",
+  "correct": [
+   "JPEG",
+   "MPEG"
+  ],
+  "wrong": [
+   "TCP",
+   "ARP",
+   "OSPF"
+  ],
+  "ex": "Media formats such as JPEG and MPEG are Layer 6 examples."
+ },
+ {
+  "q": "A security architect explains that TLS encrypts application data before it is handed to TCP.\nIn the OSI model, encryption of this kind is MOST often associated with which layer?",
+  "correct": [
+   "Presentation"
+  ],
+  "wrong": [
+   "Data link",
+   "Network",
+   "Physical"
+  ],
+  "ex": "Encryption and decryption are classic Layer 6 functions, though TLS spans several layers in practice."
+ },
+ {
+  "q": "Which of the following BEST describes compression at Layer 6?",
+  "correct": [
+   "Reducing data size"
+  ],
+  "wrong": [
+   "Adding error checks",
+   "Choosing faster paths",
+   "Joining VLANs together"
+  ],
+  "ex": "Compression shrinks data before transmission."
+ },
+ {
+  "q": "A video app compresses camera data before sending it so it can stream over a slow link.\nWhich OSI layer function is being used?",
+  "correct": [
+   "Compression"
+  ],
+  "wrong": [
+   "Routing table lookups",
+   "Frame check sequences",
+   "Signal amplification"
+  ],
+  "ex": "Data compression is a Presentation layer role."
+ },
+ {
+  "q": "Which of the following OSI layers is often called the \"translator\" layer?",
+  "correct": [
+   "Presentation"
+  ],
+  "wrong": [
+   "Session",
+   "Transport",
+   "Network"
+  ],
+  "ex": "Layer 6 translates between data formats."
+ },
+ {
+  "q": "Two applications exchange data, but one uses big-endian byte order and the other uses little-endian. A library converts the format between them.\nWhich OSI layer concept does this conversion represent?",
+  "correct": [
+   "Data representation"
+  ],
+  "wrong": [
+   "Path determination",
+   "Media access control",
+   "Dialog control"
+  ],
+  "ex": "Agreeing on data representation is a Layer 6 concern."
+ },
+ {
+  "q": "Which of the following is NOT a Presentation layer function?",
+  "correct": [
+   "Port addressing"
+  ],
+  "wrong": [
+   "Encryption",
+   "Compression",
+   "Character encoding"
+  ],
+  "ex": "Port numbers are a Layer 4 function."
+ },
+ {
+  "q": "Users see garbled characters (such as \"Ã©\") in emails that contain accented letters.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The sender and receiver use different character encodings."
+  ],
+  "wrong": [
+   "A patch cable between the user and switch is damaged.",
+   "A routing loop is corrupting packets in transit.",
+   "A duplex mismatch exists on the user's switch port."
+  ],
+  "ex": "Mismatched character encodings, such as UTF-8 vs. Latin-1, cause garbled text."
+ },
+ {
+  "q": "Which of the following describes Unicode?",
+  "correct": [
+   "Universal character set"
+  ],
+  "wrong": [
+   "A routing protocol suite",
+   "A cable wiring standard",
+   "A wireless channel plan"
+  ],
+  "ex": "Unicode encodes characters from many languages."
+ },
+ {
+  "q": "A student is classifying items by OSI layer.\nWhich of the following belong to the Presentation layer? (Choose two.)",
+  "correct": [
+   "Character encoding",
+   "Data encryption"
+  ],
+  "wrong": [
+   "IP addressing",
+   "Ethernet frame switching",
+   "TCP port numbers"
+  ],
+  "ex": "Encoding and encryption are Layer 6."
+ },
+ {
+  "q": "A company encrypts files before uploading them, and the receiving app decrypts them on arrival.\nWhich OSI layer handles the decryption step?",
+  "correct": [
+   "Presentation"
+  ],
+  "wrong": [
+   "Network",
+   "Data link",
+   "Physical"
+  ],
+  "ex": "Decryption is the reverse of Layer 6 encryption."
+ },
+ {
+  "q": "Which of the following describes how Layer 6 helps different systems communicate?",
+  "correct": [
+   "Common data formats"
+  ],
+  "wrong": [
+   "Shared MAC tables",
+   "Shared default gateways",
+   "Common cable types"
+  ],
+  "ex": "Layer 6 puts data into formats both sides understand."
+ },
+ {
+  "q": "A web server compresses HTML with gzip before sending it to browsers.\nWhich OSI layer is MOST closely associated with this compression?",
+  "correct": [
+   "Presentation"
+  ],
+  "wrong": [
+   "Transport",
+   "Network",
+   "Data link"
+  ],
+  "ex": "Compression is a Layer 6 function."
+ },
+ {
+  "q": "Which of the following is MOST closely associated with Layer 6?",
+  "correct": [
+   "SSL/TLS encryption"
+  ],
+  "wrong": [
+   "IEEE 802.3 cabling",
+   "OSPF route updates",
+   "ARP requests"
+  ],
+  "ex": "Teaching models place SSL/TLS encryption at Layer 6."
+ },
+ {
+  "q": "A technician confirms the network, ports, and sessions work, but images upload as unreadable files.\nWhich OSI layer should be investigated NEXT?",
+  "correct": [
+   "Presentation"
+  ],
+  "wrong": [
+   "Physical",
+   "Data link",
+   "Network"
+  ],
+  "ex": "Unreadable formats suggest a Layer 6 problem."
+ },
+ {
+  "q": "Which of the following describes serialization?",
+  "correct": [
+   "Converting objects into a byte stream for storage or transfer"
+  ],
+  "wrong": [
+   "Assigning serial numbers to switches",
+   "Sending bits one at a time on a cable",
+   "Numbering TCP segments in order"
+  ],
+  "ex": "Serialization formats such as JSON and XML represent data for transfer."
+ },
+ {
+  "q": "Two microservices exchange data as JSON, and one service expects XML instead.\nWhich of the following BEST describes the problem?",
+  "correct": [
+   "One service sends JSON while the other expects XML."
+  ],
+  "wrong": [
+   "Both services are bound to the same TCP port.",
+   "The two servers have conflicting MAC addresses.",
+   "A routing conflict sends the data to the wrong host."
+  ],
+  "ex": "Data format disagreements are Layer 6 issues."
+ },
+ {
+  "q": "A web developer lists data formats exchanged between applications.\nWhich of the following are data representation formats? (Choose two.)",
+  "correct": [
+   "JSON",
+   "XML"
+  ],
+  "wrong": [
+   "OSPF",
+   "VLAN",
+   "ICMP"
+  ],
+  "ex": "JSON and XML structure data for exchange."
+ },
+ {
+  "q": "Which of the following OSI layers sits directly above the Presentation layer?",
+  "correct": [
+   "Application"
+  ],
+  "wrong": [
+   "Session",
+   "Transport",
+   "Network"
+  ],
+  "ex": "Layer 7 is above Layer 6."
+ },
+ {
+  "q": "Which of the following OSI layers sits directly below the Presentation layer?",
+  "correct": [
+   "Session"
+  ],
+  "wrong": [
+   "Application",
+   "Transport",
+   "Data link"
+  ],
+  "ex": "Layer 5 is below Layer 6."
+ },
+ {
+  "q": "A student uses the mnemonic \"Please Do Not Throw Sausage Pizza Away\" from bottom to top.\nWhich layer does \"Pizza\" represent?",
+  "correct": [
+   "Presentation"
+  ],
+  "wrong": [
+   "Physical",
+   "Session",
+   "Application"
+  ],
+  "ex": "Bottom to top: Physical, Data link, Network, Transport, Session, Presentation, Application."
+ },
+ {
+  "q": "Which of the following describes encryption?",
+  "correct": [
+   "Making data unreadable without the correct key"
+  ],
+  "wrong": [
+   "Making frames smaller",
+   "Making routes shorter",
+   "Opening service ports"
+  ],
+  "ex": "Encryption protects confidentiality."
+ },
+ {
+  "q": "A remote office sends large CAD files over a slow WAN. An appliance compresses the data before sending and decompresses it at the other end.\nWhich OSI layer function is the appliance performing?",
+  "correct": [
+   "Compression"
+  ],
+  "wrong": [
+   "Routing",
+   "Switching",
+   "Repeating signals"
+  ],
+  "ex": "WAN optimization uses Layer 6-style compression."
+ },
+ {
+  "q": "Which of the following statements BEST describes lossless compression?",
+  "correct": [
+   "The original data can be restored exactly, bit for bit."
+  ],
+  "wrong": [
+   "Some detail is permanently removed to save space.",
+   "The data is always encrypted as part of compression.",
+   "The data is routed faster across the network."
+  ],
+  "ex": "Lossless formats, such as ZIP, restore exact data."
+ },
+ {
+  "q": "A photo app reduces image size by removing detail the eye barely notices.\nWhich type of compression is used?",
+  "correct": [
+   "Lossy"
+  ],
+  "wrong": [
+   "Lossless",
+   "Encrypted",
+   "Routed"
+  ],
+  "ex": "Lossy compression, such as JPEG, discards some data."
+ },
+ {
+  "q": "Which of the following are examples of lossy formats? (Choose two.)",
+  "correct": [
+   "JPEG",
+   "MP3"
+  ],
+  "wrong": [
+   "ZIP",
+   "PNG",
+   "FLAC"
+  ],
+  "ex": "JPEG and MP3 discard data; ZIP, PNG, and FLAC are lossless."
+ },
+ {
+  "q": "An IT team must archive legal documents and ensure every byte can be restored exactly.\nWhich of the following should be used?",
+  "correct": [
+   "Lossless compression"
+  ],
+  "wrong": [
+   "Lossy compression",
+   "Raw video codec encoding",
+   "MP3 audio format"
+  ],
+  "ex": "Lossless compression preserves data exactly."
+ },
+ {
+  "q": "Which of the following statements BEST describes a codec?",
+  "correct": [
+   "A codec encodes and decodes audio or video data."
+  ],
+  "wrong": [
+   "A codec routes packets along the lowest-cost path.",
+   "A codec tags Ethernet frames with VLAN IDs for trunking.",
+   "A codec measures the length of a copper cable run."
+  ],
+  "ex": "Codecs compress and decompress audio and video."
+ },
+ {
+  "q": "A VoIP call sounds choppy after an administrator switches the phones to a low-bandwidth codec.\nWhich OSI layer function did the change affect?",
+  "correct": [
+   "Data encoding"
+  ],
+  "wrong": [
+   "MAC addressing",
+   "Route selection",
+   "Cable signaling"
+  ],
+  "ex": "Codecs encode audio data, a Layer 6 role."
+ },
+ {
+  "q": "Which of the following BEST describes why the Presentation layer is important for cross-platform communication?",
+  "correct": [
+   "It hides differences in how each system formats data."
+  ],
+  "wrong": [
+   "It assigns IP addresses to hosts on each platform.",
+   "It learns the MAC addresses of hosts on each platform.",
+   "It detects collisions on shared media between platforms."
+  ],
+  "ex": "Layer 6 ensures data is understood by different systems."
+ },
+ {
+  "q": "An app on Windows sends a text file to Linux, and the line endings appear incorrect.\nWhich of the following BEST describes this issue?",
+  "correct": [
+   "Windows and Linux use different line-ending formats."
+  ],
+  "wrong": [
+   "A routing issue between the two hosts",
+   "A cabling issue",
+   "A VLAN assignment issue"
+  ],
+  "ex": "Text formatting differences are representation issues."
+ },
+ {
+  "q": "Which of the following describes Base64 encoding?",
+  "correct": [
+   "Binary as text"
+  ],
+  "wrong": [
+   "Encryption with keys",
+   "Routing by prefix",
+   "Compression by codec"
+  ],
+  "ex": "Base64 represents binary data as ASCII text."
+ },
+ {
+  "q": "An email system must attach a binary image to a text-only message format.\nWhich of the following is MOST likely used to represent the image?",
+  "correct": [
+   "Base64 encoding"
+  ],
+  "wrong": [
+   "Static routing",
+   "VLAN tagging",
+   "MAC address filtering"
+  ],
+  "ex": "MIME uses Base64 to carry binary attachments."
+ },
+ {
+  "q": "Which of the following is MOST associated with MIME?",
+  "correct": [
+   "Email formats"
+  ],
+  "wrong": [
+   "Router path costs",
+   "Switch port states",
+   "RJ45 cable pinouts"
+  ],
+  "ex": "MIME defines formats for email content."
+ },
+ {
+  "q": "A security analyst is comparing encoding and encryption.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "Base64 is not encryption",
+   "Encryption needs a key"
+  ],
+  "wrong": [
+   "Base64 hides secrets well",
+   "Encoding needs a key",
+   "Encryption is reversible by anyone"
+  ],
+  "ex": "Encoding is reversible without a key; encryption requires one."
+ },
+ {
+  "q": "A developer \"protects\" passwords by Base64-encoding them in a configuration file.\nWhich of the following BEST describes this practice?",
+  "correct": [
+   "It is not secure because Base64 is easily decoded."
+  ],
+  "wrong": [
+   "The passwords are fully encrypted.",
+   "The passwords are hashed safely.",
+   "It is an accepted industry standard."
+  ],
+  "ex": "Base64 is trivially decoded."
+ },
+ {
+  "q": "Which of the following does Layer 6 provide to Layer 7?",
+  "correct": [
+   "Data in a format the application can use"
+  ],
+  "wrong": [
+   "A routed path",
+   "A switched frame",
+   "A physical link signal"
+  ],
+  "ex": "Layer 6 presents data in a form the application can use."
+ },
+ {
+  "q": "An app receives a TLS-encrypted message and must decrypt it before reading the content.\nWhich OSI layer function is performed first after the session layer delivers it?",
+  "correct": [
+   "Decryption"
+  ],
+  "wrong": [
+   "Routing",
+   "Framing",
+   "Amplifying"
+  ],
+  "ex": "Layer 6 decrypts data before passing it to Layer 7."
+ },
+ {
+  "q": "Which of the following is MOST likely a Presentation layer issue?",
+  "correct": [
+   "Unreadable file format"
+  ],
+  "wrong": [
+   "No link light on the NIC",
+   "Wrong default gateway set",
+   "Duplicate MAC address seen"
+  ],
+  "ex": "Format problems are Layer 6 issues."
+ },
+ {
+  "q": "A help desk tech confirms the network is fine, but a user's video file plays only on some devices.\nWhich of the following is MOST likely the cause?",
+  "correct": [
+   "Unsupported codec"
+  ],
+  "wrong": [
+   "Bad patch cable",
+   "Wrong VLAN",
+   "Expired DHCP lease"
+  ],
+  "ex": "Codec support is a format issue."
+ },
+ {
+  "q": "Which of the following is MOST associated with Layer 6 in teaching models? (Choose two.)",
+  "correct": [
+   "GIF",
+   "ASCII"
+  ],
+  "wrong": [
+   "RIPv2",
+   "ARP",
+   "PPPoE"
+  ],
+  "ex": "Image formats and character sets are Layer 6 examples."
+ },
+ {
+  "q": "An encrypted file is transferred, but the receiver lacks the right key.\nWhich of the following will the receiver see?",
+  "correct": [
+   "Unreadable data that cannot be decrypted"
+  ],
+  "wrong": [
+   "A routing error",
+   "A frame error",
+   "A link failure"
+  ],
+  "ex": "Without the key, ciphertext cannot be decrypted."
+ },
+ {
+  "q": "Which of the following statements BEST describes the role of Layer 6 in encryption?",
+  "correct": [
+   "It encrypts data before sending and decrypts it after receiving."
+  ],
+  "wrong": [
+   "It chooses encrypted routes between routers on the WAN.",
+   "It encrypts the MAC addresses in every Ethernet frame.",
+   "It encrypts the electrical signals on the copper cable."
+  ],
+  "ex": "Layer 6 converts data to and from ciphertext."
+ },
+ {
+  "q": "A network technician must explain what Layer 6 does to a new hire.\nWhich of the following are accurate? (Choose two.)",
+  "correct": [
+   "Translates formats",
+   "Compresses data"
+  ],
+  "wrong": [
+   "Assigns IP addresses",
+   "Forwards Ethernet frames",
+   "Detects collisions"
+  ],
+  "ex": "Translation and compression are Layer 6 roles."
+ },
+ {
+  "q": "A medical imaging system sends DICOM files to a viewer that only understands PNG. A converter is installed between them.\nWhich OSI layer function does the converter provide?",
+  "correct": [
+   "Format translation"
+  ],
+  "wrong": [
+   "Path selection by metric",
+   "MAC address resolution",
+   "Collision detection on media"
+  ],
+  "ex": "Converting file formats is a Layer 6 role."
+ }
+]

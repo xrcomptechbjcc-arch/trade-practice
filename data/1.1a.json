@@ -1,0 +1,611 @@
+[
+ {
+  "q": "A technician runs a cable tester on a new drop and finds that pins 1 and 2 show no continuity. The workstation's NIC shows no link light.\nAt which of the following OSI layers is the problem occurring?",
+  "correct": [
+   "Physical"
+  ],
+  "wrong": [
+   "Data link",
+   "Network",
+   "Transport"
+  ],
+  "ex": "Continuity, pinouts, and link lights are Layer 1 concerns."
+ },
+ {
+  "q": "Which of the following is the protocol data unit (PDU) at Layer 1 of the OSI model?",
+  "correct": [
+   "Bits"
+  ],
+  "wrong": [
+   "Frames",
+   "Packets",
+   "Segments"
+  ],
+  "ex": "Layer 1 transmits bits as electrical, light, or radio signals."
+ },
+ {
+  "q": "A network administrator is documenting which devices operate only at Layer 1 so they can be excluded from MAC address troubleshooting.\nWhich of the following devices should be on the list? (Choose two.)",
+  "correct": [
+   "Hub",
+   "Repeater"
+  ],
+  "wrong": [
+   "Bridge",
+   "Layer 2 switch",
+   "Router"
+  ],
+  "ex": "Hubs and repeaters regenerate signals without reading addresses; bridges and switches use MAC addresses."
+ },
+ {
+  "q": "Users in a warehouse report intermittent drops on a copper run that passes next to large industrial motors. The cable tests fine when the motors are off.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Electromagnetic interference from nearby equipment"
+  ],
+  "wrong": [
+   "A duplicate IP address",
+   "A spanning tree loop",
+   "An expired DHCP lease"
+  ],
+  "ex": "Electromagnetic interference from motors degrades signals at Layer 1."
+ },
+ {
+  "q": "Which of the following BEST describes the function of the Physical layer?",
+  "correct": [
+   "It transmits raw bits as electrical, optical, or radio signals over the media."
+  ],
+  "wrong": [
+   "It assigns logical addresses and selects routes between networks.",
+   "It builds frames and uses MAC addresses for delivery on the local segment.",
+   "It establishes, manages, and tears down sessions between applications."
+  ],
+  "ex": "Layer 1 defines how bits are signaled across copper, fiber, or radio."
+ },
+ {
+  "q": "A technician replaces a damaged patch cable with a new one. The link light now comes on, but users still cannot reach a server on another subnet.\nWhich of the following BEST describes the status of troubleshooting by layer?",
+  "correct": [
+   "Layer 1 now appears good"
+  ],
+  "wrong": [
+   "Layer 3 is confirmed working",
+   "Layer 2 is the only suspect left",
+   "Layer 7 must be at fault"
+  ],
+  "ex": "A link light confirms Layer 1; higher layers still need testing."
+ },
+ {
+  "q": "Which of the following are defined at the Physical layer? (Choose two.)",
+  "correct": [
+   "Connector pinouts",
+   "Voltage levels"
+  ],
+  "wrong": [
+   "Source MAC addresses",
+   "IP addresses",
+   "Port numbers"
+  ],
+  "ex": "Pinouts and signal levels are physical specifications."
+ },
+ {
+  "q": "A fiber link between two buildings shows no light at the far end. A visual fault locator shows light escaping at a sharp bend in the cable tray.\nWhich of the following layers is affected?",
+  "correct": [
+   "Layer 1"
+  ],
+  "wrong": [
+   "Layer 2",
+   "Layer 3",
+   "Layer 4"
+  ],
+  "ex": "Bends causing signal loss are physical media problems."
+ },
+ {
+  "q": "Which of the following is MOST commonly used to test Layer 1 on copper cabling?",
+  "correct": [
+   "A cable tester"
+  ],
+  "wrong": [
+   "A protocol analyzer",
+   "An nslookup query",
+   "A port scanner tool"
+  ],
+  "ex": "Cable testers verify wiring, continuity, and pinouts."
+ },
+ {
+  "q": "A new switch port shows no link to a server. The technician confirms the server NIC is set to 1 Gbps full duplex and the cable is a crossover cable.\nWhich of the following should the technician check FIRST?",
+  "correct": [
+   "The cable type"
+  ],
+  "wrong": [
+   "The VLAN membership",
+   "The default gateway",
+   "The DNS server settings"
+  ],
+  "ex": "Wrong cable types are a Layer 1 issue; modern ports often use Auto-MDIX, but checking the cable comes first."
+ },
+ {
+  "q": "Which of the following describes Layer 1 media types? (Choose two.)",
+  "correct": [
+   "Fiber optic",
+   "Twisted pair"
+  ],
+  "wrong": [
+   "Ethernet frames",
+   "IP datagrams",
+   "TCP segments"
+  ],
+  "ex": "Media types are physical; frames, datagrams, and segments are PDUs of higher layers."
+ },
+ {
+  "q": "An analyst reviews switch statistics and sees a port flapping up and down every few seconds. The patch cable is pinched under a desk leg.\nWhich of the following OSI layers is MOST likely responsible?",
+  "correct": [
+   "Physical"
+  ],
+  "wrong": [
+   "Network",
+   "Session",
+   "Presentation"
+  ],
+  "ex": "Damaged cabling causes link flaps at Layer 1."
+ },
+ {
+  "q": "Which of the following is NOT a Layer 1 component?",
+  "correct": [
+   "Router"
+  ],
+  "wrong": [
+   "Patch panel",
+   "SFP transceiver",
+   "Media converter"
+  ],
+  "ex": "Routers operate at Layer 3."
+ },
+ {
+  "q": "A company converts a copper uplink to fiber using a small device that changes electrical signals to light without reading addresses.\nWhich of the following devices is being used?",
+  "correct": [
+   "Media converter"
+  ],
+  "wrong": [
+   "Layer 3 switch",
+   "Wireless controller",
+   "Proxy server"
+  ],
+  "ex": "Media converters change signal types at Layer 1."
+ },
+ {
+  "q": "Which of the following BEST describes signal attenuation?",
+  "correct": [
+   "Signal weakening"
+  ],
+  "wrong": [
+   "Address conflicts",
+   "Routing loops",
+   "Frame collisions"
+  ],
+  "ex": "Attenuation is loss of signal strength over distance."
+ },
+ {
+  "q": "A 120-meter Cat 6 run between two closets has high error counts. Shorter runs in the same building work well.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The run exceeds the 100-meter limit, causing attenuation."
+  ],
+  "wrong": [
+   "The subnet mask on the far switch is configured incorrectly.",
+   "The routing table is missing a path to the remote closet.",
+   "The certificate on the switch management page expired."
+  ],
+  "ex": "Copper Ethernet is limited to 100 meters; longer runs attenuate."
+ },
+ {
+  "q": "Which of the following transmission methods operate at Layer 1? (Choose two.)",
+  "correct": [
+   "Electrical",
+   "Light"
+  ],
+  "wrong": [
+   "MAC learning",
+   "Route selection",
+   "Port mapping"
+  ],
+  "ex": "Layer 1 carries bits as electrical or light signals."
+ },
+ {
+  "q": "During a site survey, a technician finds a cable run where the jacket is crushed and several conductors are exposed.\nWhich of the following should the technician do FIRST?",
+  "correct": [
+   "Replace the cable"
+  ],
+  "wrong": [
+   "Change the VLAN ID",
+   "Update the DNS record",
+   "Reboot the router"
+  ],
+  "ex": "Physical damage must be fixed before testing higher layers."
+ },
+ {
+  "q": "Which of the following does the Physical layer define?",
+  "correct": [
+   "Data rates"
+  ],
+  "wrong": [
+   "Routing metrics",
+   "Session tokens",
+   "File formats"
+  ],
+  "ex": "Layer 1 sets signaling rates and media characteristics."
+ },
+ {
+  "q": "A help desk ticket reports \"no network.\" The technician sees the NIC link light is off and the cable is unplugged from the wall jack.\nWhich troubleshooting approach did the technician use?",
+  "correct": [
+   "Bottom-up"
+  ],
+  "wrong": [
+   "Top-down",
+   "Divide and conquer",
+   "Spot the difference"
+  ],
+  "ex": "Bottom-up starts at Layer 1."
+ },
+ {
+  "q": "Which of the following are Layer 1 problems? (Choose two.)",
+  "correct": [
+   "Broken connector",
+   "Crosstalk"
+  ],
+  "wrong": [
+   "A wrong VLAN",
+   "An incorrect ACL",
+   "A DNS failure"
+  ],
+  "ex": "Connectors and crosstalk are physical issues."
+ },
+ {
+  "q": "A technician terminates a cable but untwists the pairs several inches before the RJ45 connector. The link negotiates at only 100 Mbps.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Crosstalk caused by the untwisted pairs"
+  ],
+  "wrong": [
+   "A duplicate MAC address on the segment",
+   "DHCP scope exhaustion",
+   "A misconfigured ACL"
+  ],
+  "ex": "Excess untwisting increases crosstalk, a Layer 1 problem."
+ },
+ {
+  "q": "Which of the following devices regenerates a signal to extend distance?",
+  "correct": [
+   "Repeater"
+  ],
+  "wrong": [
+   "Layer 3 router",
+   "Stateful firewall",
+   "Load balancer"
+  ],
+  "ex": "Repeaters work at Layer 1."
+ },
+ {
+  "q": "A wireless client shows a strong SSID list but has very low signal strength in one room because of a concrete wall.\nWhich OSI layer is affected by the wall?",
+  "correct": [
+   "Physical"
+  ],
+  "wrong": [
+   "Network",
+   "Transport",
+   "Application"
+  ],
+  "ex": "Radio signal propagation is Layer 1."
+ },
+ {
+  "q": "Which of the following statements BEST describes the relationship between Layer 1 and Layer 2?",
+  "correct": [
+   "Layer 2 frames are converted to bits that Layer 1 places on the media."
+  ],
+  "wrong": [
+   "Layer 1 builds frames and passes them up to Layer 2.",
+   "Layer 2 encodes bits into signals for transmission.",
+   "The two layers operate independently and never exchange data."
+  ],
+  "ex": "Frames are converted to bits for transmission."
+ },
+ {
+  "q": "Two switches are connected with fiber. One side uses a 1000BASE-SX transceiver and the other uses 1000BASE-LX. The link does not come up.\nWhich of the following is the cause?",
+  "correct": [
+   "The transceivers use mismatched optic standards"
+  ],
+  "wrong": [
+   "A VLAN mismatch",
+   "A duplicate IP address",
+   "A wrong default gateway"
+  ],
+  "ex": "Mismatched optics are a Layer 1 problem."
+ },
+ {
+  "q": "Which of the following tools locates a specific cable at a patch panel?",
+  "correct": [
+   "Toner probe"
+  ],
+  "wrong": [
+   "Protocol analyzer",
+   "Port scanner",
+   "Netstat"
+  ],
+  "ex": "A toner and probe traces cables physically."
+ },
+ {
+  "q": "A technician must trace an unlabeled cable from an office jack to the correct patch panel port.\nWhich of the following tools is BEST?",
+  "correct": [
+   "Toner and probe"
+  ],
+  "wrong": [
+   "A Wi-Fi analyzer",
+   "A packet capture tool",
+   "A loopback adapter"
+  ],
+  "ex": "Tone generators trace copper cable paths."
+ },
+ {
+  "q": "Which of the following are Physical layer specifications? (Choose two.)",
+  "correct": [
+   "Cable category",
+   "Max distance"
+  ],
+  "wrong": [
+   "Subnet mask",
+   "TCP window size",
+   "DNS record TTL"
+  ],
+  "ex": "Cable ratings and distances are Layer 1."
+ },
+ {
+  "q": "A new PoE camera does not power on. The switch shows the port is up, but no power is drawn.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "The camera's PoE class against the port's PoE standard"
+  ],
+  "wrong": [
+   "The DNS server setting on the camera",
+   "The DHCP lease time",
+   "The SNMP community string"
+  ],
+  "ex": "PoE delivery is a physical-layer power issue."
+ },
+ {
+  "q": "Which of the following BEST describes a Physical layer topology?",
+  "correct": [
+   "How devices are physically cabled together"
+  ],
+  "wrong": [
+   "How data is routed",
+   "How names resolve",
+   "How apps exchange data"
+  ],
+  "ex": "Physical topology describes actual connections."
+ },
+ {
+  "q": "After an electrician's work in a ceiling, three offices lose connectivity at once. All three cables share the same tray.\nWhich of the following is MOST likely?",
+  "correct": [
+   "Cables in the ceiling were damaged during the electrical work."
+  ],
+  "wrong": [
+   "The DHCP server stopped issuing leases to those offices.",
+   "The DNS server became unavailable to the affected users.",
+   "The switch license expired at the same time as the work."
+  ],
+  "ex": "Shared physical path suggests damaged cabling."
+ },
+ {
+  "q": "Which of the following statements BEST describes duplex at the Physical layer?",
+  "correct": [
+   "Duplex defines whether a link can send and receive at the same time."
+  ],
+  "wrong": [
+   "Duplex defines the maximum frame size allowed on a link.",
+   "Duplex sets the length of the hardware address used on the media.",
+   "Duplex limits the number of router hops a packet can cross."
+  ],
+  "ex": "Half and full duplex describe send/receive directions."
+ },
+ {
+  "q": "A switch port and server NIC are configured with mismatched duplex settings. Users see late collisions and slow transfers.\nWhich of the following should be done?",
+  "correct": [
+   "Set both sides to the same speed and duplex"
+  ],
+  "wrong": [
+   "Change the server's IP address",
+   "Add a static route",
+   "Flush the DNS cache"
+  ],
+  "ex": "Duplex mismatches cause collisions and slow links."
+ },
+ {
+  "q": "Which of the following signals would a fiber optic cable carry?",
+  "correct": [
+   "Light"
+  ],
+  "wrong": [
+   "Radio waves",
+   "Electrical voltage",
+   "Sound waves"
+  ],
+  "ex": "Fiber carries light pulses."
+ },
+ {
+  "q": "A technician uses an optical power meter and finds received light below the transceiver's sensitivity.\nWhich of the following issues is this?",
+  "correct": [
+   "Signal loss"
+  ],
+  "wrong": [
+   "Routing loop",
+   "MAC flooding",
+   "DNS poisoning"
+  ],
+  "ex": "Low light levels indicate physical signal loss."
+ },
+ {
+  "q": "Which of the following are examples of Layer 1 hardware? (Choose two.)",
+  "correct": [
+   "Patch panel",
+   "Cable"
+  ],
+  "wrong": [
+   "Layer 2 switch",
+   "Router",
+   "Firewall"
+  ],
+  "ex": "Passive cabling components are Layer 1."
+ },
+ {
+  "q": "A remote site reports total loss of connectivity. The router logs show the WAN interface went \"down/down\" at 2:14 a.m.\nWhich layer should be investigated FIRST?",
+  "correct": [
+   "Layer 1"
+  ],
+  "wrong": [
+   "Layer 4",
+   "Layer 5",
+   "Layer 7"
+  ],
+  "ex": "Down/down usually indicates a physical problem."
+ },
+ {
+  "q": "Which of the following describes encoding at the Physical layer?",
+  "correct": [
+   "Converting bits into signals"
+  ],
+  "wrong": [
+   "Converting names to addresses",
+   "Converting text into HTML",
+   "Converting frames to packets"
+  ],
+  "ex": "Layer 1 encodes bits into media signals."
+ },
+ {
+  "q": "A technician wants to verify a NIC can send and receive without a network cable connected.\nWhich of the following should be used?",
+  "correct": [
+   "Loopback plug"
+  ],
+  "wrong": [
+   "Toner probe",
+   "Wi-Fi analyzer",
+   "Crimper tool"
+  ],
+  "ex": "A loopback plug tests the port's physical operation."
+ },
+ {
+  "q": "Which of the following OSI layers has no addressing?",
+  "correct": [
+   "Physical"
+  ],
+  "wrong": [
+   "Data link",
+   "Network",
+   "Transport"
+  ],
+  "ex": "Layer 1 only moves bits."
+ },
+ {
+  "q": "A data center reports CRC errors on one server port only. Replacing the patch cable clears the errors.\nWhich of the following BEST explains the original issue?",
+  "correct": [
+   "The original cable was damaged"
+  ],
+  "wrong": [
+   "An IP address conflict",
+   "A bad route",
+   "A DNS error"
+  ],
+  "ex": "CRC errors often trace to physical cabling."
+ },
+ {
+  "q": "Which of the following are Layer 1 troubleshooting steps? (Choose two.)",
+  "correct": [
+   "Check link lights",
+   "Reseat the cable"
+  ],
+  "wrong": [
+   "Flush the ARP cache",
+   "Renew the DHCP lease",
+   "Clear the DNS cache"
+  ],
+  "ex": "Lights and connections are physical checks."
+ },
+ {
+  "q": "A technician installs a new access switch, but none of the ports light up. The switch has no power LED.\nWhich layer is the problem MOST likely at?",
+  "correct": [
+   "Layer 1"
+  ],
+  "wrong": [
+   "Layer 2",
+   "Layer 3",
+   "Layer 7"
+  ],
+  "ex": "No power means no physical operation."
+ },
+ {
+  "q": "Which of the following statements BEST describes a hub's behavior?",
+  "correct": [
+   "A hub repeats every incoming signal out all other ports."
+  ],
+  "wrong": [
+   "A hub forwards frames only to the port that matches the MAC.",
+   "A hub routes packets between subnets using IP addresses.",
+   "A hub filters traffic by checking TCP and UDP port numbers."
+  ],
+  "ex": "Hubs are Layer 1 repeaters."
+ },
+ {
+  "q": "A small office still uses an old hub, and users complain of slow performance when several people transfer files at once.\nWhich of the following BEST explains this?",
+  "correct": [
+   "All devices on a hub share one collision domain and its bandwidth."
+  ],
+  "wrong": [
+   "The office has too many VLANs configured on the hub.",
+   "A routing loop exists between the hub and the router.",
+   "DNS latency is slowing every request on the network."
+  ],
+  "ex": "Hub ports share bandwidth and collisions."
+ },
+ {
+  "q": "Which of the following describes Layer 1 in wireless networks?",
+  "correct": [
+   "RF signals"
+  ],
+  "wrong": [
+   "SSID names",
+   "WPA3 keys",
+   "DHCP leases"
+  ],
+  "ex": "RF transmission is physical."
+ },
+ {
+  "q": "A wireless engineer is selecting antennas, frequencies, and transmit power for a new deployment.\nWhich OSI layer is the engineer mainly working with?",
+  "correct": [
+   "Physical"
+  ],
+  "wrong": [
+   "Data link",
+   "Network",
+   "Session"
+  ],
+  "ex": "RF characteristics are Layer 1."
+ },
+ {
+  "q": "Which of the following describes \"bottom-up\" troubleshooting?",
+  "correct": [
+   "Start at Layer 1"
+  ],
+  "wrong": [
+   "Start at Layer 7",
+   "Start at Layer 3",
+   "Start at Layer 4"
+  ],
+  "ex": "Bottom-up begins with physical checks."
+ },
+ {
+  "q": "A network technician is asked to identify Layer 1 indicators of a faulty link.\nWhich of the following are Layer 1 indicators? (Choose two.)",
+  "correct": [
+   "No link light",
+   "CRC errors"
+  ],
+  "wrong": [
+   "Wrong DNS",
+   "APIPA address",
+   "Bad ACL hit"
+  ],
+  "ex": "Link and CRC problems point to physical faults; APIPA is a DHCP issue."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following routing protocols is a link-state interior gateway protocol?",
+  "correct": [
+   "OSPF"
+  ],
+  "wrong": [
+   "BGP",
+   "EIGRP",
+   "RIP"
+  ],
+  "ex": "OSPF floods link-state advertisements and runs SPF to compute routes."
+ },
+ {
+  "q": "Which of the following routing protocols is used to exchange routes between autonomous systems on the internet?",
+  "correct": [
+   "BGP"
+  ],
+  "wrong": [
+   "OSPF",
+   "EIGRP",
+   "RIP"
+  ],
+  "ex": "BGP is the exterior gateway protocol of the internet."
+ },
+ {
+  "q": "Which of the following statements BEST describes EIGRP?",
+  "correct": [
+   "EIGRP is an advanced distance-vector protocol that uses DUAL to choose loop-free paths."
+  ],
+  "wrong": [
+   "EIGRP is a pure link-state protocol that floods LSAs to all routers.",
+   "EIGRP is an exterior path-vector protocol used between ISPs.",
+   "EIGRP is a static routing method configured by hand on each router."
+  ],
+  "ex": "EIGRP is a Cisco-originated advanced distance-vector (hybrid) protocol."
+ },
+ {
+  "q": "Which of the following metrics does OSPF use?",
+  "correct": [
+   "Cost based on bandwidth"
+  ],
+  "wrong": [
+   "Hop count only",
+   "AS path length",
+   "Delay and load"
+  ],
+  "ex": "OSPF cost is typically based on interface bandwidth."
+ },
+ {
+  "q": "Which of the following attributes does BGP primarily use to choose the best path by default?",
+  "correct": [
+   "AS path and attributes"
+  ],
+  "wrong": [
+   "Lowest OSPF interface cost",
+   "Hop count of the route",
+   "Bandwidth and delay only"
+  ],
+  "ex": "BGP is path-vector and compares attributes such as weight, local preference and AS path."
+ },
+ {
+  "q": "A network engineer compares interior and exterior routing protocols.\nWhich of the following are interior gateway protocols? (Choose two.)",
+  "correct": [
+   "OSPF",
+   "EIGRP"
+  ],
+  "wrong": [
+   "BGP between ISPs",
+   "eBGP to a provider",
+   "Static NAT entries"
+  ],
+  "ex": "OSPF and EIGRP route within one organization."
+ },
+ {
+  "q": "A company connects to two ISPs and wants to advertise its own public prefix to both for redundancy.\nWhich of the following routing protocols should be used with the ISPs?",
+  "correct": [
+   "BGP"
+  ],
+  "wrong": [
+   "OSPF area 0",
+   "EIGRP stub",
+   "RIPv2"
+  ],
+  "ex": "Multihoming to ISPs uses eBGP."
+ },
+ {
+  "q": "Which of the following OSPF areas is the backbone area?",
+  "correct": [
+   "Area 0"
+  ],
+  "wrong": [
+   "Area 1",
+   "Area 10",
+   "Area 255"
+  ],
+  "ex": "All OSPF areas must connect to area 0."
+ },
+ {
+  "q": "An engineer adds OSPF area 5 but it isn't connected to area 0. Routes from area 5 don't appear elsewhere.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Areas must touch area 0"
+  ],
+  "wrong": [
+   "Area 5 is reserved",
+   "OSPF needs BGP",
+   "Area numbers must be even"
+  ],
+  "ex": "Non-backbone areas must connect to the backbone through an ABR."
+ },
+ {
+  "q": "Which of the following does OSPF use to discover neighbors?",
+  "correct": [
+   "Hello packets"
+  ],
+  "wrong": [
+   "ARP broadcasts",
+   "DHCP offers",
+   "DNS queries"
+  ],
+  "ex": "Hellos establish and maintain adjacencies."
+ },
+ {
+  "q": "Two OSPF routers on the same link never form an adjacency. One uses a hello interval of 10 seconds and the other 30 seconds.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Timer mismatch"
+  ],
+  "wrong": [
+   "Duplicate router IDs",
+   "BGP not configured",
+   "DNS failure"
+  ],
+  "ex": "Hello and dead timers must match."
+ },
+ {
+  "q": "A technician troubleshoots OSPF neighbors that won't form.\nWhich of the following must match between neighbors? (Choose two.)",
+  "correct": [
+   "Area ID",
+   "Hello/dead timers"
+  ],
+  "wrong": [
+   "Hostname",
+   "Router ID",
+   "Interface description"
+  ],
+  "ex": "Area, timers, subnet, authentication and MTU must agree; router IDs must be unique."
+ },
+ {
+  "q": "Which of the following transport does BGP use?",
+  "correct": [
+   "TCP 179"
+  ],
+  "wrong": [
+   "UDP 179",
+   "IP protocol 89",
+   "UDP 520"
+  ],
+  "ex": "BGP peers over TCP port 179."
+ },
+ {
+  "q": "Which of the following IP protocol numbers does OSPF use?",
+  "correct": [
+   "89"
+  ],
+  "wrong": [
+   "6 (TCP)",
+   "17 (UDP)",
+   "88 (EIGRP)"
+  ],
+  "ex": "OSPF runs directly over IP protocol 89."
+ },
+ {
+  "q": "A firewall between two BGP routers blocks the peering session from establishing.\nWhich of the following should be allowed?",
+  "correct": [
+   "TCP 179"
+  ],
+  "wrong": [
+   "UDP 520",
+   "IP protocol 89",
+   "UDP 161"
+  ],
+  "ex": "BGP uses TCP 179."
+ },
+ {
+  "q": "Which of the following statements BEST describes eBGP?",
+  "correct": [
+   "eBGP exchanges routes between routers in different autonomous systems."
+  ],
+  "wrong": [
+   "eBGP exchanges routes only between routers inside one AS.",
+   "eBGP exchanges routes between two OSPF areas in a campus.",
+   "eBGP exchanges routes between two EIGRP branch sites."
+  ],
+  "ex": "External BGP peers belong to different autonomous systems."
+ },
+ {
+  "q": "Which of the following describes iBGP?",
+  "correct": [
+   "BGP inside one AS"
+  ],
+  "wrong": [
+   "BGP between two ISPs",
+   "OSPF in area 0",
+   "Static routes to ISP"
+  ],
+  "ex": "Internal BGP peers are in the same AS."
+ },
+ {
+  "q": "A router learns 10.1.0.0/16 from OSPF and the same prefix from EIGRP.\nWhich route is installed by default on a Cisco router?",
+  "correct": [
+   "EIGRP (AD 90)"
+  ],
+  "wrong": [
+   "OSPF (AD 110)",
+   "Both, load-shared",
+   "Neither one"
+  ],
+  "ex": "Lower administrative distance wins: EIGRP internal 90 vs OSPF 110."
+ },
+ {
+  "q": "Which of the following statements BEST describes convergence?",
+  "correct": [
+   "All routers have learned a consistent, loop-free view of the network."
+  ],
+  "wrong": [
+   "One router reboots its CPU after a configuration change.",
+   "Two OSPF areas merge into a single area automatically.",
+   "A static route is removed from every router in the network."
+  ],
+  "ex": "Converged networks have consistent routing tables."
+ },
+ {
+  "q": "A network architect lists advantages of link-state routing.\nWhich of the following are benefits of OSPF? (Choose two.)",
+  "correct": [
+   "Fast convergence",
+   "Hierarchical areas"
+  ],
+  "wrong": [
+   "No CPU or memory use",
+   "Vendor-locked design",
+   "Uses hop count only"
+  ],
+  "ex": "OSPF converges quickly and scales with areas."
+ },
+ {
+  "q": "Which of the following EIGRP terms describes the best path to a destination?",
+  "correct": [
+   "Successor"
+  ],
+  "wrong": [
+   "Feasible successor",
+   "Designated router",
+   "Root bridge"
+  ],
+  "ex": "The successor is the primary route; a feasible successor is a loop-free backup."
+ },
+ {
+  "q": "Which of the following EIGRP terms describes a pre-calculated backup route?",
+  "correct": [
+   "Feasible successor"
+  ],
+  "wrong": [
+   "Successor route",
+   "Backup designated router",
+   "Area border router"
+  ],
+  "ex": "Feasible successors allow near-instant failover."
+ },
+ {
+  "q": "An EIGRP router loses its primary route and immediately switches to a backup without recomputing.\nWhich of the following made this possible?",
+  "correct": [
+   "Feasible successor"
+  ],
+  "wrong": [
+   "Designated router",
+   "Route reflector",
+   "OSPF stub area router"
+  ],
+  "ex": "Pre-computed backups speed convergence."
+ },
+ {
+  "q": "Which of the following OSPF roles reduces adjacency count on a multiaccess Ethernet segment?",
+  "correct": [
+   "Designated router"
+  ],
+  "wrong": [
+   "Autonomous system",
+   "Feasible successor",
+   "Route reflector"
+  ],
+  "ex": "The DR and BDR centralize LSA exchange on broadcast segments."
+ },
+ {
+  "q": "An engineer wants a specific router to always become the OSPF DR on a LAN segment.\nWhich of the following should be configured?",
+  "correct": [
+   "The highest OSPF priority on its interface"
+  ],
+  "wrong": [
+   "Lowest router ID",
+   "Lowest cost",
+   "Highest AD"
+  ],
+  "ex": "The highest priority wins the DR election (router ID breaks ties)."
+ },
+ {
+  "q": "Which of the following statements BEST describes an OSPF area border router (ABR)?",
+  "correct": [
+   "An ABR has interfaces in area 0 and at least one other area."
+  ],
+  "wrong": [
+   "An ABR connects the company to other autonomous systems with BGP.",
+   "An ABR is elected to act as the DR on a multiaccess LAN.",
+   "An ABR stores DHCP bindings for every host in the area."
+  ],
+  "ex": "ABRs sit between the backbone and other areas."
+ },
+ {
+  "q": "Which of the following statements BEST describes an autonomous system (AS)?",
+  "correct": [
+   "It is a set of networks under one administrative control and routing policy."
+  ],
+  "wrong": [
+   "It is one VLAN configured on a single access switch.",
+   "It is one OSPF area inside a single campus network.",
+   "It is one pair of EIGRP neighbors on a point-to-point link."
+  ],
+  "ex": "An AS is a set of networks under a single routing policy, identified by an ASN."
+ },
+ {
+  "q": "A company wants to influence which of its two ISPs incoming internet traffic prefers.\nWhich of the following BGP techniques is commonly used?",
+  "correct": [
+   "AS path prepending"
+  ],
+  "wrong": [
+   "OSPF interface cost change",
+   "EIGRP variance setting",
+   "Higher local preference"
+  ],
+  "ex": "Prepending makes one path look longer to outside networks."
+ },
+ {
+  "q": "A company wants outbound traffic to prefer ISP A over ISP B across all its BGP routers.\nWhich of the following BGP attributes is BEST?",
+  "correct": [
+   "Local preference"
+  ],
+  "wrong": [
+   "AS path prepending",
+   "OSPF DR priority",
+   "EIGRP delay"
+  ],
+  "ex": "Higher local preference controls outbound path selection within the AS."
+ },
+ {
+  "q": "A student matches routing protocols to types.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "OSPF – link state",
+   "BGP – path vector"
+  ],
+  "wrong": [
+   "EIGRP – path vector",
+   "BGP – link state",
+   "OSPF – distance vector"
+  ],
+  "ex": "OSPF is link state; BGP is path vector; EIGRP is advanced distance vector."
+ },
+ {
+  "q": "Which of the following does EIGRP use as its default metric components?",
+  "correct": [
+   "Bandwidth and delay"
+  ],
+  "wrong": [
+   "Hop count only",
+   "AS path length",
+   "Cost from bandwidth only"
+  ],
+  "ex": "EIGRP's composite metric uses bandwidth and delay by default."
+ },
+ {
+  "q": "An enterprise runs equipment from several vendors and needs a standards-based interior routing protocol.\nWhich of the following is BEST?",
+  "correct": [
+   "OSPF"
+  ],
+  "wrong": [
+   "EIGRP only",
+   "Static only",
+   "RIPv1"
+  ],
+  "ex": "OSPF is an open standard widely supported."
+ },
+ {
+  "q": "Which of the following OSPF LSA databases must be identical within an area?",
+  "correct": [
+   "The link-state database"
+  ],
+  "wrong": [
+   "The RIB only",
+   "The EIGRP topology",
+   "The BGP table"
+  ],
+  "ex": "Routers in an area share the same LSDB."
+ },
+ {
+  "q": "Two OSPF routers have the same router ID, and the network shows unstable routes and log errors.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Assign unique router IDs"
+  ],
+  "wrong": [
+   "Match the router hostnames",
+   "Change the area to area 0",
+   "Disable OSPF hello packets"
+  ],
+  "ex": "Router IDs must be unique."
+ },
+ {
+  "q": "Which of the following is commonly used as an OSPF router ID if configured?",
+  "correct": [
+   "Loopback IP address"
+  ],
+  "wrong": [
+   "Interface MAC address",
+   "Highest VLAN ID number",
+   "Router serial number"
+  ],
+  "ex": "A loopback provides a stable ID."
+ },
+ {
+  "q": "A network engineer secures dynamic routing.\nWhich of the following controls help? (Choose two.)",
+  "correct": [
+   "Neighbor authentication",
+   "Passive user interfaces"
+  ],
+  "wrong": [
+   "Accept routes from anyone",
+   "Broadcast hellos to guests",
+   "Disable route filtering"
+  ],
+  "ex": "Authentication and passive interfaces prevent rogue adjacencies."
+ },
+ {
+  "q": "Which of the following statements BEST describes a passive interface?",
+  "correct": [
+   "Its network is still advertised, but no routing hellos are sent out of it."
+  ],
+  "wrong": [
+   "The interface is administratively shut down and carries no traffic.",
+   "The interface is a trunk that carries all VLANs to another switch.",
+   "The interface mirrors traffic to a monitoring tool for analysis."
+  ],
+  "ex": "The network is advertised, but no adjacencies form on that interface."
+ },
+ {
+  "q": "An attacker connects a router to a user VLAN and forms an OSPF adjacency, injecting bad routes.\nWhich of the following would have MOST likely prevented this?",
+  "correct": [
+   "Passive interface + auth"
+  ],
+  "wrong": [
+   "Lower OSPF hello timers",
+   "Larger subnet mask on VLAN",
+   "Stub area for the user VLAN"
+  ],
+  "ex": "Don't send hellos on user segments and require authentication."
+ },
+ {
+  "q": "Which of the following describes route redistribution?",
+  "correct": [
+   "Sharing routes from one routing protocol into another"
+  ],
+  "wrong": [
+   "Summarizing routes",
+   "Splitting an area",
+   "Filtering routes"
+  ],
+  "ex": "Redistribution imports routes from one source into another."
+ },
+ {
+  "q": "A merged company runs EIGRP while the parent uses OSPF. Both must share routes during migration.\nWhich of the following should be configured on the border router?",
+  "correct": [
+   "Mutual redistribution"
+  ],
+  "wrong": [
+   "Static routes only",
+   "A second area 0",
+   "BGP to the ISP"
+  ],
+  "ex": "Redistribution exchanges routes between the protocols."
+ },
+ {
+  "q": "Which of the following statements BEST describes BGP route reflectors?",
+  "correct": [
+   "They reflect iBGP routes to clients so a full iBGP mesh is not required."
+  ],
+  "wrong": [
+   "They elect the OSPF designated router on a shared segment.",
+   "They replace eBGP sessions with OSPF adjacencies to the ISP.",
+   "They summarize routes between OSPF areas at the border."
+  ],
+  "ex": "Route reflectors relay iBGP routes to clients."
+ },
+ {
+  "q": "An ISP has 50 iBGP routers, and maintaining a full mesh is difficult.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Route reflectors"
+  ],
+  "wrong": [
+   "OSPF areas only",
+   "Static routes only",
+   "Spanning tree"
+  ],
+  "ex": "Reflectors remove the need for every iBGP router to peer with every other."
+ },
+ {
+  "q": "Which of the following does a routing protocol \"hello\" accomplish?",
+  "correct": [
+   "Neighbor discovery"
+  ],
+  "wrong": [
+   "Encrypting updates",
+   "Summarizing tables",
+   "Redistributing routes"
+  ],
+  "ex": "Hellos find and maintain neighbors."
+ },
+ {
+  "q": "A technician compares BGP and OSPF.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "BGP runs over TCP",
+   "OSPF uses areas"
+  ],
+  "wrong": [
+   "OSPF runs over TCP 179",
+   "BGP uses area 0",
+   "BGP uses hop count only"
+  ],
+  "ex": "BGP uses TCP 179; OSPF uses hierarchical areas."
+ },
+ {
+  "q": "A routing table shows codes O, D, and B for different routes.\nWhich protocols do these codes represent?",
+  "correct": [
+   "OSPF, EIGRP, BGP"
+  ],
+  "wrong": [
+   "OSPF, DHCP, BGP",
+   "Static, OSPF, BGP",
+   "RIP, EIGRP, OSPF"
+  ],
+  "ex": "O = OSPF, D = EIGRP (DUAL), B = BGP."
+ },
+ {
+  "q": "Which of the following describes a stub area in OSPF?",
+  "correct": [
+   "Blocks external routes"
+  ],
+  "wrong": [
+   "Accepts all external routes",
+   "Connects to other ASes",
+   "Has no routers"
+  ],
+  "ex": "Stub areas reduce LSAs by using a default route instead of external routes."
+ },
+ {
+  "q": "An engineer wants to reduce routing table size on small branch routers in OSPF.\nWhich of the following is BEST?",
+  "correct": [
+   "Stub areas + summaries"
+  ],
+  "wrong": [
+   "One giant area 0 everywhere",
+   "Redistribute all BGP routes",
+   "Disable OSPF summarization"
+  ],
+  "ex": "Stub areas and summarization shrink tables."
+ },
+ {
+  "q": "Which of the following BEST describes BGP's role on the internet?",
+  "correct": [
+   "Routing between ASes"
+  ],
+  "wrong": [
+   "Assigning IPs to hosts",
+   "Resolving hostnames",
+   "Switching frames"
+  ],
+  "ex": "BGP connects autonomous systems worldwide."
+ },
+ {
+  "q": "A student lists dynamic routing protocol facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "OSPF AD is 110",
+   "eBGP AD is 20"
+  ],
+  "wrong": [
+   "EIGRP AD is 110",
+   "OSPF AD is 20",
+   "eBGP AD is 200"
+  ],
+  "ex": "Cisco defaults: eBGP 20, EIGRP internal 90, OSPF 110, iBGP 200."
+ },
+ {
+  "q": "A technician is told that the branch routers learn routes \"dynamically\" instead of from static entries.\nWhich of the following are benefits of this approach? (Choose two.)",
+  "correct": [
+   "Reroutes around failures",
+   "Learns new subnets itself"
+  ],
+  "wrong": [
+   "Uses no CPU or bandwidth",
+   "Never needs any configuration",
+   "Works without neighbor routers"
+  ],
+  "ex": "Dynamic protocols adapt to topology changes and new networks automatically."
+ }
+]

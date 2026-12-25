@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following protocols is used by ping to test reachability?",
+  "correct": [
+   "ICMP"
+  ],
+  "wrong": [
+   "UDP with no port",
+   "TCP on port 7",
+   "GRE keepalives"
+  ],
+  "ex": "Ping sends ICMP echo requests and receives echo replies."
+ },
+ {
+  "q": "Which of the following statements BEST describes TCP?",
+  "correct": [
+   "TCP sets up a connection and uses acknowledgments to deliver data reliably."
+  ],
+  "wrong": [
+   "TCP sends datagrams without a connection or delivery confirmation.",
+   "TCP tunnels other network protocols inside a GRE header.",
+   "TCP encrypts every packet using keys shared between hosts."
+  ],
+  "ex": "TCP uses handshakes, sequencing, and acknowledgments."
+ },
+ {
+  "q": "Which of the following statements BEST describes how UDP delivers data?",
+  "correct": [
+   "UDP sends datagrams without a session, which keeps overhead low."
+  ],
+  "wrong": [
+   "UDP sets up a connection and guarantees reliable delivery.",
+   "UDP uses a three-way handshake before any data is sent.",
+   "UDP retransmits any segments that the receiver does not acknowledge."
+  ],
+  "ex": "UDP sends datagrams without setup or delivery guarantees."
+ },
+ {
+  "q": "A network engineer chooses transport protocols for different applications.\nWhich of the following applications typically use UDP? (Choose two.)",
+  "correct": [
+   "VoIP media",
+   "DNS queries"
+  ],
+  "wrong": [
+   "Web page downloads",
+   "Email relay on 25",
+   "SSH sessions"
+  ],
+  "ex": "Real-time media and simple queries favor UDP's low overhead."
+ },
+ {
+  "q": "Which of the following is the correct order of the TCP three-way handshake?",
+  "correct": [
+   "SYN, SYN-ACK, ACK"
+  ],
+  "wrong": [
+   "ACK, SYN, SYN-ACK",
+   "SYN, ACK, FIN",
+   "SYN-ACK, SYN, ACK"
+  ],
+  "ex": "The client sends SYN, the server replies SYN-ACK, and the client sends ACK."
+ },
+ {
+  "q": "A packet capture shows a client sending repeated SYN packets to a server on TCP 443, with no SYN-ACK replies.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Port filtered or host down"
+  ],
+  "wrong": [
+   "TLS certificate has expired",
+   "DNS record is misconfigured",
+   "Duplex mismatch on the server NIC"
+  ],
+  "ex": "No SYN-ACK means the connection never establishes."
+ },
+ {
+  "q": "A packet capture shows a client's SYN to port 8080 is answered immediately with a RST.\nWhich of the following does this indicate?",
+  "correct": [
+   "Port closed on host"
+  ],
+  "wrong": [
+   "Port filtered silently",
+   "TLS handshake failure",
+   "Successful connection"
+  ],
+  "ex": "A RST response means the host is up but nothing listens on that port."
+ },
+ {
+  "q": "Which of the following TCP flags gracefully closes a connection?",
+  "correct": [
+   "FIN"
+  ],
+  "wrong": [
+   "SYN",
+   "URG",
+   "PSH"
+  ],
+  "ex": "FIN signals the sender has finished sending."
+ },
+ {
+  "q": "Which of the following protocols does traceroute on Windows (tracert) use by default?",
+  "correct": [
+   "ICMP"
+  ],
+  "wrong": [
+   "UDP probes",
+   "TCP SYN packets",
+   "GRE tunnel packets"
+  ],
+  "ex": "Windows tracert uses ICMP echo; many Unix traceroutes use UDP by default."
+ },
+ {
+  "q": "Which ICMP message type is returned when a packet's TTL reaches zero?",
+  "correct": [
+   "Time exceeded"
+  ],
+  "wrong": [
+   "Echo reply",
+   "Redirect",
+   "Source quench"
+  ],
+  "ex": "Routers send ICMP Time Exceeded, which traceroute relies on."
+ },
+ {
+  "q": "A user can reach a server by IP, but ping fails with \"Request timed out.\" Web access to the server works.\nWhich of the following is the MOST likely explanation?",
+  "correct": [
+   "A firewall between them is blocking ICMP echo requests or replies."
+  ],
+  "wrong": [
+   "The server's TCP stack has failed and must be restarted.",
+   "The server's DNS record points to the wrong address.",
+   "The user's default gateway is configured incorrectly."
+  ],
+  "ex": "Firewalls often block ICMP while allowing application traffic."
+ },
+ {
+  "q": "A firewall administrator decides which ICMP types to permit for troubleshooting and path MTU discovery.\nWhich of the following should typically be allowed? (Choose two.)",
+  "correct": [
+   "Echo request/reply",
+   "Fragmentation needed"
+  ],
+  "wrong": [
+   "All ICMP from internet",
+   "ICMP redirects inbound",
+   "ICMP to broadcast IPs"
+  ],
+  "ex": "Echo aids troubleshooting; \"fragmentation needed\" supports PMTUD."
+ },
+ {
+  "q": "Which of the following statements BEST describes GRE?",
+  "correct": [
+   "GRE encapsulates other protocols, such as multicast routing, inside IP packets."
+  ],
+  "wrong": [
+   "GRE encrypts all traffic inside the tunnel with shared keys.",
+   "GRE assigns IP addresses to the tunnel interfaces automatically.",
+   "GRE authenticates VPN users against a RADIUS server."
+  ],
+  "ex": "Generic Routing Encapsulation wraps packets without encryption."
+ },
+ {
+  "q": "Which of the following IP protocol numbers is used by GRE?",
+  "correct": [
+   "47"
+  ],
+  "wrong": [
+   "50",
+   "51",
+   "17"
+  ],
+  "ex": "GRE is IP protocol 47."
+ },
+ {
+  "q": "A company builds a GRE tunnel between two routers to carry OSPF over the internet but must also encrypt the traffic.\nWhich of the following should be added?",
+  "correct": [
+   "IPsec over GRE"
+  ],
+  "wrong": [
+   "A second GRE tunnel",
+   "ICMP redirects",
+   "UDP checksums"
+  ],
+  "ex": "GRE carries routing protocols; IPsec provides encryption."
+ },
+ {
+  "q": "Which of the following IPsec protocols provides encryption of the payload?",
+  "correct": [
+   "ESP"
+  ],
+  "wrong": [
+   "AH",
+   "IKE",
+   "GRE"
+  ],
+  "ex": "Encapsulating Security Payload provides confidentiality (and can provide integrity)."
+ },
+ {
+  "q": "Which of the following IPsec protocols provides integrity and authentication but NOT encryption?",
+  "correct": [
+   "AH"
+  ],
+  "wrong": [
+   "ESP",
+   "GRE",
+   "TLS"
+  ],
+  "ex": "The Authentication Header authenticates packets but doesn't encrypt."
+ },
+ {
+  "q": "Which of the following protocols negotiates IPsec security associations and keys?",
+  "correct": [
+   "IKE"
+  ],
+  "wrong": [
+   "AH",
+   "ESP",
+   "GRE"
+  ],
+  "ex": "Internet Key Exchange sets up SAs on UDP 500 (4500 with NAT-T)."
+ },
+ {
+  "q": "A firewall administrator must allow a site-to-site IPsec VPN through a firewall.\nWhich of the following must be permitted? (Choose two.)",
+  "correct": [
+   "UDP 500 (IKE)",
+   "IP protocol 50 (ESP)"
+  ],
+  "wrong": [
+   "TCP 3389 (RDP)",
+   "IP protocol 47 (GRE) only",
+   "UDP 69 (TFTP)"
+  ],
+  "ex": "IKE uses UDP 500; ESP is IP protocol 50 (or UDP 4500 with NAT-T)."
+ },
+ {
+  "q": "An IPsec tunnel through a NAT device fails because ESP packets can't be translated.\nWhich of the following features resolves this?",
+  "correct": [
+   "NAT-T on UDP 4500"
+  ],
+  "wrong": [
+   "AH instead of ESP",
+   "GRE without IPsec",
+   "ICMP redirects"
+  ],
+  "ex": "NAT traversal encapsulates ESP in UDP 4500."
+ },
+ {
+  "q": "Which of the following IP protocol numbers is used by ESP?",
+  "correct": [
+   "50"
+  ],
+  "wrong": [
+   "51",
+   "47",
+   "6"
+  ],
+  "ex": "ESP is IP protocol 50; AH is 51."
+ },
+ {
+  "q": "Which of the following IP protocol numbers identifies TCP?",
+  "correct": [
+   "6"
+  ],
+  "wrong": [
+   "17",
+   "1",
+   "47"
+  ],
+  "ex": "TCP is protocol 6; UDP is 17; ICMP is 1."
+ },
+ {
+  "q": "Which of the following IP protocol numbers identifies UDP?",
+  "correct": [
+   "17"
+  ],
+  "wrong": [
+   "6",
+   "1",
+   "50"
+  ],
+  "ex": "UDP is protocol 17."
+ },
+ {
+  "q": "A student matches IP protocol numbers.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "ICMP – 1",
+   "GRE – 47"
+  ],
+  "wrong": [
+   "TCP – 17",
+   "UDP – 6",
+   "ESP – 51"
+  ],
+  "ex": "ICMP is 1; GRE is 47."
+ },
+ {
+  "q": "AH-protected traffic fails when passing through a NAT device, though ESP traffic works.\nWhich of the following BEST explains this?",
+  "correct": [
+   "AH protects the IP header, so NAT's address change breaks the integrity check."
+  ],
+  "wrong": [
+   "AH uses UDP 500, which NAT devices always block.",
+   "AH encrypts the payload, which NAT devices cannot read.",
+   "AH requires GRE, which NAT devices cannot translate."
+  ],
+  "ex": "NAT changes IP headers, breaking AH's integrity check."
+ },
+ {
+  "q": "Which of the following IPsec modes encrypts the entire original IP packet, including its header?",
+  "correct": [
+   "Tunnel mode"
+  ],
+  "wrong": [
+   "Transport mode",
+   "Aggressive mode",
+   "Main mode"
+  ],
+  "ex": "Tunnel mode wraps the whole original packet with a new header."
+ },
+ {
+  "q": "Which of the following IPsec modes is typically used host-to-host, protecting only the payload?",
+  "correct": [
+   "Transport mode"
+  ],
+  "wrong": [
+   "Tunnel mode",
+   "Main mode (IKE)",
+   "Quick mode (IKE)"
+  ],
+  "ex": "Transport mode keeps the original IP header."
+ },
+ {
+  "q": "Two branch routers connect sites over the internet so that whole subnets can communicate securely.\nWhich IPsec mode is MOST appropriate?",
+  "correct": [
+   "Tunnel mode"
+  ],
+  "wrong": [
+   "Transport mode",
+   "AH-only mode",
+   "GRE-only mode"
+  ],
+  "ex": "Site-to-site VPNs use tunnel mode."
+ },
+ {
+  "q": "A network technician compares TCP and UDP.\nWhich of the following are TCP features? (Choose two.)",
+  "correct": [
+   "Sequence numbers",
+   "Retransmissions"
+  ],
+  "wrong": [
+   "No handshake",
+   "No acknowledgments",
+   "Best-effort delivery"
+  ],
+  "ex": "TCP tracks segments and retransmits lost data."
+ },
+ {
+  "q": "Which of the following is a TCP feature that controls how much data can be sent before an acknowledgment?",
+  "correct": [
+   "Window size"
+  ],
+  "wrong": [
+   "TTL value",
+   "DSCP value",
+   "Protocol number"
+  ],
+  "ex": "The window controls flow."
+ },
+ {
+  "q": "Large file transfers over a long-distance link are slow even though bandwidth is high and loss is low.\nWhich of the following is MOST likely limiting throughput?",
+  "correct": [
+   "TCP window size"
+  ],
+  "wrong": [
+   "UDP checksum errors",
+   "ICMP redirect messages",
+   "GRE keepalive timers"
+  ],
+  "ex": "High latency with small windows limits TCP throughput."
+ },
+ {
+  "q": "Which of the following ICMP messages tells a sender a destination can't be reached?",
+  "correct": [
+   "Dest. unreachable"
+  ],
+  "wrong": [
+   "Echo request",
+   "Time exceeded",
+   "Router advertisement"
+  ],
+  "ex": "Type 3 indicates unreachable networks, hosts, or ports."
+ },
+ {
+  "q": "A traceroute shows asterisks at hop 5 but replies at hops 6 through 10.\nWhich of the following is the MOST likely explanation?",
+  "correct": [
+   "Hop 5 filters ICMP replies"
+  ],
+  "wrong": [
+   "The path is broken at hop 5",
+   "Hop 5 is a Layer 2 switch",
+   "DNS failed at hop 5"
+  ],
+  "ex": "Routers may rate-limit or not reply to TTL-expired probes."
+ },
+ {
+  "q": "A security analyst reviews ICMP-based threats.\nWhich of the following are ICMP-related attacks? (Choose two.)",
+  "correct": [
+   "Ping flood",
+   "Smurf attack"
+  ],
+  "wrong": [
+   "SYN flood",
+   "DNS amplification",
+   "DHCP starvation"
+  ],
+  "ex": "Ping floods and Smurf attacks abuse ICMP."
+ },
+ {
+  "q": "Which of the following attacks abuses the TCP handshake by sending many SYNs without completing connections?",
+  "correct": [
+   "SYN flood"
+  ],
+  "wrong": [
+   "Smurf attack",
+   "Ping of death",
+   "ARP poisoning"
+  ],
+  "ex": "SYN floods exhaust server connection tables."
+ },
+ {
+  "q": "A web server's connection table fills with half-open connections from spoofed IPs.\nWhich of the following mitigations is BEST?",
+  "correct": [
+   "SYN cookies"
+  ],
+  "wrong": [
+   "Disable ICMP",
+   "Use GRE",
+   "Lower DNS TTL"
+  ],
+  "ex": "SYN cookies avoid storing state for half-open connections."
+ },
+ {
+  "q": "Which of the following protocols does IKE use?",
+  "correct": [
+   "UDP 500"
+  ],
+  "wrong": [
+   "TCP 500",
+   "UDP 50",
+   "TCP 4500"
+  ],
+  "ex": "IKE uses UDP 500."
+ },
+ {
+  "q": "Which of the following statements BEST describes a connectionless protocol?",
+  "correct": [
+   "It sends data without first setting up a session with the receiver."
+  ],
+  "wrong": [
+   "It completes a three-way handshake before sending any data.",
+   "It guarantees that all data arrives in the original order.",
+   "It retransmits lost data until the receiver acknowledges it."
+  ],
+  "ex": "Connectionless protocols send without establishing sessions."
+ },
+ {
+  "q": "A video conferencing app uses UDP. During congestion some frames are lost, but the call continues.\nWhich of the following BEST explains why UDP is used?",
+  "correct": [
+   "Timeliness over reliability"
+  ],
+  "wrong": [
+   "Built-in payload encryption",
+   "Guaranteed in-order delivery",
+   "Automatic frame retransmission"
+  ],
+  "ex": "Real-time media prefers low latency over retransmission."
+ },
+ {
+  "q": "A firewall administrator writes rules by protocol rather than port.\nWhich of the following protocols have NO port numbers? (Choose two.)",
+  "correct": [
+   "ICMP",
+   "GRE"
+  ],
+  "wrong": [
+   "TCP",
+   "UDP",
+   "SCTP"
+  ],
+  "ex": "ICMP and GRE are identified by protocol number, not ports."
+ },
+ {
+  "q": "Which of the following statements BEST describes a DMVPN design?",
+  "correct": [
+   "Spokes use GRE over IPsec to reach a hub and can build tunnels to each other."
+  ],
+  "wrong": [
+   "A single ICMP tunnel connects each branch site to headquarters.",
+   "Sites exchange UDP broadcasts in a full mesh with no encryption.",
+   "Sites connect over a Layer 2 ring that relies on spanning tree."
+  ],
+  "ex": "Dynamic Multipoint VPN uses mGRE with IPsec."
+ },
+ {
+  "q": "A GRE tunnel is up, but packets larger than about 1,476 bytes are dropped.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Adjust tunnel MTU/MSS"
+  ],
+  "wrong": [
+   "Disable GRE keepalives",
+   "Use UDP instead of TCP",
+   "Enable ICMP redirects"
+  ],
+  "ex": "GRE adds 24 bytes of overhead; adjust MTU or TCP MSS."
+ },
+ {
+  "q": "Which of the following does ESP provide that AH does NOT?",
+  "correct": [
+   "Confidentiality through payload encryption"
+  ],
+  "wrong": [
+   "Integrity",
+   "Origin authentication",
+   "Anti-replay"
+  ],
+  "ex": "Only ESP encrypts."
+ },
+ {
+  "q": "A student matches IPsec components.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "IKE – key exchange",
+   "ESP – encryption"
+  ],
+  "wrong": [
+   "AH – encryption",
+   "GRE – key exchange",
+   "ICMP – authentication"
+  ],
+  "ex": "IKE negotiates keys; ESP encrypts."
+ },
+ {
+  "q": "A firewall allows UDP 500 and UDP 4500 but blocks IP protocol 50. A site-to-site VPN without NAT fails to pass traffic.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "ESP blocked"
+  ],
+  "wrong": [
+   "IKE blocked",
+   "GRE blocked",
+   "ICMP blocked"
+  ],
+  "ex": "Without NAT-T, ESP uses IP protocol 50."
+ },
+ {
+  "q": "Which of the following transport protocols is used by most web, email, and file transfers?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP datagrams",
+   "ICMP messages",
+   "GRE tunnels"
+  ],
+  "ex": "These applications need reliable delivery."
+ },
+ {
+  "q": "A network engineer troubleshoots path MTU problems.\nWhich of the following are likely symptoms? (Choose two.)",
+  "correct": [
+   "Small pings work",
+   "Large transfers stall"
+  ],
+  "wrong": [
+   "DNS lookups always fail",
+   "Hosts get no IP address",
+   "Link LEDs turn off"
+  ],
+  "ex": "Blocked ICMP \"fragmentation needed\" breaks large packets."
+ },
+ {
+  "q": "An engineer runs \"ping -f -l 1472 10.1.1.1\" and receives \"Packet needs to be fragmented but DF set.\"\nWhich of the following does this indicate?",
+  "correct": [
+   "Path MTU below 1500"
+  ],
+  "wrong": [
+   "ICMP disabled on host",
+   "TCP port closed",
+   "GRE tunnel down"
+  ],
+  "ex": "1472 + 28 bytes of headers exceeds the path MTU."
+ },
+ {
+  "q": "Which of the following protocols is MOST appropriate for a protocol that must deliver every byte in order?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "TCP guarantees ordered, reliable delivery."
+ },
+ {
+  "q": "A network administrator must allow two branch routers to exchange OSPF routing updates across an IPsec site-to-site VPN. The VPN encrypts unicast traffic correctly, but OSPF multicast hellos never reach the other side.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Run GRE inside IPsec"
+  ],
+  "wrong": [
+   "Use AH instead of ESP",
+   "Allow ICMP echo replies",
+   "Switch OSPF to UDP 500"
+  ],
+  "ex": "GRE can carry multicast routing traffic, and IPsec then encrypts the GRE tunnel."
+ }
+]

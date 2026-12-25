@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following cloud service models provides complete applications the customer simply uses?",
+  "correct": [
+   "SaaS"
+  ],
+  "wrong": [
+   "IaaS platforms",
+   "PaaS runtimes",
+   "DaaS desktops"
+  ],
+  "ex": "Software as a Service delivers finished applications."
+ },
+ {
+  "q": "Which of the following cloud service models gives the customer control over operating systems while the provider manages hardware?",
+  "correct": [
+   "IaaS"
+  ],
+  "wrong": [
+   "SaaS",
+   "PaaS",
+   "FaaS"
+  ],
+  "ex": "Infrastructure as a Service provides VMs, storage and networks."
+ },
+ {
+  "q": "Which of the following cloud service models provides a managed runtime where developers deploy code without managing the OS?",
+  "correct": [
+   "PaaS"
+  ],
+  "wrong": [
+   "IaaS",
+   "SaaS",
+   "On-premises"
+  ],
+  "ex": "Platform as a Service abstracts the OS and runtime."
+ },
+ {
+  "q": "A company wants employees to use a web-based email and calendar system without installing or patching any servers.\nWhich of the following service models is BEST?",
+  "correct": [
+   "SaaS"
+  ],
+  "wrong": [
+   "IaaS",
+   "PaaS",
+   "Colocation"
+  ],
+  "ex": "SaaS delivers ready-to-use applications."
+ },
+ {
+  "q": "A development team wants to deploy a web application by uploading code. They don't want to patch operating systems or manage web server software.\nWhich of the following service models BEST fits?",
+  "correct": [
+   "PaaS"
+  ],
+  "wrong": [
+   "IaaS",
+   "SaaS",
+   "Bare-metal hosting"
+  ],
+  "ex": "PaaS manages the platform beneath the code."
+ },
+ {
+  "q": "A systems administrator needs to install a custom kernel module and specific security agents on cloud servers.\nWhich of the following service models is required?",
+  "correct": [
+   "IaaS"
+  ],
+  "wrong": [
+   "SaaS",
+   "PaaS",
+   "Serverless FaaS"
+  ],
+  "ex": "Only IaaS gives OS-level control."
+ },
+ {
+  "q": "In an IaaS model, a security analyst documents which items the customer manages.\nWhich of the following are customer responsibilities? (Choose two.)",
+  "correct": [
+   "Operating system patches",
+   "Installed applications"
+  ],
+  "wrong": [
+   "Physical server hardware",
+   "Data center power",
+   "Hypervisor maintenance"
+  ],
+  "ex": "IaaS customers manage everything from the OS upward."
+ },
+ {
+  "q": "A manager compares SaaS and IaaS responsibilities.\nWhich of the following does the provider manage in SaaS but NOT in IaaS? (Choose two.)",
+  "correct": [
+   "Operating system",
+   "Application software"
+  ],
+  "wrong": [
+   "Physical data center",
+   "Physical networking",
+   "Storage hardware"
+  ],
+  "ex": "In SaaS the provider also manages the OS and the application."
+ },
+ {
+  "q": "Which of the following is an example of SaaS?",
+  "correct": [
+   "A hosted CRM web application that users sign in to through a browser"
+  ],
+  "wrong": [
+   "A virtual machine instance that the customer patches",
+   "A managed container runtime for developer code",
+   "A raw block storage volume attached to a VM"
+  ],
+  "ex": "A CRM web application consumed via browser is SaaS."
+ },
+ {
+  "q": "Which of the following is an example of IaaS?",
+  "correct": [
+   "Rented virtual machines"
+  ],
+  "wrong": [
+   "Web-based email service",
+   "Online office suite",
+   "Managed app runtime"
+  ],
+  "ex": "Virtual machines with OS control are IaaS."
+ },
+ {
+  "q": "Which of the following service models gives the customer the LEAST control?",
+  "correct": [
+   "SaaS"
+  ],
+  "wrong": [
+   "IaaS instances",
+   "PaaS runtimes",
+   "Bare-metal hosts"
+  ],
+  "ex": "SaaS customers control mainly their data and user settings."
+ },
+ {
+  "q": "Which of the following service models gives the customer the MOST control in the cloud?",
+  "correct": [
+   "IaaS"
+  ],
+  "wrong": [
+   "SaaS",
+   "PaaS",
+   "FaaS"
+  ],
+  "ex": "IaaS exposes the OS, network config, and storage."
+ },
+ {
+  "q": "A company moves its accounting software to a vendor-hosted web version and no longer runs any servers for it.\nWhich of the following service models is now in use?",
+  "correct": [
+   "SaaS"
+  ],
+  "wrong": [
+   "IaaS",
+   "PaaS",
+   "Private cloud IaaS"
+  ],
+  "ex": "The vendor runs the full application stack."
+ },
+ {
+  "q": "A company uses a SaaS application. An auditor asks who is responsible for user account permissions within the app.\nWhich party is responsible?",
+  "correct": [
+   "The customer, who manages its users' access"
+  ],
+  "wrong": [
+   "The SaaS provider",
+   "The ISP",
+   "The hardware vendor"
+  ],
+  "ex": "Customers always manage their own users and data access."
+ },
+ {
+  "q": "Which of the following statements BEST describes Function as a Service (FaaS)?",
+  "correct": [
+   "Code runs in response to events, and the provider manages all servers."
+  ],
+  "wrong": [
+   "Virtual machines are rented and billed by the hour to the customer.",
+   "Complete hosted applications are delivered to end users.",
+   "Dedicated single-tenant hosts are reserved for one customer."
+  ],
+  "ex": "FaaS runs functions on demand without server management."
+ },
+ {
+  "q": "A developer wants a small function to run only when a file is uploaded and wants to pay only for execution time.\nWhich of the following is BEST?",
+  "correct": [
+   "Serverless function"
+  ],
+  "wrong": [
+   "Always-on IaaS VM",
+   "Dedicated bare-metal host",
+   "SaaS office suite"
+  ],
+  "ex": "Serverless/FaaS bills per execution."
+ },
+ {
+  "q": "A student matches service models to examples.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "SaaS – web email",
+   "IaaS – virtual servers"
+  ],
+  "wrong": [
+   "PaaS – physical racks",
+   "SaaS – raw VM disks",
+   "IaaS – finished CRM app"
+  ],
+  "ex": "Email is SaaS; virtual servers are IaaS."
+ },
+ {
+  "q": "Which of the following is MOST closely associated with PaaS?",
+  "correct": [
+   "Managed app runtime"
+  ],
+  "wrong": [
+   "Rented virtual machines",
+   "Hosted office suite",
+   "Raw hypervisor access"
+  ],
+  "ex": "PaaS offers managed runtimes and services for developers."
+ },
+ {
+  "q": "A network engineer must configure VPC subnets, route tables, and security groups for cloud-hosted servers.\nWhich of the following service models is the engineer MOST likely using?",
+  "correct": [
+   "IaaS"
+  ],
+  "wrong": [
+   "SaaS",
+   "PaaS",
+   "DaaS"
+  ],
+  "ex": "IaaS customers design their virtual networks."
+ },
+ {
+  "q": "Which of the following is a benefit of SaaS for organizations?",
+  "correct": [
+   "No app servers to maintain"
+  ],
+  "wrong": [
+   "Full OS customization rights",
+   "Control of the hypervisor",
+   "Ownership of the hardware"
+  ],
+  "ex": "The provider handles infrastructure and app maintenance."
+ },
+ {
+  "q": "Which of the following is a drawback of SaaS?",
+  "correct": [
+   "The customer can customize the application only within the vendor's limits."
+  ],
+  "wrong": [
+   "The customer must patch the operating system on every app server.",
+   "The customer must buy and rack the servers that host the app.",
+   "The customer must manage the hypervisors in the vendor's cloud."
+  ],
+  "ex": "SaaS limits customization to provider options."
+ },
+ {
+  "q": "An organization wants a managed database service where the provider handles patching, backups, and failover, but the organization designs schemas.\nWhich of the following service models does this BEST represent?",
+  "correct": [
+   "PaaS"
+  ],
+  "wrong": [
+   "IaaS",
+   "SaaS",
+   "On-premises"
+  ],
+  "ex": "Managed database services are generally PaaS."
+ },
+ {
+  "q": "A cloud architect compares PaaS with IaaS.\nWhich of the following are advantages of PaaS? (Choose two.)",
+  "correct": [
+   "Less OS management",
+   "Faster development"
+  ],
+  "wrong": [
+   "Full kernel control",
+   "Custom hypervisor",
+   "Physical access to hosts"
+  ],
+  "ex": "PaaS removes OS tasks so developers focus on code."
+ },
+ {
+  "q": "Which of the following statements BEST describes Desktop as a Service (DaaS)?",
+  "correct": [
+   "A provider hosts virtual desktops that users reach over the network."
+  ],
+  "wrong": [
+   "A provider hosts email and calendar services for the organization.",
+   "A provider offers raw block storage volumes for virtual machines.",
+   "A provider runs a managed database engine for developers."
+  ],
+  "ex": "DaaS delivers virtual desktops from the cloud."
+ },
+ {
+  "q": "A company wants contractors to access a standard Windows desktop from any device without the company buying PCs.\nWhich of the following is BEST?",
+  "correct": [
+   "DaaS"
+  ],
+  "wrong": [
+   "PaaS",
+   "IaaS storage only",
+   "On-premises PCs"
+  ],
+  "ex": "Desktop as a Service provides virtual desktops on demand."
+ },
+ {
+  "q": "Which of the following service models shifts the MOST responsibility to the provider?",
+  "correct": [
+   "SaaS"
+  ],
+  "wrong": [
+   "IaaS",
+   "PaaS",
+   "Colocation"
+  ],
+  "ex": "SaaS providers manage the entire stack below the data."
+ },
+ {
+  "q": "A security team learns that a SaaS vendor had a breach in its application code.\nWho is responsible for patching that application?",
+  "correct": [
+   "The SaaS vendor"
+  ],
+  "wrong": [
+   "The customer IT team",
+   "The customer's ISP",
+   "The device vendor"
+  ],
+  "ex": "The provider maintains SaaS application code."
+ },
+ {
+  "q": "In an IaaS deployment, a VM is compromised because the guest OS was never patched.\nWhich party is responsible?",
+  "correct": [
+   "The customer"
+  ],
+  "wrong": [
+   "The cloud provider",
+   "The hypervisor vendor",
+   "The ISP"
+  ],
+  "ex": "Guest OS patching is the customer's job in IaaS."
+ },
+ {
+  "q": "Which of the following describes \"XaaS\"?",
+  "correct": [
+   "Anything as a service"
+  ],
+  "wrong": [
+   "Extended storage tier",
+   "Cross-site app access",
+   "XML transport service"
+  ],
+  "ex": "XaaS refers broadly to services delivered via cloud."
+ },
+ {
+  "q": "A team needs a cloud solution for hosting a legacy app that requires a specific OS version and registry settings.\nWhich of the following could meet this need? (Choose two.)",
+  "correct": [
+   "IaaS virtual machine",
+   "Dedicated cloud host"
+  ],
+  "wrong": [
+   "SaaS office suite",
+   "PaaS managed web runtime",
+   "FaaS event functions"
+  ],
+  "ex": "Only OS-level access options support legacy requirements."
+ },
+ {
+  "q": "Which of the following is an example of PaaS?",
+  "correct": [
+   "Managed web app hosting"
+  ],
+  "wrong": [
+   "Hosted word processor",
+   "Rented bare-metal server",
+   "On-premises file server"
+  ],
+  "ex": "Web app hosting platforms manage OS and runtime."
+ },
+ {
+  "q": "A small business wants a website builder where it only adds content and the provider handles everything else.\nWhich of the following service models is this?",
+  "correct": [
+   "SaaS"
+  ],
+  "wrong": [
+   "IaaS",
+   "PaaS with OS access",
+   "Colocation"
+  ],
+  "ex": "The business uses a finished application."
+ },
+ {
+  "q": "Which of the following is MOST important for a network administrator to control in IaaS?",
+  "correct": [
+   "Virtual network config"
+  ],
+  "wrong": [
+   "Physical host placement",
+   "Hypervisor patch level",
+   "Host firmware updates"
+  ],
+  "ex": "Customers configure VPCs, subnets and access rules."
+ },
+ {
+  "q": "A company's developers complain that IaaS requires too much time patching servers instead of writing code.\nWhich of the following changes would BEST help?",
+  "correct": [
+   "Move the application to PaaS so the provider patches the OS."
+  ],
+  "wrong": [
+   "Move the application to dedicated bare-metal servers.",
+   "Add more VMs to spread the patching work across teams.",
+   "Buy on-premises servers so developers control patching."
+  ],
+  "ex": "PaaS offloads OS and runtime maintenance."
+ },
+ {
+  "q": "Which of the following statements BEST describes serverless computing?",
+  "correct": [
+   "Servers still exist, but the provider manages them so the customer doesn't."
+  ],
+  "wrong": [
+   "No servers exist at all, and code runs only in browsers.",
+   "The customer manages every server, patch, and runtime.",
+   "Servers run on employee laptops instead of in a data center."
+  ],
+  "ex": "Servers still exist, but the provider manages them entirely."
+ },
+ {
+  "q": "A cloud consultant explains SaaS to a client.\nWhich of the following are typical SaaS characteristics? (Choose two.)",
+  "correct": [
+   "Subscription pricing",
+   "Browser-based access"
+  ],
+  "wrong": [
+   "Full OS-level control",
+   "Customer-run hypervisor",
+   "Physical server ownership"
+  ],
+  "ex": "SaaS is usually subscription-based and accessed via browser or app."
+ },
+ {
+  "q": "A data team uses a provider's managed analytics platform. The provider handles infrastructure, but the team writes and deploys its own processing jobs.\nWhich service model does this BEST represent?",
+  "correct": [
+   "PaaS"
+  ],
+  "wrong": [
+   "SaaS",
+   "IaaS",
+   "On-premises"
+  ],
+  "ex": "Developers bring code; the provider manages the platform."
+ },
+ {
+  "q": "Which of the following describes block storage volumes attached to cloud VMs?",
+  "correct": [
+   "IaaS"
+  ],
+  "wrong": [
+   "SaaS",
+   "PaaS",
+   "DaaS"
+  ],
+  "ex": "Raw storage resources are part of IaaS."
+ },
+ {
+  "q": "A company must keep full control over firewall software running inside its cloud servers.\nWhich service model is required?",
+  "correct": [
+   "IaaS"
+  ],
+  "wrong": [
+   "SaaS",
+   "PaaS",
+   "FaaS"
+  ],
+  "ex": "Only IaaS allows installing host-based software."
+ },
+ {
+  "q": "Which of the following is a key consideration when using SaaS for sensitive data?",
+  "correct": [
+   "How the vendor protects, stores, and handles the data"
+  ],
+  "wrong": [
+   "Choice of hypervisor brand",
+   "Provider's VM image formats",
+   "Provider's internal routing"
+  ],
+  "ex": "Customers rely on the vendor to secure their data."
+ },
+ {
+  "q": "An auditor reviews a SaaS contract.\nWhich items are MOST important to verify? (Choose two.)",
+  "correct": [
+   "Data ownership terms",
+   "Uptime SLA"
+  ],
+  "wrong": [
+   "Provider's server CPU model",
+   "Hypervisor brand used",
+   "Provider's VM host count"
+  ],
+  "ex": "Data rights and availability guarantees matter most for SaaS."
+ },
+ {
+  "q": "A team runs containers on a managed Kubernetes service. The provider manages the control plane; the team manages worker node images.\nWhich of the following BEST describes this?",
+  "correct": [
+   "Between IaaS and PaaS"
+  ],
+  "wrong": [
+   "Pure SaaS",
+   "Pure on-premises hosting",
+   "Pure DaaS offering"
+  ],
+  "ex": "Managed Kubernetes blends IaaS and PaaS responsibilities."
+ },
+ {
+  "q": "Which of the following BEST summarizes service model control?",
+  "correct": [
+   "Customer control goes from IaaS (most) to PaaS to SaaS (least)."
+  ],
+  "wrong": [
+   "Customer control goes from SaaS (most) to PaaS to IaaS (least).",
+   "Customer control goes from PaaS (most) to IaaS to SaaS (least).",
+   "All three service models give the customer identical control."
+  ],
+  "ex": "Control decreases from IaaS to SaaS."
+ },
+ {
+  "q": "A company wants to run a third-party network monitoring tool on servers it controls in the cloud.\nWhich service model is BEST?",
+  "correct": [
+   "IaaS"
+  ],
+  "wrong": [
+   "SaaS",
+   "PaaS",
+   "DaaS"
+  ],
+  "ex": "IaaS supports installing any software."
+ },
+ {
+  "q": "Which of the following is MOST likely a PaaS feature?",
+  "correct": [
+   "Built-in auto-scaling"
+  ],
+  "wrong": [
+   "Physical NIC selection",
+   "BIOS configuration",
+   "Rack placement"
+  ],
+  "ex": "PaaS often includes auto-scaling and managed runtimes."
+ },
+ {
+  "q": "A help desk technician supports users of a SaaS CRM.\nWhich tasks remain the customer's responsibility? (Choose two.)",
+  "correct": [
+   "User account access",
+   "Data accuracy"
+  ],
+  "wrong": [
+   "App server patching",
+   "Database engine upgrades",
+   "Host hardware replacement"
+  ],
+  "ex": "Customers manage users and data within SaaS."
+ },
+ {
+  "q": "A school wants an online learning platform where teachers upload content and the provider manages hosting and updates.\nWhich of the following service models is BEST?",
+  "correct": [
+   "SaaS"
+  ],
+  "wrong": [
+   "IaaS",
+   "PaaS",
+   "Private IaaS"
+  ],
+  "ex": "A ready-made learning platform is SaaS."
+ },
+ {
+  "q": "Which of the following describes the customer's responsibility in all service models?",
+  "correct": [
+   "Data and access"
+  ],
+  "wrong": [
+   "Physical security",
+   "Hypervisor patches",
+   "Guest OS patches"
+  ],
+  "ex": "Customers always own their data and user access."
+ },
+ {
+  "q": "An admin moves a web app from IaaS VMs to a PaaS platform.\nWhich of the following tasks will the admin MOST likely no longer perform?",
+  "correct": [
+   "Patching the operating system"
+  ],
+  "wrong": [
+   "Writing app code",
+   "Managing user data",
+   "Setting access rules"
+  ],
+  "ex": "PaaS providers patch the OS."
+ },
+ {
+  "q": "Which of the following service models is BEST suited for developers who want to avoid infrastructure management?",
+  "correct": [
+   "PaaS"
+  ],
+  "wrong": [
+   "IaaS",
+   "Bare metal",
+   "Colocation"
+  ],
+  "ex": "PaaS lets developers focus on code."
+ }
+]

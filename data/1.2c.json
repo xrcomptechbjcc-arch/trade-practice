@@ -1,0 +1,607 @@
+[
+ {
+  "q": "Which of the following BEST describes a virtual private network (VPN)?",
+  "correct": [
+   "An encrypted tunnel over a shared network"
+  ],
+  "wrong": [
+   "A dedicated leased line between two sites",
+   "A separate VLAN for guest wireless users",
+   "A cache of web content near users"
+  ],
+  "ex": "VPNs create secure tunnels across untrusted networks such as the internet."
+ },
+ {
+  "q": "Remote employees need secure access to internal file servers from home internet connections.\nWhich of the following should the company deploy?",
+  "correct": [
+   "Client-to-site VPN"
+  ],
+  "wrong": [
+   "Site-to-site VPN tunnel",
+   "Content delivery network",
+   "Wireless LAN controller"
+  ],
+  "ex": "Client-to-site (remote access) VPNs connect individual users."
+ },
+ {
+  "q": "A company wants its branch office LAN and headquarters LAN to communicate securely over the internet at all times without user action.\nWhich of the following should be configured?",
+  "correct": [
+   "Site-to-site VPN"
+  ],
+  "wrong": [
+   "Client-to-site VPN",
+   "Clientless SSL portal",
+   "Split-horizon DNS"
+  ],
+  "ex": "Site-to-site VPNs connect whole networks between gateways."
+ },
+ {
+  "q": "A network engineer is choosing protocols for a VPN.\nWhich of the following are commonly used to build VPN tunnels? (Choose two.)",
+  "correct": [
+   "IPsec",
+   "TLS"
+  ],
+  "wrong": [
+   "SNMPv3",
+   "SSH tunnels only",
+   "LLDP"
+  ],
+  "ex": "IPsec and TLS (SSL VPN) are common VPN technologies."
+ },
+ {
+  "q": "Which of the following statements BEST describes quality of service (QoS)?",
+  "correct": [
+   "QoS gives some traffic types priority over others when links are busy."
+  ],
+  "wrong": [
+   "QoS encrypts every traffic type before it leaves the network.",
+   "QoS caches popular traffic on servers located near users.",
+   "QoS blocks traffic using only TCP and UDP port numbers."
+  ],
+  "ex": "QoS gives preferential treatment to important traffic."
+ },
+ {
+  "q": "Users complain that VoIP calls become choppy whenever large file backups run during business hours.\nWhich of the following would BEST improve call quality?",
+  "correct": [
+   "QoS for voice traffic"
+  ],
+  "wrong": [
+   "A longer DHCP lease time",
+   "A larger DNS cache",
+   "A new SSID for voice"
+  ],
+  "ex": "QoS prioritizes latency-sensitive voice over bulk data."
+ },
+ {
+  "q": "Which of the following fields in an IP header is commonly used to mark QoS priority?",
+  "correct": [
+   "DSCP"
+  ],
+  "wrong": [
+   "TTL field",
+   "Header checksum",
+   "Fragment offset"
+  ],
+  "ex": "Differentiated Services Code Point bits mark traffic classes."
+ },
+ {
+  "q": "Which of the following Layer 2 field marks priority in an 802.1Q tag?",
+  "correct": [
+   "PCP (CoS)"
+  ],
+  "wrong": [
+   "DSCP field",
+   "TTL value",
+   "Hop limit"
+  ],
+  "ex": "The 3-bit Priority Code Point provides Class of Service."
+ },
+ {
+  "q": "An administrator marks voice packets with DSCP EF so routers place them in a priority queue.\nWhich QoS concept is being applied?",
+  "correct": [
+   "Classification and marking"
+  ],
+  "wrong": [
+   "Port mirroring and capture",
+   "Address translation",
+   "Link aggregation"
+  ],
+  "ex": "Traffic is identified and marked for later queuing."
+ },
+ {
+  "q": "A network team lists traffic types that are sensitive to delay and jitter.\nWhich of the following benefit MOST from QoS priority? (Choose two.)",
+  "correct": [
+   "VoIP calls",
+   "Video conferencing"
+  ],
+  "wrong": [
+   "Nightly file backups",
+   "Software update downloads",
+   "Email delivery"
+  ],
+  "ex": "Real-time voice and video need low latency and jitter."
+ },
+ {
+  "q": "Which of the following statements BEST describes traffic shaping?",
+  "correct": [
+   "Shaping buffers excess traffic to smooth it to a configured rate."
+  ],
+  "wrong": [
+   "Shaping drops all traffic above the rate limit immediately.",
+   "Shaping encrypts bursts of traffic before they are sent.",
+   "Shaping routes packets along the path with the fewest hops."
+  ],
+  "ex": "Shaping delays excess traffic to fit a rate."
+ },
+ {
+  "q": "Which of the following statements BEST describes traffic policing?",
+  "correct": [
+   "Policing drops or re-marks traffic that exceeds the rate."
+  ],
+  "wrong": [
+   "Policing buffers excess traffic and sends it later at a lower rate.",
+   "Policing caches traffic at edge servers to reduce WAN usage.",
+   "Policing translates private IP addresses into public addresses."
+  ],
+  "ex": "Policing enforces a rate by dropping or remarking traffic."
+ },
+ {
+  "q": "An ISP limits a customer to 100 Mbps and discards any traffic above that rate immediately.\nWhich of the following is the ISP using?",
+  "correct": [
+   "Policing"
+  ],
+  "wrong": [
+   "Shaping",
+   "Caching",
+   "Tunneling"
+  ],
+  "ex": "Immediate discard of excess is policing."
+ },
+ {
+  "q": "Which of the following BEST describes time to live (TTL) in IP?",
+  "correct": [
+   "It limits how many router hops a packet can cross before being discarded."
+  ],
+  "wrong": [
+   "It limits session minutes",
+   "It limits cable length",
+   "It limits DNS lookups"
+  ],
+  "ex": "TTL is decremented by each router; at zero the packet is dropped."
+ },
+ {
+  "q": "A routing loop forms between two routers. Packets circle until they are discarded.\nWhich of the following stops each looping packet?",
+  "correct": [
+   "TTL reaching zero"
+  ],
+  "wrong": [
+   "DSCP re-marking",
+   "IPsec encryption",
+   "QoS traffic policing"
+  ],
+  "ex": "TTL prevents packets from looping forever."
+ },
+ {
+  "q": "Which of the following tools relies on TTL to discover each router in a path?",
+  "correct": [
+   "traceroute"
+  ],
+  "wrong": [
+   "nslookup",
+   "netstat -r",
+   "ipconfig /all"
+  ],
+  "ex": "Traceroute sends packets with increasing TTLs."
+ },
+ {
+  "q": "A traceroute shows asterisks at hop 4 but responses at hops 5 through 8.\nWhich of the following is the MOST likely explanation?",
+  "correct": [
+   "Hop 4 does not reply to the probes but still forwards traffic."
+  ],
+  "wrong": [
+   "Hop 4 is a Layer 2 switch that has no IP address.",
+   "TTL processing is disabled on the router at hop 4.",
+   "The VPN tunnel ends at hop 4 and drops all probes."
+  ],
+  "ex": "Some routers do not reply to expired TTL probes."
+ },
+ {
+  "q": "Which of the following statements BEST describes DNS TTL?",
+  "correct": [
+   "It tells resolvers how long they may cache a DNS record."
+  ],
+  "wrong": [
+   "It sets how many router hops a DNS query can travel.",
+   "It controls how long a VPN tunnel stays connected.",
+   "It sets how quickly QoS queues are emptied on a router."
+  ],
+  "ex": "DNS TTL controls caching duration of records."
+ },
+ {
+  "q": "An administrator plans to move a website to a new IP next week and wants clients to pick up the change quickly.\nWhich of the following should be done before the move?",
+  "correct": [
+   "Lower the DNS record TTL"
+  ],
+  "wrong": [
+   "Raise the IP header TTL",
+   "Enable QoS for HTTP traffic",
+   "Add a site-to-site VPN"
+  ],
+  "ex": "Short DNS TTLs make cached records expire sooner."
+ },
+ {
+  "q": "Which of the following VPN modes encrypts the entire original IP packet in IPsec?",
+  "correct": [
+   "Tunnel mode"
+  ],
+  "wrong": [
+   "Transport mode",
+   "Split mode",
+   "Clientless mode"
+  ],
+  "ex": "Tunnel mode encapsulates the whole packet; transport mode protects the payload."
+ },
+ {
+  "q": "Which of the following IPsec protocols provides encryption?",
+  "correct": [
+   "ESP"
+  ],
+  "wrong": [
+   "Authentication Header (AH)",
+   "Internet Key Exchange (IKE)",
+   "Generic Routing Encapsulation"
+  ],
+  "ex": "Encapsulating Security Payload encrypts; AH only authenticates."
+ },
+ {
+  "q": "Remote users connect through a VPN, but all their internet browsing also goes through headquarters, making it slow.\nWhich of the following would allow internet traffic to go directly out the user's home connection?",
+  "correct": [
+   "Split tunnel"
+  ],
+  "wrong": [
+   "Full tunnel",
+   "Site-to-site",
+   "Transport mode"
+  ],
+  "ex": "Split tunneling sends only corporate traffic through the VPN."
+ },
+ {
+  "q": "A security policy requires all remote user traffic to be inspected by company firewalls.\nWhich VPN setting should be used?",
+  "correct": [
+   "Full tunnel"
+  ],
+  "wrong": [
+   "Split tunnel",
+   "Clientless only",
+   "No tunnel"
+  ],
+  "ex": "Full tunnel sends all traffic through the VPN."
+ },
+ {
+  "q": "Which of the following describes a clientless VPN?",
+  "correct": [
+   "Access via web browser"
+  ],
+  "wrong": [
+   "Requires installed agent",
+   "Connects two routers",
+   "Uses no encryption"
+  ],
+  "ex": "Clientless SSL VPNs work through a browser portal."
+ },
+ {
+  "q": "An administrator compares split and full tunnel VPNs.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "Split tunnel saves bandwidth",
+   "Full tunnel improves inspection"
+  ],
+  "wrong": [
+   "Split tunnel encrypts all traffic",
+   "Full tunnel sends web directly",
+   "Both need no authentication"
+  ],
+  "ex": "Split tunnel offloads internet traffic; full tunnel allows central inspection."
+ },
+ {
+  "q": "A QoS policy uses several queues, and voice traffic is always serviced first before other queues.\nWhich queuing method is this?",
+  "correct": [
+   "Priority queuing"
+  ],
+  "wrong": [
+   "First-in, first-out",
+   "Round-robin DNS",
+   "Random early drop"
+  ],
+  "ex": "Strict priority queues serve high-priority traffic first."
+ },
+ {
+  "q": "Which of the following is a downside of strict priority queuing?",
+  "correct": [
+   "Other traffic can starve"
+  ],
+  "wrong": [
+   "Voice traffic is delayed",
+   "Packets lose their TTL",
+   "VPNs stop working"
+  ],
+  "ex": "Low-priority queues may get little service under load."
+ },
+ {
+  "q": "A network has plenty of bandwidth most of the day but gets congested at 9 a.m. when everyone logs in.\nWhen does QoS have the MOST effect?",
+  "correct": [
+   "During periods of congestion"
+  ],
+  "wrong": [
+   "When links are idle",
+   "Only on wireless",
+   "Only at night"
+  ],
+  "ex": "QoS matters when traffic competes for limited capacity."
+ },
+ {
+  "q": "Which of the following DSCP values is commonly used for voice traffic?",
+  "correct": [
+   "EF (46)"
+  ],
+  "wrong": [
+   "AF11 (10)",
+   "CS1 (8)",
+   "Default (0)"
+  ],
+  "ex": "Expedited Forwarding is used for voice."
+ },
+ {
+  "q": "A VPN tunnel is established, but users cannot reach servers because the encryption settings do not match at each end.\nWhich of the following should be compared on both gateways?",
+  "correct": [
+   "The IPsec proposals"
+  ],
+  "wrong": [
+   "DNS TTL values",
+   "QoS queue sizes",
+   "Switch port speeds"
+  ],
+  "ex": "Mismatched IKE/IPsec proposals prevent tunnels from working."
+ },
+ {
+  "q": "Which of the following protocol negotiates keys for IPsec?",
+  "correct": [
+   "IKE"
+  ],
+  "wrong": [
+   "Encapsulating Security Payload",
+   "Authentication Header",
+   "PPTP control channel"
+  ],
+  "ex": "Internet Key Exchange sets up security associations."
+ },
+ {
+  "q": "An administrator wants a VPN that works through most hotel firewalls because it uses TCP 443.\nWhich VPN type is MOST suitable?",
+  "correct": [
+   "SSL/TLS VPN"
+  ],
+  "wrong": [
+   "PPTP VPN",
+   "L2TP without IPsec",
+   "GRE tunnel only"
+  ],
+  "ex": "TLS VPNs use HTTPS ports, which are rarely blocked."
+ },
+ {
+  "q": "Which of the following VPN protocols is considered outdated and insecure?",
+  "correct": [
+   "PPTP"
+  ],
+  "wrong": [
+   "IPsec IKEv2",
+   "TLS 1.3",
+   "WireGuard"
+  ],
+  "ex": "PPTP has known cryptographic weaknesses."
+ },
+ {
+  "q": "A network technician must describe what TTL does in different contexts.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "IP TTL limits hops",
+   "DNS TTL limits caching"
+  ],
+  "wrong": [
+   "IP TTL limits seconds online",
+   "DNS TTL limits router hops",
+   "TTL encrypts packets"
+  ],
+  "ex": "TTL has different meanings in IP and DNS."
+ },
+ {
+  "q": "A ping reply shows \"TTL=57\" from a remote server that likely started at 64.\nAbout how many router hops are between the hosts?",
+  "correct": [
+   "About 7"
+  ],
+  "wrong": [
+   "57",
+   "64",
+   "121"
+  ],
+  "ex": "64 − 57 = 7 hops."
+ },
+ {
+  "q": "Which of the following describes a common default TTL for Windows hosts?",
+  "correct": [
+   "128"
+  ],
+  "wrong": [
+   "255",
+   "64",
+   "30"
+  ],
+  "ex": "Windows commonly uses 128; many Linux systems use 64."
+ },
+ {
+  "q": "An IP phone call has good bandwidth but users hear gaps because packets arrive at uneven intervals.\nWhich metric is the problem?",
+  "correct": [
+   "Jitter"
+  ],
+  "wrong": [
+   "Throughput",
+   "TTL",
+   "MTU"
+  ],
+  "ex": "Jitter is variation in packet delay."
+ },
+ {
+  "q": "Which of the following describes QoS \"trust boundary\"?",
+  "correct": [
+   "Where markings are trusted"
+  ],
+  "wrong": [
+   "Where VPN tunnels terminate",
+   "Where DNS caching ends",
+   "Where QoS queues are emptied"
+  ],
+  "ex": "Devices beyond the boundary may have markings reset."
+ },
+ {
+  "q": "Users mark their own PC traffic as high priority to make downloads faster.\nWhich of the following should the network do?",
+  "correct": [
+   "Re-mark at the edge"
+  ],
+  "wrong": [
+   "Trust all markings",
+   "Disable QoS entirely",
+   "Increase the TTL"
+  ],
+  "ex": "Untrusted markings should be reset at the access edge."
+ },
+ {
+  "q": "Which of the following is MOST likely to be placed in the lowest QoS priority?",
+  "correct": [
+   "Bulk backups"
+  ],
+  "wrong": [
+   "Voice calls",
+   "Video meetings",
+   "Network control"
+  ],
+  "ex": "Bulk, delay-tolerant traffic gets lower priority."
+ },
+ {
+  "q": "A company uses a VPN for branch connectivity and needs the tunnel to come back up automatically after an ISP outage.\nWhich of the following should be enabled?",
+  "correct": [
+   "Dead peer detection"
+  ],
+  "wrong": [
+   "Split tunneling",
+   "QoS traffic policing",
+   "A lower IP header TTL"
+  ],
+  "ex": "DPD detects failed peers so tunnels can re-establish."
+ },
+ {
+  "q": "Which of the following statements BEST describes the purpose of a VPN concentrator?",
+  "correct": [
+   "It terminates and manages a large number of VPN tunnels."
+  ],
+  "wrong": [
+   "It caches web content for users at branch offices.",
+   "It assigns IP address leases to remote VPN clients only.",
+   "It measures wireless signal strength for remote users."
+  ],
+  "ex": "Concentrators handle large numbers of VPN sessions."
+ },
+ {
+  "q": "A company with 2,000 remote workers needs a central device to handle all their VPN connections.\nWhich of the following is the BEST choice?",
+  "correct": [
+   "VPN concentrator"
+  ],
+  "wrong": [
+   "Wireless controller",
+   "Content delivery network",
+   "Network tap"
+  ],
+  "ex": "Concentrators scale remote access."
+ },
+ {
+  "q": "Which of the following VPN types does NOT encrypt traffic by itself?",
+  "correct": [
+   "GRE"
+  ],
+  "wrong": [
+   "IPsec",
+   "TLS",
+   "WireGuard"
+  ],
+  "ex": "GRE encapsulates but does not encrypt; it is often paired with IPsec."
+ },
+ {
+  "q": "An engineer needs to carry multicast routing updates between sites through an IPsec VPN that only supports unicast.\nWhich of the following is commonly combined with IPsec to solve this?",
+  "correct": [
+   "GRE over IPsec"
+  ],
+  "wrong": [
+   "PPTP over TLS",
+   "L2TP without IPsec",
+   "SSL VPN in clientless mode"
+  ],
+  "ex": "GRE carries multicast and is encrypted by IPsec."
+ },
+ {
+  "q": "Which of the following BEST describes QoS bandwidth reservation?",
+  "correct": [
+   "It guarantees a minimum share of bandwidth to a traffic class."
+  ],
+  "wrong": [
+   "It blocks a traffic class entirely.",
+   "It encrypts the reserved traffic.",
+   "It raises each packet's TTL."
+  ],
+  "ex": "Reservations ensure a class gets at least some bandwidth."
+ },
+ {
+  "q": "A network administrator plans QoS for a call center.\nWhich of the following steps are part of a QoS design? (Choose two.)",
+  "correct": [
+   "Classify traffic",
+   "Queue by priority"
+  ],
+  "wrong": [
+   "Disable all VPNs",
+   "Raise every TTL",
+   "Remove DNS caching"
+  ],
+  "ex": "QoS identifies traffic and applies queuing policies."
+ },
+ {
+  "q": "A packet's DSCP marking is changed from EF to default (0) by an ISP.\nWhich of the following is MOST likely to happen to voice quality over that ISP link?",
+  "correct": [
+   "It may degrade"
+  ],
+  "wrong": [
+   "It will improve",
+   "It will encrypt",
+   "It stays guaranteed"
+  ],
+  "ex": "Without priority marking, voice is treated like normal traffic."
+ },
+ {
+  "q": "Which of the following is NOT a VPN benefit?",
+  "correct": [
+   "Faster raw bandwidth"
+  ],
+  "wrong": [
+   "Confidentiality of data",
+   "Integrity checking",
+   "Secure remote access"
+  ],
+  "ex": "VPNs add overhead; they do not increase bandwidth."
+ },
+ {
+  "q": "A school limits student streaming video to 20 Mbps total so classroom apps stay responsive, buffering bursts instead of dropping them.\nWhich of the following techniques is being used?",
+  "correct": [
+   "Traffic shaping"
+  ],
+  "wrong": [
+   "Traffic policing",
+   "Split tunneling",
+   "Anycast routing"
+  ],
+  "ex": "Shaping buffers traffic to a configured rate."
+ }
+]

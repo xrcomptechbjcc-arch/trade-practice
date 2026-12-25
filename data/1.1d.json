@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following is the PDU at Layer 4 when TCP is used?",
+  "correct": [
+   "A segment"
+  ],
+  "wrong": [
+   "A frame",
+   "A packet",
+   "A bit"
+  ],
+  "ex": "TCP data at the Transport layer is a segment; UDP is often called a datagram."
+ },
+ {
+  "q": "A file transfer application must guarantee that every byte arrives in order, even across a congested WAN link.\nWhich of the following Transport layer protocols should the application use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "TCP provides sequencing, acknowledgments, and retransmission."
+ },
+ {
+  "q": "A VoIP system must keep latency low. Occasional lost packets are acceptable, but retransmitted audio would arrive too late to be useful.\nWhich of the following protocols is MOST appropriate?",
+  "correct": [
+   "UDP"
+  ],
+  "wrong": [
+   "TCP",
+   "SMTP",
+   "ARP"
+  ],
+  "ex": "UDP avoids retransmission delays for real-time traffic."
+ },
+ {
+  "q": "Which of the following describes the TCP three-way handshake?",
+  "correct": [
+   "SYN, SYN-ACK, ACK"
+  ],
+  "wrong": [
+   "SYN, ACK, FIN",
+   "ACK, SYN, RST",
+   "FIN, ACK, SYN-ACK"
+  ],
+  "ex": "TCP opens a connection with SYN, SYN-ACK, then ACK."
+ },
+ {
+  "q": "A network engineer is comparing TCP and UDP features.\nWhich of the following are features of TCP? (Choose two.)",
+  "correct": [
+   "Acknowledgments",
+   "Sequencing"
+  ],
+  "wrong": [
+   "Connectionless delivery",
+   "No flow control",
+   "No error recovery"
+  ],
+  "ex": "TCP is connection-oriented with sequencing and ACKs."
+ },
+ {
+  "q": "A packet capture shows a client sending SYN packets to a server on port 443, but the server never replies.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A firewall is silently dropping traffic to that port."
+  ],
+  "wrong": [
+   "The DNS A record for the server points to the wrong host.",
+   "The client received an APIPA address from the network.",
+   "The server's MAC address belongs to the wrong vendor."
+  ],
+  "ex": "Unanswered SYNs often mean the port is filtered or the service is down."
+ },
+ {
+  "q": "Which of the following identifies the application on a host at Layer 4?",
+  "correct": [
+   "Port number"
+  ],
+  "wrong": [
+   "MAC address",
+   "Subnet mask",
+   "VLAN tag"
+  ],
+  "ex": "Ports identify the service or application."
+ },
+ {
+  "q": "A server must handle web and email traffic on the same IP address.\nWhich of the following lets the server deliver each request to the correct service?",
+  "correct": [
+   "Port numbers"
+  ],
+  "wrong": [
+   "MAC addresses",
+   "VLAN IDs",
+   "TTL values"
+  ],
+  "ex": "Different ports separate services on one IP."
+ },
+ {
+  "q": "Which of the following port ranges are well-known ports?",
+  "correct": [
+   "0–1023"
+  ],
+  "wrong": [
+   "1024–49151",
+   "49152–65535",
+   "65536–70000"
+  ],
+  "ex": "Well-known ports are 0 through 1023."
+ },
+ {
+  "q": "A client opens a connection to a web server and uses source port 51544.\nWhich type of port is the client using?",
+  "correct": [
+   "Ephemeral"
+  ],
+  "wrong": [
+   "Well-known",
+   "Registered",
+   "Reserved"
+  ],
+  "ex": "Clients use dynamic/ephemeral source ports, usually 49152–65535."
+ },
+ {
+  "q": "Which of the following describes TCP flow control?",
+  "correct": [
+   "Window size"
+  ],
+  "wrong": [
+   "TTL value",
+   "FCS check",
+   "VLAN tag priority"
+  ],
+  "ex": "The receiver's window controls how much data can be sent before an ACK."
+ },
+ {
+  "q": "A packet capture shows many TCP retransmissions and duplicate ACKs between a client and a file server.\nWhich of the following does this MOST likely indicate?",
+  "correct": [
+   "Packet loss"
+  ],
+  "wrong": [
+   "DNS failure",
+   "DHCP exhaustion",
+   "Wrong VLAN"
+  ],
+  "ex": "Retransmissions occur when segments are lost."
+ },
+ {
+  "q": "Which of the following flags ends a TCP session gracefully?",
+  "correct": [
+   "FIN"
+  ],
+  "wrong": [
+   "SYN",
+   "URG",
+   "PSH"
+  ],
+  "ex": "FIN closes a connection; RST aborts it."
+ },
+ {
+  "q": "A firewall immediately returns a TCP RST when a client tries to connect to port 3389.\nWhich of the following BEST describes what happened?",
+  "correct": [
+   "The connection was refused, so no TCP session was established."
+  ],
+  "wrong": [
+   "The packet was fragmented and could not be reassembled.",
+   "The server's host name could not be resolved.",
+   "The client's DHCP address lease expired."
+  ],
+  "ex": "RST indicates the connection was rejected."
+ },
+ {
+  "q": "A network technician must identify protocols that commonly use UDP.\nWhich of the following typically use UDP? (Choose two.)",
+  "correct": [
+   "DNS",
+   "TFTP"
+  ],
+  "wrong": [
+   "HTTPS",
+   "SSH",
+   "SMTP relay"
+  ],
+  "ex": "DNS queries and TFTP use UDP; HTTPS, SSH, and SMTP use TCP."
+ },
+ {
+  "q": "Which of the following statements BEST describes UDP?",
+  "correct": [
+   "UDP sends datagrams without setting up a connection or confirming delivery."
+  ],
+  "wrong": [
+   "UDP establishes a session with a three-way handshake before sending data.",
+   "UDP encrypts all payloads by default before transmission.",
+   "UDP operates only at Layer 3 and has no port numbers."
+  ],
+  "ex": "UDP sends datagrams without a handshake."
+ },
+ {
+  "q": "A video streaming service switches from TCP to UDP and users report smoother playback during network congestion.\nWhich of the following BEST explains the improvement?",
+  "correct": [
+   "UDP has less overhead and no retransmission delays"
+  ],
+  "wrong": [
+   "Better encryption",
+   "Larger addresses",
+   "Shorter MAC tables"
+  ],
+  "ex": "UDP has a small header and no retransmission waits."
+ },
+ {
+  "q": "Which of the following is the size of a UDP header?",
+  "correct": [
+   "8 bytes"
+  ],
+  "wrong": [
+   "20 bytes",
+   "40 bytes",
+   "64 bytes"
+  ],
+  "ex": "UDP headers are 8 bytes; TCP headers are at least 20."
+ },
+ {
+  "q": "An administrator runs \"netstat -an\" and sees a connection in the ESTABLISHED state on port 22.\nWhich of the following does this show?",
+  "correct": [
+   "An active SSH session"
+  ],
+  "wrong": [
+   "A blocked web request",
+   "A failed DNS lookup",
+   "A closed listening socket"
+  ],
+  "ex": "Port 22 ESTABLISHED indicates an open SSH connection."
+ },
+ {
+  "q": "Which of the following tools shows listening ports on a host? (Choose two.)",
+  "correct": [
+   "netstat",
+   "Nmap"
+  ],
+  "wrong": [
+   "arp",
+   "tracert",
+   "nslookup"
+  ],
+  "ex": "netstat shows local sockets; Nmap scans remote ports."
+ },
+ {
+  "q": "A security analyst scans a server and finds TCP ports 21, 23, and 443 open.\nWhich of the following should be recommended FIRST?",
+  "correct": [
+   "Close 21 and 23"
+  ],
+  "wrong": [
+   "Add more VLANs",
+   "Lower the TTL",
+   "Increase the MTU size"
+  ],
+  "ex": "FTP (21) and Telnet (23) are insecure and should be disabled if unneeded."
+ },
+ {
+  "q": "Which of the following combinations identifies a unique network connection?",
+  "correct": [
+   "Source and destination IPs and ports"
+  ],
+  "wrong": [
+   "MACs and VLANs",
+   "Names and TTLs",
+   "Masks and gateways"
+  ],
+  "ex": "A socket pair uses source/destination IPs and ports."
+ },
+ {
+  "q": "Two users behind the same NAT router browse the same website at the same time.\nWhich of the following lets the router keep their sessions separate?",
+  "correct": [
+   "The router tracks each session by its translated source port."
+  ],
+  "wrong": [
+   "The router assigns each user a different MAC vendor ID.",
+   "The router gives each session a different TTL value.",
+   "The router sends each user to a different DNS server."
+  ],
+  "ex": "PAT tracks sessions by port."
+ },
+ {
+  "q": "Which of the following is the purpose of the TCP sequence number?",
+  "correct": [
+   "Order the data"
+  ],
+  "wrong": [
+   "Choose the route",
+   "Find the MAC",
+   "Encrypt the payload"
+  ],
+  "ex": "Sequence numbers let the receiver reassemble data in order."
+ },
+ {
+  "q": "A user reports that large downloads restart from the beginning after brief drops. The application uses UDP with no recovery.\nWhich change would MOST likely help?",
+  "correct": [
+   "Use TCP instead"
+  ],
+  "wrong": [
+   "Use a static MAC",
+   "Change the VLAN",
+   "Lower the DNS TTL"
+  ],
+  "ex": "TCP's reliability features recover from loss."
+ },
+ {
+  "q": "Which of the following statements BEST describes multiplexing at Layer 4?",
+  "correct": [
+   "Port numbers let many applications share one IP address at once."
+  ],
+  "wrong": [
+   "MAC addresses let many IP addresses share one network card.",
+   "VLAN tags let many VLANs share one physical switch port.",
+   "DNS aliases let many hosts share one fully qualified name."
+  ],
+  "ex": "Ports let multiple applications share a network connection."
+ },
+ {
+  "q": "A technician is classifying protocols by transport.\nWhich of the following typically use TCP? (Choose two.)",
+  "correct": [
+   "HTTPS",
+   "SSH"
+  ],
+  "wrong": [
+   "SNMP polling",
+   "Syslog (default)",
+   "NTP"
+  ],
+  "ex": "HTTPS and SSH use TCP; SNMP, syslog, and NTP default to UDP."
+ },
+ {
+  "q": "A firewall administrator writes a rule to allow DNS zone transfers between servers.\nWhich of the following must the rule allow?",
+  "correct": [
+   "TCP 53"
+  ],
+  "wrong": [
+   "UDP 69",
+   "TCP 23",
+   "UDP 123"
+  ],
+  "ex": "Zone transfers use TCP 53; normal queries use UDP 53."
+ },
+ {
+  "q": "Which of the following is the term for TCP's ability to slow down when the network is congested?",
+  "correct": [
+   "Congestion control"
+  ],
+  "wrong": [
+   "Address resolution",
+   "Port forwarding",
+   "Name caching"
+  ],
+  "ex": "TCP reduces its send rate when loss indicates congestion."
+ },
+ {
+  "q": "An engineer sees a SYN flood: thousands of SYN packets with no final ACKs.\nWhich resource is the attacker trying to exhaust?",
+  "correct": [
+   "The server's table of half-open TCP connections"
+  ],
+  "wrong": [
+   "DNS cache entries",
+   "MAC table entries",
+   "DHCP scope leases"
+  ],
+  "ex": "SYN floods fill the server's connection queue."
+ },
+ {
+  "q": "Which of the following protocols adds reliability on top of IP?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "ARP"
+  ],
+  "ex": "TCP adds reliable, ordered delivery."
+ },
+ {
+  "q": "A monitoring system sends SNMP polls over UDP 161. Some polls are lost on a busy link, and the graphs show gaps.\nWhich of the following BEST explains the gaps?",
+  "correct": [
+   "UDP does not retransmit lost datagrams."
+  ],
+  "wrong": [
+   "The TCP window size on the poller is too small.",
+   "The switch MAC address table is full.",
+   "The DNS TTL values are set too long."
+  ],
+  "ex": "Lost UDP datagrams are not resent by the transport."
+ },
+ {
+  "q": "Which of the following port ranges are registered ports?",
+  "correct": [
+   "1024–49151"
+  ],
+  "wrong": [
+   "0–1023",
+   "49152–65535",
+   "1–255"
+  ],
+  "ex": "IANA registered ports run 1024–49151."
+ },
+ {
+  "q": "A packet capture shows a TCP window size of 0 from a server.\nWhich of the following does this indicate?",
+  "correct": [
+   "The server's receive buffer is full, so the client must pause sending."
+  ],
+  "wrong": [
+   "The connection has been switched to an encrypted session.",
+   "The route back to the client is missing from the server.",
+   "The host name in the client's request is invalid."
+  ],
+  "ex": "A zero window tells the sender to pause."
+ },
+ {
+  "q": "Which of the following describes Maximum Segment Size (MSS)?",
+  "correct": [
+   "Max TCP payload"
+  ],
+  "wrong": [
+   "Largest IP address",
+   "Longest cable run",
+   "Biggest MAC table size"
+  ],
+  "ex": "MSS is the largest data payload in a TCP segment."
+ },
+ {
+  "q": "A VPN adds headers that push packets over the MTU, and some web pages load only partially.\nWhich adjustment helps MOST?",
+  "correct": [
+   "Lower the TCP MSS"
+  ],
+  "wrong": [
+   "Raise the DNS TTL",
+   "Disable STP",
+   "Add a VLAN"
+  ],
+  "ex": "MSS clamping keeps segments small enough for the tunnel."
+ },
+ {
+  "q": "Which of the following are Layer 4 header fields? (Choose two.)",
+  "correct": [
+   "Source port",
+   "Dest port"
+  ],
+  "wrong": [
+   "Source MAC",
+   "Destination IP",
+   "VLAN ID"
+  ],
+  "ex": "TCP and UDP headers carry port numbers."
+ },
+ {
+  "q": "A technician uses \"telnet server 25\" to see if the mail service answers.\nWhich of the following is being tested?",
+  "correct": [
+   "Port reachability"
+  ],
+  "wrong": [
+   "Layer 1 continuity",
+   "DNS zone transfer",
+   "ARP resolution"
+  ],
+  "ex": "Connecting to a port tests whether the TCP service is listening."
+ },
+ {
+  "q": "Which of the following is NOT a TCP feature?",
+  "correct": [
+   "Broadcasting"
+  ],
+  "wrong": [
+   "Acknowledgments",
+   "Flow control",
+   "Sequencing"
+  ],
+  "ex": "TCP is unicast and connection-oriented; it does not broadcast."
+ },
+ {
+  "q": "An online game uses UDP. Players see brief jitter but no long pauses.\nWhich of the following BEST describes why UDP suits games?",
+  "correct": [
+   "Late game updates are useless, so speed matters more than retransmitting them."
+  ],
+  "wrong": [
+   "UDP includes built-in encryption that protects player data.",
+   "UDP guarantees that packets arrive in the order they were sent.",
+   "UDP automatically retries lost packets until they are received."
+  ],
+  "ex": "Games favor current data over resending old data."
+ },
+ {
+  "q": "Which of the following describes a TCP connection state that waits for new connections?",
+  "correct": [
+   "LISTEN"
+  ],
+  "wrong": [
+   "CLOSED",
+   "TIME_WAIT",
+   "FIN_WAIT"
+  ],
+  "ex": "Servers wait for connections in the LISTEN state."
+ },
+ {
+  "q": "A server shows thousands of connections in TIME_WAIT after a busy web event.\nWhich of the following BEST describes these connections?",
+  "correct": [
+   "Sessions that have closed and are waiting for late packets to expire."
+  ],
+  "wrong": [
+   "File transfers that are still actively sending data.",
+   "Connections that the firewall blocked during setup.",
+   "Requests waiting on DNS lookups to complete."
+  ],
+  "ex": "TIME_WAIT follows a TCP close."
+ },
+ {
+  "q": "Which OSI layer provides end-to-end reliability?",
+  "correct": [
+   "Transport"
+  ],
+  "wrong": [
+   "Network",
+   "Data link",
+   "Physical"
+  ],
+  "ex": "Layer 4 handles end-to-end delivery."
+ },
+ {
+  "q": "A network administrator is listing Transport layer responsibilities.\nWhich of the following are Layer 4 functions? (Choose two.)",
+  "correct": [
+   "Segmentation",
+   "Port addressing"
+  ],
+  "wrong": [
+   "Routing",
+   "Framing",
+   "Encryption only"
+  ],
+  "ex": "Layer 4 segments data and uses ports."
+ },
+ {
+  "q": "An application sends one UDP datagram that is larger than the path MTU.\nWhich layer handles splitting it for the link?",
+  "correct": [
+   "Network"
+  ],
+  "wrong": [
+   "Transport",
+   "Session",
+   "Application"
+  ],
+  "ex": "IP fragments datagrams that exceed the MTU."
+ },
+ {
+  "q": "Which of the following describes a \"socket\"?",
+  "correct": [
+   "IP plus port"
+  ],
+  "wrong": [
+   "MAC plus VLAN",
+   "Name plus TTL",
+   "Mask plus gateway"
+  ],
+  "ex": "A socket is an IP address and port number."
+ },
+ {
+  "q": "A firewall rule allows outbound TCP 443 but blocks all inbound traffic. Users can still browse HTTPS sites.\nWhich firewall feature allows the replies?",
+  "correct": [
+   "Stateful inspection"
+  ],
+  "wrong": [
+   "Static NAT translation",
+   "MAC address filtering",
+   "Port mirroring (SPAN)"
+  ],
+  "ex": "Stateful firewalls track sessions and allow return traffic."
+ },
+ {
+  "q": "Which of the following does UDP provide?",
+  "correct": [
+   "Checksums"
+  ],
+  "wrong": [
+   "Automatic retransmission",
+   "Ordered sequencing",
+   "Connection handshakes"
+  ],
+  "ex": "UDP includes a checksum but no reliability features."
+ },
+ {
+  "q": "A help desk tech troubleshoots by layer. The user can ping the server, but the web page will not load.\nWhich layer should be checked NEXT?",
+  "correct": [
+   "Transport"
+  ],
+  "wrong": [
+   "Physical",
+   "Data link",
+   "Network"
+  ],
+  "ex": "Ping proves Layer 3; next check if port 80/443 is reachable."
+ },
+ {
+  "q": "A network analyst sees slow transfers and inspects TCP behavior in a capture.\nWhich of the following indicate TCP problems? (Choose two.)",
+  "correct": [
+   "Retransmissions",
+   "Zero window"
+  ],
+  "wrong": [
+   "Valid DNS replies",
+   "Short ARP times",
+   "Normal TTL values"
+  ],
+  "ex": "Retransmissions and zero windows point to loss or a busy receiver."
+ }
+]

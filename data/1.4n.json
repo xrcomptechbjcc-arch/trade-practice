@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following ports does SMB use when running directly over TCP?",
+  "correct": [
+   "TCP 445"
+  ],
+  "wrong": [
+   "TCP 139 only",
+   "UDP 137 only",
+   "TCP 3389"
+  ],
+  "ex": "Modern SMB runs directly over TCP 445."
+ },
+ {
+  "q": "Which of the following statements BEST describes SMB?",
+  "correct": [
+   "SMB is a protocol for sharing files, printers, and other resources on a network."
+  ],
+  "wrong": [
+   "SMB is an encrypted remote desktop protocol for Windows servers.",
+   "SMB is a protocol used to look up accounts in a directory.",
+   "SMB is a protocol used to relay email between mail servers."
+  ],
+  "ex": "Server Message Block shares files, printers, and named pipes."
+ },
+ {
+  "q": "Users cannot map a network drive to \\\\fileserver\\shares, but they can ping the server and browse the web.\nWhich of the following ports should the technician check on the firewall?",
+  "correct": [
+   "TCP 445"
+  ],
+  "wrong": [
+   "TCP 443",
+   "UDP 53",
+   "TCP 3389"
+  ],
+  "ex": "Mapped drives use SMB on TCP 445."
+ },
+ {
+  "q": "A firewall administrator reviews legacy Windows file-sharing traffic.\nWhich of the following ports are associated with NetBIOS-based SMB? (Choose two.)",
+  "correct": [
+   "TCP 139",
+   "UDP 137"
+  ],
+  "wrong": [
+   "TCP 3389 for RDP",
+   "UDP 69 for TFTP",
+   "TCP 636 for LDAPS"
+  ],
+  "ex": "NetBIOS uses UDP 137/138 and TCP 139; direct SMB uses 445."
+ },
+ {
+  "q": "Which of the following SMB versions should be disabled due to serious vulnerabilities?",
+  "correct": [
+   "SMBv1"
+  ],
+  "wrong": [
+   "SMBv2",
+   "SMBv3",
+   "SMB 3.1.1"
+  ],
+  "ex": "SMBv1 is obsolete and was exploited by WannaCry."
+ },
+ {
+  "q": "A ransomware worm spreads rapidly between Windows hosts by exploiting a file-sharing protocol flaw.\nWhich of the following actions would BEST have reduced the spread?",
+  "correct": [
+   "Disable SMBv1, patch"
+  ],
+  "wrong": [
+   "Enable SMBv1 signing only",
+   "Open TCP 445 to internet",
+   "Increase DHCP lease time"
+  ],
+  "ex": "EternalBlue/WannaCry exploited SMBv1 on TCP 445."
+ },
+ {
+  "q": "Which of the following SMB features provides encryption of file transfers?",
+  "correct": [
+   "SMB 3 encryption"
+  ],
+  "wrong": [
+   "SMBv1 packet signing",
+   "NetBIOS name service",
+   "Null session access"
+  ],
+  "ex": "SMB 3.x supports end-to-end encryption."
+ },
+ {
+  "q": "A security engineer hardens Windows file servers.\nWhich of the following steps improve SMB security? (Choose two.)",
+  "correct": [
+   "Disable SMBv1",
+   "Require SMB signing"
+  ],
+  "wrong": [
+   "Allow guest access",
+   "Expose 445 to internet",
+   "Enable null sessions"
+  ],
+  "ex": "Remove old versions and require signing/encryption."
+ },
+ {
+  "q": "A firewall log shows inbound connection attempts to TCP 445 from many internet addresses.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Block inbound 445 at edge"
+  ],
+  "wrong": [
+   "Allow 445 from the internet",
+   "Move SMB to TCP port 80",
+   "Enable SMBv1 on all servers"
+  ],
+  "ex": "SMB should never be exposed directly to the internet."
+ },
+ {
+  "q": "Which of the following transport protocols does SMB over port 445 use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "SMB over 445 uses TCP."
+ },
+ {
+  "q": "Which of the following is the Linux/Unix software suite that provides SMB file sharing?",
+  "correct": [
+   "Samba"
+  ],
+  "wrong": [
+   "Squid",
+   "BIND",
+   "Postfix"
+  ],
+  "ex": "Samba implements SMB on Linux."
+ },
+ {
+  "q": "Linux servers must share folders with Windows clients using native Windows file-sharing.\nWhich of the following should be installed on the Linux servers?",
+  "correct": [
+   "Samba"
+  ],
+  "wrong": [
+   "An NFS client",
+   "An Apache server",
+   "A BIND server"
+  ],
+  "ex": "Samba provides SMB shares to Windows clients."
+ },
+ {
+  "q": "Which of the following file-sharing protocols is MOST commonly used by Linux/Unix hosts instead of SMB?",
+  "correct": [
+   "NFS"
+  ],
+  "wrong": [
+   "SMTP",
+   "SNMP",
+   "TFTP"
+  ],
+  "ex": "The Network File System is common in Unix environments."
+ },
+ {
+  "q": "A student compares file-sharing protocols.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "SMB – TCP 445",
+   "NFS – Unix file sharing"
+  ],
+  "wrong": [
+   "SMB – UDP 69",
+   "NFS – Windows printing only",
+   "SMB – email transfer"
+  ],
+  "ex": "SMB uses 445; NFS is Unix file sharing."
+ },
+ {
+  "q": "Which of the following UNC paths is valid for accessing an SMB share?",
+  "correct": [
+   "\\\\server\\share"
+  ],
+  "wrong": [
+   "//server:445/share",
+   "smb:server/share/",
+   "http://server/share"
+  ],
+  "ex": "Windows uses UNC paths like \\\\server\\share."
+ },
+ {
+  "q": "A user can open \\\\10.1.1.5\\data but not \\\\fileserver\\data.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Name resolution failure"
+  ],
+  "wrong": [
+   "SMB port blocked",
+   "Wrong share permissions",
+   "SMBv3 disabled"
+  ],
+  "ex": "The IP works, so the issue is resolving the hostname."
+ },
+ {
+  "q": "Which of the following Windows commands maps a network drive?",
+  "correct": [
+   "net use"
+  ],
+  "wrong": [
+   "netstat",
+   "nslookup",
+   "ipconfig"
+  ],
+  "ex": "net use connects drive letters to shares."
+ },
+ {
+  "q": "An administrator wants to map drive S: to \\\\fs1\\sales from the command line.\nWhich command is correct?",
+  "correct": [
+   "net use S: \\\\fs1\\sales"
+  ],
+  "wrong": [
+   "net share S: \\\\fs1\\sales",
+   "map S: \\\\fs1\\sales",
+   "mount \\\\fs1\\sales S:"
+  ],
+  "ex": "net use maps the drive."
+ },
+ {
+  "q": "Which of the following statements BEST describes SMB signing?",
+  "correct": [
+   "Each SMB message is signed so the receiver can verify it was not altered."
+  ],
+  "wrong": [
+   "Only the file names are encrypted while the contents stay readable.",
+   "The server assigns IP addresses to clients that connect to shares.",
+   "The server resolves NetBIOS names into IP addresses for clients."
+  ],
+  "ex": "Signing protects against tampering and relay attacks."
+ },
+ {
+  "q": "A penetration tester relays captured SMB authentication to another server to gain access.\nWhich of the following controls would BEST prevent this?",
+  "correct": [
+   "Require SMB signing"
+  ],
+  "wrong": [
+   "Enable SMBv1",
+   "Open TCP 139",
+   "Disable firewalls"
+  ],
+  "ex": "Signing defeats SMB relay attacks."
+ },
+ {
+  "q": "A network technician troubleshoots an inaccessible SMB share.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "TCP 445 reachable",
+   "Share/NTFS permissions"
+  ],
+  "wrong": [
+   "DHCP scope options for clients",
+   "NTP stratum level on server",
+   "SNMP community on the server"
+  ],
+  "ex": "Network access and permissions both affect shares."
+ },
+ {
+  "q": "Which of the following describes the difference between share permissions and NTFS permissions?",
+  "correct": [
+   "When both apply, the most restrictive combined permission wins."
+  ],
+  "wrong": [
+   "Share permissions always win over NTFS permissions.",
+   "NTFS permissions are ignored whenever a share is used.",
+   "Neither type of permission applies to SMB connections."
+  ],
+  "ex": "Over the network, the more restrictive of the two applies."
+ },
+ {
+  "q": "A user has Full Control NTFS permissions on a folder but only Read share permissions. They connect over the network.\nWhich access does the user effectively have?",
+  "correct": [
+   "Read"
+  ],
+  "wrong": [
+   "Full Control",
+   "Modify",
+   "No access"
+  ],
+  "ex": "The most restrictive combined permission applies."
+ },
+ {
+  "q": "Which of the following is MOST likely to use SMB on a home network?",
+  "correct": [
+   "NAS file sharing"
+  ],
+  "wrong": [
+   "Time synchronization",
+   "Web browsing",
+   "Email sending"
+  ],
+  "ex": "NAS devices commonly share files via SMB."
+ },
+ {
+  "q": "A NAS supports only SMBv1, and new Windows clients can't connect.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Update NAS firmware"
+  ],
+  "wrong": [
+   "Enable SMBv1 on all PCs",
+   "Use TCP 139 only",
+   "Disable firewalls"
+  ],
+  "ex": "Update the NAS to support SMBv2/3 rather than re-enabling SMBv1."
+ },
+ {
+  "q": "Which of the following statements BEST describes an administrative share?",
+  "correct": [
+   "It is a hidden share, such as C$, that administrators use for remote access."
+  ],
+  "wrong": [
+   "It is a public guest share that anyone can open without credentials.",
+   "It is a share used only for sharing printers with users.",
+   "It is a share published to users through an HTTP website."
+  ],
+  "ex": "Admin shares end with $ and are hidden."
+ },
+ {
+  "q": "An attacker with admin credentials copies files using \\\\server\\C$.\nWhich of the following share types is being used?",
+  "correct": [
+   "An administrative share"
+  ],
+  "wrong": [
+   "A guest share",
+   "A public share",
+   "A printer share"
+  ],
+  "ex": "C$ is a default administrative share."
+ },
+ {
+  "q": "A security analyst reviews SMB-related attacks.\nWhich of the following are SMB-related threats? (Choose two.)",
+  "correct": [
+   "EternalBlue exploit",
+   "NTLM relay"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "DHCP starvation",
+   "VLAN hopping attack"
+  ],
+  "ex": "SMB has been targeted by exploits and relay attacks."
+ },
+ {
+  "q": "Which of the following OSI layers does SMB operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Session layer only",
+   "Network layer"
+  ],
+  "ex": "SMB is an application-layer protocol."
+ },
+ {
+  "q": "Branch users access a file server across a WAN and find opening large files slow.\nWhich of the following could improve performance?",
+  "correct": [
+   "Local caching, such as BranchCache"
+  ],
+  "wrong": [
+   "Use SMBv1",
+   "Block TCP 445",
+   "Add DNS servers"
+  ],
+  "ex": "Caching reduces repeated WAN transfers."
+ },
+ {
+  "q": "Which of the following describes DFS in Windows file sharing?",
+  "correct": [
+   "A single namespace that hides which server holds each share"
+  ],
+  "wrong": [
+   "A disk formatting system",
+   "A DNS failover service",
+   "A DHCP failover scope"
+  ],
+  "ex": "Distributed File System groups shares into one namespace."
+ },
+ {
+  "q": "An organization wants users to access \\\\corp\\files no matter which server actually holds the data.\nWhich of the following is BEST?",
+  "correct": [
+   "DFS namespace"
+  ],
+  "wrong": [
+   "NetBIOS names",
+   "Static drive maps per server",
+   "Hosts file entries"
+  ],
+  "ex": "DFS abstracts server locations."
+ },
+ {
+  "q": "Which of the following statements BEST describes SMB multichannel?",
+  "correct": [
+   "One SMB session can use several network connections or NICs at once."
+  ],
+  "wrong": [
+   "Many users can connect to the same shared folder at once.",
+   "Many shares can be published from a single file server.",
+   "Several VLANs can be carried over one switch port."
+  ],
+  "ex": "SMB 3 can use several network paths for throughput and resilience."
+ },
+ {
+  "q": "A firewall administrator documents ports to block from the internet.\nWhich of the following should be blocked? (Choose two.)",
+  "correct": [
+   "TCP 445",
+   "TCP 139"
+  ],
+  "wrong": [
+   "TCP 443 to web server",
+   "TCP 25 to mail server",
+   "UDP 53 to DNS server"
+  ],
+  "ex": "SMB and NetBIOS should not be internet-exposed."
+ },
+ {
+  "q": "Which of the following does NetBIOS name service use?",
+  "correct": [
+   "UDP 137"
+  ],
+  "wrong": [
+   "TCP 445",
+   "UDP 162",
+   "TCP 389"
+  ],
+  "ex": "NetBIOS name service is UDP 137."
+ },
+ {
+  "q": "An organization disables NetBIOS over TCP/IP on all clients.\nWhich of the following ports will SMB use?",
+  "correct": [
+   "TCP 445"
+  ],
+  "wrong": [
+   "TCP 139",
+   "UDP 138",
+   "UDP 137"
+  ],
+  "ex": "Without NetBIOS, SMB runs directly on 445."
+ },
+ {
+  "q": "Which of the following is a null session?",
+  "correct": [
+   "An anonymous SMB connection"
+  ],
+  "wrong": [
+   "An SMB 3 session",
+   "An admin share map",
+   "SMB over TLS"
+  ],
+  "ex": "Null sessions connect without credentials and can leak info."
+ },
+ {
+  "q": "A vulnerability scan reports that a server allows SMB null sessions, exposing user lists.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Restrict anonymous access"
+  ],
+  "wrong": [
+   "Enable SMBv1",
+   "Open TCP 139",
+   "Add a share"
+  ],
+  "ex": "Block anonymous enumeration."
+ },
+ {
+  "q": "A student lists facts about SMB.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Uses TCP 445",
+   "SMBv1 is insecure"
+  ],
+  "wrong": [
+   "Uses UDP 69",
+   "SMBv3 lacks encryption",
+   "Port 445 is for DNS"
+  ],
+  "ex": "SMB uses 445; SMBv1 should be disabled."
+ },
+ {
+  "q": "Which of the following tools shows SMB sessions open to a Windows server?",
+  "correct": [
+   "net session"
+  ],
+  "wrong": [
+   "ipconfig /all",
+   "tracert server",
+   "nslookup server"
+  ],
+  "ex": "net session lists connected clients."
+ },
+ {
+  "q": "A file server is slow, and an admin suspects too many open connections.\nWhich command lists open files on the server?",
+  "correct": [
+   "openfiles /query"
+  ],
+  "wrong": [
+   "ping -t",
+   "arp -a",
+   "route print"
+  ],
+  "ex": "openfiles shows files opened by remote users."
+ },
+ {
+  "q": "Which of the following statements BEST describes SMB over QUIC?",
+  "correct": [
+   "SMB traffic is carried over UDP 443 inside a TLS-protected QUIC connection."
+  ],
+  "wrong": [
+   "SMB traffic is carried over NetBIOS sessions on TCP port 139.",
+   "SMB traffic is sent with all encryption turned off for speed.",
+   "SMB traffic is carried inside TFTP transfers on UDP port 69."
+  ],
+  "ex": "SMB over QUIC allows secure remote file access without VPN."
+ },
+ {
+  "q": "Remote users need file share access without a VPN, and the company refuses to expose TCP 445.\nWhich of the following is BEST?",
+  "correct": [
+   "SMB over QUIC"
+  ],
+  "wrong": [
+   "Open TCP 445 to internet",
+   "Use SMBv1 for remote users",
+   "Use TFTP for file access"
+  ],
+  "ex": "SMB over QUIC uses UDP 443 with TLS 1.3."
+ },
+ {
+  "q": "A network admin troubleshoots slow SMB transfers on a LAN.\nWhich of the following could cause slow transfers? (Choose two.)",
+  "correct": [
+   "Duplex mismatch",
+   "High packet loss"
+  ],
+  "wrong": [
+   "Correct MTU",
+   "Fast SSD storage",
+   "SMBv3 enabled"
+  ],
+  "ex": "Layer 1/2 problems and loss slow transfers."
+ },
+ {
+  "q": "Which of the following statements BEST describes TCP 139?",
+  "correct": [
+   "It carries SMB over a NetBIOS session for older Windows systems."
+  ],
+  "wrong": [
+   "It carries SMB over QUIC on UDP port 443 for remote users.",
+   "It carries LDAP over TLS sessions to domain controllers.",
+   "It carries DNS queries over TCP for large zone transfers."
+  ],
+  "ex": "TCP 139 carries NetBIOS session service."
+ },
+ {
+  "q": "A firewall rule allows only TCP 445 between subnets. Legacy XP-era devices can't connect to shares.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The older devices still need the NetBIOS ports (137–139)."
+  ],
+  "wrong": [
+   "They need UDP 69 for TFTP",
+   "They need TCP 23",
+   "They need UDP 123"
+  ],
+  "ex": "Older clients may use NetBIOS (137–139)."
+ },
+ {
+  "q": "Which of the following is MOST likely to use SMB named pipes?",
+  "correct": [
+   "Windows RPC"
+  ],
+  "wrong": [
+   "Web browsers",
+   "Email clients",
+   "NTP clients"
+  ],
+  "ex": "Many Windows RPC services use SMB named pipes."
+ },
+ {
+  "q": "A network engineer segments a network to limit worm spread.\nWhich of the following SMB-related controls help? (Choose two.)",
+  "correct": [
+   "Block 445 between clients",
+   "Host firewalls on endpoints"
+  ],
+  "wrong": [
+   "Allow TCP 445 between all hosts",
+   "Enable SMBv1 across the domain",
+   "Delay patching of file servers"
+  ],
+  "ex": "Restricting lateral SMB traffic limits worms."
+ },
+ {
+  "q": "Workstations should access file servers via SMB, but workstations shouldn't access each other's shares.\nWhich of the following is BEST?",
+  "correct": [
+   "Allow 445 to servers only"
+  ],
+  "wrong": [
+   "Allow 445 to all hosts",
+   "Block 445 to the file servers",
+   "Allow 139 to all workstations"
+  ],
+  "ex": "Limit SMB to required destinations."
+ },
+ {
+  "q": "A small office stores accounting files on a Windows file server. The owner asks which settings will protect the files while still allowing staff to use mapped drives.\nWhich of the following should be configured? (Choose two.)",
+  "correct": [
+   "SMB 3 encryption",
+   "Least-privilege rights"
+  ],
+  "wrong": [
+   "SMBv1 for older laptops",
+   "Guest access on the share",
+   "TCP 445 open to internet"
+  ],
+  "ex": "Encryption protects data in transit and least privilege limits access."
+ }
+]

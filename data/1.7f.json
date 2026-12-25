@@ -1,0 +1,611 @@
+[
+ {
+  "q": "How many usable host addresses are in a /26 subnet?",
+  "correct": [
+   "62"
+  ],
+  "wrong": [
+   "64",
+   "30",
+   "126"
+  ],
+  "ex": "2⁶ − 2 = 62."
+ },
+ {
+  "q": "Which of the following subnet masks is equivalent to /27?",
+  "correct": [
+   "255.255.255.224"
+  ],
+  "wrong": [
+   "255.255.255.192",
+   "255.255.255.240",
+   "255.255.255.128"
+  ],
+  "ex": "/27 leaves 5 host bits: 256 − 32 = 224."
+ },
+ {
+  "q": "A technician must assign a subnet for a department of 50 hosts while wasting as few addresses as possible.\nWhich of the following prefix lengths is BEST?",
+  "correct": [
+   "/26"
+  ],
+  "wrong": [
+   "/25",
+   "/27",
+   "/24"
+  ],
+  "ex": "/26 provides 62 hosts; /27 provides only 30."
+ },
+ {
+  "q": "A host is configured with 192.168.10.77/27.\nWhich of the following is the network address of this subnet?",
+  "correct": [
+   "192.168.10.64"
+  ],
+  "wrong": [
+   "192.168.10.0",
+   "192.168.10.72",
+   "192.168.10.96"
+  ],
+  "ex": "/27 blocks are 32: 64–95 contains .77."
+ },
+ {
+  "q": "A host has the address 192.168.10.77/27.\nWhich of the following is the broadcast address of this subnet?",
+  "correct": [
+   "192.168.10.95"
+  ],
+  "wrong": [
+   "192.168.10.127",
+   "192.168.10.79",
+   "192.168.10.255"
+  ],
+  "ex": "The 64–95 block ends at .95."
+ },
+ {
+  "q": "A network engineer reviews the subnet 10.1.1.128/25.\nWhich of the following are valid host addresses in this subnet? (Choose two.)",
+  "correct": [
+   "10.1.1.129",
+   "10.1.1.254"
+  ],
+  "wrong": [
+   "10.1.1.128",
+   "10.1.1.255",
+   "10.1.1.127"
+  ],
+  "ex": "Hosts range from .129 to .254."
+ },
+ {
+  "q": "How many usable host addresses are in a /30 subnet?",
+  "correct": [
+   "2"
+  ],
+  "wrong": [
+   "4",
+   "6",
+   "1"
+  ],
+  "ex": "2² − 2 = 2, ideal for point-to-point links."
+ },
+ {
+  "q": "Which of the following prefix lengths is commonly used for point-to-point router links in IPv4?",
+  "correct": [
+   "/30 or /31"
+  ],
+  "wrong": [
+   "/24, with 254 hosts",
+   "/16, with 65,534 hosts",
+   "/28, with 14 hosts"
+  ],
+  "ex": "/30 provides 2 hosts; /31 (RFC 3021) is also used on point-to-point links."
+ },
+ {
+  "q": "Two hosts, 172.16.5.10/28 and 172.16.5.20/28, can't communicate without a router.\nWhich of the following BEST explains this?",
+  "correct": [
+   "They are in different /28 subnets, so a router is required."
+  ],
+  "wrong": [
+   "They are in the same subnet, but one cable is bad.",
+   "One of the addresses is not a valid /28 host address.",
+   "The switch between them is blocking all of their traffic."
+  ],
+  "ex": "/28 blocks of 16: .10 is in 0–15, .20 is in 16–31."
+ },
+ {
+  "q": "Which of the following statements BEST describes CIDR?",
+  "correct": [
+   "CIDR lets networks use any prefix length instead of fixed classful masks."
+  ],
+  "wrong": [
+   "CIDR requires every network to use its fixed classful default mask.",
+   "CIDR is an addressing method that applies only to IPv6 networks.",
+   "CIDR assigns host addresses based on each device's MAC address."
+  ],
+  "ex": "CIDR replaces classes with any prefix length."
+ },
+ {
+  "q": "Which of the following statements BEST describes VLSM?",
+  "correct": [
+   "Different subnet mask lengths are used within one address block."
+  ],
+  "wrong": [
+   "The same subnet mask is used everywhere in the address block.",
+   "No subnet masks are used so hosts find each other by broadcast.",
+   "Subnet masks are used only on IPv6 networks, not IPv4."
+  ],
+  "ex": "Variable Length Subnet Masking sizes subnets to fit needs."
+ },
+ {
+  "q": "A network admin has 192.168.50.0/24 and needs subnets for 100 hosts, 50 hosts, and two point-to-point links.\nWhich of the following allocations uses VLSM correctly?",
+  "correct": [
+   "/25, /26, /30, and /30 carved from the /24"
+  ],
+  "wrong": [
+   "/24 four times",
+   "/26 four times",
+   "/30 four times"
+  ],
+  "ex": "126 hosts, 62 hosts, and two 2-host links fit inside the /24."
+ },
+ {
+  "q": "A student calculates subnet sizes.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "/28 – 14 hosts",
+   "/29 – 6 hosts"
+  ],
+  "wrong": [
+   "/28 – 16 hosts",
+   "/29 – 8 hosts",
+   "/27 – 62 hosts"
+  ],
+  "ex": "Usable hosts = 2^(32−prefix) − 2."
+ },
+ {
+  "q": "Which of the following subnet masks is equivalent to /22?",
+  "correct": [
+   "255.255.252.0"
+  ],
+  "wrong": [
+   "255.255.254.0",
+   "255.255.248.0",
+   "255.255.255.0"
+  ],
+  "ex": "/22 = 255.255.252.0."
+ },
+ {
+  "q": "How many usable hosts are in a /22 subnet?",
+  "correct": [
+   "1,022"
+  ],
+  "wrong": [
+   "1,024",
+   "510",
+   "2,046"
+  ],
+  "ex": "2¹⁰ − 2 = 1,022."
+ },
+ {
+  "q": "A company needs one subnet with at least 900 hosts.\nWhich of the following is the SMALLEST prefix that works?",
+  "correct": [
+   "/22"
+  ],
+  "wrong": [
+   "/23",
+   "/24",
+   "/21"
+  ],
+  "ex": "/23 gives 510; /22 gives 1,022."
+ },
+ {
+  "q": "A host is configured with 10.0.5.200/23.\nWhich of the following is the network address?",
+  "correct": [
+   "10.0.4.0"
+  ],
+  "wrong": [
+   "10.0.5.0",
+   "10.0.0.0",
+   "10.0.6.0"
+  ],
+  "ex": "/23 blocks in the third octet are even: 4–5."
+ },
+ {
+  "q": "A host is configured with 10.0.5.200/23.\nWhich of the following is the broadcast address?",
+  "correct": [
+   "10.0.5.255"
+  ],
+  "wrong": [
+   "10.0.4.255",
+   "10.0.6.255",
+   "10.0.5.254"
+  ],
+  "ex": "The 10.0.4.0/23 block ends at 10.0.5.255."
+ },
+ {
+  "q": "An engineer summarizes routes 192.168.8.0/24 through 192.168.11.0/24.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Summary is 192.168.8.0/22",
+   "Covers four /24s"
+  ],
+  "wrong": [
+   "Summary is 192.168.8.0/21",
+   "Covers eight /24s",
+   "Summary is 192.168.0.0/22"
+  ],
+  "ex": "Four contiguous /24s starting at 8 summarize to /22."
+ },
+ {
+  "q": "Which of the following is the wildcard mask for 255.255.255.240?",
+  "correct": [
+   "0.0.0.15"
+  ],
+  "wrong": [
+   "0.0.0.16",
+   "0.0.0.240",
+   "255.255.255.15"
+  ],
+  "ex": "Wildcard = 255 − each octet: 0.0.0.15."
+ },
+ {
+  "q": "A router ACL must match the subnet 172.16.32.0/20.\nWhich of the following wildcard masks is correct?",
+  "correct": [
+   "0.0.15.255"
+  ],
+  "wrong": [
+   "0.0.31.255",
+   "0.0.7.255",
+   "0.0.240.0"
+  ],
+  "ex": "/20 = 255.255.240.0; wildcard 0.0.15.255."
+ },
+ {
+  "q": "How many /27 subnets can be created from one /24?",
+  "correct": [
+   "8"
+  ],
+  "wrong": [
+   "4",
+   "16",
+   "32"
+  ],
+  "ex": "2^(27−24) = 8."
+ },
+ {
+  "q": "How many /30 subnets fit in a /24?",
+  "correct": [
+   "64"
+  ],
+  "wrong": [
+   "32",
+   "128",
+   "16"
+  ],
+  "ex": "2^(30−24) = 64."
+ },
+ {
+  "q": "A host has IP 192.168.1.130 and mask 255.255.255.192. Its default gateway is 192.168.1.1.\nWhich of the following is the problem?",
+  "correct": [
+   "The default gateway is not in the host's /26 subnet."
+  ],
+  "wrong": [
+   "The IP is the broadcast",
+   "The mask is invalid",
+   "The IP is the network ID"
+  ],
+  "ex": ".130/26 is in 128–191; the gateway .1 is in 0–63."
+ },
+ {
+  "q": "A technician verifies settings for host 10.10.10.66/26.\nWhich gateway addresses would be valid on this subnet? (Choose two.)",
+  "correct": [
+   "10.10.10.65",
+   "10.10.10.126"
+  ],
+  "wrong": [
+   "10.10.10.1",
+   "10.10.10.127",
+   "10.10.10.64"
+  ],
+  "ex": "Hosts in 64–127 range from .65 to .126."
+ },
+ {
+  "q": "Which of the following is the network address for 172.20.130.5/17?",
+  "correct": [
+   "172.20.128.0"
+  ],
+  "wrong": [
+   "172.20.0.0",
+   "172.20.130.0",
+   "172.20.192.0"
+  ],
+  "ex": "/17 splits the third octet at 128."
+ },
+ {
+  "q": "An admin must divide 10.20.0.0/16 into subnets of 500 hosts each.\nWhich prefix should be used?",
+  "correct": [
+   "/23, which provides 510 usable hosts per subnet"
+  ],
+  "wrong": [
+   "/24, which provides 254 usable hosts per subnet",
+   "/22, which provides 1,022 usable hosts per subnet",
+   "/25, which provides 126 usable hosts per subnet"
+  ],
+  "ex": "/23 provides 510 hosts."
+ },
+ {
+  "q": "How many usable addresses are in a /31 used on a point-to-point link?",
+  "correct": [
+   "2"
+  ],
+  "wrong": [
+   "0",
+   "1",
+   "4"
+  ],
+  "ex": "RFC 3021 allows both /31 addresses on point-to-point links."
+ },
+ {
+  "q": "A network has 10.1.0.0/24 split into /26s. The admin needs the third /26.\nWhich of the following is the third /26?",
+  "correct": [
+   "10.1.0.128/26"
+  ],
+  "wrong": [
+   "10.1.0.64/26",
+   "10.1.0.192/26",
+   "10.1.0.96/26"
+  ],
+  "ex": "/26s are .0, .64, .128, .192; the third is .128."
+ },
+ {
+  "q": "A student lists /29 facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Mask 255.255.255.248",
+   "6 usable hosts"
+  ],
+  "wrong": [
+   "Mask 255.255.255.252",
+   "8 usable hosts",
+   "Block size 16"
+  ],
+  "ex": "/29 has 8 addresses, 6 usable, mask .248."
+ },
+ {
+  "q": "Which of the following is the block size of a /28 in the last octet?",
+  "correct": [
+   "16"
+  ],
+  "wrong": [
+   "8",
+   "32",
+   "14"
+  ],
+  "ex": "256 − 240 = 16."
+ },
+ {
+  "q": "A host is configured with 192.168.100.33/29.\nWhich of the following is the last usable host in its subnet?",
+  "correct": [
+   "192.168.100.38"
+  ],
+  "wrong": [
+   "192.168.100.39",
+   "192.168.100.40",
+   "192.168.100.46"
+  ],
+  "ex": "/29 block 32–39; broadcast .39; last host .38."
+ },
+ {
+  "q": "An engineer must summarize 10.0.0.0/24, 10.0.1.0/24, 10.0.2.0/24, and 10.0.3.0/24.\nWhich of the following summary routes is MOST specific?",
+  "correct": [
+   "10.0.0.0/22"
+  ],
+  "wrong": [
+   "10.0.0.0/21",
+   "10.0.0.0/16",
+   "10.0.0.0/23"
+  ],
+  "ex": "Four /24s starting at 0 fit exactly in a /22."
+ },
+ {
+  "q": "Which of the following prefixes corresponds to 255.255.255.128?",
+  "correct": [
+   "/25"
+  ],
+  "wrong": [
+   "/24",
+   "/26",
+   "/23"
+  ],
+  "ex": "128 = one extra network bit beyond /24."
+ },
+ {
+  "q": "A network admin plans VLSM for 192.168.0.0/24 starting with the largest subnet.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Allocate largest first",
+   "Align to block boundaries"
+  ],
+  "wrong": [
+   "Allocate smallest subnets first",
+   "Allow subnets to overlap",
+   "Ignore future growth needs"
+  ],
+  "ex": "Largest-first and proper alignment prevent overlaps."
+ },
+ {
+  "q": "A firewall rule uses 192.168.4.0/22 as the source. A packet arrives from 192.168.7.200.\nDoes the rule match?",
+  "correct": [
+   "Yes, because 192.168.4.0/22 includes 4.0 through 7.255."
+  ],
+  "wrong": [
+   "No, because it includes only 4.0 through 4.255.",
+   "No, because it includes only 4.0 through 5.255.",
+   "No, because a /22 matches only a single host."
+  ],
+  "ex": "/22 covers four /24s: 4, 5, 6, 7."
+ },
+ {
+  "q": "Which of the following is the subnet mask for /20?",
+  "correct": [
+   "255.255.240.0"
+  ],
+  "wrong": [
+   "255.255.248.0",
+   "255.255.224.0",
+   "255.255.255.240"
+  ],
+  "ex": "/20 = 255.255.240.0."
+ },
+ {
+  "q": "An admin needs exactly 14 usable hosts on a camera VLAN with minimal waste.\nWhich of the following masks is BEST?",
+  "correct": [
+   "255.255.255.240 (/28), which provides exactly 14 usable hosts"
+  ],
+  "wrong": [
+   "255.255.255.248 (/29), which provides 6 usable hosts",
+   "255.255.255.224 (/27), which provides 30 usable hosts",
+   "255.255.255.192 (/26), which provides 62 usable hosts"
+  ],
+  "ex": "/28 gives exactly 14 hosts."
+ },
+ {
+  "q": "How many total addresses are in a /21?",
+  "correct": [
+   "2,048"
+  ],
+  "wrong": [
+   "1,024",
+   "4,096",
+   "512"
+  ],
+  "ex": "2¹¹ = 2,048."
+ },
+ {
+  "q": "A technician checks whether hosts are on the same subnet.\nWhich pairs are on the SAME /27 subnet? (Choose two.)",
+  "correct": [
+   ".33 and .62",
+   ".65 and .90"
+  ],
+  "wrong": [
+   ".30 and .33",
+   ".62 and .65",
+   ".95 and .97"
+  ],
+  "ex": "/27 blocks: 32–63 and 64–95."
+ },
+ {
+  "q": "A point-to-point WAN link is assigned 203.0.113.8/30.\nWhich of the following are the two usable addresses?",
+  "correct": [
+   "203.0.113.9 and .10"
+  ],
+  "wrong": [
+   "203.0.113.8 and .9",
+   "203.0.113.10 and .11",
+   "203.0.113.8 and .11"
+  ],
+  "ex": ".8 is the network and .11 the broadcast."
+ },
+ {
+  "q": "Which of the following is the broadcast address of 10.5.0.0/16?",
+  "correct": [
+   "10.5.255.255"
+  ],
+  "wrong": [
+   "10.5.0.255",
+   "10.255.255.255",
+   "10.5.255.0"
+  ],
+  "ex": "The last address of the /16."
+ },
+ {
+  "q": "A company has 172.16.0.0/16 and wants 64 equal subnets.\nWhich prefix should each subnet use?",
+  "correct": [
+   "/22"
+  ],
+  "wrong": [
+   "/21",
+   "/23",
+   "/24"
+  ],
+  "ex": "2⁶ = 64 subnets: /16 + 6 = /22."
+ },
+ {
+  "q": "Which of the following is the mask for a /26 in dotted decimal?",
+  "correct": [
+   "255.255.255.192"
+  ],
+  "wrong": [
+   "255.255.255.224",
+   "255.255.255.128",
+   "255.255.255.240"
+  ],
+  "ex": "256 − 64 = 192."
+ },
+ {
+  "q": "An engineer verifies addresses in 172.16.16.0/20.\nWhich addresses are inside this subnet? (Choose two.)",
+  "correct": [
+   "172.16.20.5",
+   "172.16.31.254"
+  ],
+  "wrong": [
+   "172.16.32.1",
+   "172.16.15.255",
+   "172.16.48.1"
+  ],
+  "ex": "/20 covers 172.16.16.0–172.16.31.255."
+ },
+ {
+  "q": "A host shows IP 10.0.0.15 with mask 255.255.255.240 and cannot communicate with anything.\nWhich of the following is the MOST likely issue?",
+  "correct": [
+   "IP is the broadcast"
+  ],
+  "wrong": [
+   "The subnet mask is invalid",
+   "The IP is an APIPA address",
+   "The gateway is on another subnet"
+  ],
+  "ex": "10.0.0.0/28 runs .0–.15; .15 is the broadcast."
+ },
+ {
+  "q": "How many host bits are in a /19?",
+  "correct": [
+   "13"
+  ],
+  "wrong": [
+   "19",
+   "11",
+   "16"
+  ],
+  "ex": "32 − 19 = 13 host bits."
+ },
+ {
+  "q": "A data center needs subnets of 2,000 hosts each.\nWhich of the following prefixes is the SMALLEST that fits?",
+  "correct": [
+   "/21, which provides 2,046 usable hosts per subnet"
+  ],
+  "wrong": [
+   "/22, which provides 1,022 usable hosts per subnet",
+   "/20, which provides 4,094 usable hosts per subnet",
+   "/23, which provides 510 usable hosts per subnet"
+  ],
+  "ex": "/21 gives 2,046 hosts."
+ },
+ {
+  "q": "A technician is assigned 192.168.20.0/24 for a new school building and must create one subnet for 120 student devices and one for 60 staff devices without overlap.\nWhich of the following subnet choices work? (Choose two.)",
+  "correct": [
+   "192.168.20.0/25 for students",
+   "192.168.20.128/26 for staff"
+  ],
+  "wrong": [
+   "192.168.20.0/26 for students",
+   "192.168.20.64/26 for staff",
+   "192.168.20.128/27 for staff"
+  ],
+  "ex": "A /25 holds 126 hosts and a /26 holds 62; .0/25 and .128/26 don't overlap."
+ },
+ {
+  "q": "A help desk technician sees a PC configured with 172.16.8.50 and mask 255.255.252.0, and must tell the user which subnet the PC is on.\nWhich of the following is the network address?",
+  "correct": [
+   "172.16.8.0/22"
+  ],
+  "wrong": [
+   "172.16.0.0/22",
+   "172.16.8.0/24",
+   "172.16.12.0/22"
+  ],
+  "ex": "/22 blocks in the third octet are multiples of 4: 8–11."
+ }
+]

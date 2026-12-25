@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following ports does SIP use for unencrypted signaling?",
+  "correct": [
+   "5060"
+  ],
+  "wrong": [
+   "5061",
+   "1720",
+   "3389"
+  ],
+  "ex": "SIP uses 5060 (UDP or TCP) for unencrypted signaling."
+ },
+ {
+  "q": "Which of the following ports does SIP use for TLS-encrypted signaling?",
+  "correct": [
+   "5061"
+  ],
+  "wrong": [
+   "5060",
+   "443 only",
+   "1433"
+  ],
+  "ex": "SIP over TLS (SIPS) uses TCP 5061."
+ },
+ {
+  "q": "Which of the following statements BEST describes the role of SIP in VoIP?",
+  "correct": [
+   "SIP sets up, modifies, and ends the calls between endpoints."
+  ],
+  "wrong": [
+   "SIP carries the actual voice audio between the two callers.",
+   "SIP assigns IP addresses to phones when they boot.",
+   "SIP encrypts the voice packets with SRTP session keys."
+  ],
+  "ex": "SIP is a signaling protocol for setting up, modifying, and tearing down sessions."
+ },
+ {
+  "q": "Which of the following protocols carries the actual voice media in most SIP calls?",
+  "correct": [
+   "RTP"
+  ],
+  "wrong": [
+   "SIP signaling",
+   "SNMP polling",
+   "SMTP relay"
+  ],
+  "ex": "The Real-time Transport Protocol carries audio and video."
+ },
+ {
+  "q": "A firewall administrator prepares rules for a SIP-based phone system.\nWhich of the following should be allowed? (Choose two.)",
+  "correct": [
+   "SIP on 5060/5061",
+   "RTP media port range"
+  ],
+  "wrong": [
+   "TCP 3389 to the IP phones",
+   "UDP 69 out to the internet",
+   "TCP 1433 from the IP phones"
+  ],
+  "ex": "Calls need SIP signaling plus RTP media ports."
+ },
+ {
+  "q": "VoIP calls connect successfully, but neither party can hear the other.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The firewall is blocking the RTP media streams between the phones."
+  ],
+  "wrong": [
+   "The firewall is blocking SIP signaling on port 5060.",
+   "The DNS MX record for the PBX domain is missing.",
+   "The two phones are configured with different codecs."
+  ],
+  "ex": "Signaling works, so the media stream (RTP) is being blocked or misrouted by NAT."
+ },
+ {
+  "q": "Calls fail to ring at all. A packet capture shows SIP INVITE messages never reach the PBX.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "Firewall rules for 5060"
+  ],
+  "wrong": [
+   "RTP codec settings",
+   "Phone screen brightness",
+   "Voice VLAN QoS marks"
+  ],
+  "ex": "SIP signaling must reach the call server."
+ },
+ {
+  "q": "Which of the following SIP messages initiates a call?",
+  "correct": [
+   "INVITE"
+  ],
+  "wrong": [
+   "BYE",
+   "REGISTER",
+   "ACK"
+  ],
+  "ex": "INVITE starts a session."
+ },
+ {
+  "q": "Which of the following SIP messages ends a call?",
+  "correct": [
+   "BYE"
+  ],
+  "wrong": [
+   "INVITE",
+   "OPTIONS",
+   "REGISTER"
+  ],
+  "ex": "BYE terminates the session."
+ },
+ {
+  "q": "Which of the following SIP messages does a phone send to sign in to the call server?",
+  "correct": [
+   "REGISTER"
+  ],
+  "wrong": [
+   "INVITE",
+   "OPTIONS",
+   "SUBSCRIBE"
+  ],
+  "ex": "REGISTER associates the phone's address with its extension."
+ },
+ {
+  "q": "New IP phones show \"Registration failed\" after boot.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Wrong SIP credentials"
+  ],
+  "wrong": [
+   "RTP ports blocked",
+   "Codec mismatch",
+   "Jitter buffer too small"
+  ],
+  "ex": "Registration uses SIP credentials and server address."
+ },
+ {
+  "q": "A student matches VoIP protocols.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "SIP – call signaling",
+   "RTP – voice media"
+  ],
+  "wrong": [
+   "SIP – voice media only",
+   "RTP – call setup only",
+   "SIP – IP address leasing"
+  ],
+  "ex": "SIP signals; RTP carries media."
+ },
+ {
+  "q": "Which of the following transport protocols can SIP use on port 5060?",
+  "correct": [
+   "UDP or TCP"
+  ],
+  "wrong": [
+   "ICMP messages only",
+   "GRE tunnels only",
+   "IPsec AH only"
+  ],
+  "ex": "SIP on 5060 commonly uses UDP and can use TCP."
+ },
+ {
+  "q": "A company must encrypt both VoIP signaling and voice traffic between sites.\nWhich of the following combinations is BEST?",
+  "correct": [
+   "SIP over TLS + SRTP"
+  ],
+  "wrong": [
+   "SIP on 5060 with RTP",
+   "H.323 on 1720 with RTP",
+   "SIP on 5060 with RTCP"
+  ],
+  "ex": "SIPS encrypts signaling; SRTP encrypts media."
+ },
+ {
+  "q": "Which of the following protocols encrypts RTP voice streams?",
+  "correct": [
+   "SRTP"
+  ],
+  "wrong": [
+   "SIP signaling",
+   "SDP descriptions",
+   "RTCP reports"
+  ],
+  "ex": "Secure RTP encrypts media."
+ },
+ {
+  "q": "Which of the following statements BEST describes SDP in SIP calls?",
+  "correct": [
+   "SDP describes the media streams, such as codecs, addresses, and ports."
+  ],
+  "wrong": [
+   "SDP encrypts the voice packets sent between two endpoints.",
+   "SDP assigns IP addresses and VLANs to phones when they boot.",
+   "SDP ends calls between the parties when either hangs up."
+  ],
+  "ex": "The Session Description Protocol negotiates codecs and ports."
+ },
+ {
+  "q": "SIP calls through a NAT firewall have one-way audio. The SIP messages contain private IP addresses.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "SIP ALG or SBC"
+  ],
+  "wrong": [
+   "Disable RTP",
+   "Block port 5060",
+   "Use static ARP"
+  ],
+  "ex": "An ALG or session border controller rewrites addresses for NAT."
+ },
+ {
+  "q": "Which of the following devices sits at the edge to secure and normalize SIP traffic?",
+  "correct": [
+   "SBC"
+  ],
+  "wrong": [
+   "Wireless LAN controller",
+   "Layer 3 core switch",
+   "IP PBX call manager"
+  ],
+  "ex": "SBCs protect and manage SIP trunks."
+ },
+ {
+  "q": "A network engineer connects a PBX to an ITSP using a SIP trunk.\nWhich of the following are commonly deployed? (Choose two.)",
+  "correct": [
+   "Session border controller",
+   "QoS for voice traffic"
+  ],
+  "wrong": [
+   "Telnet management on the trunk",
+   "TFTP transfers over the trunk",
+   "SNMPv1 polling over the trunk"
+  ],
+  "ex": "SBCs secure trunks; QoS protects call quality."
+ },
+ {
+  "q": "Users complain of choppy audio during busy hours, although calls connect normally.\nWhich of the following should be implemented?",
+  "correct": [
+   "QoS for RTP"
+  ],
+  "wrong": [
+   "Change SIP port",
+   "Disable DHCP",
+   "Use TFTP"
+  ],
+  "ex": "Prioritizing voice reduces jitter and loss."
+ },
+ {
+  "q": "Which DSCP marking is commonly used for voice media traffic?",
+  "correct": [
+   "EF (46)"
+  ],
+  "wrong": [
+   "CS0 (0)",
+   "AF11 (10)",
+   "CS1 (8)"
+  ],
+  "ex": "Expedited Forwarding is used for voice."
+ },
+ {
+  "q": "Which of the following measurements MOST affects VoIP call quality?",
+  "correct": [
+   "Jitter"
+  ],
+  "wrong": [
+   "Disk usage",
+   "MAC table size",
+   "DNS TTL"
+  ],
+  "ex": "Variation in packet delay causes choppy audio."
+ },
+ {
+  "q": "A VoIP monitoring tool reports packet loss of 5% on calls between two offices.\nWhich of the following is MOST likely to result?",
+  "correct": [
+   "Choppy or broken audio during calls"
+  ],
+  "wrong": [
+   "Calls fail to register",
+   "Phones reboot",
+   "Calls cannot be dialed"
+  ],
+  "ex": "Packet loss degrades audio quality."
+ },
+ {
+  "q": "A help desk technician troubleshoots poor call quality.\nWhich metrics should be checked? (Choose two.)",
+  "correct": [
+   "Jitter",
+   "Packet loss"
+  ],
+  "wrong": [
+   "DHCP lease time",
+   "DNS TTL",
+   "SNMP community"
+  ],
+  "ex": "Jitter and loss directly affect voice."
+ },
+ {
+  "q": "Which of the following statements BEST describes a SIP trunk?",
+  "correct": [
+   "It is a logical SIP connection that carries calls between a PBX and a provider."
+  ],
+  "wrong": [
+   "It is a physical copper telephone cable run to the building.",
+   "It is an 802.1Q trunk link that carries the voice VLAN.",
+   "It is a PRI circuit that connects directly to the carrier."
+  ],
+  "ex": "A SIP trunk connects a PBX to a voice provider over IP."
+ },
+ {
+  "q": "A company replaces its PRI lines with internet-based calling to its provider.\nWhich of the following does the company MOST likely use?",
+  "correct": [
+   "SIP trunking"
+  ],
+  "wrong": [
+   "Analog POTS",
+   "ISDN BRI",
+   "T1 voice only"
+  ],
+  "ex": "SIP trunks replace traditional circuits."
+ },
+ {
+  "q": "Which of the following OSI layers does SIP operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Session layer",
+   "Presentation layer"
+  ],
+  "ex": "SIP is an application-layer protocol."
+ },
+ {
+  "q": "A security team sees thousands of SIP REGISTER attempts with different extensions from an unknown IP.\nWhich of the following is MOST likely occurring?",
+  "correct": [
+   "An attacker is scanning or brute-forcing SIP accounts."
+  ],
+  "wrong": [
+   "Normal phones are booting up after a power outage.",
+   "DHCP servers are offering addresses to the phones.",
+   "The PBX is sending scheduled voicemail notifications."
+  ],
+  "ex": "Attackers scan and guess SIP credentials for toll fraud."
+ },
+ {
+  "q": "Which of the following is a common VoIP attack that uses compromised SIP accounts to make expensive calls?",
+  "correct": [
+   "Toll fraud"
+  ],
+  "wrong": [
+   "VLAN hopping",
+   "DNS poisoning",
+   "ARP flooding"
+  ],
+  "ex": "Toll fraud abuses VoIP systems for costly calls."
+ },
+ {
+  "q": "A security engineer protects a PBX exposed to the internet.\nWhich of the following controls help? (Choose two.)",
+  "correct": [
+   "Restrict 5060 by source",
+   "Strong SIP passwords"
+  ],
+  "wrong": [
+   "Open RTP to all ports",
+   "Default extension passwords",
+   "Disable logging"
+  ],
+  "ex": "Limit access and use strong credentials."
+ },
+ {
+  "q": "Which of the following protocols commonly supplies IP phones with their VLAN and call server info at boot?",
+  "correct": [
+   "LLDP-MED and DHCP"
+  ],
+  "wrong": [
+   "SMTP and POP3 mail",
+   "LDAP and SMB shares",
+   "SNMPv3 and RDP"
+  ],
+  "ex": "LLDP-MED and DHCP options provide voice VLAN and server details."
+ },
+ {
+  "q": "IP phones connect to the same switch ports as PCs. The admin wants voice in a separate VLAN.\nWhich of the following should be configured on the switch ports?",
+  "correct": [
+   "Voice VLAN"
+  ],
+  "wrong": [
+   "Port mirroring",
+   "Spanning tree off",
+   "Static ARP"
+  ],
+  "ex": "A voice VLAN separates phone traffic on shared ports."
+ },
+ {
+  "q": "Which of the following port is commonly used by H.323, an older VoIP signaling protocol?",
+  "correct": [
+   "1720"
+  ],
+  "wrong": [
+   "5060",
+   "5061",
+   "3389"
+  ],
+  "ex": "H.323 call signaling uses TCP 1720."
+ },
+ {
+  "q": "A firewall allows UDP 5060 but not TCP 5061. Phones configured for secure signaling fail to register.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Allow TCP 5061"
+  ],
+  "wrong": [
+   "Allow UDP 69",
+   "Allow TCP 1433",
+   "Allow UDP 161"
+  ],
+  "ex": "SIP over TLS requires TCP 5061."
+ },
+ {
+  "q": "Which of the following statements BEST describes RTCP?",
+  "correct": [
+   "RTCP reports statistics such as jitter and packet loss for RTP streams."
+  ],
+  "wrong": [
+   "RTCP encrypts the SIP signaling messages between phones.",
+   "RTCP assigns IP addresses to phones on the voice VLAN.",
+   "RTCP registers each phone with the call manager at boot."
+  ],
+  "ex": "RTCP reports on RTP stream quality."
+ },
+ {
+  "q": "A packet capture shows \"INVITE sip:1001@pbx.corp.com SIP/2.0\" sent to UDP 5060.\nWhich of the following is occurring?",
+  "correct": [
+   "A call is being set up"
+  ],
+  "wrong": [
+   "A call is ending",
+   "A phone is registering",
+   "Media is flowing"
+  ],
+  "ex": "INVITE begins a call."
+ },
+ {
+  "q": "Which of the following SIP response classes indicates success?",
+  "correct": [
+   "2xx"
+  ],
+  "wrong": [
+   "1xx",
+   "4xx",
+   "5xx"
+  ],
+  "ex": "200 OK indicates success; 1xx are provisional."
+ },
+ {
+  "q": "Which SIP response code means the request requires authentication?",
+  "correct": [
+   "401"
+  ],
+  "wrong": [
+   "200",
+   "180",
+   "503"
+  ],
+  "ex": "401 Unauthorized (or 407 Proxy Auth Required)."
+ },
+ {
+  "q": "A caller hears ringing; the capture shows \"180 Ringing\" from the PBX.\nWhich of the following does this indicate?",
+  "correct": [
+   "Callee is being alerted"
+  ],
+  "wrong": [
+   "The call has been ended",
+   "Registration has failed",
+   "A server error occurred"
+  ],
+  "ex": "180 means the destination is ringing."
+ },
+ {
+  "q": "A firewall team documents VoIP ports.\nWhich of the following are associated with SIP? (Choose two.)",
+  "correct": [
+   "5060",
+   "5061"
+  ],
+  "wrong": [
+   "1433",
+   "3389",
+   "636"
+  ],
+  "ex": "SIP uses 5060 and 5061."
+ },
+ {
+  "q": "Which of the following is MOST likely to break SIP when NAT is involved?",
+  "correct": [
+   "Private IP addresses embedded in SIP and SDP messages"
+  ],
+  "wrong": [
+   "Short DNS TTLs",
+   "Long DHCP leases",
+   "High NTP stratum"
+  ],
+  "ex": "SIP/SDP carry IP addresses in the payload."
+ },
+ {
+  "q": "Remote softphone users behind home routers have audio issues. The PBX supports STUN/ICE.\nWhich of the following does enabling STUN/ICE MOST help with?",
+  "correct": [
+   "NAT traversal for media"
+  ],
+  "wrong": [
+   "Encrypting the SIP signaling",
+   "Assigning IPs to softphones",
+   "Faster phone registration"
+  ],
+  "ex": "STUN/ICE discover public addresses for media."
+ },
+ {
+  "q": "Which of the following VoIP protocols is MOST commonly used today for call signaling?",
+  "correct": [
+   "SIP"
+  ],
+  "wrong": [
+   "H.323",
+   "MGCP only",
+   "SCCP only"
+  ],
+  "ex": "SIP is the dominant signaling protocol."
+ },
+ {
+  "q": "A network engineer designs a network for VoIP.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Separate voice VLAN",
+   "QoS marking (EF)"
+  ],
+  "wrong": [
+   "No QoS on WAN",
+   "Phones on guest Wi-Fi",
+   "Block RTP ports"
+  ],
+  "ex": "Separate and prioritize voice."
+ },
+ {
+  "q": "A remote office has 200 ms latency to the PBX, and users experience talk-over and echo.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "High one-way latency"
+  ],
+  "wrong": [
+   "A wrong SIP port",
+   "A missing DNS record",
+   "An expired certificate"
+  ],
+  "ex": "Voice quality degrades above roughly 150 ms one-way."
+ },
+ {
+  "q": "Which of the following is MOST likely the purpose of a jitter buffer in VoIP?",
+  "correct": [
+   "It holds arriving packets briefly so audio plays at an even rate."
+  ],
+  "wrong": [
+   "It encrypts the voice packets before they leave the phone.",
+   "It assigns IP addresses to phones that join the network.",
+   "It stores voicemail messages for users who miss calls."
+  ],
+  "ex": "Jitter buffers absorb delay variation."
+ },
+ {
+  "q": "A student lists facts about SIP.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "5060 is unencrypted",
+   "5061 uses TLS"
+  ],
+  "wrong": [
+   "5061 is unencrypted",
+   "SIP carries the audio",
+   "SIP uses TCP 1433"
+  ],
+  "ex": "5060 is cleartext; 5061 is TLS; RTP carries audio."
+ },
+ {
+  "q": "A company's SIP provider requires encrypted signaling over the internet.\nWhich of the following firewall rules should be allowed to the provider?",
+  "correct": [
+   "TCP 5061"
+  ],
+  "wrong": [
+   "UDP 5060 only",
+   "TCP 3389",
+   "UDP 69"
+  ],
+  "ex": "SIPS uses TCP 5061."
+ },
+ {
+  "q": "A school adds IP phones to classrooms. The phones register to a cloud call service over the internet using encrypted signaling and encrypted audio.\nWhich of the following must the school's firewall permit outbound? (Choose two.)",
+  "correct": [
+   "TCP 5061 to provider",
+   "SRTP media port range"
+  ],
+  "wrong": [
+   "UDP 69 to the provider",
+   "TCP 3389 to the provider",
+   "TCP 1433 to the provider"
+  ],
+  "ex": "Encrypted signaling uses SIP over TLS on 5061; audio flows as SRTP over a UDP port range."
+ },
+ {
+  "q": "A technician investigates why calls between two branches have poor audio while calls within each branch are clear.\nWhich of the following should be checked on the WAN path? (Choose two.)",
+  "correct": [
+   "QoS for EF traffic",
+   "Latency and jitter"
+  ],
+  "wrong": [
+   "SIP port on phones",
+   "Phone screen settings",
+   "DHCP lease time"
+  ],
+  "ex": "WAN congestion and delay variation degrade calls between sites."
+ }
+]

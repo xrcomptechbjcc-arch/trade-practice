@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following ports does Telnet use by default?",
+  "correct": [
+   "TCP 23"
+  ],
+  "wrong": [
+   "TCP 22",
+   "TCP 25",
+   "UDP 69"
+  ],
+  "ex": "Telnet listens on TCP port 23."
+ },
+ {
+  "q": "Which of the following is the PRIMARY security weakness of Telnet?",
+  "correct": [
+   "Cleartext traffic"
+  ],
+  "wrong": [
+   "Requires UDP",
+   "Needs port 443",
+   "Cannot reach routers"
+  ],
+  "ex": "Telnet sends usernames, passwords, and commands unencrypted."
+ },
+ {
+  "q": "A security analyst reviewing a packet capture can read a network administrator's username and password in packets to TCP 23.\nWhich of the following protocols was used?",
+  "correct": [
+   "Telnet"
+  ],
+  "wrong": [
+   "SSH v2",
+   "HTTPS",
+   "SFTP/SSH"
+  ],
+  "ex": "Telnet on port 23 is cleartext."
+ },
+ {
+  "q": "A company's audit requires that all remote device management be encrypted. Several switches still accept connections on TCP 23.\nWhich of the following should the administrator do?",
+  "correct": [
+   "Disable Telnet and enable SSH on every managed device."
+  ],
+  "wrong": [
+   "Change the Telnet port to 2323 on every device.",
+   "Add a longer Telnet password on each managed device.",
+   "Allow Telnet sessions only during normal business hours."
+  ],
+  "ex": "Replace Telnet with SSH to meet encryption requirements."
+ },
+ {
+  "q": "A network engineer explains why Telnet is discouraged.\nWhich of the following are valid reasons? (Choose two.)",
+  "correct": [
+   "Passwords sent in cleartext",
+   "Sessions can be sniffed"
+  ],
+  "wrong": [
+   "Uses too much WAN bandwidth",
+   "Works only over UDP datagrams",
+   "Cannot be used on modern routers"
+  ],
+  "ex": "Telnet traffic can be intercepted and read."
+ },
+ {
+  "q": "Which of the following transport protocols does Telnet use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "Telnet is a TCP-based protocol."
+ },
+ {
+  "q": "Which of the following is the secure replacement for Telnet?",
+  "correct": [
+   "SSH"
+  ],
+  "wrong": [
+   "TFTP",
+   "SNMPv1",
+   "HTTP"
+  ],
+  "ex": "SSH provides the same CLI access with encryption."
+ },
+ {
+  "q": "A technician wants to test whether a web server is accepting connections on TCP 80 but doesn't have a port scanner installed.\nWhich of the following commands could be used?",
+  "correct": [
+   "telnet server 80"
+  ],
+  "wrong": [
+   "ping server 80",
+   "nslookup server 80",
+   "ipconfig server 80"
+  ],
+  "ex": "The Telnet client can open a raw TCP connection to any port."
+ },
+ {
+  "q": "An administrator runs \"telnet mail.example.com 25\" and receives a banner starting with \"220.\"\nWhich of the following does this confirm?",
+  "correct": [
+   "The SMTP port on the mail server is reachable."
+  ],
+  "wrong": [
+   "DNS for the host is misconfigured",
+   "SSH is enabled on port 25",
+   "The server rejected the email"
+  ],
+  "ex": "A 220 banner shows the SMTP service is listening and reachable."
+ },
+ {
+  "q": "Which of the following results from \"telnet 10.1.1.5 443\" BEST indicates the port is closed?",
+  "correct": [
+   "The client reports that the connection was refused."
+  ],
+  "wrong": [
+   "A blank screen opens.",
+   "The client shows it is connected.",
+   "An escape character is displayed."
+  ],
+  "ex": "\"Connection refused\" means nothing is listening."
+ },
+ {
+  "q": "A technician runs \"telnet 192.168.1.20 3389\" and the screen goes blank with \"Connected.\"\nWhich of the following does this indicate?",
+  "correct": [
+   "Port 3389 is open"
+  ],
+  "wrong": [
+   "Port 3389 is closed",
+   "Host is offline",
+   "DNS failed"
+  ],
+  "ex": "A successful connection means the port is listening."
+ },
+ {
+  "q": "A help desk technician uses the Telnet client as a troubleshooting tool.\nWhich of the following can it verify? (Choose two.)",
+  "correct": [
+   "TCP port reachability",
+   "Service banners"
+  ],
+  "wrong": [
+   "UDP port status on the host",
+   "ICMP echo reply times",
+   "DNS record types for a zone"
+  ],
+  "ex": "Telnet tests TCP connections and can show service banners."
+ },
+ {
+  "q": "Which of the following is a limitation of using the Telnet client to test ports?",
+  "correct": [
+   "Can't test UDP ports"
+  ],
+  "wrong": [
+   "Can't test TCP ports",
+   "Needs root on server",
+   "Requires SNMP access"
+  ],
+  "ex": "Telnet only opens TCP connections."
+ },
+ {
+  "q": "An attacker on the same network segment runs a packet sniffer while an admin uses Telnet to configure a router.\nWhich of the following can the attacker MOST likely obtain?",
+  "correct": [
+   "The administrator's username and password in cleartext"
+  ],
+  "wrong": [
+   "The router's private key",
+   "The encrypted session key",
+   "The SSH host fingerprint"
+  ],
+  "ex": "Telnet traffic, including passwords, is readable."
+ },
+ {
+  "q": "Which of the following OSI layers does Telnet operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Session layer",
+   "Presentation layer"
+  ],
+  "ex": "Telnet is an application-layer protocol."
+ },
+ {
+  "q": "A Cisco router's VTY lines have \"transport input telnet ssh.\" Policy says only encrypted access is allowed.\nWhich command fixes this?",
+  "correct": [
+   "transport input ssh"
+  ],
+  "wrong": [
+   "transport input all",
+   "transport input telnet",
+   "transport output ssh"
+  ],
+  "ex": "Restricting VTY lines to SSH blocks Telnet."
+ },
+ {
+  "q": "Which of the following device management methods should replace Telnet on legacy equipment that can't support SSH?",
+  "correct": [
+   "Out-of-band console"
+  ],
+  "wrong": [
+   "Telnet over internet",
+   "Open TCP 23 to all",
+   "Anonymous Telnet"
+  ],
+  "ex": "Use isolated console or OOB networks when SSH isn't available."
+ },
+ {
+  "q": "A company must keep a legacy device that supports only Telnet.\nWhich of the following controls reduce risk? (Choose two.)",
+  "correct": [
+   "Isolated management VLAN",
+   "ACL limiting sources"
+  ],
+  "wrong": [
+   "Expose TCP 23 to the internet",
+   "Remove the device password",
+   "Keep the default credentials"
+  ],
+  "ex": "Isolate and restrict access to the device."
+ },
+ {
+  "q": "Which of the following tools could BEST detect Telnet in use on a network?",
+  "correct": [
+   "A packet capture"
+  ],
+  "wrong": [
+   "A port scanner",
+   "Switch syslog",
+   "NetFlow only"
+  ],
+  "ex": "Captures reveal TCP 23 sessions."
+ },
+ {
+  "q": "A vulnerability scan flags \"Telnet service detected\" on a network printer.\nWhich of the following is the BEST response?",
+  "correct": [
+   "Disable Telnet on printer"
+  ],
+  "wrong": [
+   "Move Telnet to TCP port 24",
+   "Open TCP 22 alongside it",
+   "Accept the risk as is"
+  ],
+  "ex": "Turn off unused insecure services."
+ },
+ {
+  "q": "Which of the following statements BEST describes a Telnet banner grab?",
+  "correct": [
+   "A technician connects to a port and reads the service's greeting text."
+  ],
+  "wrong": [
+   "An attacker cracks a password hash captured from the network.",
+   "A user encrypts a remote session to protect credentials.",
+   "An attacker floods a port with connection requests."
+  ],
+  "ex": "Connecting to a port often displays a service banner."
+ },
+ {
+  "q": "A firewall administrator wants to block Telnet into the data center while allowing SSH.\nWhich rule is BEST?",
+  "correct": [
+   "Deny TCP 23, permit TCP 22"
+  ],
+  "wrong": [
+   "Deny TCP 22, permit TCP 23",
+   "Deny UDP 23, permit UDP 22",
+   "Permit all TCP ports"
+  ],
+  "ex": "Block 23 and allow 22."
+ },
+ {
+  "q": "Which of the following Windows features must typically be added to use the telnet command?",
+  "correct": [
+   "Telnet Client feature"
+  ],
+  "wrong": [
+   "Hyper-V platform role",
+   "Remote Desktop Services",
+   "OpenSSH Server feature"
+  ],
+  "ex": "The Telnet Client is an optional Windows feature."
+ },
+ {
+  "q": "A user types \"telnet\" in a Windows command prompt and gets \"not recognized as an internal or external command.\"\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Telnet Client not installed"
+  ],
+  "wrong": [
+   "TCP port 23 is blocked",
+   "The server is offline now",
+   "DNS name resolution failed for host"
+  ],
+  "ex": "The client feature must be enabled."
+ },
+ {
+  "q": "A student compares Telnet and SSH.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Telnet uses TCP 23",
+   "SSH encrypts sessions"
+  ],
+  "wrong": [
+   "Telnet encrypts sessions",
+   "SSH uses TCP 23",
+   "Telnet uses UDP 22"
+  ],
+  "ex": "Telnet is cleartext on 23; SSH encrypts on 22."
+ },
+ {
+  "q": "Which of the following describes why Telnet is still used by network technicians?",
+  "correct": [
+   "Quick TCP port tests"
+  ],
+  "wrong": [
+   "Secure device access",
+   "Encrypted file transfer",
+   "Wireless configuration"
+  ],
+  "ex": "Its client is handy for checking TCP connectivity."
+ },
+ {
+  "q": "A remote office router is configured with Telnet only. The WAN link crosses the public internet.\nWhich of the following is the GREATEST risk?",
+  "correct": [
+   "Administrator credentials sent in cleartext could be intercepted on the WAN."
+  ],
+  "wrong": [
+   "The WAN link speed could drop during management sessions.",
+   "Duplicate IP addresses could appear on the remote LAN.",
+   "The router's routing table could be overwritten by Telnet."
+  ],
+  "ex": "Cleartext management over the internet exposes credentials."
+ },
+ {
+  "q": "Which of the following protocols provides an alternative to Telnet with encryption on port 22?",
+  "correct": [
+   "SSH"
+  ],
+  "wrong": [
+   "SMTP",
+   "SNMP",
+   "LDAP"
+  ],
+  "ex": "SSH replaced Telnet."
+ },
+ {
+  "q": "A switch configuration includes \"line vty 0 4\" and \"login\" with \"password cisco\" and no SSH settings.\nWhich of the following security issues exists?",
+  "correct": [
+   "Telnet with weak password"
+  ],
+  "wrong": [
+   "SSH keys are too long",
+   "SNMPv3 is enabled for polling",
+   "HTTPS management is enabled"
+  ],
+  "ex": "VTY login without SSH means Telnet with a weak password."
+ },
+ {
+  "q": "Which of the following is MOST likely to show Telnet sessions on a Cisco device?",
+  "correct": [
+   "show users"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show ip route",
+   "show interfaces"
+  ],
+  "ex": "show users lists active line sessions."
+ },
+ {
+  "q": "A technician uses \"telnet host port\" to test services.\nWhich tests would succeed using TCP? (Choose two.)",
+  "correct": [
+   "SMTP on 25",
+   "HTTP on 80"
+  ],
+  "wrong": [
+   "DNS on UDP 53",
+   "NTP on 123",
+   "SNMP on 161"
+  ],
+  "ex": "SMTP and HTTP use TCP; the others typically use UDP."
+ },
+ {
+  "q": "A server responds immediately when a technician runs \"telnet server 1433,\" but the SQL application still fails.\nWhich of the following can be ruled out?",
+  "correct": [
+   "Port 1433 blocked"
+  ],
+  "wrong": [
+   "Wrong database login",
+   "App connection string",
+   "Database permissions"
+  ],
+  "ex": "The port is reachable, so the issue is higher up."
+ },
+ {
+  "q": "Which of the following statements BEST describes Telnet traffic as seen in Wireshark?",
+  "correct": [
+   "The keystrokes and command output are readable in plain text."
+  ],
+  "wrong": [
+   "The payload is encrypted and cannot be read by the analyst.",
+   "The traffic appears only as UDP datagrams on port 69.",
+   "The data appears as compressed binary blobs with no text."
+  ],
+  "ex": "Telnet data appears in plain text."
+ },
+ {
+  "q": "A security team wants to alert whenever Telnet is used internally.\nWhich of the following should the IDS monitor?",
+  "correct": [
+   "TCP port 23"
+  ],
+  "wrong": [
+   "UDP port 69",
+   "TCP port 443",
+   "UDP port 123"
+  ],
+  "ex": "Alert on traffic to TCP 23."
+ },
+ {
+  "q": "Which of the following statements BEST describes Telnet?",
+  "correct": [
+   "Telnet is an unencrypted remote terminal protocol that uses TCP 23."
+  ],
+  "wrong": [
+   "Telnet is an encrypted file transfer tool that uses TCP 22.",
+   "Telnet is a network time synchronization protocol on UDP 123.",
+   "Telnet is a directory lookup service that uses TCP 389."
+  ],
+  "ex": "Telnet provides remote terminal access without encryption."
+ },
+ {
+  "q": "A network admin must connect to a switch with no IP configured.\nWhich method is BEST?",
+  "correct": [
+   "Console cable"
+  ],
+  "wrong": [
+   "Telnet session",
+   "SSH session",
+   "HTTPS browser"
+  ],
+  "ex": "Without IP, only console access works."
+ },
+ {
+  "q": "An admin documents insecure protocols for removal.\nWhich of the following are insecure? (Choose two.)",
+  "correct": [
+   "Telnet",
+   "FTP"
+  ],
+  "wrong": [
+   "SSH v2",
+   "HTTPS",
+   "SFTP/SSH"
+  ],
+  "ex": "Telnet and FTP send credentials in cleartext."
+ },
+ {
+  "q": "Which of the following is a common non-standard Telnet port used to avoid scanners?",
+  "correct": [
+   "2323"
+  ],
+  "wrong": [
+   "22",
+   "443",
+   "3389"
+  ],
+  "ex": "2323 is often used for alternate Telnet (and targeted by IoT botnets)."
+ },
+ {
+  "q": "IoT cameras on a network are infected by a botnet that logged in using default credentials over Telnet.\nWhich of the following would have BEST prevented this?",
+  "correct": [
+   "Disable Telnet and change default passwords"
+  ],
+  "wrong": [
+   "Move Telnet to TCP 2323",
+   "Increase camera bandwidth",
+   "Add more VLANs"
+  ],
+  "ex": "Mirai-style botnets abuse Telnet with default passwords."
+ },
+ {
+  "q": "Which of the following malware is known for spreading via Telnet default passwords?",
+  "correct": [
+   "Mirai"
+  ],
+  "wrong": [
+   "WannaCry",
+   "Stuxnet",
+   "Zeus"
+  ],
+  "ex": "Mirai scanned for Telnet with default credentials."
+ },
+ {
+  "q": "A technician is unsure whether a firewall between two sites allows TCP 22. Only the Telnet client is available.\nWhich command tests this?",
+  "correct": [
+   "telnet host 22"
+  ],
+  "wrong": [
+   "telnet host 23",
+   "ping host 22",
+   "tracert host 22"
+  ],
+  "ex": "Telnet to port 22 checks reachability of SSH."
+ },
+ {
+  "q": "Which of the following is a reason Telnet is NOT suitable for internet-facing management?",
+  "correct": [
+   "Telnet sends all data, including passwords, without encryption."
+  ],
+  "wrong": [
+   "Telnet cannot use TCP connections to reach remote devices.",
+   "Telnet does not use port numbers to identify the service.",
+   "Telnet cannot be used on networks that run the IP protocol."
+  ],
+  "ex": "It exposes all data."
+ },
+ {
+  "q": "A network engineer finds Telnet enabled on core switches.\nWhich steps should be taken? (Choose two.)",
+  "correct": [
+   "Enable SSH",
+   "Disable Telnet on VTY"
+  ],
+  "wrong": [
+   "Open TCP 23 to WAN",
+   "Add SNMPv1",
+   "Use shared default login"
+  ],
+  "ex": "Migrate to SSH and remove Telnet."
+ },
+ {
+  "q": "After configuring SSH, an engineer still sees Telnet sessions in \"show users.\"\nWhich of the following should be checked?",
+  "correct": [
+   "VTY transport settings"
+  ],
+  "wrong": [
+   "DNS domain name settings",
+   "NTP server settings",
+   "AAA accounting settings"
+  ],
+  "ex": "VTY lines may still permit Telnet."
+ },
+ {
+  "q": "Which of the following statements BEST describes Telnet in relation to Layer 4?",
+  "correct": [
+   "Telnet runs over a TCP connection established with a three-way handshake."
+  ],
+  "wrong": [
+   "Telnet sends connectionless UDP datagrams to the remote host.",
+   "Telnet uses ICMP messages to carry the terminal session.",
+   "Telnet sends raw IP packets with no transport header."
+  ],
+  "ex": "Telnet opens a TCP session."
+ },
+ {
+  "q": "An attacker uses Telnet to connect to port 25 on a company mail server and manually issues commands.\nWhich of the following is the attacker MOST likely testing?",
+  "correct": [
+   "Open relay"
+  ],
+  "wrong": [
+   "DHCP starvation",
+   "VLAN hopping",
+   "ARP spoofing"
+  ],
+  "ex": "Manual SMTP commands test for open relaying."
+ },
+ {
+  "q": "Which of the following is MOST likely when a technician runs telnet to a filtered port?",
+  "correct": [
+   "The connection attempt times out with no response."
+  ],
+  "wrong": [
+   "The connection is refused quickly.",
+   "A service banner is displayed.",
+   "A login prompt is shown."
+  ],
+  "ex": "Filtered ports usually drop packets, causing timeouts."
+ },
+ {
+  "q": "A technician interprets Telnet port-test results.\nWhich interpretations are CORRECT? (Choose two.)",
+  "correct": [
+   "Refused – port closed",
+   "Timeout – likely filtered"
+  ],
+  "wrong": [
+   "Refused – port is open",
+   "Timeout – port is open",
+   "Connected – port is closed"
+  ],
+  "ex": "Refused means closed; timeouts suggest filtering."
+ },
+ {
+  "q": "A network administrator must confirm that a firewall now permits TCP 8443 to an application server. Only basic command-line tools are available on the workstation.\nWhich of the following is the QUICKEST way to test the port?",
+  "correct": [
+   "telnet server 8443"
+  ],
+  "wrong": [
+   "ping -p 8443 server",
+   "nslookup server 8443",
+   "arp -a server 8443"
+  ],
+  "ex": "The Telnet client can open a TCP session to any port to test reachability."
+ },
+ {
+  "q": "A security engineer writes a policy for management protocols on network devices.\nWhich of the following should be PROHIBITED? (Choose two.)",
+  "correct": [
+   "Telnet on TCP 23",
+   "Unencrypted HTTP GUI"
+  ],
+  "wrong": [
+   "SSHv2 on TCP 22",
+   "HTTPS with TLS 1.2+",
+   "SNMPv3 with authPriv"
+  ],
+  "ex": "Telnet and HTTP send credentials in cleartext; the others are encrypted."
+ }
+]

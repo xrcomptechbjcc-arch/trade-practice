@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following fiber connectors is small form factor and commonly used on SFP modules?",
+  "correct": [
+   "LC"
+  ],
+  "wrong": [
+   "SC",
+   "ST",
+   "MPO"
+  ],
+  "ex": "The Lucent Connector is small and widely used with SFPs."
+ },
+ {
+  "q": "Which of the following fiber connectors uses a bayonet twist-lock mechanism?",
+  "correct": [
+   "ST"
+  ],
+  "wrong": [
+   "LC",
+   "SC",
+   "MPO"
+  ],
+  "ex": "ST (straight tip) connectors twist and lock."
+ },
+ {
+  "q": "Which of the following fiber connectors is square and uses a push-pull design, larger than LC?",
+  "correct": [
+   "SC"
+  ],
+  "wrong": [
+   "ST",
+   "MPO",
+   "F-type"
+  ],
+  "ex": "SC (subscriber connector) is a square push-pull connector."
+ },
+ {
+  "q": "Which of the following connectors carries 8, 12, or more fibers in a single ferrule?",
+  "correct": [
+   "MPO"
+  ],
+  "wrong": [
+   "LC",
+   "SC",
+   "ST"
+  ],
+  "ex": "Multi-fiber push-on connectors serve high-density links."
+ },
+ {
+  "q": "A technician matches connectors to cable types.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "RJ45 – twisted pair",
+   "F-type – coaxial"
+  ],
+  "wrong": [
+   "LC – twisted pair",
+   "BNC – fiber optic",
+   "RJ11 – single-mode fiber"
+  ],
+  "ex": "RJ45 terminates twisted pair; F-type terminates coax."
+ },
+ {
+  "q": "Which of the following connectors is used for Ethernet over twisted-pair cable?",
+  "correct": [
+   "RJ45"
+  ],
+  "wrong": [
+   "RJ11 jack",
+   "BNC bayonet",
+   "F-type"
+  ],
+  "ex": "RJ45 (8P8C) is the Ethernet connector."
+ },
+ {
+  "q": "Which of the following connectors is typically used for analog telephone lines and DSL?",
+  "correct": [
+   "RJ11"
+  ],
+  "wrong": [
+   "RJ45",
+   "LC",
+   "ST"
+  ],
+  "ex": "RJ11 is a smaller connector used for phone lines."
+ },
+ {
+  "q": "Which of the following connectors is used on RG-6 coax for cable TV and cable modems?",
+  "correct": [
+   "F-type"
+  ],
+  "wrong": [
+   "BNC bayonet",
+   "RJ11 jack",
+   "LC duplex"
+  ],
+  "ex": "F-type connectors screw onto coax."
+ },
+ {
+  "q": "Which of the following connectors uses a bayonet lock on coaxial cable for CCTV and older Ethernet?",
+  "correct": [
+   "BNC"
+  ],
+  "wrong": [
+   "F-type",
+   "RJ45",
+   "SC"
+  ],
+  "ex": "BNC connectors twist-lock on coax."
+ },
+ {
+  "q": "A technician is installing a cable modem and must connect the coax line from the wall.\nWhich of the following connectors is MOST likely needed?",
+  "correct": [
+   "F-type"
+  ],
+  "wrong": [
+   "BNC",
+   "RJ45",
+   "LC duplex"
+  ],
+  "ex": "Cable modems use RG-6 with F-type connectors."
+ },
+ {
+  "q": "A data center needs a 40G SR4 link using parallel optics on a high-density trunk.\nWhich of the following connectors is MOST appropriate?",
+  "correct": [
+   "MPO/MTP"
+  ],
+  "wrong": [
+   "RJ45 8P8C",
+   "F-type coax",
+   "RJ11 6P2C"
+  ],
+  "ex": "SR4 uses MPO connectors with multiple fibers."
+ },
+ {
+  "q": "A student lists fiber optic connectors.\nWhich of the following are fiber connectors? (Choose two.)",
+  "correct": [
+   "LC",
+   "ST"
+  ],
+  "wrong": [
+   "RJ45",
+   "BNC",
+   "RJ11"
+  ],
+  "ex": "LC and ST are fiber connectors."
+ },
+ {
+  "q": "A technician receives fiber patch cords with LC on one end and SC on the other.\nWhich of the following BEST describes the use of this cable?",
+  "correct": [
+   "It connects an SC patch panel port to an LC transceiver."
+  ],
+  "wrong": [
+   "It connects an RJ45 jack to a fiber patch panel port.",
+   "It connects a coaxial F-type port to an SFP module.",
+   "It connects an RJ11 phone jack to an LC transceiver."
+  ],
+  "ex": "Hybrid patch cords join different connector types."
+ },
+ {
+  "q": "Which of the following statements BEST describes a UPC fiber connector end-face?",
+  "correct": [
+   "It has a flat, ultra-polished end-face and usually a blue connector body."
+  ],
+  "wrong": [
+   "It has an 8-degree angled end-face and usually a green body.",
+   "It uses copper pins that make electrical contact in the port.",
+   "It uses a threaded coaxial end that screws onto the port."
+  ],
+  "ex": "UPC connectors are typically blue with a domed flat polish."
+ },
+ {
+  "q": "Which of the following statements BEST describes an APC fiber connector end-face?",
+  "correct": [
+   "It is polished at an 8-degree angle and usually has a green connector body."
+  ],
+  "wrong": [
+   "It is polished flat and usually has a blue connector body.",
+   "It uses gold-plated copper pins instead of a ferrule.",
+   "It uses a twist-lock coaxial end like a BNC connector."
+  ],
+  "ex": "APC connectors are angled to reduce back reflection."
+ },
+ {
+  "q": "A technician connects a green APC patch cord to a blue UPC port, and the link has high loss.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "APC/UPC mismatch"
+  ],
+  "wrong": [
+   "Wrong VLAN on the port",
+   "PoE overload on the port",
+   "Duplex mismatch on link"
+  ],
+  "ex": "Mixing angled and flat end faces causes loss and damage."
+ },
+ {
+  "q": "Which of the following connectors has 8 positions and 8 contacts?",
+  "correct": [
+   "RJ45 (8P8C)"
+  ],
+  "wrong": [
+   "RJ11 (6P2C)",
+   "F-type",
+   "BNC"
+  ],
+  "ex": "RJ45 is 8P8C."
+ },
+ {
+  "q": "Which of the following statements BEST describes the RJ11 connector?",
+  "correct": [
+   "It is a 6P2C jack used for phone lines."
+  ],
+  "wrong": [
+   "It is an 8P8C jack used for twisted-pair Ethernet connections.",
+   "It is a duplex fiber connector used on most SFP modules.",
+   "It is a coaxial bayonet connector used for CCTV cameras."
+  ],
+  "ex": "RJ11 typically uses 6 positions and 2 contacts."
+ },
+ {
+  "q": "A user plugs a phone cord into a laptop's Ethernet port and gets no network connection.\nWhich of the following BEST explains this?",
+  "correct": [
+   "An RJ11 phone connector cannot carry Ethernet."
+  ],
+  "wrong": [
+   "The port is disabled",
+   "The VLAN is wrong",
+   "DHCP failed"
+  ],
+  "ex": "Phone (RJ11) cords don't carry Ethernet."
+ },
+ {
+  "q": "A network technician prepares connectors for terminations.\nWhich connectors are used with copper cable? (Choose two.)",
+  "correct": [
+   "RJ45",
+   "BNC"
+  ],
+  "wrong": [
+   "LC",
+   "MPO",
+   "SC simplex"
+  ],
+  "ex": "RJ45 (twisted pair) and BNC (coax) terminate copper."
+ },
+ {
+  "q": "Which of the following tools is used to attach RJ45 connectors to twisted-pair cable?",
+  "correct": [
+   "Crimper"
+  ],
+  "wrong": [
+   "Punchdown tool",
+   "Fusion splicer",
+   "OTDR"
+  ],
+  "ex": "A crimper secures RJ45 plugs."
+ },
+ {
+  "q": "A technician terminates a new patch cable, but the cable tester shows pins 3 and 6 swapped with 1 and 2 on one end only.\nWhich of the following was created?",
+  "correct": [
+   "Crossover cable"
+  ],
+  "wrong": [
+   "Straight-through cable",
+   "Rollover cable",
+   "Coax cable"
+  ],
+  "ex": "Swapping pairs 1/2 and 3/6 on one end creates a crossover."
+ },
+ {
+  "q": "Which of the following wiring standards are used for RJ45 terminations?",
+  "correct": [
+   "T568A and T568B"
+  ],
+  "wrong": [
+   "RG-6 and RG-59 cable types",
+   "OM3 and OM4 fiber grades",
+   "SC, LC, ST, and MPO connectors"
+  ],
+  "ex": "T568A and T568B define pin assignments."
+ },
+ {
+  "q": "A building uses T568B on all patch panels. A technician terminates one jack with T568A.\nWhich of the following could result?",
+  "correct": [
+   "Crossed pairs if the two ends use different standards"
+  ],
+  "wrong": [
+   "Faster link speed",
+   "Optical light loss",
+   "A coax short"
+  ],
+  "ex": "Mixing standards on two ends of a run produces a crossover."
+ },
+ {
+  "q": "A student compares fiber connectors.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "LC is small form factor",
+   "ST uses twist-lock"
+  ],
+  "wrong": [
+   "SC uses threaded coupling",
+   "MPO carries a single fiber",
+   "LC terminates copper cable"
+  ],
+  "ex": "LC is compact; ST uses a bayonet twist."
+ },
+ {
+  "q": "Which of the following connectors is MOST likely found on older multimode fiber patch panels in campus buildings?",
+  "correct": [
+   "ST"
+  ],
+  "wrong": [
+   "RJ11",
+   "F-type",
+   "RJ45"
+  ],
+  "ex": "ST connectors are common in older installations."
+ },
+ {
+  "q": "A technician must connect an older patch panel with ST ports to a switch with LC SFP optics.\nWhich of the following is BEST?",
+  "correct": [
+   "ST-to-LC patch cord"
+  ],
+  "wrong": [
+   "RJ45 patch cord",
+   "Coax F-type adapter",
+   "RJ11 phone cord"
+  ],
+  "ex": "Hybrid fiber patch cords connect different connector types."
+ },
+ {
+  "q": "Which of the following statements BEST describes a keystone jack?",
+  "correct": [
+   "It is a modular jack that snaps into a wall plate or patch panel."
+  ],
+  "wrong": [
+   "It is an insert that holds fusion splices inside a fiber tray.",
+   "It is a splitter that divides a coaxial signal into two outputs.",
+   "It is a mount that holds a wireless antenna on a pole."
+  ],
+  "ex": "Keystone jacks snap into wall plates and patch panels."
+ },
+ {
+  "q": "Which of the following tools terminates twisted-pair wires onto a 110 block or keystone jack?",
+  "correct": [
+   "Punchdown tool"
+  ],
+  "wrong": [
+   "Crimper",
+   "Cable stripper only",
+   "OTDR"
+  ],
+  "ex": "Punchdown tools seat wires into IDC contacts."
+ },
+ {
+  "q": "A technician installs structured cabling for an office.\nWhich items are used at the wall outlet and patch panel? (Choose two.)",
+  "correct": [
+   "Keystone jacks",
+   "Punchdown tool"
+  ],
+  "wrong": [
+   "F-type splitter",
+   "Fusion splicer",
+   "BNC terminator"
+  ],
+  "ex": "Keystone jacks and punchdown tools terminate horizontal runs."
+ },
+ {
+  "q": "A security camera system uses RG-59 coax to DVRs.\nWhich of the following connectors is MOST likely used?",
+  "correct": [
+   "BNC"
+  ],
+  "wrong": [
+   "RJ45",
+   "LC",
+   "SC"
+  ],
+  "ex": "Analog CCTV commonly uses BNC on RG-59."
+ },
+ {
+  "q": "Which of the following connectors is MOST likely used to terminate RG-6 at a cable TV wall plate?",
+  "correct": [
+   "F-type"
+  ],
+  "wrong": [
+   "BNC",
+   "ST bayonet",
+   "MPO trunk"
+  ],
+  "ex": "F-type is standard for cable TV."
+ },
+ {
+  "q": "An engineer orders MPO trunks for a 100G SR4 link. The installer asks about \"male\" and \"female\" connectors.\nWhich of the following does this refer to?",
+  "correct": [
+   "Alignment pins on MPO"
+  ],
+  "wrong": [
+   "Gender of RJ45 plugs",
+   "Threads on F-type ends",
+   "Bayonets on BNC ends"
+  ],
+  "ex": "MPO connectors are pinned (male) or unpinned (female)."
+ },
+ {
+  "q": "Which of the following inspection tools is used to check fiber connector end-faces for dirt?",
+  "correct": [
+   "Fiber scope"
+  ],
+  "wrong": [
+   "Tone generator",
+   "Digital multimeter",
+   "Copper loopback plug"
+  ],
+  "ex": "End-face inspection scopes reveal contamination."
+ },
+ {
+  "q": "A newly installed LC patch cord causes high loss. Inspection shows dust on the end face.\nWhich of the following should be done?",
+  "correct": [
+   "Clean and re-inspect"
+  ],
+  "wrong": [
+   "Replace it with an RJ45 cord",
+   "Use an F-type adapter",
+   "Enable PoE on the port"
+  ],
+  "ex": "Clean, inspect, then connect."
+ },
+ {
+  "q": "A technician troubleshoots fiber connector issues.\nWhich of the following are common causes of loss at connectors? (Choose two.)",
+  "correct": [
+   "Dirty end faces",
+   "APC/UPC mismatch"
+  ],
+  "wrong": [
+   "Wrong IP address",
+   "VLAN mismatch",
+   "DNS misconfiguration"
+  ],
+  "ex": "Contamination and end-face mismatch cause loss."
+ },
+ {
+  "q": "Which of the following statements BEST describes a simplex fiber connector?",
+  "correct": [
+   "It terminates a single fiber strand that carries signal in one path."
+  ],
+  "wrong": [
+   "It terminates two fiber strands for transmit and receive.",
+   "It terminates twelve fiber strands in one rectangular ferrule.",
+   "It terminates copper pairs for Ethernet connections."
+  ],
+  "ex": "Simplex connectors carry one fiber."
+ },
+ {
+  "q": "Which of the following statements BEST describes a duplex LC connector?",
+  "correct": [
+   "It holds two fibers, one for transmit and one for receive."
+  ],
+  "wrong": [
+   "It holds only one fiber that carries traffic in one direction.",
+   "It holds twelve fibers arranged in a row inside one ferrule.",
+   "It holds a coaxial pair for carrying cable TV signals."
+  ],
+  "ex": "Duplex LC carries transmit and receive fibers."
+ },
+ {
+  "q": "A switch-to-switch fiber link uses duplex LC. One side shows link and the other doesn't.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "Polarity of Tx/Rx"
+  ],
+  "wrong": [
+   "DNS server address",
+   "PoE budget on switch",
+   "VLAN names on trunk"
+  ],
+  "ex": "Crossed or uncrossed strands affect link."
+ },
+ {
+  "q": "Which of the following connectors would you MOST likely find on a DSL modem's phone line input?",
+  "correct": [
+   "RJ11"
+  ],
+  "wrong": [
+   "RJ45",
+   "LC",
+   "BNC"
+  ],
+  "ex": "DSL uses telephone lines with RJ11."
+ },
+ {
+  "q": "A help desk technician identifies ports on a home gateway.\nWhich of the following matches are CORRECT? (Choose two.)",
+  "correct": [
+   "Coax – F-type",
+   "LAN – RJ45"
+  ],
+  "wrong": [
+   "LAN – RJ11",
+   "Coax – LC duplex",
+   "DSL – MPO trunk"
+  ],
+  "ex": "Coax uses F-type; LAN ports use RJ45."
+ },
+ {
+  "q": "Which of the following describes an RJ45 coupler?",
+  "correct": [
+   "It joins two RJ45 cables end to end."
+  ],
+  "wrong": [
+   "Converts fiber to copper",
+   "Splits coax signals",
+   "Terminates BNC cables"
+  ],
+  "ex": "Couplers join two patch cords."
+ },
+ {
+  "q": "A technician needs to extend a short Ethernet patch cable temporarily to reach a printer.\nWhich of the following is the BEST temporary solution?",
+  "correct": [
+   "RJ45 coupler"
+  ],
+  "wrong": [
+   "RJ11 phone coupler",
+   "F-type coax splitter",
+   "BNC T-connector"
+  ],
+  "ex": "An inline coupler joins two Ethernet cables."
+ },
+ {
+  "q": "Which of the following describes a fiber loopback plug?",
+  "correct": [
+   "It loops the transmit signal back into the receive port."
+  ],
+  "wrong": [
+   "Converts LC to SC",
+   "Splits a coax signal",
+   "Adds PoE to fiber"
+  ],
+  "ex": "Loopbacks test optics and ports."
+ },
+ {
+  "q": "A technician wants to verify an SFP port and module are functional without the remote end.\nWhich of the following tools is BEST?",
+  "correct": [
+   "Fiber loopback adapter"
+  ],
+  "wrong": [
+   "Tone generator and probe",
+   "Punchdown tool",
+   "RJ45 crimper"
+  ],
+  "ex": "A loopback lets the port see its own transmit signal."
+ },
+ {
+  "q": "A student lists connector facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "MPO is multi-fiber",
+   "F-type is for coax"
+  ],
+  "wrong": [
+   "RJ11 is for 10G Ethernet",
+   "ST is for twisted pair",
+   "BNC is for fiber"
+  ],
+  "ex": "MPO carries many fibers; F-type terminates coax."
+ },
+ {
+  "q": "Which of the following connector types is MOST likely on a modern 10G SFP+ SR optic?",
+  "correct": [
+   "LC duplex"
+  ],
+  "wrong": [
+   "ST simplex",
+   "BNC",
+   "RJ11"
+  ],
+  "ex": "Most SFP+ optics use duplex LC."
+ },
+ {
+  "q": "A technician mislabels cables in a data center and must identify which jack connects to which patch panel port.\nWhich tool is BEST?",
+  "correct": [
+   "Toner and probe"
+  ],
+  "wrong": [
+   "Fusion splicer",
+   "OTDR on copper",
+   "RJ45 cable crimper"
+  ],
+  "ex": "Tone generators trace copper cables."
+ },
+ {
+  "q": "Which of the following describes \"8P8C\"?",
+  "correct": [
+   "The connector type used for RJ45 Ethernet"
+  ],
+  "wrong": [
+   "A fiber polish type",
+   "A coax impedance rating",
+   "A Wi-Fi channel width"
+  ],
+  "ex": "8 positions, 8 contacts (commonly called RJ45)."
+ },
+ {
+  "q": "A technician is building a parts kit for a branch office that has a cable modem, an older CCTV system on coax, and Cat 6 runs to desks.\nWhich connectors should be included for the coax devices? (Choose two.)",
+  "correct": [
+   "F-type",
+   "BNC"
+  ],
+  "wrong": [
+   "LC duplex",
+   "MPO trunk",
+   "SC simplex"
+  ],
+  "ex": "Cable modems use F-type; analog CCTV coax uses BNC."
+ }
+]

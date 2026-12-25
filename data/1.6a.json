@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following topologies connects every node directly to every other node?",
+  "correct": [
+   "Full mesh"
+  ],
+  "wrong": [
+   "Star",
+   "Point-to-point",
+   "Hub-and-spoke"
+  ],
+  "ex": "In a full mesh, each node links to all others."
+ },
+ {
+  "q": "Which of the following topologies connects all devices to a central device such as a switch?",
+  "correct": [
+   "Star"
+  ],
+  "wrong": [
+   "Full mesh",
+   "Bus",
+   "Ring"
+  ],
+  "ex": "Star topologies center on a switch or hub."
+ },
+ {
+  "q": "Which of the following formulas calculates the number of links in a full mesh of n nodes?",
+  "correct": [
+   "n(n−1)/2"
+  ],
+  "wrong": [
+   "n − 1",
+   "2n",
+   "n²"
+  ],
+  "ex": "Each pair of nodes needs one link."
+ },
+ {
+  "q": "A company wants to fully mesh 6 branch routers with dedicated links.\nHow many links are required?",
+  "correct": [
+   "15"
+  ],
+  "wrong": [
+   "6",
+   "12",
+   "30"
+  ],
+  "ex": "6 × 5 / 2 = 15."
+ },
+ {
+  "q": "A retailer connects 80 stores to a central data center. Each store has one WAN link to headquarters, and stores don't talk directly to each other.\nWhich of the following topologies does this describe?",
+  "correct": [
+   "Hub-and-spoke"
+  ],
+  "wrong": [
+   "Full mesh",
+   "Partial mesh",
+   "Spine and leaf"
+  ],
+  "ex": "All spokes connect through the central hub."
+ },
+ {
+  "q": "A network architect compares full mesh and hub-and-spoke WAN designs.\nWhich of the following are advantages of hub-and-spoke? (Choose two.)",
+  "correct": [
+   "Fewer links to manage",
+   "Lower cost"
+  ],
+  "wrong": [
+   "No single point of failure",
+   "Direct site-to-site paths",
+   "Highest redundancy"
+  ],
+  "ex": "Hub-and-spoke is simpler and cheaper but depends on the hub."
+ },
+ {
+  "q": "In a hub-and-spoke WAN, branch-to-branch traffic must cross the hub, adding latency for a new VoIP deployment.\nWhich of the following changes would MOST reduce latency?",
+  "correct": [
+   "Add direct branch links"
+  ],
+  "wrong": [
+   "Add more VLANs at the hub",
+   "Lower DNS TTLs at branches",
+   "Use longer copper cables"
+  ],
+  "ex": "Partial mesh links remove the hub hop for key paths."
+ },
+ {
+  "q": "Which of the following statements BEST describes a partial mesh?",
+  "correct": [
+   "Some nodes have direct links to several others, but not every pair is connected."
+  ],
+  "wrong": [
+   "Every node has a direct link to every other node in the network.",
+   "Every node connects only to a single central hub site.",
+   "Every node connects to the next node in a single chain."
+  ],
+  "ex": "Partial mesh adds redundancy where it's most needed."
+ },
+ {
+  "q": "Which of the following topologies is MOST common in modern data centers?",
+  "correct": [
+   "Spine and leaf"
+  ],
+  "wrong": [
+   "Shared bus cable",
+   "Token ring loop",
+   "Daisy-chained switches"
+  ],
+  "ex": "Spine-leaf provides predictable, low-latency east-west paths."
+ },
+ {
+  "q": "In a spine-and-leaf design, which of the following is TRUE?",
+  "correct": [
+   "Every leaf switch connects to every spine switch."
+  ],
+  "wrong": [
+   "Leaf switches connect directly to each other.",
+   "Spine switches connect directly to each other.",
+   "Servers connect directly to the spine switches."
+  ],
+  "ex": "Each leaf connects to all spines; servers attach to leaves."
+ },
+ {
+  "q": "A data center engineer explains spine-and-leaf benefits.\nWhich of the following are benefits? (Choose two.)",
+  "correct": [
+   "Predictable hop count",
+   "Easy horizontal scaling"
+  ],
+  "wrong": [
+   "Single point of failure",
+   "Requires spanning tree blocking",
+   "Servers on spine switches"
+  ],
+  "ex": "Any server is the same number of hops from any other, and capacity grows by adding switches."
+ },
+ {
+  "q": "A data center needs more bandwidth between racks. It uses spine-and-leaf with four spines.\nWhich of the following is the BEST way to scale?",
+  "correct": [
+   "Add another spine switch"
+  ],
+  "wrong": [
+   "Link leaves to each other",
+   "Add a hub to each rack",
+   "Convert to a bus"
+  ],
+  "ex": "Adding spines increases fabric capacity."
+ },
+ {
+  "q": "Which of the following statements BEST describes a point-to-point topology?",
+  "correct": [
+   "A single dedicated link connects exactly two nodes."
+  ],
+  "wrong": [
+   "One central node connects to many remote nodes at once.",
+   "Every node is linked directly to every other node.",
+   "All nodes share one common bus cable for communication."
+  ],
+  "ex": "Point-to-point connects exactly two endpoints."
+ },
+ {
+  "q": "Two buildings are joined by a single dedicated fiber run between their core switches.\nWhich of the following topologies is this?",
+  "correct": [
+   "Point-to-point"
+  ],
+  "wrong": [
+   "Star topology",
+   "Full mesh",
+   "Hub-and-spoke WAN"
+  ],
+  "ex": "A direct link between two endpoints is point-to-point."
+ },
+ {
+  "q": "Which of the following statements BEST describes a hybrid topology?",
+  "correct": [
+   "It combines two or more topology types, such as star and mesh."
+  ],
+  "wrong": [
+   "It uses only one topology type throughout the network.",
+   "It uses only wireless links between all of its nodes.",
+   "It uses only fiber-optic links between all of its nodes."
+  ],
+  "ex": "Hybrid networks mix topologies (e.g., star-of-stars with a mesh core)."
+ },
+ {
+  "q": "A campus uses star topologies in each building and a mesh between the building core switches.\nWhich of the following BEST describes the overall topology?",
+  "correct": [
+   "Hybrid"
+  ],
+  "wrong": [
+   "Pure star",
+   "Pure mesh",
+   "Point-to-point"
+  ],
+  "ex": "Combining star and mesh is hybrid."
+ },
+ {
+  "q": "A student lists characteristics of a star topology.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Easy to add devices",
+   "Central device is critical"
+  ],
+  "wrong": [
+   "Every node links to all others",
+   "A single break stops all traffic",
+   "No central device is used"
+  ],
+  "ex": "Stars are easy to expand but depend on the central device."
+ },
+ {
+  "q": "In a star topology office, the central switch fails.\nWhich of the following will MOST likely happen?",
+  "correct": [
+   "All attached devices lose connectivity"
+  ],
+  "wrong": [
+   "Only one PC goes offline",
+   "Nothing happens",
+   "Traffic reroutes"
+  ],
+  "ex": "The central device is a single point of failure."
+ },
+ {
+  "q": "Which of the following topologies offers the HIGHEST redundancy?",
+  "correct": [
+   "Full mesh"
+  ],
+  "wrong": [
+   "Star",
+   "Hub-and-spoke",
+   "Point-to-point"
+  ],
+  "ex": "Full mesh provides multiple paths between all nodes."
+ },
+ {
+  "q": "Which of the following is a disadvantage of full mesh?",
+  "correct": [
+   "Cost and complexity"
+  ],
+  "wrong": [
+   "Single point of failure",
+   "Low path redundancy",
+   "Few links are required"
+  ],
+  "ex": "Many links are needed as nodes increase."
+ },
+ {
+  "q": "A wireless mesh network is deployed in a park where APs relay traffic to each other.\nWhich of the following BEST describes the benefit?",
+  "correct": [
+   "Traffic can reroute through other APs if one fails."
+  ],
+  "wrong": [
+   "Lower latency per hop",
+   "No backhaul needed",
+   "Fewer APs required"
+  ],
+  "ex": "Mesh nodes can find alternate paths."
+ },
+ {
+  "q": "A network architect chooses WAN topologies for 20 sites.\nWhich designs reduce dependence on a single hub? (Choose two.)",
+  "correct": [
+   "Partial mesh",
+   "Dual-hub design"
+  ],
+  "wrong": [
+   "Single-hub star",
+   "Daisy chain",
+   "Bus"
+  ],
+  "ex": "Additional paths or hubs remove single points of failure."
+ },
+ {
+  "q": "Which of the following describes a \"star of stars\" (extended star)?",
+  "correct": [
+   "Switches to a core"
+  ],
+  "wrong": [
+   "Ring of hubs in a loop",
+   "Single shared bus cable",
+   "Full mesh of all the PCs"
+  ],
+  "ex": "Access switches connect to a central core/distribution switch."
+ },
+ {
+  "q": "A data center team wants every server to reach every other server in the same number of hops regardless of rack.\nWhich of the following topologies BEST meets this goal?",
+  "correct": [
+   "Spine and leaf"
+  ],
+  "wrong": [
+   "Daisy-chained switches",
+   "Single hub",
+   "Bus"
+  ],
+  "ex": "Spine-leaf gives uniform two-hop leaf-to-leaf paths."
+ },
+ {
+  "q": "Which of the following routing technique allows spine-and-leaf fabrics to use all uplinks simultaneously?",
+  "correct": [
+   "ECMP"
+  ],
+  "wrong": [
+   "STP blocking",
+   "Static NAT",
+   "Port mirroring"
+  ],
+  "ex": "Equal-cost multipath spreads traffic across spines."
+ },
+ {
+  "q": "A legacy data center uses spanning tree, and half of its uplinks are blocked. The team migrates to a routed spine-leaf design.\nWhich of the following BEST describes the improvement?",
+  "correct": [
+   "All links active with ECMP"
+  ],
+  "wrong": [
+   "More uplinks are blocked",
+   "Fewer switches are needed",
+   "Longer paths between racks"
+  ],
+  "ex": "Layer 3 fabrics use ECMP instead of blocking."
+ },
+ {
+  "q": "A student matches topologies to examples.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Hub-and-spoke – branches to HQ",
+   "Point-to-point – two-site link"
+  ],
+  "wrong": [
+   "Spine-leaf – home network",
+   "Full mesh – one central switch",
+   "Star – every node to every node"
+  ],
+  "ex": "Hub-and-spoke centers on HQ; point-to-point links two sites."
+ },
+ {
+  "q": "Which of the following WAN technologies commonly builds dynamic spoke-to-spoke tunnels in a hub-and-spoke design?",
+  "correct": [
+   "DMVPN"
+  ],
+  "wrong": [
+   "Spanning Tree (STP)",
+   "Static ARP entries",
+   "DHCP relay agents"
+  ],
+  "ex": "DMVPN allows spokes to build direct tunnels on demand."
+ },
+ {
+  "q": "A company uses a hub-and-spoke VPN but wants branches to communicate directly when needed without static tunnels between every pair.\nWhich of the following is BEST?",
+  "correct": [
+   "DMVPN"
+  ],
+  "wrong": [
+   "Full static mesh",
+   "Single hub only",
+   "Bus topology"
+  ],
+  "ex": "DMVPN creates dynamic spoke-to-spoke tunnels."
+ },
+ {
+  "q": "Which of the following statements BEST describes a ring topology?",
+  "correct": [
+   "Each node connects to two neighbors, forming a closed loop."
+  ],
+  "wrong": [
+   "All nodes connect to one central switch in the closet.",
+   "Every node connects directly to every other node.",
+   "Only two nodes are connected by a single link."
+  ],
+  "ex": "Ring topologies form a closed loop."
+ },
+ {
+  "q": "A metro fiber network connects sites in a loop so traffic can travel either direction if one segment is cut.\nWhich of the following topologies is this?",
+  "correct": [
+   "Ring"
+  ],
+  "wrong": [
+   "Star",
+   "Point-to-point",
+   "Bus"
+  ],
+  "ex": "Rings provide path diversity around the loop."
+ },
+ {
+  "q": "A network engineer evaluates topologies for a small office of 15 users.\nWhich of the following are likely choices? (Choose two.)",
+  "correct": [
+   "Star with one switch",
+   "Extended star"
+  ],
+  "wrong": [
+   "Full mesh between all PCs",
+   "Spine-and-leaf fabric",
+   "Satellite mesh network"
+  ],
+  "ex": "Small offices commonly use a star around one or two switches."
+ },
+ {
+  "q": "Which of the following topologies is the MOST cost-effective for connecting many remote sites to one data center?",
+  "correct": [
+   "Hub-and-spoke"
+  ],
+  "wrong": [
+   "Full mesh",
+   "Partial mesh",
+   "Ring"
+  ],
+  "ex": "Hub-and-spoke uses one link per site."
+ },
+ {
+  "q": "The hub router in a hub-and-spoke WAN fails, and all branches lose connectivity to each other and to HQ.\nWhich of the following would BEST prevent this?",
+  "correct": [
+   "Redundant hub router"
+  ],
+  "wrong": [
+   "Additional spoke routers",
+   "Shorter DHCP leases",
+   "Larger branch subnets"
+  ],
+  "ex": "Redundant hubs remove the single point of failure."
+ },
+ {
+  "q": "Which of the following describes a leaf switch in a spine-leaf fabric?",
+  "correct": [
+   "Top-of-rack server switch"
+  ],
+  "wrong": [
+   "Core internet edge router",
+   "Wireless LAN controller",
+   "Storage array controller"
+  ],
+  "ex": "Leaf switches connect servers, typically top-of-rack."
+ },
+ {
+  "q": "Which of the following statements BEST describes a spine switch?",
+  "correct": [
+   "It interconnects all of the leaf switches in the fabric."
+  ],
+  "wrong": [
+   "It connects servers directly in each rack of the data center.",
+   "It connects only to the internet service provider at the edge.",
+   "It acts as a Wi-Fi access point for users in the data center."
+  ],
+  "ex": "Spines interconnect leaves."
+ },
+ {
+  "q": "A data center engineer designs a spine-leaf fabric.\nWhich connections are CORRECT? (Choose two.)",
+  "correct": [
+   "Servers to leaf switches",
+   "Leaf switches to all spines"
+  ],
+  "wrong": [
+   "Spine to spine links",
+   "Servers to spine switches",
+   "Leaf to leaf links for data"
+  ],
+  "ex": "Servers attach to leaves; leaves connect to every spine."
+ },
+ {
+  "q": "An engineer needs a dedicated link between a primary and disaster recovery data center for replication.\nWhich of the following topologies BEST fits?",
+  "correct": [
+   "Point-to-point"
+  ],
+  "wrong": [
+   "Shared bus",
+   "Ring of PCs",
+   "Star of access points"
+  ],
+  "ex": "A dedicated circuit between two sites is point-to-point."
+ },
+ {
+  "q": "Which of the following topologies is MOST vulnerable to a single cable break stopping all communication?",
+  "correct": [
+   "Bus"
+  ],
+  "wrong": [
+   "Full mesh",
+   "Partial mesh",
+   "Spine-leaf"
+  ],
+  "ex": "A bus relies on one shared cable."
+ },
+ {
+  "q": "An organization uses SD-WAN with direct internet at each branch and a central hub for some applications.\nWhich of the following BEST describes this topology?",
+  "correct": [
+   "Hybrid"
+  ],
+  "wrong": [
+   "Pure star",
+   "Bus",
+   "Ring"
+  ],
+  "ex": "SD-WAN often combines hub-and-spoke and mesh elements."
+ },
+ {
+  "q": "A student lists facts about mesh topologies.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "High redundancy",
+   "Many links required"
+  ],
+  "wrong": [
+   "Single point of failure",
+   "Lowest cost option",
+   "Only two nodes"
+  ],
+  "ex": "Mesh networks are resilient but costly."
+ },
+ {
+  "q": "Which of the following is MOST important to calculate when budgeting a full-mesh WAN?",
+  "correct": [
+   "Number of links"
+  ],
+  "wrong": [
+   "Number of VLANs",
+   "DNS TTL",
+   "DHCP scope size"
+  ],
+  "ex": "Link count drives cost."
+ },
+ {
+  "q": "A full-mesh design for 10 sites would need too many circuits. The company still wants redundancy for the three largest sites.\nWhich design is BEST?",
+  "correct": [
+   "Partial mesh"
+  ],
+  "wrong": [
+   "Full mesh of all sites",
+   "Single-hub star",
+   "Shared bus"
+  ],
+  "ex": "Mesh only the critical sites."
+ },
+ {
+  "q": "How many links does a full mesh of 4 nodes need?",
+  "correct": [
+   "6"
+  ],
+  "wrong": [
+   "4",
+   "8",
+   "12"
+  ],
+  "ex": "4 × 3 / 2 = 6."
+ },
+ {
+  "q": "A spine-leaf fabric has 4 spines and 20 leaves.\nHow many leaf-to-spine links are needed for a full fabric?",
+  "correct": [
+   "80"
+  ],
+  "wrong": [
+   "24",
+   "40",
+   "100"
+  ],
+  "ex": "Each of 20 leaves connects to 4 spines: 20 × 4 = 80."
+ },
+ {
+  "q": "A network team compares topologies for resilience.\nWhich topologies avoid a single central point of failure? (Choose two.)",
+  "correct": [
+   "Full mesh",
+   "Dual-path ring"
+  ],
+  "wrong": [
+   "Single-hub star",
+   "Single-switch star",
+   "Bus with one trunk cable"
+  ],
+  "ex": "Mesh and dual rings provide alternate paths."
+ },
+ {
+  "q": "Which of the following topologies is MOST associated with Wi-Fi APs relaying traffic wirelessly?",
+  "correct": [
+   "Mesh"
+  ],
+  "wrong": [
+   "Bus",
+   "Ring",
+   "Point-to-multipoint wired"
+  ],
+  "ex": "Wireless mesh relays between APs."
+ },
+ {
+  "q": "A school connects four buildings: each building switch links to the main building's core switch only.\nWhich of the following topologies is this?",
+  "correct": [
+   "Star"
+  ],
+  "wrong": [
+   "Full mesh",
+   "Ring",
+   "Bus"
+  ],
+  "ex": "All buildings connect to one central core."
+ },
+ {
+  "q": "Which of the following statements BEST describes point-to-multipoint?",
+  "correct": [
+   "One central node communicates with several remote nodes."
+  ],
+  "wrong": [
+   "Every node communicates directly with every other node.",
+   "Exactly two nodes are linked by one dedicated connection.",
+   "The nodes are linked in a loop with two paths each."
+  ],
+  "ex": "A central site links to multiple remote sites (common in wireless)."
+ },
+ {
+  "q": "A growing company connects three offices. The owner wants each office to keep working with the others even if any single WAN link fails, but doesn't want to pay for more circuits than necessary.\nWhich of the following designs meet BOTH goals? (Choose two.)",
+  "correct": [
+   "Triangle of three links",
+   "Ring with three links"
+  ],
+  "wrong": [
+   "Single hub with two links",
+   "Daisy chain of two links",
+   "Six links between offices"
+  ],
+  "ex": "With three sites, a three-link triangle (ring/full mesh) survives any single failure at minimum cost."
+ }
+]

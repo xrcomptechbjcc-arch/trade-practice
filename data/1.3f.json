@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a cloud \"Direct Connect\" style connection?",
+  "correct": [
+   "It is a dedicated private circuit between a site and the cloud provider."
+  ],
+  "wrong": [
+   "It is an encrypted tunnel that runs over the public internet.",
+   "It is a public internet route that uses QoS for priority.",
+   "It is a wireless bridge between the office and the cloud region."
+  ],
+  "ex": "Direct Connect (or ExpressRoute/Interconnect) is a private link to the cloud provider."
+ },
+ {
+  "q": "A company needs consistent low latency and high bandwidth between its data center and a cloud provider for nightly 20 TB replication jobs.\nWhich of the following connectivity options is BEST?",
+  "correct": [
+   "A dedicated connection (Direct Connect)"
+  ],
+  "wrong": [
+   "A site-to-site VPN over the internet",
+   "A client VPN",
+   "A public route"
+  ],
+  "ex": "Dedicated circuits offer predictable performance at high bandwidth."
+ },
+ {
+  "q": "A small company must connect its office to a VPC by tomorrow at low cost. Bandwidth needs are modest.\nWhich of the following is the BEST option?",
+  "correct": [
+   "A site-to-site VPN"
+  ],
+  "wrong": [
+   "A private circuit",
+   "New fiber",
+   "Colocation"
+  ],
+  "ex": "VPNs use existing internet service and deploy quickly."
+ },
+ {
+  "q": "A network architect compares cloud VPNs and dedicated connections.\nWhich of the following are advantages of a dedicated connection? (Choose two.)",
+  "correct": [
+   "Predictable latency",
+   "Higher bandwidth"
+  ],
+  "wrong": [
+   "Faster to set up",
+   "Lower initial cost",
+   "Uses public internet"
+  ],
+  "ex": "Dedicated links offer consistent performance and capacity."
+ },
+ {
+  "q": "Which of the following is an advantage of a cloud VPN over a dedicated connection?",
+  "correct": [
+   "Quick, low-cost setup"
+  ],
+  "wrong": [
+   "Guaranteed bandwidth",
+   "Never uses the internet",
+   "No encryption needed"
+  ],
+  "ex": "VPNs run over existing internet circuits."
+ },
+ {
+  "q": "Which of the following does a site-to-site cloud VPN typically use to secure traffic?",
+  "correct": [
+   "IPsec"
+  ],
+  "wrong": [
+   "Telnet sessions",
+   "SNMPv1 traps",
+   "FTP transfers"
+  ],
+  "ex": "IPsec tunnels encrypt traffic between gateways."
+ },
+ {
+  "q": "A dedicated private connection to the cloud does not encrypt traffic by default, and policy requires encryption in transit.\nWhich of the following should be added?",
+  "correct": [
+   "IPsec or MACsec on the link"
+  ],
+  "wrong": [
+   "A longer DNS TTL on records",
+   "A larger VPC CIDR block",
+   "A second public IP address"
+  ],
+  "ex": "Encryption can be layered over the dedicated connection."
+ },
+ {
+  "q": "A company's cloud VPN performance varies during the day because traffic crosses the public internet.\nWhich of the following would provide more consistent performance?",
+  "correct": [
+   "A dedicated connection"
+  ],
+  "wrong": [
+   "A split tunnel",
+   "A lower MTU",
+   "A larger NAT"
+  ],
+  "ex": "Private circuits avoid internet variability."
+ },
+ {
+  "q": "Which of the following BEST describes a hybrid connectivity design?",
+  "correct": [
+   "A dedicated link with a VPN as backup"
+  ],
+  "wrong": [
+   "Two VPNs over one ISP",
+   "One VPC with no gateway",
+   "Internet only for all traffic"
+  ],
+  "ex": "A VPN can fail over if the dedicated circuit goes down."
+ },
+ {
+  "q": "A company uses a dedicated cloud connection and wants automatic failover if the circuit is cut.\nWhich of the following is BEST?",
+  "correct": [
+   "Backup site-to-site VPN"
+  ],
+  "wrong": [
+   "Larger NAT gateway",
+   "More availability zones",
+   "Static ARP entries"
+  ],
+  "ex": "A VPN over the internet provides a secondary path."
+ },
+ {
+  "q": "An engineer designs resilient cloud connectivity.\nWhich of the following improve resilience? (Choose two.)",
+  "correct": [
+   "Two dedicated circuits",
+   "VPN as backup path"
+  ],
+  "wrong": [
+   "One circuit, one router",
+   "Single ISP for all links",
+   "No routing protocol"
+  ],
+  "ex": "Redundant paths and diverse links prevent outages."
+ },
+ {
+  "q": "Which routing protocol is commonly used to exchange routes over cloud dedicated connections and VPNs?",
+  "correct": [
+   "BGP"
+  ],
+  "wrong": [
+   "RIP",
+   "STP",
+   "OSPF only"
+  ],
+  "ex": "Cloud providers commonly use BGP for dynamic routing with customers."
+ },
+ {
+  "q": "An engineer brings up a dedicated cloud connection, but on-premises routes don't appear in the VPC route table.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "BGP session status"
+  ],
+  "wrong": [
+   "Security group outbound rules",
+   "Instance DNS hostname setting",
+   "NAT gateway bandwidth"
+  ],
+  "ex": "Routes are exchanged over BGP."
+ },
+ {
+  "q": "Which of the following is typically required to set up a dedicated cloud connection?",
+  "correct": [
+   "Provider or colocation"
+  ],
+  "wrong": [
+   "A wireless bridge",
+   "A public Wi-Fi hotspot",
+   "A USB modem"
+  ],
+  "ex": "Circuits terminate at provider locations or partner colocations."
+ },
+ {
+  "q": "A company's data center is in the same colocation facility as a cloud provider's edge router.\nWhich of the following makes connecting MOST straightforward?",
+  "correct": [
+   "A cross-connect"
+  ],
+  "wrong": [
+   "A satellite link",
+   "A Bluetooth bridge",
+   "A cellular modem"
+  ],
+  "ex": "A cross-connect cable links cages within the colocation facility."
+ },
+ {
+  "q": "Which of the following statements BEST describes a client-to-site VPN in cloud environments?",
+  "correct": [
+   "Individual users connect from their devices into the VPC through a tunnel."
+  ],
+  "wrong": [
+   "Two office sites connect to each other through the cloud provider.",
+   "Two VPCs are peered privately inside the same cloud region.",
+   "CDN edge servers connect back to the origin through a tunnel."
+  ],
+  "ex": "Remote users connect individually to cloud resources."
+ },
+ {
+  "q": "Developers working from home need to reach private servers in a VPC without exposing them publicly.\nWhich of the following is BEST?",
+  "correct": [
+   "Client VPN to the VPC"
+  ],
+  "wrong": [
+   "Public IPs on servers",
+   "Internet gateway routes",
+   "Open security groups"
+  ],
+  "ex": "Client VPNs provide private access for individuals."
+ },
+ {
+  "q": "Which of the following describes how a VPN affects available bandwidth?",
+  "correct": [
+   "Adds overhead"
+  ],
+  "wrong": [
+   "Doubles throughput",
+   "Removes latency",
+   "Increases MTU"
+  ],
+  "ex": "Encryption and headers reduce effective throughput."
+ },
+ {
+  "q": "A cloud VPN tunnel is up, but large transfers stall while small pings work.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The VPN overhead pushes large packets over the path MTU, causing fragmentation."
+  ],
+  "wrong": [
+   "The security group is blocking all ICMP echo requests.",
+   "The VPN certificate expired after the tunnel came up.",
+   "The VPC CIDR block is too small for the transfer."
+  ],
+  "ex": "Tunnel overhead can exceed the path MTU."
+ },
+ {
+  "q": "A network administrator reviews why a site-to-site cloud VPN will not come up.\nWhich of the following should be compared on both ends? (Choose two.)",
+  "correct": [
+   "Pre-shared key",
+   "IKE/IPsec settings"
+  ],
+  "wrong": [
+   "Instance type on each server",
+   "DNS record TTL values",
+   "VPC flow log retention"
+  ],
+  "ex": "Mismatched keys or proposals prevent tunnel setup."
+ },
+ {
+  "q": "Which of the following is a common cloud provider name for a dedicated connection?",
+  "correct": [
+   "ExpressRoute"
+  ],
+  "wrong": [
+   "Elastic IP",
+   "Transit Gateway",
+   "Cloud NAT"
+  ],
+  "ex": "Azure's dedicated private connection is ExpressRoute."
+ },
+ {
+  "q": "Which of the following is Google Cloud's dedicated connection service?",
+  "correct": [
+   "Cloud Interconnect"
+  ],
+  "wrong": [
+   "Cloud CDN",
+   "Cloud DNS",
+   "Cloud NAT"
+  ],
+  "ex": "Cloud Interconnect provides private connectivity."
+ },
+ {
+  "q": "A company must keep traffic to its cloud ERP off the public internet for compliance reasons.\nWhich option meets this requirement?",
+  "correct": [
+   "A dedicated private link"
+  ],
+  "wrong": [
+   "An internet VPN",
+   "Public HTTPS",
+   "A client VPN"
+  ],
+  "ex": "Dedicated connections avoid the public internet."
+ },
+ {
+  "q": "Which of the following is MOST likely to have the lowest setup time?",
+  "correct": [
+   "Cloud VPN"
+  ],
+  "wrong": [
+   "Dedicated circuit",
+   "New fiber build",
+   "Colocation move"
+  ],
+  "ex": "VPNs can be configured in minutes or hours."
+ },
+ {
+  "q": "An organization's dedicated link has 10 Gbps capacity, but transfers use only 1 Gbps because of a single TCP stream.\nWhich of the following would MOST improve utilization?",
+  "correct": [
+   "Parallel transfer streams"
+  ],
+  "wrong": [
+   "Smaller VPC CIDR block",
+   "Lower BGP route preference",
+   "Additional DNS resolvers"
+  ],
+  "ex": "Multiple streams can fill high-bandwidth links."
+ },
+ {
+  "q": "Which of the following describes \"Direct Connect gateway\" style features?",
+  "correct": [
+   "One link to many VPCs"
+  ],
+  "wrong": [
+   "One VPC per link only",
+   "VPN for each user",
+   "CDN for each region"
+  ],
+  "ex": "A gateway lets a dedicated link reach multiple VPCs/regions."
+ },
+ {
+  "q": "A CIO asks for the trade-offs of a dedicated cloud connection.\nWhich of the following are disadvantages? (Choose two.)",
+  "correct": [
+   "Higher cost",
+   "Longer lead time"
+  ],
+  "wrong": [
+   "Unpredictable latency",
+   "Public exposure",
+   "No BGP support"
+  ],
+  "ex": "Circuits cost more and take weeks to provision."
+ },
+ {
+  "q": "A branch office uses SD-WAN with an internet VPN to the cloud and wants to prioritize ERP traffic.\nWhich of the following features helps MOST?",
+  "correct": [
+   "Application-aware routing"
+  ],
+  "wrong": [
+   "Static ARP",
+   "A larger NAT pool",
+   "Longer DNS TTLs"
+  ],
+  "ex": "SD-WAN can steer and prioritize applications."
+ },
+ {
+  "q": "Which of the following BEST describes a \"cloud on-ramp\"?",
+  "correct": [
+   "Optimized path to cloud"
+  ],
+  "wrong": [
+   "Public peering at an IXP",
+   "A new VPC subnet in a region",
+   "A DNS conditional forwarder"
+  ],
+  "ex": "On-ramps give branches optimized paths into cloud services."
+ },
+ {
+  "q": "A VPN tunnel to the cloud keeps dropping every few hours and then reconnecting.\nWhich of the following should be checked?",
+  "correct": [
+   "Tunnel rekey/lifetime settings"
+  ],
+  "wrong": [
+   "Security group rule order",
+   "BGP AS-path prepending",
+   "DNS resolver timeouts on the VPC"
+  ],
+  "ex": "Mismatched SA lifetimes can cause periodic drops."
+ },
+ {
+  "q": "Which of the following is MOST commonly used to authenticate site-to-site VPN peers?",
+  "correct": [
+   "Pre-shared keys or certificates"
+  ],
+  "wrong": [
+   "MAC addresses of gateways",
+   "DNS hostnames of the peers",
+   "VLAN IDs on the outside interface"
+  ],
+  "ex": "IKE uses PSKs or certificates."
+ },
+ {
+  "q": "A company replaces pre-shared keys with certificates for 200 cloud VPN tunnels.\nWhich benefit is MOST likely?",
+  "correct": [
+   "Certificates are easier to manage and rotate at scale than shared keys."
+  ],
+  "wrong": [
+   "Each tunnel uses less bandwidth after the change.",
+   "IKE phase 1 is no longer needed for the tunnels.",
+   "Routing is no longer needed between the sites."
+  ],
+  "ex": "Certificates scale better than many shared secrets."
+ },
+ {
+  "q": "A technician compares connectivity options for a remote clinic to a cloud EHR app.\nWhich options use the public internet? (Choose two.)",
+  "correct": [
+   "Site-to-site VPN",
+   "HTTPS to a public endpoint"
+  ],
+  "wrong": [
+   "Dedicated private circuit",
+   "Colocation cross-connect",
+   "Private MPLS link to provider"
+  ],
+  "ex": "VPNs and public HTTPS traverse the internet."
+ },
+ {
+  "q": "Which of the following statements BEST describes active/active cloud connectivity?",
+  "correct": [
+   "Both links carry traffic at the same time and back each other up."
+  ],
+  "wrong": [
+   "One link stays idle until the primary link fails over to it.",
+   "There is no backup link available if the primary fails.",
+   "Both links share a single router port on the customer side."
+  ],
+  "ex": "Active/active uses both paths simultaneously."
+ },
+ {
+  "q": "An engineer configures two cloud VPN tunnels and uses BGP so traffic shifts automatically if one fails.\nWhich design is this?",
+  "correct": [
+   "Redundant dynamic routing"
+  ],
+  "wrong": [
+   "Static single-path routing",
+   "Manual failover by an admin",
+   "Policy-based routing with no BGP"
+  ],
+  "ex": "BGP detects failures and reroutes."
+ },
+ {
+  "q": "Which of the following describes a static route for cloud VPN?",
+  "correct": [
+   "A manually defined path"
+  ],
+  "wrong": [
+   "A BGP route",
+   "An OSPF route",
+   "A DHCP route"
+  ],
+  "ex": "Static routes don't adapt to failures automatically."
+ },
+ {
+  "q": "A cloud VPN uses static routes. When the primary tunnel fails, traffic doesn't move to the backup tunnel.\nWhich change would MOST help?",
+  "correct": [
+   "Use BGP dynamic routing"
+  ],
+  "wrong": [
+   "Increase VPN tunnel MTU",
+   "Add more security group rules",
+   "Shorten DNS TTL on records"
+  ],
+  "ex": "Dynamic routing enables automatic failover."
+ },
+ {
+  "q": "Which of the following is the BEST reason to use a cloud VPN for a test environment?",
+  "correct": [
+   "Low cost and fast setup"
+  ],
+  "wrong": [
+   "Guaranteed latency and jitter",
+   "Highest available bandwidth",
+   "Private path off the internet"
+  ],
+  "ex": "VPNs suit small, quick, budget-friendly needs."
+ },
+ {
+  "q": "An engineer documents cloud connectivity requirements.\nWhich details matter MOST when choosing VPN vs. dedicated? (Choose two.)",
+  "correct": [
+   "Bandwidth needs",
+   "Latency sensitivity"
+  ],
+  "wrong": [
+   "Number of VM instances",
+   "Storage tier of the VPC",
+   "Preferred DNS provider name"
+  ],
+  "ex": "Performance needs drive the choice."
+ },
+ {
+  "q": "Video editors upload large files to cloud storage over the office internet, saturating the link.\nWhich option would add capacity without affecting general internet use?",
+  "correct": [
+   "A dedicated connection"
+  ],
+  "wrong": [
+   "Client VPNs",
+   "A lower MTU",
+   "More Wi-Fi"
+  ],
+  "ex": "A separate private link offloads cloud transfers."
+ },
+ {
+  "q": "Which of the following statements BEST describes MACsec on dedicated links?",
+  "correct": [
+   "MACsec encrypts traffic at Layer 2 between directly connected devices."
+  ],
+  "wrong": [
+   "MACsec filters web content at Layer 7 for users on the link.",
+   "MACsec authenticates DNS responses returned to clients.",
+   "MACsec translates private addresses for cloud NAT gateways."
+  ],
+  "ex": "MACsec encrypts Ethernet frames point to point."
+ },
+ {
+  "q": "A provider's dedicated connection offers MACsec. The company wants encryption without IPsec overhead.\nWhich choice fits?",
+  "correct": [
+   "Enable MACsec"
+  ],
+  "wrong": [
+   "Disable encryption",
+   "Use Telnet",
+   "Use FTP"
+  ],
+  "ex": "MACsec encrypts at Layer 2."
+ },
+ {
+  "q": "Which of the following connectivity options is MOST likely to have an SLA for availability?",
+  "correct": [
+   "A dedicated connection"
+  ],
+  "wrong": [
+   "Broadband VPN",
+   "Public Wi-Fi",
+   "Cellular hotspot"
+  ],
+  "ex": "Dedicated circuits come with provider SLAs."
+ },
+ {
+  "q": "An enterprise is connecting 50 branches to the cloud. Each branch has only broadband internet.\nWhich of the following is MOST practical?",
+  "correct": [
+   "SD-WAN or VPNs"
+  ],
+  "wrong": [
+   "Dedicated circuit at each",
+   "Satellite only",
+   "No connectivity"
+  ],
+  "ex": "Broadband VPN/SD-WAN scales to many branches cheaply."
+ },
+ {
+  "q": "A student matches cloud connectivity terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "VPN – over internet",
+   "Direct Connect – private link"
+  ],
+  "wrong": [
+   "VPN – requires dedicated fiber",
+   "Direct Connect – uses the internet",
+   "VPN – never encrypts traffic"
+  ],
+  "ex": "VPNs ride the internet; direct links are private."
+ },
+ {
+  "q": "Which of the following is MOST likely to require a Letter of Authorization (LOA)?",
+  "correct": [
+   "Dedicated circuit order"
+  ],
+  "wrong": [
+   "Cloud VPN configuration",
+   "Security group rule change",
+   "DNS record update"
+  ],
+  "ex": "Cross-connects and circuits often require an LOA."
+ },
+ {
+  "q": "A dedicated connection is installed, but the provider says the cross-connect is waiting on paperwork.\nWhich document is MOST likely needed?",
+  "correct": [
+   "An LOA-CFA"
+  ],
+  "wrong": [
+   "An SSL certificate",
+   "A DHCP reservation",
+   "A DNS zone"
+  ],
+  "ex": "The Letter of Authorization–Connecting Facility Assignment authorizes the cross-connect."
+ },
+ {
+  "q": "Which of the following BEST summarizes cloud connectivity choices?",
+  "correct": [
+   "VPNs are cheap and quick; dedicated links are private and predictable."
+  ],
+  "wrong": [
+   "VPNs are private, while dedicated links use the public internet.",
+   "Both options offer identical SLAs for latency and uptime.",
+   "Neither option requires any routing configuration to work."
+  ],
+  "ex": "Cost and speed of setup vs. performance and privacy."
+ },
+ {
+  "q": "A team uses a site-to-site VPN and notices higher latency to the cloud during peak internet hours.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Internet congestion along the VPN path increases delay."
+  ],
+  "wrong": [
+   "CPU credits",
+   "Storage tier",
+   "Subnet size"
+  ],
+  "ex": "Internet paths vary with load."
+ },
+ {
+  "q": "A company plans a dedicated connection to its cloud provider and asks which items the network team must supply or configure.\nWhich of the following are typically required? (Choose two.)",
+  "correct": [
+   "BGP ASN and peering IPs",
+   "Router port at the meet-me room"
+  ],
+  "wrong": [
+   "A NAT gateway in each subnet",
+   "A public DNS zone for the VPC",
+   "An egress-only internet gateway"
+  ],
+  "ex": "Dedicated links need a physical port at the colocation and BGP peering details."
+ }
+]

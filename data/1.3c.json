@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a network security group (NSG) in a cloud environment?",
+  "correct": [
+   "It is a set of virtual firewall rules applied to subnets or network interfaces."
+  ],
+  "wrong": [
+   "It is a directory group that holds cloud user accounts and roles.",
+   "It is a group of cloud subnets that share one route table.",
+   "It is a VPN tunnel between two cloud regions owned by the company."
+  ],
+  "ex": "NSGs (or security groups) filter traffic to cloud resources using rules."
+ },
+ {
+  "q": "A cloud web server must accept HTTPS from anywhere but SSH only from the company's office IP address.\nWhich of the following should the administrator configure?",
+  "correct": [
+   "Security group rules"
+  ],
+  "wrong": [
+   "A larger subnet CIDR",
+   "A new availability zone",
+   "A CDN distribution"
+  ],
+  "ex": "Security group rules control allowed ports and sources."
+ },
+ {
+  "q": "Which of the following describes the default inbound behavior of most cloud security groups?",
+  "correct": [
+   "Deny all inbound"
+  ],
+  "wrong": [
+   "Allow all",
+   "Allow ICMP",
+   "Allow same region"
+  ],
+  "ex": "Inbound traffic is denied unless a rule permits it."
+ },
+ {
+  "q": "A new VM is launched with no inbound security group rules. Users cannot reach its web service.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "No allow rule for HTTPS"
+  ],
+  "wrong": [
+   "The VM has no MAC address",
+   "The region is unavailable",
+   "The DNS TTL is too short"
+  ],
+  "ex": "Without an allow rule, inbound traffic is blocked."
+ },
+ {
+  "q": "Which of the following statements BEST describes security groups being stateful?",
+  "correct": [
+   "Return traffic for an allowed connection is permitted automatically."
+  ],
+  "wrong": [
+   "Each packet is checked on its own with no session tracking.",
+   "Separate rules are always required for both directions of a session.",
+   "All outbound traffic is blocked unless a deny rule is removed."
+  ],
+  "ex": "Stateful rules automatically allow responses to permitted traffic."
+ },
+ {
+  "q": "An administrator allows inbound TCP 443 in a security group but adds no outbound rules for responses.\nWill clients receive the web pages?",
+  "correct": [
+   "Yes, it is stateful"
+  ],
+  "wrong": [
+   "No, outbound is blocked",
+   "Only over UDP",
+   "Only for IPv6 clients"
+  ],
+  "ex": "Stateful security groups track the connection and allow replies."
+ },
+ {
+  "q": "A cloud engineer writes rules for a database security group.\nWhich of the following rule settings are typically specified? (Choose two.)",
+  "correct": [
+   "Port and protocol",
+   "Source"
+  ],
+  "wrong": [
+   "The subnet's route table",
+   "The VM's instance size",
+   "The availability zone name"
+  ],
+  "ex": "Rules define protocol, port range, and allowed source."
+ },
+ {
+  "q": "Web servers belong to security group \"web-sg.\" The database should accept MySQL only from those web servers, even as their IPs change.\nWhich of the following is the BEST rule source?",
+  "correct": [
+   "The web-sg group"
+  ],
+  "wrong": [
+   "0.0.0.0/0",
+   "Each server's IP",
+   "The VPC's CIDR"
+  ],
+  "ex": "Referencing a security group follows members automatically."
+ },
+ {
+  "q": "Which of the following sources in an inbound rule allows traffic from any IPv4 address?",
+  "correct": [
+   "0.0.0.0/0"
+  ],
+  "wrong": [
+   "255.255.255.255/32",
+   "127.0.0.1/8",
+   "10.0.0.0/32"
+  ],
+  "ex": "0.0.0.0/0 matches all IPv4 addresses."
+ },
+ {
+  "q": "An audit finds a security group allowing RDP (TCP 3389) from 0.0.0.0/0.\nWhich of the following is the BEST remediation?",
+  "correct": [
+   "Restrict RDP to trusted source IPs"
+  ],
+  "wrong": [
+   "Use UDP for RDP",
+   "Move the VM",
+   "Add more vCPU"
+  ],
+  "ex": "Management ports should be limited to known sources or a VPN."
+ },
+ {
+  "q": "Which of the following is applied directly to instances or network interfaces?",
+  "correct": [
+   "Security group"
+  ],
+  "wrong": [
+   "Route table",
+   "Internet gateway",
+   "Region"
+  ],
+  "ex": "Security groups attach to resources/NICs; NACLs apply to subnets."
+ },
+ {
+  "q": "A security analyst compares security groups and network ACLs.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "Security groups are stateful",
+   "NACLs apply to subnets"
+  ],
+  "wrong": [
+   "Security groups apply to regions",
+   "NACLs are always stateful",
+   "Both ignore port numbers"
+  ],
+  "ex": "Security groups are stateful at the instance; NACLs are stateless at the subnet."
+ },
+ {
+  "q": "Two VMs in the same subnet cannot communicate on TCP 8080, although routing works.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "Their security groups"
+  ],
+  "wrong": [
+   "The IGW route",
+   "The NAT gateway",
+   "The DNS TTL"
+  ],
+  "ex": "Instance-level rules can block traffic even within a subnet."
+ },
+ {
+  "q": "Which of the following describes the principle that should guide security group rules?",
+  "correct": [
+   "Least privilege"
+  ],
+  "wrong": [
+   "Allow all",
+   "Open all ports",
+   "Trust any source"
+  ],
+  "ex": "Only necessary ports and sources should be allowed."
+ },
+ {
+  "q": "A developer opens all ports to the internet \"temporarily\" for testing and forgets to remove the rule.\nWhich of the following controls would BEST catch this?",
+  "correct": [
+   "Automated config audits"
+  ],
+  "wrong": [
+   "Larger instance sizes",
+   "More availability zones",
+   "Longer DNS TTLs"
+  ],
+  "ex": "Policy checks flag overly permissive rules."
+ },
+ {
+  "q": "Which of the following ports should be allowed for a public HTTPS web server?",
+  "correct": [
+   "TCP 443"
+  ],
+  "wrong": [
+   "TCP 23",
+   "UDP 69",
+   "TCP 3389"
+  ],
+  "ex": "HTTPS uses TCP 443."
+ },
+ {
+  "q": "An administrator secures a Linux web server's security group.\nWhich of the following rules are appropriate? (Choose two.)",
+  "correct": [
+   "TCP 443 from anywhere",
+   "TCP 22 from admin IP"
+  ],
+  "wrong": [
+   "TCP 22 from anywhere",
+   "All ports from anywhere",
+   "UDP 161 from anywhere"
+  ],
+  "ex": "Allow public web, restrict SSH, and avoid broad openings."
+ },
+ {
+  "q": "A security group allows outbound traffic only to the company's update server. An app on the VM cannot reach a third-party API.\nWhich of the following is the cause?",
+  "correct": [
+   "The outbound rule only permits traffic to the update servers."
+  ],
+  "wrong": [
+   "An inbound rule is blocking the replies from the internet.",
+   "The VPC does not have an internet gateway attached.",
+   "The DNS resolver is refusing queries for the website."
+  ],
+  "ex": "Restrictive egress rules block other destinations."
+ },
+ {
+  "q": "Which of the following statements BEST describes egress filtering?",
+  "correct": [
+   "It controls which traffic is allowed to leave a network or instance."
+  ],
+  "wrong": [
+   "It controls which traffic is allowed to enter a network or instance.",
+   "It caches outbound web content to reduce internet bandwidth use.",
+   "It routes outbound packets along the lowest-cost path to the internet."
+  ],
+  "ex": "Egress rules limit what resources can reach."
+ },
+ {
+  "q": "A compromised VM tries to send data to an unknown server on the internet, but the attempt is blocked.\nWhich control MOST likely blocked it?",
+  "correct": [
+   "Egress rules"
+  ],
+  "wrong": [
+   "Ingress rules",
+   "CDN caching",
+   "DNS TTL"
+  ],
+  "ex": "Restrictive outbound rules limit data exfiltration."
+ },
+ {
+  "q": "Which of the following can a single security group be attached to?",
+  "correct": [
+   "Multiple instances"
+  ],
+  "wrong": [
+   "One subnet",
+   "One region",
+   "One admin"
+  ],
+  "ex": "Groups can be reused across many resources."
+ },
+ {
+  "q": "An administrator changes a rule in a security group used by 30 VMs.\nWhich VMs are affected?",
+  "correct": [
+   "All 30 VMs"
+  ],
+  "wrong": [
+   "Only the newest VM",
+   "None until reboot",
+   "Only VMs in one AZ"
+  ],
+  "ex": "Rule changes apply to every attached resource."
+ },
+ {
+  "q": "Which of the following describes rule evaluation in typical security groups?",
+  "correct": [
+   "Any allow rule permits"
+  ],
+  "wrong": [
+   "First rule wins only",
+   "Deny rules always first",
+   "Rules ignored if many"
+  ],
+  "ex": "Security groups usually have only allow rules; any match permits."
+ },
+ {
+  "q": "An engineer wants to explicitly deny one malicious IP while allowing everyone else to a web server.\nWhich cloud control is BEST suited for an explicit deny?",
+  "correct": [
+   "Network ACL"
+  ],
+  "wrong": [
+   "Security group",
+   "Route table",
+   "Internet gateway"
+  ],
+  "ex": "Many providers' security groups support only allows; NACLs support deny rules."
+ },
+ {
+  "q": "A cloud team documents security group best practices.\nWhich of the following should be included? (Choose two.)",
+  "correct": [
+   "Descriptive rule names",
+   "Regular rule reviews"
+  ],
+  "wrong": [
+   "Open all outbound and inbound",
+   "Share one group for everything",
+   "Never log changes"
+  ],
+  "ex": "Clear naming and reviews prevent rule sprawl."
+ },
+ {
+  "q": "Which of the following is an Azure term for a cloud firewall rule set on subnets or NICs?",
+  "correct": [
+   "NSG"
+  ],
+  "wrong": [
+   "A VPC",
+   "An IGW",
+   "A CDN"
+  ],
+  "ex": "Azure uses Network Security Groups."
+ },
+ {
+  "q": "A monitoring server must ping cloud VMs to check availability.\nWhich of the following must be allowed in their security group?",
+  "correct": [
+   "ICMP from the monitor"
+  ],
+  "wrong": [
+   "TCP 25 from anywhere",
+   "UDP 53 from anywhere",
+   "All traffic from anywhere"
+  ],
+  "ex": "Ping uses ICMP echo; allow it from the monitoring source."
+ },
+ {
+  "q": "Which of the following describes a security group's effect on traffic between instances in the same group?",
+  "correct": [
+   "It depends on the rules"
+  ],
+  "wrong": [
+   "Always allowed",
+   "Always blocked",
+   "Only UDP allowed"
+  ],
+  "ex": "Rules must allow traffic, often by referencing the group itself."
+ },
+ {
+  "q": "Application servers in \"app-sg\" must talk to each other on TCP 9000.\nWhich of the following rules is BEST?",
+  "correct": [
+   "Allow 9000 from app-sg"
+  ],
+  "wrong": [
+   "Allow all from 0.0.0.0/0",
+   "Allow 9000 from internet",
+   "Allow ICMP only"
+  ],
+  "ex": "Self-referencing rules allow group members to communicate."
+ },
+ {
+  "q": "Which of the following statements BEST describes microsegmentation?",
+  "correct": [
+   "It applies fine-grained rules so each workload accepts only the traffic it needs."
+  ],
+  "wrong": [
+   "It splits a VPC across two cloud regions for redundancy.",
+   "It assigns exactly one subnet to each availability zone.",
+   "It creates a separate VPC for every cloud account in use."
+  ],
+  "ex": "Policies are applied per workload rather than per network."
+ },
+ {
+  "q": "A company wants each microservice to accept traffic only from the specific services that call it.\nWhich approach BEST meets this goal?",
+  "correct": [
+   "Microsegmentation"
+  ],
+  "wrong": [
+   "A flat subnet",
+   "A shared account",
+   "Open outbound"
+  ],
+  "ex": "Workload-level rules limit lateral movement."
+ },
+ {
+  "q": "Which of the following attack risks does a strict security group MOST reduce?",
+  "correct": [
+   "Lateral movement"
+  ],
+  "wrong": [
+   "DDoS volume attacks",
+   "Misconfigured DNS",
+   "Region-wide outages"
+  ],
+  "ex": "Limiting connections slows attackers moving between hosts."
+ },
+ {
+  "q": "An analyst investigates why traffic to a VM was dropped.\nWhich of the following data sources help? (Choose two.)",
+  "correct": [
+   "Flow logs",
+   "Security group rules"
+  ],
+  "wrong": [
+   "Route table entries only",
+   "DNS query logs only",
+   "Billing reports"
+  ],
+  "ex": "Flow logs show rejects; rules show why."
+ },
+ {
+  "q": "An app works when the security group allows all traffic, but fails after rules are tightened to TCP 443 only.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "App needs another port"
+  ],
+  "wrong": [
+   "The VM's CPU is too slow",
+   "The AZ is offline",
+   "The CDN cache is full"
+  ],
+  "ex": "The app requires an additional port that was removed."
+ },
+ {
+  "q": "Which of the following is MOST likely included in a cloud security group rule?",
+  "correct": [
+   "Port range"
+  ],
+  "wrong": [
+   "Destination MAC address",
+   "VLAN ID number",
+   "Instance size"
+  ],
+  "ex": "Rules match protocol, port, and IP source/destination."
+ },
+ {
+  "q": "A team uses infrastructure as code to define security groups so every environment has identical rules.\nWhich benefit does this provide?",
+  "correct": [
+   "Every environment gets consistent, reviewable rules."
+  ],
+  "wrong": [
+   "Faster CPUs",
+   "Free bandwidth",
+   "No reviews needed"
+  ],
+  "ex": "Code-defined rules are versioned and repeatable."
+ },
+ {
+  "q": "Which of the following describes a \"deny by default\" posture?",
+  "correct": [
+   "Allow only what's listed"
+  ],
+  "wrong": [
+   "Block only what's listed",
+   "Allow all, log some",
+   "Block nothing at all"
+  ],
+  "ex": "Anything not explicitly allowed is denied."
+ },
+ {
+  "q": "A security group rule allows TCP 1433 from 0.0.0.0/0 to a SQL server.\nWhich of the following is the risk?",
+  "correct": [
+   "The database is exposed to attacks from anywhere on the internet."
+  ],
+  "wrong": [
+   "Website content caching may stop working for some users.",
+   "Disk performance on the SQL server may drop sharply.",
+   "DNS resolution for the database may fail intermittently."
+  ],
+  "ex": "Port 1433 is SQL Server; it should not be internet-facing."
+ },
+ {
+  "q": "Which of the following BEST describes security group \"tags\" or labels?",
+  "correct": [
+   "Metadata used for organizing and identifying resources"
+  ],
+  "wrong": [
+   "Encryption keys",
+   "VLAN numbers",
+   "NIC MAC addresses"
+  ],
+  "ex": "Tags help organize and audit resources."
+ },
+ {
+  "q": "A cloud administrator must allow a partner's servers to call an API.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Partner IPs only",
+   "API port only"
+  ],
+  "wrong": [
+   "Allow 0.0.0.0/0 on all ports",
+   "Disable the security group",
+   "Allow all UDP traffic in"
+  ],
+  "ex": "Restrict both source and port."
+ },
+ {
+  "q": "A cloud VM must send logs to a syslog server in the same VPC on UDP 514.\nWhich of the following must be permitted on the syslog server?",
+  "correct": [
+   "Inbound UDP 514"
+  ],
+  "wrong": [
+   "Inbound TCP 80",
+   "Inbound UDP 69",
+   "Inbound TCP 389"
+  ],
+  "ex": "Syslog commonly uses UDP 514."
+ },
+ {
+  "q": "Which of the following is an AWS term for instance-level virtual firewalls?",
+  "correct": [
+   "Security groups"
+  ],
+  "wrong": [
+   "Route tables",
+   "Placement groups",
+   "Availability sets"
+  ],
+  "ex": "AWS uses security groups at the instance/ENI level."
+ },
+ {
+  "q": "An administrator deletes the only rule permitting HTTPS from a load balancer to web servers.\nWhich symptom is MOST likely?",
+  "correct": [
+   "Load balancer health checks fail, so the servers are marked down."
+  ],
+  "wrong": [
+   "DNS names for the website stop resolving for every user.",
+   "VPC peering connections to other VPCs break immediately.",
+   "Users get certificate warnings when they visit the site."
+  ],
+  "ex": "Blocked traffic from the LB causes health check failures."
+ },
+ {
+  "q": "Which of the following does a security group NOT control?",
+  "correct": [
+   "Routing paths"
+  ],
+  "wrong": [
+   "Allowed ports",
+   "Allowed sources",
+   "Allowed protocols"
+  ],
+  "ex": "Routing is handled by route tables."
+ },
+ {
+  "q": "A VM is reachable on port 22 even though the security group does not allow it. The VM's host-based firewall also allows 22.\nWhich of the following should be checked?",
+  "correct": [
+   "Other security groups attached to the VM"
+  ],
+  "wrong": [
+   "The route table",
+   "The NAT gateway",
+   "The DNS TTL"
+  ],
+  "ex": "Multiple groups can be attached, and their rules combine."
+ },
+ {
+  "q": "Which of the following describes how rules combine when several security groups are attached to one VM?",
+  "correct": [
+   "Union of all allows"
+  ],
+  "wrong": [
+   "Only first group used",
+   "Only last group used",
+   "Most restrictive wins"
+  ],
+  "ex": "Allowed traffic is the combination of all attached groups' rules."
+ },
+ {
+  "q": "A student lists stateful cloud firewall features.\nWhich of the following are features of security groups? (Choose two.)",
+  "correct": [
+   "Track connection state",
+   "Allow-list rules"
+  ],
+  "wrong": [
+   "Require return rules",
+   "Apply to whole regions",
+   "Filter by MAC only"
+  ],
+  "ex": "Security groups are stateful allow-lists."
+ },
+ {
+  "q": "A company must prove to auditors that only HTTPS is exposed to the internet in its cloud.\nWhich evidence is BEST?",
+  "correct": [
+   "Rule exports"
+  ],
+  "wrong": [
+   "DNS zone exports",
+   "Route table exports",
+   "Billing statements"
+  ],
+  "ex": "Rule configurations show exposed ports."
+ },
+ {
+  "q": "Which of the following describes the relationship between NSGs and host firewalls?",
+  "correct": [
+   "They provide layered defense and can be used together."
+  ],
+  "wrong": [
+   "A host firewall replaces the NSG.",
+   "An NSG replaces encryption.",
+   "They cannot coexist."
+  ],
+  "ex": "Both can be used for defense in depth."
+ },
+ {
+  "q": "A team wants to block outbound SMTP (TCP 25) from all cloud VMs to stop spam if one is compromised.\nWhich of the following is BEST?",
+  "correct": [
+   "Egress deny rule"
+  ],
+  "wrong": [
+   "Inbound allow rule",
+   "Larger subnet",
+   "New region"
+  ],
+  "ex": "Outbound filtering prevents misuse of port 25."
+ }
+]

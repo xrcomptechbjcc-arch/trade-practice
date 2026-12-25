@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a public cloud deployment model?",
+  "correct": [
+   "A provider owns the infrastructure and shares it among many customers."
+  ],
+  "wrong": [
+   "One tenant owns all of the hardware and uses it exclusively.",
+   "The company's own IT team runs the racks in its server room.",
+   "A single community of firms jointly owns and operates the hardware."
+  ],
+  "ex": "Public clouds run on provider-owned infrastructure shared by many customers."
+ },
+ {
+  "q": "Which of the following statements BEST describes a private cloud?",
+  "correct": [
+   "Cloud infrastructure is dedicated to a single organization."
+  ],
+  "wrong": [
+   "Provider hardware is shared by all customers in the region.",
+   "Services are sold to the general public on a pay-per-use basis.",
+   "On-premises and public cloud resources are combined into one."
+  ],
+  "ex": "A private cloud serves a single organization, on-premises or hosted."
+ },
+ {
+  "q": "Which of the following statements BEST describes a hybrid cloud?",
+  "correct": [
+   "It combines private infrastructure with public cloud services that work together."
+  ],
+  "wrong": [
+   "It uses only one provider in one region for every workload.",
+   "Several firms share one private cloud under a joint agreement.",
+   "It runs only on-premises virtual machines with no outside services."
+  ],
+  "ex": "Hybrid clouds integrate private and public resources."
+ },
+ {
+  "q": "A hospital must keep patient records on infrastructure it controls but wants to run its public website on a cloud provider's servers.\nWhich of the following deployment models BEST fits?",
+  "correct": [
+   "Hybrid"
+  ],
+  "wrong": [
+   "Public",
+   "Private",
+   "Community"
+  ],
+  "ex": "Sensitive data stays private while public workloads use the public cloud."
+ },
+ {
+  "q": "A startup has no data center and wants to pay only for the compute it uses with no upfront hardware purchases.\nWhich of the following deployment models is BEST?",
+  "correct": [
+   "Public cloud"
+  ],
+  "wrong": [
+   "Private cloud",
+   "Community cloud",
+   "Hybrid cloud"
+  ],
+  "ex": "Public cloud offers pay-as-you-go with no capital expense."
+ },
+ {
+  "q": "Several state agencies with the same compliance requirements want to share a cloud built for their needs.\nWhich of the following deployment models does this describe?",
+  "correct": [
+   "Community cloud"
+  ],
+  "wrong": [
+   "Public cloud",
+   "Hybrid cloud",
+   "Private cloud for one agency"
+  ],
+  "ex": "A community cloud is shared by organizations with common requirements."
+ },
+ {
+  "q": "A CIO asks for the main advantages of a private cloud over a public cloud.\nWhich of the following are advantages? (Choose two.)",
+  "correct": [
+   "Greater control of hardware",
+   "Easier custom compliance"
+  ],
+  "wrong": [
+   "Lower upfront capital cost",
+   "Unlimited on-demand capacity",
+   "No staff needed to run it"
+  ],
+  "ex": "Private clouds give control and customization at higher cost."
+ },
+ {
+  "q": "An analyst lists benefits of the public cloud model.\nWhich of the following are benefits? (Choose two.)",
+  "correct": [
+   "No hardware to purchase",
+   "Rapid global scaling"
+  ],
+  "wrong": [
+   "Full control of hypervisors",
+   "Dedicated physical servers always",
+   "Data never leaves the premises"
+  ],
+  "ex": "Public cloud trades control for elasticity and low upfront cost."
+ },
+ {
+  "q": "Which of the following describes \"cloud bursting\"?",
+  "correct": [
+   "Overflow from private to public"
+  ],
+  "wrong": [
+   "Moving all workloads on-premises",
+   "Deleting unused cloud resources",
+   "Encrypting traffic between clouds"
+  ],
+  "ex": "Bursting sends excess demand to the public cloud when private capacity runs out."
+ },
+ {
+  "q": "An online retailer runs on its private cloud, but during holiday sales demand exceeds local capacity. Extra load should spill to a public provider.\nWhich of the following BEST describes this approach?",
+  "correct": [
+   "Cloud bursting"
+  ],
+  "wrong": [
+   "Lift and shift",
+   "Cold standby",
+   "Colocation"
+  ],
+  "ex": "Bursting is a hybrid technique for peak demand."
+ },
+ {
+  "q": "Which of the following statements BEST describes a multicloud strategy?",
+  "correct": [
+   "The organization uses services from more than one public cloud provider."
+  ],
+  "wrong": [
+   "The organization uses one provider but deploys in two regions.",
+   "The organization runs only one private cloud in its data center.",
+   "The organization keeps all workloads on on-premises servers."
+  ],
+  "ex": "Multicloud uses services from more than one cloud provider."
+ },
+ {
+  "q": "A company runs analytics on one cloud provider and email on another to avoid relying on a single vendor.\nWhich of the following does this describe?",
+  "correct": [
+   "Multicloud"
+  ],
+  "wrong": [
+   "Private cloud",
+   "Community cloud",
+   "Single-tenant hosting"
+  ],
+  "ex": "Using multiple providers reduces vendor lock-in."
+ },
+ {
+  "q": "Which of the following is a common risk the multicloud approach is used to reduce?",
+  "correct": [
+   "Vendor lock-in"
+  ],
+  "wrong": [
+   "Data egress charges",
+   "Shared-tenant noise",
+   "Regional latency"
+  ],
+  "ex": "Spreading across providers lowers dependence on one vendor."
+ },
+ {
+  "q": "A government contractor is required to use cloud servers that are physically isolated from other customers' workloads.\nWhich of the following options BEST meets this requirement?",
+  "correct": [
+   "Private or dedicated cloud"
+  ],
+  "wrong": [
+   "Standard shared public instances",
+   "Spot instances in a public region",
+   "Serverless functions on shared hosts"
+  ],
+  "ex": "Dedicated or private infrastructure provides physical isolation."
+ },
+ {
+  "q": "Which of the following deployment models typically requires the MOST in-house operational staff?",
+  "correct": [
+   "On-premises private cloud"
+  ],
+  "wrong": [
+   "Public cloud SaaS",
+   "Public cloud PaaS",
+   "Community SaaS offering with a vendor"
+  ],
+  "ex": "Running your own private cloud requires staff for hardware and software."
+ },
+ {
+  "q": "A network engineer designs connectivity for a hybrid cloud.\nWhich of the following are commonly used to link the environments? (Choose two.)",
+  "correct": [
+   "Site-to-site VPN",
+   "Dedicated circuit"
+  ],
+  "wrong": [
+   "Bluetooth pairing",
+   "Client-side NAT only",
+   "Spanning tree root bridge"
+  ],
+  "ex": "VPNs and private circuits connect on-premises networks to cloud."
+ },
+ {
+  "q": "A company runs a private cloud on VMware in its own data center and recently added a public cloud for development work. Both share a directory service.\nWhich of the following deployment models is in use?",
+  "correct": [
+   "Hybrid"
+  ],
+  "wrong": [
+   "Public",
+   "Community",
+   "Private"
+  ],
+  "ex": "Combining on-premises private cloud with public cloud is hybrid."
+ },
+ {
+  "q": "Which of the following is a disadvantage of a public cloud?",
+  "correct": [
+   "Less infrastructure control"
+  ],
+  "wrong": [
+   "Large upfront hardware cost",
+   "Slow capacity expansion",
+   "No pay-per-use billing"
+  ],
+  "ex": "Customers don't control the provider's underlying hardware."
+ },
+ {
+  "q": "Which of the following deployment models is typically the MOST expensive to build initially?",
+  "correct": [
+   "Private"
+  ],
+  "wrong": [
+   "Public",
+   "Multicloud SaaS",
+   "Public serverless"
+  ],
+  "ex": "Private clouds require buying and building infrastructure."
+ },
+ {
+  "q": "A bank's regulator requires that customer financial data remain in the bank's own data center, but the bank wants elastic capacity for its marketing site.\nWhich of the following is the BEST deployment model?",
+  "correct": [
+   "Hybrid, keeping the data on-premises and using cloud elsewhere"
+  ],
+  "wrong": [
+   "Public only",
+   "Community only",
+   "Multicloud SaaS"
+  ],
+  "ex": "Regulated data stays private; marketing uses public elasticity."
+ },
+ {
+  "q": "Which of the following statements BEST describes a hosted private cloud?",
+  "correct": [
+   "A provider runs dedicated, single-tenant infrastructure for one customer."
+  ],
+  "wrong": [
+   "The customer's workloads share public tenant pools with other customers.",
+   "The company runs everything on-premises with no outside provider.",
+   "Several firms share one pool of resources under a community agreement."
+  ],
+  "ex": "A provider operates dedicated infrastructure for one customer."
+ },
+ {
+  "q": "An IT director wants private cloud isolation but doesn't want to manage data center facilities, power, or cooling.\nWhich of the following is BEST?",
+  "correct": [
+   "Hosted private cloud"
+  ],
+  "wrong": [
+   "Public shared instances",
+   "On-premises private cloud",
+   "Community cloud with peers"
+  ],
+  "ex": "A hosted private cloud combines dedication with outsourced facilities."
+ },
+ {
+  "q": "A student compares deployment models.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Public cloud is multitenant",
+   "Private cloud serves one organization"
+  ],
+  "wrong": [
+   "Hybrid cloud uses only one provider",
+   "Community cloud serves one company only",
+   "Private cloud cannot use virtualization"
+  ],
+  "ex": "Public is shared; private is dedicated to one organization."
+ },
+ {
+  "q": "Which of the following BEST describes data sovereignty concerns in public cloud?",
+  "correct": [
+   "Laws where data is stored"
+  ],
+  "wrong": [
+   "Speed of the storage disks",
+   "Color of the server racks",
+   "Size of the VPC subnets"
+  ],
+  "ex": "Data is subject to the laws of the country where it resides."
+ },
+ {
+  "q": "A European company must ensure customer data never leaves EU borders when using a public cloud.\nWhich of the following should the company configure?",
+  "correct": [
+   "Restrict resources to regions located in the EU."
+  ],
+  "wrong": [
+   "Use global CDN caching",
+   "Use any available region",
+   "Use multiple providers"
+  ],
+  "ex": "Choosing regions within the EU addresses data residency rules."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to choose a community cloud?",
+  "correct": [
+   "Shared compliance needs"
+  ],
+  "wrong": [
+   "Lowest possible pricing",
+   "Full single-tenant control",
+   "No security requirements"
+  ],
+  "ex": "Community clouds serve organizations with similar requirements."
+ },
+ {
+  "q": "A university wants to move its student email to a provider while keeping its research HPC cluster on campus.\nWhich of the following deployment models results?",
+  "correct": [
+   "Hybrid"
+  ],
+  "wrong": [
+   "Public",
+   "Private",
+   "Community"
+  ],
+  "ex": "A mix of on-premises and public services is hybrid."
+ },
+ {
+  "q": "Which of the following statements BEST describes a \"lift and shift\" migration?",
+  "correct": [
+   "Applications are moved to the cloud largely as they are, without redesign."
+  ],
+  "wrong": [
+   "Applications are rewritten as microservices before they are moved.",
+   "Applications are kept fully on-premises and are never migrated.",
+   "Applications are replaced with SaaS products from a vendor."
+  ],
+  "ex": "Lift and shift rehosts applications as-is in the cloud."
+ },
+ {
+  "q": "A manager evaluates hybrid cloud challenges.\nWhich of the following are common challenges? (Choose two.)",
+  "correct": [
+   "Integrating identity systems",
+   "Consistent security policies"
+  ],
+  "wrong": [
+   "Lack of any internet access",
+   "No need for network links",
+   "Too little available bandwidth"
+  ],
+  "ex": "Hybrid environments must unify identity and policy across platforms."
+ },
+ {
+  "q": "A company moves its file servers to a public cloud and later finds monthly egress charges much higher than expected.\nWhich of the following was MOST likely overlooked?",
+  "correct": [
+   "Data transfer costs"
+  ],
+  "wrong": [
+   "Hypervisor licensing",
+   "Rack power circuits",
+   "Building cooling costs"
+  ],
+  "ex": "Public clouds often charge for data leaving the provider."
+ },
+ {
+  "q": "Which of the following deployment models offers the greatest economies of scale?",
+  "correct": [
+   "Public"
+  ],
+  "wrong": [
+   "Private on-premises",
+   "Hosted private single tenant",
+   "Community of two firms"
+  ],
+  "ex": "Providers spread costs across many customers."
+ },
+ {
+  "q": "Which of the following is MOST closely associated with OpEx rather than CapEx?",
+  "correct": [
+   "Public cloud subscription"
+  ],
+  "wrong": [
+   "Buying data center servers",
+   "Building a server room",
+   "Purchasing core switches"
+  ],
+  "ex": "Cloud services are operating expenses billed over time."
+ },
+ {
+  "q": "An organization wants to move from buying hardware every five years to predictable monthly IT costs.\nWhich deployment model BEST supports this goal?",
+  "correct": [
+   "Public cloud"
+  ],
+  "wrong": [
+   "On-premises private cloud",
+   "New owned data center",
+   "Colocated owned servers"
+  ],
+  "ex": "Public cloud turns capital spending into operating expense."
+ },
+ {
+  "q": "Which of the following BEST describes on-premises infrastructure?",
+  "correct": [
+   "Hardware at owner's site"
+  ],
+  "wrong": [
+   "Provider-owned public regions",
+   "Shared community facilities",
+   "Serverless functions only"
+  ],
+  "ex": "On-premises means equipment in the organization's own facilities."
+ },
+ {
+  "q": "A manufacturing plant's control systems need very low latency and must run even if the internet link fails.\nWhich of the following is the BEST location for these workloads?",
+  "correct": [
+   "On-premises, close to the equipment"
+  ],
+  "wrong": [
+   "A distant region",
+   "SaaS only",
+   "A community cloud"
+  ],
+  "ex": "Local systems keep running without WAN dependency."
+ },
+ {
+  "q": "A network team prepares for a hybrid cloud deployment.\nWhich of the following should be planned to avoid problems? (Choose two.)",
+  "correct": [
+   "Non-overlapping IP ranges",
+   "DNS resolution between sites"
+  ],
+  "wrong": [
+   "Identical MAC address tables",
+   "Single shared broadcast domain",
+   "Removing all perimeter firewalls"
+  ],
+  "ex": "Overlapping ranges break routing; DNS must resolve across environments."
+ },
+ {
+  "q": "Which of the following is a typical feature of public cloud pricing?",
+  "correct": [
+   "Pay per use"
+  ],
+  "wrong": [
+   "Fixed five-year lease",
+   "One-time hardware fee",
+   "Free unlimited egress"
+  ],
+  "ex": "Public cloud bills for consumed resources."
+ },
+ {
+  "q": "A hybrid deployment uses 10.0.0.0/16 on-premises, and the new VPC was also created as 10.0.0.0/16. Routing between them fails.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Re-address the VPC range"
+  ],
+  "wrong": [
+   "Add more DNS servers on-site",
+   "Increase the VPN bandwidth",
+   "Enable jumbo frames on links"
+  ],
+  "ex": "Overlapping address spaces must be resolved for routing."
+ },
+ {
+  "q": "Which of the following deployment models is used when an organization shares infrastructure with others in the same industry?",
+  "correct": [
+   "Community"
+  ],
+  "wrong": [
+   "Private",
+   "Public",
+   "Hybrid cloud"
+  ],
+  "ex": "Community clouds are shared by organizations with common concerns."
+ },
+ {
+  "q": "An auditor asks a company which party is responsible for physical security of servers in its public cloud deployment.\nWhich of the following is CORRECT?",
+  "correct": [
+   "The cloud provider"
+  ],
+  "wrong": [
+   "The customer's IT staff",
+   "The customer's ISP",
+   "The software vendor"
+  ],
+  "ex": "In public cloud, the provider secures physical facilities."
+ },
+ {
+  "q": "Which of the following statements BEST describes the shared responsibility model?",
+  "correct": [
+   "Security duties are split between the provider and the customer by layer."
+  ],
+  "wrong": [
+   "The provider handles every security task, including customer data.",
+   "The customer handles every security task, including the data center.",
+   "The ISP handles all security for traffic sent to the cloud."
+  ],
+  "ex": "Responsibilities divide between provider and customer depending on service."
+ },
+ {
+  "q": "In a public IaaS deployment, an administrator reviews the shared responsibility model.\nWhich of the following are the CUSTOMER'S responsibility? (Choose two.)",
+  "correct": [
+   "Guest OS patching",
+   "Security group rules"
+  ],
+  "wrong": [
+   "Physical data center access",
+   "Hypervisor patching",
+   "Power and cooling"
+  ],
+  "ex": "Customers manage the OS and network access controls in IaaS."
+ },
+ {
+  "q": "A business needs to retire its aging data center within six months and has no time to rewrite applications.\nWhich of the following approaches is BEST?",
+  "correct": [
+   "Lift and shift to public"
+  ],
+  "wrong": [
+   "Refactor all apps first",
+   "Build a new private cloud",
+   "Delay migration for years"
+  ],
+  "ex": "Rehosting moves apps quickly with minimal changes."
+ },
+ {
+  "q": "Which of the following BEST describes a \"virtual private cloud\" within a public cloud?",
+  "correct": [
+   "Isolated network in public cloud"
+  ],
+  "wrong": [
+   "Dedicated on-premises data center",
+   "Community shared physical racks",
+   "Separate provider per tenant"
+  ],
+  "ex": "A VPC logically isolates a customer's resources."
+ },
+ {
+  "q": "A team wants private-network isolation for workloads but still wants public cloud elasticity.\nWhich option BEST fits?",
+  "correct": [
+   "VPC in a public cloud"
+  ],
+  "wrong": [
+   "On-premises private cloud",
+   "Community cloud cluster",
+   "SaaS application only"
+  ],
+  "ex": "VPCs provide isolated networks in public clouds."
+ },
+ {
+  "q": "Which of the following BEST describes edge deployment compared to centralized cloud?",
+  "correct": [
+   "Compute near data source"
+  ],
+  "wrong": [
+   "Compute in one distant region",
+   "No compute at all",
+   "Only storage at the edge"
+  ],
+  "ex": "Edge computing reduces latency by processing locally."
+ },
+ {
+  "q": "A company evaluates whether to move a workload to the public cloud.\nWhich factors argue for keeping it on-premises? (Choose two.)",
+  "correct": [
+   "Strict latency limits",
+   "Data residency rules"
+  ],
+  "wrong": [
+   "Unpredictable traffic spikes",
+   "Lack of capital funds",
+   "Need for global reach"
+  ],
+  "ex": "Latency and residency often favor local hosting."
+ },
+ {
+  "q": "A company's private cloud runs at 30% utilization most of the year but must be sized for a one-week annual peak.\nWhich of the following would MOST reduce wasted capacity?",
+  "correct": [
+   "Burst peaks to public cloud"
+  ],
+  "wrong": [
+   "Buy more private servers now",
+   "Add more VLANs to the cluster",
+   "Upgrade the core switches"
+  ],
+  "ex": "Hybrid bursting avoids sizing private infrastructure for rare peaks."
+ },
+ {
+  "q": "Which of the following deployment models is MOST appropriate for a small business with no IT staff?",
+  "correct": [
+   "Public SaaS"
+  ],
+  "wrong": [
+   "On-premises cloud",
+   "Hosted private IaaS",
+   "A community cloud"
+  ],
+  "ex": "SaaS in public cloud requires minimal management."
+ },
+ {
+  "q": "A company uses Microsoft 365 for email and AWS for web hosting, while keeping finance systems on-premises.\nWhich description BEST fits?",
+  "correct": [
+   "Hybrid multicloud"
+  ],
+  "wrong": [
+   "Single private cloud",
+   "Community cloud only",
+   "Public single provider"
+  ],
+  "ex": "Multiple providers plus on-premises is hybrid multicloud."
+ }
+]

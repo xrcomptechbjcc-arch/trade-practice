@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following ports does traditional syslog use?",
+  "correct": [
+   "UDP 514"
+  ],
+  "wrong": [
+   "UDP 162",
+   "TCP 389",
+   "UDP 123"
+  ],
+  "ex": "Classic syslog sends messages to UDP 514."
+ },
+ {
+  "q": "Which of the following statements BEST describes syslog?",
+  "correct": [
+   "Syslog is a standard for sending device log messages to a central collector."
+  ],
+  "wrong": [
+   "Syslog synchronizes device clocks with an authoritative time source.",
+   "Syslog polls devices for counters by using MIB objects.",
+   "Syslog provides encrypted remote shell access to devices."
+  ],
+  "ex": "Syslog sends event messages to a central collector."
+ },
+ {
+  "q": "A network administrator wants all routers and switches to send their event messages to one server for review.\nWhich of the following should be configured on the devices?",
+  "correct": [
+   "Syslog server address"
+  ],
+  "wrong": [
+   "NTP peer association",
+   "DHCP relay (helper) address",
+   "SNMP read-only community"
+  ],
+  "ex": "Devices forward logs to a syslog collector."
+ },
+ {
+  "q": "A security analyst reviews weaknesses of traditional syslog over UDP 514.\nWhich of the following are concerns? (Choose two.)",
+  "correct": [
+   "Messages can be lost",
+   "Messages are cleartext"
+  ],
+  "wrong": [
+   "Requires TCP handshakes",
+   "Cannot include timestamps",
+   "Uses port 3389 by default"
+  ],
+  "ex": "UDP has no delivery guarantee and plain syslog isn't encrypted."
+ },
+ {
+  "q": "Which of the following port numbers is commonly used for syslog over TLS?",
+  "correct": [
+   "TCP 6514"
+  ],
+  "wrong": [
+   "UDP 514",
+   "TCP 443",
+   "UDP 162"
+  ],
+  "ex": "RFC 5425 defines syslog over TLS on 6514."
+ },
+ {
+  "q": "Compliance rules require that logs sent across the WAN be encrypted and reliably delivered.\nWhich of the following is BEST?",
+  "correct": [
+   "Syslog over TLS"
+  ],
+  "wrong": [
+   "Syslog over UDP 514",
+   "SNMPv1 traps",
+   "TFTP log uploads"
+  ],
+  "ex": "TLS syslog uses TCP with encryption."
+ },
+ {
+  "q": "Which of the following syslog severity levels is the MOST severe?",
+  "correct": [
+   "0 – Emergency"
+  ],
+  "wrong": [
+   "7 – Debug level",
+   "4 – Warning level",
+   "6 – Informational"
+  ],
+  "ex": "Severity 0 (Emergency) is the highest; 7 (Debug) is the lowest."
+ },
+ {
+  "q": "Which of the following syslog severity levels is the LEAST severe?",
+  "correct": [
+   "7 – Debug"
+  ],
+  "wrong": [
+   "0 – Emergency",
+   "3 – Error level",
+   "1 – Alert level"
+  ],
+  "ex": "Debug (7) is the least severe and most verbose."
+ },
+ {
+  "q": "A student matches syslog severity levels.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "3 – Error",
+   "4 – Warning"
+  ],
+  "wrong": [
+   "0 – Debug output",
+   "7 – Emergency state",
+   "5 – Critical alarm"
+  ],
+  "ex": "0 Emergency, 1 Alert, 2 Critical, 3 Error, 4 Warning, 5 Notice, 6 Info, 7 Debug."
+ },
+ {
+  "q": "An administrator sets a router's logging trap level to 4 (warnings).\nWhich messages will be sent to the syslog server?",
+  "correct": [
+   "Levels 0 through 4"
+  ],
+  "wrong": [
+   "Levels 4 through 7",
+   "Only level 4 messages",
+   "Only level 7 messages"
+  ],
+  "ex": "The configured level and all more-severe levels are sent."
+ },
+ {
+  "q": "A syslog server is overwhelmed by messages after an engineer enables level 7 logging on all switches.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Lower the logging verbosity level"
+  ],
+  "wrong": [
+   "Use TCP 514",
+   "Add a server",
+   "Shorten timestamps"
+  ],
+  "ex": "Debug logging generates huge volumes; reduce the level."
+ },
+ {
+  "q": "Which of the following statements BEST describes a syslog facility?",
+  "correct": [
+   "It identifies the source category, such as kernel or local use, of a message."
+  ],
+  "wrong": [
+   "It sets the severity level of the message from 0 to 7.",
+   "It defines the port number that the collector listens on.",
+   "It identifies the encryption type used to protect the message."
+  ],
+  "ex": "Facilities (e.g., auth, kern, local0–7) identify message sources."
+ },
+ {
+  "q": "Which of the following facilities are commonly assigned to network devices?",
+  "correct": [
+   "local0–local7"
+  ],
+  "wrong": [
+   "kern and mail",
+   "auth and cron",
+   "lpr and news"
+  ],
+  "ex": "Network devices often log using local facilities."
+ },
+ {
+  "q": "Logs from firewalls and switches arrive at the same syslog server, and the admin wants to separate them into different files.\nWhich of the following could be used to sort them?",
+  "correct": [
+   "Assign each device type a different facility"
+  ],
+  "wrong": [
+   "Different MTU sizes",
+   "Different VLANs",
+   "Different NTP servers"
+  ],
+  "ex": "Assigning different facilities lets the server sort messages."
+ },
+ {
+  "q": "Which of the following services MUST be accurate for syslog timestamps to be useful across devices?",
+  "correct": [
+   "NTP"
+  ],
+  "wrong": [
+   "DHCP",
+   "DNS",
+   "TFTP"
+  ],
+  "ex": "Synchronized clocks allow correlation."
+ },
+ {
+  "q": "A SOC analyst correlates logs from many devices during an incident.\nWhich of the following help with correlation? (Choose two.)",
+  "correct": [
+   "NTP-synced clocks",
+   "Central log collector"
+  ],
+  "wrong": [
+   "Logs on each device only",
+   "Disabled timestamps",
+   "Random time zones"
+  ],
+  "ex": "Synchronized time and central collection make correlation possible."
+ },
+ {
+  "q": "Which of the following tools aggregates and correlates syslog with security events?",
+  "correct": [
+   "SIEM"
+  ],
+  "wrong": [
+   "NMS",
+   "IDS sensor",
+   "NetFlow collector"
+  ],
+  "ex": "A SIEM analyzes logs from many sources."
+ },
+ {
+  "q": "A security team needs real-time alerts when firewall logs show repeated failed admin logins.\nWhich of the following solutions is BEST?",
+  "correct": [
+   "SIEM with alert rules"
+  ],
+  "wrong": [
+   "Local device logging only",
+   "Weekly manual log review",
+   "Larger syslog disk only"
+  ],
+  "ex": "SIEM rules can trigger alerts on patterns."
+ },
+ {
+  "q": "Which of the following transport protocols does traditional syslog use?",
+  "correct": [
+   "UDP"
+  ],
+  "wrong": [
+   "TCP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "Classic syslog uses UDP."
+ },
+ {
+  "q": "Syslog messages from a branch router never arrive at the head-office server, but other branches work.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "UDP 514 path and ACLs"
+  ],
+  "wrong": [
+   "Branch DHCP lease time",
+   "Head-office DNS TTL",
+   "SNMP read community"
+  ],
+  "ex": "Verify the logging destination is reachable on UDP 514."
+ },
+ {
+  "q": "Which of the following Cisco commands sends logs to a syslog server?",
+  "correct": [
+   "logging host"
+  ],
+  "wrong": [
+   "snmp-server host",
+   "ntp server",
+   "ip helper-address"
+  ],
+  "ex": "logging host <ip> sets the syslog destination."
+ },
+ {
+  "q": "Which of the following Cisco commands sets the severity of messages sent to the syslog server?",
+  "correct": [
+   "logging trap"
+  ],
+  "wrong": [
+   "logging console",
+   "logging buffered",
+   "logging monitor"
+  ],
+  "ex": "logging trap sets the level for remote syslog."
+ },
+ {
+  "q": "An engineer sees log messages on the router console but not on the syslog server.\nWhich of the following is MOST likely misconfigured?",
+  "correct": [
+   "Logging host or trap"
+  ],
+  "wrong": [
+   "Console line speed setting",
+   "VTY transport input setting",
+   "Buffered logging size"
+  ],
+  "ex": "The remote logging destination or level may be wrong."
+ },
+ {
+  "q": "A network engineer configures syslog on a switch.\nWhich of the following should be set? (Choose two.)",
+  "correct": [
+   "Syslog server address",
+   "Trap severity level"
+  ],
+  "wrong": [
+   "DHCP lease time on the switch",
+   "SNMP view name for the NMS",
+   "TFTP root folder for configs"
+  ],
+  "ex": "Destination and severity define what is sent where."
+ },
+ {
+  "q": "Which of the following log storage practices supports forensic investigations?",
+  "correct": [
+   "Retention with integrity"
+  ],
+  "wrong": [
+   "Deleting logs daily",
+   "Storing logs locally only",
+   "Disabling timestamps"
+  ],
+  "ex": "Logs must be kept and protected from tampering."
+ },
+ {
+  "q": "An attacker who compromised a server deleted its local logs to hide activity.\nWhich of the following would have preserved evidence?",
+  "correct": [
+   "Forwarding the logs to a remote syslog server as they were created"
+  ],
+  "wrong": [
+   "Using a larger local log file on the compromised server",
+   "Raising the local logging level to debug on the server",
+   "Storing the logs in a hidden folder on the same server"
+  ],
+  "ex": "Remote copies survive local deletion."
+ },
+ {
+  "q": "Which of the following statements BEST describes log rotation?",
+  "correct": [
+   "Older log files are archived or removed on a schedule to control storage use."
+  ],
+  "wrong": [
+   "Each log message is encrypted before it is written to disk.",
+   "Each log message is sent to two different syslog servers.",
+   "The severity level of logging is changed at set intervals."
+  ],
+  "ex": "Rotation archives and replaces logs to manage disk space."
+ },
+ {
+  "q": "A syslog server's disk fills every month, causing new logs to be dropped.\nWhich of the following is the BEST long-term fix?",
+  "correct": [
+   "A rotation and retention policy"
+  ],
+  "wrong": [
+   "Disable logging",
+   "Add RAM",
+   "Use UDP"
+  ],
+  "ex": "Rotate, compress, and archive logs."
+ },
+ {
+  "q": "A security auditor reviews logging practices.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Centralize logs",
+   "Protect log integrity"
+  ],
+  "wrong": [
+   "Log only to console",
+   "Allow anyone to edit logs",
+   "Keep logs one day"
+  ],
+  "ex": "Centralize and protect logs."
+ },
+ {
+  "q": "Which of the following log message formats is defined by RFC 5424?",
+  "correct": [
+   "Structured syslog"
+  ],
+  "wrong": [
+   "An SNMP trap PDU",
+   "A NetFlow record",
+   "A DHCP option list"
+  ],
+  "ex": "RFC 5424 defines the modern syslog format."
+ },
+ {
+  "q": "A team wants traffic flow statistics, not event messages, from routers.\nWhich of the following should be used instead of syslog?",
+  "correct": [
+   "NetFlow/IPFIX"
+  ],
+  "wrong": [
+   "Syslog level 7",
+   "TFTP backups",
+   "SNMP traps"
+  ],
+  "ex": "Flow export reports traffic conversations."
+ },
+ {
+  "q": "Which of the following is MOST likely to appear in a syslog message from a switch?",
+  "correct": [
+   "Interface up/down events"
+  ],
+  "wrong": [
+   "Contents of users' email",
+   "Pages from encrypted web sessions",
+   "DHCP option values on clients"
+  ],
+  "ex": "Devices log events like link state changes."
+ },
+ {
+  "q": "A port flaps repeatedly. The admin wants to see when each change happened.\nWhich of the following is the BEST source?",
+  "correct": [
+   "Syslog messages"
+  ],
+  "wrong": [
+   "DNS query logs",
+   "ARP table entries",
+   "DHCP lease log"
+  ],
+  "ex": "Syslog records link up/down events with timestamps."
+ },
+ {
+  "q": "Which of the following statements BEST describes a syslog collector?",
+  "correct": [
+   "It is a server that receives, stores, and indexes log messages from devices."
+  ],
+  "wrong": [
+   "It is a network device that sends SNMP traps to the NMS.",
+   "It is a stratum 1 NTP server attached to a GPS clock.",
+   "It is a DHCP relay agent configured on a router interface."
+  ],
+  "ex": "A collector receives and stores log messages."
+ },
+ {
+  "q": "A firewall team must allow devices in a screened subnet to send logs to an internal collector.\nWhich of the following rules may be needed? (Choose two.)",
+  "correct": [
+   "UDP 514 to collector",
+   "TCP 6514 to collector"
+  ],
+  "wrong": [
+   "UDP 69 to the collector",
+   "TCP 23 to the collector",
+   "UDP 67 to the collector"
+  ],
+  "ex": "Allow syslog (UDP 514) or TLS syslog (TCP 6514)."
+ },
+ {
+  "q": "Which of the following severity names corresponds to level 2?",
+  "correct": [
+   "Critical"
+  ],
+  "wrong": [
+   "Notice",
+   "Debug",
+   "Informational"
+  ],
+  "ex": "Level 2 is Critical."
+ },
+ {
+  "q": "Which syslog severity level number is Informational?",
+  "correct": [
+   "6"
+  ],
+  "wrong": [
+   "0",
+   "2",
+   "5"
+  ],
+  "ex": "Level 6 is Informational."
+ },
+ {
+  "q": "A router logs \"%LINK-3-UPDOWN: Interface Gi0/1, changed state to down.\"\nWhich severity level is this message?",
+  "correct": [
+   "3 – Error"
+  ],
+  "wrong": [
+   "5 – Notice",
+   "7 – Debug",
+   "0 – Emergency"
+  ],
+  "ex": "The number after the facility indicates severity 3."
+ },
+ {
+  "q": "A SOC builds rules on a SIEM fed by syslog.\nWhich events are MOST important to alert on? (Choose two.)",
+  "correct": [
+   "Admin login failures",
+   "Config changes"
+  ],
+  "wrong": [
+   "Routine link statistics",
+   "Debug-level messages",
+   "Successful NTP sync events"
+  ],
+  "ex": "Failed admin access and unexpected changes are high value."
+ },
+ {
+  "q": "Which of the following is a disadvantage of logging at debug level on production devices?",
+  "correct": [
+   "Debug logging can drive up CPU load and generate huge message volumes."
+  ],
+  "wrong": [
+   "Timestamps are removed from every message that is logged.",
+   "All log messages become encrypted and cannot be read.",
+   "No messages are sent to the syslog server at all."
+  ],
+  "ex": "Debug logging can overload devices and collectors."
+ },
+ {
+  "q": "An engineer enables debug logging on a core router during business hours, and CPU spikes.\nWhich of the following is the BEST immediate action?",
+  "correct": [
+   "Disable debug logging"
+  ],
+  "wrong": [
+   "Add more NTP servers",
+   "Increase the DHCP lease",
+   "Change the syslog port"
+  ],
+  "ex": "Turn off debugging to relieve the CPU."
+ },
+ {
+  "q": "Which of the following statements BEST describes log normalization in a SIEM?",
+  "correct": [
+   "Events from different sources are converted into one common format and field set."
+  ],
+  "wrong": [
+   "Duplicate log entries are deleted before they are stored.",
+   "Log files are encrypted while they are stored on disk.",
+   "Log messages are forwarded to the collector on UDP 514."
+  ],
+  "ex": "Normalization converts varied log formats into a common schema."
+ },
+ {
+  "q": "Logs from different vendors use different field names, making searches difficult.\nWhich SIEM function addresses this?",
+  "correct": [
+   "Normalization"
+  ],
+  "wrong": [
+   "Rotation",
+   "Compression",
+   "Retention policy"
+  ],
+  "ex": "Normalization maps fields consistently."
+ },
+ {
+  "q": "A student lists facts about syslog.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Default UDP 514",
+   "Level 0 is most severe"
+  ],
+  "wrong": [
+   "Default TCP 162",
+   "Level 7 is most severe",
+   "Requires SNMP"
+  ],
+  "ex": "Syslog uses UDP 514; 0 is Emergency."
+ },
+ {
+  "q": "Which of the following is the BEST way to ensure log integrity?",
+  "correct": [
+   "WORM storage or hashes"
+  ],
+  "wrong": [
+   "Storing logs on each device",
+   "Letting all admins edit logs",
+   "Emailing logs to the team daily"
+  ],
+  "ex": "Immutable storage or hashes detect tampering."
+ },
+ {
+  "q": "A device sends syslog to a collector across the internet using UDP 514.\nWhich of the following is the GREATEST risk?",
+  "correct": [
+   "Logs could be intercepted or lost in transit."
+  ],
+  "wrong": [
+   "Logs could be encrypted twice",
+   "Logs could arrive too fast",
+   "Logs could use too little bandwidth"
+  ],
+  "ex": "Plain UDP syslog is unencrypted and unreliable."
+ },
+ {
+  "q": "Which of the following describes \"remote logging\" on a Linux host?",
+  "correct": [
+   "rsyslog forwarding"
+  ],
+  "wrong": [
+   "dhclient renewals",
+   "ntpdate updates",
+   "TFTP uploads"
+  ],
+  "ex": "rsyslog or syslog-ng forward logs to a remote server."
+ },
+ {
+  "q": "A network technician investigates why some syslog messages are missing during peak traffic.\nWhich of the following are LIKELY causes? (Choose two.)",
+  "correct": [
+   "UDP packet loss",
+   "Collector overload"
+  ],
+  "wrong": [
+   "TCP retransmissions",
+   "Encryption failures",
+   "DHCP conflicts"
+  ],
+  "ex": "UDP syslog drops under congestion or when the collector can't keep up."
+ },
+ {
+  "q": "An organization switches syslog from UDP to TCP to reduce lost messages.\nWhich benefit does TCP provide?",
+  "correct": [
+   "TCP acknowledges messages and retransmits any that are lost."
+  ],
+  "wrong": [
+   "TCP adds built-in encryption to every syslog message.",
+   "TCP makes each syslog packet smaller than UDP does.",
+   "TCP removes the need for a port number on the collector."
+  ],
+  "ex": "TCP retransmits lost segments; encryption still requires TLS."
+ },
+ {
+  "q": "A network team deploys a new syslog collector and wants to confirm that switches are sending messages to it.\nWhich of the following steps would help verify this? (Choose two.)",
+  "correct": [
+   "Capture UDP 514 at collector",
+   "Trigger a test log on switch"
+  ],
+  "wrong": [
+   "Ping the NTP server",
+   "Renew the switch DHCP lease",
+   "Walk the SNMP MIB tree on switch"
+  ],
+  "ex": "Watching for UDP 514 traffic and generating a test event confirm delivery."
+ }
+]

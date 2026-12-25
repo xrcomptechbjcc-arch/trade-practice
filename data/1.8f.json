@@ -1,0 +1,611 @@
+[
+ {
+  "q": "How many bits long is an IPv6 address?",
+  "correct": [
+   "128"
+  ],
+  "wrong": [
+   "32 bits like IPv4",
+   "64 bits in total",
+   "256 bits in total"
+  ],
+  "ex": "IPv6 addresses are 128 bits."
+ },
+ {
+  "q": "Which of the following is the PRIMARY reason IPv6 was developed?",
+  "correct": [
+   "The world was running out of public IPv4 addresses."
+  ],
+  "wrong": [
+   "Cable speeds needed to become faster for IPv4.",
+   "Routing headers needed to become smaller than IPv4's.",
+   "All of DNS needed to be replaced with a new system."
+  ],
+  "ex": "IPv6's huge address space addresses the shortage of IPv4 addresses."
+ },
+ {
+  "q": "Which of the following statements BEST describes dual stack?",
+  "correct": [
+   "Hosts and devices run IPv4 and IPv6 at the same time on the same network."
+  ],
+  "wrong": [
+   "IPv6 traffic is carried only inside IPv4 tunnels across the network.",
+   "IPv6 traffic is translated to IPv4 at every router before forwarding.",
+   "Only IPv4 is used on hosts while routers use IPv6 internally."
+  ],
+  "ex": "Dual-stack hosts and routers run both protocols simultaneously."
+ },
+ {
+  "q": "A company wants hosts to reach both IPv4-only and IPv6-only services during a gradual migration, and its network supports both protocols.\nWhich of the following approaches is BEST?",
+  "correct": [
+   "Dual stack"
+  ],
+  "wrong": [
+   "IPv4-only network",
+   "NAT64 for all traffic",
+   "Tunnel everything"
+  ],
+  "ex": "Running both protocols gives native access to each."
+ },
+ {
+  "q": "Which of the following statements BEST describes NAT64?",
+  "correct": [
+   "It translates traffic so IPv6-only hosts can reach IPv4-only servers."
+  ],
+  "wrong": [
+   "It lets IPv4-only hosts send queries to IPv6 DNS servers.",
+   "It encrypts IPv6 traffic as it crosses an IPv4 network.",
+   "It assigns IPv6 addresses to hosts that request them."
+  ],
+  "ex": "NAT64 translates between IPv6 clients and IPv4 servers."
+ },
+ {
+  "q": "Which of the following is commonly paired with NAT64 so IPv6-only clients can resolve IPv4-only names?",
+  "correct": [
+   "DNS64"
+  ],
+  "wrong": [
+   "DHCPv4",
+   "ARP",
+   "STP"
+  ],
+  "ex": "DNS64 synthesizes AAAA records from A records."
+ },
+ {
+  "q": "A mobile carrier provides IPv6-only service to phones, yet users can still reach IPv4-only websites.\nWhich of the following technologies is MOST likely used?",
+  "correct": [
+   "NAT64/DNS64"
+  ],
+  "wrong": [
+   "Dual stack",
+   "APIPA",
+   "6to4"
+  ],
+  "ex": "Translation allows IPv6-only clients to reach IPv4 servers."
+ },
+ {
+  "q": "A network engineer lists IPv4-to-IPv6 transition methods.\nWhich of the following are valid methods? (Choose two.)",
+  "correct": [
+   "Dual stack",
+   "Tunneling"
+  ],
+  "wrong": [
+   "APIPA",
+   "Spanning tree",
+   "CSMA/CD"
+  ],
+  "ex": "Dual stack, tunneling, and translation (NAT64) are transition methods."
+ },
+ {
+  "q": "Which of the following statements BEST describes IPv6 tunneling?",
+  "correct": [
+   "IPv6 packets are encapsulated inside IPv4 packets to cross an IPv4 network."
+  ],
+  "wrong": [
+   "IPv4 addresses are converted into IPv6 host names by DNS.",
+   "IPv6 packets are encrypted with TLS before they are sent.",
+   "IPv6 packets are sent only over wireless links between sites."
+  ],
+  "ex": "Tunnels encapsulate IPv6 packets in IPv4 to cross IPv4 networks."
+ },
+ {
+  "q": "Two IPv6 branch networks must communicate across an ISP that supports only IPv4.\nWhich of the following is BEST?",
+  "correct": [
+   "IPv6-in-IPv4 tunnel"
+  ],
+  "wrong": [
+   "NAT64 at each branch",
+   "Dual stack on the ISP",
+   "APIPA on the edge routers"
+  ],
+  "ex": "Tunneling carries IPv6 across the IPv4-only path."
+ },
+ {
+  "q": "Which of the following is a valid shortened form of 2001:0db8:0000:0000:0000:0000:0000:0001?",
+  "correct": [
+   "2001:db8::1"
+  ],
+  "wrong": [
+   "2001:db8:1",
+   "2001::db8::1",
+   "21:db8::1"
+  ],
+  "ex": "Drop leading zeros and replace one run of zero groups with ::."
+ },
+ {
+  "q": "Which of the following rules applies to \"::\" in IPv6 notation?",
+  "correct": [
+   "Used only once per address"
+  ],
+  "wrong": [
+   "Used up to twice per address",
+   "Replaces leading digits only",
+   "Required in every address"
+  ],
+  "ex": "Using :: twice would be ambiguous."
+ },
+ {
+  "q": "A technician writes an IPv6 address as 2001:db8::5::1.\nWhich of the following BEST describes this address?",
+  "correct": [
+   "Invalid, because :: can appear only once"
+  ],
+  "wrong": [
+   "Valid compressed form",
+   "Valid link-local address",
+   "Valid multicast address"
+  ],
+  "ex": "Only one double colon is allowed."
+ },
+ {
+  "q": "A student matches IPv6 address types.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "fe80::/10 – link-local",
+   "2000::/3 – global unicast"
+  ],
+  "wrong": [
+   "ff00::/8 – link-local",
+   "::1 – multicast",
+   "fc00::/7 – global unicast"
+  ],
+  "ex": "fe80 is link-local; 2000::/3 is global unicast."
+ },
+ {
+  "q": "Which of the following IPv6 prefixes identifies unique local addresses (similar to private IPv4)?",
+  "correct": [
+   "fc00::/7"
+  ],
+  "wrong": [
+   "fe80::/10",
+   "ff00::/8",
+   "2000::/3"
+  ],
+  "ex": "ULAs (fd00::/8 in practice) are for internal use."
+ },
+ {
+  "q": "Which of the following is the standard IPv6 prefix length for a LAN subnet?",
+  "correct": [
+   "/64"
+  ],
+  "wrong": [
+   "/24",
+   "/48",
+   "/128"
+  ],
+  "ex": "SLAAC and most LANs use /64."
+ },
+ {
+  "q": "An ISP assigns a company a /48 IPv6 prefix.\nHow many /64 subnets can the company create?",
+  "correct": [
+   "65,536"
+  ],
+  "wrong": [
+   "256",
+   "4,096",
+   "16,777,216"
+  ],
+  "ex": "2^(64−48) = 65,536."
+ },
+ {
+  "q": "Which of the following does IPv6 use instead of ARP?",
+  "correct": [
+   "NDP"
+  ],
+  "wrong": [
+   "RARP",
+   "DHCPv4",
+   "Proxy ARP"
+  ],
+  "ex": "NDP uses ICMPv6 messages for address resolution."
+ },
+ {
+  "q": "Which of the following allows IPv6 hosts to configure their own addresses from router advertisements?",
+  "correct": [
+   "SLAAC"
+  ],
+  "wrong": [
+   "APIPA",
+   "BOOTP",
+   "RARP"
+  ],
+  "ex": "Stateless address autoconfiguration builds addresses from the advertised prefix."
+ },
+ {
+  "q": "A network engineer explains how IPv6 mitigates address exhaustion.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "128-bit addresses",
+   "NAT rarely needed"
+  ],
+  "wrong": [
+   "Smaller address space",
+   "NAT required everywhere",
+   "Only 32-bit addresses"
+  ],
+  "ex": "The vast space restores end-to-end addressing."
+ },
+ {
+  "q": "A dual-stack client prefers IPv6, but the IPv6 path is broken, causing slow page loads before falling back to IPv4.\nWhich feature helps browsers fall back quickly?",
+  "correct": [
+   "Happy Eyeballs"
+  ],
+  "wrong": [
+   "Spanning tree",
+   "DHCP snooping",
+   "Path MTU discovery"
+  ],
+  "ex": "Happy Eyeballs races IPv6 and IPv4 connections."
+ },
+ {
+  "q": "Which of the following DNS record types maps names to IPv6 addresses?",
+  "correct": [
+   "AAAA"
+  ],
+  "wrong": [
+   "A record",
+   "PTR record only",
+   "MX record"
+  ],
+  "ex": "AAAA records hold IPv6 addresses."
+ },
+ {
+  "q": "A dual-stack server has IPv6 configured, but clients still connect over IPv4 only.\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "An AAAA record"
+  ],
+  "wrong": [
+   "An A record",
+   "A DHCPv4 scope",
+   "A PTR record"
+  ],
+  "ex": "Clients need an AAAA record to choose IPv6."
+ },
+ {
+  "q": "Which of the following IPv6 address types is used for one-to-nearest delivery?",
+  "correct": [
+   "Anycast"
+  ],
+  "wrong": [
+   "Broadcast",
+   "Link-local only",
+   "Loopback"
+  ],
+  "ex": "IPv6 supports anycast; it has no broadcast."
+ },
+ {
+  "q": "A firewall administrator prepares for IPv6.\nWhich of the following should be considered? (Choose two.)",
+  "correct": [
+   "IPv6 firewall rules",
+   "ICMPv6 for NDP/PMTUD"
+  ],
+  "wrong": [
+   "Block all ICMPv6",
+   "Ignore IPv6 traffic",
+   "Rely on NAT for security"
+  ],
+  "ex": "IPv6 needs its own policies and essential ICMPv6."
+ },
+ {
+  "q": "An organization deploys IPv6 but its firewall policy covers only IPv4. Hosts receive global IPv6 addresses.\nWhich of the following is the GREATEST risk?",
+  "correct": [
+   "IPv6 traffic passes unfiltered through the firewall."
+  ],
+  "wrong": [
+   "Slower IPv4 performance",
+   "DHCPv4 failures",
+   "More DNS lookups"
+  ],
+  "ex": "IPv6 traffic may bypass IPv4-only controls."
+ },
+ {
+  "q": "Which of the following is the IPv6 equivalent of 0.0.0.0/0?",
+  "correct": [
+   "::/0"
+  ],
+  "wrong": [
+   "::1/128",
+   "fe80::/10",
+   "ff00::/8"
+  ],
+  "ex": "::/0 is the IPv6 default route."
+ },
+ {
+  "q": "Which of the following statements BEST describes 6to4 tunneling?",
+  "correct": [
+   "IPv6 traffic is automatically tunneled inside IPv4 using a derived prefix."
+  ],
+  "wrong": [
+   "IPv6 headers are translated into IPv4 headers at each router.",
+   "IPv4 packets are carried inside IPv6 packets across the network.",
+   "DNS synthesizes IPv6 addresses for IPv4-only destinations."
+  ],
+  "ex": "6to4 automatically encapsulates IPv6 in IPv4 using 2002::/16."
+ },
+ {
+  "q": "An engineer must give IPv6 connectivity to a small site behind an IPv4-only ISP using a tunnel broker.\nWhich of the following is this?",
+  "correct": [
+   "Manual IPv6 tunnel"
+  ],
+  "wrong": [
+   "NAT64 translation",
+   "Native dual stack",
+   "DNS64 synthesis only"
+  ],
+  "ex": "Tunnel brokers provide configured IPv6 tunnels over IPv4."
+ },
+ {
+  "q": "Which of the following statements BEST describes the IPv6 header compared to the IPv4 header?",
+  "correct": [
+   "It uses a simpler fixed-length header without a header checksum."
+  ],
+  "wrong": [
+   "It adds larger checksum fields that every router must recompute.",
+   "It includes a dedicated field for broadcast addresses.",
+   "It requires every router along the path to fragment packets."
+  ],
+  "ex": "IPv6 uses a fixed 40-byte header without a checksum."
+ },
+ {
+  "q": "A student lists IPv6 features.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "No broadcast",
+   "Built-in SLAAC"
+  ],
+  "wrong": [
+   "Uses ARP",
+   "32-bit addresses",
+   "Requires NAT"
+  ],
+  "ex": "IPv6 uses multicast instead of broadcast and supports SLAAC."
+ },
+ {
+  "q": "A host shows an address starting with fe80:: but can't reach the internet.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The host has only a link-local address and no global address."
+  ],
+  "wrong": [
+   "A global address is present",
+   "DNS is misconfigured",
+   "The NIC is disabled"
+  ],
+  "ex": "Link-local addresses don't route beyond the segment."
+ },
+ {
+  "q": "Which of the following statements BEST describes EUI-64?",
+  "correct": [
+   "It builds a 64-bit interface ID from the device's 48-bit MAC address."
+  ],
+  "wrong": [
+   "It is a 64-bit IPv4 address format used by older routers.",
+   "It is an encryption method used to protect IPv6 traffic.",
+   "It is a multicast group address used for all IPv6 routers."
+  ],
+  "ex": "EUI-64 inserts FFFE into the MAC to form a 64-bit interface ID."
+ },
+ {
+  "q": "A privacy-conscious organization doesn't want device MAC addresses embedded in IPv6 addresses.\nWhich of the following should be enabled?",
+  "correct": [
+   "Random interface IDs"
+  ],
+  "wrong": [
+   "EUI-64 on all hosts",
+   "Static MAC-based IPs",
+   "DHCPv6 reservations by MAC"
+  ],
+  "ex": "Privacy extensions generate random interface IDs."
+ },
+ {
+  "q": "Which of the following is the IPv6 all-nodes multicast address?",
+  "correct": [
+   "ff02::1"
+  ],
+  "wrong": [
+   "ff02::2",
+   "fe80::1",
+   "::1"
+  ],
+  "ex": "ff02::1 reaches all nodes on the link."
+ },
+ {
+  "q": "Which of the following is the IPv6 all-routers multicast address?",
+  "correct": [
+   "ff02::2"
+  ],
+  "wrong": [
+   "ff02::1",
+   "ff02::5",
+   "fe80::2"
+  ],
+  "ex": "ff02::2 reaches all routers on the link."
+ },
+ {
+  "q": "A network technician troubleshoots IPv6 SLAAC.\nWhich of the following are needed for SLAAC to work? (Choose two.)",
+  "correct": [
+   "Router advertisements",
+   "/64 prefix"
+  ],
+  "wrong": [
+   "DHCPv4 server",
+   "ARP broadcasts",
+   "/48 prefix on the LAN"
+  ],
+  "ex": "Hosts build addresses from RA-advertised /64 prefixes."
+ },
+ {
+  "q": "IPv6 hosts on a VLAN don't receive global addresses. A capture shows no router advertisements.\nWhich of the following is MOST likely the problem?",
+  "correct": [
+   "Router RA disabled"
+  ],
+  "wrong": [
+   "DNS AAAA missing",
+   "IPv4 gateway wrong",
+   "NTP drift"
+  ],
+  "ex": "Without RAs, hosts can't autoconfigure global addresses."
+ },
+ {
+  "q": "Which of the following protocol versions provides stateful IPv6 address assignment?",
+  "correct": [
+   "DHCPv6"
+  ],
+  "wrong": [
+   "DHCPv4 server",
+   "BOOTP relay",
+   "RARP request"
+  ],
+  "ex": "DHCPv6 can assign and track addresses."
+ },
+ {
+  "q": "A company wants to start using IPv6 but has many legacy IPv4-only applications. The network can support both.\nWhich of the following transition strategies is MOST practical?",
+  "correct": [
+   "Dual stack migration"
+  ],
+  "wrong": [
+   "IPv6-only immediately",
+   "Disable IPv4 tomorrow",
+   "Use APIPA"
+  ],
+  "ex": "Dual stack allows gradual migration."
+ },
+ {
+  "q": "An architect compares transition technologies.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "NAT64 translates protocols",
+   "Tunnels encapsulate packets"
+  ],
+  "wrong": [
+   "Dual stack translates packets",
+   "NAT64 encrypts traffic",
+   "Tunnels require no IPv4"
+  ],
+  "ex": "Translation changes headers; tunneling wraps packets."
+ },
+ {
+  "q": "Which of the following describes the number of IPv6 addresses compared to IPv4?",
+  "correct": [
+   "Vastly more"
+  ],
+  "wrong": [
+   "Exactly double",
+   "About the same",
+   "Four times as many"
+  ],
+  "ex": "2¹²⁸ is about 3.4 × 10³⁸ addresses."
+ },
+ {
+  "q": "A firewall team blocks all ICMPv6, and IPv6 hosts can no longer resolve neighbors or discover routers.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Allow the required ICMPv6 types such as NDP and RA"
+  ],
+  "wrong": [
+   "Allow all ICMPv4",
+   "Disable IPv6",
+   "Add static ARP"
+  ],
+  "ex": "NDP relies on ICMPv6."
+ },
+ {
+  "q": "Which of the following is MOST likely a global unicast IPv6 address?",
+  "correct": [
+   "2001:db8:a::10"
+  ],
+  "wrong": [
+   "fe80::10",
+   "ff02::10",
+   "fd00:db8:a::10"
+  ],
+  "ex": "2000::/3 includes global unicast (2001:db8::/32 is documentation)."
+ },
+ {
+  "q": "A network team documents IPv6 address types.\nWhich of the following are NOT routable on the internet? (Choose two.)",
+  "correct": [
+   "fe80::/10",
+   "fc00::/7"
+  ],
+  "wrong": [
+   "2001:4860::/32",
+   "2600::/12",
+   "2a00::/12"
+  ],
+  "ex": "Link-local and ULA aren't internet-routed."
+ },
+ {
+  "q": "An IPv6-only data center needs to reach a partner's IPv4-only API.\nWhich of the following is BEST?",
+  "correct": [
+   "NAT64 gateway"
+  ],
+  "wrong": [
+   "Dual stack partner",
+   "APIPA",
+   "Static ARP"
+  ],
+  "ex": "NAT64 allows IPv6 hosts to reach IPv4 services."
+ },
+ {
+  "q": "Which of the following describes an IPv6 /56 commonly assigned to home users?",
+  "correct": [
+   "256 /64 subnets"
+  ],
+  "wrong": [
+   "One /64 only",
+   "16 /64 subnets",
+   "65,536 /64 subnets"
+  ],
+  "ex": "2^(64−56) = 256 subnets."
+ },
+ {
+  "q": "A technician compresses 2001:0db8:0000:0042:0000:0000:0000:0001.\nWhich of the following is CORRECT?",
+  "correct": [
+   "2001:db8:0:42::1"
+  ],
+  "wrong": [
+   "2001:db8::42::1",
+   "2001:db8:42::1",
+   "2001:db8:0:42:0:1"
+  ],
+  "ex": "Drop leading zeros; compress the longest zero run once."
+ },
+ {
+  "q": "A student lists IPv6 compatibility objectives.\nWhich are listed in N10-009? (Choose two.)",
+  "correct": [
+   "Tunneling",
+   "NAT64"
+  ],
+  "wrong": [
+   "APIPA",
+   "Token ring",
+   "CSMA/CD"
+  ],
+  "ex": "The objective lists tunneling, dual stack, and NAT64."
+ },
+ {
+  "q": "A technician configures a new IPv6 LAN for a branch and is told to use the subnet size that supports SLAAC.\nWhich of the following prefix lengths should be used?",
+  "correct": [
+   "/64"
+  ],
+  "wrong": [
+   "/48",
+   "/56",
+   "/126"
+  ],
+  "ex": "SLAAC requires a /64 prefix."
+ }
+]

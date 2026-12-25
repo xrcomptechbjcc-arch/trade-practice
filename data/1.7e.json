@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following IPv4 addresses is the standard loopback address?",
+  "correct": [
+   "127.0.0.1"
+  ],
+  "wrong": [
+   "169.254.0.1",
+   "192.168.0.1",
+   "10.0.0.1"
+  ],
+  "ex": "127.0.0.1 is the standard loopback (localhost) address."
+ },
+ {
+  "q": "Which of the following IPv4 ranges is reserved for loopback?",
+  "correct": [
+   "127.0.0.0/8"
+  ],
+  "wrong": [
+   "127.0.0.0/24 only",
+   "169.254.0.0/16",
+   "100.64.0.0/10"
+  ],
+  "ex": "The entire 127/8 block is reserved for loopback."
+ },
+ {
+  "q": "Which of the following is the IPv6 loopback address?",
+  "correct": [
+   "::1"
+  ],
+  "wrong": [
+   "fe80::1",
+   "::/0",
+   "ff02::1"
+  ],
+  "ex": "::1/128 is the IPv6 loopback."
+ },
+ {
+  "q": "A technician runs \"ping 127.0.0.1\" on a PC and receives replies.\nWhich of the following does this confirm?",
+  "correct": [
+   "The local TCP/IP stack is working"
+  ],
+  "wrong": [
+   "Internet access works",
+   "DNS resolution works",
+   "The cable is good"
+  ],
+  "ex": "Loopback pings test the local IP stack without leaving the host."
+ },
+ {
+  "q": "\"ping 127.0.0.1\" fails on a workstation.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "A corrupt TCP/IP stack"
+  ],
+  "wrong": [
+   "A bad patch cable",
+   "A DHCP outage",
+   "A DNS failure"
+  ],
+  "ex": "Loopback failures point to the OS network stack, not external issues."
+ },
+ {
+  "q": "A help desk technician follows a ping troubleshooting sequence.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Ping loopback first",
+   "Then ping own IP/gateway"
+  ],
+  "wrong": [
+   "Ping internet first",
+   "Loopback tests the cable",
+   "Loopback tests DNS"
+  ],
+  "ex": "Start locally and work outward."
+ },
+ {
+  "q": "Which hostname typically resolves to the loopback address?",
+  "correct": [
+   "localhost"
+  ],
+  "wrong": [
+   "gateway router",
+   "broadcast address",
+   "default router"
+  ],
+  "ex": "localhost maps to 127.0.0.1 (and ::1)."
+ },
+ {
+  "q": "A developer runs a web app bound to 127.0.0.1:8080. Coworkers can't reach it from their PCs.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The app is bound only to the loopback address, so it is unreachable remotely."
+  ],
+  "wrong": [
+   "Port 8080 is not a valid port number for web applications.",
+   "DNS is misconfigured on each coworker's computer.",
+   "The coworkers' firewalls block all outbound web traffic."
+  ],
+  "ex": "Services bound to loopback accept only local connections."
+ },
+ {
+  "q": "A database should accept connections only from applications on the same server.\nWhich of the following bind addresses is BEST?",
+  "correct": [
+   "127.0.0.1"
+  ],
+  "wrong": [
+   "0.0.0.0",
+   "Server's public IP",
+   "255.255.255.255"
+  ],
+  "ex": "Binding to loopback prevents remote access."
+ },
+ {
+  "q": "Which of the following bind addresses makes a service listen on all IPv4 interfaces?",
+  "correct": [
+   "0.0.0.0"
+  ],
+  "wrong": [
+   "127.0.0.1",
+   "169.254.0.1",
+   "255.255.255.255"
+  ],
+  "ex": "0.0.0.0 means all local addresses."
+ },
+ {
+  "q": "A security engineer reviews a server's listening ports.\nWhich bindings limit exposure to local processes only? (Choose two.)",
+  "correct": [
+   "127.0.0.1:5432",
+   "[::1]:6379"
+  ],
+  "wrong": [
+   "0.0.0.0:5432",
+   "[::]:6379 (all IPv6)",
+   "10.0.0.5:5432 (LAN IP)"
+  ],
+  "ex": "Loopback bindings (IPv4 and IPv6) are local only."
+ },
+ {
+  "q": "Which of the following file maps localhost to 127.0.0.1 on most systems?",
+  "correct": [
+   "The hosts file"
+  ],
+  "wrong": [
+   "resolv.conf",
+   "known_hosts",
+   "authorized_keys"
+  ],
+  "ex": "The hosts file contains the localhost entry."
+ },
+ {
+  "q": "An app fails to start because it can't resolve \"localhost.\" The hosts file was edited and the localhost line removed.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Restore localhost entry"
+  ],
+  "wrong": [
+   "Add a public DNS server",
+   "Renew the DHCP lease",
+   "Flush the ARP cache"
+  ],
+  "ex": "Restore \"127.0.0.1 localhost\" in the hosts file."
+ },
+ {
+  "q": "Which of the following statements BEST describes a router loopback interface?",
+  "correct": [
+   "It is a virtual interface that stays up as long as the router is running."
+  ],
+  "wrong": [
+   "It is a physical copper port that connects to a switch.",
+   "It is a wireless radio interface used for client access.",
+   "It is the console port used for out-of-band management."
+  ],
+  "ex": "Router loopbacks are logical interfaces that stay up."
+ },
+ {
+  "q": "An engineer configures a router ID for OSPF and wants it to remain stable even if physical interfaces go down.\nWhich of the following is BEST?",
+  "correct": [
+   "Use a loopback interface"
+  ],
+  "wrong": [
+   "Use a physical WAN port",
+   "Use the console port",
+   "Use the DHCP-assigned address"
+  ],
+  "ex": "Loopbacks don't go down with physical links."
+ },
+ {
+  "q": "A network engineer uses router loopback interfaces.\nWhich of the following are common uses? (Choose two.)",
+  "correct": [
+   "Router ID source",
+   "Stable mgmt address"
+  ],
+  "wrong": [
+   "Connecting user PCs",
+   "Providing PoE to phones",
+   "Broadcasting a Wi-Fi SSID"
+  ],
+  "ex": "Loopbacks provide stable IDs and management addresses."
+ },
+ {
+  "q": "Which of the following addresses would NOT normally leave a host on the network?",
+  "correct": [
+   "127.0.0.5"
+  ],
+  "wrong": [
+   "10.0.0.5",
+   "172.16.0.5",
+   "8.8.8.8"
+  ],
+  "ex": "Traffic to 127/8 stays inside the host."
+ },
+ {
+  "q": "A packet capture on the network shows no packets when a user pings 127.0.0.1.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Traffic to the loopback address never leaves the host."
+  ],
+  "wrong": [
+   "The NIC is disabled",
+   "The cable is unplugged",
+   "The switch dropped it"
+  ],
+  "ex": "Loopback traffic never reaches the NIC or wire."
+ },
+ {
+  "q": "Which of the following addresses also works as loopback on most systems?",
+  "correct": [
+   "127.1.2.3"
+  ],
+  "wrong": [
+   "128.0.0.1",
+   "126.0.0.1",
+   "169.254.1.1"
+  ],
+  "ex": "Any 127.x.x.x address is loopback."
+ },
+ {
+  "q": "A student lists facts about loopback.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "127/8 is reserved",
+   "::1 is IPv6 loopback"
+  ],
+  "wrong": [
+   "127.0.0.1 is routable",
+   "Loopback tests the cabling",
+   "::1 is a link-local address"
+  ],
+  "ex": "Loopback is non-routable and tests the local stack."
+ },
+ {
+  "q": "A technician pings 127.0.0.1 successfully but can't ping the PC's own IP 10.1.1.50.\nWhich of the following is the MOST likely issue?",
+  "correct": [
+   "NIC or driver issue"
+  ],
+  "wrong": [
+   "DNS resolution failure",
+   "An internet outage",
+   "A wrong gateway"
+  ],
+  "ex": "The stack works, but the physical interface may not be up."
+ },
+ {
+  "q": "Which of the following is the FIRST ping test in a bottom-up approach?",
+  "correct": [
+   "Loopback"
+  ],
+  "wrong": [
+   "The default gateway",
+   "A remote server",
+   "A public DNS server"
+  ],
+  "ex": "Start with loopback."
+ },
+ {
+  "q": "A malware sample adds \"127.0.0.1 updates.vendor.com\" to the hosts file.\nWhich of the following is the effect?",
+  "correct": [
+   "The host can no longer reach that site because the name now points to itself."
+  ],
+  "wrong": [
+   "The host reaches the vendor's update site much faster than before.",
+   "The host encrypts all traffic it sends to the vendor's site.",
+   "The host downloads updates from a mirror closer to the user."
+  ],
+  "ex": "The name resolves to the local machine, blocking it."
+ },
+ {
+  "q": "Which of the following statements BEST describes localhost?",
+  "correct": [
+   "It is the hostname that refers to the computer you are currently using."
+  ],
+  "wrong": [
+   "It is the hostname used for the network's default router.",
+   "It is the hostname assigned to the company's DNS server.",
+   "It is the hostname of the ISP's gateway router."
+  ],
+  "ex": "localhost refers to the local machine."
+ },
+ {
+  "q": "A developer tests a local web server.\nWhich URLs reach the server on the same machine? (Choose two.)",
+  "correct": [
+   "http://localhost:8080",
+   "http://127.0.0.1:8080"
+  ],
+  "wrong": [
+   "http://169.254.0.1:8080",
+   "http://255.255.255.255:8080",
+   "http://224.0.0.1:8080"
+  ],
+  "ex": "localhost and 127.0.0.1 refer to the same machine."
+ },
+ {
+  "q": "A router's loopback0 is 10.255.255.1/32 and is advertised into OSPF. Admins SSH to that address.\nWhich benefit does this provide?",
+  "correct": [
+   "Reachable via any path"
+  ],
+  "wrong": [
+   "Faster router CPU",
+   "Encrypted SSH sessions",
+   "No routing protocol needed"
+  ],
+  "ex": "The loopback stays reachable as long as any path exists."
+ },
+ {
+  "q": "Which subnet mask is commonly used on router loopback interfaces?",
+  "correct": [
+   "/32"
+  ],
+  "wrong": [
+   "/24",
+   "/16",
+   "/8"
+  ],
+  "ex": "Loopbacks are typically single-host /32s."
+ },
+ {
+  "q": "A firewall receives packets on its WAN interface with a source address of 127.0.0.1.\nWhich of the following BEST describes these packets?",
+  "correct": [
+   "Spoofed (martian)"
+  ],
+  "wrong": [
+   "Normal web traffic",
+   "Valid DNS replies",
+   "Valid multicast"
+  ],
+  "ex": "Loopback sources on the wire are invalid."
+ },
+ {
+  "q": "Which of the following statements BEST describes a martian packet?",
+  "correct": [
+   "It carries a source or destination address that should never appear on that network."
+  ],
+  "wrong": [
+   "It is an encrypted IPsec packet that the router cannot read.",
+   "It is a fragmented IP packet that must be reassembled.",
+   "It is a valid multicast packet sent to a group address."
+  ],
+  "ex": "Martians use reserved or impossible addresses."
+ },
+ {
+  "q": "A firewall engineer creates a bogon filter.\nWhich ranges should be included? (Choose two.)",
+  "correct": [
+   "127.0.0.0/8",
+   "169.254.0.0/16"
+  ],
+  "wrong": [
+   "8.8.8.0/24",
+   "1.1.1.0/24",
+   "151.101.0.0/16"
+  ],
+  "ex": "Loopback and link-local should never appear as internet sources."
+ },
+ {
+  "q": "A user reports that a game can connect to its local server only when using 127.0.0.1, not the PC's LAN IP.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Firewall blocks LAN IP"
+  ],
+  "wrong": [
+   "Loopback adapter is broken",
+   "DNS resolution is broken",
+   "DHCP lease has expired"
+  ],
+  "ex": "Local firewall rules may allow loopback but block the NIC address."
+ },
+ {
+  "q": "Which of the following commands tests the IPv6 loopback on Windows?",
+  "correct": [
+   "ping ::1"
+  ],
+  "wrong": [
+   "ping fe80::",
+   "ping ff02::1",
+   "ping 127::1"
+  ],
+  "ex": "::1 is the IPv6 loopback."
+ },
+ {
+  "q": "An app listens on [::1]:9000, but clients using 127.0.0.1:9000 can't connect.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Bound only to ::1"
+  ],
+  "wrong": [
+   "Port 9000 is not valid",
+   "DNS is misconfigured",
+   "The DHCP lease failed on host"
+  ],
+  "ex": "IPv4 and IPv6 loopbacks are separate bindings."
+ },
+ {
+  "q": "Which of the following addresses can't be assigned to a host's physical NIC?",
+  "correct": [
+   "127.0.0.2"
+  ],
+  "wrong": [
+   "10.0.0.2",
+   "192.168.0.2",
+   "172.16.0.2"
+  ],
+  "ex": "Loopback addresses are reserved for the internal interface."
+ },
+ {
+  "q": "A technician interprets ping results.\nWhich conclusions are CORRECT? (Choose two.)",
+  "correct": [
+   "Loopback OK – stack OK",
+   "Gateway fails – check link"
+  ],
+  "wrong": [
+   "Loopback OK – internet OK",
+   "Loopback fails – ISP is down",
+   "Gateway OK – DNS is OK"
+  ],
+  "ex": "Each test isolates a layer of the problem."
+ },
+ {
+  "q": "A server's monitoring agent reports to 127.0.0.1:8125, a local metrics collector. The collector service stopped.\nWhich of the following will occur?",
+  "correct": [
+   "Local metrics fail"
+  ],
+  "wrong": [
+   "Metrics go to the internet",
+   "Metrics go to the DNS server",
+   "Metrics become encrypted"
+  ],
+  "ex": "Loopback traffic only reaches local services."
+ },
+ {
+  "q": "Which of the following network names refers to the host itself in IPv6?",
+  "correct": [
+   "localhost"
+  ],
+  "wrong": [
+   "ip6-allnodes",
+   "ip6-allrouters",
+   "fe80::gateway"
+  ],
+  "ex": "localhost resolves to ::1 in IPv6."
+ },
+ {
+  "q": "A security scanner reports an open port on 127.0.0.1:3306 but not on the server's LAN IP.\nWhich of the following does this indicate?",
+  "correct": [
+   "The service listens only on loopback, so it is not exposed to the network."
+  ],
+  "wrong": [
+   "The service is exposed directly to the internet through the firewall.",
+   "The scanner found a vulnerability that remote hosts can exploit.",
+   "The service is listening on every interface of the server."
+  ],
+  "ex": "Loopback-only services aren't reachable remotely."
+ },
+ {
+  "q": "Which of the following is MOST likely when a service binds to 0.0.0.0?",
+  "correct": [
+   "Listens on all interfaces"
+  ],
+  "wrong": [
+   "Listens on loopback only",
+   "Listens on no interfaces",
+   "Listens on multicast only"
+  ],
+  "ex": "0.0.0.0 is the wildcard address."
+ },
+ {
+  "q": "A developer chooses bind addresses for a new service.\nWhich choices expose the service to the network? (Choose two.)",
+  "correct": [
+   "0.0.0.0",
+   "Host LAN IP"
+  ],
+  "wrong": [
+   "127.0.0.1",
+   "::1 (IPv6)",
+   "localhost name"
+  ],
+  "ex": "Wildcard or LAN IP bindings allow network access."
+ },
+ {
+  "q": "An engineer pings a router's loopback from a remote site and it fails, but pings to the router's WAN IP succeed.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Loopback not advertised"
+  ],
+  "wrong": [
+   "Loopback interface down",
+   "DNS failure",
+   "DHCP failure"
+  ],
+  "ex": "The remote site lacks a route to the loopback prefix."
+ },
+ {
+  "q": "Which of the following BEST describes why loopback interfaces are used for BGP peering between routers?",
+  "correct": [
+   "Survive link failures"
+  ],
+  "wrong": [
+   "Use less WAN bandwidth",
+   "Encrypt the BGP session",
+   "Speed up router CPUs"
+  ],
+  "ex": "Loopback peering survives individual link failures when multiple paths exist."
+ },
+ {
+  "q": "A container on a host runs a web server bound to 127.0.0.1 inside the container. The host can't reach it via port mapping.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Bind to 0.0.0.0"
+  ],
+  "wrong": [
+   "Use an APIPA address",
+   "Disable DNS in the container",
+   "Restart the host system"
+  ],
+  "ex": "Inside containers, loopback is isolated from the host."
+ },
+ {
+  "q": "Which of the following is the number of addresses in 127.0.0.0/8?",
+  "correct": [
+   "16,777,216"
+  ],
+  "wrong": [
+   "256",
+   "65,536",
+   "1,048,576 (/12)"
+  ],
+  "ex": "2²⁴ addresses, all reserved for loopback."
+ },
+ {
+  "q": "A student matches special addresses.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "127.0.0.1 – loopback",
+   "::1 – IPv6 loopback"
+  ],
+  "wrong": [
+   "127.0.0.1 – APIPA",
+   "::1 – multicast",
+   "169.254.0.1 – loopback"
+  ],
+  "ex": "127.0.0.1 and ::1 are loopbacks."
+ },
+ {
+  "q": "A help desk technician can ping 127.0.0.1, the PC's own IP, and the default gateway, but not a remote website by name.\nWhich of the following should be checked NEXT?",
+  "correct": [
+   "DNS resolution"
+  ],
+  "wrong": [
+   "Loopback adapter",
+   "NIC driver",
+   "Patch cable"
+  ],
+  "ex": "Local stack, NIC, and gateway work; test name resolution."
+ },
+ {
+  "q": "Which of the following is the purpose of a loopback plug compared to the loopback address?",
+  "correct": [
+   "A loopback plug tests the physical port hardware, not just software."
+  ],
+  "wrong": [
+   "A loopback plug tests only the TCP/IP stack in the operating system.",
+   "A loopback plug tests DNS resolution for names on the local host.",
+   "A loopback plug tests the routing table for the default gateway."
+  ],
+  "ex": "A loopback plug tests hardware; 127.0.0.1 tests software."
+ },
+ {
+  "q": "A technician needs to verify a NIC's physical port can transmit and receive, independent of the network.\nWhich of the following is BEST?",
+  "correct": [
+   "Loopback plug"
+  ],
+  "wrong": [
+   "ping 127.0.0.1",
+   "ping the default gateway",
+   "nslookup of a website"
+  ],
+  "ex": "The plug loops the NIC's own signals."
+ },
+ {
+  "q": "A student compares loopback testing methods.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "127.0.0.1 tests software",
+   "Plug tests hardware"
+  ],
+  "wrong": [
+   "127.0.0.1 tests the cabling",
+   "Loopback plug tests DNS",
+   "Both test internet access"
+  ],
+  "ex": "Software vs. hardware loopback serve different purposes."
+ },
+ {
+  "q": "A technician asks a remote user to run a series of pings. Pings to 127.0.0.1 and to the PC's own address succeed, but pings to the default gateway 192.168.1.1 fail.\nWhich of the following should the technician check NEXT?",
+  "correct": [
+   "Cable, switch port, VLAN"
+  ],
+  "wrong": [
+   "Reinstall the TCP/IP stack",
+   "Public DNS server settings",
+   "Website certificate status"
+  ],
+  "ex": "The local stack and NIC work; the problem is between the PC and the gateway."
+ }
+]

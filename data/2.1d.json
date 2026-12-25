@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes NAT?",
+  "correct": [
+   "NAT rewrites IP addresses in packet headers as traffic passes a device."
+  ],
+  "wrong": [
+   "NAT assigns IP addresses to new hosts when they join a network.",
+   "NAT resolves host names into IP addresses for client devices.",
+   "NAT encrypts packets that travel between two private networks."
+  ],
+  "ex": "Network address translation changes source or destination addresses as packets cross a device."
+ },
+ {
+  "q": "Which of the following statements BEST describes PAT?",
+  "correct": [
+   "Many inside hosts share one public IP, kept apart by port numbers."
+  ],
+  "wrong": [
+   "Each inside host is mapped permanently to its own public IP.",
+   "Inside hosts borrow addresses from a pool of public IPs.",
+   "Addresses are assigned to inside hosts by APIPA."
+  ],
+  "ex": "Port address translation uses unique source ports so many inside hosts share one address."
+ },
+ {
+  "q": "Which of the following is another common name for PAT?",
+  "correct": [
+   "NAT overload"
+  ],
+  "wrong": [
+   "Static NAT",
+   "Destination NAT",
+   "Proxy ARP"
+  ],
+  "ex": "Cisco calls PAT \"NAT overload.\""
+ },
+ {
+  "q": "An edge router has interfaces facing the LAN (G0/0) and the ISP (G0/1). NAT is configured but nothing is translated.\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "ip nat inside/outside"
+  ],
+  "wrong": [
+   "An ip helper-address",
+   "A default VLAN",
+   "An NTP server"
+  ],
+  "ex": "Interfaces must be marked inside and outside for NAT to apply."
+ },
+ {
+  "q": "A network engineer configures PAT on a Cisco router.\nWhich of the following are required? (Choose two.)",
+  "correct": [
+   "ACL matching inside hosts",
+   "Inside and outside interfaces"
+  ],
+  "wrong": [
+   "A DHCP relay on the WAN port",
+   "OSPF enabled on the outside link",
+   "A static route for each host"
+  ],
+  "ex": "The ACL selects traffic, and interfaces define translation direction."
+ },
+ {
+  "q": "Which of the following keywords enables PAT on a Cisco \"ip nat inside source\" command?",
+  "correct": [
+   "overload"
+  ],
+  "wrong": [
+   "static",
+   "pool-only",
+   "secondary"
+  ],
+  "ex": "The overload keyword reuses one address with different ports."
+ },
+ {
+  "q": "A company owns five public IPs and has 300 users. The admin configures a NAT pool of the five addresses without overload, and users randomly can't browse.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Add overload (PAT)"
+  ],
+  "wrong": [
+   "Add two more VLANs",
+   "Shorten DHCP leases",
+   "Lower the DNS TTL"
+  ],
+  "ex": "Without overload, only five users can be translated at a time."
+ },
+ {
+  "q": "Which of the following describes dynamic NAT?",
+  "correct": [
+   "Inside hosts use a public pool"
+  ],
+  "wrong": [
+   "One fixed inside-to-outside mapping per host",
+   "Many hosts sharing one IP by port",
+   "Translation of MAC addresses to IPs"
+  ],
+  "ex": "Dynamic NAT assigns pool addresses one-to-one as needed."
+ },
+ {
+  "q": "Which of the following statements BEST describes destination NAT (port forwarding)?",
+  "correct": [
+   "Traffic arriving on a public IP and port is sent to a specific inside host."
+  ],
+  "wrong": [
+   "Inside hosts are translated to addresses from a public pool.",
+   "Inside hosts all share a single public IP address by port.",
+   "Private MAC addresses are translated to public MAC addresses."
+  ],
+  "ex": "DNAT redirects inbound traffic to an internal server."
+ },
+ {
+  "q": "A home user wants an internal game server at 192.168.1.50 to accept connections on TCP 25565 from the internet.\nWhich of the following should be configured on the router?",
+  "correct": [
+   "Port forwarding rule"
+  ],
+  "wrong": [
+   "DHCP reservation only",
+   "DNS CNAME record only",
+   "Static ARP entry only"
+  ],
+  "ex": "Port forwarding maps the public port to the internal host."
+ },
+ {
+  "q": "A student compares NAT types.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Static NAT – one-to-one fixed",
+   "PAT – many-to-one with ports"
+  ],
+  "wrong": [
+   "Dynamic NAT – many-to-one with ports",
+   "PAT – one-to-one fixed",
+   "Static NAT – shared by all hosts"
+  ],
+  "ex": "Static NAT is fixed 1:1; PAT shares one IP using ports."
+ },
+ {
+  "q": "Which of the following Cisco commands displays active NAT translations?",
+  "correct": [
+   "show ip nat translations"
+  ],
+  "wrong": [
+   "show ip route nat entries",
+   "show interfaces nat status",
+   "show vlan translations brief"
+  ],
+  "ex": "The NAT table lists inside/outside mappings."
+ },
+ {
+  "q": "Which of the following clears dynamic NAT entries on a Cisco router?",
+  "correct": [
+   "clear ip nat translation *"
+  ],
+  "wrong": [
+   "clear arp-cache nat entries",
+   "clear ip route nat table",
+   "clear mac address-table all"
+  ],
+  "ex": "Clearing translations removes dynamic mappings."
+ },
+ {
+  "q": "An engineer changed a NAT ACL, but existing users still get translated using the old rule.\nWhich of the following should be done?",
+  "correct": [
+   "Clear the NAT translations"
+  ],
+  "wrong": [
+   "Reboot every client PC",
+   "Change the user VLAN",
+   "Restart the DNS server"
+  ],
+  "ex": "Existing dynamic entries persist until they time out or are cleared."
+ },
+ {
+  "q": "Which of the following does PAT track to keep sessions separate?",
+  "correct": [
+   "Source ports"
+  ],
+  "wrong": [
+   "Host MAC addresses",
+   "Host VLANs",
+   "Host DNS names"
+  ],
+  "ex": "Unique ports identify each inside session."
+ },
+ {
+  "q": "Users behind a single public IP start failing to open new connections during peak hours. The NAT device logs \"port allocation failed.\"\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Add public IPs to the pool"
+  ],
+  "wrong": [
+   "Lower the DHCP lease time",
+   "Add more internal DNS servers",
+   "Disable NAT on the router"
+  ],
+  "ex": "More addresses provide more ports for translation."
+ },
+ {
+  "q": "Which of the following is a side effect of NAT for inbound connections?",
+  "correct": [
+   "Unsolicited inbound is blocked"
+  ],
+  "wrong": [
+   "Inbound traffic becomes faster",
+   "All traffic gets encrypted",
+   "Port numbers are removed"
+  ],
+  "ex": "Without a mapping, unsolicited inbound traffic has no destination."
+ },
+ {
+  "q": "A company hosts a web server at 10.0.0.80 and wants it reachable at public IP 203.0.113.80 on all ports.\nWhich of the following is BEST?",
+  "correct": [
+   "Static NAT"
+  ],
+  "wrong": [
+   "PAT overload",
+   "Dynamic NAT pool",
+   "DHCP reservation"
+  ],
+  "ex": "Static NAT maps the public IP permanently to the server."
+ },
+ {
+  "q": "Which of the following protocols has the MOST trouble passing through NAT without help?",
+  "correct": [
+   "IPsec AH"
+  ],
+  "wrong": [
+   "HTTPS",
+   "DNS queries",
+   "SSH session"
+  ],
+  "ex": "AH authenticates IP headers, which NAT changes."
+ },
+ {
+  "q": "A site-to-site IPsec VPN fails through a NAT device until a feature encapsulates ESP in UDP 4500.\nWhich feature fixed the problem?",
+  "correct": [
+   "NAT-T"
+  ],
+  "wrong": [
+   "PAT",
+   "Static NAT",
+   "Proxy ARP"
+  ],
+  "ex": "NAT traversal wraps ESP in UDP."
+ },
+ {
+  "q": "A network technician lists applications that may need special NAT handling.\nWhich of the following commonly need ALGs or helpers? (Choose two.)",
+  "correct": [
+   "SIP VoIP",
+   "Active FTP"
+  ],
+  "wrong": [
+   "HTTPS browsing",
+   "DNS over TCP",
+   "SSH sessions"
+  ],
+  "ex": "SIP and FTP embed IP/port information in payloads."
+ },
+ {
+  "q": "Which of the following statements BEST describes a NAT ALG?",
+  "correct": [
+   "It rewrites IP addresses embedded in application payloads, such as SIP or FTP."
+  ],
+  "wrong": [
+   "It assigns IP addresses to clients by using DHCP leases.",
+   "It encrypts translated traffic before it leaves the router.",
+   "It balances incoming load across a pool of web servers."
+  ],
+  "ex": "Application layer gateways rewrite embedded addresses."
+ },
+ {
+  "q": "Remote VoIP phones behind the office NAT can place calls, but callers hear one-way audio.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "NAT breaks SIP/RTP IPs"
+  ],
+  "wrong": [
+   "DNS server is misconfigured",
+   "DHCP scope is too small",
+   "Spanning tree is blocking"
+  ],
+  "ex": "Private addresses inside SIP/SDP break media paths."
+ },
+ {
+  "q": "Which of the following is the \"inside local\" address in NAT?",
+  "correct": [
+   "Host's private address"
+  ],
+  "wrong": [
+   "Host's public address",
+   "Remote server's address",
+   "Router's loopback address"
+  ],
+  "ex": "Inside local is the real internal address."
+ },
+ {
+  "q": "Which of the following is the \"outside global\" address in NAT?",
+  "correct": [
+   "Remote host's real public IP"
+  ],
+  "wrong": [
+   "Inside host's private IP",
+   "Inside host's translated IP",
+   "Router's inside interface IP"
+  ],
+  "ex": "Outside global is the external host's actual address."
+ },
+ {
+  "q": "Internal users try to reach the company web server by its public IP and fail, while external users succeed.\nWhich of the following features is MOST likely needed?",
+  "correct": [
+   "NAT hairpinning (NAT loopback)"
+  ],
+  "wrong": [
+   "A static ARP entry",
+   "A DHCP option",
+   "A second VLAN"
+  ],
+  "ex": "Hairpin NAT lets inside users reach inside servers by their public address."
+ },
+ {
+  "q": "Instead of NAT hairpinning, an admin wants internal users to resolve the web server name to its private IP.\nWhich of the following should be used?",
+  "correct": [
+   "Split-horizon DNS"
+  ],
+  "wrong": [
+   "Port mirroring",
+   "A longer TTL",
+   "Static ARP"
+  ],
+  "ex": "Internal DNS returns the private address."
+ },
+ {
+  "q": "Which of the following NAT variant maps IPv6 clients to IPv4 servers?",
+  "correct": [
+   "NAT64"
+  ],
+  "wrong": [
+   "PAT overload",
+   "Static NAT44",
+   "Dynamic NAT44"
+  ],
+  "ex": "NAT64 translates between protocol families."
+ },
+ {
+  "q": "A firewall team documents NAT rules.\nWhich of the following are typical NAT uses? (Choose two.)",
+  "correct": [
+   "Internet access for LAN",
+   "Publishing internal servers"
+  ],
+  "wrong": [
+   "Assigning IPs to LAN hosts",
+   "Resolving internal hostnames",
+   "Encrypting outbound traffic"
+  ],
+  "ex": "Source NAT for outbound access; destination NAT for inbound services."
+ },
+ {
+  "q": "A firewall rule allows TCP 443 to 10.0.0.10, and a DNAT rule maps 203.0.113.10:443 to that host. External users still can't connect.\nWhich of the following should be checked?",
+  "correct": [
+   "The policy uses the post-NAT IP"
+  ],
+  "wrong": [
+   "The web server's DHCP lease",
+   "The DNS record's TTL",
+   "The NTP sync status"
+  ],
+  "ex": "Many firewalls evaluate rules against translated addresses; the policy must match correctly."
+ },
+ {
+  "q": "Which of the following statements BEST describes source NAT (SNAT)?",
+  "correct": [
+   "SNAT changes the source address of packets as they leave the network."
+  ],
+  "wrong": [
+   "SNAT changes the destination address of incoming packets.",
+   "SNAT changes the source MAC address of each Ethernet frame.",
+   "SNAT changes the VLAN tag on frames leaving a trunk."
+  ],
+  "ex": "SNAT rewrites the source of outbound traffic."
+ },
+ {
+  "q": "Two merged companies both use 10.10.0.0/16 and must connect without renumbering immediately.\nWhich of the following provides a TEMPORARY solution?",
+  "correct": [
+   "Twice NAT between sites"
+  ],
+  "wrong": [
+   "Stretch one VLAN across both",
+   "Use APIPA at both sites",
+   "Add DHCP relays at both sites"
+  ],
+  "ex": "Translating both sides avoids overlap until renumbering."
+ },
+ {
+  "q": "Which of the following does NAT NOT provide by itself?",
+  "correct": [
+   "Encryption"
+  ],
+  "wrong": [
+   "Address conservation",
+   "Hiding inside IPs",
+   "Port translation"
+  ],
+  "ex": "NAT doesn't encrypt traffic."
+ },
+ {
+  "q": "A security auditor claims NAT alone is sufficient security for internal hosts.\nWhich of the following is the BEST response?",
+  "correct": [
+   "Firewall policy still needed"
+  ],
+  "wrong": [
+   "NAT encrypts all of the traffic",
+   "NAT replaces authentication",
+   "NAT blocks all malware types"
+  ],
+  "ex": "NAT obscures addresses but isn't a security control replacement."
+ },
+ {
+  "q": "A network engineer troubleshoots outbound internet failure after adding PAT.\nWhich items should be verified? (Choose two.)",
+  "correct": [
+   "ACL matches inside subnet",
+   "Default route to ISP"
+  ],
+  "wrong": [
+   "DHCP option 66 is set",
+   "VLAN names match on trunks",
+   "STP root bridge placement"
+  ],
+  "ex": "Translation and routing both must be correct."
+ },
+ {
+  "q": "Which of the following statements BEST describes NAT timeouts?",
+  "correct": [
+   "Idle translation entries are removed after a set period of inactivity."
+  ],
+  "wrong": [
+   "DHCP leases on inside hosts expire after a set number of days.",
+   "DNS records age out of the resolver cache after their TTL.",
+   "ARP entries are refreshed when hosts send gratuitous ARPs."
+  ],
+  "ex": "Unused translations expire after a timer."
+ },
+ {
+  "q": "Long-lived idle SSH sessions through a NAT firewall drop after 30 minutes of inactivity.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "NAT/session idle timeout"
+  ],
+  "wrong": [
+   "The DNS record TTL expiring",
+   "A DHCP lease renewal",
+   "An NTP clock drift"
+  ],
+  "ex": "The translation expired; keepalives or longer timeouts help."
+ },
+ {
+  "q": "Which of the following statements BEST describes CGNAT?",
+  "correct": [
+   "The ISP performs NAT for many customers who share its public addresses."
+  ],
+  "wrong": [
+   "Each home router performs PAT for its own household only.",
+   "NAT is applied only to IPv6 traffic between carriers.",
+   "DNS answers are rewritten to translate customer addresses."
+  ],
+  "ex": "Carriers translate many customers behind shared public IPs."
+ },
+ {
+  "q": "A customer behind CGNAT can't host services and can't port forward.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Request a public IP or IPv6"
+  ],
+  "wrong": [
+   "Change the home DNS server",
+   "Add another VLAN",
+   "Use a static ARP entry"
+  ],
+  "ex": "A public address (or IPv6) enables inbound access."
+ },
+ {
+  "q": "Which of the following is required for port forwarding to work reliably?",
+  "correct": [
+   "A static or reserved server IP"
+  ],
+  "wrong": [
+   "An APIPA address on the server",
+   "A DNS CNAME on the router",
+   "Shorter DHCP lease times"
+  ],
+  "ex": "The forward rule points to a fixed internal address."
+ },
+ {
+  "q": "A port-forward rule worked until the server rebooted and received a new DHCP address.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Server DHCP reservation"
+  ],
+  "wrong": [
+   "Shorter NAT idle timeout",
+   "New public IP from the ISP",
+   "More VLANs on the router"
+  ],
+  "ex": "A reservation keeps the server's IP stable."
+ },
+ {
+  "q": "A student lists NAT terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Inside global – public",
+   "Inside local – private"
+  ],
+  "wrong": [
+   "Inside local – public",
+   "Outside global – private",
+   "Inside global – MAC"
+  ],
+  "ex": "Inside local is private; inside global is the public translation."
+ },
+ {
+  "q": "Which of the following describes \"NAT44\"?",
+  "correct": [
+   "IPv4-to-IPv4 translation"
+  ],
+  "wrong": [
+   "IPv6-to-IPv4 translation",
+   "IPv4-to-IPv6 tunneling",
+   "MAC-to-IP translation"
+  ],
+  "ex": "Traditional NAT translates IPv4 to IPv4."
+ },
+ {
+  "q": "A small office has one public IP and needs both outbound internet for staff and inbound HTTPS to one internal server.\nWhich configuration BEST meets both needs?",
+  "correct": [
+   "PAT plus a port forward"
+  ],
+  "wrong": [
+   "Static NAT for every PC",
+   "Dynamic NAT pool only",
+   "No NAT at all"
+  ],
+  "ex": "PAT handles outbound; a port forward publishes HTTPS."
+ },
+ {
+  "q": "Which of the following is a reason IPv6 networks rarely need NAT?",
+  "correct": [
+   "Enough global addresses exist"
+  ],
+  "wrong": [
+   "IPv6 lacks a routing layer",
+   "IPv6 has no firewall support",
+   "IPv6 uses only link-local"
+  ],
+  "ex": "The large address space allows end-to-end addressing."
+ },
+ {
+  "q": "A packet capture on the ISP side shows all office traffic coming from 198.51.100.7 with varying source ports.\nWhich of the following is in use?",
+  "correct": [
+   "PAT"
+  ],
+  "wrong": [
+   "Static NAT",
+   "No NAT",
+   "Proxy ARP"
+  ],
+  "ex": "One address with many ports indicates PAT."
+ },
+ {
+  "q": "A network technician compares static NAT and port forwarding.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Static NAT: all ports",
+   "Forward: chosen ports"
+  ],
+  "wrong": [
+   "Port forward maps all ports",
+   "Static NAT requires overload",
+   "Both change MAC addresses"
+  ],
+  "ex": "Static NAT is whole-address; port forwarding is per port."
+ },
+ {
+  "q": "A firewall uses PAT for 2,000 users on one IP. A web service rate-limits by IP and starts blocking the company.\nWhich of the following is the BEST mitigation?",
+  "correct": [
+   "Use more public IPs"
+  ],
+  "wrong": [
+   "Disable PAT on the firewall",
+   "Use APIPA addresses for users",
+   "Shorten the DNS TTL values"
+  ],
+  "ex": "More public IPs reduce the appearance of one heavy user."
+ },
+ {
+  "q": "Which of the following describes PAT's effect on logging for investigations?",
+  "correct": [
+   "Need IP, port, and time"
+  ],
+  "wrong": [
+   "IP alone identifies user",
+   "MAC identifies user",
+   "No logs are possible"
+  ],
+  "ex": "With shared IPs, the source port and timestamp identify the inside host."
+ },
+ {
+  "q": "A security analyst must trace an external complaint to an internal PC behind PAT.\nWhich data are needed? (Choose two.)",
+  "correct": [
+   "Public source port",
+   "Exact timestamp"
+  ],
+  "wrong": [
+   "DNS TTL of the domain",
+   "VLAN name of the user",
+   "DHCP option 66 value"
+  ],
+  "ex": "NAT logs with port and time map back to the inside host."
+ }
+]

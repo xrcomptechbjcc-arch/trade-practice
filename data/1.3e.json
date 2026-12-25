@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following statements BEST describes an internet gateway in a cloud VPC?",
+  "correct": [
+   "It connects the VPC to the internet for inbound and outbound traffic."
+  ],
+  "wrong": [
+   "It translates private addresses for outbound-only traffic from private subnets.",
+   "It links two VPCs privately inside the same cloud provider.",
+   "It encrypts all traffic between the VPC and an office network."
+  ],
+  "ex": "An internet gateway (IGW) enables communication between a VPC and the internet."
+ },
+ {
+  "q": "Which of the following statements BEST describes a NAT gateway in a cloud VPC?",
+  "correct": [
+   "It lets private instances start outbound connections without accepting inbound ones."
+  ],
+  "wrong": [
+   "It gives internet users inbound access to hosts in private subnets.",
+   "It creates a private link between two VPCs in the same region.",
+   "It provides the DNS resolver that instances in the VPC use."
+  ],
+  "ex": "NAT gateways let private instances initiate outbound connections without being reachable inbound."
+ },
+ {
+  "q": "Private application servers must download operating system updates from the internet but must not be reachable from the internet.\nWhich of the following should be deployed?",
+  "correct": [
+   "A NAT gateway"
+  ],
+  "wrong": [
+   "An IGW route",
+   "Public IPs",
+   "A VPC peering link"
+  ],
+  "ex": "NAT allows outbound-only internet access."
+ },
+ {
+  "q": "A public web server has a public IP and an allow rule for HTTPS, but its subnet's route table has no 0.0.0.0/0 route.\nWhich of the following is missing?",
+  "correct": [
+   "Route to the internet gateway"
+  ],
+  "wrong": [
+   "NAT gateway in a private subnet",
+   "DNS hostname for the instance",
+   "VPC endpoint for storage"
+  ],
+  "ex": "Public subnets need a default route to the IGW."
+ },
+ {
+  "q": "An engineer builds a VPC with public and private subnets.\nWhich of the following routes are typical? (Choose two.)",
+  "correct": [
+   "Public subnet: 0.0.0.0/0 to IGW",
+   "Private subnet: 0.0.0.0/0 to NAT"
+  ],
+  "wrong": [
+   "Private subnet: 0.0.0.0/0 to IGW",
+   "Public subnet: no default route",
+   "Both subnets: route to a CDN"
+  ],
+  "ex": "Public subnets use the IGW; private subnets use a NAT gateway."
+ },
+ {
+  "q": "Where must a NAT gateway be placed in a typical VPC design?",
+  "correct": [
+   "In a public subnet"
+  ],
+  "wrong": [
+   "In a private subnet",
+   "In a peered VPC",
+   "In the on-prem LAN"
+  ],
+  "ex": "The NAT gateway needs IGW access, so it sits in a public subnet."
+ },
+ {
+  "q": "An administrator places a NAT gateway in a private subnet, and private instances still cannot reach the internet.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "NAT lacks a path to the IGW"
+  ],
+  "wrong": [
+   "Instances lack MAC addresses",
+   "DNS TTLs are too long",
+   "The VPC CIDR is too large"
+  ],
+  "ex": "The NAT gateway itself must route through the internet gateway."
+ },
+ {
+  "q": "Which of the following does a NAT gateway NOT allow?",
+  "correct": [
+   "Unsolicited inbound connections"
+  ],
+  "wrong": [
+   "Outbound downloads",
+   "Outbound replies",
+   "Outbound API calls"
+  ],
+  "ex": "NAT gateways do not accept new connections from the internet."
+ },
+ {
+  "q": "A security policy states that database servers must never have public IPs.\nWhich design lets them reach a vendor's license server on the internet?",
+  "correct": [
+   "Private subnet plus NAT gateway"
+  ],
+  "wrong": [
+   "Public subnet plus public IPs",
+   "Internet gateway on each server",
+   "Elastic IPs on each database"
+  ],
+  "ex": "NAT gives outbound access without public IPs."
+ },
+ {
+  "q": "Which of the following is a managed, highly available cloud service that replaces a self-built NAT instance?",
+  "correct": [
+   "NAT gateway"
+  ],
+  "wrong": [
+   "Internet gateway (IGW)",
+   "Transit gateway hub",
+   "Customer gateway device"
+  ],
+  "ex": "Providers offer managed NAT gateways."
+ },
+ {
+  "q": "A company still uses a single NAT instance (a VM). When it fails, all private servers lose internet access.\nWhich change BEST improves resilience?",
+  "correct": [
+   "NAT gateway per AZ"
+  ],
+  "wrong": [
+   "A larger NAT instance VM",
+   "Longer DNS TTL values",
+   "More public subnets only"
+  ],
+  "ex": "Managed NAT gateways in each AZ avoid single points of failure."
+ },
+ {
+  "q": "Which of the following statements BEST describes an egress-only internet gateway?",
+  "correct": [
+   "It allows IPv6 instances to start outbound connections but blocks inbound ones."
+  ],
+  "wrong": [
+   "It allows only inbound IPv4 connections to reach public instances.",
+   "It provides private peering between two VPCs that use IPv6.",
+   "It provides DNS resolution for IPv6 instances in the VPC."
+  ],
+  "ex": "IPv6 has no NAT; egress-only IGWs allow outbound IPv6 only."
+ },
+ {
+  "q": "IPv6 instances in a VPC need to reach the internet but must not accept inbound connections.\nWhich of the following should be used?",
+  "correct": [
+   "Egress-only internet gateway"
+  ],
+  "wrong": [
+   "NAT gateway for IPv6",
+   "Standard IGW with public IPv6",
+   "VPC peering connection"
+  ],
+  "ex": "Egress-only IGWs provide outbound-only IPv6 access."
+ },
+ {
+  "q": "A student compares cloud gateways.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "IGW – internet access",
+   "NAT gateway – outbound only"
+  ],
+  "wrong": [
+   "IGW – private VPC link",
+   "NAT gateway – inbound web",
+   "Transit gateway – DNS cache"
+  ],
+  "ex": "Each gateway has a specific purpose."
+ },
+ {
+  "q": "Which of the following statements BEST describes a transit gateway?",
+  "correct": [
+   "It acts as a central hub that connects many VPCs and on-premises networks."
+  ],
+  "wrong": [
+   "It provides the only path from a single VPC to the internet.",
+   "It performs outbound NAT for the instances in one private subnet.",
+   "It caches web content on servers located near the users."
+  ],
+  "ex": "Transit gateways route between VPCs and on-premises networks."
+ },
+ {
+  "q": "Which of the following describes a virtual private gateway (VGW)?",
+  "correct": [
+   "The VPC-side endpoint of a site-to-site VPN"
+  ],
+  "wrong": [
+   "An IPv6 IGW",
+   "An IPv4 NAT",
+   "A web load balancer"
+  ],
+  "ex": "The VGW terminates site-to-site VPNs or direct links for a VPC."
+ },
+ {
+  "q": "An engineer sets up a site-to-site VPN from headquarters to a VPC.\nWhich component represents the headquarters router in the cloud configuration?",
+  "correct": [
+   "Customer gateway"
+  ],
+  "wrong": [
+   "Internet gateway",
+   "NAT gateway",
+   "Egress-only gateway"
+  ],
+  "ex": "The customer gateway defines the on-premises VPN device."
+ },
+ {
+  "q": "Which of the following charges are commonly associated with NAT gateways?",
+  "correct": [
+   "Hourly and per-GB fees"
+  ],
+  "wrong": [
+   "Per-user license fees",
+   "Per-subnet setup fees",
+   "Per-DNS query fees only"
+  ],
+  "ex": "Providers bill NAT gateways by time and data processed."
+ },
+ {
+  "q": "A team sees a large NAT gateway bill because private servers download huge files from the provider's own storage service.\nWhich change would MOST reduce costs?",
+  "correct": [
+   "Use a VPC endpoint"
+  ],
+  "wrong": [
+   "Add another NAT gateway",
+   "Move storage off cloud",
+   "Increase NAT size"
+  ],
+  "ex": "Endpoints send traffic to provider services privately, bypassing NAT."
+ },
+ {
+  "q": "Which of the following does an internet gateway perform for instances with public IPs?",
+  "correct": [
+   "One-to-one NAT"
+  ],
+  "wrong": [
+   "Many-to-one PAT",
+   "Content caching",
+   "DHCP leasing"
+  ],
+  "ex": "The IGW maps an instance's private IP to its public IP."
+ },
+ {
+  "q": "An instance in a public subnet has only a private IP and no public IP. It cannot reach the internet directly.\nWhich of the following would fix this? (Choose the BEST single change.)",
+  "correct": [
+   "Assign a public IP"
+  ],
+  "wrong": [
+   "Add a VPC endpoint",
+   "Add VPC peering",
+   "Change the DNS TTL"
+  ],
+  "ex": "IGW access requires a public or elastic IP on the instance."
+ },
+ {
+  "q": "A cloud engineer troubleshoots why a private instance cannot download updates.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "Private route to the NAT",
+   "NAT gateway status"
+  ],
+  "wrong": [
+   "The instance's MAC vendor",
+   "The office Wi-Fi channel",
+   "The CDN cache hit ratio"
+  ],
+  "ex": "Routing and NAT health are key."
+ },
+ {
+  "q": "Which of the following is a reason to deploy one NAT gateway per availability zone?",
+  "correct": [
+   "Each AZ keeps outbound access if another AZ fails."
+  ],
+  "wrong": [
+   "It reduces IPv6 use",
+   "It increases DNS caching",
+   "It removes the IGW"
+  ],
+  "ex": "Each AZ keeps outbound access if another AZ fails."
+ },
+ {
+  "q": "All private subnets in three AZs use a NAT gateway in AZ-A. AZ-A goes down.\nWhich outcome is MOST likely?",
+  "correct": [
+   "Private subnets lose internet"
+  ],
+  "wrong": [
+   "Nothing changes in any of the AZs",
+   "Only AZ-A loses DNS service",
+   "VPC peering connections fail"
+  ],
+  "ex": "The single NAT gateway is a cross-AZ dependency."
+ },
+ {
+  "q": "Which of the following BEST describes a cloud gateway's role?",
+  "correct": [
+   "Connecting a VPC to other networks"
+  ],
+  "wrong": [
+   "Storing disk images",
+   "Monitoring CPU",
+   "Encrypting databases"
+  ],
+  "ex": "Gateways provide connectivity paths."
+ },
+ {
+  "q": "A team wants instances to reach the internet with a fixed source IP that partners can add to allow lists.\nWhich of the following provides a consistent outbound IP for private instances?",
+  "correct": [
+   "NAT gateway with static IP"
+  ],
+  "wrong": [
+   "Random public IPs on each VM",
+   "A VPC peering connection",
+   "An egress-only IGW for IPv4"
+  ],
+  "ex": "The NAT gateway's static IP is the shared source address."
+ },
+ {
+  "q": "Which of the following is NOT a cloud gateway type?",
+  "correct": [
+   "Patch gateway"
+  ],
+  "wrong": [
+   "An internet gateway",
+   "A NAT gateway",
+   "A transit gateway"
+  ],
+  "ex": "\"Patch gateway\" is not a cloud networking component."
+ },
+ {
+  "q": "An organization's VPC has no internet gateway attached at all.\nWhich of the following is TRUE?",
+  "correct": [
+   "No direct internet path"
+  ],
+  "wrong": [
+   "Public IPs still work normally",
+   "NAT gateways work without it",
+   "DNS resolution stops working"
+  ],
+  "ex": "Without an IGW, the VPC cannot route to the internet directly."
+ },
+ {
+  "q": "A security architect wants an isolated VPC for sensitive workloads with no internet path.\nWhich configurations support this? (Choose two.)",
+  "correct": [
+   "No internet gateway",
+   "VPC endpoints"
+  ],
+  "wrong": [
+   "A NAT gateway in each AZ",
+   "Public IPs on instances",
+   "A 0.0.0.0/0 route to an IGW"
+  ],
+  "ex": "Endpoints allow access to provider services without the internet."
+ },
+ {
+  "q": "Which of the following BEST describes a \"gateway endpoint\" for object storage?",
+  "correct": [
+   "A service route entry"
+  ],
+  "wrong": [
+   "A physical router in the VPC",
+   "A DNS-only resolver rule",
+   "A VPN client on each server"
+  ],
+  "ex": "Gateway endpoints add routes to supported services."
+ },
+ {
+  "q": "A cloud engineer sees outbound traffic from private instances with the NAT gateway's public IP as the source.\nWhich process changed the source address?",
+  "correct": [
+   "PAT"
+  ],
+  "wrong": [
+   "DNS resolution",
+   "VLAN tagging",
+   "Route summarization"
+  ],
+  "ex": "NAT gateways perform many-to-one PAT."
+ },
+ {
+  "q": "Which of the following limits how many simultaneous connections a NAT gateway can handle to one destination?",
+  "correct": [
+   "Available source ports"
+  ],
+  "wrong": [
+   "Available VLAN IDs",
+   "Available DNS records",
+   "Available MAC table entries"
+  ],
+  "ex": "PAT uses ports to track sessions, which are finite."
+ },
+ {
+  "q": "An app behind a NAT gateway opens tens of thousands of connections to one API server and starts failing.\nWhich issue is MOST likely?",
+  "correct": [
+   "Port exhaustion"
+  ],
+  "wrong": [
+   "DNS poisoning",
+   "Duplex mismatch",
+   "STP loop"
+  ],
+  "ex": "PAT can run out of available ports per destination."
+ },
+ {
+  "q": "Which of the following describes a cloud \"customer gateway\" device?",
+  "correct": [
+   "On-prem VPN router"
+  ],
+  "wrong": [
+   "Cloud NAT service",
+   "Cloud DNS resolver",
+   "Cloud CDN edge"
+  ],
+  "ex": "It represents the customer's side of a VPN."
+ },
+ {
+  "q": "An administrator lists components needed for a site-to-site VPN to a VPC.\nWhich components are required? (Choose two.)",
+  "correct": [
+   "Virtual private gateway",
+   "Customer gateway"
+  ],
+  "wrong": [
+   "NAT gateway in each AZ",
+   "Egress-only IGW",
+   "Gateway endpoint for S3"
+  ],
+  "ex": "The VPN connects the cloud VGW to the on-premises customer gateway."
+ },
+ {
+  "q": "An engineer accidentally deletes the route 0.0.0.0/0 → IGW from the public route table.\nWhich symptom appears FIRST?",
+  "correct": [
+   "Public sites become unreachable"
+  ],
+  "wrong": [
+   "Private DNS fails",
+   "Peering breaks",
+   "Instances stop"
+  ],
+  "ex": "Without the default route, internet traffic cannot flow."
+ },
+ {
+  "q": "Which of the following is the main difference between an IGW and a NAT gateway?",
+  "correct": [
+   "An IGW allows inbound connections to public instances; a NAT gateway does not."
+  ],
+  "wrong": [
+   "The IGW supports only IPv6, and the NAT gateway supports only IPv4.",
+   "The IGW is always free, while the NAT gateway is always paid.",
+   "The IGW works at Layer 2, while the NAT gateway works at Layer 7."
+  ],
+  "ex": "IGWs allow two-way traffic for public IPs; NAT allows outbound only."
+ },
+ {
+  "q": "A company wants internal developers to reach a private cloud database from the office without exposing it to the internet.\nWhich of the following is BEST?",
+  "correct": [
+   "VPN via a VPN gateway"
+  ],
+  "wrong": [
+   "Public IP on the database",
+   "Internet gateway route",
+   "NAT gateway inbound rule"
+  ],
+  "ex": "A VPN provides private access without public exposure."
+ },
+ {
+  "q": "Which of the following BEST summarizes NAT gateways?",
+  "correct": [
+   "Private hosts reach out"
+  ],
+  "wrong": [
+   "Public hosts receive inbound connections",
+   "VPCs link privately to each other",
+   "Users roam between networks"
+  ],
+  "ex": "NAT gateways enable outbound-only internet access."
+ },
+ {
+  "q": "A cost review shows traffic between AZs through a NAT gateway is expensive.\nWhich design change helps?",
+  "correct": [
+   "NAT gateway in each AZ"
+  ],
+  "wrong": [
+   "One NAT for all regions",
+   "Remove all routes",
+   "Use public IPs everywhere"
+  ],
+  "ex": "Local NAT gateways avoid cross-AZ data charges."
+ },
+ {
+  "q": "A student reviews outbound internet options for private IPv4 instances.\nWhich of the following provide outbound-only access? (Choose two.)",
+  "correct": [
+   "NAT gateway",
+   "NAT instance"
+  ],
+  "wrong": [
+   "Internet gateway alone",
+   "VPC peering",
+   "Transit gateway alone"
+  ],
+  "ex": "NAT gateways and NAT instances translate private addresses outbound."
+ },
+ {
+  "q": "Which of the following is MOST likely to be attached directly to the VPC rather than to a subnet?",
+  "correct": [
+   "Internet gateway"
+  ],
+  "wrong": [
+   "Security group",
+   "Instance NIC",
+   "Subnet route entry"
+  ],
+  "ex": "IGWs attach at the VPC level."
+ },
+ {
+  "q": "An engineer attaches an IGW to a VPC but forgets to update any route tables.\nWhich result is expected?",
+  "correct": [
+   "No internet traffic flows"
+  ],
+  "wrong": [
+   "All subnets become public",
+   "NAT starts automatically",
+   "DNS stops working"
+  ],
+  "ex": "Routes must point to the IGW for it to be used."
+ },
+ {
+  "q": "Which of the following statements BEST describes a cloud gateway load balancer?",
+  "correct": [
+   "It distributes traffic across a fleet of virtual security appliances."
+  ],
+  "wrong": [
+   "It caches static content for users in different regions.",
+   "It assigns DHCP addresses to instances in each subnet.",
+   "It resolves internal DNS names for instances in the VPC."
+  ],
+  "ex": "Gateway load balancers distribute traffic to virtual appliances such as firewalls."
+ },
+ {
+  "q": "A company wants all internet-bound traffic from its VPCs inspected by a fleet of virtual firewalls.\nWhich design helps distribute traffic to the firewalls?",
+  "correct": [
+   "Gateway LB"
+  ],
+  "wrong": [
+   "Egress-only IGW",
+   "DNS round robin",
+   "VPC peering mesh"
+  ],
+  "ex": "Gateway load balancers insert virtual appliances into traffic paths."
+ },
+ {
+  "q": "Which of the following uses the term \"NAT gateway\" for a managed outbound translation service?",
+  "correct": [
+   "Cloud providers"
+  ],
+  "wrong": [
+   "Switch vendors",
+   "Wireless vendors",
+   "ISPs for home users"
+  ],
+  "ex": "Major clouds offer managed NAT gateways."
+ },
+ {
+  "q": "An engineer designs high availability for internet access in a VPC.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "NAT gateway per AZ",
+   "Routes per AZ subnet"
+  ],
+  "wrong": [
+   "One NAT in one AZ",
+   "No route tables",
+   "Single public subnet"
+  ],
+  "ex": "Per-AZ resources prevent single points of failure."
+ },
+ {
+  "q": "Users report that a private service can reach some internet APIs but not others. The NAT gateway is healthy.\nWhich of the following should be checked?",
+  "correct": [
+   "The egress rules"
+  ],
+  "wrong": [
+   "VPC DNS hostnames",
+   "Subnet CIDR size",
+   "Instance disk size"
+  ],
+  "ex": "Outbound filtering may block certain destinations."
+ },
+ {
+  "q": "Which of the following BEST describes why public subnets are called \"public\"?",
+  "correct": [
+   "Their route table sends 0.0.0.0/0 to an internet gateway."
+  ],
+  "wrong": [
+   "They use only public IP address ranges for every instance.",
+   "Anyone on the internet can create instances in them.",
+   "They have no security groups or network ACLs applied."
+  ],
+  "ex": "The defining factor is the IGW route."
+ },
+ {
+  "q": "An application in a private subnet must receive webhook calls from a SaaS provider on the internet.\nWhich of the following designs is BEST?",
+  "correct": [
+   "Public LB to private app"
+  ],
+  "wrong": [
+   "NAT gateway inbound port forward",
+   "Egress-only gateway for IPv4",
+   "Remove the private subnet's routes"
+  ],
+  "ex": "NAT gateways do not accept inbound connections; use a public-facing load balancer."
+ }
+]

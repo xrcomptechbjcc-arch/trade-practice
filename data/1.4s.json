@@ -1,0 +1,613 @@
+[
+ {
+  "q": "Which of the following ports does Remote Desktop Protocol use by default?",
+  "correct": [
+   "TCP 3389"
+  ],
+  "wrong": [
+   "TCP 3306",
+   "TCP 389",
+   "TCP 5900"
+  ],
+  "ex": "RDP listens on TCP 3389 (UDP 3389 may also be used for performance)."
+ },
+ {
+  "q": "Which of the following statements BEST describes RDP?",
+  "correct": [
+   "RDP gives a user graphical remote access to another computer's desktop."
+  ],
+  "wrong": [
+   "RDP provides a command-line remote shell like SSH on TCP 22.",
+   "RDP is a directory lookup protocol for querying user accounts.",
+   "RDP transfers files between hosts over UDP port 69."
+  ],
+  "ex": "RDP provides a remote Windows desktop session."
+ },
+ {
+  "q": "A help desk technician needs to take over a user's full Windows desktop remotely to fix an application problem.\nWhich of the following protocols is BEST suited for this?",
+  "correct": [
+   "RDP"
+  ],
+  "wrong": [
+   "SSH",
+   "Telnet",
+   "SFTP"
+  ],
+  "ex": "RDP provides graphical remote control of Windows systems."
+ },
+ {
+  "q": "A firewall administrator configures rules for RDP performance features.\nWhich of the following ports may RDP use? (Choose two.)",
+  "correct": [
+   "TCP 3389",
+   "UDP 3389"
+  ],
+  "wrong": [
+   "TCP 3306",
+   "UDP 389",
+   "TCP 5060"
+  ],
+  "ex": "RDP uses TCP 3389 and can add UDP 3389 for better performance."
+ },
+ {
+  "q": "A company exposes RDP on TCP 3389 directly to the internet for remote staff. The security team sees thousands of failed logins daily.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Require a VPN or RD Gateway instead of exposing 3389 directly."
+  ],
+  "wrong": [
+   "Move RDP to TCP port 3390 on the same servers.",
+   "Allow RDP from the internet only during business hours.",
+   "Disable NLA so legacy clients can still connect."
+  ],
+  "ex": "RDP should be reached through a VPN or gateway, not exposed directly."
+ },
+ {
+  "q": "Which of the following Windows feature encrypts RDP traffic and authenticates users before a session is created?",
+  "correct": [
+   "NLA"
+  ],
+  "wrong": [
+   "Credential Guard",
+   "SMB signing",
+   "Remote Credential Guard only"
+  ],
+  "ex": "NLA requires authentication before the full RDP session starts."
+ },
+ {
+  "q": "A security engineer hardens RDP access to servers.\nWhich of the following steps improve security? (Choose two.)",
+  "correct": [
+   "Enable NLA",
+   "Require MFA"
+  ],
+  "wrong": [
+   "Expose 3389 publicly",
+   "Disable account lockout",
+   "Use shared admin accounts"
+  ],
+  "ex": "NLA and MFA reduce unauthorized access."
+ },
+ {
+  "q": "Which of the following statements BEST describes an RD Gateway?",
+  "correct": [
+   "It tunnels RDP sessions inside HTTPS so they can cross firewalls on port 443."
+  ],
+  "wrong": [
+   "It assigns IP addresses to RDP clients when they connect.",
+   "It blocks every RDP session coming from outside the network.",
+   "It replaces Active Directory for authenticating RDP users."
+  ],
+  "ex": "RD Gateway wraps RDP in HTTPS (443) for secure remote access."
+ },
+ {
+  "q": "Remote contractors need RDP access to internal servers, but the firewall allows only TCP 443 inbound.\nWhich of the following is BEST?",
+  "correct": [
+   "RD Gateway on 443"
+  ],
+  "wrong": [
+   "Open TCP 3389 publicly",
+   "Use VNC on TCP 5900",
+   "Use SSH port forwarding on 22"
+  ],
+  "ex": "RD Gateway allows RDP over HTTPS."
+ },
+ {
+  "q": "Which of the following transport protocol does RDP primarily use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "ICMP messages",
+   "GRE tunnels",
+   "ARP frames"
+  ],
+  "ex": "RDP primarily uses TCP 3389, with optional UDP."
+ },
+ {
+  "q": "A user can't RDP to a server. Ping works, and \"Test-NetConnection server -Port 3389\" fails.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "3389 blocked or RDP off"
+  ],
+  "wrong": [
+   "Wrong subnet mask set",
+   "DNS server unreachable",
+   "Account password expired"
+  ],
+  "ex": "The port isn't reachable; check the firewall and whether Remote Desktop is enabled."
+ },
+ {
+  "q": "An RDP session connects, but the user receives \"The connection was denied because the user account is not authorized for remote login.\"\nWhich of the following should be checked?",
+  "correct": [
+   "Whether the user is in the Remote Desktop Users group"
+  ],
+  "wrong": [
+   "The TCP 3389 firewall rule",
+   "The DNS A record",
+   "The NTP settings"
+  ],
+  "ex": "Users must be in an authorized group."
+ },
+ {
+  "q": "Which of the following OSI layers does RDP operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Session layer",
+   "Presentation layer"
+  ],
+  "ex": "RDP is an application-layer protocol."
+ },
+ {
+  "q": "A student matches remote access protocols.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "RDP – TCP 3389",
+   "SSH – TCP 22"
+  ],
+  "wrong": [
+   "RDP – TCP 22",
+   "SSH – TCP 3389",
+   "RDP – UDP 69"
+  ],
+  "ex": "RDP uses 3389; SSH uses 22."
+ },
+ {
+  "q": "Which of the following is a well-known RDP vulnerability that allowed wormable remote code execution?",
+  "correct": [
+   "BlueKeep"
+  ],
+  "wrong": [
+   "Heartbleed",
+   "Shellshock",
+   "POODLE"
+  ],
+  "ex": "BlueKeep (CVE-2019-0708) affected RDP."
+ },
+ {
+  "q": "A vulnerability scan flags several old Windows servers as vulnerable to BlueKeep.\nWhich of the following is the BEST remediation?",
+  "correct": [
+   "Patch and enable NLA"
+  ],
+  "wrong": [
+   "Change port to 3390",
+   "Disable firewall",
+   "Use shared passwords"
+  ],
+  "ex": "Patching fixes the flaw; NLA reduces exposure."
+ },
+ {
+  "q": "Which of the following ransomware entry points is MOST commonly associated with exposed RDP?",
+  "correct": [
+   "Brute-forced or stolen credentials"
+  ],
+  "wrong": [
+   "DHCP starvation",
+   "VLAN hopping",
+   "DNS tunneling"
+  ],
+  "ex": "Attackers often brute-force or reuse credentials on exposed RDP."
+ },
+ {
+  "q": "An organization wants admins to RDP into servers only from a hardened management host.\nWhich of the following is BEST?",
+  "correct": [
+   "Jump box with 3389 ACLs"
+  ],
+  "wrong": [
+   "Allow 3389 from all VLANs",
+   "Expose 3389 to internet",
+   "Disable RDP encryption"
+  ],
+  "ex": "Restrict RDP to a jump host."
+ },
+ {
+  "q": "A network technician troubleshoots slow RDP sessions over a WAN.\nWhich of the following may help? (Choose two.)",
+  "correct": [
+   "Allow UDP 3389",
+   "Lower color depth"
+  ],
+  "wrong": [
+   "Block TCP 3389",
+   "Disable compression",
+   "Increase DNS TTL"
+  ],
+  "ex": "UDP transport and reduced graphics improve performance."
+ },
+ {
+  "q": "Which of the following Windows tool is the built-in RDP client?",
+  "correct": [
+   "mstsc"
+  ],
+  "wrong": [
+   "msconfig",
+   "mmc",
+   "msinfo32"
+  ],
+  "ex": "mstsc.exe is the Remote Desktop Connection client."
+ },
+ {
+  "q": "A technician wants to connect to a server's console session using RDP for administration.\nWhich of the following commands is BEST?",
+  "correct": [
+   "mstsc /admin"
+  ],
+  "wrong": [
+   "mstsc /public",
+   "ipconfig /admin",
+   "net use /admin"
+  ],
+  "ex": "/admin connects to the administrative session."
+ },
+ {
+  "q": "Which of the following alternative remote desktop protocols commonly uses TCP 5900?",
+  "correct": [
+   "VNC"
+  ],
+  "wrong": [
+   "RDP",
+   "SSH",
+   "Telnet"
+  ],
+  "ex": "VNC defaults to TCP 5900."
+ },
+ {
+  "q": "An admin changes RDP to listen on TCP 50000 to reduce scanning.\nWhich of the following BEST describes this control?",
+  "correct": [
+   "Security through obscurity"
+  ],
+  "wrong": [
+   "Strong session encryption",
+   "Multifactor authentication",
+   "Brute-force prevention"
+  ],
+  "ex": "Changing ports reduces noise but attackers can still find the service."
+ },
+ {
+  "q": "A security analyst reviews Windows logs for RDP abuse.\nWhich events are MOST relevant? (Choose two.)",
+  "correct": [
+   "Many failed logons",
+   "Logons from unusual IPs"
+  ],
+  "wrong": [
+   "Normal print jobs on server",
+   "DHCP lease renewals",
+   "Scheduled disk defrag runs"
+  ],
+  "ex": "Brute force and unexpected sources indicate attacks."
+ },
+ {
+  "q": "Which of the following features lets RDP users access local drives and printers during a session?",
+  "correct": [
+   "Device redirection"
+  ],
+  "wrong": [
+   "RemoteApp publishing",
+   "Session shadowing",
+   "Network Level Auth"
+  ],
+  "ex": "Redirection maps local resources into the session."
+ },
+ {
+  "q": "A security policy forbids copying files from remote servers to personal laptops through RDP.\nWhich of the following should be disabled?",
+  "correct": [
+   "Drive/clipboard redirection"
+  ],
+  "wrong": [
+   "Network Level Authentication",
+   "TLS encryption",
+   "Account lockout"
+  ],
+  "ex": "Disabling redirection prevents data transfer through the session."
+ },
+ {
+  "q": "Which of the following encrypts RDP sessions by default in modern Windows?",
+  "correct": [
+   "TLS"
+  ],
+  "wrong": [
+   "WEP",
+   "MD5",
+   "DES only"
+  ],
+  "ex": "Modern RDP uses TLS for encryption."
+ },
+ {
+  "q": "Users see a certificate warning when connecting via RDP to an internal server.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Install trusted server cert"
+  ],
+  "wrong": [
+   "Disable RDP session encryption",
+   "Change the RDP port to 3390",
+   "Disable NLA on the server"
+  ],
+  "ex": "A CA-issued certificate removes warnings."
+ },
+ {
+  "q": "A firewall team documents remote administration ports to block from the internet.\nWhich of the following should be blocked? (Choose two.)",
+  "correct": [
+   "TCP 3389",
+   "TCP 23"
+  ],
+  "wrong": [
+   "TCP 443 to web server",
+   "TCP 25 to mail gateway",
+   "UDP 53 to DNS server"
+  ],
+  "ex": "RDP and Telnet shouldn't be internet-exposed."
+ },
+ {
+  "q": "Which of the following statements BEST describes RDP over VPN?",
+  "correct": [
+   "The RDP session travels inside an encrypted VPN tunnel to the internal network."
+  ],
+  "wrong": [
+   "The RDP session is sent without any encryption over the internet.",
+   "The RDP session is carried over UDP port 69 to the server.",
+   "The RDP session is carried inside a Telnet connection."
+  ],
+  "ex": "Users connect to VPN, then RDP internally."
+ },
+ {
+  "q": "A cloud VM's security group allows TCP 3389 from 0.0.0.0/0.\nWhich of the following is the BEST change?",
+  "correct": [
+   "Allow only admin IPs"
+  ],
+  "wrong": [
+   "Allow UDP 3389 from all",
+   "Open TCP 22 too",
+   "Remove all rules"
+  ],
+  "ex": "Restrict RDP sources."
+ },
+ {
+  "q": "Which of the following is MOST likely when a firewall blocks TCP 3389?",
+  "correct": [
+   "RDP connections fail"
+  ],
+  "wrong": [
+   "SSH connections fail",
+   "Web pages fail",
+   "DNS lookups fail"
+  ],
+  "ex": "RDP requires 3389."
+ },
+ {
+  "q": "An admin can RDP to a server by IP but not by hostname.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "DNS resolution issue"
+  ],
+  "wrong": [
+   "Remote Desktop is disabled",
+   "TCP port 3389 is blocked",
+   "NLA is misconfigured"
+  ],
+  "ex": "The IP works, so the name isn't resolving."
+ },
+ {
+  "q": "A help desk technician sets up remote support for users.\nWhich tools could provide remote desktop access? (Choose two.)",
+  "correct": [
+   "RDP",
+   "VNC"
+  ],
+  "wrong": [
+   "SNMP",
+   "NTP",
+   "TFTP"
+  ],
+  "ex": "RDP and VNC provide graphical remote access."
+ },
+ {
+  "q": "Which of the following statements BEST describes Remote Desktop Services (RDS)?",
+  "correct": [
+   "RDS provides session hosts that let many users run desktops or apps at once."
+  ],
+  "wrong": [
+   "RDS is a DNS server role that resolves names for RDP clients.",
+   "RDS is a DHCP server role that assigns addresses to clients.",
+   "RDS is a print server role that shares printers with users."
+  ],
+  "ex": "RDS hosts multiple user sessions or published apps."
+ },
+ {
+  "q": "A company wants users to run a single published application from any device without installing it locally.\nWhich of the following is BEST?",
+  "correct": [
+   "RemoteApp via RDS"
+  ],
+  "wrong": [
+   "Telnet access to the app",
+   "VNC to each user's PC",
+   "SSH X11 forwarding"
+  ],
+  "ex": "RemoteApp publishes individual applications."
+ },
+ {
+  "q": "Which of the following is MOST important to enable alongside RDP for strong security?",
+  "correct": [
+   "MFA"
+  ],
+  "wrong": [
+   "SNMPv1",
+   "Telnet",
+   "TFTP"
+  ],
+  "ex": "Multifactor authentication protects against stolen passwords."
+ },
+ {
+  "q": "An attacker logs in via RDP using credentials stolen from a phishing email. MFA was not enabled.\nWhich control would have MOST likely prevented this?",
+  "correct": [
+   "Multifactor authentication"
+  ],
+  "wrong": [
+   "Longer DHCP leases",
+   "A new SSID",
+   "More VLANs"
+  ],
+  "ex": "MFA blocks logins with stolen passwords alone."
+ },
+ {
+  "q": "A network engineer designs secure remote administration.\nWhich of the following are recommended? (Choose two.)",
+  "correct": [
+   "Bastion/jump hosts",
+   "VPN before RDP"
+  ],
+  "wrong": [
+   "Public 3389 on servers",
+   "Disabled logging",
+   "Shared admin passwords"
+  ],
+  "ex": "Gate RDP behind VPN and jump hosts."
+ },
+ {
+  "q": "Which of the following does RDP Shortpath (UDP) MOST improve?",
+  "correct": [
+   "Session responsiveness"
+  ],
+  "wrong": [
+   "Encryption strength",
+   "User authentication",
+   "DNS resolution"
+  ],
+  "ex": "UDP transport reduces latency for interactive sessions."
+ },
+ {
+  "q": "An IDS alerts on TCP 3389 connections from a workstation to many servers in quick succession.\nWhich of the following is MOST likely occurring?",
+  "correct": [
+   "An attacker attempting lateral movement between servers"
+  ],
+  "wrong": [
+   "Normal web browsing",
+   "DHCP renewals",
+   "NTP synchronization"
+  ],
+  "ex": "Rapid RDP connections suggest an attacker moving laterally."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of account lockout on RDP-exposed systems?",
+  "correct": [
+   "It slows brute-force attacks by locking accounts after repeated failures."
+  ],
+  "wrong": [
+   "It speeds up logins for users who type their passwords correctly.",
+   "It encrypts RDP sessions between the client and the server.",
+   "It assigns IP addresses to clients that connect through RDP."
+  ],
+  "ex": "Lockout limits password guessing."
+ },
+ {
+  "q": "A Windows firewall on a server allows RDP only from the Domain profile. A remote admin on the Public network can't connect.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Firewall profile scope"
+  ],
+  "wrong": [
+   "A DNS suffix mismatch",
+   "An NTP drift",
+   "A DHCP conflict"
+  ],
+  "ex": "The rule applies only to certain network profiles."
+ },
+ {
+  "q": "A student lists facts about RDP.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Uses TCP 3389",
+   "Supports NLA"
+  ],
+  "wrong": [
+   "Uses TCP 22",
+   "Is cleartext by default",
+   "Uses UDP 69"
+  ],
+  "ex": "RDP uses 3389 and supports Network Level Authentication."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of exposing 3389 to the internet?",
+  "correct": [
+   "The server will face constant automated scans and brute-force attempts."
+  ],
+  "wrong": [
+   "Remote staff will notice much faster logins from home.",
+   "The firewall will record far fewer entries in its logs.",
+   "Users will see better video quality during their sessions."
+  ],
+  "ex": "Exposed RDP attracts automated attacks."
+ },
+ {
+  "q": "An organization replaces direct RDP with a zero trust access broker that verifies device posture and identity before each session.\nWhich of the following does this MOST improve?",
+  "correct": [
+   "Access control"
+  ],
+  "wrong": [
+   "Bandwidth usage",
+   "DNS performance",
+   "DHCP reliability"
+  ],
+  "ex": "The broker enforces identity and posture checks."
+ },
+ {
+  "q": "A firewall team prepares rules for an RD Gateway.\nWhich of the following are typically required? (Choose two.)",
+  "correct": [
+   "TCP 443 inbound to gateway",
+   "TCP 3389 gateway to servers"
+  ],
+  "wrong": [
+   "TCP 3389 internet to servers",
+   "UDP 69 inbound",
+   "TCP 23 inbound"
+  ],
+  "ex": "Users reach the gateway on 443; the gateway reaches servers on 3389."
+ },
+ {
+  "q": "Which of the following BEST describes port 3389 in the N10-009 objectives?",
+  "correct": [
+   "Remote Desktop Protocol"
+  ],
+  "wrong": [
+   "SQL Server database",
+   "LDAP over SSL",
+   "Session Initiation Protocol"
+  ],
+  "ex": "3389 is RDP."
+ },
+ {
+  "q": "A technician is asked to support a branch office server. The branch firewall allows inbound TCP 3389 only from the head office's public IP, and the technician is working from home.\nWhich of the following is the BEST way to connect?",
+  "correct": [
+   "VPN to head office, then RDP"
+  ],
+  "wrong": [
+   "Ask to open 3389 to any IP",
+   "Use Telnet to the server",
+   "Use TFTP to copy the desktop"
+  ],
+  "ex": "Connecting through the head office keeps the restrictive rule intact."
+ },
+ {
+  "q": "A security team writes a remote desktop standard for all Windows servers.\nWhich of the following should be required? (Choose two.)",
+  "correct": [
+   "NLA with TLS",
+   "Access via gateway or VPN"
+  ],
+  "wrong": [
+   "3389 open to the internet",
+   "Local admin shared by all",
+   "RDP over UDP 69"
+  ],
+  "ex": "Encrypt and authenticate early, and never expose RDP directly."
+ }
+]

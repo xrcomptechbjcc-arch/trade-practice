@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following ports is used by SMTP for server-to-server mail relay?",
+  "correct": [
+   "TCP 25"
+  ],
+  "wrong": [
+   "TCP 110",
+   "TCP 143",
+   "UDP 53"
+  ],
+  "ex": "SMTP relay between mail servers uses TCP 25."
+ },
+ {
+  "q": "Which of the following statements BEST describes the purpose of SMTP?",
+  "correct": [
+   "SMTP sends and relays email messages between clients and mail servers."
+  ],
+  "wrong": [
+   "SMTP lets users retrieve stored messages from their mailbox.",
+   "SMTP resolves mail domain names into mail server addresses.",
+   "SMTP synchronizes mailbox folders across a user's devices."
+  ],
+  "ex": "SMTP sends and relays email; POP3/IMAP retrieve it."
+ },
+ {
+  "q": "A company's mail server can receive email from the internet but cannot deliver outbound messages to other domains.\nWhich of the following ports should be checked on the firewall FIRST?",
+  "correct": [
+   "Outbound TCP 25"
+  ],
+  "wrong": [
+   "Inbound TCP 143",
+   "Outbound UDP 53 only",
+   "Inbound TCP 110"
+  ],
+  "ex": "Server-to-server delivery requires outbound TCP 25."
+ },
+ {
+  "q": "A student compares email protocols.\nWhich of the following protocols are used to RETRIEVE mail from a server? (Choose two.)",
+  "correct": [
+   "POP3",
+   "IMAP"
+  ],
+  "wrong": [
+   "SMTP",
+   "SNMP",
+   "SMB"
+  ],
+  "ex": "POP3 and IMAP retrieve mail; SMTP sends it."
+ },
+ {
+  "q": "Which of the following DNS records tells sending servers where to deliver email for a domain?",
+  "correct": [
+   "MX"
+  ],
+  "wrong": [
+   "PTR record",
+   "CNAME alias",
+   "SRV record"
+  ],
+  "ex": "MX records identify a domain's mail servers."
+ },
+ {
+  "q": "Emails sent to a new domain bounce with \"no mail exchanger found.\"\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "MX record"
+  ],
+  "wrong": [
+   "PTR record",
+   "AAAA record",
+   "TXT record"
+  ],
+  "ex": "Without an MX record, senders can't find the mail server."
+ },
+ {
+  "q": "Which of the following transport protocols does SMTP use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP datagrams",
+   "ICMP messages",
+   "GRE tunnels"
+  ],
+  "ex": "SMTP is TCP-based."
+ },
+ {
+  "q": "Many ISPs block outbound TCP 25 from residential customers.\nWhich of the following is the PRIMARY reason?",
+  "correct": [
+   "To reduce malware spam"
+  ],
+  "wrong": [
+   "To speed up web browsing",
+   "To stop DNS cache poisoning",
+   "To save ISP bandwidth"
+  ],
+  "ex": "Infected home PCs often send spam directly on port 25."
+ },
+ {
+  "q": "Which of the following statements BEST describes an SMTP open relay?",
+  "correct": [
+   "It accepts and forwards mail from any sender to any destination."
+  ],
+  "wrong": [
+   "It relays mail only between users on the internal network.",
+   "It requires TLS before it will accept any message.",
+   "It blocks all inbound mail from external servers."
+  ],
+  "ex": "An open relay forwards mail from any sender to any recipient, enabling spam."
+ },
+ {
+  "q": "A company's mail server IP was added to a blacklist after being used to send spam for outside parties.\nWhich of the following is the MOST likely misconfiguration?",
+  "correct": [
+   "Open relay"
+  ],
+  "wrong": [
+   "Missing MX record",
+   "Wrong POP3 port",
+   "IMAP disabled"
+  ],
+  "ex": "Open relays are abused by spammers."
+ },
+ {
+  "q": "A mail administrator hardens an SMTP server.\nWhich of the following steps reduce abuse? (Choose two.)",
+  "correct": [
+   "Disable open relaying",
+   "Require SMTP auth to relay"
+  ],
+  "wrong": [
+   "Allow relay from all IP addresses",
+   "Disable inbound spam filtering",
+   "Remove backup MX records"
+  ],
+  "ex": "Authenticated relay prevents strangers from sending through the server."
+ },
+ {
+  "q": "Which of the following SMTP commands begins a session with a server?",
+  "correct": [
+   "HELO/EHLO"
+  ],
+  "wrong": [
+   "MAIL FROM",
+   "RCPT TO",
+   "STARTTLS"
+  ],
+  "ex": "Clients greet the server with HELO or EHLO."
+ },
+ {
+  "q": "Which of the following SMTP response codes indicates the server is ready?",
+  "correct": [
+   "220"
+  ],
+  "wrong": [
+   "550",
+   "421",
+   "530"
+  ],
+  "ex": "220 is the service-ready banner."
+ },
+ {
+  "q": "A technician runs \"telnet mail.example.com 25\" and receives \"220 mail.example.com ESMTP.\"\nWhich of the following does this indicate?",
+  "correct": [
+   "SMTP service is reachable"
+  ],
+  "wrong": [
+   "TCP port 25 is being filtered",
+   "DNS for the domain is failing",
+   "TLS is required before login"
+  ],
+  "ex": "The 220 banner confirms the service is listening."
+ },
+ {
+  "q": "An SMTP server rejects mail with \"550 5.7.1 Relaying denied.\"\nWhich of the following is the MOST likely reason?",
+  "correct": [
+   "The sender is not authorized to relay mail through that server."
+  ],
+  "wrong": [
+   "TCP port 25 is closed on the receiving server.",
+   "The MX record for the domain has the wrong priority.",
+   "The recipient's mailbox is full and cannot accept mail."
+  ],
+  "ex": "550 relay denied means the server refuses to forward for that sender."
+ },
+ {
+  "q": "Which of the following statements BEST describes what the SMTP STARTTLS command does?",
+  "correct": [
+   "It upgrades the current plaintext SMTP session to an encrypted TLS session."
+  ],
+  "wrong": [
+   "It starts a file transfer between the client and the server.",
+   "It resets the user's mailbox and deletes stored messages.",
+   "It queries DNS for the MX records of the recipient domain."
+  ],
+  "ex": "STARTTLS upgrades a plaintext SMTP session to TLS."
+ },
+ {
+  "q": "A security policy requires encrypting server-to-server email in transit while still using port 25.\nWhich of the following should be enabled?",
+  "correct": [
+   "STARTTLS"
+  ],
+  "wrong": [
+   "DKIM signing",
+   "SPF record",
+   "DNSSEC"
+  ],
+  "ex": "STARTTLS encrypts SMTP on port 25 when both sides support it."
+ },
+ {
+  "q": "A mail admin configures DNS records to reduce spoofed email.\nWhich of the following records help? (Choose two.)",
+  "correct": [
+   "SPF",
+   "DMARC"
+  ],
+  "wrong": [
+   "CNAME",
+   "AAAA",
+   "NS"
+  ],
+  "ex": "SPF and DMARC (with DKIM) authenticate senders."
+ },
+ {
+  "q": "Which of the following DNS TXT records lists servers allowed to send mail for a domain?",
+  "correct": [
+   "SPF"
+  ],
+  "wrong": [
+   "MX",
+   "PTR",
+   "SOA"
+  ],
+  "ex": "SPF defines authorized sending IPs."
+ },
+ {
+  "q": "Recipients report spoofed emails appearing to come from the company's domain.\nWhich of the following would MOST help receiving servers reject them?",
+  "correct": [
+   "SPF, DKIM, and DMARC"
+  ],
+  "wrong": [
+   "Additional backup MX records",
+   "A longer TTL on the MX record",
+   "A PTR record for each client"
+  ],
+  "ex": "Email authentication records let receivers detect spoofing."
+ },
+ {
+  "q": "Which of the following statements BEST describes DKIM?",
+  "correct": [
+   "The sending domain adds a digital signature that receivers verify with a DNS key."
+  ],
+  "wrong": [
+   "The domain lists in DNS the IP ranges that may send its mail.",
+   "The domain tells senders which servers accept its inbound mail.",
+   "The domain maps each mail server's IP address back to a name."
+  ],
+  "ex": "DKIM adds a cryptographic signature to emails."
+ },
+ {
+  "q": "Which of the following OSI layers does SMTP operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Session layer",
+   "Presentation layer"
+  ],
+  "ex": "SMTP is a Layer 7 protocol."
+ },
+ {
+  "q": "A firewall administrator must allow a company's mail server to receive email from the internet.\nWhich inbound rule is required?",
+  "correct": [
+   "TCP 25 to mail server"
+  ],
+  "wrong": [
+   "UDP 25 to mail server",
+   "TCP 110 to all hosts",
+   "TCP 143 to all hosts"
+  ],
+  "ex": "Inbound SMTP uses TCP 25."
+ },
+ {
+  "q": "A network technician documents mail-related ports.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "SMTP – 25",
+   "IMAP – 143"
+  ],
+  "wrong": [
+   "POP3 – 25",
+   "SMTP – 110",
+   "IMAP – 110"
+  ],
+  "ex": "SMTP 25, POP3 110, IMAP 143."
+ },
+ {
+  "q": "Which of the following statements BEST describes a mail transfer agent (MTA)?",
+  "correct": [
+   "An MTA is a server that relays mail toward its destination using SMTP."
+  ],
+  "wrong": [
+   "An MTA is the client application that users read their mailbox with.",
+   "An MTA is an agent that only sorts stored messages into folders.",
+   "An MTA is a service that clients use to retrieve mail through IMAP."
+  ],
+  "ex": "MTAs use SMTP to move mail between servers."
+ },
+ {
+  "q": "Outbound mail sits in the queue with \"connection timed out\" errors to all external domains.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Outbound 25 blocked"
+  ],
+  "wrong": [
+   "Inbound 143 blocked",
+   "Mailbox quota full",
+   "Wrong IMAP setting"
+  ],
+  "ex": "Timeouts to every domain point to blocked outbound SMTP."
+ },
+ {
+  "q": "Which of the following DNS records do many receiving servers check to verify a sending mail server's IP?",
+  "correct": [
+   "PTR"
+  ],
+  "wrong": [
+   "MX record",
+   "CNAME record",
+   "NS record"
+  ],
+  "ex": "Reverse DNS (PTR) should match the server's name."
+ },
+ {
+  "q": "Mail from a new server is rejected by several providers because its IP has no reverse DNS.\nWhich of the following should be created?",
+  "correct": [
+   "PTR record"
+  ],
+  "wrong": [
+   "MX record",
+   "CNAME record",
+   "SRV record"
+  ],
+  "ex": "A PTR record maps the IP back to the server name."
+ },
+ {
+  "q": "Which of the following SMTP commands specifies the recipient?",
+  "correct": [
+   "RCPT TO"
+  ],
+  "wrong": [
+   "MAIL FROM",
+   "DATA",
+   "QUIT"
+  ],
+  "ex": "RCPT TO names the recipient."
+ },
+ {
+  "q": "Which of the following SMTP commands specifies the sender?",
+  "correct": [
+   "MAIL FROM"
+  ],
+  "wrong": [
+   "RCPT TO",
+   "EHLO host",
+   "STARTTLS"
+  ],
+  "ex": "MAIL FROM identifies the envelope sender."
+ },
+ {
+  "q": "A technician manually tests an SMTP server with Telnet.\nWhich commands are part of a normal SMTP exchange? (Choose two.)",
+  "correct": [
+   "MAIL FROM",
+   "RCPT TO"
+  ],
+  "wrong": [
+   "RETR msg",
+   "LIST all",
+   "PASV mode"
+  ],
+  "ex": "MAIL FROM and RCPT TO are SMTP commands; the others are POP3/FTP."
+ },
+ {
+  "q": "An email client is configured to send mail through the company server on port 25 from home, but sends fail while receiving works.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The ISP blocks outbound TCP 25 from the client's network."
+  ],
+  "wrong": [
+   "The IMAP port is set incorrectly",
+   "The POP3 port is set incorrectly",
+   "The mailbox quota is full"
+  ],
+  "ex": "Use the submission port (587) instead."
+ },
+ {
+  "q": "Which of the following is a common spam-control technique on SMTP servers?",
+  "correct": [
+   "Real-time blocklists"
+  ],
+  "wrong": [
+   "Disabling STARTTLS",
+   "Raising the MX priority",
+   "Opening port 25 to all"
+  ],
+  "ex": "RBLs reject mail from known spam sources."
+ },
+ {
+  "q": "A company wants all inbound mail scanned for malware before reaching its internal server.\nWhich of the following should the MX record point to?",
+  "correct": [
+   "An email security gateway"
+  ],
+  "wrong": [
+   "The mailbox server",
+   "A backup MX",
+   "The DNS server"
+  ],
+  "ex": "An email gateway filters mail first."
+ },
+ {
+  "q": "Which of the following statements BEST describes the SMTP DATA command?",
+  "correct": [
+   "It tells the server that the message headers and body follow."
+  ],
+  "wrong": [
+   "It ends the SMTP session and closes the TCP connection.",
+   "It specifies the recipient address for the message.",
+   "It starts TLS encryption for the rest of the session."
+  ],
+  "ex": "DATA marks the start of the message body."
+ },
+ {
+  "q": "An analyst reviews why SMTP alone isn't secure.\nWhich of the following are weaknesses of basic SMTP? (Choose two.)",
+  "correct": [
+   "No encryption by default",
+   "Sender easily spoofed"
+  ],
+  "wrong": [
+   "Uses UDP for transport",
+   "No standard port defined",
+   "Cannot relay between domains"
+  ],
+  "ex": "Plain SMTP is cleartext and doesn't verify senders."
+ },
+ {
+  "q": "An organization has two MX records with priorities 10 and 20.\nWhich server will receive mail first?",
+  "correct": [
+   "Priority 10 server"
+  ],
+  "wrong": [
+   "Priority 20 server",
+   "Both equally always",
+   "Neither one"
+  ],
+  "ex": "Lower MX preference values are tried first."
+ },
+ {
+  "q": "Which of the following is the purpose of multiple MX records?",
+  "correct": [
+   "Mail delivery redundancy"
+  ],
+  "wrong": [
+   "Faster mailbox retrieval",
+   "Load balancing IMAP clients",
+   "Encryption of mail"
+  ],
+  "ex": "Backup MX servers receive mail if the primary is down."
+ },
+ {
+  "q": "A printer must send scan-to-email messages through the company's mail server.\nWhich of the following must be configured on the printer?",
+  "correct": [
+   "SMTP server and port"
+  ],
+  "wrong": [
+   "POP3 server address only",
+   "IMAP server address only",
+   "SNMP trap destination"
+  ],
+  "ex": "Devices send email via SMTP."
+ },
+ {
+  "q": "Which of the following SMTP error code classes indicates a permanent failure?",
+  "correct": [
+   "5xx"
+  ],
+  "wrong": [
+   "2xx",
+   "3xx",
+   "4xx"
+  ],
+  "ex": "5xx codes are permanent; 4xx are temporary."
+ },
+ {
+  "q": "A mail server returns \"421 Service not available, closing channel\" during a spike.\nWhich of the following BEST describes this error?",
+  "correct": [
+   "Temporary failure"
+  ],
+  "wrong": [
+   "Permanent failure",
+   "Success message",
+   "Auth success"
+  ],
+  "ex": "4xx errors are temporary; the sender will retry."
+ },
+ {
+  "q": "An administrator configures a firewall for a mail server in a screened subnet.\nWhich of the following rules are typically needed? (Choose two.)",
+  "correct": [
+   "Inbound TCP 25 from internet",
+   "Outbound TCP 25 to internet"
+  ],
+  "wrong": [
+   "Inbound TCP 23 from internet",
+   "Inbound UDP 69 from internet",
+   "Outbound TCP 3389 to internet"
+  ],
+  "ex": "Mail servers send and receive SMTP on TCP 25."
+ },
+ {
+  "q": "Which of the following is MOST likely to use SMTP?",
+  "correct": [
+   "Server alert emails"
+  ],
+  "wrong": [
+   "Mailbox retrieval",
+   "Folder sync",
+   "MX lookups"
+  ],
+  "ex": "Systems send alert emails using SMTP."
+ },
+ {
+  "q": "Monitoring software stopped sending email alerts after a firewall change.\nWhich port should be checked?",
+  "correct": [
+   "TCP 25 or 587"
+  ],
+  "wrong": [
+   "TCP 110 or 995",
+   "TCP 143 only",
+   "UDP 161 or 162"
+  ],
+  "ex": "Alerts are sent via SMTP."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of SMTP traffic on port 25 being sent in cleartext?",
+  "correct": [
+   "Anyone capturing the traffic can read the messages."
+  ],
+  "wrong": [
+   "Messages are faster",
+   "Messages are compressed",
+   "Messages are signed"
+  ],
+  "ex": "Cleartext email can be intercepted."
+ },
+ {
+  "q": "A student lists facts about SMTP.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Uses TCP 25 for relay",
+   "Can be upgraded with STARTTLS"
+  ],
+  "wrong": [
+   "Retrieves mail on TCP 110",
+   "Uses UDP port 25 for relay",
+   "Requires TCP 143 to send mail"
+  ],
+  "ex": "SMTP uses TCP 25 and supports STARTTLS."
+ },
+ {
+  "q": "An MX record points to mail.example.com, but that name has no A record.\nWhich of the following will MOST likely happen?",
+  "correct": [
+   "Mail delivery fails"
+  ],
+  "wrong": [
+   "Mail delivers normally",
+   "Mail goes to backup",
+   "Mail is encrypted"
+  ],
+  "ex": "Senders must resolve the MX host to an IP."
+ },
+ {
+  "q": "Which of the following protocols do email clients use to SUBMIT mail to their server securely?",
+  "correct": [
+   "SMTP on 587"
+  ],
+  "wrong": [
+   "POP3 on 110",
+   "IMAP on 143",
+   "SMTP on 23"
+  ],
+  "ex": "Submission uses 587 with authentication and TLS."
+ },
+ {
+  "q": "An analyst sees large numbers of outbound connections on TCP 25 from user workstations.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Malware on those workstations is sending spam."
+  ],
+  "wrong": [
+   "Normal IMAP mailbox synchronization",
+   "A DNS MX record update",
+   "Users sending normal email"
+  ],
+  "ex": "Workstations shouldn't send SMTP directly."
+ },
+ {
+  "q": "Which of the following is the BEST control to prevent workstations from sending mail directly to the internet?",
+  "correct": [
+   "Only mail server may send 25"
+  ],
+  "wrong": [
+   "Block inbound 25 to the mail server",
+   "Allow outbound 25 from every host",
+   "Block outbound 587 for all clients"
+  ],
+  "ex": "Only the mail server should send SMTP externally."
+ }
+]

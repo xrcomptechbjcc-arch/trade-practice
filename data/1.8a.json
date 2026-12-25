@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following statements BEST describes software-defined networking (SDN)?",
+  "correct": [
+   "SDN separates the control plane from the data plane and centralizes control."
+  ],
+  "wrong": [
+   "Each switch makes all of its routing decisions completely on its own.",
+   "Networks are built only with wireless links and no cabling.",
+   "Devices are configured only through console cables, one at a time."
+  ],
+  "ex": "SDN centralizes control logic in a controller separate from forwarding devices."
+ },
+ {
+  "q": "Which of the following SDN planes is responsible for forwarding packets?",
+  "correct": [
+   "Data plane"
+  ],
+  "wrong": [
+   "Control plane",
+   "Management plane",
+   "Application plane"
+  ],
+  "ex": "The data (forwarding) plane moves packets based on decisions from the control plane."
+ },
+ {
+  "q": "Which of the following SDN planes builds routing and forwarding decisions?",
+  "correct": [
+   "Control plane"
+  ],
+  "wrong": [
+   "Data plane",
+   "Physical plane",
+   "User plane"
+  ],
+  "ex": "The control plane runs protocols and computes forwarding tables."
+ },
+ {
+  "q": "A network architect describes SDN components.\nWhich of the following are typical parts of an SDN architecture? (Choose two.)",
+  "correct": [
+   "Central controller",
+   "Northbound APIs"
+  ],
+  "wrong": [
+   "Hub-based access",
+   "Manual per-device CLI only",
+   "Static ARP tables"
+  ],
+  "ex": "Controllers expose northbound APIs to applications and use southbound APIs to devices."
+ },
+ {
+  "q": "Which of the following describes a southbound API in SDN?",
+  "correct": [
+   "Controller to devices"
+  ],
+  "wrong": [
+   "Apps to controller",
+   "Users to portal",
+   "Router to ISP"
+  ],
+  "ex": "Southbound interfaces (e.g., OpenFlow, NETCONF) program network devices."
+ },
+ {
+  "q": "Which of the following statements BEST describes a northbound API in SDN?",
+  "correct": [
+   "It lets applications and orchestration tools send requests to the controller."
+  ],
+  "wrong": [
+   "It lets the controller push forwarding rules down to the switches.",
+   "It lets one switch exchange forwarding tables with another switch.",
+   "It lets an edge router exchange routes with the ISP."
+  ],
+  "ex": "Northbound APIs let applications request network services."
+ },
+ {
+  "q": "Which of the following statements BEST describes SD-WAN?",
+  "correct": [
+   "SD-WAN centrally controls how branch traffic uses multiple WAN links."
+  ],
+  "wrong": [
+   "SD-WAN provides Wi-Fi service for users in branch offices.",
+   "SD-WAN uses only dedicated MPLS circuits between all sites.",
+   "SD-WAN runs spanning tree across the WAN to block loops."
+  ],
+  "ex": "SD-WAN applies software-defined control to WAN links."
+ },
+ {
+  "q": "A company with 40 branches wants to use broadband, LTE, and MPLS links together and steer traffic based on application needs.\nWhich of the following solutions is BEST?",
+  "correct": [
+   "SD-WAN"
+  ],
+  "wrong": [
+   "Spanning tree",
+   "Static routes",
+   "Hub-and-spoke"
+  ],
+  "ex": "SD-WAN is transport-agnostic and application-aware."
+ },
+ {
+  "q": "Which SD-WAN feature allows new branch devices to configure themselves automatically when connected?",
+  "correct": [
+   "Zero-touch provisioning"
+  ],
+  "wrong": [
+   "Manual console setup",
+   "Application-aware routing",
+   "Central log collection"
+  ],
+  "ex": "ZTP downloads configuration from the controller on first boot."
+ },
+ {
+  "q": "A retailer ships SD-WAN appliances to 200 stores, and store staff with no IT training just plug them in.\nWhich of the following features makes this possible?",
+  "correct": [
+   "Zero-touch provisioning"
+  ],
+  "wrong": [
+   "Application-aware routing",
+   "Central QoS policy",
+   "Link aggregation"
+  ],
+  "ex": "ZTP auto-configures devices from a central controller."
+ },
+ {
+  "q": "A network engineer explains SD-WAN capabilities.\nWhich of the following are SD-WAN features? (Choose two.)",
+  "correct": [
+   "App-aware routing",
+   "Transport agnostic"
+  ],
+  "wrong": [
+   "Requires MPLS links only",
+   "No central management",
+   "Layer 1 signal repeating"
+  ],
+  "ex": "SD-WAN uses any transport and routes by application."
+ },
+ {
+  "q": "Which of the following describes \"transport agnostic\" in SD-WAN?",
+  "correct": [
+   "Works over any WAN link"
+  ],
+  "wrong": [
+   "Requires MPLS circuits only",
+   "Works only over fiber links",
+   "Works only over LTE links"
+  ],
+  "ex": "SD-WAN can use broadband, LTE, MPLS, or satellite."
+ },
+ {
+  "q": "Which of the following statements BEST describes application-aware routing in SD-WAN?",
+  "correct": [
+   "The SD-WAN chooses the best path for each application based on its needs and link quality."
+  ],
+  "wrong": [
+   "All traffic types are always sent over the same single path.",
+   "A random path is chosen for each packet that leaves the branch.",
+   "The path with the fewest hops is always used for every application."
+  ],
+  "ex": "Traffic is steered based on application requirements."
+ },
+ {
+  "q": "Voice calls at a branch degrade when the broadband link has high jitter. The SD-WAN also has an MPLS link.\nWhich SD-WAN function should handle this automatically?",
+  "correct": [
+   "Move voice to better path"
+  ],
+  "wrong": [
+   "Disable the MPLS link entirely",
+   "Block all voice traffic at branch",
+   "Lower the DHCP lease time"
+  ],
+  "ex": "Application-aware policies steer voice to the healthiest link."
+ },
+ {
+  "q": "Which of the following describes \"central policy management\" in SD-WAN?",
+  "correct": [
+   "A central console pushes policy to every site"
+  ],
+  "wrong": [
+   "Each branch is configured by hand",
+   "No policies are used",
+   "The ISP sets the policy"
+  ],
+  "ex": "A central orchestrator distributes consistent policy."
+ },
+ {
+  "q": "A security team wants the same firewall and QoS rules applied at every branch without logging in to each device.\nWhich of the following SD-WAN features BEST meets this goal?",
+  "correct": [
+   "Central policy"
+  ],
+  "wrong": [
+   "Zero-touch provisioning",
+   "Transport independence",
+   "Link bonding across ISPs"
+  ],
+  "ex": "Central policy ensures consistency."
+ },
+ {
+  "q": "A student compares traditional WAN and SD-WAN.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "SD-WAN can use broadband",
+   "SD-WAN is centrally managed"
+  ],
+  "wrong": [
+   "SD-WAN requires MPLS only",
+   "Traditional WAN is app-aware",
+   "SD-WAN has no encryption"
+  ],
+  "ex": "SD-WAN centralizes control and uses varied transports."
+ },
+ {
+  "q": "Which of the following protocols is a well-known SDN southbound protocol?",
+  "correct": [
+   "OpenFlow"
+  ],
+  "wrong": [
+   "SMTP",
+   "SNMPv1 traps",
+   "DHCP"
+  ],
+  "ex": "OpenFlow programs flow tables on switches."
+ },
+ {
+  "q": "An SDN controller fails, but switches continue forwarding traffic using installed flows.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Data plane still has flows"
+  ],
+  "wrong": [
+   "Control plane moved to switches",
+   "Switches reverted to hubs",
+   "DNS takes over routing"
+  ],
+  "ex": "Existing forwarding entries remain until changed or expired."
+ },
+ {
+  "q": "Which of the following is a benefit of SDN?",
+  "correct": [
+   "Programmable automation"
+  ],
+  "wrong": [
+   "More manual CLI work",
+   "No device redundancy",
+   "A fixed topology"
+  ],
+  "ex": "SDN enables automated, programmable network changes."
+ },
+ {
+  "q": "A data center team wants to deploy network changes for new applications through scripts rather than device-by-device CLI.\nWhich of the following approaches BEST supports this?",
+  "correct": [
+   "SDN with APIs"
+  ],
+  "wrong": [
+   "Manual console configs",
+   "Unmanaged switches",
+   "Static routes everywhere"
+  ],
+  "ex": "APIs allow automated programming of the network."
+ },
+ {
+  "q": "An SD-WAN engineer configures branch security.\nWhich of the following are commonly included? (Choose two.)",
+  "correct": [
+   "Encrypted tunnels",
+   "Integrated firewall"
+  ],
+  "wrong": [
+   "Telnet for device management",
+   "No authentication on tunnels",
+   "Unencrypted internet links"
+  ],
+  "ex": "SD-WAN overlays are encrypted and often include security functions."
+ },
+ {
+  "q": "Which of the following statements BEST describes an SD-WAN overlay?",
+  "correct": [
+   "It is the set of encrypted tunnels built on top of the physical transports."
+  ],
+  "wrong": [
+   "It is the physical fiber layer that connects each branch site.",
+   "It is a wireless mesh that links all of the branch offices.",
+   "It is the set of DNS records that identify each site."
+  ],
+  "ex": "Overlays run encrypted tunnels across underlay links."
+ },
+ {
+  "q": "Which of the following statements BEST describes the SD-WAN underlay?",
+  "correct": [
+   "The underlay is the physical transport links, such as MPLS, broadband, and LTE."
+  ],
+  "wrong": [
+   "The underlay is the set of encrypted tunnels built on top of the links.",
+   "The underlay is the controller software that manages each site.",
+   "The underlay is the set of application policies for each branch."
+  ],
+  "ex": "Underlay links include broadband, LTE, and MPLS."
+ },
+ {
+  "q": "A branch's MPLS circuit fails, but users don't notice because traffic shifts to broadband.\nWhich SD-WAN capability provided this?",
+  "correct": [
+   "Automatic link failover"
+  ],
+  "wrong": [
+   "Zero-touch provisioning",
+   "Central logging only",
+   "DHCP failover"
+  ],
+  "ex": "SD-WAN monitors links and fails over automatically."
+ },
+ {
+  "q": "Which of the following metrics do SD-WAN devices commonly measure to choose paths?",
+  "correct": [
+   "Latency, jitter, and packet loss"
+  ],
+  "wrong": [
+   "VLAN numbers",
+   "Peer MAC addresses",
+   "DNS TTLs"
+  ],
+  "ex": "Path quality metrics guide steering decisions."
+ },
+ {
+  "q": "A network team evaluates SD-WAN for cost savings.\nWhich of the following benefits apply? (Choose two.)",
+  "correct": [
+   "Use cheaper broadband",
+   "Fewer truck rolls"
+  ],
+  "wrong": [
+   "Requires more MPLS",
+   "Needs on-site experts",
+   "Eliminates all WAN links"
+  ],
+  "ex": "Broadband and ZTP reduce costs."
+ },
+ {
+  "q": "An SaaS app is slow at branches because all internet traffic backhauls to headquarters.\nWhich SD-WAN design change would BEST help?",
+  "correct": [
+   "Local internet breakout at each branch"
+  ],
+  "wrong": [
+   "More MPLS bandwidth",
+   "More DNS servers",
+   "Longer DHCP leases"
+  ],
+  "ex": "Direct internet access avoids hairpinning SaaS traffic."
+ },
+ {
+  "q": "Which of the following describes the management plane?",
+  "correct": [
+   "Admin access"
+  ],
+  "wrong": [
+   "Packet forwarding",
+   "Route calculation",
+   "User data flow"
+  ],
+  "ex": "The management plane covers SSH, SNMP, and APIs for administration."
+ },
+ {
+  "q": "An engineer uses SSH and SNMP to configure and monitor a switch.\nWhich plane is the engineer interacting with?",
+  "correct": [
+   "Management plane"
+  ],
+  "wrong": [
+   "Data plane",
+   "Control plane",
+   "Forwarding plane"
+  ],
+  "ex": "Administrative access is the management plane."
+ },
+ {
+  "q": "A student matches network planes.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "OSPF – control",
+   "Forwarding – data"
+  ],
+  "wrong": [
+   "SSH – data plane",
+   "OSPF – management plane",
+   "Forwarding – control plane"
+  ],
+  "ex": "Routing protocols are control plane; forwarding is data plane."
+ },
+ {
+  "q": "Which of the following statements BEST describes intent-based networking?",
+  "correct": [
+   "Administrators state the desired outcome, and the system translates it into configuration."
+  ],
+  "wrong": [
+   "Administrators configure every device manually with its own CLI commands.",
+   "Hubs replace core switches so that every port sees all traffic.",
+   "Static ARP entries are created on every device in the network."
+  ],
+  "ex": "IBN translates business intent into network policy."
+ },
+ {
+  "q": "A branch SD-WAN appliance can't reach the controller after unboxing. ZTP fails.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "WAN internet/DHCP"
+  ],
+  "wrong": [
+   "VLAN names on the LAN side",
+   "Wi-Fi channel on the LAN",
+   "LAN port speed and duplex"
+  ],
+  "ex": "ZTP needs WAN connectivity to reach the controller."
+ },
+ {
+  "q": "Which of the following is MOST likely a disadvantage of SD-WAN?",
+  "correct": [
+   "Dependence on the controller or orchestrator"
+  ],
+  "wrong": [
+   "No central management",
+   "MPLS-only transport",
+   "No broadband support"
+  ],
+  "ex": "Central control introduces dependency on controllers."
+ },
+ {
+  "q": "An engineer designs a resilient SD-WAN.\nWhich of the following should be included? (Choose two.)",
+  "correct": [
+   "Redundant controllers",
+   "Dual WAN links"
+  ],
+  "wrong": [
+   "Single controller",
+   "One WAN link per site",
+   "No monitoring"
+  ],
+  "ex": "Redundancy at controller and transport layers improves resilience."
+ },
+ {
+  "q": "A company wants to prioritize video conferencing over file downloads across all branches.\nWhich SD-WAN feature is MOST important?",
+  "correct": [
+   "Application-aware QoS"
+  ],
+  "wrong": [
+   "Zero-touch provisioning",
+   "Underlay fiber",
+   "Static routing"
+  ],
+  "ex": "Recognize and prioritize applications."
+ },
+ {
+  "q": "Which of the following describes how SDN differs from traditional networking?",
+  "correct": [
+   "Central control"
+  ],
+  "wrong": [
+   "Uses hubs",
+   "No forwarding",
+   "No routing"
+  ],
+  "ex": "Traditional devices each run their own control plane."
+ },
+ {
+  "q": "A network admin compares a traditional router (local control plane) with an SDN switch (controller-driven).\nWhich of the following BEST describes the SDN switch?",
+  "correct": [
+   "Uses controller flows"
+  ],
+  "wrong": [
+   "Calculates routes on its own",
+   "Has no data plane",
+   "Acts as the DHCP server"
+  ],
+  "ex": "SDN switches follow controller instructions."
+ },
+ {
+  "q": "A student lists SD-WAN keywords from the exam objectives.\nWhich of the following are listed SD-WAN characteristics? (Choose two.)",
+  "correct": [
+   "Zero-touch provisioning",
+   "Central policy"
+  ],
+  "wrong": [
+   "CSMA/CD collision detection",
+   "Token passing access",
+   "Spanning tree root election"
+  ],
+  "ex": "Objectives list app-aware, ZTP, transport agnostic, and central policy."
+ },
+ {
+  "q": "Which of the following is MOST likely a role of the SDN controller?",
+  "correct": [
+   "Program forwarding rules"
+  ],
+  "wrong": [
+   "Carry all user packets",
+   "Provide PoE to endpoints",
+   "Terminate fiber circuits"
+  ],
+  "ex": "Controllers compute and push forwarding behavior."
+ },
+ {
+  "q": "A branch has two broadband links from different ISPs. The SD-WAN load-balances traffic across both.\nWhich benefit does this provide?",
+  "correct": [
+   "More capacity and redundancy"
+  ],
+  "wrong": [
+   "Fewer IP addresses",
+   "No encryption needed",
+   "Lower latency always"
+  ],
+  "ex": "Multiple links add bandwidth and resilience."
+ },
+ {
+  "q": "Which of the following describes SASE's relationship to SD-WAN?",
+  "correct": [
+   "SD-WAN + cloud security"
+  ],
+  "wrong": [
+   "Replaces all WAN circuits",
+   "Is a structured cabling standard",
+   "Is a DNS record type for WANs"
+  ],
+  "ex": "SASE converges networking (SD-WAN) and security services."
+ },
+ {
+  "q": "A network engineer troubleshoots poor app performance on SD-WAN.\nWhich data should be reviewed? (Choose two.)",
+  "correct": [
+   "Path latency/jitter",
+   "App policy rules"
+  ],
+  "wrong": [
+   "Branch DHCP lease times",
+   "Switch port LED colors",
+   "DNS TTL on the controller"
+  ],
+  "ex": "Path metrics and policies drive SD-WAN behavior."
+ },
+ {
+  "q": "A company wants to add a new SaaS application to its SD-WAN policy at all 300 branches in one change.\nWhich of the following is the BEST method?",
+  "correct": [
+   "Update central policy"
+  ],
+  "wrong": [
+   "Configure each branch CLI",
+   "Ship new hardware",
+   "Disable SD-WAN"
+  ],
+  "ex": "Central management pushes changes everywhere."
+ },
+ {
+  "q": "Which of the following describes the \"orchestrator\" in SD-WAN?",
+  "correct": [
+   "The central manager that configures and monitors the SD-WAN"
+  ],
+  "wrong": [
+   "A WAN circuit",
+   "A user workstation",
+   "A DNS resolver"
+  ],
+  "ex": "The orchestrator manages configuration and policy."
+ },
+ {
+  "q": "A CIO asks why SD-WAN can reduce dependence on MPLS.\nWhich reasons are valid? (Choose two.)",
+  "correct": [
+   "Encrypted broadband",
+   "Dynamic path selection"
+  ],
+  "wrong": [
+   "Requires MPLS at all sites",
+   "No encryption is available",
+   "Works only in data centers"
+  ],
+  "ex": "Secure overlays and smart steering make broadband viable."
+ },
+ {
+  "q": "An SDN-enabled data center automatically creates network segments when developers deploy new apps.\nWhich benefit does this demonstrate?",
+  "correct": [
+   "API automation"
+  ],
+  "wrong": [
+   "Manual change control",
+   "Hub-based design",
+   "Static IP addressing"
+  ],
+  "ex": "SDN integrates with orchestration for automated provisioning."
+ },
+ {
+  "q": "Which of the following describes OpenFlow's role?",
+  "correct": [
+   "It lets a controller program switch flow tables."
+  ],
+  "wrong": [
+   "It resolves DNS names",
+   "It assigns IP leases",
+   "It encrypts Wi-Fi traffic"
+  ],
+  "ex": "OpenFlow is an SDN southbound protocol."
+ },
+ {
+  "q": "Two SD-WAN branches need to communicate directly without backhauling through the hub.\nWhich of the following features enables this?",
+  "correct": [
+   "Dynamic branch-to-branch tunnels"
+  ],
+  "wrong": [
+   "A single hub",
+   "Static routes",
+   "Longer DNS TTLs"
+  ],
+  "ex": "SD-WAN can build direct branch-to-branch tunnels on demand."
+ },
+ {
+  "q": "A small chain of clinics wants one IT person to manage WAN links at 12 sites from a web dashboard, using whatever internet service is available at each site.\nWhich of the following solutions BEST fits?",
+  "correct": [
+   "SD-WAN with an orchestrator"
+  ],
+  "wrong": [
+   "Separate routers per site CLI",
+   "Point-to-point fiber to all",
+   "Static routes at each clinic"
+  ],
+  "ex": "SD-WAN provides central management and works over any transport."
+ }
+]

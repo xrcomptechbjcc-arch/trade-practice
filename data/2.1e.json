@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes the purpose of a First Hop Redundancy Protocol (FHRP)?",
+  "correct": [
+   "Redundant default gateway"
+  ],
+  "wrong": [
+   "Redundant DNS servers",
+   "Redundant DHCP servers",
+   "Redundant NTP sources"
+  ],
+  "ex": "FHRPs let multiple routers share a virtual gateway so hosts keep a working default gateway."
+ },
+ {
+  "q": "Which of the following is an open-standard FHRP?",
+  "correct": [
+   "VRRP"
+  ],
+  "wrong": [
+   "HSRP",
+   "GLBP",
+   "EIGRP"
+  ],
+  "ex": "VRRP is defined in an IETF RFC; HSRP and GLBP are Cisco protocols."
+ },
+ {
+  "q": "Which of the following FHRPs is Cisco proprietary and uses active and standby routers?",
+  "correct": [
+   "HSRP"
+  ],
+  "wrong": [
+   "VRRP",
+   "CARP",
+   "LACP"
+  ],
+  "ex": "Hot Standby Router Protocol elects an active and a standby router."
+ },
+ {
+  "q": "Users lose internet access whenever the single default gateway router reboots. A second router is available on the same VLAN.\nWhich of the following should be implemented?",
+  "correct": [
+   "An FHRP (HSRP/VRRP)"
+  ],
+  "wrong": [
+   "A second DHCP scope",
+   "More DNS servers",
+   "A longer TTL"
+  ],
+  "ex": "An FHRP provides a virtual gateway that fails over between routers."
+ },
+ {
+  "q": "A network engineer explains how an FHRP works.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Hosts use a virtual IP",
+   "Routers share a virtual MAC"
+  ],
+  "wrong": [
+   "Each host needs two gateways",
+   "Hosts must run the protocol",
+   "Routers swap DHCP leases"
+  ],
+  "ex": "Hosts point to the virtual IP/MAC owned by the active router."
+ },
+ {
+  "q": "Which of the following does an HSRP group present to hosts as the default gateway?",
+  "correct": [
+   "A virtual IP address"
+  ],
+  "wrong": [
+   "The active router's IP",
+   "The standby router's IP",
+   "A loopback IP"
+  ],
+  "ex": "Hosts are configured with the virtual IP."
+ },
+ {
+  "q": "An admin configures HSRP but sets host gateways to the active router's physical IP instead of the virtual IP. The active router fails.\nWhich of the following will happen?",
+  "correct": [
+   "Hosts lose their gateway if the active router fails, because they don't use the VIP."
+  ],
+  "wrong": [
+   "Hosts fail over instantly to the standby router.",
+   "Hosts automatically learn the new virtual IP address.",
+   "Hosts renew their DHCP leases and receive the VIP."
+  ],
+  "ex": "Only the virtual IP moves between routers."
+ },
+ {
+  "q": "Which of the following determines which router becomes HSRP active?",
+  "correct": [
+   "Highest priority"
+  ],
+  "wrong": [
+   "Lowest MAC address",
+   "Lowest hostname",
+   "Newest IOS version"
+  ],
+  "ex": "The highest priority wins (highest IP breaks ties)."
+ },
+ {
+  "q": "Which of the following is the default HSRP priority?",
+  "correct": [
+   "100"
+  ],
+  "wrong": [
+   "1 (minimum)",
+   "0 (disabled)",
+   "255 (maximum)"
+  ],
+  "ex": "HSRP and VRRP both default to priority 100."
+ },
+ {
+  "q": "The original active HSRP router comes back online after maintenance but does not reclaim the active role, even though it has a higher priority.\nWhich of the following should be enabled?",
+  "correct": [
+   "Preemption"
+  ],
+  "wrong": [
+   "PortFast",
+   "BPDU guard",
+   "Overload"
+  ],
+  "ex": "Preempt allows a higher-priority router to take over."
+ },
+ {
+  "q": "Which of the following does HSRP interface tracking accomplish?",
+  "correct": [
+   "Lowers priority on loss"
+  ],
+  "wrong": [
+   "Raises priority on uplink loss",
+   "Sends SNMP traps on loss",
+   "Doubles the hello timers"
+  ],
+  "ex": "When a tracked uplink fails, priority drops so another router takes over."
+ },
+ {
+  "q": "The active HSRP router's WAN uplink fails, but its LAN interface stays up, so it stays active and traffic black-holes.\nWhich of the following BEST fixes this?",
+  "correct": [
+   "Track the WAN interface"
+  ],
+  "wrong": [
+   "Raise the HSRP hello timers",
+   "Disable preemption on both",
+   "Lower the standby priority"
+  ],
+  "ex": "Tracking decrements priority when the uplink fails."
+ },
+ {
+  "q": "A student compares FHRPs.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "VRRP – open standard",
+   "GLBP – load balancing"
+  ],
+  "wrong": [
+   "HSRP – open standard",
+   "VRRP – Cisco proprietary",
+   "GLBP – single forwarder only"
+  ],
+  "ex": "VRRP is standards-based; GLBP shares traffic across gateways."
+ },
+ {
+  "q": "Which of the following FHRPs can load-balance traffic across multiple gateways in one group?",
+  "correct": [
+   "GLBP"
+  ],
+  "wrong": [
+   "HSRP",
+   "VRRP",
+   "STP"
+  ],
+  "ex": "GLBP uses multiple virtual MACs to spread hosts across routers."
+ },
+ {
+  "q": "Which of the following VRRP roles forwards traffic for the virtual IP?",
+  "correct": [
+   "Master"
+  ],
+  "wrong": [
+   "Backup router",
+   "Standby router",
+   "Listener router"
+  ],
+  "ex": "VRRP uses master and backup roles."
+ },
+ {
+  "q": "A multivendor network needs gateway redundancy between a Cisco router and a Juniper router.\nWhich of the following protocols is BEST?",
+  "correct": [
+   "VRRP"
+  ],
+  "wrong": [
+   "HSRP",
+   "GLBP",
+   "PAgP"
+  ],
+  "ex": "VRRP is supported across vendors."
+ },
+ {
+  "q": "Which of the following statements BEST describes FHRP virtual MAC behavior during failover?",
+  "correct": [
+   "The virtual MAC moves to the new active router, so hosts keep the same ARP entry."
+  ],
+  "wrong": [
+   "The virtual MAC changes to a new random value after each failover.",
+   "The virtual MAC remains on the failed router until it recovers.",
+   "The virtual MAC is removed and hosts must use the router's real MAC."
+  ],
+  "ex": "The new active router answers for the same virtual MAC, so hosts' ARP entries stay valid."
+ },
+ {
+  "q": "After an HSRP failover, hosts keep working without clearing their ARP caches.\nWhich of the following explains this?",
+  "correct": [
+   "Virtual MAC stays the same"
+  ],
+  "wrong": [
+   "Hosts renewed their DHCP leases",
+   "DNS updated the gateway name",
+   "Spanning tree reconverged quickly"
+  ],
+  "ex": "The virtual MAC moves with the active role; gratuitous ARP updates switches."
+ },
+ {
+  "q": "Which of the following packets do FHRP routers exchange to detect failures?",
+  "correct": [
+   "Hello messages"
+  ],
+  "wrong": [
+   "Gratuitous ARP replies",
+   "STP BPDUs",
+   "OSPF LSAs"
+  ],
+  "ex": "Missing hellos trigger failover."
+ },
+ {
+  "q": "An engineer wants faster HSRP failover than the default 10-second hold time.\nWhich of the following should be tuned?",
+  "correct": [
+   "The hello and hold timers"
+  ],
+  "wrong": [
+   "The group number",
+   "The virtual IP",
+   "The VLAN ID"
+  ],
+  "ex": "Shorter timers detect failure sooner."
+ },
+ {
+  "q": "A network technician troubleshoots an HSRP group in which both routers claim to be active.\nWhich of the following are LIKELY causes? (Choose two.)",
+  "correct": [
+   "Hellos blocked",
+   "Group mismatch"
+  ],
+  "wrong": [
+   "Same priority set on both",
+   "Preemption enabled on both",
+   "Same virtual IP configured"
+  ],
+  "ex": "If routers can't see each other's hellos, both become active (split brain)."
+ },
+ {
+  "q": "Which of the following is MOST likely configured on distribution switches using an FHRP?",
+  "correct": [
+   "SVI with virtual gateway"
+  ],
+  "wrong": [
+   "PortFast on access ports",
+   "DHCP snooping trust on uplinks",
+   "Voice VLAN on access ports"
+  ],
+  "ex": "Layer 3 switches run HSRP/VRRP on VLAN interfaces."
+ },
+ {
+  "q": "Two distribution switches run HSRP for VLANs 10–20. All VLANs are active on switch A, leaving switch B idle.\nWhich of the following would BEST use both switches?",
+  "correct": [
+   "Make each switch active for half of the VLANs so both forward traffic."
+  ],
+  "wrong": [
+   "Disable HSRP on one of the switches entirely.",
+   "Give both switches the same priority for every VLAN.",
+   "Move all VLANs to a single switch to simplify the design."
+  ],
+  "ex": "Making B active for some VLANs balances load."
+ },
+ {
+  "q": "Which of the following statements BEST describes preemption in VRRP?",
+  "correct": [
+   "A router with a higher priority takes over the master role when it comes online."
+  ],
+  "wrong": [
+   "The router with the lowest IP address always becomes master.",
+   "Hello timers are disabled once a master has been elected.",
+   "The group is removed whenever the master router reboots."
+  ],
+  "ex": "Preempt lets the preferred router resume the master role."
+ },
+ {
+  "q": "Which of the following is typically the virtual IP address in an FHRP group?",
+  "correct": [
+   "Gateway IP for the subnet"
+  ],
+  "wrong": [
+   "Broadcast address of subnet",
+   "Network address of subnet",
+   "Router loopback address"
+  ],
+  "ex": "The VIP is the default gateway configured on hosts."
+ },
+ {
+  "q": "Hosts get their gateway via DHCP. The network now uses HSRP with VIP 10.1.10.1.\nWhich DHCP setting must match?",
+  "correct": [
+   "Option 3 = 10.1.10.1"
+  ],
+  "wrong": [
+   "Option 6 = 10.1.10.1",
+   "Option 66 = 10.1.10.1",
+   "Option 15 = 10.1.10.1"
+  ],
+  "ex": "The router option must point to the virtual IP."
+ },
+ {
+  "q": "Which of the following does FHRP NOT protect against?",
+  "correct": [
+   "A failure of a host's own network interface card"
+  ],
+  "wrong": [
+   "A failure of the active gateway router itself",
+   "A failure of the gateway router's LAN interface",
+   "A planned reboot of the active router for maintenance"
+  ],
+  "ex": "FHRPs protect the gateway, not the host's own hardware."
+ },
+ {
+  "q": "A network engineer secures HSRP.\nWhich of the following steps improve security? (Choose two.)",
+  "correct": [
+   "HSRP authentication",
+   "Limit who can reach VLAN"
+  ],
+  "wrong": [
+   "Allow any router to join",
+   "Use priority 0 on all",
+   "Disable hellos"
+  ],
+  "ex": "Authentication prevents rogue routers from taking over."
+ },
+ {
+  "q": "An attacker sends HSRP hellos with priority 255 and becomes the active gateway, intercepting traffic.\nWhich of the following would have MOST likely prevented this?",
+  "correct": [
+   "HSRP authentication"
+  ],
+  "wrong": [
+   "Longer timers",
+   "A new VIP",
+   "A second group"
+  ],
+  "ex": "Authenticated hellos reject unauthorized routers."
+ },
+ {
+  "q": "Which of the following HSRP versions supports IPv6?",
+  "correct": [
+   "HSRP version 2"
+  ],
+  "wrong": [
+   "HSRP version 1",
+   "HSRP version 0",
+   "HSRP version 3"
+  ],
+  "ex": "HSRPv2 adds IPv6 support and more groups."
+ },
+ {
+  "q": "Which of the following describes IPv6 gateway redundancy without an FHRP?",
+  "correct": [
+   "Multiple router RAs"
+  ],
+  "wrong": [
+   "APIPA-assigned gateways",
+   "DHCPv4 option 3 settings",
+   "Static ARP for the router"
+  ],
+  "ex": "Hosts can learn multiple routers via RAs, though FHRPs give faster, controlled failover."
+ },
+ {
+  "q": "A small office has two internet routers. Users must keep browsing if either router fails, without changing PC settings.\nWhich of the following is BEST?",
+  "correct": [
+   "VRRP virtual gateway"
+  ],
+  "wrong": [
+   "Two gateways on each PC",
+   "Manual gateway change",
+   "Static ARP entries"
+  ],
+  "ex": "VRRP provides automatic gateway failover."
+ },
+ {
+  "q": "Which of the following is the HSRP role that takes over if the active router fails?",
+  "correct": [
+   "Standby"
+  ],
+  "wrong": [
+   "Master router",
+   "Listen state router",
+   "Backup designated router"
+  ],
+  "ex": "The standby router monitors the active router."
+ },
+ {
+  "q": "A student lists FHRP facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Default priority is 100",
+   "VIP is the host gateway"
+  ],
+  "wrong": [
+   "Default priority is 255",
+   "Hosts run HSRP",
+   "VIP is the broadcast IP"
+  ],
+  "ex": "Priority defaults to 100; hosts just use the VIP."
+ },
+ {
+  "q": "A distribution switch pair runs VRRP. The master's power supply fails, and the backup becomes master within three seconds.\nWhich of the following does this demonstrate?",
+  "correct": [
+   "Gateway failover"
+  ],
+  "wrong": [
+   "Link aggregation",
+   "Route summarization",
+   "DHCP failover"
+  ],
+  "ex": "VRRP moved the gateway role to the backup."
+ },
+ {
+  "q": "Which of the following can cause asymmetric routing in an FHRP design?",
+  "correct": [
+   "Return traffic comes back through the other router instead of the outbound one."
+  ],
+  "wrong": [
+   "Both routers are configured with matching HSRP priorities.",
+   "Hosts are configured with the correct virtual IP address.",
+   "The hello timers on both routers use their default values."
+  ],
+  "ex": "Outbound may use the active router while return traffic arrives via the standby."
+ },
+ {
+  "q": "A stateful firewall downstream drops return traffic after an HSRP design is deployed, because packets leave through one router and return through the other.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Keep the routing paths symmetric"
+  ],
+  "wrong": [
+   "Disable the firewall",
+   "Lower HSRP priority",
+   "Remove the VIP"
+  ],
+  "ex": "Ensure traffic flows symmetrically or share firewall state."
+ },
+ {
+  "q": "Which of the following statements BEST describes an HSRP standby group?",
+  "correct": [
+   "It is a set of routers that share one virtual IP and MAC address."
+  ],
+  "wrong": [
+   "It is the set of switch ports assigned to one access VLAN.",
+   "It is the range of host addresses in one subnet.",
+   "It is a set of servers in one high-availability cluster."
+  ],
+  "ex": "A group is the set of routers providing one virtual gateway."
+ },
+ {
+  "q": "An engineer configures HSRP group 10 on router A and group 20 on router B for the same VLAN and VIP.\nWhich of the following will MOST likely happen?",
+  "correct": [
+   "They won't form one group"
+  ],
+  "wrong": [
+   "Perfect failover between them",
+   "Load balancing across both",
+   "Faster convergence on failure"
+  ],
+  "ex": "Group numbers must match."
+ },
+ {
+  "q": "A technician verifies HSRP status.\nWhich commands help? (Choose two.)",
+  "correct": [
+   "show standby",
+   "show standby brief"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show ip nat translations",
+   "show mac address-table"
+  ],
+  "ex": "show standby displays group state, priority and VIP."
+ },
+ {
+  "q": "Which of the following outputs from \"show standby brief\" indicates the router is forwarding for the VIP?",
+  "correct": [
+   "Active"
+  ],
+  "wrong": [
+   "Standby",
+   "Listen",
+   "Init"
+  ],
+  "ex": "The active router forwards traffic."
+ },
+ {
+  "q": "\"show standby brief\" shows both routers in \"Init\" state for a group.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "VIP/interface not set up"
+  ],
+  "wrong": [
+   "Correct, healthy configuration",
+   "Normal standby state for both",
+   "Active router already chosen"
+  ],
+  "ex": "Init indicates the group isn't operational (e.g., interface down or misconfigured)."
+ },
+ {
+  "q": "Which of the following describes GLBP's AVG?",
+  "correct": [
+   "It hands out virtual MAC addresses to the forwarders."
+  ],
+  "wrong": [
+   "Forwards all traffic itself",
+   "Elects the HSRP standby",
+   "Runs spanning tree"
+  ],
+  "ex": "The active virtual gateway hands out virtual MACs to forwarders."
+ },
+ {
+  "q": "A company wants both gateway routers to forward traffic at the same time for one subnet without splitting VLANs.\nWhich of the following is BEST?",
+  "correct": [
+   "GLBP"
+  ],
+  "wrong": [
+   "HSRP single group",
+   "VRRP single master",
+   "Static routes only"
+  ],
+  "ex": "GLBP load-shares within one group."
+ },
+ {
+  "q": "Which of the following is MOST closely related to an FHRP?",
+  "correct": [
+   "Virtual IP (VIP)"
+  ],
+  "wrong": [
+   "Voice VLAN tagging",
+   "Jumbo frame support",
+   "Captive portal login"
+  ],
+  "ex": "FHRPs provide a shared virtual IP."
+ },
+ {
+  "q": "A network engineer designs a resilient access layer gateway.\nWhich components should be included? (Choose two.)",
+  "correct": [
+   "Two L3 switches",
+   "VRRP or HSRP per VLAN"
+  ],
+  "wrong": [
+   "One gateway router only",
+   "Static gateways on hosts per router",
+   "Hubs at distribution"
+  ],
+  "ex": "Redundant devices with an FHRP prevent gateway outages."
+ },
+ {
+  "q": "A technician notices the HSRP active router changes back and forth every few seconds.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Unstable link/lost hellos"
+  ],
+  "wrong": [
+   "DHCP scope is full on VLAN",
+   "Preemption is disabled",
+   "Correct priorities are set"
+  ],
+  "ex": "Flapping usually means hellos are intermittently lost."
+ },
+ {
+  "q": "Which of the following is MOST likely the effect on hosts during a properly configured FHRP failover?",
+  "correct": [
+   "A brief interruption only"
+  ],
+  "wrong": [
+   "Hosts must reboot",
+   "Hosts need new IPs",
+   "Hosts lose DNS"
+  ],
+  "ex": "Failover is mostly transparent."
+ },
+ {
+  "q": "A help desk technician explains FHRP to a new hire.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "No single gateway failure",
+   "Transparent to hosts"
+  ],
+  "wrong": [
+   "Requires host software agents",
+   "Replaces DHCP for the subnet",
+   "Removes the need for routing"
+  ],
+  "ex": "FHRPs provide transparent gateway redundancy."
+ },
+ {
+  "q": "A school has two Layer 3 switches serving the staff VLAN. The network technician wants teachers' PCs to keep the same default gateway if either switch fails, using a protocol supported by both vendors' switches.\nWhich of the following should be configured?",
+  "correct": [
+   "VRRP on the staff VLAN SVIs"
+  ],
+  "wrong": [
+   "HSRP on only one of the switches",
+   "Two DHCP servers with gateways",
+   "A static ARP entry on each PC"
+  ],
+  "ex": "VRRP is an open standard that provides a shared virtual gateway."
+ }
+]

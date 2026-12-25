@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A company needs a device that connects its internal network to the ISP and forwards traffic between different IP subnets.\nWhich of the following devices is required?",
+  "correct": [
+   "A router"
+  ],
+  "wrong": [
+   "A Layer 2 switch",
+   "An access point",
+   "A NAS device"
+  ],
+  "ex": "Routers forward packets between networks."
+ },
+ {
+  "q": "A security team wants a device that blocks traffic based on rules for source, destination, and port at the network edge.\nWhich of the following should be deployed?",
+  "correct": [
+   "A firewall"
+  ],
+  "wrong": [
+   "An unmanaged switch",
+   "A SAN array",
+   "A CDN node"
+  ],
+  "ex": "Firewalls filter traffic using rules."
+ },
+ {
+  "q": "Which of the following statements BEST describes the difference between an IDS and an IPS?",
+  "correct": [
+   "An IPS sits inline and can block traffic, while an IDS only detects and alerts."
+  ],
+  "wrong": [
+   "An IDS sits inline and blocks traffic, while an IPS only sends alerts.",
+   "An IPS can only log events to syslog and cannot take any action.",
+   "An IDS and an IPS are identical except for the vendor that sells them."
+  ],
+  "ex": "An IDS detects and alerts; an IPS sits inline and can block."
+ },
+ {
+  "q": "An analyst wants to detect suspicious traffic without risking any impact on network performance or availability.\nWhich of the following is the BEST choice?",
+  "correct": [
+   "A passive IDS connected to a SPAN port"
+  ],
+  "wrong": [
+   "An inline IPS",
+   "A Layer 7 proxy",
+   "A load balancer"
+  ],
+  "ex": "An IDS on a mirror port only watches copies of traffic."
+ },
+ {
+  "q": "A web team needs to spread incoming requests across four web servers and remove failed servers from rotation automatically.\nWhich of the following features does a load balancer provide? (Choose two.)",
+  "correct": [
+   "Distribution of requests",
+   "Health checks"
+  ],
+  "wrong": [
+   "MAC address learning",
+   "Wireless channel planning",
+   "Disk RAID management"
+  ],
+  "ex": "Load balancers distribute traffic and check server health."
+ },
+ {
+  "q": "Which of the following devices makes requests on behalf of clients and can cache web content?",
+  "correct": [
+   "Proxy server"
+  ],
+  "wrong": [
+   "Layer 2 switch",
+   "Patch panel",
+   "Media converter"
+  ],
+  "ex": "Forward proxies fetch content for clients and can cache and filter it."
+ },
+ {
+  "q": "A school wants all student web traffic to go through one device that filters sites by category and caches popular pages.\nWhich of the following should be implemented?",
+  "correct": [
+   "A forward proxy"
+  ],
+  "wrong": [
+   "A reverse proxy",
+   "An IDS",
+   "A SAN"
+  ],
+  "ex": "A forward proxy sits between clients and the internet."
+ },
+ {
+  "q": "Which of the following statements BEST describes a reverse proxy?",
+  "correct": [
+   "It sits in front of internal servers and handles requests from outside clients."
+  ],
+  "wrong": [
+   "It sits in front of internal users and handles their outbound web requests.",
+   "It stores shared files for users on the local area network.",
+   "It assigns IP addresses to hosts when they join the network."
+  ],
+  "ex": "Reverse proxies receive requests on behalf of servers."
+ },
+ {
+  "q": "A small office needs shared file storage that users reach over the existing Ethernet network using SMB.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "A NAS"
+  ],
+  "wrong": [
+   "A SAN",
+   "A CDN",
+   "A WLC"
+  ],
+  "ex": "Network-attached storage provides file-level access over the LAN."
+ },
+ {
+  "q": "A data center needs block-level storage for a database cluster over a dedicated high-speed network.\nWhich of the following should be deployed?",
+  "correct": [
+   "A SAN"
+  ],
+  "wrong": [
+   "A NAS",
+   "A proxy",
+   "An AP"
+  ],
+  "ex": "A storage area network provides block-level access."
+ },
+ {
+  "q": "A storage administrator compares NAS and SAN.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "NAS provides file-level access",
+   "SAN provides block-level access"
+  ],
+  "wrong": [
+   "NAS always requires Fibre Channel",
+   "SAN shares files only over SMB",
+   "NAS cannot run over Ethernet"
+  ],
+  "ex": "NAS shares files; SAN presents block storage, often via iSCSI or FC."
+ },
+ {
+  "q": "Which of the following protocols carries SCSI commands over an IP network to a SAN?",
+  "correct": [
+   "iSCSI"
+  ],
+  "wrong": [
+   "SMB",
+   "NFSv4",
+   "SNMP"
+  ],
+  "ex": "iSCSI encapsulates SCSI over TCP/IP."
+ },
+ {
+  "q": "A company has 40 access points and wants to manage their configuration, firmware, and channels from one place.\nWhich of the following should be deployed?",
+  "correct": [
+   "Wireless LAN controller"
+  ],
+  "wrong": [
+   "Additional standalone routers",
+   "A forward proxy server",
+   "A network-attached storage unit"
+  ],
+  "ex": "WLCs centrally manage lightweight APs."
+ },
+ {
+  "q": "Which of the following devices connects wireless clients to a wired network?",
+  "correct": [
+   "Access point"
+  ],
+  "wrong": [
+   "Router only",
+   "Patch panel",
+   "NAS appliance"
+  ],
+  "ex": "APs bridge wireless clients to the wired LAN."
+ },
+ {
+  "q": "A cloud provider runs firewalls as software instances instead of dedicated hardware boxes.\nWhich of the following BEST describes these firewalls?",
+  "correct": [
+   "Virtual appliances"
+  ],
+  "wrong": [
+   "Physical appliances",
+   "Unmanaged switches",
+   "Passive taps"
+  ],
+  "ex": "Virtual appliances run as VMs or cloud instances."
+ },
+ {
+  "q": "Which of the following is an advantage of virtual appliances over physical ones?",
+  "correct": [
+   "They can be deployed quickly without new hardware."
+  ],
+  "wrong": [
+   "They need no CPU resources.",
+   "They never need licenses.",
+   "They work without any power."
+  ],
+  "ex": "Virtual appliances can be spun up quickly on existing hosts."
+ },
+ {
+  "q": "An engineer is choosing between a physical and a virtual firewall for a branch office.\nWhich of the following are typical advantages of a physical appliance? (Choose two.)",
+  "correct": [
+   "Dedicated hardware performance",
+   "Purpose-built ports"
+  ],
+  "wrong": [
+   "Instant cloning to many sites",
+   "No rack space or power needed",
+   "Runs inside an existing hypervisor"
+  ],
+  "ex": "Physical appliances offer dedicated hardware and interfaces."
+ },
+ {
+  "q": "A switch connects 48 workstations in one department. The administrator wants to reduce collisions and forward frames only to the correct port.\nWhich of the following devices is in use?",
+  "correct": [
+   "Switch"
+  ],
+  "wrong": [
+   "Hub",
+   "Repeater",
+   "Modem"
+  ],
+  "ex": "Switches forward frames by MAC address to specific ports."
+ },
+ {
+  "q": "Which of the following describes a Layer 3 switch?",
+  "correct": [
+   "A switch that can also route between VLANs"
+  ],
+  "wrong": [
+   "A hub with more ports",
+   "A router with no IP",
+   "A Wi-Fi access point"
+  ],
+  "ex": "Multilayer switches perform routing in hardware."
+ },
+ {
+  "q": "An IPS sees traffic that matches a known exploit signature heading to a web server.\nWhich of the following actions can the IPS take?",
+  "correct": [
+   "Drop the traffic"
+  ],
+  "wrong": [
+   "Reassign the VLAN",
+   "Reboot the server",
+   "Change the DNS"
+  ],
+  "ex": "IPSs block malicious traffic inline."
+ },
+ {
+  "q": "Which of the following detection methods compares traffic to known attack patterns?",
+  "correct": [
+   "Signature-based"
+  ],
+  "wrong": [
+   "Anomaly-based",
+   "Behavior baselining",
+   "Honeypot-based"
+  ],
+  "ex": "Signature detection matches known patterns."
+ },
+ {
+  "q": "An IDS alerts when a server suddenly sends 50 times more traffic than its normal baseline.\nWhich detection method triggered the alert?",
+  "correct": [
+   "Anomaly-based"
+  ],
+  "wrong": [
+   "Signature-based",
+   "Port-based",
+   "MAC-based"
+  ],
+  "ex": "Anomaly detection compares behavior to a baseline."
+ },
+ {
+  "q": "Which of the following is a drawback of anomaly-based detection?",
+  "correct": [
+   "More false positives"
+  ],
+  "wrong": [
+   "Can't find unknown threats",
+   "Needs no baseline",
+   "Never alerts at all"
+  ],
+  "ex": "Normal changes can look abnormal."
+ },
+ {
+  "q": "A firewall tracks the state of each connection and automatically allows return traffic for sessions started inside.\nWhich type of firewall is this?",
+  "correct": [
+   "Stateful"
+  ],
+  "wrong": [
+   "Stateless",
+   "Packet repeater",
+   "Passive tap"
+  ],
+  "ex": "Stateful firewalls keep a connection table."
+ },
+ {
+  "q": "Which of the following statements BEST describes a stateless firewall?",
+  "correct": [
+   "It evaluates each packet on its own against the rule set."
+  ],
+  "wrong": [
+   "It tracks every connection session and allows return traffic.",
+   "It inspects application content such as URLs and file types.",
+   "It learns MAC addresses and builds a forwarding table."
+  ],
+  "ex": "Stateless filters evaluate each packet independently."
+ },
+ {
+  "q": "A security architect is placing appliances in a network design.\nWhich devices are typically placed at the network perimeter? (Choose two.)",
+  "correct": [
+   "Firewall",
+   "IPS"
+  ],
+  "wrong": [
+   "NAS",
+   "Access switch",
+   "Wireless controller"
+  ],
+  "ex": "Firewalls and IPS protect the edge."
+ },
+ {
+  "q": "A company runs a public website on servers in its data center and wants SSL offloading and caching in front of them.\nWhich of the following BEST meets this need?",
+  "correct": [
+   "Reverse proxy"
+  ],
+  "wrong": [
+   "Forward proxy",
+   "Hub",
+   "NAS"
+  ],
+  "ex": "Reverse proxies terminate TLS and cache for servers."
+ },
+ {
+  "q": "Which of the following statements BEST describes SSL/TLS offloading?",
+  "correct": [
+   "An appliance decrypts TLS traffic so the back-end servers do not have to."
+  ],
+  "wrong": [
+   "A switch encrypts Ethernet frames before forwarding them to servers.",
+   "A hub routes TLS sessions to the correct web server on the LAN.",
+   "A NAS stores every private key so servers never handle certificates."
+  ],
+  "ex": "The load balancer or proxy handles encryption work for servers."
+ },
+ {
+  "q": "A network has slow file access because every server writes backups to the same NAS over a busy LAN.\nWhich of the following would MOST improve performance?",
+  "correct": [
+   "A dedicated storage network for the backup traffic"
+  ],
+  "wrong": [
+   "More wireless APs",
+   "A forward web proxy",
+   "A hidden SSID"
+  ],
+  "ex": "Separating storage traffic reduces contention."
+ },
+ {
+  "q": "Which of the following is MOST commonly used to connect a SAN at high speed?",
+  "correct": [
+   "Fibre Channel"
+  ],
+  "wrong": [
+   "RJ11 telephone cable",
+   "Bluetooth links",
+   "Coaxial TV cable"
+  ],
+  "ex": "Fibre Channel is a dedicated SAN protocol."
+ },
+ {
+  "q": "An organization wants one device to provide routing, firewall, VPN, and IPS at a small branch.\nWhich of the following is MOST appropriate?",
+  "correct": [
+   "UTM appliance"
+  ],
+  "wrong": [
+   "Unmanaged switch",
+   "Passive hub",
+   "Standalone NAS"
+  ],
+  "ex": "Unified threat management combines several security functions."
+ },
+ {
+  "q": "Which of the following describes a \"next-generation firewall\"?",
+  "correct": [
+   "App-aware filtering"
+  ],
+  "wrong": [
+   "Hub with filtering",
+   "Router with no rules",
+   "Switch with Wi-Fi"
+  ],
+  "ex": "NGFWs add application awareness and IPS."
+ },
+ {
+  "q": "A wireless network uses lightweight APs that forward traffic and configuration through a central device.\nWhich of the following BEST describes the central device?",
+  "correct": [
+   "WLC"
+  ],
+  "wrong": [
+   "NAS",
+   "IDS",
+   "CDN"
+  ],
+  "ex": "Lightweight APs depend on a wireless LAN controller."
+ },
+ {
+  "q": "Which of the following statements BEST describes autonomous APs?",
+  "correct": [
+   "Each autonomous AP is configured and managed individually."
+  ],
+  "wrong": [
+   "Autonomous APs require a wireless LAN controller to operate.",
+   "Autonomous APs cannot broadcast any SSID to wireless clients.",
+   "Autonomous APs route traffic between two internet service providers."
+  ],
+  "ex": "Autonomous APs work standalone."
+ },
+ {
+  "q": "A network engineer must connect two buildings' LANs and route between their separate subnets.\nWhich of the following devices is needed?",
+  "correct": [
+   "Router"
+  ],
+  "wrong": [
+   "Hub",
+   "Bridge",
+   "Repeater"
+  ],
+  "ex": "Separate subnets require routing."
+ },
+ {
+  "q": "Which of the following appliances is MOST likely to use health probes?",
+  "correct": [
+   "Load balancer"
+  ],
+  "wrong": [
+   "Patch panel",
+   "Ethernet hub",
+   "Signal repeater"
+  ],
+  "ex": "Load balancers probe servers to check availability."
+ },
+ {
+  "q": "One of four servers behind a load balancer fails its health check.\nWhich of the following will the load balancer do?",
+  "correct": [
+   "Stop sending new requests to that server until it passes again"
+  ],
+  "wrong": [
+   "Send it more traffic to test it",
+   "Reboot the server automatically",
+   "Change the server's IP address"
+  ],
+  "ex": "Unhealthy servers are removed from the pool."
+ },
+ {
+  "q": "Which of the following load-balancing methods sends each new request to the next server in order?",
+  "correct": [
+   "Round robin"
+  ],
+  "wrong": [
+   "Least connections",
+   "Source hash",
+   "Weighted random"
+  ],
+  "ex": "Round robin rotates through servers."
+ },
+ {
+  "q": "Some servers in a pool are more powerful, and the administrator wants them to receive more traffic.\nWhich load-balancing method fits BEST?",
+  "correct": [
+   "Weighted round robin"
+  ],
+  "wrong": [
+   "Plain round robin",
+   "Single server only",
+   "Random MAC selection"
+  ],
+  "ex": "Weights send more traffic to stronger servers."
+ },
+ {
+  "q": "Which of the following devices operate at Layer 2? (Choose two.)",
+  "correct": [
+   "Switch",
+   "Bridge"
+  ],
+  "wrong": [
+   "Router",
+   "Firewall",
+   "Proxy"
+  ],
+  "ex": "Switches and bridges forward frames."
+ },
+ {
+  "q": "A company places an IDS sensor on a network tap between the firewall and core switch.\nWhich of the following BEST describes the deployment?",
+  "correct": [
+   "The IDS monitors a copy of traffic out-of-band and cannot block it."
+  ],
+  "wrong": [
+   "The IDS blocks malicious traffic inline before it reaches the switch.",
+   "The IDS actively routes packets between the firewall and the switch.",
+   "The IDS relays DHCP requests from the switch to the server."
+  ],
+  "ex": "Taps provide copies of traffic for passive monitoring."
+ },
+ {
+  "q": "Which of the following is a risk of an inline IPS?",
+  "correct": [
+   "It can block legitimate traffic after a false positive."
+  ],
+  "wrong": [
+   "It cannot see any of the traffic passing through it.",
+   "It never needs signature updates or maintenance.",
+   "It never generates any alerts for administrators."
+  ],
+  "ex": "False positives inline can disrupt users."
+ },
+ {
+  "q": "An inline IPS starts blocking a critical business application after a signature update.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "False positive"
+  ],
+  "wrong": [
+   "False negative",
+   "Cable failure",
+   "DNS failure"
+  ],
+  "ex": "Legitimate traffic incorrectly flagged is a false positive."
+ },
+ {
+  "q": "Which of the following describes a false negative in an IDS?",
+  "correct": [
+   "A missed real attack"
+  ],
+  "wrong": [
+   "An alert on normal traffic",
+   "A blocked good user",
+   "Too much logging"
+  ],
+  "ex": "A false negative fails to detect malicious traffic."
+ },
+ {
+  "q": "A firewall administrator wants to block all inbound traffic except HTTPS to a web server.\nWhich of the following should be the LAST rule in the ACL?",
+  "correct": [
+   "Implicit deny all"
+  ],
+  "wrong": [
+   "Permit all traffic",
+   "Permit all UDP",
+   "Permit all ICMP"
+  ],
+  "ex": "Firewalls typically end with deny any."
+ },
+ {
+  "q": "Which of the following appliances provides centralized storage that appears as a local disk to servers?",
+  "correct": [
+   "A SAN"
+  ],
+  "wrong": [
+   "A NAS",
+   "A proxy",
+   "An AP"
+  ],
+  "ex": "SAN LUNs appear as local block devices."
+ },
+ {
+  "q": "A network technician lists appliance functions.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Router – connects networks",
+   "Firewall – filters traffic"
+  ],
+  "wrong": [
+   "Switch – routes between ISPs",
+   "NAS – blocks attacks",
+   "AP – stores files"
+  ],
+  "ex": "Each appliance has a distinct role."
+ },
+ {
+  "q": "A company wants employees' web requests to appear to come from a single IP and be logged for compliance.\nWhich of the following should be used?",
+  "correct": [
+   "Forward proxy"
+  ],
+  "wrong": [
+   "Reverse proxy",
+   "SAN array",
+   "Hub"
+  ],
+  "ex": "Forward proxies centralize outbound requests."
+ },
+ {
+  "q": "Which of the following BEST describes a firewall's role?",
+  "correct": [
+   "Enforce traffic policy"
+  ],
+  "wrong": [
+   "Store user files centrally",
+   "Extend Wi-Fi coverage range",
+   "Regenerate weak signals"
+  ],
+  "ex": "Firewalls permit or deny based on policy."
+ },
+ {
+  "q": "A branch office needs to replace a failed device. The old device connected users' PCs together and also forwarded their traffic to other subnets.\nWhich of the following could replace it? (Choose two.)",
+  "correct": [
+   "A Layer 3 switch",
+   "A switch plus a router"
+  ],
+  "wrong": [
+   "A hub plus a repeater",
+   "An unmanaged hub only",
+   "A media converter only"
+  ],
+  "ex": "Both a multilayer switch or a switch with a router provide switching and routing."
+ }
+]

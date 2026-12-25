@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following ports does a DHCP server listen on?",
+  "correct": [
+   "UDP 67"
+  ],
+  "wrong": [
+   "UDP 68",
+   "TCP 67",
+   "UDP 69"
+  ],
+  "ex": "DHCP servers listen on UDP 67; clients use UDP 68."
+ },
+ {
+  "q": "Which of the following ports does a DHCP client use?",
+  "correct": [
+   "UDP 68"
+  ],
+  "wrong": [
+   "UDP 67",
+   "TCP 68",
+   "UDP 53"
+  ],
+  "ex": "Clients send from and receive on UDP 68."
+ },
+ {
+  "q": "A firewall administrator must allow DHCP between a client VLAN and a DHCP server.\nWhich of the following ports are involved? (Choose two.)",
+  "correct": [
+   "UDP 67",
+   "UDP 68"
+  ],
+  "wrong": [
+   "TCP 67",
+   "UDP 69",
+   "TCP 53"
+  ],
+  "ex": "DHCP uses UDP 67 (server) and UDP 68 (client)."
+ },
+ {
+  "q": "Which of the following is the correct order of the DHCP lease process?",
+  "correct": [
+   "Discover, Offer, Request, Ack"
+  ],
+  "wrong": [
+   "Request, Offer, Discover, Ack",
+   "Offer, Discover, Ack, Request",
+   "Discover, Request, Offer, Ack"
+  ],
+  "ex": "DORA: Discover, Offer, Request, Acknowledge."
+ },
+ {
+  "q": "Which of the following DHCP messages is sent by the client as a broadcast to find servers?",
+  "correct": [
+   "Discover"
+  ],
+  "wrong": [
+   "DHCPOFFER message",
+   "DHCPACK message",
+   "DHCPREQUEST message"
+  ],
+  "ex": "The client broadcasts a Discover to locate servers."
+ },
+ {
+  "q": "Which of the following DHCP messages does the server send to confirm a lease?",
+  "correct": [
+   "DHCPACK"
+  ],
+  "wrong": [
+   "DHCPDISCOVER",
+   "DHCPREQUEST",
+   "DHCPRELEASE"
+  ],
+  "ex": "The Acknowledgment finalizes the lease."
+ },
+ {
+  "q": "A Windows PC shows an IP address of 169.254.23.10 and cannot reach the network.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The PC sent DHCP requests but never received a response from a server."
+  ],
+  "wrong": [
+   "A duplicate static IP address was configured on the PC.",
+   "The DNS server address on the PC is set incorrectly.",
+   "The PC's default gateway entry points to the wrong router."
+  ],
+  "ex": "APIPA addresses mean the client couldn't reach a DHCP server."
+ },
+ {
+  "q": "Clients on a new VLAN don't receive DHCP addresses. The DHCP server is on a different subnet, and other VLANs work.\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "DHCP relay (ip helper)"
+  ],
+  "wrong": [
+   "Second DNS server",
+   "Default route on server",
+   "Spanning tree on VLAN"
+  ],
+  "ex": "Broadcasts don't cross routers; a relay forwards them to the server."
+ },
+ {
+  "q": "Which of the following statements BEST describes a DHCP relay agent?",
+  "correct": [
+   "It forwards DHCP broadcasts from one subnet to a DHCP server on another."
+  ],
+  "wrong": [
+   "It assigns static IP addresses to hosts that cannot use DHCP.",
+   "It blocks DHCP offers that come from rogue DHCP servers.",
+   "It reserves specific addresses for hosts based on their MAC."
+  ],
+  "ex": "Relays convert client broadcasts into unicasts to a remote server."
+ },
+ {
+  "q": "Which of the following Cisco commands configures a DHCP relay on a VLAN interface?",
+  "correct": [
+   "ip helper-address"
+  ],
+  "wrong": [
+   "ip dhcp snooping",
+   "ip name-server",
+   "ip default-gateway"
+  ],
+  "ex": "ip helper-address forwards DHCP broadcasts."
+ },
+ {
+  "q": "A DHCP scope is configured for a subnet.\nWhich of the following options are commonly provided to clients? (Choose two.)",
+  "correct": [
+   "Default gateway",
+   "DNS servers"
+  ],
+  "wrong": [
+   "MAC address",
+   "Switch port number",
+   "VLAN trunk mode"
+  ],
+  "ex": "DHCP options include router (option 3) and DNS servers (option 6)."
+ },
+ {
+  "q": "Which DHCP option provides the default gateway?",
+  "correct": [
+   "Option 3"
+  ],
+  "wrong": [
+   "Option 6",
+   "Option 66",
+   "Option 43"
+  ],
+  "ex": "Option 3 is the router (gateway)."
+ },
+ {
+  "q": "Which DHCP option is commonly used to point VoIP phones or PXE clients to a TFTP server?",
+  "correct": [
+   "Option 66"
+  ],
+  "wrong": [
+   "Option 3",
+   "Option 6",
+   "Option 15"
+  ],
+  "ex": "Option 66 provides the TFTP server name."
+ },
+ {
+  "q": "New IP phones get addresses but fail to download their configuration from a TFTP server.\nWhich DHCP setting should be checked?",
+  "correct": [
+   "Option 66/150"
+  ],
+  "wrong": [
+   "Option 3",
+   "Lease time",
+   "Exclusion range"
+  ],
+  "ex": "Phones learn the TFTP server via option 66 or 150."
+ },
+ {
+  "q": "Which of the following describes a DHCP reservation?",
+  "correct": [
+   "Fixed IP for a MAC"
+  ],
+  "wrong": [
+   "Excluded address range",
+   "Temporary lease extension",
+   "Relay to another server"
+  ],
+  "ex": "A reservation always gives a specific client the same IP."
+ },
+ {
+  "q": "A network printer must always receive the same IP address but administrators want to manage it centrally through DHCP.\nWhich of the following is BEST?",
+  "correct": [
+   "DHCP reservation"
+  ],
+  "wrong": [
+   "Short lease time",
+   "Exclusion range",
+   "APIPA address"
+  ],
+  "ex": "Reservations tie a MAC to an IP."
+ },
+ {
+  "q": "Which of the following statements BEST describes a DHCP exclusion range?",
+  "correct": [
+   "It is a set of addresses inside the scope that the server will not hand out."
+  ],
+  "wrong": [
+   "It is a set of addresses reserved for specific client MAC addresses.",
+   "It is a set of addresses assigned only to DHCP relay agents.",
+   "It is a set of addresses that clients use for APIPA."
+  ],
+  "ex": "Exclusions prevent the server from assigning certain addresses (e.g., static devices)."
+ },
+ {
+  "q": "Users report IP conflicts with a statically addressed server at 192.168.1.10, which is inside the DHCP scope.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Exclude .10 from the scope"
+  ],
+  "wrong": [
+   "Shorten the scope lease time",
+   "Add a second DHCP server",
+   "Disable the DHCP relay agent"
+  ],
+  "ex": "Exclude statically assigned IPs from the pool."
+ },
+ {
+  "q": "A technician troubleshoots a client that has a valid IP but can't reach other subnets.\nWhich DHCP settings should be verified? (Choose two.)",
+  "correct": [
+   "Default gateway option",
+   "Subnet mask"
+  ],
+  "wrong": [
+   "Lease start and end time",
+   "DHCP server listening port",
+   "Client's UDP source port"
+  ],
+  "ex": "Wrong gateway or mask breaks off-subnet communication."
+ },
+ {
+  "q": "Which of the following describes DHCP lease time?",
+  "correct": [
+   "How long an IP is valid"
+  ],
+  "wrong": [
+   "Time to reach the server",
+   "Time to resolve DNS",
+   "Time to boot the PC"
+  ],
+  "ex": "Leases expire and must be renewed."
+ },
+ {
+  "q": "At which point does a DHCP client normally first attempt to renew its lease?",
+  "correct": [
+   "50% of lease time"
+  ],
+  "wrong": [
+   "10% of lease time",
+   "87.5% only",
+   "After expiration"
+  ],
+  "ex": "T1 renewal occurs at 50%; rebinding at 87.5%."
+ },
+ {
+  "q": "A coffee shop's guest Wi-Fi runs out of IP addresses during busy hours because leases last 8 days.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Shorten the lease time"
+  ],
+  "wrong": [
+   "Lengthen the lease time",
+   "Add DNS servers",
+   "Use static IPs"
+  ],
+  "ex": "Short leases recycle addresses from departed guests."
+ },
+ {
+  "q": "Users in a subnet randomly receive incorrect gateway settings. A packet capture shows DHCP offers from two different servers.\nWhich of the following is MOST likely present?",
+  "correct": [
+   "An unauthorized (rogue) DHCP server is answering clients."
+  ],
+  "wrong": [
+   "A DHCP relay agent is forwarding requests.",
+   "A reservation on the server has expired.",
+   "The scope is missing the DNS server option."
+  ],
+  "ex": "An unauthorized DHCP server is handing out bad settings."
+ },
+ {
+  "q": "Which switch security feature blocks DHCP offers from untrusted ports?",
+  "correct": [
+   "DHCP snooping"
+  ],
+  "wrong": [
+   "Port mirroring",
+   "Spanning tree",
+   "LACP"
+  ],
+  "ex": "DHCP snooping allows server messages only on trusted ports."
+ },
+ {
+  "q": "A network engineer configures DHCP snooping.\nWhich of the following should be set? (Choose two.)",
+  "correct": [
+   "Uplinks as trusted",
+   "Access ports untrusted"
+  ],
+  "wrong": [
+   "All ports set as trusted",
+   "Disable snooping on user VLANs",
+   "Uplinks set as untrusted"
+  ],
+  "ex": "Only ports toward legitimate servers should be trusted."
+ },
+ {
+  "q": "An attacker floods a DHCP server with requests using spoofed MAC addresses until the pool is exhausted.\nWhich of the following attacks is this?",
+  "correct": [
+   "DHCP starvation"
+  ],
+  "wrong": [
+   "Rogue DHCP server",
+   "ARP spoofing",
+   "VLAN hopping"
+  ],
+  "ex": "Starvation exhausts the address pool."
+ },
+ {
+  "q": "Which of the following transport protocol does DHCP use?",
+  "correct": [
+   "UDP"
+  ],
+  "wrong": [
+   "TCP segments",
+   "ICMP messages",
+   "GRE tunnels"
+  ],
+  "ex": "DHCP runs over UDP."
+ },
+ {
+  "q": "Which of the following Windows commands requests a new DHCP lease?",
+  "correct": [
+   "ipconfig /renew"
+  ],
+  "wrong": [
+   "ipconfig /flushdns",
+   "ipconfig /registerdns",
+   "ipconfig /displaydns"
+  ],
+  "ex": "ipconfig /renew requests a lease; /release gives one up."
+ },
+ {
+  "q": "After changing a PC's VLAN, the user still has an IP from the old subnet.\nWhich of the following should the technician do FIRST?",
+  "correct": [
+   "Release and renew the IP"
+  ],
+  "wrong": [
+   "Flush the DNS resolver cache",
+   "Reboot the access switch",
+   "Add a static route on the PC"
+  ],
+  "ex": "Renewing gets an address from the new subnet."
+ },
+ {
+  "q": "Which of the following statements BEST describes DHCP failover?",
+  "correct": [
+   "Two DHCP servers share lease information so either can serve the scope."
+  ],
+  "wrong": [
+   "One DHCP server hands out addresses from two separate scopes.",
+   "A relay agent forwards requests from remote subnets to one server.",
+   "Servers are given static IPs so they never request a lease."
+  ],
+  "ex": "Failover pairs provide redundancy."
+ },
+ {
+  "q": "The only DHCP server fails, and users who reboot can't get addresses.\nWhich of the following would have prevented this?",
+  "correct": [
+   "DHCP failover partner"
+  ],
+  "wrong": [
+   "A longer lease time on scope",
+   "More exclusion ranges",
+   "A DHCP relay on each VLAN"
+  ],
+  "ex": "A failover server continues issuing leases."
+ },
+ {
+  "q": "An administrator designs redundant DHCP.\nWhich approaches are valid? (Choose two.)",
+  "correct": [
+   "Failover pair",
+   "Split scope 80/20"
+  ],
+  "wrong": [
+   "Two servers, same scope, no sync",
+   "One server with APIPA",
+   "Static IPs only"
+  ],
+  "ex": "Failover or split scopes avoid conflicts and outages."
+ },
+ {
+  "q": "Which of the following statements BEST describes an 80/20 split scope?",
+  "correct": [
+   "Two servers serve one pool, with 80% of addresses on one and 20% on the other."
+  ],
+  "wrong": [
+   "One server serves two separate pools of addresses for two VLANs.",
+   "Eighty percent of the pool is kept for statically assigned devices.",
+   "Twenty percent of the pool is reserved only for relay agents."
+  ],
+  "ex": "One server handles 80% of addresses and the other 20%."
+ },
+ {
+  "q": "Which of the following statements BEST describes a DHCP scope?",
+  "correct": [
+   "It is the range of IP addresses and options a server can assign on a subnet."
+  ],
+  "wrong": [
+   "It is the list of MAC addresses that have reservations on the server.",
+   "It is the set of addresses that are excluded from assignment.",
+   "It is the list of relay agents that forward requests to the server."
+  ],
+  "ex": "A scope is the pool and settings for a subnet."
+ },
+ {
+  "q": "A DHCP server's scope for 10.10.20.0/24 shows 100% utilization.\nWhich of the following will new clients MOST likely experience?",
+  "correct": [
+   "No address assigned"
+  ],
+  "wrong": [
+   "Duplicate MAC errors",
+   "Slower DNS lookups",
+   "Higher link speeds"
+  ],
+  "ex": "With no free leases, clients fall back to APIPA."
+ },
+ {
+  "q": "Which of the following DHCP messages does a client send to give up its lease?",
+  "correct": [
+   "DHCPRELEASE"
+  ],
+  "wrong": [
+   "DHCPDISCOVER",
+   "DHCPOFFER",
+   "DHCPNAK"
+  ],
+  "ex": "Release returns the address to the pool."
+ },
+ {
+  "q": "Which of the following DHCP messages indicates the server refuses a client's request?",
+  "correct": [
+   "DHCPNAK"
+  ],
+  "wrong": [
+   "DHCPACK",
+   "DHCPOFFER",
+   "DHCPINFORM"
+  ],
+  "ex": "A NAK tells the client its request is invalid (e.g., wrong subnet)."
+ },
+ {
+  "q": "A laptop moved from one office to another requests its old IP and receives a DHCPNAK.\nWhich of the following happens NEXT?",
+  "correct": [
+   "The server sends a NAK, and the client restarts the DORA process."
+  ],
+  "wrong": [
+   "The client keeps its old IP address",
+   "The client switches to a static IP",
+   "The client stops all networking"
+  ],
+  "ex": "After a NAK the client begins a new Discover."
+ },
+ {
+  "q": "A student matches DHCP terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Discover – broadcast",
+   "Ack – lease confirmed"
+  ],
+  "wrong": [
+   "Offer – client message",
+   "Release – server message",
+   "Request – server reply"
+  ],
+  "ex": "Discover is a client broadcast; Ack confirms the lease."
+ },
+ {
+  "q": "A DHCP relay is configured, but clients on remote VLANs still fail to get addresses. The server has no scope for those subnets.\nWhich of the following should be done?",
+  "correct": [
+   "Create scopes for subnets"
+  ],
+  "wrong": [
+   "Remove the relay from the VLAN",
+   "Shorten the lease time",
+   "Disable DHCP snooping"
+  ],
+  "ex": "The server needs a scope matching each relayed subnet."
+ },
+ {
+  "q": "Which of the following does the DHCP server use to determine which scope to assign for relayed requests?",
+  "correct": [
+   "Relay's giaddr field"
+  ],
+  "wrong": [
+   "Client's MAC address",
+   "Client's hostname",
+   "DNS suffix"
+  ],
+  "ex": "The gateway address (giaddr) identifies the client's subnet."
+ },
+ {
+  "q": "Which of the following protocols provides automatic addressing for IPv6 without DHCP?",
+  "correct": [
+   "SLAAC"
+  ],
+  "wrong": [
+   "APIPA addressing",
+   "BOOTP requests",
+   "ARP probes"
+  ],
+  "ex": "Stateless address autoconfiguration (SLAAC) builds IPv6 addresses."
+ },
+ {
+  "q": "An IPv6 network needs clients to receive DNS servers and track address assignments centrally.\nWhich of the following should be used?",
+  "correct": [
+   "Stateful DHCPv6"
+  ],
+  "wrong": [
+   "SLAAC only",
+   "APIPA addressing",
+   "Stateless DHCPv6"
+  ],
+  "ex": "Stateful DHCPv6 assigns and tracks addresses."
+ },
+ {
+  "q": "A firewall rule set for a DHCP relay must allow traffic to a central server.\nWhich of the following are needed? (Choose two.)",
+  "correct": [
+   "UDP 67 to server",
+   "UDP 67 from relay"
+  ],
+  "wrong": [
+   "TCP 67 to the server",
+   "UDP 69 to the server",
+   "TCP 68 back to the relay"
+  ],
+  "ex": "Relays send and receive on UDP 67 to/from the server."
+ },
+ {
+  "q": "A newly connected server has a static IP, but the DHCP server later assigns that same IP to a laptop.\nWhich of the following is the BEST long-term fix?",
+  "correct": [
+   "Exclude or reserve that server's IP address in the scope."
+  ],
+  "wrong": [
+   "Shorten all scope lease times",
+   "Add a second DNS server",
+   "Restart the DHCP service"
+  ],
+  "ex": "Keep static addresses out of the dynamic pool."
+ },
+ {
+  "q": "Which of the following does a DHCP server use to detect conflicts before offering an address?",
+  "correct": [
+   "Ping/ARP check"
+  ],
+  "wrong": [
+   "DNS lookup of the address",
+   "Option 82 relay check",
+   "Gratuitous ARP from relay"
+  ],
+  "ex": "Servers can ping or ARP to see if an IP is already in use."
+ },
+ {
+  "q": "Which protocol preceded DHCP and also used UDP 67/68?",
+  "correct": [
+   "BOOTP"
+  ],
+  "wrong": [
+   "TFTP",
+   "DHCPv6",
+   "RARP"
+  ],
+  "ex": "DHCP evolved from BOOTP."
+ },
+ {
+  "q": "A network technician sees APIPA addresses on several PCs in one VLAN.\nWhich of the following are LIKELY causes? (Choose two.)",
+  "correct": [
+   "DHCP scope exhausted",
+   "Relay misconfigured"
+  ],
+  "wrong": [
+   "DNS server offline",
+   "Default gateway wrong",
+   "NTP drift"
+  ],
+  "ex": "Clients didn't get leases from DHCP."
+ },
+ {
+  "q": "PXE boot clients fail to find a boot file after receiving an IP address.\nWhich DHCP options should be checked?",
+  "correct": [
+   "66 and 67"
+  ],
+  "wrong": [
+   "3 and 6",
+   "15 and 44",
+   "51 and 58"
+  ],
+  "ex": "Option 66 is the TFTP server; 67 is the boot filename."
+ },
+ {
+  "q": "Which of the following describes DHCP option 67?",
+  "correct": [
+   "Boot file name"
+  ],
+  "wrong": [
+   "DNS server",
+   "Default router",
+   "Domain name"
+  ],
+  "ex": "Option 67 tells PXE clients which file to download."
+ }
+]

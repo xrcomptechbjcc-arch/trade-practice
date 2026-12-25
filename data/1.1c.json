@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following is the PDU at Layer 3 of the OSI model?",
+  "correct": [
+   "A packet"
+  ],
+  "wrong": [
+   "A frame",
+   "A segment",
+   "A bit"
+  ],
+  "ex": "The Network layer handles packets."
+ },
+ {
+  "q": "A user on 10.1.1.0/24 can reach local file shares but cannot reach any server on 10.2.2.0/24. Other users on the same subnet can reach both.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The workstation has the wrong default gateway configured."
+  ],
+  "wrong": [
+   "A switch port on the access switch has failed.",
+   "The patch cable between the PC and wall jack is bad.",
+   "The TLS certificate on the file server has expired."
+  ],
+  "ex": "Local works but remote fails, pointing to the Layer 3 gateway setting."
+ },
+ {
+  "q": "Which of the following devices makes forwarding decisions based on IP addresses?",
+  "correct": [
+   "Router"
+  ],
+  "wrong": [
+   "Hub",
+   "Layer 2 switch",
+   "Media converter"
+  ],
+  "ex": "Routers operate at Layer 3."
+ },
+ {
+  "q": "An instructor asks which protocols operate at the Network layer.\nWhich of the following are Layer 3 protocols? (Choose two.)",
+  "correct": [
+   "IP",
+   "ICMP"
+  ],
+  "wrong": [
+   "TCP",
+   "UDP",
+   "Ethernet"
+  ],
+  "ex": "IP and ICMP are Network layer protocols; TCP and UDP are Layer 4."
+ },
+ {
+  "q": "A traceroute from a branch office stops responding after the third hop, at the ISP's edge router.\nWhich OSI layer is this tool primarily testing?",
+  "correct": [
+   "Network"
+  ],
+  "wrong": [
+   "Data link",
+   "Session",
+   "Presentation"
+  ],
+  "ex": "Traceroute tests Layer 3 paths using TTL and ICMP."
+ },
+ {
+  "q": "Which of the following fields prevents packets from looping forever?",
+  "correct": [
+   "TTL"
+  ],
+  "wrong": [
+   "FCS",
+   "MSS",
+   "SYN"
+  ],
+  "ex": "Each router decrements Time to Live; packets at 0 are dropped."
+ },
+ {
+  "q": "A packet capture shows ICMP \"Time Exceeded\" messages returning from a router in the path.\nWhich of the following does this indicate?",
+  "correct": [
+   "The packet's TTL reached zero before it got to the destination."
+  ],
+  "wrong": [
+   "The DNS lookup for the destination name failed.",
+   "The frame was discarded because of a bad CRC.",
+   "The receiving host closed its TCP window."
+  ],
+  "ex": "Routers send Time Exceeded when TTL expires."
+ },
+ {
+  "q": "Which of the following statements BEST describes the main job of Layer 3?",
+  "correct": [
+   "It provides logical addressing and selects paths between networks."
+  ],
+  "wrong": [
+   "It converts bits into electrical signals on copper media.",
+   "It builds frames and delivers them using MAC addresses.",
+   "It guarantees reliable delivery using acknowledgments."
+  ],
+  "ex": "The Network layer moves packets between networks."
+ },
+ {
+  "q": "Hosts in VLAN 10 and VLAN 20 on the same switch must communicate.\nWhich of the following is required?",
+  "correct": [
+   "Inter-VLAN routing"
+  ],
+  "wrong": [
+   "A larger MAC table",
+   "Spanning tree on all ports",
+   "A second hub on each VLAN"
+  ],
+  "ex": "Traffic between VLANs needs a Layer 3 device or SVI."
+ },
+ {
+  "q": "Which of the following separates broadcast domains?",
+  "correct": [
+   "Router"
+  ],
+  "wrong": [
+   "Hub",
+   "Repeater",
+   "Unmanaged switch"
+  ],
+  "ex": "Routers do not forward broadcasts by default."
+ },
+ {
+  "q": "A packet must be sent over a link with a smaller MTU than the packet size, and the Don't Fragment bit is not set.\nWhich of the following will the router do?",
+  "correct": [
+   "Fragment the packet"
+  ],
+  "wrong": [
+   "Drop it with no message",
+   "Forward it unchanged",
+   "Convert it to a frame only"
+  ],
+  "ex": "IPv4 routers can fragment when DF is not set."
+ },
+ {
+  "q": "Which of the following Layer 3 protocols are routing protocols? (Choose two.)",
+  "correct": [
+   "OSPF",
+   "BGP"
+  ],
+  "wrong": [
+   "ARP",
+   "SMTP",
+   "DHCP"
+  ],
+  "ex": "OSPF and BGP exchange routes between routers."
+ },
+ {
+  "q": "A technician runs \"route print\" and sees no 0.0.0.0 entry on a workstation.\nWhich of the following symptoms will the user MOST likely have?",
+  "correct": [
+   "The user will be unable to reach any remote networks, including the internet."
+  ],
+  "wrong": [
+   "The NIC will show no link light at all.",
+   "The user will lose access to local file shares.",
+   "The NIC will report no MAC address."
+  ],
+  "ex": "Without a default route, remote networks are unreachable."
+ },
+ {
+  "q": "Which of the following addresses are Layer 3 addresses? (Choose two.)",
+  "correct": [
+   "172.16.5.4",
+   "2001:db8::5"
+  ],
+  "wrong": [
+   "00:1A:2B:3C:4D:5E",
+   "Port 443",
+   "www.example.com"
+  ],
+  "ex": "IPv4 and IPv6 addresses are logical Layer 3 addresses."
+ },
+ {
+  "q": "A firewall rule blocks all ICMP. Users report they can browse websites, but technicians can no longer ping servers.\nWhich OSI layer protocol was blocked?",
+  "correct": [
+   "Layer 3 ICMP"
+  ],
+  "wrong": [
+   "Layer 2 ARP",
+   "Layer 4 TCP",
+   "Layer 7 HTTP"
+  ],
+  "ex": "ICMP is a Network layer protocol used by ping."
+ },
+ {
+  "q": "Which of the following does a router use to choose a path?",
+  "correct": [
+   "Routing table"
+  ],
+  "wrong": [
+   "MAC address table",
+   "ARP cache only",
+   "DNS zone file"
+  ],
+  "ex": "Routers look up destination networks in their routing tables."
+ },
+ {
+  "q": "A router has two routes to 10.5.0.0: one /16 and one /24. A packet is destined for 10.5.3.7.\nWhich route will the router use?",
+  "correct": [
+   "The /24 route, because it is the longest prefix match"
+  ],
+  "wrong": [
+   "The /16 route",
+   "Both routes equally",
+   "Neither route at all"
+  ],
+  "ex": "The longest prefix match wins."
+ },
+ {
+  "q": "Which of the following devices operates at Layer 3? (Choose two.)",
+  "correct": [
+   "Router",
+   "L3 switch"
+  ],
+  "wrong": [
+   "Hub",
+   "Bridge",
+   "Layer 2 access switch"
+  ],
+  "ex": "Routers and multilayer switches route packets."
+ },
+ {
+  "q": "A network engineer configures an SVI on a core switch so it can route between VLANs.\nWhich type of device is the core switch acting as?",
+  "correct": [
+   "Layer 3 switch"
+  ],
+  "wrong": [
+   "Unmanaged hub",
+   "Media converter",
+   "Wireless bridge"
+  ],
+  "ex": "SVIs provide routing on multilayer switches."
+ },
+ {
+  "q": "Which of the following is added at Layer 3 during encapsulation?",
+  "correct": [
+   "IP header"
+  ],
+  "wrong": [
+   "MAC header",
+   "TCP header",
+   "HTTP header"
+  ],
+  "ex": "The Network layer adds the IP header."
+ },
+ {
+  "q": "A host receives a packet with TTL 1. It must forward the packet to another network.\nWhich of the following happens?",
+  "correct": [
+   "Packet is dropped"
+  ],
+  "wrong": [
+   "TTL resets to 64",
+   "Packet is broadcast",
+   "TTL is ignored"
+  ],
+  "ex": "Routers decrement TTL; a packet reaching 0 is discarded."
+ },
+ {
+  "q": "Which of the following protocols reports Layer 3 errors back to a sender?",
+  "correct": [
+   "ICMP"
+  ],
+  "wrong": [
+   "ARP",
+   "STP",
+   "LLDP"
+  ],
+  "ex": "ICMP carries error and diagnostic messages."
+ },
+ {
+  "q": "A technician pings a server and receives \"Destination host unreachable\" from the local router.\nWhich of the following does this indicate?",
+  "correct": [
+   "No route or no reply"
+  ],
+  "wrong": [
+   "A bad cable pinout",
+   "A DNS server failure",
+   "A TLS handshake error"
+  ],
+  "ex": "The router cannot deliver the packet to the destination."
+ },
+ {
+  "q": "Which of the following Layer 3 technologies translates private addresses to public ones?",
+  "correct": [
+   "NAT"
+  ],
+  "wrong": [
+   "ARP",
+   "STP",
+   "CDP"
+  ],
+  "ex": "Network Address Translation rewrites IP addresses."
+ },
+ {
+  "q": "Several branch offices must share routes dynamically so that a failed WAN link is bypassed automatically.\nWhich of the following should be configured?",
+  "correct": [
+   "A dynamic routing protocol such as OSPF"
+  ],
+  "wrong": [
+   "Additional static ARP entries",
+   "A larger switch MAC table",
+   "More DNS A records"
+  ],
+  "ex": "Dynamic routing protocols adapt to topology changes."
+ },
+ {
+  "q": "Which of the following BEST describes IP?",
+  "correct": [
+   "Connectionless, best effort"
+  ],
+  "wrong": [
+   "Connection-oriented, reliable",
+   "Encrypted by default",
+   "Limited to one LAN"
+  ],
+  "ex": "IP does not guarantee delivery; TCP adds reliability."
+ },
+ {
+  "q": "A technician compares a working PC and a failing PC. Both have link lights and the same VLAN, but the failing PC has 169.254.10.4.\nWhich layer is the problem at?",
+  "correct": [
+   "Network addressing"
+  ],
+  "wrong": [
+   "Physical cabling",
+   "Presentation format",
+   "Session control"
+  ],
+  "ex": "APIPA addresses indicate DHCP failure, a Layer 3 addressing issue."
+ },
+ {
+  "q": "Which of the following are Layer 3 functions? (Choose two.)",
+  "correct": [
+   "Routing",
+   "Logical addressing"
+  ],
+  "wrong": [
+   "Error-free delivery",
+   "Data compression",
+   "MAC learning"
+  ],
+  "ex": "Network layer routes and addresses packets."
+ },
+ {
+  "q": "A network has 12 routers. An administrator wants each router to learn routes without manual entries.\nWhich of the following protocols is MOST appropriate inside the company?",
+  "correct": [
+   "OSPF"
+  ],
+  "wrong": [
+   "BGP",
+   "RIPv1",
+   "STP"
+  ],
+  "ex": "OSPF is an interior gateway protocol."
+ },
+ {
+  "q": "Which of the following protocols is used between ISPs to exchange internet routes?",
+  "correct": [
+   "BGP"
+  ],
+  "wrong": [
+   "OSPF",
+   "EIGRP",
+   "RIP"
+  ],
+  "ex": "BGP is the exterior gateway protocol of the internet."
+ },
+ {
+  "q": "A router receives a broadcast from 192.168.1.0/24 destined for 255.255.255.255.\nWhich of the following does the router do?",
+  "correct": [
+   "Does not forward it"
+  ],
+  "wrong": [
+   "Forwards it to all networks",
+   "Converts it to unicast",
+   "Sends it to the ISP"
+  ],
+  "ex": "Routers block broadcasts between networks."
+ },
+ {
+  "q": "Which of the following statements BEST describes a default gateway?",
+  "correct": [
+   "It is the router a host sends traffic to when the destination is remote."
+  ],
+  "wrong": [
+   "It is the switch that forwards frames between hosts on the local LAN.",
+   "It is the server that resolves host names into IP addresses.",
+   "It is the host that stores shared files for the subnet."
+  ],
+  "ex": "Hosts send off-subnet traffic to the default gateway."
+ },
+ {
+  "q": "A PC is configured with IP 192.168.5.20/24 and gateway 192.168.6.1.\nWhich of the following is the problem?",
+  "correct": [
+   "The gateway is not on the same subnet as the PC."
+  ],
+  "wrong": [
+   "The subnet mask is too long for the network.",
+   "The IP address assigned is a public address.",
+   "No DNS server is configured on the PC."
+  ],
+  "ex": "The gateway must be on the host's local subnet."
+ },
+ {
+  "q": "Which of the following are Network layer tools? (Choose two.)",
+  "correct": [
+   "ping",
+   "traceroute"
+  ],
+  "wrong": [
+   "nslookup",
+   "telnet",
+   "cable tester"
+  ],
+  "ex": "ping and traceroute test Layer 3 reachability."
+ },
+ {
+  "q": "An engineer sees that packets between two sites take different paths each way, causing a stateful firewall to drop return traffic.\nWhich of the following describes this condition?",
+  "correct": [
+   "Asymmetric routing"
+  ],
+  "wrong": [
+   "MAC flooding",
+   "Duplex mismatch",
+   "DNS cache poisoning"
+  ],
+  "ex": "Return traffic on a different path can bypass the firewall's state table."
+ },
+ {
+  "q": "Which of the following describes an IP packet header field that identifies the upper-layer protocol?",
+  "correct": [
+   "Protocol"
+  ],
+  "wrong": [
+   "Time to live",
+   "Header length",
+   "Fragment offset"
+  ],
+  "ex": "The Protocol field shows TCP (6), UDP (17), ICMP (1), and so on."
+ },
+ {
+  "q": "A packet capture shows an IPv4 header with protocol number 17.\nWhich protocol is carried in the payload?",
+  "correct": [
+   "UDP"
+  ],
+  "wrong": [
+   "TCP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "Protocol 17 is UDP; 6 is TCP; 1 is ICMP; 47 is GRE."
+ },
+ {
+  "q": "Which of the following is the IPv6 equivalent of the IPv4 TTL field?",
+  "correct": [
+   "Hop limit"
+  ],
+  "wrong": [
+   "Flow label",
+   "Traffic class",
+   "Next header"
+  ],
+  "ex": "IPv6 uses Hop Limit."
+ },
+ {
+  "q": "Two routers advertise routes to the same network. One is learned by OSPF and one is a static route.\nWhich value decides which route the router installs?",
+  "correct": [
+   "Administrative distance"
+  ],
+  "wrong": [
+   "MAC address age",
+   "DNS TTL value",
+   "TCP window size"
+  ],
+  "ex": "Lower administrative distance is preferred between sources."
+ },
+ {
+  "q": "Which of the following are Layer 3 PDU details? (Choose two.)",
+  "correct": [
+   "Source IP",
+   "Dest IP"
+  ],
+  "wrong": [
+   "Source MAC",
+   "Source port",
+   "FCS value"
+  ],
+  "ex": "IP headers contain source and destination IP addresses."
+ },
+ {
+  "q": "A routing loop causes packets to circle between two routers until they are dropped.\nWhich field eventually stops the loop for each packet?",
+  "correct": [
+   "TTL"
+  ],
+  "wrong": [
+   "FCS",
+   "SYN",
+   "MSS"
+  ],
+  "ex": "TTL drops looping packets when it reaches zero."
+ },
+ {
+  "q": "Which of the following statements BEST describes connectionless delivery at Layer 3?",
+  "correct": [
+   "Each packet is sent without first setting up a session with the receiver."
+  ],
+  "wrong": [
+   "A three-way handshake is completed before any packet is sent.",
+   "Packets are guaranteed to arrive in the same order they were sent.",
+   "Lost packets are automatically retransmitted by the IP layer."
+  ],
+  "ex": "IP sends packets without setting up a connection."
+ },
+ {
+  "q": "A PC can ping its gateway but cannot ping 8.8.8.8. Other PCs on the subnet can.\nWhich of the following should the technician check NEXT?",
+  "correct": [
+   "The routing table on the PC itself"
+  ],
+  "wrong": [
+   "The switch's MAC address table",
+   "The DNS server's A records",
+   "The DHCP server's scope options"
+  ],
+  "ex": "A local route issue can block remote traffic on one host."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause a Layer 3 loop?",
+  "correct": [
+   "Misconfigured routes"
+  ],
+  "wrong": [
+   "A bad patch cable",
+   "A wrong DNS record",
+   "An expired user password"
+  ],
+  "ex": "Static or dynamic route errors can loop packets."
+ },
+ {
+  "q": "A technician uses the OSI model to troubleshoot. Link and MAC learning are verified, so the technician checks IP settings next.\nWhich layer is being checked?",
+  "correct": [
+   "Layer 3"
+  ],
+  "wrong": [
+   "Layer 1",
+   "Layer 2",
+   "Layer 7"
+  ],
+  "ex": "IP addressing and routing are Layer 3."
+ },
+ {
+  "q": "A network administrator is reviewing devices that can stop broadcasts from spreading between subnets.\nWhich of the following separate broadcast domains? (Choose two.)",
+  "correct": [
+   "Routers",
+   "VLANs"
+  ],
+  "wrong": [
+   "Hub ports",
+   "Repeaters",
+   "Patch panel ports"
+  ],
+  "ex": "Routers and VLANs create separate broadcast domains."
+ },
+ {
+  "q": "Which of the following protocols tunnels other protocols inside IP?",
+  "correct": [
+   "GRE"
+  ],
+  "wrong": [
+   "ARP",
+   "STP",
+   "LLDP"
+  ],
+  "ex": "Generic Routing Encapsulation carries packets inside IP."
+ },
+ {
+  "q": "A packet is destined for a network that is not in the routing table, and no default route exists.\nWhich of the following does the router do?",
+  "correct": [
+   "Drop it and notify"
+  ],
+  "wrong": [
+   "Flood it to all ports",
+   "Hold it indefinitely",
+   "Send it to the switch"
+  ],
+  "ex": "Routers drop unroutable packets and may send ICMP unreachable."
+ },
+ {
+  "q": "Which of the following statements BEST describes routing?",
+  "correct": [
+   "Routing selects the path a packet takes from one network to another."
+  ],
+  "wrong": [
+   "Routing forwards frames between ports on the same LAN segment.",
+   "Routing resolves host names into IP addresses for clients.",
+   "Routing encrypts traffic end to end between two hosts."
+  ],
+  "ex": "Routing moves packets between networks."
+ },
+ {
+  "q": "A junior technician is listing information a router examines when forwarding a packet.\nWhich of the following does the router use? (Choose two.)",
+  "correct": [
+   "Destination IP",
+   "Routing table"
+  ],
+  "wrong": [
+   "Source MAC vendor",
+   "Destination TCP flags",
+   "Application payload text"
+  ],
+  "ex": "Routers match the destination IP against the routing table."
+ }
+]

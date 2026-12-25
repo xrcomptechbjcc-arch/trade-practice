@@ -1,0 +1,613 @@
+[
+ {
+  "q": "Which of the following statements BEST describes Secure Access Service Edge (SASE)?",
+  "correct": [
+   "SASE combines SD-WAN networking with cloud-delivered security services."
+  ],
+  "wrong": [
+   "SASE is a cluster of on-premises firewalls at headquarters only.",
+   "SASE is a wireless controller installed in each branch office.",
+   "SASE is a dedicated MPLS network between all company sites."
+  ],
+  "ex": "SASE converges WAN (SD-WAN) and security services delivered from the cloud."
+ },
+ {
+  "q": "Which of the following statements BEST describes Security Service Edge (SSE)?",
+  "correct": [
+   "SSE delivers cloud security services such as SWG, CASB, and ZTNA without SD-WAN."
+  ],
+  "wrong": [
+   "SSE provides SD-WAN path selection without any security services.",
+   "SSE provides on-premises routing between branch offices only.",
+   "SSE controls physical access to the data center building."
+  ],
+  "ex": "SSE is the security portion of SASE (SWG, CASB, ZTNA, FWaaS)."
+ },
+ {
+  "q": "A security architect lists common SSE components.\nWhich of the following are typically part of SSE? (Choose two.)",
+  "correct": [
+   "Secure web gateway",
+   "ZTNA"
+  ],
+  "wrong": [
+   "SD-WAN path steering",
+   "MPLS circuit management",
+   "Branch router BGP peering"
+  ],
+  "ex": "SSE includes SWG, ZTNA, CASB, and often FWaaS."
+ },
+ {
+  "q": "A company with many remote workers wants web filtering, cloud app control, and private app access delivered from the cloud without backhauling to HQ.\nWhich of the following solutions is BEST?",
+  "correct": [
+   "An SSE/SASE platform"
+  ],
+  "wrong": [
+   "An HQ proxy",
+   "A full-tunnel VPN",
+   "More MPLS"
+  ],
+  "ex": "Cloud-delivered security follows users anywhere."
+ },
+ {
+  "q": "Which of the following describes a cloud access security broker (CASB)?",
+  "correct": [
+   "Controls SaaS app usage"
+  ],
+  "wrong": [
+   "Steers WAN paths by app",
+   "Replaces VPN with app access",
+   "Isolates risky web pages"
+  ],
+  "ex": "CASBs provide visibility and policy for cloud applications."
+ },
+ {
+  "q": "Security finds employees uploading company data to unapproved personal cloud storage.\nWhich SSE component BEST addresses this?",
+  "correct": [
+   "A CASB"
+  ],
+  "wrong": [
+   "A DHCP server",
+   "An NTP server",
+   "An STP root"
+  ],
+  "ex": "CASB can discover and control shadow IT."
+ },
+ {
+  "q": "Which of the following statements BEST describes a secure web gateway (SWG)?",
+  "correct": [
+   "It filters users' web traffic to block malicious sites and enforce policy."
+  ],
+  "wrong": [
+   "It provides remote users with access to private internal apps.",
+   "It selects which SD-WAN transport link each app should use.",
+   "It discovers unapproved SaaS applications that employees use."
+  ],
+  "ex": "SWGs enforce web policies and block malicious sites."
+ },
+ {
+  "q": "Which of the following describes Firewall as a Service (FWaaS)?",
+  "correct": [
+   "A cloud-delivered firewall"
+  ],
+  "wrong": [
+   "A switch ACL",
+   "WPA3 encryption",
+   "Cloud DNS caching"
+  ],
+  "ex": "FWaaS provides firewall functions from the cloud."
+ },
+ {
+  "q": "A CIO compares SASE and SSE.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "SASE includes SD-WAN",
+   "SSE is security only"
+  ],
+  "wrong": [
+   "SSE includes SD-WAN",
+   "SASE excludes security tools",
+   "Both are on-premises only"
+  ],
+  "ex": "SASE = SSE + SD-WAN networking."
+ },
+ {
+  "q": "A branch office uses SD-WAN to send internet traffic directly to a cloud security provider for inspection.\nWhich architecture does this describe?",
+  "correct": [
+   "SASE"
+  ],
+  "wrong": [
+   "Perimeter security",
+   "A flat network",
+   "Hub-and-spoke"
+  ],
+  "ex": "SD-WAN plus cloud security forms SASE."
+ },
+ {
+  "q": "Which of the following BEST describes the \"edge\" in SASE?",
+  "correct": [
+   "Cloud PoPs near users"
+  ],
+  "wrong": [
+   "The data center core switches",
+   "The branch access-layer ports",
+   "The internet root DNS servers"
+  ],
+  "ex": "Security is enforced at distributed cloud points of presence."
+ },
+ {
+  "q": "Remote users experience slow SaaS performance because all traffic tunnels to HQ for inspection.\nWhich of the following changes would MOST improve performance while keeping security?",
+  "correct": [
+   "Cloud SSE near users"
+  ],
+  "wrong": [
+   "Remove all inspection",
+   "Bigger HQ firewall",
+   "Longer DNS TTL"
+  ],
+  "ex": "Inspecting at nearby cloud PoPs avoids backhaul."
+ },
+ {
+  "q": "Which SSE component replaces traditional VPN access for private apps?",
+  "correct": [
+   "ZTNA"
+  ],
+  "wrong": [
+   "SWG",
+   "CASB",
+   "DLP"
+  ],
+  "ex": "ZTNA provides app-specific private access."
+ },
+ {
+  "q": "A security team plans an SSE deployment.\nWhich capabilities should be evaluated? (Choose two.)",
+  "correct": [
+   "Data loss prevention",
+   "Web threat protection"
+  ],
+  "wrong": [
+   "Spanning tree support",
+   "PoE budgets",
+   "Cable certification"
+  ],
+  "ex": "DLP and threat protection are core SSE features."
+ },
+ {
+  "q": "Which of the following is MOST closely associated with SASE?",
+  "correct": [
+   "Identity-driven access"
+  ],
+  "wrong": [
+   "Location-based trust",
+   "A flat LAN",
+   "Hub-only WAN"
+  ],
+  "ex": "SASE policies follow user and device identity."
+ },
+ {
+  "q": "A company wants consistent security policies for users in offices, at home, and traveling.\nWhich of the following is BEST?",
+  "correct": [
+   "Cloud-delivered SASE/SSE"
+  ],
+  "wrong": [
+   "Separate firewalls per home",
+   "Trust office users only",
+   "No remote access"
+  ],
+  "ex": "Policies are enforced in the cloud regardless of location."
+ },
+ {
+  "q": "Which of the following statements BEST describes DLP in SSE?",
+  "correct": [
+   "DLP inspects content and stops sensitive data from leaving through unapproved paths."
+  ],
+  "wrong": [
+   "DLP filters web traffic by category such as gaming or gambling.",
+   "DLP steers each application across the best WAN link available.",
+   "DLP brokers private application sessions for remote users."
+  ],
+  "ex": "Data loss prevention detects and blocks sensitive data movement."
+ },
+ {
+  "q": "A user tries to upload a file containing credit card numbers to a personal webmail account. The upload is blocked.\nWhich SSE feature MOST likely blocked it?",
+  "correct": [
+   "DLP policy"
+  ],
+  "wrong": [
+   "STP guard",
+   "DHCP snooping",
+   "Port security"
+  ],
+  "ex": "DLP inspects content for sensitive data."
+ },
+ {
+  "q": "A student lists SASE components.\nWhich of the following belong in SASE? (Choose two.)",
+  "correct": [
+   "SD-WAN",
+   "SSE services"
+  ],
+  "wrong": [
+   "Coaxial cabling",
+   "Token ring",
+   "Hubs"
+  ],
+  "ex": "SASE combines SD-WAN and SSE."
+ },
+ {
+  "q": "Which of the following is a benefit of SASE for branch offices?",
+  "correct": [
+   "Less gear on site"
+  ],
+  "wrong": [
+   "More on-site appliances",
+   "No internet needed",
+   "No identity provider"
+  ],
+  "ex": "Security moves to the cloud."
+ },
+ {
+  "q": "A company has 150 small branches, each with its own aging firewall that is hard to manage.\nWhich of the following approaches is BEST?",
+  "correct": [
+   "SASE with cloud firewall"
+  ],
+  "wrong": [
+   "Buy 150 new branch firewalls",
+   "Remove all branch firewalls",
+   "Backhaul all traffic over MPLS"
+  ],
+  "ex": "Centralized cloud security simplifies management."
+ },
+ {
+  "q": "Which of the following describes how SASE handles policy?",
+  "correct": [
+   "Centralized, cloud-managed"
+  ],
+  "wrong": [
+   "Configured per device by hand",
+   "No policy needed",
+   "ISP-managed only"
+  ],
+  "ex": "Policies are managed centrally."
+ },
+ {
+  "q": "A security analyst wants visibility into which SaaS applications employees use, including unsanctioned ones.\nWhich component provides this?",
+  "correct": [
+   "CASB discovery"
+  ],
+  "wrong": [
+   "DHCP logs only",
+   "NTP logs",
+   "STP logs"
+  ],
+  "ex": "CASB discovers shadow IT."
+ },
+ {
+  "q": "A network engineer evaluates SASE trade-offs.\nWhich of the following are potential concerns? (Choose two.)",
+  "correct": [
+   "Provider dependence",
+   "PoP latency/coverage"
+  ],
+  "wrong": [
+   "More on-site hardware",
+   "No central policy",
+   "No identity integration"
+  ],
+  "ex": "Reliance on the provider and PoP locations matter."
+ },
+ {
+  "q": "Which of the following is MOST likely integrated with SASE for user verification?",
+  "correct": [
+   "An identity provider"
+  ],
+  "wrong": [
+   "A DHCP server",
+   "An underlay link",
+   "A syslog collector"
+  ],
+  "ex": "SASE uses IdPs for authentication."
+ },
+ {
+  "q": "An organization's SSE platform requires users to authenticate via the corporate IdP with MFA before accessing any web or private app.\nWhich principle does this support?",
+  "correct": [
+   "Zero trust"
+  ],
+  "wrong": [
+   "Implicit trust",
+   "Flat network",
+   "Perimeter only"
+  ],
+  "ex": "Every access is authenticated."
+ },
+ {
+  "q": "Which of the following describes \"single-pass inspection\" in many SASE platforms?",
+  "correct": [
+   "Inspect once for all"
+  ],
+  "wrong": [
+   "Inspect twice per packet",
+   "Skip inspection entirely",
+   "Inspect only DNS queries"
+  ],
+  "ex": "Traffic is decrypted and inspected once for multiple security functions."
+ },
+ {
+  "q": "Users report that some websites break after SSE TLS inspection is enabled.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Bypass inspection for those specific sites"
+  ],
+  "wrong": [
+   "Disable all security",
+   "Disable TLS everywhere",
+   "Block all websites"
+  ],
+  "ex": "Exceptions can be made for sites that break inspection."
+ },
+ {
+  "q": "A firewall team prepares for SSE TLS inspection.\nWhich of the following are needed? (Choose two.)",
+  "correct": [
+   "Trusted CA on devices",
+   "Privacy exceptions"
+  ],
+  "wrong": [
+   "Disable HTTPS on all websites",
+   "Shared admin passwords on agents",
+   "Open all outbound ports"
+  ],
+  "ex": "Devices must trust the CA, and privacy-sensitive categories may be exempted."
+ },
+ {
+  "q": "Which of the following BEST describes SSE's delivery model?",
+  "correct": [
+   "A cloud-native service"
+  ],
+  "wrong": [
+   "On-premises appliances",
+   "Branch hardware",
+   "MPLS carriers"
+  ],
+  "ex": "SSE is delivered from cloud PoPs."
+ },
+ {
+  "q": "A company wants to retire its on-premises web proxy and VPN concentrator.\nWhich of the following could replace BOTH?",
+  "correct": [
+   "SSE with SWG and ZTNA"
+  ],
+  "wrong": [
+   "New on-premises proxy servers",
+   "More VPN concentrators at HQ",
+   "SD-WAN appliances only"
+  ],
+  "ex": "SWG replaces the proxy; ZTNA replaces VPN."
+ },
+ {
+  "q": "Which of the following is NOT typically an SSE function?",
+  "correct": [
+   "SD-WAN path selection"
+  ],
+  "wrong": [
+   "Secure web gateway",
+   "CASB",
+   "ZTNA"
+  ],
+  "ex": "SD-WAN is the networking part of SASE, not SSE."
+ },
+ {
+  "q": "A security manager maps requirements to SSE components.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Web filtering – SWG",
+   "Private apps – ZTNA"
+  ],
+  "wrong": [
+   "SaaS control – SD-WAN",
+   "Web filtering – ZTNA",
+   "Private app access – CASB"
+  ],
+  "ex": "SWG filters web; ZTNA grants app access."
+ },
+ {
+  "q": "A branch has SD-WAN but no local security, and all internet-bound traffic must be inspected.\nWhich of the following is the BEST design?",
+  "correct": [
+   "Steer to cloud SSE"
+  ],
+  "wrong": [
+   "Allow direct uninspected",
+   "Block all internet",
+   "Use hubs"
+  ],
+  "ex": "SD-WAN can forward traffic to cloud security for inspection."
+ },
+ {
+  "q": "Which of the following describes the relationship between SASE and zero trust?",
+  "correct": [
+   "Helps enforce zero trust"
+  ],
+  "wrong": [
+   "SASE removes zero trust",
+   "They conflict completely",
+   "Zero trust replaces SASE"
+  ],
+  "ex": "SASE delivers zero trust controls at the edge."
+ },
+ {
+  "q": "A traveling user connects from a hotel Wi-Fi network. The SASE agent routes traffic to the nearest PoP for inspection.\nWhich benefit does this provide?",
+  "correct": [
+   "Security policy follows the user wherever they connect."
+  ],
+  "wrong": [
+   "The laptop receives DHCP leases more quickly at the hotel.",
+   "The user gets direct, uninspected access to the internet.",
+   "The user no longer needs to log in to company apps."
+  ],
+  "ex": "Users are protected regardless of network."
+ },
+ {
+  "q": "Which of the following does a SASE client agent typically do on a laptop?",
+  "correct": [
+   "Steers traffic to PoP"
+  ],
+  "wrong": [
+   "Assigns VLANs to the laptop",
+   "Builds an MPLS circuit",
+   "Disables the local firewall"
+  ],
+  "ex": "Agents redirect traffic for inspection and access."
+ },
+ {
+  "q": "An IT manager compares legacy and SASE designs.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Legacy backhauls to HQ",
+   "SASE inspects in cloud"
+  ],
+  "wrong": [
+   "SASE requires MPLS only",
+   "Legacy is cloud-native",
+   "SASE has no identity checks"
+  ],
+  "ex": "SASE moves inspection to cloud PoPs."
+ },
+ {
+  "q": "An organization adopts SSE but leaves its MPLS WAN unchanged.\nWhich of the following BEST describes the result?",
+  "correct": [
+   "Security services are converged, but networking is not yet SASE."
+  ],
+  "wrong": [
+   "Full SASE has been achieved across the whole organization.",
+   "The MPLS WAN has been removed from every branch office.",
+   "SD-WAN has been enabled automatically at each branch site."
+  ],
+  "ex": "SSE without SD-WAN covers only the security side."
+ },
+ {
+  "q": "Which of the following is MOST important to evaluate when choosing a SASE provider?",
+  "correct": [
+   "PoP locations near users"
+  ],
+  "wrong": [
+   "On-site appliance count",
+   "MPLS circuit count",
+   "Local switch models"
+  ],
+  "ex": "Nearby PoPs reduce latency."
+ },
+ {
+  "q": "Users in a remote country experience high latency through SASE because the nearest PoP is far away.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Closer provider PoPs"
+  ],
+  "wrong": [
+   "Disable cloud security",
+   "Route all users via HQ",
+   "Increase the DHCP scope"
+  ],
+  "ex": "PoP proximity affects performance."
+ },
+ {
+  "q": "A student lists SSE features.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Includes ZTNA",
+   "Cloud-delivered"
+  ],
+  "wrong": [
+   "Includes SD-WAN",
+   "On-prem only",
+   "Replaces DNS"
+  ],
+  "ex": "SSE is cloud-delivered security including ZTNA."
+ },
+ {
+  "q": "Which of the following statements BEST describes remote browser isolation (RBI)?",
+  "correct": [
+   "Web pages are rendered in a remote container and only safe output reaches the user."
+  ],
+  "wrong": [
+   "SaaS application access is brokered through a cloud proxy service.",
+   "SD-WAN traffic is steered to the link with the lowest latency.",
+   "Web traffic is filtered only by URL category on the endpoint."
+  ],
+  "ex": "Isolation renders risky pages away from the user's device."
+ },
+ {
+  "q": "Users must visit uncategorized websites that might be risky. Security wants to protect endpoints from web exploits.\nWhich of the following is BEST?",
+  "correct": [
+   "Browser isolation"
+  ],
+  "wrong": [
+   "Disable web access",
+   "Allow all sites",
+   "Use a VPN"
+  ],
+  "ex": "RBI isolates risky content."
+ },
+ {
+  "q": "Which of the following BEST summarizes SASE?",
+  "correct": [
+   "SD-WAN + SSE"
+  ],
+  "wrong": [
+   "SD-WAN + MPLS",
+   "SWG + VPN only",
+   "ZTNA + DHCP"
+  ],
+  "ex": "SASE combines networking and security as a cloud service."
+ },
+ {
+  "q": "A company plans a phased SASE rollout.\nWhich steps are reasonable? (Choose two.)",
+  "correct": [
+   "Start with SWG for users",
+   "Add ZTNA to replace VPN"
+  ],
+  "wrong": [
+   "Remove the identity provider first",
+   "Disable logging during rollout",
+   "Trust all branch traffic by default"
+  ],
+  "ex": "Phased adoption often starts with web security and private access."
+ },
+ {
+  "q": "A security architect wants SaaS, web, and private app access policies in one place for all users.\nWhich of the following is BEST?",
+  "correct": [
+   "Unified SSE platform"
+  ],
+  "wrong": [
+   "Separate devices per site",
+   "Manual ACLs",
+   "No policy"
+  ],
+  "ex": "SSE centralizes these controls."
+ },
+ {
+  "q": "Which of the following does SASE stand for?",
+  "correct": [
+   "Secure Access Service Edge"
+  ],
+  "wrong": [
+   "Simple Access Security Endpoint",
+   "Secure Area Switching Engine",
+   "Service Access Security Exchange"
+  ],
+  "ex": "Secure Access Service Edge."
+ },
+ {
+  "q": "A small company's owner hears that SSE could replace the office web filter and the VPN used by staff working from home.\nWhich SSE features would replace these two tools?",
+  "correct": [
+   "SWG and ZTNA"
+  ],
+  "wrong": [
+   "CASB and SD-WAN",
+   "FWaaS and MPLS",
+   "DLP and DHCP"
+  ],
+  "ex": "A secure web gateway replaces web filtering; ZTNA replaces VPN for private apps."
+ },
+ {
+  "q": "A technician is preparing laptops for a new SASE rollout.\nWhich of the following are typically needed on each laptop? (Choose two.)",
+  "correct": [
+   "SASE agent",
+   "Inspection CA cert"
+  ],
+  "wrong": [
+   "Static public IP",
+   "Dedicated MPLS circuit",
+   "Local DHCP server"
+  ],
+  "ex": "The agent steers traffic, and the certificate allows TLS inspection."
+ }
+]

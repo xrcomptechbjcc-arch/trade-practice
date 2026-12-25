@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following ports does HTTPS use by default?",
+  "correct": [
+   "TCP 443"
+  ],
+  "wrong": [
+   "TCP 80",
+   "TCP 8080",
+   "TCP 4443"
+  ],
+  "ex": "HTTPS uses TCP 443 (and UDP 443 for HTTP/3)."
+ },
+ {
+  "q": "Which of the following protocols provides the encryption for HTTPS?",
+  "correct": [
+   "TLS"
+  ],
+  "wrong": [
+   "SSH tunnels",
+   "IPsec ESP",
+   "WPA3"
+  ],
+  "ex": "HTTPS is HTTP over TLS."
+ },
+ {
+  "q": "An online store must protect customer credit card details submitted through its checkout page.\nWhich of the following protocols should the site use?",
+  "correct": [
+   "HTTPS"
+  ],
+  "wrong": [
+   "HTTP on port 8080",
+   "FTP with passwords",
+   "Telnet on port 23"
+  ],
+  "ex": "HTTPS encrypts data between browser and server."
+ },
+ {
+  "q": "A security analyst explains what HTTPS provides.\nWhich of the following are benefits of HTTPS? (Choose two.)",
+  "correct": [
+   "Encryption in transit",
+   "Server authentication"
+  ],
+  "wrong": [
+   "Faster DNS resolution",
+   "Protection from all malware",
+   "Hidden destination IP addresses"
+  ],
+  "ex": "TLS encrypts traffic and certificates authenticate the server."
+ },
+ {
+  "q": "Which of the following does a browser use to verify a website's identity over HTTPS?",
+  "correct": [
+   "The server's certificate"
+  ],
+  "wrong": [
+   "The server's MAC",
+   "The DNS TTL",
+   "The DHCP lease"
+  ],
+  "ex": "The server presents a certificate signed by a trusted CA."
+ },
+ {
+  "q": "Users receive a browser warning that a site's certificate is not trusted on the company intranet.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Untrusted issuing CA"
+  ],
+  "wrong": [
+   "TCP port 80 blocked",
+   "DNS cache is stale",
+   "Missing default gateway"
+  ],
+  "ex": "Internal CA certificates must be trusted by clients."
+ },
+ {
+  "q": "A website's certificate expired last night, and visitors now see security warnings.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Renew the certificate and install it on the server."
+  ],
+  "wrong": [
+   "Switch the site to plain HTTP until it is fixed.",
+   "Change the site to TCP port 8443 for all users.",
+   "Tell visitors to ignore the browser warnings."
+  ],
+  "ex": "Install a renewed, valid certificate."
+ },
+ {
+  "q": "Which of the following TLS versions should be disabled due to known weaknesses?",
+  "correct": [
+   "TLS 1.0 and 1.1"
+  ],
+  "wrong": [
+   "TLS 1.2 and 1.3",
+   "TLS 1.3 only",
+   "All TLS versions"
+  ],
+  "ex": "TLS 1.0/1.1 are deprecated; use 1.2 or 1.3."
+ },
+ {
+  "q": "A web administrator hardens an HTTPS server.\nWhich of the following steps improve security? (Choose two.)",
+  "correct": [
+   "Disable TLS 1.0/1.1",
+   "Enable HSTS"
+  ],
+  "wrong": [
+   "Allow SSLv3 fallback",
+   "Use self-signed public certs",
+   "Allow weak export ciphers"
+  ],
+  "ex": "Modern protocols and HSTS strengthen HTTPS."
+ },
+ {
+  "q": "Which of the following does the \"S\" in HTTPS represent?",
+  "correct": [
+   "Secure"
+  ],
+  "wrong": [
+   "Simple",
+   "Session",
+   "Stateful"
+  ],
+  "ex": "Hypertext Transfer Protocol Secure."
+ },
+ {
+  "q": "A certificate for \"www.example.com\" is installed, but users visiting \"example.com\" receive a name mismatch warning.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Add name as a SAN"
+  ],
+  "wrong": [
+   "Use port 80 instead",
+   "Lower the DNS TTL",
+   "Disable the HSTS header"
+  ],
+  "ex": "Subject Alternative Names list all valid hostnames."
+ },
+ {
+  "q": "Which of the following certificate types covers all first-level subdomains of a domain?",
+  "correct": [
+   "Wildcard"
+  ],
+  "wrong": [
+   "Self-signed only",
+   "Single-name DV",
+   "Code-signing"
+  ],
+  "ex": "A *.example.com wildcard covers one subdomain level."
+ },
+ {
+  "q": "Which of the following TLS extension lets a server host multiple HTTPS sites on one IP?",
+  "correct": [
+   "SNI"
+  ],
+  "wrong": [
+   "HSTS",
+   "OCSP",
+   "CRL"
+  ],
+  "ex": "Server Name Indication sends the hostname during the handshake."
+ },
+ {
+  "q": "An old client connects to a server hosting several HTTPS sites on one IP and always receives the wrong certificate.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Client lacks SNI support"
+  ],
+  "wrong": [
+   "Server is listening on port 80",
+   "DNS is resolving over UDP",
+   "Client's DHCP lease expired"
+  ],
+  "ex": "Without SNI, the server can't pick the right certificate."
+ },
+ {
+  "q": "Which of the following statements BEST describes TLS termination at a load balancer?",
+  "correct": [
+   "The load balancer decrypts client TLS traffic before passing requests to servers."
+  ],
+  "wrong": [
+   "Each back-end server decrypts all client traffic itself.",
+   "Clients skip encryption when a load balancer is present.",
+   "The DNS server decrypts traffic before it reaches the site."
+  ],
+  "ex": "The load balancer handles TLS and forwards traffic to backends."
+ },
+ {
+  "q": "An architect places TLS termination on a load balancer.\nWhich of the following are benefits? (Choose two.)",
+  "correct": [
+   "Offloads server CPU",
+   "Central cert management"
+  ],
+  "wrong": [
+   "Removes the need for certificates",
+   "Encrypts DHCP traffic to servers",
+   "Eliminates the need for firewalls"
+  ],
+  "ex": "Offloading and centralizing certificates simplifies operations."
+ },
+ {
+  "q": "A firewall blocks TCP 443 outbound from a user VLAN.\nWhich of the following will users MOST likely experience?",
+  "correct": [
+   "Secure sites fail to load"
+  ],
+  "wrong": [
+   "Outbound email delivery stops",
+   "DNS name resolution fails",
+   "DHCP lease renewals fail"
+  ],
+  "ex": "HTTPS needs outbound 443."
+ },
+ {
+  "q": "Which of the following statements BEST describes HTTPS inspection on a proxy?",
+  "correct": [
+   "The proxy decrypts HTTPS traffic, inspects it, and re-encrypts it."
+  ],
+  "wrong": [
+   "The proxy blocks every HTTPS site outright for all users.",
+   "The proxy redirects all port 443 traffic to port 80.",
+   "The proxy removes certificates from every website it sees."
+  ],
+  "ex": "The proxy intercepts TLS using a trusted internal CA."
+ },
+ {
+  "q": "After deploying TLS inspection, users see certificate warnings on every HTTPS site.\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "Proxy CA on clients"
+  ],
+  "wrong": [
+   "DNS forwarders on proxy",
+   "DHCP option 6 on clients",
+   "NTP server on the proxy"
+  ],
+  "ex": "Clients must trust the proxy's signing CA."
+ },
+ {
+  "q": "Which of the following transport protocols does HTTPS over HTTP/1.1 or HTTP/2 use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "Traditional HTTPS runs over TCP 443."
+ },
+ {
+  "q": "A firewall allows only TCP 443 outbound. Users report some sites load slower than before, though they still work.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Browsers using HTTP/3 over UDP fall back to TCP 443 after a delay."
+  ],
+  "wrong": [
+   "DNS is now using TCP 443 for all lookups.",
+   "TLS 1.3 requires UDP port 443 to complete handshakes.",
+   "The proxy is caching old versions of the websites."
+  ],
+  "ex": "QUIC on UDP 443 is blocked, so browsers fall back."
+ },
+ {
+  "q": "A student matches web security terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "HTTPS – TCP 443",
+   "HSTS – force HTTPS"
+  ],
+  "wrong": [
+   "HTTPS – TCP 80",
+   "HSTS – DNS security",
+   "SNI – encrypt DHCP"
+  ],
+  "ex": "HTTPS uses 443; HSTS forces HTTPS."
+ },
+ {
+  "q": "Which of the following does OCSP provide for HTTPS certificates?",
+  "correct": [
+   "Whether a certificate has been revoked"
+  ],
+  "wrong": [
+   "Session keys",
+   "DNS resolution",
+   "Server IPs"
+  ],
+  "ex": "OCSP checks whether a certificate is revoked."
+ },
+ {
+  "q": "A certificate's private key was stolen. The administrator wants browsers to stop trusting it before it expires.\nWhich of the following should be done?",
+  "correct": [
+   "Revoke the certificate"
+  ],
+  "wrong": [
+   "Lower the DNS TTL",
+   "Change to TCP 80",
+   "Restart the server"
+  ],
+  "ex": "Revocation marks the certificate invalid."
+ },
+ {
+  "q": "Which of the following TLS versions removes legacy ciphers and speeds up the handshake?",
+  "correct": [
+   "TLS 1.3"
+  ],
+  "wrong": [
+   "TLS 1.0",
+   "SSL 3.0",
+   "TLS 1.1"
+  ],
+  "ex": "TLS 1.3 simplifies the handshake and removes weak ciphers."
+ },
+ {
+  "q": "A packet capture shows the client sending a \"ClientHello\" to 203.0.113.20:443.\nWhich of the following is occurring?",
+  "correct": [
+   "The start of a TLS handshake"
+  ],
+  "wrong": [
+   "A DNS lookup",
+   "DHCP discovery",
+   "An ARP request"
+  ],
+  "ex": "ClientHello begins the TLS handshake."
+ },
+ {
+  "q": "Which of the following is NOT protected by HTTPS?",
+  "correct": [
+   "The destination IP address"
+  ],
+  "wrong": [
+   "Page content",
+   "Form data",
+   "Cookies"
+  ],
+  "ex": "IP headers are visible; payload is encrypted."
+ },
+ {
+  "q": "A privacy-conscious user wonders what an ISP can still see when browsing over HTTPS.\nWhich of the following remain visible? (Choose two.)",
+  "correct": [
+   "Destination IP",
+   "SNI hostname"
+  ],
+  "wrong": [
+   "Full page contents",
+   "Submitted form passwords",
+   "Session cookie values"
+  ],
+  "ex": "IPs and often the SNI hostname are visible; content is encrypted."
+ },
+ {
+  "q": "Which of the following is a common alternate HTTPS port?",
+  "correct": [
+   "8443"
+  ],
+  "wrong": [
+   "8080",
+   "25",
+   "161"
+  ],
+  "ex": "8443 is often used for alternate HTTPS services."
+ },
+ {
+  "q": "A management web interface runs on TCP 8443. A firewall rule allows only 443 to the device.\nWhich of the following will happen?",
+  "correct": [
+   "GUI unreachable"
+  ],
+  "wrong": [
+   "GUI loads normally",
+   "Falls back to 8080",
+   "Uses UDP 8443"
+  ],
+  "ex": "The device's port must be permitted."
+ },
+ {
+  "q": "Which of the following statements BEST describes mutual TLS (mTLS)?",
+  "correct": [
+   "Both the client and the server present certificates to prove their identities."
+  ],
+  "wrong": [
+   "Only the server presents a certificate, and the client stays anonymous.",
+   "Only the client presents a certificate, and the server is not verified.",
+   "No certificates are used, and both sides share a password instead."
+  ],
+  "ex": "mTLS authenticates client and server."
+ },
+ {
+  "q": "An API must accept connections only from approved partner systems, verified cryptographically.\nWhich of the following is BEST?",
+  "correct": [
+   "Mutual TLS"
+  ],
+  "wrong": [
+   "HTTP basic auth",
+   "Port 80 only",
+   "IP in URL"
+  ],
+  "ex": "Client certificates authenticate partners."
+ },
+ {
+  "q": "Which of the following organizations issues publicly trusted HTTPS certificates?",
+  "correct": [
+   "A certificate authority"
+  ],
+  "wrong": [
+   "A DHCP server",
+   "A DNS registrar",
+   "A browser vendor"
+  ],
+  "ex": "Public CAs issue trusted certificates."
+ },
+ {
+  "q": "A small company needs free, automated, publicly trusted certificates for its website.\nWhich of the following is BEST?",
+  "correct": [
+   "ACME-based CA"
+  ],
+  "wrong": [
+   "Self-signed cert",
+   "Expired cert",
+   "No certificate"
+  ],
+  "ex": "ACME services automate certificate issuance and renewal."
+ },
+ {
+  "q": "A help desk technician troubleshoots HTTPS errors.\nWhich of the following client issues can cause certificate warnings? (Choose two.)",
+  "correct": [
+   "Wrong system clock",
+   "Missing root CA"
+  ],
+  "wrong": [
+   "Wrong subnet mask on PC",
+   "Duplex mismatch on NIC",
+   "IPv6 disabled on the PC"
+  ],
+  "ex": "Time and trust store problems break validation."
+ },
+ {
+  "q": "Which of the following OSI layer does TLS most closely map to?",
+  "correct": [
+   "Layers 5 and 6"
+  ],
+  "wrong": [
+   "Layer 1 or 2",
+   "Layer 2 only",
+   "Layer 3 only"
+  ],
+  "ex": "TLS sits between transport and application, often associated with layers 5–6."
+ },
+ {
+  "q": "An admin must allow HTTPS to a web server in a screened subnet from the internet.\nWhich rule is needed?",
+  "correct": [
+   "Inbound TCP 443 to server"
+  ],
+  "wrong": [
+   "Inbound UDP 53 to the server",
+   "Inbound TCP 23 to the server",
+   "Inbound UDP 69 to the server"
+  ],
+  "ex": "HTTPS needs TCP 443."
+ },
+ {
+  "q": "Which of the following statements BEST describes a certificate chain?",
+  "correct": [
+   "It links the server certificate through intermediates to a trusted root CA."
+  ],
+  "wrong": [
+   "It lists the DNS servers that browsers trust for name resolution.",
+   "It defines the VLANs that web servers are allowed to use.",
+   "It lists every IP address that a certificate is valid for."
+  ],
+  "ex": "The chain links the server cert through intermediates to a trusted root."
+ },
+ {
+  "q": "Some browsers trust a site's certificate while others show \"incomplete chain\" errors.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Install the intermediate certificates on the server"
+  ],
+  "wrong": [
+   "Move to port 80",
+   "Shorten the TTL",
+   "Reissue as wildcard"
+  ],
+  "ex": "Servers should send the full chain."
+ },
+ {
+  "q": "A security team reviews HTTPS configuration with a scanner.\nWhich findings should be fixed? (Choose two.)",
+  "correct": [
+   "SSLv3 enabled",
+   "Weak RC4 ciphers"
+  ],
+  "wrong": [
+   "TLS 1.3 enabled",
+   "HSTS enabled",
+   "Valid certificate"
+  ],
+  "ex": "Remove obsolete protocols and weak ciphers."
+ },
+ {
+  "q": "Which of the following statements BEST describes HSTS?",
+  "correct": [
+   "HSTS tells browsers to connect to the site only over HTTPS in the future."
+  ],
+  "wrong": [
+   "HSTS encrypts the DNS queries that browsers send to resolvers.",
+   "HSTS assigns certificates to web servers from a public CA.",
+   "HSTS blocks port 443 for websites that use weak ciphers."
+  ],
+  "ex": "HSTS tells browsers to only connect via HTTPS."
+ },
+ {
+  "q": "Attackers on public Wi-Fi strip HTTPS redirects so users stay on HTTP.\nWhich of the following BEST prevents this?",
+  "correct": [
+   "HSTS with preload"
+  ],
+  "wrong": [
+   "Shorter DNS TTL for the site",
+   "Disable TLS 1.3 on server",
+   "Move HTTPS to port 8080"
+  ],
+  "ex": "HSTS prevents downgrade to HTTP."
+ },
+ {
+  "q": "Which of the following file extensions often contains a certificate with its private key?",
+  "correct": [
+   ".pfx"
+  ],
+  "wrong": [
+   ".cer",
+   ".crt",
+   ".csr"
+  ],
+  "ex": "PKCS#12 (.pfx/.p12) can bundle cert and private key."
+ },
+ {
+  "q": "Which of the following is generated to request a new HTTPS certificate?",
+  "correct": [
+   "CSR"
+  ],
+  "wrong": [
+   "CRL",
+   "OCSP",
+   "SAN"
+  ],
+  "ex": "A certificate signing request contains the public key and subject info."
+ },
+ {
+  "q": "A web admin prepares to obtain a certificate.\nWhich of the following steps are part of the process? (Choose two.)",
+  "correct": [
+   "Generate a key pair",
+   "Submit a CSR to a CA"
+  ],
+  "wrong": [
+   "Send private key to CA",
+   "Disable TLS on server",
+   "Open port 23"
+  ],
+  "ex": "Create keys, then submit a CSR; never share the private key."
+ },
+ {
+  "q": "A monitoring tool reports a website's certificate expires in 7 days.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Renew and deploy now"
+  ],
+  "wrong": [
+   "Ignore it until it expires",
+   "Switch the site to plain HTTP",
+   "Remove the HSTS header"
+  ],
+  "ex": "Renew early to avoid outages."
+ },
+ {
+  "q": "Which of the following is MOST likely to use HTTPS?",
+  "correct": [
+   "Web login pages"
+  ],
+  "wrong": [
+   "Time synchronization",
+   "IP address leasing",
+   "Port mirroring"
+  ],
+  "ex": "Any site handling credentials should use HTTPS."
+ },
+ {
+  "q": "A firewall team blocks UDP 443 but allows TCP 443. A video call app using QUIC becomes unreliable.\nWhich of the following BEST explains this?",
+  "correct": [
+   "QUIC uses UDP 443"
+  ],
+  "wrong": [
+   "QUIC uses TCP port 80",
+   "DNS lookups use UDP 443",
+   "TLS requires UDP port 53"
+  ],
+  "ex": "QUIC/HTTP/3 runs over UDP 443."
+ },
+ {
+  "q": "A network engineer documents HTTPS ports.\nWhich of the following are associated with HTTPS? (Choose two.)",
+  "correct": [
+   "TCP 443",
+   "UDP 443"
+  ],
+  "wrong": [
+   "TCP 80",
+   "UDP 53",
+   "TCP 22 (SSH)"
+  ],
+  "ex": "HTTPS uses TCP 443 and QUIC on UDP 443."
+ },
+ {
+  "q": "A company hosts its customer portal behind a load balancer that terminates TLS. Auditors require that traffic between the load balancer and the web servers also be encrypted.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Re-encrypt traffic from the load balancer to the back-end servers."
+  ],
+  "wrong": [
+   "Use plain HTTP to the back-end servers.",
+   "Move the back ends into the public internet.",
+   "Disable TLS on the load balancer."
+  ],
+  "ex": "TLS bridging/re-encryption protects traffic on the internal segment too."
+ }
+]

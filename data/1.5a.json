@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following 802.11 standards operates ONLY in the 5 GHz band?",
+  "correct": [
+   "802.11a"
+  ],
+  "wrong": [
+   "802.11b",
+   "802.11g",
+   "802.11n"
+  ],
+  "ex": "802.11a uses 5 GHz only; b and g use 2.4 GHz; n can use both."
+ },
+ {
+  "q": "Which of the following Wi-Fi generations is 802.11ax?",
+  "correct": [
+   "Wi-Fi 6/6E"
+  ],
+  "wrong": [
+   "Wi-Fi 5",
+   "Wi-Fi 4",
+   "Wi-Fi 7"
+  ],
+  "ex": "802.11ax is Wi-Fi 6 (and 6E in 6 GHz)."
+ },
+ {
+  "q": "Which of the following Wi-Fi generations is 802.11ac?",
+  "correct": [
+   "Wi-Fi 5"
+  ],
+  "wrong": [
+   "Wi-Fi 6",
+   "Wi-Fi 4",
+   "Wi-Fi 7"
+  ],
+  "ex": "802.11ac is Wi-Fi 5 and operates at 5 GHz."
+ },
+ {
+  "q": "Which of the following frequency bands does Wi-Fi 6E add?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "900 MHz band",
+   "2.4 GHz band",
+   "60 GHz band"
+  ],
+  "ex": "Wi-Fi 6E extends 802.11ax into 6 GHz."
+ },
+ {
+  "q": "A student lists characteristics of the 2.4 GHz band compared with 5 GHz.\nWhich of the following are TRUE for 2.4 GHz? (Choose two.)",
+  "correct": [
+   "Better range through walls",
+   "Only 3 clean channels"
+  ],
+  "wrong": [
+   "More non-overlapping channels",
+   "Higher throughput in all cases",
+   "Less interference from devices"
+  ],
+  "ex": "2.4 GHz travels farther but has fewer clean channels and more interference."
+ },
+ {
+  "q": "Which of the following channels are the non-overlapping 20 MHz channels in the 2.4 GHz band in North America?",
+  "correct": [
+   "1, 6, 11"
+  ],
+  "wrong": [
+   "1, 5, 9",
+   "2, 7, 12",
+   "3, 8, 13"
+  ],
+  "ex": "Channels 1, 6, and 11 don't overlap."
+ },
+ {
+  "q": "A small office's 2.4 GHz access points are set to channels 1, 3, and 6. Users report slow performance and many retries.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Use channels 1, 6, and 11"
+  ],
+  "wrong": [
+   "Use channels 1, 2, and 3",
+   "Increase power to maximum",
+   "Disable WPA3 security"
+  ],
+  "ex": "Overlapping channels cause co-channel and adjacent interference."
+ },
+ {
+  "q": "Users near a breakroom lose Wi-Fi connectivity on 2.4 GHz whenever the microwave runs.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Move clients to 5 GHz"
+  ],
+  "wrong": [
+   "Use channel 6 on all APs",
+   "Lower the DHCP lease time",
+   "Change the SSID name"
+  ],
+  "ex": "Microwaves interfere with 2.4 GHz; 5 GHz avoids it."
+ },
+ {
+  "q": "Which of the following statements BEST describes channel bonding?",
+  "correct": [
+   "Adjacent channels are combined into one wider channel for more throughput."
+  ],
+  "wrong": [
+   "One channel is split into two narrower channels for more clients.",
+   "Each wireless channel is assigned to a separate VLAN.",
+   "Each channel is encrypted with a different WPA3 key."
+  ],
+  "ex": "Bonding (40/80/160 MHz) increases throughput."
+ },
+ {
+  "q": "An engineer configures 80 MHz channels on many 5 GHz APs in a dense office, and performance drops due to interference.\nWhich of the following is the BEST change?",
+  "correct": [
+   "Use narrower channel widths, such as 20 or 40 MHz"
+  ],
+  "wrong": [
+   "Use 160 MHz everywhere",
+   "Raise AP power",
+   "Disable 5 GHz"
+  ],
+  "ex": "Narrower channels provide more non-overlapping channels in dense deployments."
+ },
+ {
+  "q": "A network engineer designs a high-density wireless network.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "20/40 MHz channel widths",
+   "Lower AP transmit power"
+  ],
+  "wrong": [
+   "160 MHz widths on every AP",
+   "Maximum power on all APs",
+   "Same channel on every AP"
+  ],
+  "ex": "Narrow channels and lower power reduce co-channel interference."
+ },
+ {
+  "q": "Which of the following technologies uses multiple antennas to send multiple spatial streams?",
+  "correct": [
+   "MIMO"
+  ],
+  "wrong": [
+   "CSMA/CD access",
+   "DSSS modulation",
+   "Power over Ethernet"
+  ],
+  "ex": "Multiple-input, multiple-output increases throughput."
+ },
+ {
+  "q": "Which of the following Wi-Fi 6 features lets an AP serve multiple clients in one transmission by dividing a channel into resource units?",
+  "correct": [
+   "OFDMA"
+  ],
+  "wrong": [
+   "CSMA/CD",
+   "DSSS",
+   "WEP"
+  ],
+  "ex": "OFDMA improves efficiency in dense environments."
+ },
+ {
+  "q": "Which of the following statements BEST describes what MU-MIMO allows?",
+  "correct": [
+   "An AP can send separate spatial streams to several clients at the same time."
+  ],
+  "wrong": [
+   "An AP can serve only one client at a time on each radio.",
+   "A switch can bond several wired Ethernet links into one.",
+   "An AP can connect to a satellite for its internet uplink."
+  ],
+  "ex": "Multi-user MIMO serves several clients at once."
+ },
+ {
+  "q": "An organization wants the best performance in a crowded conference hall with hundreds of devices.\nWhich of the following standards is BEST?",
+  "correct": [
+   "802.11ax"
+  ],
+  "wrong": [
+   "802.11g",
+   "802.11b",
+   "802.11ac"
+  ],
+  "ex": "Wi-Fi 6 adds OFDMA and other efficiency features."
+ },
+ {
+  "q": "Which of the following access methods do 802.11 networks use?",
+  "correct": [
+   "CSMA/CA"
+  ],
+  "wrong": [
+   "CSMA/CD",
+   "Token passing",
+   "TDMA only"
+  ],
+  "ex": "Wireless uses collision avoidance."
+ },
+ {
+  "q": "A student matches Wi-Fi standards to bands.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "802.11b – 2.4 GHz",
+   "802.11ac – 5 GHz"
+  ],
+  "wrong": [
+   "802.11a – 2.4 GHz",
+   "802.11g – 5 GHz",
+   "802.11b – 6 GHz"
+  ],
+  "ex": "b is 2.4 GHz; ac is 5 GHz."
+ },
+ {
+  "q": "Which of the following cellular technologies offers the lowest latency and highest speeds for mobile broadband?",
+  "correct": [
+   "5G"
+  ],
+  "wrong": [
+   "3G",
+   "4G LTE",
+   "2G"
+  ],
+  "ex": "5G provides higher throughput and lower latency than LTE."
+ },
+ {
+  "q": "A construction site trailer needs internet quickly with no wired service available, and the site has strong mobile coverage.\nWhich of the following is the BEST option?",
+  "correct": [
+   "A cellular router"
+  ],
+  "wrong": [
+   "A new DSL circuit",
+   "A cable modem",
+   "Dial-up"
+  ],
+  "ex": "Cellular provides fast deployment where wired service isn't available."
+ },
+ {
+  "q": "Which of the following connection types has the HIGHEST latency due to distance?",
+  "correct": [
+   "GEO satellite"
+  ],
+  "wrong": [
+   "5G cellular",
+   "Fiber",
+   "LEO satellite"
+  ],
+  "ex": "GEO satellites orbit ~35,786 km above Earth, adding ~600 ms round trip."
+ },
+ {
+  "q": "A remote ranch uses geostationary satellite internet. VoIP calls are poor though bandwidth is sufficient.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "High latency"
+  ],
+  "wrong": [
+   "Low bandwidth",
+   "Channel overlap",
+   "PoE shortage"
+  ],
+  "ex": "Satellite latency hurts real-time applications."
+ },
+ {
+  "q": "Which of the following satellite service types provides much lower latency than geostationary satellites?",
+  "correct": [
+   "LEO constellations"
+  ],
+  "wrong": [
+   "GEO satellites",
+   "Dial-up satellites",
+   "Coax satellites"
+  ],
+  "ex": "Low Earth orbit satellites are closer, reducing latency."
+ },
+ {
+  "q": "A rural clinic evaluates WAN options where wired service is unavailable.\nWhich of the following could be used? (Choose two.)",
+  "correct": [
+   "LEO satellite",
+   "Cellular 4G/5G"
+  ],
+  "wrong": [
+   "Single-mode fiber",
+   "DSL from the telco",
+   "Cable modem"
+  ],
+  "ex": "Wireless options serve locations without wired infrastructure."
+ },
+ {
+  "q": "Which of the following factors MOST affects satellite signal quality?",
+  "correct": [
+   "Weather (rain fade)"
+  ],
+  "wrong": [
+   "Number of nearby SSIDs",
+   "Ethernet cable category",
+   "Client antenna count"
+  ],
+  "ex": "Heavy rain can attenuate satellite signals."
+ },
+ {
+  "q": "A satellite link drops during heavy storms but works in clear weather.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Rain fade"
+  ],
+  "wrong": [
+   "Channel overlap",
+   "MAC flooding",
+   "Duplex mismatch"
+  ],
+  "ex": "Precipitation absorbs and scatters satellite signals."
+ },
+ {
+  "q": "Which of the following statements BEST describes band steering?",
+  "correct": [
+   "The AP encourages dual-band clients to connect on 5 GHz instead of 2.4 GHz."
+  ],
+  "wrong": [
+   "The AP blocks every client that tries to connect on 5 GHz.",
+   "The AP encrypts wireless traffic with a stronger cipher.",
+   "The AP assigns wireless clients to VLANs based on their band."
+  ],
+  "ex": "Band steering encourages dual-band clients onto 5 GHz."
+ },
+ {
+  "q": "Dual-band laptops keep connecting to the crowded 2.4 GHz band even when near an AP.\nWhich of the following features should be enabled?",
+  "correct": [
+   "Band steering"
+  ],
+  "wrong": [
+   "MAC filtering",
+   "Port security",
+   "WPS"
+  ],
+  "ex": "Band steering nudges clients to 5 GHz."
+ },
+ {
+  "q": "Which of the following Wi-Fi standards is Wi-Fi 4?",
+  "correct": [
+   "802.11n"
+  ],
+  "wrong": [
+   "802.11ac",
+   "802.11ax",
+   "802.11g"
+  ],
+  "ex": "802.11n is Wi-Fi 4 and supports 2.4 and 5 GHz."
+ },
+ {
+  "q": "Which of the following is the newest Wi-Fi generation that adds 320 MHz channels and multi-link operation?",
+  "correct": [
+   "Wi-Fi 7 (802.11be)"
+  ],
+  "wrong": [
+   "Wi-Fi 6 (802.11ax)",
+   "Wi-Fi 5 (802.11ac)",
+   "Wi-Fi 4 (802.11n)"
+  ],
+  "ex": "Wi-Fi 7 introduces 320 MHz channels and MLO."
+ },
+ {
+  "q": "A network engineer compares 5 GHz and 6 GHz Wi-Fi.\nWhich of the following are advantages of 6 GHz? (Choose two.)",
+  "correct": [
+   "More clean channels",
+   "No legacy clients"
+  ],
+  "wrong": [
+   "Longer range than 2.4",
+   "Works with all old devices",
+   "Penetrates walls better"
+  ],
+  "ex": "6 GHz offers lots of spectrum and no legacy device overhead."
+ },
+ {
+  "q": "Older laptops can't see a new SSID broadcast only on 6 GHz.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Clients lack 6E support"
+  ],
+  "wrong": [
+   "The SSID is hidden",
+   "DHCP scope is exhausted",
+   "Clients are on the wrong VLAN"
+  ],
+  "ex": "Only Wi-Fi 6E/7 clients support 6 GHz."
+ },
+ {
+  "q": "Which of the following statements BEST describes DFS in 5 GHz Wi-Fi?",
+  "correct": [
+   "The AP detects radar and moves off channels that radar systems use."
+  ],
+  "wrong": [
+   "The AP encrypts all wireless traffic with dynamic keys.",
+   "The AP steers clients between the 2.4 GHz and 5 GHz bands.",
+   "The AP assigns IP addresses to wireless clients on each channel."
+  ],
+  "ex": "Dynamic Frequency Selection moves off channels when radar is detected."
+ },
+ {
+  "q": "APs near an airport periodically change 5 GHz channels, causing brief client disconnects.\nWhich of the following BEST explains this?",
+  "correct": [
+   "DFS radar detection"
+  ],
+  "wrong": [
+   "WPA3 group rekeying",
+   "DHCP lease renewals",
+   "Band steering events"
+  ],
+  "ex": "DFS forces channel changes when radar is detected."
+ },
+ {
+  "q": "Which of the following statements BEST describes a wireless site survey?",
+  "correct": [
+   "It measures RF coverage and interference to plan or verify AP placement."
+  ],
+  "wrong": [
+   "It tests each copper cable run for continuity and wiring faults.",
+   "It audits the firewall rule set for unused or risky rules.",
+   "It inventories the software installed on every client device."
+  ],
+  "ex": "Surveys plan AP placement and channels."
+ },
+ {
+  "q": "A technician performs a wireless site survey.\nWhich measurements are MOST important? (Choose two.)",
+  "correct": [
+   "Signal strength (RSSI)",
+   "Signal-to-noise ratio"
+  ],
+  "wrong": [
+   "Ethernet cable lengths",
+   "Client DHCP lease times",
+   "Switch port speeds"
+  ],
+  "ex": "RSSI and SNR determine coverage quality."
+ },
+ {
+  "q": "Which of the following RSSI values indicates the STRONGEST signal?",
+  "correct": [
+   "-45 dBm"
+  ],
+  "wrong": [
+   "-67 dBm",
+   "-80 dBm",
+   "-90 dBm"
+  ],
+  "ex": "Values closer to 0 are stronger."
+ },
+ {
+  "q": "A warehouse needs Wi-Fi coverage for handheld scanners across long aisles with metal shelving.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Survey and add APs"
+  ],
+  "wrong": [
+   "One AP at max power",
+   "Use 6 GHz only",
+   "Use WEP"
+  ],
+  "ex": "Metal causes reflections and dead zones; surveys guide placement."
+ },
+ {
+  "q": "Which of the following statements BEST describes a mesh wireless network?",
+  "correct": [
+   "APs relay traffic wirelessly to each other instead of each needing a cable."
+  ],
+  "wrong": [
+   "A single AP serves all areas of the building at high power.",
+   "The network is wired only and has no wireless access.",
+   "Clients connect only through a cellular carrier network."
+  ],
+  "ex": "Mesh APs connect wirelessly to extend coverage."
+ },
+ {
+  "q": "A historic building can't have new cabling, but Wi-Fi coverage must extend to several rooms.\nWhich of the following is BEST?",
+  "correct": [
+   "Wireless mesh APs"
+  ],
+  "wrong": [
+   "Cat 6 to each room",
+   "Fiber runs",
+   "Coax to each room"
+  ],
+  "ex": "Mesh extends coverage without new cables."
+ },
+ {
+  "q": "Which of the following describes a point-to-point wireless bridge?",
+  "correct": [
+   "It links two sites"
+  ],
+  "wrong": [
+   "Connects phones to an AP",
+   "Bonds two Ethernet links",
+   "Extends a VLAN over fiber"
+  ],
+  "ex": "Directional antennas link buildings."
+ },
+ {
+  "q": "A campus connects two buildings 500 m apart without trenching.\nWhich of the following options could work? (Choose two.)",
+  "correct": [
+   "Point-to-point Wi-Fi",
+   "Free-space optics"
+  ],
+  "wrong": [
+   "Cat 6 copper run",
+   "Coax with BNC ends",
+   "RJ11 telephone line pair"
+  ],
+  "ex": "Wireless and optical links avoid trenching."
+ },
+ {
+  "q": "Which of the following antenna types radiates in all horizontal directions?",
+  "correct": [
+   "Omnidirectional"
+  ],
+  "wrong": [
+   "Yagi antenna",
+   "Parabolic dish",
+   "Directional patch"
+  ],
+  "ex": "Omni antennas cover 360 degrees horizontally."
+ },
+ {
+  "q": "An engineer needs to focus a wireless signal toward a distant building.\nWhich of the following antennas is BEST?",
+  "correct": [
+   "Directional (Yagi/dish)"
+  ],
+  "wrong": [
+   "Omnidirectional",
+   "Indoor dipole",
+   "Internal laptop antenna"
+  ],
+  "ex": "Directional antennas focus energy over long distances."
+ },
+ {
+  "q": "Which of the following statements BEST describes roaming in Wi-Fi?",
+  "correct": [
+   "A client moves its connection from one AP to another as it changes location."
+  ],
+  "wrong": [
+   "An AP moves its uplink from one switch to another switch.",
+   "A VLAN moves from one switch port to another port.",
+   "The SSID name changes each time a client connects."
+  ],
+  "ex": "Clients reassociate as they move."
+ },
+ {
+  "q": "VoIP calls drop when users walk between APs.\nWhich of the following features would MOST help?",
+  "correct": [
+   "802.11r fast roaming"
+  ],
+  "wrong": [
+   "Hidden SSID broadcast",
+   "MAC address filtering",
+   "Wi-Fi Protected Setup (WPS)"
+  ],
+  "ex": "Fast BSS transition speeds handoffs."
+ },
+ {
+  "q": "A student lists facts about wireless media.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "5 GHz has more channels",
+   "GEO has high latency"
+  ],
+  "wrong": [
+   "2.4 GHz has 11 clean channels",
+   "5G cellular is a Wi-Fi standard",
+   "Satellite links require copper"
+  ],
+  "ex": "5 GHz has many channels; GEO adds latency."
+ },
+ {
+  "q": "Which of the following describes the 2.4 GHz band's MOST common sources of interference?",
+  "correct": [
+   "Microwave ovens and Bluetooth devices"
+  ],
+  "wrong": [
+   "Fiber and coax",
+   "6 GHz APs",
+   "5G modems"
+  ],
+  "ex": "Many consumer devices share 2.4 GHz."
+ },
+ {
+  "q": "A company deploys new APs with a mix of 2.4 GHz, 5 GHz, and 6 GHz radios and wants maximum throughput for modern laptops.\nWhich band is MOST likely to provide the highest throughput?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "900 MHz",
+   "1.8 GHz"
+  ],
+  "ex": "6 GHz offers wide, clean channels."
+ },
+ {
+  "q": "A small business owner asks a technician why the new Wi-Fi 6 access point should use both radios.\nWhich of the following are reasons to keep 2.4 GHz enabled alongside 5 GHz? (Choose two.)",
+  "correct": [
+   "Older 2.4-only devices",
+   "Longer range to far rooms"
+  ],
+  "wrong": [
+   "Wider channels than 5 GHz",
+   "More clean channels",
+   "Less microwave interference"
+  ],
+  "ex": "2.4 GHz supports legacy devices and reaches farther, though it has fewer channels."
+ },
+ {
+  "q": "A technician measures -82 dBm signal strength at a user's desk, and the user's video calls stutter.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Add or move an AP closer"
+  ],
+  "wrong": [
+   "Switch to WEP encryption",
+   "Lower the DHCP lease",
+   "Hide the SSID"
+  ],
+  "ex": "-82 dBm is weak; better AP placement improves signal."
+ }
+]

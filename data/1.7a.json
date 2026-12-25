@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following first-octet ranges identifies a Class A IPv4 address?",
+  "correct": [
+   "1–126"
+  ],
+  "wrong": [
+   "128–191",
+   "192–223",
+   "224–239"
+  ],
+  "ex": "Class A uses 1–126 (127 is reserved for loopback)."
+ },
+ {
+  "q": "Which of the following first-octet ranges identifies a Class B IPv4 address?",
+  "correct": [
+   "128–191"
+  ],
+  "wrong": [
+   "1–126",
+   "192–223",
+   "240–255"
+  ],
+  "ex": "Class B addresses begin with 128–191."
+ },
+ {
+  "q": "Which of the following first-octet ranges identifies a Class C IPv4 address?",
+  "correct": [
+   "192–223"
+  ],
+  "wrong": [
+   "128–191",
+   "224–239",
+   "1–126"
+  ],
+  "ex": "Class C addresses begin with 192–223."
+ },
+ {
+  "q": "Which of the following IPv4 address classes is reserved for multicast?",
+  "correct": [
+   "Class D"
+  ],
+  "wrong": [
+   "Class A unicast",
+   "Class C unicast",
+   "Class E reserved"
+  ],
+  "ex": "Class D (224–239) is multicast."
+ },
+ {
+  "q": "Which of the following IPv4 address classes is reserved for experimental use?",
+  "correct": [
+   "Class E"
+  ],
+  "wrong": [
+   "Class D",
+   "Class B",
+   "Class A"
+  ],
+  "ex": "Class E (240–255) is experimental/reserved."
+ },
+ {
+  "q": "A technician sees the address 172.20.5.10 on a device.\nWhich of the following classes does this address belong to?",
+  "correct": [
+   "Class B"
+  ],
+  "wrong": [
+   "Class A",
+   "Class C",
+   "Class D"
+  ],
+  "ex": "172 falls in the 128–191 range."
+ },
+ {
+  "q": "A device is configured with 10.50.1.1.\nWhich class is this address?",
+  "correct": [
+   "Class A"
+  ],
+  "wrong": [
+   "Class B",
+   "Class C",
+   "Class E"
+  ],
+  "ex": "10 falls in the 1–126 range."
+ },
+ {
+  "q": "An application sends traffic to 239.1.1.1.\nWhich of the following BEST describes this destination?",
+  "correct": [
+   "Class D multicast group address"
+  ],
+  "wrong": [
+   "Class C unicast",
+   "Class B private",
+   "Class E broadcast"
+  ],
+  "ex": "239 is within the 224–239 multicast range."
+ },
+ {
+  "q": "A student matches addresses to classes.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "192.168.1.1 – C",
+   "130.10.0.1 – B"
+  ],
+  "wrong": [
+   "10.10.10.10 – B",
+   "224.100.0.5 – C",
+   "200.100.1.1 – A"
+  ],
+  "ex": "192 is Class C; 130 is Class B."
+ },
+ {
+  "q": "Which of the following is the default subnet mask for a Class A network?",
+  "correct": [
+   "255.0.0.0"
+  ],
+  "wrong": [
+   "255.255.0.0",
+   "255.255.255.0",
+   "255.255.255.255"
+  ],
+  "ex": "Class A defaults to /8."
+ },
+ {
+  "q": "Which of the following is the default subnet mask for a Class B network?",
+  "correct": [
+   "255.255.0.0"
+  ],
+  "wrong": [
+   "255.0.0.0",
+   "255.255.255.0",
+   "255.255.255.128"
+  ],
+  "ex": "Class B defaults to /16."
+ },
+ {
+  "q": "Which of the following is the default subnet mask for a Class C network?",
+  "correct": [
+   "255.255.255.0"
+  ],
+  "wrong": [
+   "255.255.0.0",
+   "255.0.0.0",
+   "255.255.255.252"
+  ],
+  "ex": "Class C defaults to /24."
+ },
+ {
+  "q": "A technician lists default prefix lengths by class.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Class A – /8",
+   "Class C – /24"
+  ],
+  "wrong": [
+   "Class B – /24",
+   "Class C – /16",
+   "Class A – /16"
+  ],
+  "ex": "A is /8, B is /16, C is /24."
+ },
+ {
+  "q": "Which of the following first-octet values is reserved for loopback rather than Class A use?",
+  "correct": [
+   "127"
+  ],
+  "wrong": [
+   "126",
+   "128",
+   "10"
+  ],
+  "ex": "127.0.0.0/8 is reserved for loopback."
+ },
+ {
+  "q": "An older router running classful routing receives 172.16.10.0/24 and 172.16.20.0/24 routes.\nWhich classful network would it summarize these into?",
+  "correct": [
+   "172.16.0.0/16"
+  ],
+  "wrong": [
+   "172.16.0.0/24",
+   "172.0.0.0/8",
+   "172.16.10.0/23"
+  ],
+  "ex": "Class B networks default to /16."
+ },
+ {
+  "q": "Which of the following statements BEST describes classful addressing?",
+  "correct": [
+   "The subnet mask is determined by the address class, based on the first octet."
+  ],
+  "wrong": [
+   "The subnet mask can be set freely by using CIDR prefix lengths.",
+   "Addresses are used without any subnet mask at all.",
+   "It applies only to IPv6 addresses assigned by routers."
+  ],
+  "ex": "Classful addressing uses fixed default masks."
+ },
+ {
+  "q": "Which of the following replaced classful addressing to use IP space more efficiently?",
+  "correct": [
+   "CIDR"
+  ],
+  "wrong": [
+   "NAT only",
+   "APIPA addressing",
+   "ARP resolution"
+  ],
+  "ex": "Classless Inter-Domain Routing allows any prefix length."
+ },
+ {
+  "q": "A network administrator explains why classful addressing was abandoned.\nWhich of the following were problems with classful addressing? (Choose two.)",
+  "correct": [
+   "Wasted address space",
+   "Large routing tables"
+  ],
+  "wrong": [
+   "Too many subnet options",
+   "Supported only IPv6",
+   "Required VLANs"
+  ],
+  "ex": "Fixed class sizes wasted IPs and caused routing table growth."
+ },
+ {
+  "q": "A company needed 2,000 addresses in the classful era and received a Class B network.\nWhich of the following BEST describes the result?",
+  "correct": [
+   "Roughly 63,000 addresses in the block went unused."
+  ],
+  "wrong": [
+   "The company did not receive enough addresses for its needs.",
+   "The company received exactly 2,000 addresses from the registry.",
+   "The block could be used only for multicast applications."
+  ],
+  "ex": "A Class B has 65,534 usable hosts."
+ },
+ {
+  "q": "How many usable host addresses does a default Class C network provide?",
+  "correct": [
+   "254"
+  ],
+  "wrong": [
+   "256",
+   "510",
+   "65,534"
+  ],
+  "ex": "2⁸ − 2 = 254."
+ },
+ {
+  "q": "How many usable host addresses does a default Class B network provide?",
+  "correct": [
+   "65,534"
+  ],
+  "wrong": [
+   "65,536",
+   "254",
+   "16,777,214"
+  ],
+  "ex": "2¹⁶ − 2 = 65,534."
+ },
+ {
+  "q": "How many usable host addresses does a default Class A network provide?",
+  "correct": [
+   "16,777,214"
+  ],
+  "wrong": [
+   "16,777,216",
+   "65,534",
+   "254"
+  ],
+  "ex": "2²⁴ − 2 = 16,777,214."
+ },
+ {
+  "q": "A device has the address 192.0.2.50 with no subnet mask configured. The OS applies a classful default.\nWhich mask will MOST likely be applied?",
+  "correct": [
+   "255.255.255.0"
+  ],
+  "wrong": [
+   "255.255.0.0",
+   "255.0.0.0",
+   "255.255.255.252"
+  ],
+  "ex": "192 is Class C, defaulting to /24."
+ },
+ {
+  "q": "A student identifies non-unicast address classes.\nWhich classes are NOT used for normal host unicast? (Choose two.)",
+  "correct": [
+   "Class D",
+   "Class E"
+  ],
+  "wrong": [
+   "Class A",
+   "Class B",
+   "Class C"
+  ],
+  "ex": "D is multicast; E is experimental."
+ },
+ {
+  "q": "Which of the following addresses is a Class C address?",
+  "correct": [
+   "200.100.50.25"
+  ],
+  "wrong": [
+   "150.100.50.25",
+   "100.100.50.25",
+   "230.100.50.25"
+  ],
+  "ex": "200 falls in 192–223."
+ },
+ {
+  "q": "Which of the following addresses is a Class B address?",
+  "correct": [
+   "165.10.1.1"
+  ],
+  "wrong": [
+   "15.10.1.1",
+   "215.10.1.1",
+   "235.10.1.1"
+  ],
+  "ex": "165 falls in 128–191."
+ },
+ {
+  "q": "A firewall log shows traffic to 245.10.10.10.\nWhich of the following BEST describes this address?",
+  "correct": [
+   "Class E reserved experimental space"
+  ],
+  "wrong": [
+   "Class D multicast",
+   "Class C public",
+   "Class A private"
+  ],
+  "ex": "240–255 is Class E."
+ },
+ {
+  "q": "Which leading bits identify a Class A address in binary?",
+  "correct": [
+   "0"
+  ],
+  "wrong": [
+   "10",
+   "110",
+   "1110"
+  ],
+  "ex": "Class A addresses start with binary 0."
+ },
+ {
+  "q": "Which leading bits identify a Class C address in binary?",
+  "correct": [
+   "110"
+  ],
+  "wrong": [
+   "0",
+   "10",
+   "1110"
+  ],
+  "ex": "Class C begins with 110."
+ },
+ {
+  "q": "Which leading bits identify a Class D address in binary?",
+  "correct": [
+   "1110"
+  ],
+  "wrong": [
+   "110",
+   "10",
+   "1111"
+  ],
+  "ex": "Class D begins with 1110."
+ },
+ {
+  "q": "A student matches leading bits to classes.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "10 – Class B",
+   "1110 – Class D"
+  ],
+  "wrong": [
+   "0 – Class C",
+   "110 – Class A",
+   "1111 – Class B"
+  ],
+  "ex": "Class B starts 10; Class D starts 1110."
+ },
+ {
+  "q": "An engineer reads an old network diagram labeled \"Class C network 192.168.5.0.\"\nWhich CIDR notation represents the same default network?",
+  "correct": [
+   "192.168.5.0/24"
+  ],
+  "wrong": [
+   "192.168.5.0/16",
+   "192.168.5.0/8",
+   "192.168.5.0/30"
+  ],
+  "ex": "Class C default is /24."
+ },
+ {
+  "q": "Which of the following describes why 0.x.x.x is not assigned to hosts?",
+  "correct": [
+   "It is reserved to mean \"this network\" only."
+  ],
+  "wrong": [
+   "It is reserved for multicast groups used by routers.",
+   "It is reserved for loopback testing on each host.",
+   "It is reserved for Class E experimental addressing."
+  ],
+  "ex": "0.0.0.0/8 refers to \"this network\" and the default route."
+ },
+ {
+  "q": "A technician configures 127.0.0.5 on a NIC and the OS rejects it.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The 127.0.0.0/8 block is reserved for loopback use."
+  ],
+  "wrong": [
+   "127 is a Class B network that needs a /16 mask.",
+   "127 is a multicast range that hosts are not allowed to use.",
+   "127 addresses can be assigned only by a DHCP server."
+  ],
+  "ex": "Loopback addresses can't be assigned to interfaces normally."
+ },
+ {
+  "q": "A help desk technician reviews addresses in tickets.\nWhich addresses are Class A? (Choose two.)",
+  "correct": [
+   "10.1.1.1",
+   "45.33.12.9"
+  ],
+  "wrong": [
+   "128.1.1.1",
+   "191.255.0.1",
+   "223.0.0.1"
+  ],
+  "ex": "First octets 1–126 are Class A."
+ },
+ {
+  "q": "Which of the following CIDR prefixes matches the default Class B mask?",
+  "correct": [
+   "/16"
+  ],
+  "wrong": [
+   "/8",
+   "/24",
+   "/12"
+  ],
+  "ex": "255.255.0.0 = /16."
+ },
+ {
+  "q": "Routers in a legacy RIPv1 network don't carry subnet masks in updates.\nWhich of the following addressing behavior does RIPv1 assume?",
+  "correct": [
+   "Classful boundaries"
+  ],
+  "wrong": [
+   "Classless CIDR prefixes",
+   "Variable-length masks",
+   "Supernetted routes"
+  ],
+  "ex": "RIPv1 is classful."
+ },
+ {
+  "q": "Which of the following addresses is in Class D?",
+  "correct": [
+   "224.0.0.10"
+  ],
+  "wrong": [
+   "223.255.255.1",
+   "192.168.0.1",
+   "172.16.0.1"
+  ],
+  "ex": "224 is the start of Class D."
+ },
+ {
+  "q": "A student calculates that 191.255.255.255 is the last Class B address.\nWhich of the following is the FIRST Class C address?",
+  "correct": [
+   "192.0.0.0"
+  ],
+  "wrong": [
+   "191.0.0.0",
+   "200.0.0.0",
+   "223.0.0.0"
+  ],
+  "ex": "Class C begins at 192.0.0.0."
+ },
+ {
+  "q": "Which class of addresses provides the MOST networks but the fewest hosts per network?",
+  "correct": [
+   "Class C provides many networks with few hosts each."
+  ],
+  "wrong": [
+   "Class A provides many networks with few hosts each.",
+   "Class B provides many networks with few hosts each.",
+   "Class D provides many networks with few hosts each."
+  ],
+  "ex": "Class C has many /24 networks with 254 hosts each."
+ },
+ {
+  "q": "A student compares Class A and Class C networks.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "A has more hosts per net",
+   "C has more networks"
+  ],
+  "wrong": [
+   "C has more hosts per net",
+   "A has more networks",
+   "Both have /16 masks"
+  ],
+  "ex": "Class A networks are large; Class C networks are numerous and small."
+ },
+ {
+  "q": "Which class of addresses provides the fewest networks but the MOST hosts per network?",
+  "correct": [
+   "Class A provides few networks with many hosts each."
+  ],
+  "wrong": [
+   "Class B provides few networks with many hosts each.",
+   "Class C provides few networks with many hosts each.",
+   "Class E provides few networks with many hosts each."
+  ],
+  "ex": "Class A has 126 networks with ~16.7 million hosts each."
+ },
+ {
+  "q": "An exam question asks for the class and default mask of 128.0.0.1.\nWhich answer is CORRECT?",
+  "correct": [
+   "Class B, with a default mask of 255.255.0.0"
+  ],
+  "wrong": [
+   "Class A, 255.0.0.0",
+   "Class C, 255.255.255.0",
+   "Class D, none"
+  ],
+  "ex": "128 is the first Class B value."
+ },
+ {
+  "q": "Which of the following is NOT a valid Class C first octet?",
+  "correct": [
+   "224"
+  ],
+  "wrong": [
+   "192",
+   "200",
+   "223"
+  ],
+  "ex": "224 begins Class D."
+ },
+ {
+  "q": "A device uses 100.64.5.5 assigned by an ISP.\nWhich class does this address fall into?",
+  "correct": [
+   "Class A"
+  ],
+  "wrong": [
+   "Class B",
+   "Class C",
+   "Class D"
+  ],
+  "ex": "100 is in 1–126 (it's also the CGNAT shared range)."
+ },
+ {
+  "q": "A firewall engineer filters out unusual address classes from the internet.\nWhich ranges should NOT appear as unicast sources? (Choose two.)",
+  "correct": [
+   "224.0.0.0/4",
+   "240.0.0.0/4"
+  ],
+  "wrong": [
+   "8.0.0.0/8",
+   "128.0.0.0/2",
+   "192.0.0.0/3"
+  ],
+  "ex": "Multicast and reserved ranges shouldn't be unicast sources."
+ },
+ {
+  "q": "Which class is the address 223.255.255.1?",
+  "correct": [
+   "Class C"
+  ],
+  "wrong": [
+   "Class D",
+   "Class B",
+   "Class E"
+  ],
+  "ex": "223 is the last Class C first octet."
+ },
+ {
+  "q": "A technician must explain the difference between a classful /16 and a classless /16.\nWhich statement is MOST accurate?",
+  "correct": [
+   "A /16 is the same size either way, but CIDR does not tie it to a class."
+  ],
+  "wrong": [
+   "A classless /16 is always larger than a classful one.",
+   "A classful /16 applies only to private address ranges.",
+   "A classless /16 can be used only with IPv6 addresses."
+  ],
+  "ex": "CIDR prefixes work regardless of class."
+ },
+ {
+  "q": "Which class is the address 191.0.0.1?",
+  "correct": [
+   "Class B"
+  ],
+  "wrong": [
+   "Class C",
+   "Class A",
+   "Class D"
+  ],
+  "ex": "191 is the last Class B first octet."
+ },
+ {
+  "q": "A help desk technician reviews three tickets that list the addresses 198.51.100.7, 172.31.4.2, and 9.9.9.9.\nWhich of the following statements are CORRECT? (Choose two.)",
+  "correct": [
+   "198.51.100.7 is Class C",
+   "9.9.9.9 is Class A"
+  ],
+  "wrong": [
+   "172.31.4.2 is Class C",
+   "198.51.100.7 is Class B",
+   "9.9.9.9 is Class D"
+  ],
+  "ex": "198 falls in 192–223 (C); 9 falls in 1–126 (A); 172 is Class B."
+ }
+]

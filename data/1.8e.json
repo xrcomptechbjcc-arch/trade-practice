@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following statements BEST describes infrastructure as code (IaC)?",
+  "correct": [
+   "Network and cloud infrastructure is defined in version-controlled code files."
+  ],
+  "wrong": [
+   "Each device is configured by hand-typed CLI commands one at a time.",
+   "Network diagrams are drawn by hand and used as the build plan.",
+   "Vendors install every configuration on site before delivery."
+  ],
+  "ex": "IaC manages infrastructure through machine-readable definition files."
+ },
+ {
+  "q": "Which of the following is a PRIMARY benefit of IaC?",
+  "correct": [
+   "Consistent, repeatable builds"
+  ],
+  "wrong": [
+   "More manual steps",
+   "Unique device settings",
+   "No version control"
+  ],
+  "ex": "Code produces the same result every time it runs."
+ },
+ {
+  "q": "An engineer must deploy identical VLANs, ACLs, and SNMP settings to 300 switches.\nWhich of the following approaches is BEST?",
+  "correct": [
+   "Automate the deployment with IaC templates"
+  ],
+  "wrong": [
+   "Configure each by hand",
+   "Copy and paste configs",
+   "Call the vendor"
+  ],
+  "ex": "Automation reduces errors and time."
+ },
+ {
+  "q": "A network team adopts IaC.\nWhich of the following are benefits? (Choose two.)",
+  "correct": [
+   "Version-controlled changes",
+   "Fewer manual errors"
+  ],
+  "wrong": [
+   "Requires no testing at all",
+   "Eliminates all change control",
+   "Makes rollback impossible"
+  ],
+  "ex": "IaC tracks changes and reduces human error."
+ },
+ {
+  "q": "Which of the following tools is commonly used to store IaC files with change history?",
+  "correct": [
+   "Git"
+  ],
+  "wrong": [
+   "DHCP leases",
+   "SNMP polling",
+   "TFTP transfers"
+  ],
+  "ex": "Git provides version control and collaboration."
+ },
+ {
+  "q": "Which of the following statements BEST describes source control for network configs?",
+  "correct": [
+   "It tracks every version of the configuration files and who changed them."
+  ],
+  "wrong": [
+   "It encrypts device configuration files while they are stored.",
+   "It schedules device reboots after each configuration change.",
+   "It pushes configurations to devices without any review."
+  ],
+  "ex": "Source control records who changed what and when."
+ },
+ {
+  "q": "A configuration change pushed via automation breaks routing at several sites.\nWhich IaC practice allows the team to recover QUICKLY?",
+  "correct": [
+   "Revert to previous commit"
+  ],
+  "wrong": [
+   "Rebuild sites from memory",
+   "Reinstall every OS",
+   "Replace all hardware"
+  ],
+  "ex": "Version control enables rollback to a known-good state."
+ },
+ {
+  "q": "Which of the following describes configuration drift?",
+  "correct": [
+   "Devices stray from baseline"
+  ],
+  "wrong": [
+   "Devices sync automatically",
+   "Golden config is updated",
+   "Configs are encrypted at rest"
+  ],
+  "ex": "Manual changes cause devices to stray from standard configs."
+ },
+ {
+  "q": "An audit finds that 40 of 200 switches have settings that differ from the approved standard due to manual changes.\nWhich of the following does IaC BEST help prevent?",
+  "correct": [
+   "Configuration drift"
+  ],
+  "wrong": [
+   "Variable errors",
+   "Merge conflicts",
+   "Slow pipelines"
+  ],
+  "ex": "Enforcing code-defined state keeps devices consistent."
+ },
+ {
+  "q": "A student lists common automation and IaC tools.\nWhich of the following are IaC/automation tools? (Choose two.)",
+  "correct": [
+   "Ansible",
+   "Terraform"
+  ],
+  "wrong": [
+   "Wireshark",
+   "nslookup",
+   "PuTTY"
+  ],
+  "ex": "Ansible and Terraform automate infrastructure."
+ },
+ {
+  "q": "Which of the following file formats is commonly used for IaC definitions?",
+  "correct": [
+   "YAML or JSON"
+  ],
+  "wrong": [
+   "BMP or GIF images",
+   "MP3 or WAV audio",
+   "DOCX or PPTX files"
+  ],
+  "ex": "Structured text formats define infrastructure."
+ },
+ {
+  "q": "Which of the following statements BEST describes idempotent automation?",
+  "correct": [
+   "Running the same automation again produces the same end state with no extra changes."
+  ],
+  "wrong": [
+   "Each run of the automation produces a different result on the device.",
+   "The automation can only be run once and must never be repeated.",
+   "The automation never changes any configuration on devices."
+  ],
+  "ex": "Re-running produces the same end state without side effects."
+ },
+ {
+  "q": "An Ansible playbook is run twice against a switch. The second run makes no changes because settings already match.\nWhich property does this demonstrate?",
+  "correct": [
+   "Idempotency"
+  ],
+  "wrong": [
+   "Configuration drift",
+   "Manual override",
+   "A rollback"
+  ],
+  "ex": "Idempotent tasks only change what differs."
+ },
+ {
+  "q": "Which of the following describes declarative IaC?",
+  "correct": [
+   "Defines end state"
+  ],
+  "wrong": [
+   "Lists every manual step",
+   "Runs only from a GUI",
+   "Requires console cables"
+  ],
+  "ex": "Declarative tools figure out how to reach the defined state."
+ },
+ {
+  "q": "Which of the following statements BEST describes imperative automation?",
+  "correct": [
+   "It lists the exact step-by-step commands needed to reach a result."
+  ],
+  "wrong": [
+   "It defines only the desired end state and lets the tool decide.",
+   "It never uses scripts or code to make configuration changes.",
+   "It relies only on network diagrams to configure devices."
+  ],
+  "ex": "Imperative scripts list exact actions to perform."
+ },
+ {
+  "q": "A network engineer compares declarative and imperative approaches.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Declarative = desired state",
+   "Imperative = explicit steps"
+  ],
+  "wrong": [
+   "Declarative = manual CLI",
+   "Imperative = no commands",
+   "Both forbid version control"
+  ],
+  "ex": "Declarative describes what; imperative describes how."
+ },
+ {
+  "q": "A team wants all network changes reviewed by a peer before being applied.\nWhich of the following workflows BEST supports this?",
+  "correct": [
+   "Git pull requests"
+  ],
+  "wrong": [
+   "Direct CLI changes",
+   "Emailing configs",
+   "Shared admin login"
+  ],
+  "ex": "Pull requests enable review before merge and deployment."
+ },
+ {
+  "q": "Which of the following describes a CI/CD pipeline in network automation?",
+  "correct": [
+   "Changes are tested and deployed through an automated pipeline."
+  ],
+  "wrong": [
+   "Every change is approved manually by a single manager.",
+   "Device configurations are backed up every night.",
+   "Golden configuration templates are stored in a folder."
+  ],
+  "ex": "Pipelines validate and deploy changes automatically."
+ },
+ {
+  "q": "A proposed ACL change is tested automatically in a lab before deployment and fails validation.\nWhich of the following is the BEST outcome?",
+  "correct": [
+   "The faulty change is blocked before production."
+  ],
+  "wrong": [
+   "The change is pushed to production anyway.",
+   "The lab network is rebuilt from scratch.",
+   "The automated tests are skipped next time."
+  ],
+  "ex": "Automated testing catches errors early."
+ },
+ {
+  "q": "A network team builds an automation pipeline.\nWhich steps should be included? (Choose two.)",
+  "correct": [
+   "Lint checks",
+   "Lab/simulator tests"
+  ],
+  "wrong": [
+   "Skip testing for speed",
+   "Push directly to production",
+   "Disable pipeline logging"
+  ],
+  "ex": "Validate and test before production."
+ },
+ {
+  "q": "Which of the following APIs is commonly used to automate network devices?",
+  "correct": [
+   "RESTCONF or NETCONF"
+  ],
+  "wrong": [
+   "SMTP and POP3",
+   "DHCP and BOOTP",
+   "SNMPv1 traps"
+  ],
+  "ex": "Model-driven APIs allow programmatic configuration."
+ },
+ {
+  "q": "A cloud engineer uses Terraform to create VPCs, subnets, and security groups across three regions.\nWhich of the following BEST describes this practice?",
+  "correct": [
+   "IaC"
+  ],
+  "wrong": [
+   "Manual console clicks",
+   "Golden configs",
+   "Drift detection"
+  ],
+  "ex": "Terraform defines cloud infrastructure in code."
+ },
+ {
+  "q": "Which of the following is a risk of storing IaC files in a public repository?",
+  "correct": [
+   "Exposed secrets"
+  ],
+  "wrong": [
+   "Faster deployments",
+   "Better documentation",
+   "Fewer merge conflicts"
+  ],
+  "ex": "Credentials in code can be leaked."
+ },
+ {
+  "q": "A developer accidentally commits device passwords to a Git repository.\nWhich of the following is the BEST practice going forward?",
+  "correct": [
+   "Use a secrets vault"
+  ],
+  "wrong": [
+   "Put passwords in comments",
+   "Share repo publicly",
+   "Disable Git"
+  ],
+  "ex": "Store secrets separately and reference them securely."
+ },
+ {
+  "q": "A security engineer reviews IaC practices.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Secrets in a vault",
+   "Review via PRs"
+  ],
+  "wrong": [
+   "Hard-code passwords in files",
+   "Skip code reviews for speed",
+   "Use one shared service account"
+  ],
+  "ex": "Protect secrets and review changes."
+ },
+ {
+  "q": "Which of the following describes \"golden configuration\"?",
+  "correct": [
+   "An approved baseline configuration that devices should match"
+  ],
+  "wrong": [
+   "Randomized settings",
+   "Factory defaults",
+   "An encrypted backup"
+  ],
+  "ex": "A golden config is the standard all devices should match."
+ },
+ {
+  "q": "An automation tool compares running configs against the golden configuration nightly and reports differences.\nWhich of the following is being performed?",
+  "correct": [
+   "Drift detection"
+  ],
+  "wrong": [
+   "Merge conflict resolution",
+   "Template rendering",
+   "Inventory discovery"
+  ],
+  "ex": "Comparing to baseline detects drift."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause outages when changes are made manually at scale?",
+  "correct": [
+   "Human typing errors"
+  ],
+  "wrong": [
+   "Version control use",
+   "Automated testing",
+   "Peer review"
+  ],
+  "ex": "Manual changes introduce mistakes."
+ },
+ {
+  "q": "A company must rebuild a branch network quickly after a disaster.\nWhich of the following BEST speeds the rebuild?",
+  "correct": [
+   "Redeploy from IaC code"
+  ],
+  "wrong": [
+   "Recreate configs from memory",
+   "Wait for vendor support",
+   "Use factory defaults"
+  ],
+  "ex": "Code-defined infrastructure can be redeployed rapidly."
+ },
+ {
+  "q": "A student matches IaC terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Git – versioning",
+   "Ansible – automation"
+  ],
+  "wrong": [
+   "Git – packet capture tool",
+   "Ansible – network simulator",
+   "Terraform – log collector"
+  ],
+  "ex": "Git tracks versions; Ansible automates configuration."
+ },
+ {
+  "q": "Which of the following describes \"templating\" in network automation?",
+  "correct": [
+   "Configs with variables"
+  ],
+  "wrong": [
+   "Copying configs by hand",
+   "Drawing network diagrams",
+   "Storing configs in Git only"
+  ],
+  "ex": "Templates (e.g., Jinja2) generate device-specific configs."
+ },
+ {
+  "q": "Each branch router needs the same config except for hostname and IP addresses.\nWhich of the following approaches is BEST?",
+  "correct": [
+   "Template with variables"
+  ],
+  "wrong": [
+   "Write each config by hand",
+   "Copy one config unchanged",
+   "Use factory defaults"
+  ],
+  "ex": "Templates fill in site-specific values."
+ },
+ {
+  "q": "Which of the following statements BEST describes a commit in Git?",
+  "correct": [
+   "A commit is a saved snapshot of changes with a message explaining them."
+  ],
+  "wrong": [
+   "A commit merges two branches of code into one branch.",
+   "A commit is a request asking a peer to review a change.",
+   "A commit pushes a configuration directly to a network device."
+  ],
+  "ex": "Commits record changes with messages and authors."
+ },
+ {
+  "q": "Which of the following Git feature lets engineers work on changes without affecting the main config?",
+  "correct": [
+   "Branches"
+  ],
+  "wrong": [
+   "Tags only",
+   "Ping",
+   "Traceroute"
+  ],
+  "ex": "Branches isolate work until merged."
+ },
+ {
+  "q": "A network team uses Git for configs.\nWhich actions support safe changes? (Choose two.)",
+  "correct": [
+   "Work in feature branches",
+   "Merge after review"
+  ],
+  "wrong": [
+   "Edit main directly always",
+   "Delete history often",
+   "Share admin passwords"
+  ],
+  "ex": "Branching and review reduce risk."
+ },
+ {
+  "q": "Two engineers edit the same switch template, and Git reports a merge conflict.\nWhich of the following should be done?",
+  "correct": [
+   "Resolve, then merge"
+  ],
+  "wrong": [
+   "Delete the repository",
+   "Push both versions blindly",
+   "Disable Git for the template"
+  ],
+  "ex": "Conflicts must be reconciled before merging."
+ },
+ {
+  "q": "Which of the following is MOST likely a disadvantage of IaC?",
+  "correct": [
+   "A learning curve for staff"
+  ],
+  "wrong": [
+   "Less consistency",
+   "No version history",
+   "More typing errors"
+  ],
+  "ex": "Teams need skills and tooling to adopt IaC."
+ },
+ {
+  "q": "A team wants to know who changed a firewall rule last week and why.\nWhich IaC practice provides this information?",
+  "correct": [
+   "Git commit history"
+  ],
+  "wrong": [
+   "Device running configs",
+   "Syslog from the firewall",
+   "Golden config baseline"
+  ],
+  "ex": "Commit history records authors and reasons."
+ },
+ {
+  "q": "Which of the following BEST describes \"automation\" relative to IaC?",
+  "correct": [
+   "Executes defined changes"
+  ],
+  "wrong": [
+   "Replaces all engineers",
+   "Removes need for testing",
+   "Eliminates documentation"
+  ],
+  "ex": "Automation applies the code; humans design and review it."
+ },
+ {
+  "q": "An organization plans to automate network changes.\nWhich prerequisites are important? (Choose two.)",
+  "correct": [
+   "Standard configs",
+   "API/SSH access"
+  ],
+  "wrong": [
+   "Unique configs on every device",
+   "No credential management",
+   "No test environment needed"
+  ],
+  "ex": "Standards and programmatic access enable automation."
+ },
+ {
+  "q": "A data center team uses IaC to spin up identical test networks for each developer branch.\nWhich benefit does this demonstrate?",
+  "correct": [
+   "Repeatable builds"
+  ],
+  "wrong": [
+   "Random configurations",
+   "Manual setup is required",
+   "Higher error rates"
+  ],
+  "ex": "IaC creates consistent environments on demand."
+ },
+ {
+  "q": "Which of the following file contains an Ansible list of devices to manage?",
+  "correct": [
+   "The inventory file"
+  ],
+  "wrong": [
+   "A router table",
+   "A DHCP scope",
+   "A DNS zone"
+  ],
+  "ex": "The inventory lists managed hosts and groups."
+ },
+ {
+  "q": "An Ansible playbook fails to connect to a new switch.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "Inventory and SSH"
+  ],
+  "wrong": [
+   "Git branch name used",
+   "Template variable names",
+   "Pipeline lint settings"
+  ],
+  "ex": "Ansible needs the device listed and reachable via SSH/API."
+ },
+ {
+  "q": "Which of the following describes \"infrastructure drift remediation\"?",
+  "correct": [
+   "Reapplying code state"
+  ],
+  "wrong": [
+   "Adding new manual changes",
+   "Ignoring the differences",
+   "Deleting the config backups"
+  ],
+  "ex": "Automation re-applies the desired configuration."
+ },
+ {
+  "q": "A student lists IaC keywords from the exam objectives.\nWhich are explicitly part of the objective? (Choose two.)",
+  "correct": [
+   "Automation",
+   "Source control"
+  ],
+  "wrong": [
+   "Token passing",
+   "Collision domains",
+   "Crossover cables"
+  ],
+  "ex": "The objective lists IaC with automation and source control."
+ },
+ {
+  "q": "A network admin wants to see exactly what changed between last month's and today's core switch config.\nWhich of the following is BEST?",
+  "correct": [
+   "Git diff of versions"
+  ],
+  "wrong": [
+   "Compare running to startup",
+   "Reboot and recheck the switch",
+   "Review the syslog server"
+  ],
+  "ex": "Diffs show line-by-line changes."
+ },
+ {
+  "q": "Which of the following is MOST likely stored alongside IaC code to describe how to use it?",
+  "correct": [
+   "A README file"
+  ],
+  "wrong": [
+   "Packet captures",
+   "Running configs",
+   "Host lists"
+  ],
+  "ex": "Documentation helps teams use and maintain code."
+ },
+ {
+  "q": "A team's automation pushed a VLAN change to all switches at once and caused a campus outage.\nWhich practice would BEST reduce this risk next time?",
+  "correct": [
+   "Staged pilot rollout"
+  ],
+  "wrong": [
+   "Push to all switches faster",
+   "Skip version control for it",
+   "Disable pipeline testing"
+  ],
+  "ex": "Gradual rollouts limit the blast radius."
+ },
+ {
+  "q": "A network technician is asked to add a new VLAN to 25 access switches. The team stores all switch configs in Git and deploys them with Ansible.\nWhich of the following is the BEST way to make the change?",
+  "correct": [
+   "Edit the template, get it reviewed, then deploy through automation"
+  ],
+  "wrong": [
+   "Log in to each switch",
+   "Email each change",
+   "Reboot all switches"
+  ],
+  "ex": "Changing the code and deploying through the pipeline keeps every switch consistent and tracked."
+ },
+ {
+  "q": "A manager asks a technician why the team keeps network configs in a Git repository.\nWhich of the following are valid reasons? (Choose two.)",
+  "correct": [
+   "Rollback to earlier versions",
+   "Record of who changed what"
+  ],
+  "wrong": [
+   "Encrypts traffic on the LAN",
+   "Replaces device backups by DHCP",
+   "Speeds up switch hardware"
+  ],
+  "ex": "Source control provides history, accountability, and easy rollback."
+ }
+]

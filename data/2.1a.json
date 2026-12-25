@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a static route?",
+  "correct": [
+   "A static route is a path that an administrator manually configures."
+  ],
+  "wrong": [
+   "A static route is learned automatically from OSPF neighbors.",
+   "A static route is learned from BGP peers at the ISP edge.",
+   "A static route is created automatically by a DHCP server."
+  ],
+  "ex": "Static routes are entered by an administrator and don't change automatically."
+ },
+ {
+  "q": "Which of the following is a PRIMARY advantage of static routing?",
+  "correct": [
+   "Low overhead and predictable paths"
+  ],
+  "wrong": [
+   "Automatic reroute",
+   "Easy scaling",
+   "Learns new networks"
+  ],
+  "ex": "Static routes use no routing protocol traffic and always follow the configured path."
+ },
+ {
+  "q": "Which of the following is a PRIMARY disadvantage of static routing?",
+  "correct": [
+   "Static routes do not reroute automatically when a link fails."
+  ],
+  "wrong": [
+   "Static routes use high CPU because of frequent updates.",
+   "Static routes require neighbor adjacencies to be formed.",
+   "Static routes flood updates every 30 seconds to neighbors."
+  ],
+  "ex": "Static routes don't adapt when links fail unless backups are configured."
+ },
+ {
+  "q": "A small branch office has one router with a single connection to headquarters. All non-local traffic must go to HQ.\nWhich of the following is the SIMPLEST routing configuration?",
+  "correct": [
+   "Static default route"
+  ],
+  "wrong": [
+   "OSPF multi-area design",
+   "Full BGP table from ISP",
+   "EIGRP with route summaries"
+  ],
+  "ex": "A stub network with one exit only needs a default route."
+ },
+ {
+  "q": "Which of the following represents an IPv4 default route?",
+  "correct": [
+   "0.0.0.0/0"
+  ],
+  "wrong": [
+   "255.255.255.255/32",
+   "127.0.0.0/8",
+   "169.254.0.0/16"
+  ],
+  "ex": "0.0.0.0/0 matches every destination."
+ },
+ {
+  "q": "Which of the following Cisco commands creates a default route toward 203.0.113.1?",
+  "correct": [
+   "ip route 0.0.0.0 0.0.0.0 203.0.113.1"
+  ],
+  "wrong": [
+   "ip route 203.0.113.1 0.0.0.0 0.0.0.0",
+   "ip default-network 0.0.0.0 203.0.113.1",
+   "route add default 0.0.0.0 to 203.0.113.1"
+  ],
+  "ex": "The syntax is ip route <network> <mask> <next-hop>."
+ },
+ {
+  "q": "A router must reach 10.50.0.0/16 through next hop 192.168.1.2.\nWhich of the following commands is CORRECT?",
+  "correct": [
+   "ip route 10.50.0.0 255.255.0.0 192.168.1.2"
+  ],
+  "wrong": [
+   "ip route 192.168.1.2 255.255.0.0 10.50.0.0",
+   "ip route 10.50.0.0 0.0.255.255 192.168.1.2",
+   "ip route 10.50.0.0/16 next 192.168.1.2 only"
+  ],
+  "ex": "Network, mask, then next-hop address."
+ },
+ {
+  "q": "A network engineer evaluates static routing for a network.\nWhich of the following situations are GOOD fits for static routes? (Choose two.)",
+  "correct": [
+   "Stub branch with one uplink",
+   "Default route to an ISP"
+  ],
+  "wrong": [
+   "Large mesh of 200 routers",
+   "Frequently changing topology",
+   "Many redundant WAN paths"
+  ],
+  "ex": "Static routing suits simple, stable topologies."
+ },
+ {
+  "q": "Which of the following statements BEST describes a floating static route?",
+  "correct": [
+   "It is a backup static route with a higher AD than the primary route."
+  ],
+  "wrong": [
+   "It is a route that moves automatically between VLANs on a switch.",
+   "It is a route that is learned only through OSPF updates.",
+   "It is a route that always has the lowest metric in the table."
+  ],
+  "ex": "A floating static has a higher administrative distance so it's used only if the primary fails."
+ },
+ {
+  "q": "A branch uses OSPF over an MPLS link to HQ and wants a backup static route over an LTE link that is used only if OSPF routes disappear.\nWhich of the following should be configured?",
+  "correct": [
+   "A floating static route with an AD greater than 110"
+  ],
+  "wrong": [
+   "A static route with AD 1",
+   "A second OSPF area",
+   "A default route with AD 0"
+  ],
+  "ex": "Setting AD above OSPF's 110 keeps the static route as a backup."
+ },
+ {
+  "q": "Which of the following is the default administrative distance of a static route on Cisco devices?",
+  "correct": [
+   "1"
+  ],
+  "wrong": [
+   "0 (connected)",
+   "90 (EIGRP)",
+   "110 (OSPF)"
+  ],
+  "ex": "Static routes default to AD 1; directly connected routes are 0."
+ },
+ {
+  "q": "An administrator adds a static route but traffic still fails. The next-hop address is not reachable on any connected interface.\nWhich of the following BEST explains the problem?",
+  "correct": [
+   "The next hop is unreachable"
+  ],
+  "wrong": [
+   "The mask is too specific",
+   "AD is too low",
+   "The VLAN is wrong"
+  ],
+  "ex": "A static route needs a reachable next hop to be installed and used."
+ },
+ {
+  "q": "A technician verifies static routes on a Cisco router.\nWhich of the following commands display routing information? (Choose two.)",
+  "correct": [
+   "show ip route",
+   "show running-config"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show mac address-table",
+   "show power inline"
+  ],
+  "ex": "The routing table and running config both show static routes."
+ },
+ {
+  "q": "In a Cisco routing table, which of the following codes identifies a static route?",
+  "correct": [
+   "S"
+  ],
+  "wrong": [
+   "C (connected)",
+   "O (OSPF)",
+   "D (EIGRP)"
+  ],
+  "ex": "S = static; C = connected; O = OSPF; D = EIGRP."
+ },
+ {
+  "q": "In a Cisco routing table, which of the following does \"S*\" indicate?",
+  "correct": [
+   "Static default route"
+  ],
+  "wrong": [
+   "Summary OSPF route",
+   "Secondary connected route",
+   "Suppressed BGP route"
+  ],
+  "ex": "The asterisk marks the candidate default."
+ },
+ {
+  "q": "Two sites use static routes in both directions. A new subnet 10.9.9.0/24 is added at Site A, but hosts at Site B can't reach it.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Site B lacks a route to it"
+  ],
+  "wrong": [
+   "Site A lacks a default route",
+   "OSPF timers mismatch",
+   "DNS record missing"
+  ],
+  "ex": "With static routing, every new subnet must be added manually on remote routers."
+ },
+ {
+  "q": "Which of the following statements BEST describes a stub network?",
+  "correct": [
+   "It is a network that has only one path in and out."
+  ],
+  "wrong": [
+   "It is a network that has many exit paths to other networks.",
+   "It is a network that runs only BGP with external peers.",
+   "It is a network that contains no end hosts at all."
+  ],
+  "ex": "Stub networks have a single connection to the rest of the network."
+ },
+ {
+  "q": "Traffic between two routers loops back and forth until TTL expires. Each router has a static route pointing to the other for the same network.\nWhich of the following BEST describes the problem?",
+  "correct": [
+   "Routing loop"
+  ],
+  "wrong": [
+   "Broadcast storm",
+   "Duplex mismatch",
+   "VLAN mismatch"
+  ],
+  "ex": "Misconfigured static routes can create loops."
+ },
+ {
+  "q": "Which of the following commands adds a static route on a Windows host?",
+  "correct": [
+   "route add"
+  ],
+  "wrong": [
+   "netsh wlan add",
+   "ipconfig /route",
+   "arp -s route"
+  ],
+  "ex": "route add <network> mask <mask> <gateway>."
+ },
+ {
+  "q": "Which of the following Linux commands adds a static route?",
+  "correct": [
+   "ip route add"
+  ],
+  "wrong": [
+   "ip link add",
+   "ifconfig route",
+   "arp route add"
+  ],
+  "ex": "ip route add <prefix> via <next-hop>."
+ },
+ {
+  "q": "A student compares static and dynamic routing.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Static uses no protocol traffic",
+   "Dynamic adapts to failures"
+  ],
+  "wrong": [
+   "Static adapts to failures",
+   "Dynamic needs no CPU or memory",
+   "Static scales best for large nets"
+  ],
+  "ex": "Static routing is low overhead but manual; dynamic routing adapts."
+ },
+ {
+  "q": "A security policy forbids routing protocol advertisements on a DMZ segment, but the DMZ router must reach internal networks.\nWhich of the following is BEST?",
+  "correct": [
+   "Static routes"
+  ],
+  "wrong": [
+   "OSPF on the DMZ",
+   "EIGRP on the DMZ",
+   "RIP on the DMZ"
+  ],
+  "ex": "Static routes avoid sending routing updates."
+ },
+ {
+  "q": "Which of the following statements BEST describes a directly connected route?",
+  "correct": [
+   "It is a network configured on one of the router's own active interfaces."
+  ],
+  "wrong": [
+   "It is a route learned from a neighbor using a routing protocol.",
+   "It is a route that a DHCP server pushes to the router.",
+   "It is a route to the internet that the ISP configures."
+  ],
+  "ex": "Configured interface subnets appear as connected routes (AD 0)."
+ },
+ {
+  "q": "A router has a static route to 172.16.0.0/16 and a connected route 172.16.5.0/24. A packet arrives for 172.16.5.20.\nWhich route is used?",
+  "correct": [
+   "The /24 connected route"
+  ],
+  "wrong": [
+   "The /16 static route",
+   "Both equally (load share)",
+   "Neither route matches"
+  ],
+  "ex": "Longest prefix match selects the most specific route."
+ },
+ {
+  "q": "Which of the following describes a static route configured with an exit interface instead of a next-hop IP?",
+  "correct": [
+   "A directly attached static route that points to an exit interface"
+  ],
+  "wrong": [
+   "A floating static route used only as a backup",
+   "A recursive static route that resolves a next hop",
+   "A summary static route that covers several subnets"
+  ],
+  "ex": "Pointing to an interface makes the route appear directly attached."
+ },
+ {
+  "q": "An engineer configures a static route on a point-to-point serial link using only the exit interface.\nWhy is this acceptable here?",
+  "correct": [
+   "One possible next hop"
+  ],
+  "wrong": [
+   "Ethernet needs no ARP",
+   "AD becomes 0",
+   "Interfaces never fail"
+  ],
+  "ex": "On point-to-point links there's only one neighbor."
+ },
+ {
+  "q": "Which of the following describes a summary static route?",
+  "correct": [
+   "One route that covers many subnets"
+  ],
+  "wrong": [
+   "A route to one host",
+   "A BGP-learned route",
+   "A route with AD 255"
+  ],
+  "ex": "Summaries reduce routing table size."
+ },
+ {
+  "q": "A branch uses subnets 10.20.0.0/24 through 10.20.3.0/24. HQ wants a single static route to reach all four.\nWhich of the following routes is BEST?",
+  "correct": [
+   "10.20.0.0/22"
+  ],
+  "wrong": [
+   "10.20.0.0/24",
+   "10.20.0.0/16",
+   "10.0.0.0/8"
+  ],
+  "ex": "Four contiguous /24s summarize to a /22."
+ },
+ {
+  "q": "A network engineer troubleshoots a static route that doesn't appear in the routing table.\nWhich of the following are LIKELY causes? (Choose two.)",
+  "correct": [
+   "Exit interface down",
+   "Next hop unreachable"
+  ],
+  "wrong": [
+   "AD set to the default of 1",
+   "Correct subnet mask used",
+   "DNS server is offline"
+  ],
+  "ex": "A static route is removed if its interface or next hop is unavailable."
+ },
+ {
+  "q": "Which of the following is the administrative distance that makes a route unusable?",
+  "correct": [
+   "255"
+  ],
+  "wrong": [
+   "0",
+   "1",
+   "120"
+  ],
+  "ex": "AD 255 means the route is never trusted."
+ },
+ {
+  "q": "A floating static route was configured with AD 5 while OSPF (AD 110) provides the primary path. The backup path is being used even though OSPF is up.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Raise static AD above 110"
+  ],
+  "wrong": [
+   "Lower OSPF AD to 120",
+   "Remove all the OSPF routes",
+   "Set the static AD to 1"
+  ],
+  "ex": "The backup must have a higher AD than the primary."
+ },
+ {
+  "q": "Which of the following IPv6 default route is used in static configuration?",
+  "correct": [
+   "::/0"
+  ],
+  "wrong": [
+   "::1/128",
+   "fe80::/10",
+   "ff00::/8"
+  ],
+  "ex": "::/0 is the IPv6 default route."
+ },
+ {
+  "q": "An engineer needs an IPv6 default route toward 2001:db8::1.\nWhich Cisco command is CORRECT?",
+  "correct": [
+   "ipv6 route ::/0 2001:db8::1"
+  ],
+  "wrong": [
+   "ip route ::/0 2001:db8::1",
+   "ipv6 route 2001:db8::1 ::/0",
+   "ipv6 default ::1 2001:db8::1"
+  ],
+  "ex": "ipv6 route <prefix> <next-hop>."
+ },
+ {
+  "q": "Which of the following statements BEST describes a null route (route to Null0)?",
+  "correct": [
+   "Traffic that matches the route is silently discarded by the router."
+  ],
+  "wrong": [
+   "Traffic that matches the route is sent directly to the ISP.",
+   "Traffic that matches the route is duplicated to a monitor port.",
+   "Traffic that matches the route is encrypted before forwarding."
+  ],
+  "ex": "Null routes black-hole traffic, often used to block or prevent loops with summaries."
+ },
+ {
+  "q": "A company is under attack from a single malicious network, and the edge router must drop all traffic to it quickly.\nWhich of the following is a FAST option?",
+  "correct": [
+   "A static route to Null0"
+  ],
+  "wrong": [
+   "Raise OSPF cost",
+   "Add a VLAN",
+   "Lower the TTL"
+  ],
+  "ex": "Black-holing the destination drops matching traffic."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to choose static routing in a lab with three routers?",
+  "correct": [
+   "Simple and predictable"
+  ],
+  "wrong": [
+   "Auto-learns new links",
+   "Faster convergence",
+   "Needs no configuration"
+  ],
+  "ex": "Small labs are easy to configure statically."
+ },
+ {
+  "q": "A company grows from 3 to 40 routers using only static routes, and each change requires updates on many devices.\nWhich of the following is the BEST improvement?",
+  "correct": [
+   "Deploy a dynamic protocol"
+  ],
+  "wrong": [
+   "Add more static routes",
+   "Use larger subnet masks",
+   "Remove all default routes"
+  ],
+  "ex": "Dynamic routing scales and adapts automatically."
+ },
+ {
+  "q": "Which of the following is MOST important when configuring static routes in both directions between two sites?",
+  "correct": [
+   "A return route on the remote side"
+  ],
+  "wrong": [
+   "Same VLAN ID",
+   "Same hostname",
+   "Same NTP server"
+  ],
+  "ex": "Traffic must be routable both ways."
+ },
+ {
+  "q": "Site A can send pings to Site B, but replies never return. Site A has a static route to Site B.\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "A route back to Site A on Site B's router"
+  ],
+  "wrong": [
+   "A route at Site A",
+   "A DNS record",
+   "A DHCP scope"
+  ],
+  "ex": "Asymmetric configuration breaks return traffic."
+ },
+ {
+  "q": "A student lists static route parameters on Cisco IOS.\nWhich values are part of the \"ip route\" command? (Choose two.)",
+  "correct": [
+   "Network and mask",
+   "Next hop or interface"
+  ],
+  "wrong": [
+   "VLAN ID and trunk mode",
+   "DHCP pool name and lease",
+   "SNMP community string"
+  ],
+  "ex": "ip route <network> <mask> <next-hop|interface> [AD]."
+ },
+ {
+  "q": "Which of the following does a host default gateway act as?",
+  "correct": [
+   "Static default route"
+  ],
+  "wrong": [
+   "Dynamic OSPF route",
+   "BGP neighbor session",
+   "Summary route entry"
+  ],
+  "ex": "A host's default gateway is effectively a static default route."
+ },
+ {
+  "q": "An ISP router has a static route for a customer's /29 pointing to the customer's WAN IP.\nWhich of the following BEST describes this design?",
+  "correct": [
+   "Static for a stub customer"
+  ],
+  "wrong": [
+   "OSPF adjacency to customer",
+   "BGP full table to the customer",
+   "EIGRP stub routing config"
+  ],
+  "ex": "ISPs often use static routes for single-homed customers."
+ },
+ {
+  "q": "Which of the following tracks reachability to change which static route is used?",
+  "correct": [
+   "IP SLA object tracking"
+  ],
+  "wrong": [
+   "DHCP snooping on the switch",
+   "Spanning tree PortFast",
+   "LLDP neighbor discovery"
+  ],
+  "ex": "Tracking removes a static route when a probe fails."
+ },
+ {
+  "q": "A branch has two internet links with static defaults. When ISP A's upstream fails but the link stays up, traffic still uses ISP A.\nWhich of the following would BEST fix this?",
+  "correct": [
+   "Track route with IP SLA"
+  ],
+  "wrong": [
+   "Lower the AD on ISP A route",
+   "Remove the ISP B route",
+   "Disable both static routes"
+  ],
+  "ex": "Probing beyond the link detects upstream failure."
+ },
+ {
+  "q": "Which of the following describes \"recursive lookup\" for a static route?",
+  "correct": [
+   "The router looks up the route to the next hop itself."
+  ],
+  "wrong": [
+   "Router queries DNS",
+   "Router asks DHCP",
+   "Router floods ARP"
+  ],
+  "ex": "The router finds how to reach the next-hop IP in its table."
+ },
+ {
+  "q": "A network engineer designs a branch with primary MPLS and backup broadband.\nWhich of the following configurations meet the design? (Choose two.)",
+  "correct": [
+   "Dynamic primary route",
+   "Floating static backup"
+  ],
+  "wrong": [
+   "Both static routes with AD 1",
+   "Backup static route with AD 0",
+   "No default route at the branch"
+  ],
+  "ex": "Dynamic primary with a higher-AD static backup provides failover."
+ },
+ {
+  "q": "A firewall needs a route to 192.168.50.0/24 located behind an internal router at 10.0.0.2.\nWhich of the following should be configured on the firewall?",
+  "correct": [
+   "Static route via 10.0.0.2"
+  ],
+  "wrong": [
+   "Default route via 10.0.0.2",
+   "NAT rule to 10.0.0.2",
+   "DHCP relay to 10.0.0.2"
+  ],
+  "ex": "A specific static route directs internal traffic to the internal router."
+ },
+ {
+  "q": "Which of the following outputs confirms traffic follows a static route to a destination?",
+  "correct": [
+   "traceroute path hops"
+  ],
+  "wrong": [
+   "DHCP lease table",
+   "DNS cache entries",
+   "ARP for the host only"
+  ],
+  "ex": "Traceroute shows the actual next hops."
+ },
+ {
+  "q": "A student lists facts about static routes.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Default AD of 1",
+   "Manually maintained"
+  ],
+  "wrong": [
+   "Default AD of 110",
+   "Auto-update on failure",
+   "Require neighbor hellos"
+  ],
+  "ex": "Static routes have AD 1 and require manual maintenance."
+ },
+ {
+  "q": "A technician is setting up a small clinic network with one router connected to the ISP. The router must send all internet-bound traffic to the ISP gateway at 198.51.100.1.\nWhich of the following should the technician configure?",
+  "correct": [
+   "A default static route"
+  ],
+  "wrong": [
+   "OSPF with the ISP",
+   "BGP with the ISP",
+   "RIP with the ISP"
+  ],
+  "ex": "A single static default route sends all unknown traffic to the ISP."
+ }
+]

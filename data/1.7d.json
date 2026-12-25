@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following address ranges is used by APIPA?",
+  "correct": [
+   "169.254.0.0/16"
+  ],
+  "wrong": [
+   "172.16.0.0/12",
+   "127.0.0.0/8",
+   "192.168.254.0/24"
+  ],
+  "ex": "Automatic Private IP Addressing uses 169.254.0.0/16."
+ },
+ {
+  "q": "Which of the following BEST describes when a Windows host assigns itself an APIPA address?",
+  "correct": [
+   "No DHCP server responds"
+  ],
+  "wrong": [
+   "A static IP is configured",
+   "DNS lookups fail",
+   "The gateway is down"
+  ],
+  "ex": "APIPA is a fallback when DHCP fails."
+ },
+ {
+  "q": "A user reports no network access. The PC's IP address is 169.254.88.12 with a mask of 255.255.0.0.\nWhich of the following should the technician check FIRST?",
+  "correct": [
+   "DHCP server reachability"
+  ],
+  "wrong": [
+   "DNS server settings",
+   "Browser proxy settings",
+   "Default gateway MAC entry"
+  ],
+  "ex": "APIPA indicates the client couldn't get a DHCP lease."
+ },
+ {
+  "q": "A help desk technician sees several PCs with 169.254.x.x addresses on one floor.\nWhich of the following are LIKELY causes? (Choose two.)",
+  "correct": [
+   "DHCP scope exhausted",
+   "Missing DHCP relay"
+  ],
+  "wrong": [
+   "Wrong DNS suffix",
+   "Expired TLS certificate",
+   "Incorrect NTP server"
+  ],
+  "ex": "Clients can't obtain leases from DHCP."
+ },
+ {
+  "q": "Which of the following subnet masks is used with APIPA addresses?",
+  "correct": [
+   "255.255.0.0"
+  ],
+  "wrong": [
+   "255.255.255.0",
+   "255.0.0.0",
+   "255.255.255.252"
+  ],
+  "ex": "APIPA uses /16."
+ },
+ {
+  "q": "Which of the following statements about APIPA addresses is TRUE?",
+  "correct": [
+   "They work only on the local segment and are not routed."
+  ],
+  "wrong": [
+   "They are globally unique and can be used on the internet.",
+   "They are assigned to customers by internet service providers.",
+   "They are used only for multicast traffic between routers."
+  ],
+  "ex": "Link-local addresses work only on the local segment."
+ },
+ {
+  "q": "Two PCs on the same switch both have APIPA addresses after the DHCP server fails.\nWhich of the following can they MOST likely do?",
+  "correct": [
+   "Talk locally"
+  ],
+  "wrong": [
+   "Browse the internet",
+   "Reach other subnets",
+   "Contact the DNS server"
+  ],
+  "ex": "Link-local hosts can communicate on the same segment."
+ },
+ {
+  "q": "Which of the following statements BEST describes the purpose of APIPA?",
+  "correct": [
+   "It gives a host a link-local address so it can talk locally when DHCP fails."
+  ],
+  "wrong": [
+   "It provides public internet addresses to hosts that need them.",
+   "It provides a loopback interface for testing the TCP/IP stack.",
+   "It assigns multicast group addresses for routing protocols."
+  ],
+  "ex": "APIPA allows minimal local communication without DHCP."
+ },
+ {
+  "q": "After a DHCP server outage is fixed, a PC still shows 169.254.10.5.\nWhich of the following is the QUICKEST fix?",
+  "correct": [
+   "ipconfig /renew"
+  ],
+  "wrong": [
+   "ipconfig /flushdns",
+   "netsh winsock reset",
+   "Replace the NIC"
+  ],
+  "ex": "Requesting a new lease replaces the APIPA address."
+ },
+ {
+  "q": "A technician compares APIPA and RFC 1918 addresses.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "APIPA: self-assigned",
+   "RFC 1918: admin-set"
+  ],
+  "wrong": [
+   "APIPA is routable",
+   "RFC 1918 is 169.254/16",
+   "APIPA requires a DHCP server"
+  ],
+  "ex": "APIPA is automatic; private RFC 1918 ranges are assigned deliberately."
+ },
+ {
+  "q": "Which of the following RFCs defines IPv4 link-local addressing (APIPA)?",
+  "correct": [
+   "RFC 3927"
+  ],
+  "wrong": [
+   "RFC 1918",
+   "RFC 6598",
+   "RFC 4291"
+  ],
+  "ex": "RFC 3927 covers 169.254/16."
+ },
+ {
+  "q": "Which of the following is the IPv6 equivalent of APIPA-style link-local addressing?",
+  "correct": [
+   "fe80::/10"
+  ],
+  "wrong": [
+   "ff00::/8",
+   "2000::/3",
+   "fc00::/7 ULA"
+  ],
+  "ex": "IPv6 link-local addresses begin with fe80."
+ },
+ {
+  "q": "A new VLAN is created and users get 169.254.x.x addresses. The DHCP server is on another subnet and has a scope for the new VLAN.\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "An ip helper-address on the new VLAN's SVI"
+  ],
+  "wrong": [
+   "A DNS A record",
+   "A longer lease",
+   "An NTP server"
+  ],
+  "ex": "Without a relay, DHCP broadcasts don't reach the server."
+ },
+ {
+  "q": "Which of the following statements BEST describes how an APIPA client avoids duplicate addresses?",
+  "correct": [
+   "It sends ARP probes and uses the address only if no other host answers."
+  ],
+  "wrong": [
+   "It performs DNS lookups to see if the address is registered.",
+   "It asks the default router to approve the chosen address.",
+   "It uses its MAC address as the address so no conflict occurs."
+  ],
+  "ex": "The host checks via ARP that the chosen address is unused."
+ },
+ {
+  "q": "A laptop with a valid DHCP lease gets 169.254.x.x after being connected to a switch port in a different VLAN that has no DHCP.\nWhich of the following BEST explains this?",
+  "correct": [
+   "No DHCP on that VLAN"
+  ],
+  "wrong": [
+   "Static IP conflict",
+   "DNS misconfiguration",
+   "Wrong browser settings"
+  ],
+  "ex": "The new VLAN has no DHCP service."
+ },
+ {
+  "q": "Which of the following does an APIPA address typically lack?",
+  "correct": [
+   "Default gateway"
+  ],
+  "wrong": [
+   "A MAC address",
+   "A subnet mask",
+   "An IPv4 host address"
+  ],
+  "ex": "APIPA doesn't provide a gateway, so off-subnet traffic fails."
+ },
+ {
+  "q": "A technician troubleshoots a user with an APIPA address.\nWhich of the following steps are appropriate? (Choose two.)",
+  "correct": [
+   "Check link light",
+   "Verify DHCP service"
+  ],
+  "wrong": [
+   "Change the DNS suffix",
+   "Update the web browser",
+   "Reset the email password"
+  ],
+  "ex": "Physical connectivity and DHCP availability are key."
+ },
+ {
+  "q": "A wireless client shows 169.254.x.x after connecting to a guest SSID. Other guests receive normal addresses.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Its DHCP request failed"
+  ],
+  "wrong": [
+   "SSID broadcast is disabled",
+   "Guest DNS server is offline",
+   "Internet link is down"
+  ],
+  "ex": "The client individually failed to get a lease."
+ },
+ {
+  "q": "Which of the following addresses is an APIPA address?",
+  "correct": [
+   "169.254.1.100"
+  ],
+  "wrong": [
+   "169.253.1.100",
+   "172.254.1.100",
+   "192.254.1.100"
+  ],
+  "ex": "Only 169.254.x.x is APIPA."
+ },
+ {
+  "q": "Which of the following is NOT a valid APIPA address?",
+  "correct": [
+   "169.255.1.1"
+  ],
+  "wrong": [
+   "169.254.1.1",
+   "169.254.200.5",
+   "169.254.100.50"
+  ],
+  "ex": "APIPA is limited to 169.254.0.0/16."
+ },
+ {
+  "q": "A network monitor shows a spike in hosts with 169.254.x.x addresses across many VLANs at once.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Central DHCP server down"
+  ],
+  "wrong": [
+   "One bad patch cable",
+   "One NIC driver issue",
+   "One user's host firewall"
+  ],
+  "ex": "Widespread APIPA suggests a DHCP service failure."
+ },
+ {
+  "q": "Which of the following operating systems use APIPA or similar link-local fallback?",
+  "correct": [
+   "Windows and macOS clients use link-local fallback when DHCP fails."
+  ],
+  "wrong": [
+   "Only Linux servers use link-local fallback addressing.",
+   "Only managed network switches use link-local fallback.",
+   "Only network printers use link-local fallback addressing."
+  ],
+  "ex": "Most desktop OSs self-assign link-local addresses."
+ },
+ {
+  "q": "A student lists facts about APIPA.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Uses 169.254.0.0/16",
+   "Indicates DHCP failure"
+  ],
+  "wrong": [
+   "Provides internet access",
+   "Uses 10.0.0.0/8",
+   "Requires a router"
+  ],
+  "ex": "APIPA uses 169.254/16 and signals DHCP problems."
+ },
+ {
+  "q": "Two devices connected directly with a cable and no DHCP server need to communicate for a quick file transfer.\nWhich of the following allows this without manual configuration?",
+  "correct": [
+   "APIPA link-local"
+  ],
+  "wrong": [
+   "Public IPs",
+   "Loopback addresses",
+   "CGNAT"
+  ],
+  "ex": "Both self-assign link-local addresses."
+ },
+ {
+  "q": "Which of the following should routers do with packets sourced from 169.254.0.0/16?",
+  "correct": [
+   "They should drop them, because link-local traffic must stay on its segment."
+  ],
+  "wrong": [
+   "They should forward them to the ISP like any other internet traffic.",
+   "They should translate them to IPv6 link-local addresses first.",
+   "They should broadcast them to every connected subnet."
+  ],
+  "ex": "Link-local addresses aren't routed."
+ },
+ {
+  "q": "A firewall log shows outbound packets with source 169.254.5.5 being dropped at the internet edge.\nWhich of the following BEST explains the drop?",
+  "correct": [
+   "Link-local source addresses must not be routed off the segment."
+  ],
+  "wrong": [
+   "TCP port 80 is blocked",
+   "DNS servers are down",
+   "NAT is misconfigured"
+  ],
+  "ex": "Link-local addresses shouldn't leave the segment."
+ },
+ {
+  "q": "Which of the following DHCP problems would MOST likely cause APIPA?",
+  "correct": [
+   "Pool exhaustion"
+  ],
+  "wrong": [
+   "Long lease times",
+   "Correct exclusions",
+   "Short DNS TTLs"
+  ],
+  "ex": "When no addresses are available, clients fall back to APIPA."
+ },
+ {
+  "q": "A network technician investigates why a printer gets 169.254.x.x every morning.\nWhich causes are MOST likely? (Choose two.)",
+  "correct": [
+   "Printer boots early",
+   "Slow port (STP)"
+  ],
+  "wrong": [
+   "Printer DNS record expired",
+   "Printer firmware is outdated",
+   "User password expired"
+  ],
+  "ex": "Timing issues (boot order or STP delays) can cause DHCP timeouts."
+ },
+ {
+  "q": "PCs get APIPA addresses for about 30 seconds after boot, then receive DHCP leases.\nWhich of the following would MOST likely fix the delay?",
+  "correct": [
+   "Enable PortFast"
+  ],
+  "wrong": [
+   "Increase the DHCP lease time",
+   "Add more DNS servers",
+   "Shorten the DNS TTL"
+  ],
+  "ex": "STP listening/learning delays DHCP; PortFast skips them."
+ },
+ {
+  "q": "Which of the following is the FIRST host address in the APIPA range typically used?",
+  "correct": [
+   "169.254.1.0"
+  ],
+  "wrong": [
+   "169.254.0.0",
+   "169.254.255.255",
+   "169.254.0.1 only"
+  ],
+  "ex": "RFC 3927 reserves the first and last /24s; hosts use 169.254.1.0–169.254.254.255."
+ },
+ {
+  "q": "A technician runs ipconfig and sees \"Autoconfiguration IPv4 Address: 169.254.20.20.\"\nWhich of the following does this indicate?",
+  "correct": [
+   "Self-assigned address"
+  ],
+  "wrong": [
+   "DHCP-assigned address",
+   "Static address",
+   "Public address"
+  ],
+  "ex": "Windows labels APIPA addresses as autoconfiguration."
+ },
+ {
+  "q": "An engineer designs DHCP redundancy to avoid APIPA issues.\nWhich of the following help? (Choose two.)",
+  "correct": [
+   "DHCP failover pair",
+   "Relays to two servers"
+  ],
+  "wrong": [
+   "Single DHCP server only",
+   "Disable all DHCP relays",
+   "Longer DNS TTL values"
+  ],
+  "ex": "Redundant DHCP prevents lease failures."
+ },
+ {
+  "q": "Which of the following tools would BEST confirm whether DHCP offers are reaching a client?",
+  "correct": [
+   "A packet capture"
+  ],
+  "wrong": [
+   "ping -t",
+   "nslookup",
+   "tracert"
+  ],
+  "ex": "Captures show Discover/Offer exchanges."
+ },
+ {
+  "q": "A packet capture shows a client sending DHCP Discover repeatedly with no Offer, then the client assigns 169.254.33.7.\nWhich of the following is confirmed?",
+  "correct": [
+   "No DHCP server answered"
+  ],
+  "wrong": [
+   "DNS resolution failed",
+   "Gateway was misconfigured",
+   "An IP conflict occurred"
+  ],
+  "ex": "No Offer means no reachable DHCP server responded."
+ },
+ {
+  "q": "Which of the following statements BEST describes a link-local address?",
+  "correct": [
+   "It is valid only on the local network segment and is not routed."
+  ],
+  "wrong": [
+   "It is valid across the internet like any public address.",
+   "It is valid only for loopback testing on the local host.",
+   "It is valid only for sending traffic to multicast groups."
+  ],
+  "ex": "Link-local addresses don't cross routers."
+ },
+ {
+  "q": "A user moves a desktop to a new office and gets an APIPA address. The wall jack isn't patched to a switch.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "No physical connectivity"
+  ],
+  "wrong": [
+   "DHCP exclusion range",
+   "DNS misconfiguration",
+   "Duplicate IP address on LAN"
+  ],
+  "ex": "Without a link to the network, DHCP can't succeed (or the OS shows no link)."
+ },
+ {
+  "q": "A technician uses APIPA symptoms to narrow down issues.\nWhich conclusions are reasonable? (Choose two.)",
+  "correct": [
+   "DHCP not reached",
+   "Layer 1/2 may be fine"
+  ],
+  "wrong": [
+   "DNS is the root cause",
+   "Internet is down",
+   "Gateway is wrong"
+  ],
+  "ex": "APIPA means the NIC has link but no DHCP response."
+ },
+ {
+  "q": "Which of the following describes the subnet that APIPA hosts are on?",
+  "correct": [
+   "169.254.0.0/16"
+  ],
+  "wrong": [
+   "169.254.1.0/24",
+   "169.0.0.0/8",
+   "169.254.0.0/24"
+  ],
+  "ex": "All APIPA hosts share the /16."
+ },
+ {
+  "q": "An IoT sensor network intentionally has no DHCP server, and devices talk only to a local gateway on the same segment using link-local addresses.\nWhich limitation applies?",
+  "correct": [
+   "The devices can communicate locally but cannot be routed off their segment."
+  ],
+  "wrong": [
+   "The devices cannot communicate with each other on the segment.",
+   "The devices must be assigned public IP addresses to work.",
+   "The devices require a DHCP relay agent to talk locally."
+  ],
+  "ex": "Link-local addresses can't be routed."
+ },
+ {
+  "q": "Which of the following is the MOST likely result of a host having an APIPA address?",
+  "correct": [
+   "No internet access"
+  ],
+  "wrong": [
+   "Faster web browsing",
+   "Better host security",
+   "A larger usable subnet"
+  ],
+  "ex": "Without a gateway and routable IP, the internet is unreachable."
+ },
+ {
+  "q": "A help desk script for \"no internet\" tickets includes checking the IP address.\nWhich results indicate a DHCP problem? (Choose two.)",
+  "correct": [
+   "169.254.x.x address",
+   "Autoconfiguration label"
+  ],
+  "wrong": [
+   "192.168.1.50 address",
+   "10.0.5.20 address shown",
+   "Gateway listed correctly"
+  ],
+  "ex": "APIPA addresses indicate the client didn't get a DHCP lease."
+ },
+ {
+  "q": "A DHCP relay is configured, but the DHCP server's firewall blocks UDP 67 from the relay. Clients get APIPA.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Allow UDP 67 to server"
+  ],
+  "wrong": [
+   "Allow TCP 67 on the server",
+   "Allow UDP 53 on the server",
+   "Allow TCP 443 on the server"
+  ],
+  "ex": "The server must receive relayed DHCP on UDP 67."
+ },
+ {
+  "q": "Which of the following addresses would indicate a successful DHCP lease on a typical corporate LAN?",
+  "correct": [
+   "10.20.5.33"
+  ],
+  "wrong": [
+   "169.254.5.33",
+   "127.0.0.1",
+   "0.0.0.0"
+  ],
+  "ex": "A private address from the scope indicates success."
+ },
+ {
+  "q": "A virtual machine has 169.254.x.x, while the host has a normal address. The VM uses a host-only virtual switch.\nWhich of the following BEST explains this?",
+  "correct": [
+   "No DHCP on that vSwitch"
+  ],
+  "wrong": [
+   "DNS misconfigured in VM",
+   "Host NIC has failed",
+   "VLAN tag missing on host"
+  ],
+  "ex": "Host-only networks may lack DHCP."
+ },
+ {
+  "q": "Which of the following describes \"zero configuration networking\" in IPv4?",
+  "correct": [
+   "Link-local auto-addressing"
+  ],
+  "wrong": [
+   "Manual static IPs",
+   "DHCP reservations",
+   "Carrier-grade NAT"
+  ],
+  "ex": "Zeroconf includes APIPA-style addressing and service discovery."
+ },
+ {
+  "q": "A student matches special IPv4 ranges.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "169.254/16 – APIPA",
+   "127/8 – loopback"
+  ],
+  "wrong": [
+   "10/8 – APIPA",
+   "169.254/16 – CGNAT",
+   "127/8 – multicast"
+  ],
+  "ex": "169.254 is APIPA; 127 is loopback."
+ },
+ {
+  "q": "After replacing a switch, all users on it get APIPA addresses. The new switch's uplink is in the wrong VLAN.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Fix the uplink VLAN"
+  ],
+  "wrong": [
+   "Change the DNS servers",
+   "Shorten the DHCP leases",
+   "Reboot all PCs only"
+  ],
+  "ex": "The uplink must carry the user VLAN to reach DHCP."
+ },
+ {
+  "q": "A technician is helping a teacher whose classroom PC shows 169.254.12.40. The PC's network cable was replaced earlier today, and the link light is on.\nWhich of the following should the technician try NEXT?",
+  "correct": [
+   "Renew the DHCP lease"
+  ],
+  "wrong": [
+   "Reinstall the browser",
+   "Change the DNS suffix",
+   "Set a public static IP"
+  ],
+  "ex": "With link up, renewing the lease checks whether DHCP is now reachable."
+ },
+ {
+  "q": "A network technician writes a quick reference card about 169.254.0.0/16 addresses.\nWhich statements should be on the card? (Choose two.)",
+  "correct": [
+   "Self-assigned by the host",
+   "Means DHCP wasn't reached"
+  ],
+  "wrong": [
+   "Assigned by the ISP",
+   "Routed across the internet",
+   "Same as a loopback address"
+  ],
+  "ex": "APIPA addresses are self-assigned when DHCP fails."
+ },
+ {
+  "q": "Which of the following is the default subnet mask an APIPA host uses?",
+  "correct": [
+   "/16"
+  ],
+  "wrong": [
+   "/8",
+   "/24",
+   "/30"
+  ],
+  "ex": "APIPA uses 255.255.0.0."
+ }
+]

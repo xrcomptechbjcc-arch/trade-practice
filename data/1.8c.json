@@ -1,0 +1,613 @@
+[
+ {
+  "q": "Which of the following BEST describes the core principle of zero trust architecture?",
+  "correct": [
+   "Never trust, always verify"
+  ],
+  "wrong": [
+   "Trust internal users",
+   "Trust LAN devices",
+   "Trust the VPN"
+  ],
+  "ex": "Zero trust assumes no implicit trust based on network location."
+ },
+ {
+  "q": "Which of the following does zero trust use to decide whether to grant access?",
+  "correct": [
+   "Identity, device health, and context"
+  ],
+  "wrong": [
+   "Physical location only",
+   "VLAN membership",
+   "IP address only"
+  ],
+  "ex": "Policy decisions consider who, what device, and conditions."
+ },
+ {
+  "q": "An employee on the corporate LAN is still required to authenticate and pass a device health check before reaching the HR application.\nWhich of the following security models does this reflect?",
+  "correct": [
+   "Zero trust"
+  ],
+  "wrong": [
+   "Implicit trust by network location",
+   "Perimeter-only security model",
+   "Open network access model"
+  ],
+  "ex": "Being inside the network doesn't grant access in zero trust."
+ },
+ {
+  "q": "A security architect lists zero trust components from the exam objectives.\nWhich of the following are included? (Choose two.)",
+  "correct": [
+   "Policy-based auth",
+   "Least privilege"
+  ],
+  "wrong": [
+   "Implicit trust inside the LAN",
+   "Shared administrator accounts",
+   "Flat internal network design"
+  ],
+  "ex": "ZTA relies on policy-based authN/authZ and least privilege."
+ },
+ {
+  "q": "Which of the following statements BEST describes least privilege?",
+  "correct": [
+   "Users and systems get only the access they need to do their job."
+  ],
+  "wrong": [
+   "Every user is given full administrator rights to avoid tickets.",
+   "Every user is given access to every system in the company.",
+   "Access rights are assigned based on each person's seniority."
+  ],
+  "ex": "Users and systems get the minimum access required."
+ },
+ {
+  "q": "A contractor needs access only to one project folder for three months.\nWhich of the following BEST applies least privilege?",
+  "correct": [
+   "Time-limited folder access"
+  ],
+  "wrong": [
+   "Domain admin rights for speed",
+   "Access to all shared drives",
+   "Permanent full file access"
+  ],
+  "ex": "Limit scope and duration of access."
+ },
+ {
+  "q": "Which of the following BEST describes policy-based authentication in zero trust?",
+  "correct": [
+   "Rules set how to prove ID"
+  ],
+  "wrong": [
+   "The same password for every app",
+   "No authentication on the LAN",
+   "Access granted by IP address"
+  ],
+  "ex": "Policies can require MFA or stronger checks based on risk."
+ },
+ {
+  "q": "A user logging in from an unfamiliar country is prompted for an additional MFA factor, while logins from the office aren't.\nWhich of the following does this demonstrate?",
+  "correct": [
+   "Adaptive policy-based auth"
+  ],
+  "wrong": [
+   "Static perimeter-only control",
+   "Anonymous network access",
+   "Implicit trust by user location"
+  ],
+  "ex": "Context-aware policies adjust authentication requirements."
+ },
+ {
+  "q": "Which of the following statements BEST describes authorization in zero trust?",
+  "correct": [
+   "Access is decided for each request based on identity, device, and policy."
+  ],
+  "wrong": [
+   "A single login grants access to everything for the whole day.",
+   "Access is granted based only on the VLAN a device is on.",
+   "All resources are granted once a user is on the LAN."
+  ],
+  "ex": "Each request is evaluated against policy."
+ },
+ {
+  "q": "A security engineer implements zero trust for remote access.\nWhich of the following controls are appropriate? (Choose two.)",
+  "correct": [
+   "MFA for every user",
+   "Device posture checks"
+  ],
+  "wrong": [
+   "Full network VPN access",
+   "Shared group passwords",
+   "Trusting home networks"
+  ],
+  "ex": "Verify identity and device health before granting access."
+ },
+ {
+  "q": "Which of the following components evaluates access requests against policy in a zero trust architecture?",
+  "correct": [
+   "A policy decision point (PDP)"
+  ],
+  "wrong": [
+   "A DHCP server",
+   "A patch panel",
+   "A DNS forwarder"
+  ],
+  "ex": "The PDP decides; the policy enforcement point enforces."
+ },
+ {
+  "q": "Which of the following components enforces the access decision in a zero trust architecture?",
+  "correct": [
+   "Policy enforcement point"
+  ],
+  "wrong": [
+   "Policy administrator log",
+   "Certificate revocation list",
+   "DNS resolver for users"
+  ],
+  "ex": "The PEP allows or blocks traffic per decisions."
+ },
+ {
+  "q": "A company replaces its full-tunnel VPN with a gateway that gives each user access only to specific applications after verifying identity and device.\nWhich of the following does this describe?",
+  "correct": [
+   "Zero trust network access"
+  ],
+  "wrong": [
+   "Traditional site-to-site VPN",
+   "Flat network with NAT",
+   "Open guest Wi-Fi network"
+  ],
+  "ex": "ZTNA grants application-level access instead of network-level access."
+ },
+ {
+  "q": "Which of the following is a key difference between ZTNA and a traditional VPN?",
+  "correct": [
+   "App-level, not network access"
+  ],
+  "wrong": [
+   "ZTNA gives full LAN access",
+   "VPN checks device posture always",
+   "ZTNA requires no authentication"
+  ],
+  "ex": "ZTNA limits users to approved applications."
+ },
+ {
+  "q": "A student compares perimeter security and zero trust.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Zero trust verifies each request",
+   "Perimeter trusts the inside"
+  ],
+  "wrong": [
+   "Zero trust trusts the LAN",
+   "Perimeter verifies every request",
+   "Zero trust removes MFA"
+  ],
+  "ex": "Perimeter models assume internal trust; zero trust doesn't."
+ },
+ {
+  "q": "An attacker with stolen VPN credentials accessed every server on the internal network.\nWhich zero trust principle would MOST have limited the damage?",
+  "correct": [
+   "Least privilege"
+  ],
+  "wrong": [
+   "Larger VPN capacity",
+   "Longer passwords",
+   "More VLANs"
+  ],
+  "ex": "Limiting access contains compromised accounts."
+ },
+ {
+  "q": "Which of the following describes microsegmentation's role in zero trust?",
+  "correct": [
+   "Limits lateral movement"
+  ],
+  "wrong": [
+   "Removes all internal firewalls",
+   "Grants broad network access",
+   "Disables MFA for internal users"
+  ],
+  "ex": "Fine-grained segments restrict east-west traffic."
+ },
+ {
+  "q": "Which of the following statements BEST describes continuous verification?",
+  "correct": [
+   "Trust is re-evaluated throughout a session, not just when the user logs in."
+  ],
+  "wrong": [
+   "Users are checked only once when they first log in each day.",
+   "Users are never checked again after they are hired.",
+   "Only physical badge access to the building is checked."
+  ],
+  "ex": "Trust is re-evaluated as conditions change."
+ },
+ {
+  "q": "During a session, a user's laptop antivirus is disabled. The zero trust system revokes access to sensitive apps.\nWhich of the following principles does this demonstrate?",
+  "correct": [
+   "Continuous posture checks"
+  ],
+  "wrong": [
+   "One-time authentication",
+   "Implicit trust by location",
+   "Static VLAN assignment rules"
+  ],
+  "ex": "Device health is monitored continuously."
+ },
+ {
+  "q": "A security team defines signals for zero trust access decisions.\nWhich of the following are useful signals? (Choose two.)",
+  "correct": [
+   "User identity and role",
+   "Device compliance status"
+  ],
+  "wrong": [
+   "Office the user sits in",
+   "Laptop screen resolution",
+   "Time zone of the DNS server"
+  ],
+  "ex": "Identity and device posture inform access."
+ },
+ {
+  "q": "Which of the following is MOST closely associated with zero trust identity verification?",
+  "correct": [
+   "Multifactor authentication"
+  ],
+  "wrong": [
+   "Shared passwords",
+   "Guest logins",
+   "Static IPs"
+  ],
+  "ex": "MFA strengthens identity assurance."
+ },
+ {
+  "q": "An organization applies the same access rules whether employees are at home or in the office.\nWhich of the following does this reflect?",
+  "correct": [
+   "Location-independent"
+  ],
+  "wrong": [
+   "Implicit trust inside the LAN",
+   "Perimeter-based security model",
+   "Flat internal network design"
+  ],
+  "ex": "Zero trust doesn't depend on network location."
+ },
+ {
+  "q": "Which of the following is a common first step when adopting zero trust?",
+  "correct": [
+   "Map assets and flows"
+  ],
+  "wrong": [
+   "Remove all authentication",
+   "Open all firewall ports",
+   "Disable logging everywhere"
+  ],
+  "ex": "You must know what to protect and how it's accessed."
+ },
+ {
+  "q": "A CISO plans a zero trust roadmap.\nWhich of the following steps are appropriate? (Choose two.)",
+  "correct": [
+   "Strong identity (MFA/SSO)",
+   "Segment critical systems"
+  ],
+  "wrong": [
+   "Trust all internal traffic",
+   "Share admin accounts",
+   "Disable device management"
+  ],
+  "ex": "Identity and segmentation are foundational."
+ },
+ {
+  "q": "Users can reach the payroll app only from managed devices with current patches, regardless of network.\nWhich of the following controls is in place?",
+  "correct": [
+   "Device posture checks"
+  ],
+  "wrong": [
+   "MAC filtering only",
+   "A VLAN ACL",
+   "Port security"
+  ],
+  "ex": "Device health is part of the policy decision."
+ },
+ {
+  "q": "Which of the following is NOT consistent with zero trust?",
+  "correct": [
+   "Trusting LAN devices"
+  ],
+  "wrong": [
+   "Verifying every access request",
+   "Least privilege access",
+   "Continuous monitoring of users"
+  ],
+  "ex": "Implicit LAN trust contradicts zero trust."
+ },
+ {
+  "q": "An admin account is used only when needed through a just-in-time elevation system that expires after an hour.\nWhich of the following principles does this BEST support?",
+  "correct": [
+   "Least privilege"
+  ],
+  "wrong": [
+   "Implicit trust",
+   "Open access",
+   "Shared credentials"
+  ],
+  "ex": "Time-limited privileges reduce exposure."
+ },
+ {
+  "q": "Which of the following statements BEST describes assume breach in zero trust?",
+  "correct": [
+   "Systems are designed as if an attacker is already inside the network."
+  ],
+  "wrong": [
+   "Designers assume that no attacks will ever reach the network.",
+   "All insiders are trusted by default because they are employees.",
+   "Internal monitoring is disabled because the perimeter is secure."
+  ],
+  "ex": "Plan controls assuming the network is already compromised."
+ },
+ {
+  "q": "A network engineer supports zero trust with network controls.\nWhich of the following help? (Choose two.)",
+  "correct": [
+   "Microsegmentation",
+   "Identity-aware proxies"
+  ],
+  "wrong": [
+   "Flat VLAN for all users",
+   "Any-any firewall rules",
+   "Shared Wi-Fi passwords"
+  ],
+  "ex": "Segmentation and identity-aware access enforce policy."
+ },
+ {
+  "q": "A company moves its apps to SaaS and wants consistent zero trust access for remote users without backhauling through HQ.\nWhich of the following is BEST?",
+  "correct": [
+   "A cloud-delivered ZTNA/SSE service"
+  ],
+  "wrong": [
+   "A full-tunnel VPN",
+   "Open SaaS access",
+   "More MPLS"
+  ],
+  "ex": "Cloud-delivered security enforces zero trust near users."
+ },
+ {
+  "q": "Which of the following BEST describes the role of logging in zero trust?",
+  "correct": [
+   "Visibility and audit"
+  ],
+  "wrong": [
+   "Not needed in a zero trust model",
+   "Used only for printer jobs",
+   "Replaces user authentication"
+  ],
+  "ex": "Telemetry feeds continuous evaluation and investigation."
+ },
+ {
+  "q": "An analyst notices a user accessing a database they've never used before at 3 a.m.\nWhich zero trust capability would MOST likely flag or block this?",
+  "correct": [
+   "Behavior-based risk scoring"
+  ],
+  "wrong": [
+   "Static VLAN membership",
+   "DHCP lease logging",
+   "Spanning tree topology changes"
+  ],
+  "ex": "Anomalous behavior raises risk and triggers controls."
+ },
+ {
+  "q": "A student lists zero trust exam keywords.\nWhich are part of the N10-009 objective? (Choose two.)",
+  "correct": [
+   "Policy-based auth",
+   "Authorization"
+  ],
+  "wrong": [
+   "Collision domains",
+   "Token ring access",
+   "Crossover cable types"
+  ],
+  "ex": "The objective lists policy-based authentication, authorization, and least privilege."
+ },
+ {
+  "q": "Which of the following statements BEST describes implicit trust zones?",
+  "correct": [
+   "They are network areas where access is trusted without further checks."
+  ],
+  "wrong": [
+   "They are zones where every request always requires MFA.",
+   "They are network segments that carry only encrypted traffic.",
+   "They are network segments that exist only in public clouds."
+  ],
+  "ex": "Zero trust seeks to minimize implicit trust zones."
+ },
+ {
+  "q": "A security team finds that once users are on the corporate Wi-Fi, they can reach every server.\nWhich of the following changes BEST aligns with zero trust?",
+  "correct": [
+   "Per-app access policies"
+  ],
+  "wrong": [
+   "Stronger Wi-Fi password only",
+   "Hide the SSID",
+   "Larger DHCP scope"
+  ],
+  "ex": "Network access alone shouldn't grant application access."
+ },
+ {
+  "q": "Which of the following identity technology lets users sign in once to many apps under central policy?",
+  "correct": [
+   "Single sign-on"
+  ],
+  "wrong": [
+   "Static ARP entries",
+   "DHCP reservations",
+   "Port mirroring sessions"
+  ],
+  "ex": "SSO with an identity provider centralizes authentication."
+ },
+ {
+  "q": "A network team implements least privilege for administrators.\nWhich of the following are appropriate? (Choose two.)",
+  "correct": [
+   "Role-based access control",
+   "Separate admin accounts"
+  ],
+  "wrong": [
+   "One shared admin login",
+   "Admin rights for all users",
+   "Permanent root access"
+  ],
+  "ex": "RBAC and separate privileged accounts limit exposure."
+ },
+ {
+  "q": "A help desk technician needs to reset passwords but not change security groups.\nWhich of the following BEST enforces this?",
+  "correct": [
+   "Role with reset rights only"
+  ],
+  "wrong": [
+   "Domain admin group membership",
+   "Full local administrator rights",
+   "Shared help desk admin account"
+  ],
+  "ex": "Grant only the necessary permissions."
+ },
+ {
+  "q": "Which of the following describes a \"trust boundary\" in zero trust?",
+  "correct": [
+   "Around each individual resource"
+  ],
+  "wrong": [
+   "At the internet edge",
+   "At the building door",
+   "Around the data center"
+  ],
+  "ex": "Protection surrounds individual resources rather than a single perimeter."
+ },
+ {
+  "q": "An IoT device on the network should talk only to its management server and nothing else.\nWhich of the following BEST applies zero trust?",
+  "correct": [
+   "Allow only that flow"
+  ],
+  "wrong": [
+   "Allow all internal flows",
+   "Put it on guest Wi-Fi",
+   "Give it a public IP"
+  ],
+  "ex": "Restrict devices to required communications."
+ },
+ {
+  "q": "Which of the following is MOST likely evaluated by a zero trust policy engine?",
+  "correct": [
+   "User risk, device health"
+  ],
+  "wrong": [
+   "Cable category in the wall",
+   "Wi-Fi channel width",
+   "Switch fan speed readings"
+  ],
+  "ex": "Risk signals drive decisions."
+ },
+ {
+  "q": "An auditor reviews a zero trust implementation.\nWhich findings indicate weaknesses? (Choose two.)",
+  "correct": [
+   "Shared service accounts",
+   "Flat internal network"
+  ],
+  "wrong": [
+   "MFA required for all users",
+   "Device posture checks",
+   "Per-application access policies"
+  ],
+  "ex": "Shared accounts and flat networks undermine zero trust."
+ },
+ {
+  "q": "A company grants new hires broad access \"to avoid tickets,\" and later a compromised intern account exposes finance data.\nWhich principle was violated?",
+  "correct": [
+   "Least privilege"
+  ],
+  "wrong": [
+   "Defense in depth",
+   "Separation of networks",
+   "Non-repudiation"
+  ],
+  "ex": "Excess access increased the impact."
+ },
+ {
+  "q": "Which of the following statements BEST describes authorization?",
+  "correct": [
+   "Authorization determines what an authenticated user is allowed to do."
+  ],
+  "wrong": [
+   "Authorization proves who a user is by checking credentials.",
+   "Authorization records the actions that users performed.",
+   "Authorization encrypts the traffic that users send."
+  ],
+  "ex": "AuthN proves identity; AuthZ grants permissions."
+ },
+ {
+  "q": "Which of the following statements BEST describes authentication?",
+  "correct": [
+   "Authentication proves that a user or device is who it claims to be."
+  ],
+  "wrong": [
+   "Authentication decides what a user is allowed to access.",
+   "Authentication logs every action that a user performs.",
+   "Authentication routes user traffic to the correct server."
+  ],
+  "ex": "Authentication verifies identity."
+ },
+ {
+  "q": "A security engineer maps AAA terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "AuthN – identity",
+   "AuthZ – permissions"
+  ],
+  "wrong": [
+   "Accounting – permissions",
+   "Authorization – identity",
+   "Authentication – logging"
+  ],
+  "ex": "Accounting records activity."
+ },
+ {
+  "q": "A zero trust gateway allows a user into a web app but blocks file downloads because the device is unmanaged.\nWhich of the following does this demonstrate?",
+  "correct": [
+   "Context-based authorization"
+  ],
+  "wrong": [
+   "Implicit trust",
+   "Perimeter security",
+   "Static VLANs"
+  ],
+  "ex": "Permissions adapt to device context."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of removing implicit trust?",
+  "correct": [
+   "Every access is checked"
+  ],
+  "wrong": [
+   "No logins are needed anymore",
+   "Lateral movement becomes faster",
+   "Fewer policies are required"
+  ],
+  "ex": "Removing implicit trust means verifying all access."
+ },
+ {
+  "q": "A school's IT team wants teachers to reach the grading system from anywhere, but only after MFA and only from school-managed laptops.\nWhich of the following approaches BEST meets this goal?",
+  "correct": [
+   "Zero trust access policy"
+  ],
+  "wrong": [
+   "Open the app to internet",
+   "Trust the school LAN only",
+   "Shared teacher password"
+  ],
+  "ex": "Identity plus device checks grant access regardless of location."
+ },
+ {
+  "q": "A school district adopts zero trust for its student information system. The network administrator is asked what the new access checks should include.\nWhich of the following should be included? (Choose two.)",
+  "correct": [
+   "MFA at each sign-in",
+   "Managed-device check"
+  ],
+  "wrong": [
+   "Any device on school Wi-Fi",
+   "One shared staff password",
+   "Access by building location"
+  ],
+  "ex": "Zero trust verifies identity and device rather than trusting network location."
+ }
+]

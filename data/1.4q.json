@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following ports does LDAPS use?",
+  "correct": [
+   "TCP 636"
+  ],
+  "wrong": [
+   "TCP 389",
+   "TCP 3389",
+   "TCP 993"
+  ],
+  "ex": "LDAP over SSL/TLS uses TCP 636."
+ },
+ {
+  "q": "Which of the following statements BEST describes LDAPS?",
+  "correct": [
+   "LDAPS carries LDAP traffic inside a TLS session on a dedicated port."
+  ],
+  "wrong": [
+   "LDAPS sends LDAP traffic over UDP port 389 for speed.",
+   "LDAPS lets clients query the directory without any binds.",
+   "LDAPS tunnels LDAP traffic inside an SSH session."
+  ],
+  "ex": "LDAPS wraps LDAP in an SSL/TLS session from the start."
+ },
+ {
+  "q": "A security policy states that directory queries from a web application must be encrypted from the moment the connection opens.\nWhich of the following should the application use?",
+  "correct": [
+   "LDAPS on TCP 636"
+  ],
+  "wrong": [
+   "LDAP on 389 without TLS",
+   "Global catalog on 3268",
+   "Telnet on TCP 23"
+  ],
+  "ex": "LDAPS uses implicit TLS on 636."
+ },
+ {
+  "q": "A systems administrator compares LDAPS with StartTLS.\nWhich of the following statements are CORRECT? (Choose two.)",
+  "correct": [
+   "LDAPS uses port 636",
+   "StartTLS upgrades 389"
+  ],
+  "wrong": [
+   "LDAPS uses TCP port 389",
+   "StartTLS uses TCP port 636",
+   "Neither one uses encryption"
+  ],
+  "ex": "LDAPS is implicit TLS on 636; StartTLS upgrades an LDAP session on 389."
+ },
+ {
+  "q": "Which of the following must a domain controller have installed to accept LDAPS connections?",
+  "correct": [
+   "A server certificate"
+  ],
+  "wrong": [
+   "DHCP options",
+   "An SNMP string",
+   "A stratum 1 clock"
+  ],
+  "ex": "The DC needs a valid certificate for TLS."
+ },
+ {
+  "q": "An application connecting to a domain controller on TCP 636 fails immediately with \"TLS handshake failure.\" Connections on 389 work.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "DC has no valid cert"
+  ],
+  "wrong": [
+   "TCP 389 is blocked",
+   "DNS has no MX record",
+   "DHCP lease expired"
+  ],
+  "ex": "Without a proper certificate, LDAPS handshakes fail."
+ },
+ {
+  "q": "A firewall appliance uses LDAPS to authenticate admins. After the internal CA was replaced, LDAPS logins fail with \"unknown CA.\"\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Import new CA certificate"
+  ],
+  "wrong": [
+   "Switch LDAPS to port 3268",
+   "Disable certificate validation",
+   "Use anonymous binds instead"
+  ],
+  "ex": "The appliance must trust the new issuing CA."
+ },
+ {
+  "q": "Which of the following ports does the Global Catalog use over TLS?",
+  "correct": [
+   "3269"
+  ],
+  "wrong": [
+   "3268",
+   "636",
+   "389"
+  ],
+  "ex": "Global Catalog over SSL/TLS uses 3269."
+ },
+ {
+  "q": "A firewall administrator documents encrypted directory ports.\nWhich of the following ports carry TLS-protected LDAP traffic? (Choose two.)",
+  "correct": [
+   "636",
+   "3269"
+  ],
+  "wrong": [
+   "389 without StartTLS",
+   "3268",
+   "445"
+  ],
+  "ex": "LDAPS (636) and Global Catalog over TLS (3269)."
+ },
+ {
+  "q": "Which of the following transport protocols does LDAPS use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP datagrams",
+   "ICMP messages",
+   "GRE tunnels"
+  ],
+  "ex": "LDAPS runs over TCP 636."
+ },
+ {
+  "q": "A packet capture of traffic to a domain controller on TCP 636 shows only TLS records.\nWhich of the following can an observer NOT see?",
+  "correct": [
+   "Bind credentials"
+  ],
+  "wrong": [
+   "Source IP address",
+   "Destination port",
+   "Packet sizes"
+  ],
+  "ex": "TLS encrypts the LDAP payload including credentials."
+ },
+ {
+  "q": "Which of the following is the PRIMARY reason to use LDAPS instead of plain LDAP?",
+  "correct": [
+   "It protects credentials and directory data from eavesdropping."
+  ],
+  "wrong": [
+   "Faster lookups",
+   "Fewer firewall ports",
+   "No certificates needed"
+  ],
+  "ex": "Encryption prevents credential sniffing."
+ },
+ {
+  "q": "Microsoft guidance recommends enforcing LDAP signing and channel binding. An older app only supports simple binds over 389.\nWhich of the following is the BEST way to keep the app secure?",
+  "correct": [
+   "Configure the app to use LDAPS"
+  ],
+  "wrong": [
+   "Disable LDAP signing",
+   "Use anonymous binds",
+   "Open TCP 389"
+  ],
+  "ex": "Moving the app to LDAPS encrypts its simple binds."
+ },
+ {
+  "q": "Which of the following client settings is MOST important for validating an LDAPS server?",
+  "correct": [
+   "Trusted root CA"
+  ],
+  "wrong": [
+   "DHCP option 6",
+   "Default gateway",
+   "MAC address"
+  ],
+  "ex": "Clients must trust the CA that issued the DC certificate."
+ },
+ {
+  "q": "An LDAPS connection works when the app uses \"dc1.corp.com\" but fails with a name mismatch when using \"10.1.1.10.\"\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Cert lacks IP in SAN"
+  ],
+  "wrong": [
+   "TCP port 636 is blocked",
+   "The DNS server is offline",
+   "The DC's DHCP scope is full"
+  ],
+  "ex": "The certificate names must match the address used."
+ },
+ {
+  "q": "A network technician troubleshoots LDAPS failures from a VPN concentrator.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "TCP 636 reachable",
+   "Certificate trust chain"
+  ],
+  "wrong": [
+   "UDP 69 reachable from appliance",
+   "DHCP relay settings on VLAN",
+   "SNMP community on the DC"
+  ],
+  "ex": "Reachability and certificate validation are common issues."
+ },
+ {
+  "q": "Which of the following tools can display the certificate presented by an LDAPS server?",
+  "correct": [
+   "openssl s_client"
+  ],
+  "wrong": [
+   "nslookup dc1",
+   "ipconfig /all",
+   "Test-NetConnection"
+  ],
+  "ex": "openssl s_client -connect host:636 shows the certificate."
+ },
+ {
+  "q": "A security scan reports that a domain controller accepts LDAPS with TLS 1.0.\nWhich of the following is the BEST remediation?",
+  "correct": [
+   "Disable TLS 1.0/1.1"
+  ],
+  "wrong": [
+   "Disable LDAPS entirely",
+   "Use LDAP on 389",
+   "Open port 3268"
+  ],
+  "ex": "Allow only modern TLS versions."
+ },
+ {
+  "q": "Which of the following OSI layers does LDAPS's TLS encryption most closely relate to?",
+  "correct": [
+   "Presentation"
+  ],
+  "wrong": [
+   "Physical",
+   "Data link",
+   "Network"
+  ],
+  "ex": "TLS provides encryption services typically associated with Layer 6."
+ },
+ {
+  "q": "An organization replaces all LDAP (389) traffic from applications with LDAPS. The firewall still allows only 389 from app servers to DCs.\nWhich of the following will occur?",
+  "correct": [
+   "App lookups fail"
+  ],
+  "wrong": [
+   "Apps fall back to 3389",
+   "Apps use UDP 636",
+   "Apps work normally"
+  ],
+  "ex": "The firewall must allow TCP 636."
+ },
+ {
+  "q": "Which of the following is MOST likely to use LDAPS for authentication?",
+  "correct": [
+   "Network appliances"
+  ],
+  "wrong": [
+   "DHCP clients",
+   "NTP servers",
+   "TFTP clients"
+  ],
+  "ex": "Firewalls, VPNs, and wireless controllers often use LDAPS to query AD."
+ },
+ {
+  "q": "A security engineer secures directory integration for a wireless controller.\nWhich of the following are recommended? (Choose two.)",
+  "correct": [
+   "Use LDAPS",
+   "Least-privilege bind"
+  ],
+  "wrong": [
+   "Domain admin bind account",
+   "Plaintext binds on 389",
+   "Anonymous directory queries"
+  ],
+  "ex": "Encrypt and restrict the bind account."
+ },
+ {
+  "q": "A cloud app connects to on-premises AD via LDAPS over the internet.\nWhich of the following is the BEST security improvement?",
+  "correct": [
+   "Restrict 636 by source IP"
+  ],
+  "wrong": [
+   "Allow TCP 636 from anywhere",
+   "Switch the app to TCP 389",
+   "Disable certificate checks"
+  ],
+  "ex": "Limit exposure of LDAPS to known sources (or use a secure tunnel/proxy)."
+ },
+ {
+  "q": "Which of the following certificate fields must contain the DC's FQDN for LDAPS?",
+  "correct": [
+   "Subject or SAN"
+  ],
+  "wrong": [
+   "Issuer name",
+   "Serial number",
+   "Validity period"
+  ],
+  "ex": "The server name must appear in the subject or subject alternative name."
+ },
+ {
+  "q": "An LDAPS certificate on a DC expires, and several applications suddenly fail to authenticate users.\nWhich of the following would have prevented this?",
+  "correct": [
+   "Certificate expiry monitoring"
+  ],
+  "wrong": [
+   "Shorter DHCP leases",
+   "More DNS servers",
+   "NTP stratum 1"
+  ],
+  "ex": "Monitor and renew certificates before expiration."
+ },
+ {
+  "q": "Which of the following is NOT a valid description of port 636?",
+  "correct": [
+   "Plain LDAP"
+  ],
+  "wrong": [
+   "LDAPS",
+   "LDAP over SSL",
+   "LDAP over TLS"
+  ],
+  "ex": "636 is encrypted LDAP; plain LDAP uses 389."
+ },
+ {
+  "q": "A technician labels firewall objects for directory services.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "636 – LDAPS",
+   "3269 – GC over TLS"
+  ],
+  "wrong": [
+   "636 – plain LDAP",
+   "389 – LDAPS (implicit TLS)",
+   "3269 – Remote Desktop"
+  ],
+  "ex": "636 is LDAPS; 3269 is Global Catalog over TLS."
+ },
+ {
+  "q": "An attacker on the network attempts to capture directory credentials from an application that uses LDAPS.\nWhich of the following BEST describes the attacker's likely result?",
+  "correct": [
+   "The attacker captures only encrypted data and cannot read the credentials."
+  ],
+  "wrong": [
+   "The attacker reads the credentials in cleartext from the capture.",
+   "The attacker sees each password as a base64 string it can decode.",
+   "The attacker blocks every bind request so users cannot log in."
+  ],
+  "ex": "TLS protects the bind credentials."
+ },
+ {
+  "q": "Which of the following does LDAPS require that plain LDAP does not?",
+  "correct": [
+   "LDAPS requires TLS certificates that plain LDAP does not need."
+  ],
+  "wrong": [
+   "LDAPS requires TCP transport, which plain LDAP does not use.",
+   "LDAPS requires a directory server, which plain LDAP does not.",
+   "LDAPS requires bind operations, which plain LDAP does not use."
+  ],
+  "ex": "Certificates are needed for TLS."
+ },
+ {
+  "q": "An admin wants to test whether TCP 636 is open from an app server to a DC using basic tools.\nWhich of the following commands is BEST?",
+  "correct": [
+   "Test-NetConnection"
+  ],
+  "wrong": [
+   "ping dc1 -p 636",
+   "nslookup dc1 636",
+   "ipconfig /all dc1 636"
+  ],
+  "ex": "PowerShell Test-NetConnection checks TCP ports."
+ },
+ {
+  "q": "A firewall team prepares rules for a new LDAPS-based app.\nWhich rules are needed? (Choose two.)",
+  "correct": [
+   "TCP 636 app to DC",
+   "Return traffic allowed"
+  ],
+  "wrong": [
+   "UDP 636 app to DC",
+   "TCP 23 app to DC",
+   "UDP 69 app to DC for files"
+  ],
+  "ex": "Allow TCP 636 and its stateful return traffic."
+ },
+ {
+  "q": "Which of the following statements BEST describes the security benefit of LDAPS for simple binds?",
+  "correct": [
+   "The password in a simple bind is encrypted instead of sent in cleartext."
+  ],
+  "wrong": [
+   "No passwords are needed at all once LDAPS is turned on.",
+   "Password checks become faster because TLS caches them.",
+   "Passwords are stored on the client instead of the server."
+  ],
+  "ex": "TLS encrypts the simple bind password."
+ },
+ {
+  "q": "A vendor's appliance only supports LDAPS with self-signed certificates. The company uses an internal CA.\nWhich of the following is the BEST approach?",
+  "correct": [
+   "Issue cert from internal CA"
+  ],
+  "wrong": [
+   "Disable LDAPS on the appliance",
+   "Use plain LDAP on port 389",
+   "Disable certificate checks"
+  ],
+  "ex": "Use the internal CA to issue a trusted certificate."
+ },
+ {
+  "q": "Which of the following risks results from disabling certificate validation in an LDAPS client?",
+  "correct": [
+   "An attacker could impersonate the directory server and capture credentials."
+  ],
+  "wrong": [
+   "TLS handshakes would become noticeably faster for every client.",
+   "Clients would send more DNS queries to locate the server.",
+   "DHCP conflicts would occur on the client's subnet."
+  ],
+  "ex": "Without validation, attackers can impersonate the DC."
+ },
+ {
+  "q": "An application reports \"LDAPS connection succeeded\" but the admin notices certificate validation is turned off.\nWhich of the following is the GREATEST risk?",
+  "correct": [
+   "Fake DC captures creds"
+  ],
+  "wrong": [
+   "Slower directory searches",
+   "Port 636 becomes overloaded",
+   "Log files grow too quickly"
+  ],
+  "ex": "Validation stops impersonation."
+ },
+ {
+  "q": "A security analyst reviews LDAPS logs on DCs.\nWhich events are MOST concerning? (Choose two.)",
+  "correct": [
+   "Many failed binds",
+   "Binds from unknown hosts"
+  ],
+  "wrong": [
+   "Successful TLS 1.3 sessions",
+   "Normal app binds",
+   "Expected service accounts"
+  ],
+  "ex": "Failed or unexpected binds may indicate attacks."
+ },
+ {
+  "q": "Which of the following is the BEST description of \"LDAP over SSL\"?",
+  "correct": [
+   "Port 636 encrypted LDAP"
+  ],
+  "wrong": [
+   "Port 389 cleartext LDAP",
+   "Port 3389 remote desktop",
+   "Port 443 web access"
+  ],
+  "ex": "LDAP over SSL/TLS uses port 636."
+ },
+ {
+  "q": "An administrator runs \"openssl s_client -connect dc1:636\" and sees \"Verify return code: 0 (ok).\"\nWhich of the following does this indicate?",
+  "correct": [
+   "Certificate validated"
+  ],
+  "wrong": [
+   "TCP port 636 is closed",
+   "The LDAP bind failed",
+   "DNS lookup for dc1 failed"
+  ],
+  "ex": "The certificate chain was trusted."
+ },
+ {
+  "q": "Which of the following statements BEST describes the relationship between SSL and TLS for LDAPS?",
+  "correct": [
+   "TLS replaced the older SSL protocol, though \"SSL\" is still used informally."
+  ],
+  "wrong": [
+   "SSL replaced TLS because SSL provides stronger encryption.",
+   "SSL and TLS are unrelated protocols used for different tasks.",
+   "SSL is the newest version and should be preferred over TLS."
+  ],
+  "ex": "\"LDAP over SSL\" now uses TLS."
+ },
+ {
+  "q": "A network engineer must allow a Linux server to authenticate users against AD securely.\nWhich of the following could be used? (Choose two.)",
+  "correct": [
+   "LDAPS on 636",
+   "StartTLS on 389"
+  ],
+  "wrong": [
+   "Plain LDAP on 389",
+   "Telnet on 23",
+   "TFTP on 69"
+  ],
+  "ex": "Both LDAPS and StartTLS encrypt LDAP."
+ },
+ {
+  "q": "An app moved from LDAP to LDAPS, and authentication is now slightly slower.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The TLS handshake adds some overhead to each new connection."
+  ],
+  "wrong": [
+   "DNS cache misses",
+   "Port 636 is slower",
+   "LDAP binds are larger"
+  ],
+  "ex": "TLS adds a handshake before LDAP operations."
+ },
+ {
+  "q": "Which of the following is MOST likely the cause of an LDAPS \"certificate revoked\" error?",
+  "correct": [
+   "DC cert on CRL"
+  ],
+  "wrong": [
+   "DNS TTL expired",
+   "DHCP lease expired",
+   "NTP stratum high"
+  ],
+  "ex": "The certificate appears on a revocation list."
+ },
+ {
+  "q": "A firewall team blocks all traffic to DCs except TCP 636 from app servers. Apps that use StartTLS fail.\nWhich of the following BEST explains this?",
+  "correct": [
+   "StartTLS begins on port 389, which the firewall now blocks."
+  ],
+  "wrong": [
+   "StartTLS runs on UDP 636",
+   "StartTLS requires port 23",
+   "StartTLS uses port 3389"
+  ],
+  "ex": "StartTLS begins on 389."
+ },
+ {
+  "q": "Which of the following is MOST closely related to LDAPS in purpose?",
+  "correct": [
+   "HTTPS for web"
+  ],
+  "wrong": [
+   "TFTP for files",
+   "SNMPv1 for monitoring",
+   "Telnet for device CLI"
+  ],
+  "ex": "Both wrap a protocol in TLS."
+ },
+ {
+  "q": "A student lists facts about LDAPS.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Uses TCP 636",
+   "Requires a certificate"
+  ],
+  "wrong": [
+   "Uses UDP port 389",
+   "Sends binds in cleartext",
+   "Replaces DNS lookups"
+  ],
+  "ex": "LDAPS runs on 636 with TLS certificates."
+ },
+ {
+  "q": "Multiple domain controllers serve LDAPS behind a load balancer using the name ldap.corp.com.\nWhich of the following certificate setup is BEST?",
+  "correct": [
+   "Shared name in the SAN"
+  ],
+  "wrong": [
+   "Use only the DC hostnames",
+   "Use self-signed certificates",
+   "Disable certificate validation"
+  ],
+  "ex": "The shared name must be in each certificate."
+ },
+ {
+  "q": "Which of the following statements BEST describes channel binding for LDAP?",
+  "correct": [
+   "It ties the LDAP authentication to the specific TLS channel it was sent over."
+  ],
+  "wrong": [
+   "It binds two VLANs together so LDAP traffic can cross them.",
+   "It links DNS records to the domain controller that hosts them.",
+   "It binds DHCP scopes to the domain controller for each subnet."
+  ],
+  "ex": "Channel binding prevents relaying authentication over different TLS sessions."
+ },
+ {
+  "q": "A firewall team documents directory-related rules for a new branch.\nWhich ports might be needed for encrypted directory access? (Choose two.)",
+  "correct": [
+   "636",
+   "3269"
+  ],
+  "wrong": [
+   "389 only",
+   "3389",
+   "445 only"
+  ],
+  "ex": "LDAPS and GC over TLS."
+ },
+ {
+  "q": "A help desk technician is setting up a new network-attached storage device that will check user logins against Active Directory. The security team says no directory passwords may cross the network in cleartext, and the NAS supports only implicit TLS.\nWhich of the following settings should the technician choose?",
+  "correct": [
+   "LDAPS on TCP 636"
+  ],
+  "wrong": [
+   "LDAP on TCP 389",
+   "StartTLS on TCP 389",
+   "Global catalog on 3268"
+  ],
+  "ex": "Implicit TLS for LDAP is LDAPS on 636."
+ },
+ {
+  "q": "A firewall log shows sessions from an application server to a domain controller on TCP 636.\nWhich of the following protocols is MOST likely in use?",
+  "correct": [
+   "LDAPS"
+  ],
+  "wrong": [
+   "LDAP",
+   "RDP",
+   "Global catalog"
+  ],
+  "ex": "TCP 636 is LDAP over SSL/TLS."
+ }
+]

@@ -1,0 +1,613 @@
+[
+ {
+  "q": "Which of the following ports does Microsoft SQL Server use by default?",
+  "correct": [
+   "TCP 1433"
+  ],
+  "wrong": [
+   "TCP 3306",
+   "TCP 1521",
+   "TCP 5432"
+  ],
+  "ex": "The default SQL Server instance listens on TCP 1433."
+ },
+ {
+  "q": "A web server in a screened subnet must query a Microsoft SQL Server database on the internal network.\nWhich of the following firewall rules is required?",
+  "correct": [
+   "Allow TCP 1433 from the web server to the database server only."
+  ],
+  "wrong": [
+   "Allow TCP 1433 from the internet to the database server.",
+   "Allow UDP 69 from the web server to the database server.",
+   "Allow all traffic between the screened subnet and the LAN."
+  ],
+  "ex": "Allow only the web server to reach SQL on 1433."
+ },
+ {
+  "q": "A security engineer reviews exposure of a Microsoft SQL Server.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Block 1433 from internet",
+   "Allow only app servers"
+  ],
+  "wrong": [
+   "Expose 1433 for vendors",
+   "Use the \"sa\" account in apps",
+   "Disable all encryption"
+  ],
+  "ex": "Restrict database access to required application hosts."
+ },
+ {
+  "q": "Which of the following ports does the SQL Server Browser service use?",
+  "correct": [
+   "UDP 1434"
+  ],
+  "wrong": [
+   "TCP 1433",
+   "UDP 1433",
+   "TCP 1434 only"
+  ],
+  "ex": "The Browser service helps clients find named instances on UDP 1434."
+ },
+ {
+  "q": "Clients can connect to the default SQL instance but not to a named instance on the same server.\nWhich of the following is MOST likely blocked?",
+  "correct": [
+   "UDP 1434 (Browser)"
+  ],
+  "wrong": [
+   "TCP 1433 (default)",
+   "TCP 3389 (RDP)",
+   "UDP 53 (DNS)"
+  ],
+  "ex": "Named instances use dynamic ports discovered via UDP 1434."
+ },
+ {
+  "q": "Which of the following transport protocols does SQL Server use for client connections on 1433?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "Database sessions use TCP for reliability."
+ },
+ {
+  "q": "An attacker on the internet repeatedly tries to log in to a company's SQL Server on TCP 1433.\nWhich of the following is the BEST immediate action?",
+  "correct": [
+   "Block 1433 at the edge"
+  ],
+  "wrong": [
+   "Move SQL Server to UDP 1433",
+   "Enable the SQL Browser service",
+   "Allow 1433 from all sources"
+  ],
+  "ex": "Databases shouldn't be internet-facing."
+ },
+ {
+  "q": "Which of the following is MOST likely to communicate with SQL Server on TCP 1433?",
+  "correct": [
+   "Application servers"
+  ],
+  "wrong": [
+   "DHCP clients",
+   "DNS resolvers",
+   "Switches and APs"
+  ],
+  "ex": "Apps query the database."
+ },
+ {
+  "q": "A student matches database ports.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "SQL Server – 1433",
+   "MySQL – 3306"
+  ],
+  "wrong": [
+   "SQL Server – 3306",
+   "MySQL – 1433",
+   "SQL Server – 389"
+  ],
+  "ex": "SQL Server uses 1433; MySQL uses 3306."
+ },
+ {
+  "q": "Which of the following is the BEST way to encrypt SQL Server client connections?",
+  "correct": [
+   "Enable TLS encryption"
+  ],
+  "wrong": [
+   "Use UDP 1433",
+   "Use SNMP traps",
+   "Use SQL Browser"
+  ],
+  "ex": "SQL Server supports TLS-encrypted connections."
+ },
+ {
+  "q": "A security audit requires that database traffic between app servers and SQL Server be encrypted.\nWhich of the following should be configured?",
+  "correct": [
+   "TLS with a server cert"
+  ],
+  "wrong": [
+   "Change the port to TCP 1434",
+   "Allow anonymous SQL logins",
+   "Use Telnet for DB access"
+  ],
+  "ex": "TLS protects data in transit."
+ },
+ {
+  "q": "Which of the following OSI layers does the SQL Server protocol (TDS) operate at?",
+  "correct": [
+   "Application"
+  ],
+  "wrong": [
+   "Transport",
+   "Session",
+   "Network"
+  ],
+  "ex": "Tabular Data Stream is an application-layer protocol."
+ },
+ {
+  "q": "An application can't connect to a SQL Server. Ping works, and \"Test-NetConnection sqlsrv -Port 1433\" fails.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Firewall blocks 1433"
+  ],
+  "wrong": [
+   "Wrong database password",
+   "DNS name resolution failure",
+   "Missing table in the database"
+  ],
+  "ex": "The port isn't reachable."
+ },
+ {
+  "q": "An application connects to SQL Server on 1433 successfully but reports \"Login failed for user.\"\nWhich of the following should be checked?",
+  "correct": [
+   "SQL credentials"
+  ],
+  "wrong": [
+   "Firewall port 1433",
+   "DNS A record",
+   "Default gateway"
+  ],
+  "ex": "The connection works; authentication fails."
+ },
+ {
+  "q": "A network technician troubleshoots SQL connectivity from an app server.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "TCP 1433 reachability",
+   "SQL service listening"
+  ],
+  "wrong": [
+   "DHCP option 66 on the app server",
+   "SNMP community on SQL server",
+   "NTP stratum on the app server"
+  ],
+  "ex": "Port and service must both be available."
+ },
+ {
+  "q": "Which of the following statements BEST describes a SQL injection attack?",
+  "correct": [
+   "An attacker inserts SQL code into input that the application passes to the database."
+  ],
+  "wrong": [
+   "An attacker floods TCP port 1433 with connection requests.",
+   "An attacker sniffs TDS traffic between the app and the database.",
+   "An attacker spoofs DNS so the database name points elsewhere."
+  ],
+  "ex": "Injected SQL alters database queries."
+ },
+ {
+  "q": "A web form passes input directly into SQL queries, and an attacker dumps the customer table.\nWhich control would BEST prevent this?",
+  "correct": [
+   "Parameterized queries"
+  ],
+  "wrong": [
+   "Block TCP 80",
+   "Move SQL to 1434",
+   "Add more RAM"
+  ],
+  "ex": "Parameterized queries prevent injection."
+ },
+ {
+  "q": "Which of the following security devices can detect SQL injection attempts in web traffic?",
+  "correct": [
+   "WAF"
+  ],
+  "wrong": [
+   "Stateless packet filter",
+   "Network load balancer",
+   "DHCP snooping on switches"
+  ],
+  "ex": "WAFs inspect HTTP for injection patterns."
+ },
+ {
+  "q": "A database server sits in the same VLAN as user workstations. A user's PC is compromised and scans port 1433.\nWhich of the following design changes would BEST reduce risk?",
+  "correct": [
+   "Move the database into a separate, restricted network zone."
+  ],
+  "wrong": [
+   "Put the database on the guest VLAN.",
+   "Give users direct database access.",
+   "Disable the workstation firewall."
+  ],
+  "ex": "Segmentation limits who can reach the database."
+ },
+ {
+  "q": "A network engineer designs a three-tier application network.\nWhich of the following flows should be allowed? (Choose two.)",
+  "correct": [
+   "Web tier to app tier",
+   "App tier to DB on 1433"
+  ],
+  "wrong": [
+   "Internet to DB on 1433",
+   "Users directly to DB",
+   "Guest Wi-Fi to DB"
+  ],
+  "ex": "Each tier talks only to the next."
+ },
+ {
+  "q": "Which of the following is MOST likely to use TCP 1433 traffic in a packet capture?",
+  "correct": [
+   "SQL Server queries"
+  ],
+  "wrong": [
+   "LDAP directory lookups",
+   "RDP remote sessions",
+   "SMB file share copies"
+  ],
+  "ex": "1433 is SQL Server."
+ },
+ {
+  "q": "An administrator changes a SQL Server instance to listen on TCP 14330 to reduce scanning noise.\nWhich of the following must also be updated?",
+  "correct": [
+   "The app connection strings and firewall rules"
+  ],
+  "wrong": [
+   "DHCP options",
+   "NTP settings",
+   "DNS MX records"
+  ],
+  "ex": "Clients and firewall rules must use the new port."
+ },
+ {
+  "q": "Which of the following statements BEST describes security through obscurity with database ports?",
+  "correct": [
+   "Relying only on a non-default port to hide a service, without stronger controls."
+  ],
+  "wrong": [
+   "Encrypting every database session with TLS and a trusted certificate.",
+   "Segmenting the network into zones with firewall rules between them.",
+   "Requiring least-privilege accounts for every application that connects."
+  ],
+  "ex": "Changing ports reduces noise but isn't real protection."
+ },
+ {
+  "q": "A company runs a public cloud database. The security group allows 1433 from 0.0.0.0/0.\nWhich of the following is the GREATEST risk?",
+  "correct": [
+   "Internet brute-force access"
+  ],
+  "wrong": [
+   "Slow DNS resolution for clients",
+   "DHCP address exhaustion",
+   "High NTP drift on the server"
+  ],
+  "ex": "Open database ports invite attacks."
+ },
+ {
+  "q": "A cloud administrator secures a managed SQL database.\nWhich settings improve security? (Choose two.)",
+  "correct": [
+   "Private endpoint only",
+   "Firewall to app subnets"
+  ],
+  "wrong": [
+   "Public access from any IP",
+   "Disable TLS",
+   "Shared admin account"
+  ],
+  "ex": "Keep the database private and restricted."
+ },
+ {
+  "q": "Which of the following accounts should applications NOT use to connect to SQL Server?",
+  "correct": [
+   "The sysadmin (\"sa\")"
+  ],
+  "wrong": [
+   "Least-privilege app account",
+   "Managed service account",
+   "Read-only reporting account"
+  ],
+  "ex": "Apps should use least-privilege accounts."
+ },
+ {
+  "q": "A reporting tool needs to read sales data from SQL Server but never modify it.\nWhich of the following is BEST?",
+  "correct": [
+   "Read-only DB account"
+  ],
+  "wrong": [
+   "sa account",
+   "Domain admin account",
+   "Shared admin login"
+  ],
+  "ex": "Least privilege limits damage if compromised."
+ },
+ {
+  "q": "Which of the following port numbers is associated with Oracle databases?",
+  "correct": [
+   "1521"
+  ],
+  "wrong": [
+   "1433",
+   "3306",
+   "5432"
+  ],
+  "ex": "Oracle's listener defaults to 1521."
+ },
+ {
+  "q": "Which of the following port numbers is associated with PostgreSQL?",
+  "correct": [
+   "5432"
+  ],
+  "wrong": [
+   "1433",
+   "1521",
+   "3389"
+  ],
+  "ex": "PostgreSQL uses 5432."
+ },
+ {
+  "q": "A firewall administrator documents database ports.\nWhich of the following are database ports? (Choose two.)",
+  "correct": [
+   "1433",
+   "3306"
+  ],
+  "wrong": [
+   "3389",
+   "445",
+   "161"
+  ],
+  "ex": "SQL Server (1433) and MySQL (3306)."
+ },
+ {
+  "q": "A monitoring tool alerts that a workstation is connecting to dozens of servers on TCP 1433.\nWhich of the following is MOST likely occurring?",
+  "correct": [
+   "The workstation is scanning the network for database servers."
+  ],
+  "wrong": [
+   "The user is browsing websites normally from the workstation.",
+   "The workstation is renewing its DHCP lease repeatedly.",
+   "The workstation is synchronizing its clock with NTP servers."
+  ],
+  "ex": "Workstations rarely connect to many SQL servers; this suggests scanning or malware."
+ },
+ {
+  "q": "Which of the following statements BEST describes the SQL Server default instance?",
+  "correct": [
+   "It listens on TCP 1433 unless an administrator changes the port."
+  ],
+  "wrong": [
+   "It listens only on UDP 1434 and never uses a TCP port.",
+   "It always uses a dynamic port chosen when the service starts.",
+   "It listens on TCP port 389 alongside the directory service."
+  ],
+  "ex": "The default instance uses 1433 unless changed."
+ },
+ {
+  "q": "A firewall allows TCP 1433, but connections to a named instance fail. The instance uses a dynamic port.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Static port, then allow"
+  ],
+  "wrong": [
+   "Allow UDP 69 to the server",
+   "Move the instance to port 389",
+   "Disable the named instance"
+  ],
+  "ex": "Assign a static port to the named instance and permit it."
+ },
+ {
+  "q": "Which of the following does a database connection string typically include?",
+  "correct": [
+   "The server name, port, and database name"
+  ],
+  "wrong": [
+   "A MAC address and VLAN",
+   "A DHCP scope and lease",
+   "An NTP server and stratum"
+  ],
+  "ex": "Connection strings specify server, port, and database name."
+ },
+ {
+  "q": "A help desk technician gathers info for a SQL connectivity ticket.\nWhich details are MOST useful? (Choose two.)",
+  "correct": [
+   "Error message text",
+   "Server name and port"
+  ],
+  "wrong": [
+   "User's DHCP lease expiry",
+   "Switch port LED color",
+   "User's mapped drives"
+  ],
+  "ex": "Errors and connection targets speed troubleshooting."
+ },
+ {
+  "q": "Which of the following is MOST likely to require TCP 1433 through a firewall?",
+  "correct": [
+   "App server to DB server"
+  ],
+  "wrong": [
+   "Users to the DNS server",
+   "IP phones to the TFTP server",
+   "Switches to the NTP server"
+  ],
+  "ex": "Application-to-database traffic uses 1433."
+ },
+ {
+  "q": "An organization's policy forbids any direct user access to the database tier. Users access data only through a web app.\nWhich of the following firewall rules is BEST?",
+  "correct": [
+   "1433 from app tier only"
+  ],
+  "wrong": [
+   "Allow 1433 from user subnets",
+   "Allow 1433 from guest Wi-Fi",
+   "Allow all traffic to the DB"
+  ],
+  "ex": "Only the application tier talks to the database."
+ },
+ {
+  "q": "Which of the following tools can quickly test whether TCP 1433 is open on a SQL server?",
+  "correct": [
+   "Test-NetConnection"
+  ],
+  "wrong": [
+   "ipconfig /all",
+   "nslookup sqlsrv",
+   "arp -a"
+  ],
+  "ex": "Test-NetConnection checks TCP ports."
+ },
+ {
+  "q": "A packet capture shows SQL queries and results in cleartext between an app server and database.\nWhich of the following should be enabled?",
+  "correct": [
+   "TLS encryption"
+  ],
+  "wrong": [
+   "UDP transport",
+   "SNMP traps",
+   "Port mirroring"
+  ],
+  "ex": "Encrypt database connections."
+ },
+ {
+  "q": "A security analyst reviews database server logs.\nWhich events are MOST concerning? (Choose two.)",
+  "correct": [
+   "Repeated sa login failures",
+   "Logins from user subnets"
+  ],
+  "wrong": [
+   "Normal app account logins",
+   "Scheduled nightly backups",
+   "Routine index rebuild jobs ran"
+  ],
+  "ex": "Brute-force attempts and unexpected sources indicate attacks."
+ },
+ {
+  "q": "Which of the following statements BEST describes SQL Server Browser?",
+  "correct": [
+   "It answers on UDP 1434 to tell clients which port each named instance uses."
+  ],
+  "wrong": [
+   "It encrypts SQL client traffic between applications and servers.",
+   "It backs up every database on the server each night.",
+   "It resolves DNS names for clients that query the server."
+  ],
+  "ex": "The Browser service responds on UDP 1434 with instance ports."
+ },
+ {
+  "q": "A security team wants to reduce information disclosure about SQL instances on the network.\nWhich of the following could be done?",
+  "correct": [
+   "Disable SQL Browser"
+  ],
+  "wrong": [
+   "Open UDP 1434",
+   "Enable \"sa\"",
+   "Allow 1433 from all"
+  ],
+  "ex": "Disabling Browser hides instance info (clients must know ports)."
+ },
+ {
+  "q": "Which of the following describes the risk of the SQL Slammer worm historically?",
+  "correct": [
+   "It exploited the SQL Server Browser service on UDP 1434."
+  ],
+  "wrong": [
+   "It exploited Telnet sessions on TCP port 23.",
+   "It exploited TFTP transfers on UDP port 69.",
+   "It exploited SMTP relays on TCP port 25."
+  ],
+  "ex": "Slammer spread via the SQL Server Resolution Service on UDP 1434."
+ },
+ {
+  "q": "A network team protects SQL servers from worms.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Patch SQL Server",
+   "Block 1434 at edge"
+  ],
+  "wrong": [
+   "Open 1434 to the internet",
+   "Delay SQL Server patching",
+   "Use shared SQL logins"
+  ],
+  "ex": "Patching and blocking exposure reduce worm risk."
+ },
+ {
+  "q": "An app team asks for \"port 1433 open\" between their app and DB across a data center firewall.\nWhich of the following is the BEST rule?",
+  "correct": [
+   "App IPs to DB, TCP 1433"
+  ],
+  "wrong": [
+   "Any to any, TCP 1433",
+   "App IPs to any, all ports",
+   "Any to DB, UDP 1433 only"
+  ],
+  "ex": "Use specific sources, destination, and port."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of TCP 1433?",
+  "correct": [
+   "SQL Server connections"
+  ],
+  "wrong": [
+   "Remote desktop sessions",
+   "Directory lookups (LDAP)",
+   "Network time sync (NTP)"
+  ],
+  "ex": "1433 is SQL Server."
+ },
+ {
+  "q": "A student lists facts about SQL Server networking.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Default port TCP 1433",
+   "Browser uses UDP 1434"
+  ],
+  "wrong": [
+   "Default port UDP 1433",
+   "Browser uses TCP 3389",
+   "Uses port 389"
+  ],
+  "ex": "SQL uses TCP 1433; Browser uses UDP 1434."
+ },
+ {
+  "q": "A firewall team wants to log all access to the database server for auditing.\nWhich of the following should be logged on the firewall?",
+  "correct": [
+   "Sessions to TCP 1433"
+  ],
+  "wrong": [
+   "DHCP lease requests",
+   "NTP time packets",
+   "ARP replies on the VLAN"
+  ],
+  "ex": "Log database connections."
+ },
+ {
+  "q": "A developer reports that a new reporting server cannot reach the company's SQL Server, although the old reporting server still can. Both use the same credentials and connection string.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Firewall lacks new server IP"
+  ],
+  "wrong": [
+   "The SQL password has expired",
+   "The database is offline",
+   "The database name is wrong"
+  ],
+  "ex": "Same credentials work from the old host, so the source-restricted 1433 rule likely omits the new server."
+ },
+ {
+  "q": "A network administrator documents traffic that a SQL Server host should accept from application servers.\nWhich of the following should be allowed? (Choose two.)",
+  "correct": [
+   "TCP 1433, default instance",
+   "TCP named-instance port"
+  ],
+  "wrong": [
+   "UDP 69 for file transfers",
+   "TCP 23 for a remote shell",
+   "UDP 161 for app SQL queries"
+  ],
+  "ex": "Apps connect to the default instance on 1433 and any static named-instance port."
+ }
+]

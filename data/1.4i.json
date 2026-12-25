@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following ports does HTTP use by default?",
+  "correct": [
+   "TCP 80"
+  ],
+  "wrong": [
+   "TCP 443",
+   "TCP 8443 only",
+   "UDP 80"
+  ],
+  "ex": "HTTP uses TCP port 80."
+ },
+ {
+  "q": "Which of the following is the PRIMARY weakness of HTTP compared with HTTPS?",
+  "correct": [
+   "No encryption"
+  ],
+  "wrong": [
+   "Requires a UDP transport",
+   "Cannot carry web pages",
+   "Uses a random port each time"
+  ],
+  "ex": "HTTP sends data, including form submissions, in cleartext."
+ },
+ {
+  "q": "A user submits a login form on a website whose address begins with \"http://\". A coworker running a packet sniffer on the same network sees the password.\nWhich of the following BEST explains this?",
+  "correct": [
+   "HTTP sends form data, including passwords, without encryption."
+  ],
+  "wrong": [
+   "DNS leaked the password to the attacker on the network.",
+   "The browser cached the password in a shared folder.",
+   "The website's certificate expired before the login."
+  ],
+  "ex": "Plain HTTP transmits form data in cleartext."
+ },
+ {
+  "q": "A web administrator configures a firewall for a public web server that serves both secure and non-secure pages.\nWhich of the following ports should be allowed inbound? (Choose two.)",
+  "correct": [
+   "TCP 80",
+   "TCP 443"
+  ],
+  "wrong": [
+   "TCP 22 from anywhere",
+   "UDP 53 from anywhere",
+   "TCP 3389 from anywhere"
+  ],
+  "ex": "Web servers typically listen on 80 (HTTP) and 443 (HTTPS)."
+ },
+ {
+  "q": "Which transport protocol does HTTP/1.1 use?",
+  "correct": [
+   "TCP"
+  ],
+  "wrong": [
+   "UDP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "HTTP/1.1 and HTTP/2 run over TCP."
+ },
+ {
+  "q": "Which of the following HTTP methods is used to retrieve a resource?",
+  "correct": [
+   "GET"
+  ],
+  "wrong": [
+   "POST",
+   "DELETE",
+   "PUT"
+  ],
+  "ex": "GET requests a resource from the server."
+ },
+ {
+  "q": "Which of the following HTTP methods is typically used to submit form data?",
+  "correct": [
+   "POST"
+  ],
+  "wrong": [
+   "GET",
+   "HEAD",
+   "TRACE"
+  ],
+  "ex": "POST sends data in the request body."
+ },
+ {
+  "q": "Which of the following HTTP status codes indicates success?",
+  "correct": [
+   "200"
+  ],
+  "wrong": [
+   "301",
+   "404",
+   "500"
+  ],
+  "ex": "200 OK means the request succeeded."
+ },
+ {
+  "q": "Which of the following HTTP status codes means the requested resource wasn't found?",
+  "correct": [
+   "404"
+  ],
+  "wrong": [
+   "200",
+   "403",
+   "503"
+  ],
+  "ex": "404 Not Found."
+ },
+ {
+  "q": "Users receive \"500 Internal Server Error\" when loading a web application.\nWhich of the following is the MOST likely location of the problem?",
+  "correct": [
+   "The web server or app"
+  ],
+  "wrong": [
+   "The client's browser cache",
+   "The client's DNS settings",
+   "The client's Wi-Fi adapter"
+  ],
+  "ex": "5xx codes indicate a server-side error."
+ },
+ {
+  "q": "A website returns \"403 Forbidden\" for a page that loaded yesterday.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The access permissions on the page or folder were changed."
+  ],
+  "wrong": [
+   "The page was moved to a new URL on the same server.",
+   "The web server ran out of memory and stopped responding.",
+   "The client's DNS cache returned an outdated address."
+  ],
+  "ex": "403 means the server refuses access to the resource."
+ },
+ {
+  "q": "A help desk technician interprets HTTP status codes.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "301 – moved permanently",
+   "503 – service unavailable"
+  ],
+  "wrong": [
+   "200 – page was not found",
+   "404 – access is forbidden",
+   "500 – redirect to the HTTPS site"
+  ],
+  "ex": "3xx codes redirect; 5xx codes are server errors."
+ },
+ {
+  "q": "An administrator wants all visitors who type http://example.com to be automatically sent to the secure site.\nWhich of the following should be configured?",
+  "correct": [
+   "Redirect 80 to 443"
+  ],
+  "wrong": [
+   "Block TCP 443",
+   "Disable DNS for the site",
+   "Change HTTP to UDP"
+  ],
+  "ex": "A 301 redirect from HTTP to HTTPS enforces encryption."
+ },
+ {
+  "q": "Which of the following headers tells browsers to always use HTTPS for a site?",
+  "correct": [
+   "HSTS"
+  ],
+  "wrong": [
+   "Content-Length",
+   "User-Agent",
+   "Accept-Encoding"
+  ],
+  "ex": "HTTP Strict Transport Security forces HTTPS."
+ },
+ {
+  "q": "Which of the following OSI layers does HTTP operate at?",
+  "correct": [
+   "Application layer"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Network layer",
+   "Session layer only"
+  ],
+  "ex": "HTTP is a Layer 7 protocol."
+ },
+ {
+  "q": "A technician runs \"curl -I http://intranet\" and receives \"HTTP/1.1 200 OK.\"\nWhich of the following does this confirm?",
+  "correct": [
+   "Web server responds on 80"
+  ],
+  "wrong": [
+   "HTTPS is fully configured",
+   "DNS uses DNSSEC",
+   "The site uses UDP"
+  ],
+  "ex": "The server answered the HTTP request successfully."
+ },
+ {
+  "q": "Which of the following tools can test an HTTP request from the command line?",
+  "correct": [
+   "curl"
+  ],
+  "wrong": [
+   "arp",
+   "ipconfig",
+   "route"
+  ],
+  "ex": "curl sends HTTP requests and shows responses."
+ },
+ {
+  "q": "A web proxy is configured to inspect all web traffic. Users' unencrypted traffic is filtered, but some browser traffic bypasses inspection.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The proxy is not decrypting HTTPS, so it cannot see inside that traffic."
+  ],
+  "wrong": [
+   "Those browsers use UDP to carry HTTP requests.",
+   "DNS traffic is bypassing the proxy completely.",
+   "The proxy only listens on TCP port 21."
+  ],
+  "ex": "Without TLS inspection, HTTPS content can't be filtered by content."
+ },
+ {
+  "q": "Which of the following alternate ports is commonly used for HTTP proxies or test web servers?",
+  "correct": [
+   "8080"
+  ],
+  "wrong": [
+   "8443",
+   "3389",
+   "1433"
+  ],
+  "ex": "8080 is a common alternate HTTP port."
+ },
+ {
+  "q": "A developer runs a test web server on port 8080. Remote testers can't reach it, but local requests work.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "The host firewall allowing TCP 8080"
+  ],
+  "wrong": [
+   "The DNS A record",
+   "The NTP settings",
+   "The DHCP scope"
+  ],
+  "ex": "The host firewall may block the non-standard port."
+ },
+ {
+  "q": "A security analyst reviews HTTP risks.\nWhich of the following are risks of using plain HTTP? (Choose two.)",
+  "correct": [
+   "Credential sniffing",
+   "Content tampering"
+  ],
+  "wrong": [
+   "Higher latency than TLS",
+   "Larger IP headers",
+   "More DNS lookups"
+  ],
+  "ex": "Cleartext traffic can be read or modified in transit."
+ },
+ {
+  "q": "Which of the following statements BEST describes the HTTP Host header?",
+  "correct": [
+   "It tells the server which website name the client is requesting."
+  ],
+  "wrong": [
+   "It lists every cookie the client stores for the website.",
+   "It sets how long the client may cache the returned page.",
+   "It shows the software name and version the server is running."
+  ],
+  "ex": "The Host header lets one IP serve multiple websites."
+ },
+ {
+  "q": "Several websites are hosted on a single server with one IP address.\nWhich of the following allows the server to deliver the correct site?",
+  "correct": [
+   "Host header"
+  ],
+  "wrong": [
+   "MAC address",
+   "TTL value",
+   "VLAN tag"
+  ],
+  "ex": "Name-based virtual hosting uses the Host header."
+ },
+ {
+  "q": "Which of the following statements BEST describes HTTP as a protocol?",
+  "correct": [
+   "HTTP is a stateless request-and-response protocol between clients and servers."
+  ],
+  "wrong": [
+   "HTTP is a stateful encrypted tunnel between two networks.",
+   "HTTP is a connectionless broadcast protocol for local hosts.",
+   "HTTP is a Layer 2 framing protocol for Ethernet links."
+  ],
+  "ex": "Each HTTP request stands alone; cookies add state."
+ },
+ {
+  "q": "Which of the following is used to maintain user sessions over HTTP?",
+  "correct": [
+   "Cookies"
+  ],
+  "wrong": [
+   "ARP entries",
+   "VLAN tags",
+   "MAC address tables"
+  ],
+  "ex": "Cookies store session identifiers."
+ },
+ {
+  "q": "A web application sends session cookies over HTTP. An attacker on public Wi-Fi hijacks a user's session.\nWhich of the following would BEST prevent this?",
+  "correct": [
+   "HTTPS with secure cookies"
+  ],
+  "wrong": [
+   "Longer, random cookie names",
+   "A shorter DNS TTL for the site",
+   "HTTP/1.0 instead of HTTP/1.1"
+  ],
+  "ex": "Encryption and the Secure flag protect cookies."
+ },
+ {
+  "q": "Which of the following newer HTTP versions runs over QUIC on UDP?",
+  "correct": [
+   "HTTP/3"
+  ],
+  "wrong": [
+   "HTTP/1.0",
+   "HTTP/1.1",
+   "HTTP/2"
+  ],
+  "ex": "HTTP/3 uses QUIC over UDP 443."
+ },
+ {
+  "q": "A firewall allows TCP 443 but blocks UDP 443. Some browsers still load sites, but slightly slower.\nWhich of the following BEST explains this?",
+  "correct": [
+   "HTTP/3 falls back to TCP"
+  ],
+  "wrong": [
+   "HTTP/1.1 requires UDP 443",
+   "DNS queries are using UDP 443",
+   "Plain HTTP is using UDP 80"
+  ],
+  "ex": "Browsers fall back from QUIC to TCP-based HTTP/2 or 1.1."
+ },
+ {
+  "q": "A network engineer documents web-related ports.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "HTTP – TCP 80",
+   "HTTPS – TCP 443"
+  ],
+  "wrong": [
+   "HTTP – UDP 53",
+   "HTTPS – TCP 25",
+   "HTTP – TCP 3389"
+  ],
+  "ex": "HTTP uses 80; HTTPS uses 443."
+ },
+ {
+  "q": "Which of the following HTTP status code classes indicates a redirect?",
+  "correct": [
+   "3xx"
+  ],
+  "wrong": [
+   "2xx",
+   "4xx",
+   "5xx"
+  ],
+  "ex": "3xx codes redirect the client."
+ },
+ {
+  "q": "Which of the following HTTP status codes indicates the server is temporarily overloaded or down for maintenance?",
+  "correct": [
+   "503"
+  ],
+  "wrong": [
+   "200",
+   "302",
+   "401"
+  ],
+  "ex": "503 Service Unavailable."
+ },
+ {
+  "q": "A load balancer returns \"503 Service Unavailable\" for a website.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "No healthy backend servers"
+  ],
+  "wrong": [
+   "Client DNS is misconfigured",
+   "Client browser is outdated",
+   "Client subnet mask is wrong"
+  ],
+  "ex": "Load balancers return 503 when no pool members are healthy."
+ },
+ {
+  "q": "Which of the following HTTP status codes means authentication is required?",
+  "correct": [
+   "401"
+  ],
+  "wrong": [
+   "200",
+   "404",
+   "302"
+  ],
+  "ex": "401 Unauthorized prompts for credentials."
+ },
+ {
+  "q": "A packet capture shows \"GET /index.html HTTP/1.1\" sent to 203.0.113.10:80.\nWhich of the following is occurring?",
+  "correct": [
+   "HTTP page request"
+  ],
+  "wrong": [
+   "DNS name query",
+   "SMTP mail relay",
+   "FTP data transfer"
+  ],
+  "ex": "A GET request to port 80 is HTTP."
+ },
+ {
+  "q": "Which of the following statements BEST describes a forward proxy?",
+  "correct": [
+   "It fetches web pages on behalf of internal clients going out to the internet."
+  ],
+  "wrong": [
+   "It load balances incoming requests across a pool of web servers.",
+   "It terminates TLS connections in front of the company's servers.",
+   "It caches content at network edges worldwide for public users."
+  ],
+  "ex": "Forward proxies act on behalf of clients."
+ },
+ {
+  "q": "Which of the following describes a reverse proxy?",
+  "correct": [
+   "Fronts servers for clients"
+  ],
+  "wrong": [
+   "Fetches pages for users",
+   "Assigns addresses to hosts",
+   "Resolves names for clients"
+  ],
+  "ex": "Reverse proxies sit in front of web servers."
+ },
+ {
+  "q": "An architect places a reverse proxy in front of internal web servers.\nWhich of the following benefits does this provide? (Choose two.)",
+  "correct": [
+   "Hides backend servers",
+   "Central TLS termination"
+  ],
+  "wrong": [
+   "Replaces DNS for the site",
+   "Removes the need for server IPs",
+   "Encrypts DHCP traffic to servers"
+  ],
+  "ex": "Reverse proxies shield servers and can offload TLS."
+ },
+ {
+  "q": "A web filter blocks \"http://badsite.example\" but users can still reach \"https://badsite.example.\"\nWhich of the following is the MOST likely reason?",
+  "correct": [
+   "The filter only inspects HTTP and cannot see HTTPS requests."
+  ],
+  "wrong": [
+   "DNS is resolving over TCP 853",
+   "Port 80 is blocked",
+   "The site uses IPv6"
+  ],
+  "ex": "The filter isn't handling HTTPS traffic."
+ },
+ {
+  "q": "Which of the following is a common HTTP request header that identifies the browser?",
+  "correct": [
+   "User-Agent"
+  ],
+  "wrong": [
+   "Location",
+   "Set-Cookie",
+   "Server"
+  ],
+  "ex": "User-Agent identifies the client software."
+ },
+ {
+  "q": "An admin must allow a monitoring tool to check a web page's availability every minute.\nWhich of the following is the BEST check?",
+  "correct": [
+   "HTTP GET for 200"
+  ],
+  "wrong": [
+   "ICMP ping to the server only",
+   "Traceroute to the server",
+   "ARP request for the server"
+  ],
+  "ex": "An HTTP check verifies the application responds."
+ },
+ {
+  "q": "Which of the following HTTP methods requests only headers, not the body?",
+  "correct": [
+   "HEAD"
+  ],
+  "wrong": [
+   "GET",
+   "POST",
+   "PUT"
+  ],
+  "ex": "HEAD returns headers only."
+ },
+ {
+  "q": "A security team reviews HTTP methods allowed on a web server.\nWhich methods are MOST often disabled if not needed? (Choose two.)",
+  "correct": [
+   "TRACE",
+   "PUT"
+  ],
+  "wrong": [
+   "GET",
+   "HEAD",
+   "OPTIONS for CORS"
+  ],
+  "ex": "TRACE and PUT can be abused if unnecessary."
+ },
+ {
+  "q": "Users report a site loads without images. Browser tools show image requests return 404.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Image files missing"
+  ],
+  "wrong": [
+   "TCP port 80 is blocked",
+   "DNS failed for the site",
+   "Web server is down"
+  ],
+  "ex": "404 for images means the files aren't found at those paths."
+ },
+ {
+  "q": "Which of the following statements BEST describes keep-alive in HTTP/1.1?",
+  "correct": [
+   "Several requests reuse one TCP connection instead of opening a new one each time."
+  ],
+  "wrong": [
+   "Each request is encrypted separately before it is sent.",
+   "The browser caches DNS answers for the life of the session.",
+   "The browser sends periodic ICMP pings to keep the server awake."
+  ],
+  "ex": "Persistent connections avoid new TCP handshakes per request."
+ },
+ {
+  "q": "An organization's policy requires that no credentials cross the network in cleartext. An internal app uses HTTP for logins.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Enable HTTPS"
+  ],
+  "wrong": [
+   "Change to port 8080",
+   "Use HTTP/1.0",
+   "Add more servers"
+  ],
+  "ex": "HTTPS encrypts credentials."
+ },
+ {
+  "q": "Which of the following is MOST likely served over HTTP rather than HTTPS today?",
+  "correct": [
+   "A redirect that sends users to the HTTPS version of the site"
+  ],
+  "wrong": [
+   "Online banking login",
+   "Payment checkout",
+   "Medical records portal"
+  ],
+  "ex": "Most sites only use HTTP to redirect to HTTPS."
+ },
+ {
+  "q": "A technician troubleshoots a website that won't load.\nWhich commands help isolate the issue? (Choose two.)",
+  "correct": [
+   "nslookup site",
+   "curl http://site"
+  ],
+  "wrong": [
+   "arp -d",
+   "ipconfig /release",
+   "route delete"
+  ],
+  "ex": "Check name resolution, then the HTTP response."
+ },
+ {
+  "q": "A firewall rule allows TCP 80 inbound to a web server, but TCP 443 is not allowed. Users visiting the HTTPS URL see timeouts.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Allow TCP 443 inbound"
+  ],
+  "wrong": [
+   "Allow UDP 80 inbound to server",
+   "Allow TCP 25 inbound to server",
+   "Allow UDP 53 inbound to server"
+  ],
+  "ex": "HTTPS needs TCP 443."
+ },
+ {
+  "q": "Which of the following HTTP status codes indicates a temporary redirect?",
+  "correct": [
+   "302"
+  ],
+  "wrong": [
+   "301",
+   "404",
+   "500"
+  ],
+  "ex": "302 Found is a temporary redirect; 301 is permanent."
+ },
+ {
+  "q": "Which of the following does a web browser use to request HTTP pages from a server?",
+  "correct": [
+   "TCP connection to port 80"
+  ],
+  "wrong": [
+   "UDP broadcast on port 80",
+   "ICMP echo request to port 80",
+   "ARP request for port 80 owner"
+  ],
+  "ex": "Browsers open TCP connections to the server's web port."
+ }
+]

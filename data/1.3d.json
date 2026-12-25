@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a network ACL in a cloud VPC?",
+  "correct": [
+   "It is a set of stateless allow and deny rules applied at the subnet level."
+  ],
+  "wrong": [
+   "It is a set of stateful rules applied to each instance's network interface.",
+   "It is a list of user permissions for managing cloud resources.",
+   "It is a list of DNS records that the VPC resolver can return."
+  ],
+  "ex": "Network ACLs/security lists filter traffic entering and leaving subnets."
+ },
+ {
+  "q": "Which of the following describes network ACLs in most clouds?",
+  "correct": [
+   "Stateless"
+  ],
+  "wrong": [
+   "Stateful firewalls",
+   "Application-aware filters",
+   "Identity-based policies"
+  ],
+  "ex": "NACLs do not track connections, so both directions need rules."
+ },
+ {
+  "q": "An administrator adds a NACL inbound rule allowing TCP 443 to a web subnet, but clients still time out. Outbound NACL rules allow only TCP 443.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The NACL does not allow the return traffic on ephemeral ports."
+  ],
+  "wrong": [
+   "Inbound TCP port 443 is still closed on the subnet NACL.",
+   "The web server VM does not have a public IP address.",
+   "The security group is blocking all inbound HTTPS traffic."
+  ],
+  "ex": "Replies leave from ephemeral ports, which must be allowed outbound in a stateless ACL."
+ },
+ {
+  "q": "Which port range must often be allowed for return traffic through a stateless NACL?",
+  "correct": [
+   "Ephemeral ports (1024–65535)"
+  ],
+  "wrong": [
+   "Well-known ports",
+   "Port 0 only",
+   "Ports 1–20"
+  ],
+  "ex": "Clients use high ephemeral ports (e.g., 1024–65535) for responses."
+ },
+ {
+  "q": "A security engineer needs to block a known malicious IP range from reaching an entire subnet, regardless of the instances in it.\nWhich control is BEST?",
+  "correct": [
+   "Network ACL deny rule"
+  ],
+  "wrong": [
+   "Security group allow rule",
+   "DNS sinkhole entry",
+   "New availability zone"
+  ],
+  "ex": "NACLs support explicit deny rules at the subnet level."
+ },
+ {
+  "q": "Which of the following describes NACL rule processing in many clouds?",
+  "correct": [
+   "Lowest number first"
+  ],
+  "wrong": [
+   "Highest number first",
+   "All rules at once",
+   "Random order"
+  ],
+  "ex": "Rules are evaluated in numbered order; the first match applies."
+ },
+ {
+  "q": "A NACL has rule 100 \"allow TCP 22 from 0.0.0.0/0\" and rule 200 \"deny TCP 22 from 203.0.113.0/24.\"\nWill 203.0.113.5 be able to connect on port 22?",
+  "correct": [
+   "Yes, rule 100 matches first"
+  ],
+  "wrong": [
+   "No, deny rules always win",
+   "No, rule 200 is evaluated first",
+   "Only after the subnet reboots"
+  ],
+  "ex": "First match wins; the deny should be numbered lower."
+ },
+ {
+  "q": "A cloud administrator compares NACLs with security groups.\nWhich of the following are characteristics of NACLs? (Choose two.)",
+  "correct": [
+   "Apply to subnets",
+   "Support deny rules"
+  ],
+  "wrong": [
+   "Track connection state",
+   "Attach to instances only",
+   "Allow-only rules"
+  ],
+  "ex": "NACLs are subnet-level, stateless, and support allows and denies."
+ },
+ {
+  "q": "An administrator must block outbound traffic from a whole subnet to a specific country's IP ranges while keeping instance rules unchanged.\nWhich control should be modified?",
+  "correct": [
+   "Outbound NACL"
+  ],
+  "wrong": [
+   "Instance security group",
+   "Internet gateway",
+   "DNS resolver"
+  ],
+  "ex": "Subnet egress rules apply to all instances in the subnet."
+ },
+ {
+  "q": "Which of the following describes the default NACL in many VPCs?",
+  "correct": [
+   "Allows all traffic"
+  ],
+  "wrong": [
+   "Denies all traffic",
+   "Allows only ICMP",
+   "Allows only DNS"
+  ],
+  "ex": "Default network ACLs often allow everything until changed."
+ },
+ {
+  "q": "A newly created custom NACL is associated with a subnet, and all traffic suddenly stops.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Custom NACL denies all"
+  ],
+  "wrong": [
+   "Security group is stateful",
+   "Route table has a default",
+   "DNS TTL has expired"
+  ],
+  "ex": "Custom NACLs often start with deny-all until rules are added."
+ },
+ {
+  "q": "Which of the following is the Oracle Cloud term for subnet-level stateless or stateful rules?",
+  "correct": [
+   "Security lists"
+  ],
+  "wrong": [
+   "Route maps",
+   "Policy routes",
+   "Distributed port groups"
+  ],
+  "ex": "OCI uses security lists applied to subnets."
+ },
+ {
+  "q": "A subnet has both a NACL and security groups. Traffic is allowed by the security group but denied by the NACL.\nWill the traffic reach the instance?",
+  "correct": [
+   "No, the NACL blocks it"
+  ],
+  "wrong": [
+   "Yes, the SG allows it",
+   "Yes, if it's HTTPS",
+   "Only on weekdays"
+  ],
+  "ex": "Traffic must pass both layers."
+ },
+ {
+  "q": "Which of the following statements BEST describes defense in depth with NACLs and security groups?",
+  "correct": [
+   "Traffic must pass two separate filtering layers before reaching an instance."
+  ],
+  "wrong": [
+   "A security group replaces the NACL once both are configured.",
+   "Both NACLs and security groups act as routing tables.",
+   "Both NACLs and security groups are configured as DNS settings."
+  ],
+  "ex": "Subnet and instance rules add layered protection."
+ },
+ {
+  "q": "An engineer writes NACL rules for a public web subnet.\nWhich of the following outbound rules are needed for clients to get responses? (Choose two.)",
+  "correct": [
+   "Allow ephemeral ports out",
+   "Allow to client addresses"
+  ],
+  "wrong": [
+   "Deny all outbound traffic",
+   "Allow only TCP 22 out",
+   "Allow only UDP 53 out"
+  ],
+  "ex": "Responses go to client IPs on high ports."
+ },
+ {
+  "q": "An administrator wants to quickly block an attacking /24 network from all subnets in a VPC.\nWhich approach is FASTEST?",
+  "correct": [
+   "Deny rule in each NACL"
+  ],
+  "wrong": [
+   "Rebuild every instance",
+   "Change every DNS name",
+   "Remove the internet gateway"
+  ],
+  "ex": "NACL denies stop traffic at subnet boundaries."
+ },
+ {
+  "q": "Which of the following fields is included in a NACL rule?",
+  "correct": [
+   "Rule number"
+  ],
+  "wrong": [
+   "MAC address",
+   "VLAN ID",
+   "Instance size"
+  ],
+  "ex": "Rules include number, protocol, port, source/destination, and action."
+ },
+ {
+  "q": "NACL rule 90 denies TCP 80 from all sources, and rule 100 allows TCP 80 from all sources.\nWhich result is expected for HTTP traffic?",
+  "correct": [
+   "Denied by rule 90"
+  ],
+  "wrong": [
+   "Allowed by rule 100",
+   "Allowed then denied",
+   "Ignored completely"
+  ],
+  "ex": "Lower numbered rule 90 matches first."
+ },
+ {
+  "q": "Which of the following describes the last rule in most NACLs?",
+  "correct": [
+   "Implicit deny all"
+  ],
+  "wrong": [
+   "Implicit allow all",
+   "Allow ICMP only",
+   "Allow DNS only"
+  ],
+  "ex": "A catch-all deny applies if no rule matches."
+ },
+ {
+  "q": "A team adds a NACL to a database subnet allowing inbound TCP 5432 only from the app subnet. The app connects, but queries hang.\nWhich of the following should be checked?",
+  "correct": [
+   "Outbound return rules"
+  ],
+  "wrong": [
+   "Disk encryption setting",
+   "Region quota limits",
+   "CDN cache rules"
+  ],
+  "ex": "Stateless rules require outbound allows for replies."
+ },
+ {
+  "q": "Which of the following BEST explains why many teams prefer security groups for day-to-day control?",
+  "correct": [
+   "They are stateful and simpler to manage."
+  ],
+  "wrong": [
+   "They support deny rules",
+   "They apply to subnets",
+   "They need rule numbers"
+  ],
+  "ex": "Stateful allow-lists are easier to manage."
+ },
+ {
+  "q": "A company must meet a compliance rule requiring subnet-level filtering in addition to host-level controls.\nWhich of the following satisfies the subnet-level requirement?",
+  "correct": [
+   "Network ACLs"
+  ],
+  "wrong": [
+   "Host firewalls only",
+   "Security groups only",
+   "Route tables only"
+  ],
+  "ex": "NACLs operate at the subnet boundary."
+ },
+ {
+  "q": "Which of the following protocols must be allowed for path MTU discovery to work through a NACL?",
+  "correct": [
+   "ICMP"
+  ],
+  "wrong": [
+   "SMTP",
+   "SNMP",
+   "LDAP"
+  ],
+  "ex": "PMTUD relies on ICMP \"fragmentation needed\" messages."
+ },
+ {
+  "q": "After an engineer blocks all ICMP in a NACL, some large file transfers hang while small ones work.\nWhich of the following BEST explains this?",
+  "correct": [
+   "PMTUD broken"
+  ],
+  "wrong": [
+   "DNS cache full",
+   "Disk too slow",
+   "License expired"
+  ],
+  "ex": "Blocking ICMP can break path MTU discovery."
+ },
+ {
+  "q": "A cloud security analyst reviews a NACL.\nWhich findings are risks? (Choose two.)",
+  "correct": [
+   "Allow all from 0.0.0.0/0",
+   "Deny after allow"
+  ],
+  "wrong": [
+   "Deny rule numbered before allows",
+   "Ephemeral ports tightly scoped",
+   "Flow logging enabled"
+  ],
+  "ex": "Overly broad allows and misordered denies weaken protection."
+ },
+ {
+  "q": "Which of the following CANNOT be referenced as a source in most NACL rules?",
+  "correct": [
+   "A security group"
+  ],
+  "wrong": [
+   "A CIDR block",
+   "A single /32 IP",
+   "0.0.0.0/0"
+  ],
+  "ex": "NACLs use CIDR ranges, not security group references."
+ },
+ {
+  "q": "An administrator wants to allow traffic from \"web-sg\" members in a NACL rule.\nWhich of the following must be used instead?",
+  "correct": [
+   "The web subnet's CIDR"
+  ],
+  "wrong": [
+   "The web-sg group name",
+   "The VMs' MAC addresses",
+   "The web servers' DNS names"
+  ],
+  "ex": "NACLs match IP ranges."
+ },
+ {
+  "q": "Which of the following statements BEST describes stateless filtering?",
+  "correct": [
+   "Each packet is evaluated on its own, with no memory of earlier packets."
+  ],
+  "wrong": [
+   "Sessions are tracked in a table so replies are allowed automatically.",
+   "Applications are identified by inspecting packet content.",
+   "Users are identified by their login before traffic is allowed."
+  ],
+  "ex": "Stateless filters have no memory of connections."
+ },
+ {
+  "q": "An engineer troubleshooting a cloud connection sees flow logs showing ACCEPT inbound but REJECT outbound for the same connection.\nWhich control is MOST likely rejecting it?",
+  "correct": [
+   "Stateless NACL"
+  ],
+  "wrong": [
+   "Stateful security group",
+   "Internet gateway",
+   "Route table"
+  ],
+  "ex": "A stateful group would allow the reply automatically."
+ },
+ {
+  "q": "Which of the following is MOST likely the scope of a NACL?",
+  "correct": [
+   "Every resource in a subnet"
+  ],
+  "wrong": [
+   "One network interface",
+   "An entire cloud account",
+   "One user's sessions"
+  ],
+  "ex": "NACLs apply to all resources in associated subnets."
+ },
+ {
+  "q": "A student lists steps to troubleshoot blocked traffic in a VPC.\nWhich of the following should be reviewed? (Choose two.)",
+  "correct": [
+   "NACL rules",
+   "Security groups"
+  ],
+  "wrong": [
+   "Internet gateway attachments",
+   "VPC DNS hostname settings",
+   "Availability zone names"
+  ],
+  "ex": "Both cloud filtering layers can block traffic."
+ },
+ {
+  "q": "A subnet hosts a public website. The NACL allows inbound 443 and outbound 1024–65535. Users connect successfully.\nWhich of the following does the outbound rule support?",
+  "correct": [
+   "Return traffic to clients"
+  ],
+  "wrong": [
+   "Admin SSH sessions into the subnet",
+   "DNS zone transfers",
+   "Database replication"
+  ],
+  "ex": "Responses go to clients' ephemeral ports."
+ },
+ {
+  "q": "Which of the following is a downside of NACLs?",
+  "correct": [
+   "Separate rules are needed for both directions."
+  ],
+  "wrong": [
+   "It has no deny rules",
+   "It cannot apply to subnets",
+   "It has no rule order"
+  ],
+  "ex": "Stateless filtering needs paired inbound and outbound rules."
+ },
+ {
+  "q": "A misconfigured NACL blocks DNS responses to instances in a private subnet.\nWhich symptom is MOST likely?",
+  "correct": [
+   "Names fail to resolve"
+  ],
+  "wrong": [
+   "Disks fill quickly",
+   "CPU spikes to 100%",
+   "VMs lose MAC addresses"
+  ],
+  "ex": "Blocked UDP/TCP 53 replies prevent name resolution."
+ },
+ {
+  "q": "Which of the following statements BEST describes the relationship between a subnet and NACLs?",
+  "correct": [
+   "Each subnet is associated with exactly one NACL at a time."
+  ],
+  "wrong": [
+   "Each subnet can have many NACLs that all apply together.",
+   "Subnets in a VPC are not allowed to use any NACL.",
+   "NACLs can only be applied directly to virtual machines."
+  ],
+  "ex": "Each subnet is associated with exactly one NACL in many clouds."
+ },
+ {
+  "q": "An administrator associates a new NACL with a subnet that already had one.\nWhich of the following happens?",
+  "correct": [
+   "The new NACL replaces the old one for that subnet."
+  ],
+  "wrong": [
+   "Both NACLs apply together, and the old rules are evaluated first.",
+   "Neither NACL applies until the subnet is recreated.",
+   "The old NACL is deleted from the account automatically."
+  ],
+  "ex": "A subnet uses one NACL at a time."
+ },
+ {
+  "q": "Which of the following is MOST similar to a NACL on-premises?",
+  "correct": [
+   "An ACL applied to a router interface"
+  ],
+  "wrong": [
+   "A switch MAC address table",
+   "A DHCP scope option",
+   "A host-based firewall"
+  ],
+  "ex": "Router ACLs also filter traffic at network boundaries."
+ },
+ {
+  "q": "A cloud architect designs layered filtering for a three-tier app.\nWhich combinations are BEST? (Choose two.)",
+  "correct": [
+   "NACLs between subnets",
+   "Security groups per tier"
+  ],
+  "wrong": [
+   "One allow-all rule set",
+   "No filtering on databases",
+   "Public IPs on all tiers"
+  ],
+  "ex": "Layered subnet and instance rules protect each tier."
+ },
+ {
+  "q": "An engineer numbers NACL rules 100, 200, 300 to leave room for future rules.\nWhich benefit does this spacing provide?",
+  "correct": [
+   "Insert rules in order"
+  ],
+  "wrong": [
+   "Faster packet routing",
+   "Fewer DNS lookups",
+   "Larger subnets"
+  ],
+  "ex": "Gaps let new rules be added between existing ones."
+ },
+ {
+  "q": "Which of the following describes a NACL \"allow\" rule for UDP 123?",
+  "correct": [
+   "Permits NTP traffic"
+  ],
+  "wrong": [
+   "Permits HTTPS traffic",
+   "Permits SSH traffic",
+   "Permits SMTP traffic"
+  ],
+  "ex": "NTP uses UDP 123."
+ },
+ {
+  "q": "Instances in a subnet have the wrong time after a NACL change.\nWhich rule was MOST likely removed?",
+  "correct": [
+   "UDP 123"
+  ],
+  "wrong": [
+   "TCP 443",
+   "TCP 22",
+   "UDP 161"
+  ],
+  "ex": "NTP traffic uses UDP 123."
+ },
+ {
+  "q": "Which of the following BEST describes \"stateless\" vs. \"stateful\" for exam purposes?",
+  "correct": [
+   "NACL stateless, SG stateful"
+  ],
+  "wrong": [
+   "NACL stateful, SG stateless",
+   "Both stateless",
+   "Both stateful"
+  ],
+  "ex": "This is a common comparison on cloud networking questions."
+ },
+ {
+  "q": "A security team wants to log every denied subnet-level packet for investigation.\nWhich feature should be enabled?",
+  "correct": [
+   "Flow logs on subnets"
+  ],
+  "wrong": [
+   "Larger instance types",
+   "More public IPs",
+   "DNS TTL changes"
+  ],
+  "ex": "Flow logs capture NACL accept/reject decisions."
+ },
+ {
+  "q": "An administrator writes NACL inbound rules for a bastion host subnet.\nWhich rules are appropriate? (Choose two.)",
+  "correct": [
+   "Allow SSH from admin IPs",
+   "Deny all other SSH"
+  ],
+  "wrong": [
+   "Allow SSH from anywhere",
+   "Allow all ports from anywhere",
+   "Deny admin IPs"
+  ],
+  "ex": "Restrict management access to trusted sources."
+ },
+ {
+  "q": "Which of the following is MOST likely to apply first to traffic entering a subnet from the internet?",
+  "correct": [
+   "The NACL"
+  ],
+  "wrong": [
+   "The OS firewall",
+   "The app login",
+   "The database ACL"
+  ],
+  "ex": "Subnet rules are evaluated before traffic reaches the instance."
+ },
+ {
+  "q": "A packet from the internet passes the NACL but is dropped before reaching the application.\nWhich of the following could still block it?",
+  "correct": [
+   "Security group"
+  ],
+  "wrong": [
+   "Route to IGW",
+   "Availability zone",
+   "Region name"
+  ],
+  "ex": "Security groups are the next filtering layer."
+ },
+ {
+  "q": "Which of the following describes \"explicit deny\"?",
+  "correct": [
+   "A rule that specifically blocks matching traffic"
+  ],
+  "wrong": [
+   "A rule that allows",
+   "A default route",
+   "A DNS record"
+  ],
+  "ex": "Explicit denies name traffic to block."
+ },
+ {
+  "q": "A web subnet's NACL allows inbound TCP 80 and 443, but the team wants to block a single abusive IP.\nWhich rule placement is BEST?",
+  "correct": [
+   "Deny with a lower number"
+  ],
+  "wrong": [
+   "Deny with a higher number",
+   "Allow with a lower number",
+   "No rule needed"
+  ],
+  "ex": "A lower-numbered deny is evaluated first."
+ },
+ {
+  "q": "Which of the following describes why NACLs are useful during an attack?",
+  "correct": [
+   "They can quickly block a source for an entire subnet at once."
+  ],
+  "wrong": [
+   "They make the instance CPUs process traffic faster.",
+   "They automatically back up every instance in the subnet.",
+   "They provide free cloud bandwidth during an attack."
+  ],
+  "ex": "One change protects every instance in the subnet."
+ },
+ {
+  "q": "A cloud engineer must explain why an outbound NACL rule is needed for an inbound web request.\nWhich of the following statements are TRUE? (Choose two.)",
+  "correct": [
+   "NACLs keep no session state",
+   "Replies leave the subnet"
+  ],
+  "wrong": [
+   "Security groups need outbound rules too",
+   "Replies go to well-known ports only",
+   "Outbound rules are optional always"
+  ],
+  "ex": "Stateless NACLs must explicitly permit reply traffic leaving the subnet."
+ }
+]

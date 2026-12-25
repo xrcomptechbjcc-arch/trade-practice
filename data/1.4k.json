@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following ports does an SNMP agent listen on for manager queries?",
+  "correct": [
+   "UDP 161"
+  ],
+  "wrong": [
+   "UDP 162",
+   "TCP 161",
+   "UDP 514"
+  ],
+  "ex": "Agents receive Get/Set requests on UDP 161."
+ },
+ {
+  "q": "Which of the following ports does an SNMP manager use to receive traps?",
+  "correct": [
+   "UDP 162"
+  ],
+  "wrong": [
+   "UDP 161",
+   "TCP 162",
+   "UDP 123"
+  ],
+  "ex": "Traps and informs are sent to the manager on UDP 162."
+ },
+ {
+  "q": "A firewall administrator must allow a network monitoring system to poll devices and receive alerts from them.\nWhich of the following ports are required? (Choose two.)",
+  "correct": [
+   "UDP 161",
+   "UDP 162"
+  ],
+  "wrong": [
+   "TCP 161 to devices",
+   "UDP 514 to devices",
+   "TCP 389 to devices"
+  ],
+  "ex": "Polling uses UDP 161; traps use UDP 162."
+ },
+ {
+  "q": "Which of the following statements BEST describes SNMP?",
+  "correct": [
+   "SNMP lets a management system monitor and configure network devices."
+  ],
+  "wrong": [
+   "SNMP synchronizes the clocks of devices with a time source.",
+   "SNMP transfers device configuration files over FTP sessions.",
+   "SNMP encrypts remote command-line sessions to devices."
+  ],
+  "ex": "SNMP collects statistics and can change settings on network devices."
+ },
+ {
+  "q": "Which of the following SNMP versions provides authentication and encryption?",
+  "correct": [
+   "SNMPv3"
+  ],
+  "wrong": [
+   "SNMPv1",
+   "SNMPv2c",
+   "SNMPv2 with communities"
+  ],
+  "ex": "SNMPv3 adds user-based security with auth and privacy."
+ },
+ {
+  "q": "A security audit finds network switches using SNMPv2c with the community string \"public.\"\nWhich of the following is the BEST remediation?",
+  "correct": [
+   "Migrate to SNMPv3"
+  ],
+  "wrong": [
+   "Change port to 162",
+   "Use SNMPv1 instead",
+   "Make it read-write"
+  ],
+  "ex": "v2c sends communities in cleartext; v3 secures access."
+ },
+ {
+  "q": "Which of the following SNMP elements acts like a password in SNMPv1 and v2c?",
+  "correct": [
+   "Community string"
+  ],
+  "wrong": [
+   "Object identifier",
+   "Trap receiver address",
+   "Management information base"
+  ],
+  "ex": "Community strings control access in v1/v2c and are sent in cleartext."
+ },
+ {
+  "q": "A network engineer hardens SNMP on routers.\nWhich of the following steps improve security? (Choose two.)",
+  "correct": [
+   "Use SNMPv3 authPriv",
+   "Restrict managers by ACL"
+  ],
+  "wrong": [
+   "Keep default \"public\"",
+   "Enable read-write for all",
+   "Use SNMPv1 for speed"
+  ],
+  "ex": "Strong versions and source restrictions reduce risk."
+ },
+ {
+  "q": "Which of the following SNMPv3 security levels provides both authentication and encryption?",
+  "correct": [
+   "authPriv"
+  ],
+  "wrong": [
+   "noAuthNoPriv",
+   "authNoPriv",
+   "privNoAuth"
+  ],
+  "ex": "authPriv authenticates and encrypts messages."
+ },
+ {
+  "q": "Which of the following statements BEST describes an SNMP MIB?",
+  "correct": [
+   "A MIB is a structured database that defines the objects an agent can report."
+  ],
+  "wrong": [
+   "A MIB is an encrypted trap message sent to the monitoring server.",
+   "A MIB is a list of community passwords stored on each device.",
+   "A MIB is a firmware image that is loaded onto managed devices."
+  ],
+  "ex": "The Management Information Base defines objects that can be queried."
+ },
+ {
+  "q": "Which of the following uniquely identifies a value in an SNMP MIB?",
+  "correct": [
+   "OID"
+  ],
+  "wrong": [
+   "MAC",
+   "VLAN ID",
+   "TTL"
+  ],
+  "ex": "Object identifiers (OIDs) are dotted numeric paths."
+ },
+ {
+  "q": "A monitoring server receives an unsolicited message from a switch announcing that an interface went down.\nWhich of the following SNMP message types is this?",
+  "correct": [
+   "A trap"
+  ],
+  "wrong": [
+   "A Get request",
+   "A Set request",
+   "A walk response"
+  ],
+  "ex": "Agents send traps to report events without being polled."
+ },
+ {
+  "q": "Which of the following SNMP operations changes a value on a device?",
+  "correct": [
+   "Set"
+  ],
+  "wrong": [
+   "Get",
+   "GetNext",
+   "Trap"
+  ],
+  "ex": "Set modifies configurable objects."
+ },
+ {
+  "q": "Which of the following statements BEST describes an SNMP inform?",
+  "correct": [
+   "An inform is a notification that the receiver must acknowledge."
+  ],
+  "wrong": [
+   "An inform is a trap that is never acknowledged by the receiver.",
+   "An inform is a polling request sent by the NMS to an agent.",
+   "An inform grants read-only community access to the device."
+  ],
+  "ex": "Informs require an acknowledgment from the manager."
+ },
+ {
+  "q": "Traps from a remote router are sometimes lost over a lossy WAN link.\nWhich of the following would BEST ensure notifications are received?",
+  "correct": [
+   "Use informs"
+  ],
+  "wrong": [
+   "Use SNMPv1 traps",
+   "Use TCP 161",
+   "Disable polling"
+  ],
+  "ex": "Informs are acknowledged and retransmitted."
+ },
+ {
+  "q": "A monitoring system can't poll a new switch. Ping works, and the switch has SNMP enabled.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "Matching SNMP community or v3 credentials"
+  ],
+  "wrong": [
+   "The DNS PTR record",
+   "The switch's NTP server",
+   "The syslog level"
+  ],
+  "ex": "Mismatched community strings or v3 users cause polling failures."
+ },
+ {
+  "q": "A technician troubleshoots failed SNMP polling.\nWhich of the following are LIKELY causes? (Choose two.)",
+  "correct": [
+   "UDP 161 blocked",
+   "ACL excludes manager IP"
+  ],
+  "wrong": [
+   "TCP 23 disabled on device",
+   "Syslog port set to 514",
+   "Missing PTR record for NMS"
+  ],
+  "ex": "Firewalls and SNMP ACLs often block polling."
+ },
+ {
+  "q": "Which of the following statements BEST describes an SNMP walk?",
+  "correct": [
+   "The manager sends repeated GetNext requests to read a branch of the MIB."
+  ],
+  "wrong": [
+   "The manager sends a single Set operation to change one OID value.",
+   "The agent sends an unsolicited stream of traps to the manager.",
+   "The manager and agent perform an SNMPv3 encryption key exchange."
+  ],
+  "ex": "A walk retrieves a subtree of OIDs."
+ },
+ {
+  "q": "An engineer wants to list all interface counters available on a router using a command-line tool.\nWhich of the following is BEST?",
+  "correct": [
+   "snmpwalk"
+  ],
+  "wrong": [
+   "nslookup",
+   "tracert",
+   "arp -a"
+  ],
+  "ex": "snmpwalk queries a MIB subtree."
+ },
+ {
+  "q": "Which of the following is the BEST practice for SNMP community strings if v2c must be used?",
+  "correct": [
+   "Use complex, read-only community strings"
+  ],
+  "wrong": [
+   "Keep the default \"public\"",
+   "Give read-write to all",
+   "Share one string everywhere"
+  ],
+  "ex": "Use non-default, read-only communities and restrict sources."
+ },
+ {
+  "q": "An attacker discovers a switch's read-write community string and changes VLAN settings.\nWhich of the following would have MOST likely prevented this?",
+  "correct": [
+   "SNMPv3 with authPriv"
+  ],
+  "wrong": [
+   "Faster polling",
+   "A new trap port",
+   "SNMPv1 only"
+  ],
+  "ex": "SNMPv3 protects credentials; read-write access should be tightly limited."
+ },
+ {
+  "q": "Which of the following transport protocols does SNMP typically use?",
+  "correct": [
+   "UDP"
+  ],
+  "wrong": [
+   "TCP",
+   "ICMP",
+   "GRE"
+  ],
+  "ex": "SNMP generally uses UDP."
+ },
+ {
+  "q": "A student matches SNMP terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Agent – runs on device",
+   "Manager – polls devices"
+  ],
+  "wrong": [
+   "Trap – request sent by the manager",
+   "OID – a community password",
+   "MIB – an encryption key store"
+  ],
+  "ex": "Agents run on devices; managers (NMS) poll and receive traps."
+ },
+ {
+  "q": "Which of the following SNMPv3 components identifies the security model used?",
+  "correct": [
+   "User-based (USM)"
+  ],
+  "wrong": [
+   "Community-based model",
+   "Port-based access model",
+   "View-based trap model"
+  ],
+  "ex": "SNMPv3 uses the User-based Security Model."
+ },
+ {
+  "q": "An NMS shows interface utilization graphs for all switches.\nWhich of the following is the NMS MOST likely using to collect the data?",
+  "correct": [
+   "SNMP polling"
+  ],
+  "wrong": [
+   "Syslog messages",
+   "DHCP leases",
+   "DNS queries"
+  ],
+  "ex": "Polling interface counters builds utilization graphs."
+ },
+ {
+  "q": "Which of the following does SNMPv2c add compared with SNMPv1?",
+  "correct": [
+   "GetBulk and 64-bit counters"
+  ],
+  "wrong": [
+   "Full message encryption (AES)",
+   "User-based authentication",
+   "TCP transport on port 161"
+  ],
+  "ex": "v2c adds GetBulk and 64-bit counters but keeps community security."
+ },
+ {
+  "q": "A 10 Gbps interface's utilization graph keeps wrapping to zero every few minutes.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "The 32-bit counters roll over quickly at 10 Gbps, so the NMS should poll 64-bit counters."
+  ],
+  "wrong": [
+   "The NMS should switch to SNMPv1 polling.",
+   "The trap port should be changed to UDP 161.",
+   "The polling interval should be increased to one hour."
+  ],
+  "ex": "32-bit counters wrap quickly on high-speed links."
+ },
+ {
+  "q": "Which of the following statements BEST describes the SNMP polling interval?",
+  "correct": [
+   "It is how often the NMS queries each device for new values."
+  ],
+  "wrong": [
+   "It is the time it takes a trap to reach the monitoring server.",
+   "It is the number of characters in the SNMP community string.",
+   "It is the total number of objects defined in the device's MIB."
+  ],
+  "ex": "Shorter intervals give finer data but more overhead."
+ },
+ {
+  "q": "An engineer configures a router to send SNMP traps.\nWhich of the following must be specified? (Choose two.)",
+  "correct": [
+   "Trap receiver address",
+   "Community or v3 user"
+  ],
+  "wrong": [
+   "DHCP scope for the router",
+   "NTP stratum of the router",
+   "Syslog facility and severity"
+  ],
+  "ex": "Traps need a destination and credentials."
+ },
+ {
+  "q": "Network devices send traps, but the NMS never shows them. Polling works.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "UDP 162 blocked to NMS"
+  ],
+  "wrong": [
+   "UDP 161 blocked to devices",
+   "Wrong DNS server",
+   "Expired DHCP lease"
+  ],
+  "ex": "Traps go to UDP 162 on the manager."
+ },
+ {
+  "q": "Which of the following monitoring methods is \"push\" rather than \"pull\"?",
+  "correct": [
+   "SNMP traps"
+  ],
+  "wrong": [
+   "SNMP Get polling",
+   "SNMP walks",
+   "GetBulk requests"
+  ],
+  "ex": "Traps are pushed by the agent."
+ },
+ {
+  "q": "A security team wants to collect device metrics without exposing credentials in cleartext.\nWhich of the following should be configured?",
+  "correct": [
+   "SNMPv3 authPriv"
+  ],
+  "wrong": [
+   "SNMPv2c with \"public\"",
+   "SNMPv1 with \"private\"",
+   "SNMPv2c with read-write"
+  ],
+  "ex": "authPriv encrypts SNMP messages."
+ },
+ {
+  "q": "Which of the following SNMPv3 settings provides encryption?",
+  "correct": [
+   "Privacy protocol (AES)"
+  ],
+  "wrong": [
+   "Community string value",
+   "Trap receiver port",
+   "Authentication protocol (SHA)"
+  ],
+  "ex": "The privacy protocol encrypts payloads."
+ },
+ {
+  "q": "A network team documents SNMPv3 settings.\nWhich of the following are configured per user? (Choose two.)",
+  "correct": [
+   "Auth protocol (SHA)",
+   "Priv protocol (AES)"
+  ],
+  "wrong": [
+   "Read-only community string",
+   "Trap receiver UDP port",
+   "Device MIB version number"
+  ],
+  "ex": "v3 users have authentication and privacy settings."
+ },
+ {
+  "q": "Which of the following is MOST likely discovered using SNMP?",
+  "correct": [
+   "Interface error counts"
+  ],
+  "wrong": [
+   "Web browsing history",
+   "Email contents",
+   "Browser cookies"
+  ],
+  "ex": "SNMP exposes device statistics like errors and utilization."
+ },
+ {
+  "q": "An NMS shows rising CRC errors on a switch port.\nWhich of the following should the technician check?",
+  "correct": [
+   "The cabling and connectors on that port"
+  ],
+  "wrong": [
+   "DNS settings",
+   "NTP settings",
+   "SNMP community"
+  ],
+  "ex": "CRC errors suggest physical layer issues."
+ },
+ {
+  "q": "Which of the following statements BEST describes an SNMP agent?",
+  "correct": [
+   "It is software on the managed device that answers queries and sends traps."
+  ],
+  "wrong": [
+   "It is the central monitoring server that collects data from devices.",
+   "It is a database of collected traps stored on the monitoring server.",
+   "It is a MIB browser application installed on an administrator's PC."
+  ],
+  "ex": "Agents expose device data to managers."
+ },
+ {
+  "q": "A vulnerability scan reports SNMP responding with the default \"public\" community on printers.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Change or disable SNMP"
+  ],
+  "wrong": [
+   "Open UDP 162 to the printers",
+   "Switch to read-write access",
+   "Move SNMP to SNMPv1"
+  ],
+  "ex": "Default communities expose device info."
+ },
+ {
+  "q": "A monitoring architect compares SNMP with other methods.\nWhich of the following are SNMP limitations? (Choose two.)",
+  "correct": [
+   "v1/v2c lack encryption",
+   "Polling adds overhead"
+  ],
+  "wrong": [
+   "Cannot report interface errors",
+   "Uses only TCP transport",
+   "No standard MIBs available"
+  ],
+  "ex": "Legacy versions are insecure and polling consumes resources."
+ },
+ {
+  "q": "Which of the following modern methods streams device data continuously instead of polling?",
+  "correct": [
+   "Streaming telemetry"
+  ],
+  "wrong": [
+   "SNMPv1 trap messages",
+   "Syslog over UDP 514",
+   "ICMP echo monitoring"
+  ],
+  "ex": "Telemetry pushes data at high frequency."
+ },
+ {
+  "q": "An administrator wants SNMP access only from the NMS at 10.10.5.20.\nWhich of the following is BEST?",
+  "correct": [
+   "SNMP ACL for 10.10.5.20"
+  ],
+  "wrong": [
+   "Move SNMP to TCP 161",
+   "Allow all sources on UDP 161",
+   "Disable traps but keep polling"
+  ],
+  "ex": "Restrict SNMP to the management station."
+ },
+ {
+  "q": "Which of the following is MOST likely to use UDP 162?",
+  "correct": [
+   "NMS trap receiver"
+  ],
+  "wrong": [
+   "SNMP agent on a switch",
+   "Syslog collection server",
+   "NTP time server"
+  ],
+  "ex": "The manager listens for traps on 162."
+ },
+ {
+  "q": "A firewall log shows UDP 161 requests from an unknown internet IP to a public-facing router.\nWhich of the following is the attacker MOST likely attempting?",
+  "correct": [
+   "Reconnaissance to gather device information"
+  ],
+  "wrong": [
+   "A DHCP starvation attack",
+   "A VLAN hopping attack",
+   "An ARP spoofing attack"
+  ],
+  "ex": "SNMP queries can reveal device details."
+ },
+ {
+  "q": "Which of the following SNMP versions uses community strings for access?",
+  "correct": [
+   "v1 and v2c"
+  ],
+  "wrong": [
+   "v3 only",
+   "v2c and v3",
+   "All versions equally"
+  ],
+  "ex": "v1 and v2c use communities; v3 uses users."
+ },
+ {
+  "q": "A student lists SNMP facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Agents listen on UDP 161",
+   "Traps go to UDP 162"
+  ],
+  "wrong": [
+   "Agents listen on UDP 162",
+   "Traps are sent to TCP 161",
+   "SNMP uses UDP port 514"
+  ],
+  "ex": "Queries go to 161 on agents; traps go to 162 on managers."
+ },
+ {
+  "q": "An organization wants alerts when a switch's CPU exceeds 90%.\nWhich SNMP feature is BEST?",
+  "correct": [
+   "Threshold traps"
+  ],
+  "wrong": [
+   "Community strings",
+   "DHCP relay",
+   "Port mirroring"
+  ],
+  "ex": "Devices or NMS can send alerts on thresholds."
+ },
+ {
+  "q": "Which of the following is MOST closely associated with SNMP Get requests?",
+  "correct": [
+   "Reading values"
+  ],
+  "wrong": [
+   "Changing values",
+   "Sending traps",
+   "Encrypting traffic"
+  ],
+  "ex": "Get retrieves values."
+ },
+ {
+  "q": "A network admin must disable SNMP write access while keeping monitoring.\nWhich of the following is BEST?",
+  "correct": [
+   "Read-only community/view"
+  ],
+  "wrong": [
+   "Remove every community string",
+   "Open only UDP 162 on the device",
+   "Use SNMPv1 Set for changes"
+  ],
+  "ex": "Read-only access allows monitoring without changes."
+ },
+ {
+  "q": "A firewall team must permit SNMPv3 monitoring through a firewall.\nWhich of the following rules are needed? (Choose two.)",
+  "correct": [
+   "UDP 161 NMS to devices",
+   "UDP 162 devices to NMS"
+  ],
+  "wrong": [
+   "TCP 161 NMS to devices",
+   "UDP 514 NMS to devices",
+   "TCP 162 devices to NMS"
+  ],
+  "ex": "SNMPv3 uses the same ports as earlier versions."
+ },
+ {
+  "q": "A network administrator is replacing a legacy monitoring setup. Devices currently use SNMPv2c with a read-write community string shared across all switches, and the security team requires encrypted management traffic with per-user accountability.\nWhich of the following is the BEST configuration?",
+  "correct": [
+   "SNMPv3 users with authPriv"
+  ],
+  "wrong": [
+   "New shared v2c community",
+   "SNMPv1 with read-only views",
+   "v2c with traps on UDP 161"
+  ],
+  "ex": "SNMPv3 provides per-user authentication and encryption."
+ }
+]

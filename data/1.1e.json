@@ -1,0 +1,608 @@
+[
+ {
+  "q": "Which of the following statements BEST describes the main function of the Session layer?",
+  "correct": [
+   "It establishes, manages, and ends dialogs between two applications."
+  ],
+  "wrong": [
+   "It routes packets between networks using logical addresses.",
+   "It converts bits into electrical or optical signals.",
+   "It assigns MAC addresses to frames on the local segment."
+  ],
+  "ex": "Layer 5 sets up, maintains, and ends sessions between applications."
+ },
+ {
+  "q": "A database client loses its connection in the middle of a long query, and the application must start a new connection before retrying.\nAt which OSI layer is the conversation between the client and server managed?",
+  "correct": [
+   "Session"
+  ],
+  "wrong": [
+   "Network",
+   "Data link",
+   "Physical"
+  ],
+  "ex": "Establishing and tearing down application sessions is a Layer 5 function."
+ },
+ {
+  "q": "Which of the following is a Session layer function?",
+  "correct": [
+   "Inserting checkpoints into a data exchange"
+  ],
+  "wrong": [
+   "Path selection by metric",
+   "MAC address learning",
+   "Signal amplification"
+  ],
+  "ex": "Checkpoints let a session resume from the last good point."
+ },
+ {
+  "q": "A large backup job is interrupted at 80 percent. The software resumes from the last saved point instead of starting over.\nWhich OSI layer concept does this demonstrate?",
+  "correct": [
+   "Checkpoints let the transfer resume from the last saved point."
+  ],
+  "wrong": [
+   "Layer 3 selects a new route around the failed link.",
+   "Layer 2 rechecks every frame with the FCS value.",
+   "Layer 1 repeats the signal to extend the cable run."
+  ],
+  "ex": "Synchronization points are a Session layer feature."
+ },
+ {
+  "q": "Which of the following describes dialog control?",
+  "correct": [
+   "Determining who talks and when"
+  ],
+  "wrong": [
+   "Which route is shortest",
+   "Which MAC is the target",
+   "Which voltage means 1"
+  ],
+  "ex": "Dialog control manages turn-taking between hosts."
+ },
+ {
+  "q": "A student is mapping protocols to the Session layer.\nWhich of the following are commonly associated with Layer 5? (Choose two.)",
+  "correct": [
+   "RPC",
+   "NetBIOS sessions"
+  ],
+  "wrong": [
+   "Ethernet framing",
+   "IP routing",
+   "802.11 radio"
+  ],
+  "ex": "Remote procedure calls and NetBIOS session service are Layer 5 examples."
+ },
+ {
+  "q": "A VoIP call setup uses SIP to start, modify, and end the call session between two phones.\nWhich OSI layer role does SIP perform for the call?",
+  "correct": [
+   "Session control"
+  ],
+  "wrong": [
+   "Physical transmission",
+   "MAC addressing",
+   "Packet fragmenting"
+  ],
+  "ex": "SIP signaling controls the session, though it is also classed as an application protocol."
+ },
+ {
+  "q": "Which of the following dialog modes allows only one side to transmit at a time?",
+  "correct": [
+   "Half duplex"
+  ],
+  "wrong": [
+   "Full duplex",
+   "Simplex broadcast",
+   "Multicast flood"
+  ],
+  "ex": "Half duplex alternates turns; full duplex sends both ways at once."
+ },
+ {
+  "q": "A web app logs users out after 15 minutes of inactivity and requires them to sign in again.\nWhich OSI layer concept does this timeout MOST closely represent?",
+  "correct": [
+   "Session management"
+  ],
+  "wrong": [
+   "Frame error checking",
+   "Route summarization",
+   "Signal attenuation"
+  ],
+  "ex": "Session timeouts end idle sessions."
+ },
+ {
+  "q": "Which of the following does the Session layer do at the end of communication?",
+  "correct": [
+   "Tears down sessions"
+  ],
+  "wrong": [
+   "Encrypts every frame",
+   "Resets the routing table",
+   "Clears the MAC table"
+  ],
+  "ex": "Layer 5 terminates sessions cleanly."
+ },
+ {
+  "q": "A remote desktop connection drops briefly during a Wi-Fi roam, then reconnects to the same desktop with all windows still open.\nWhich OSI layer feature allows the reconnection to the same session?",
+  "correct": [
+   "Session resumption"
+  ],
+  "wrong": [
+   "Layer 2 frame tagging",
+   "Layer 3 route caching",
+   "Layer 1 repeating"
+  ],
+  "ex": "Session state is kept so the user rejoins the same session."
+ },
+ {
+  "q": "Which of the following models combines OSI Layers 5, 6, and 7 into one layer?",
+  "correct": [
+   "TCP/IP model"
+  ],
+  "wrong": [
+   "IEEE 802 model",
+   "Three-tier model",
+   "Spine-leaf model"
+  ],
+  "ex": "The TCP/IP Application layer covers OSI Layers 5–7."
+ },
+ {
+  "q": "An instructor asks which OSI layers map to the TCP/IP Application layer.\nWhich of the following are included? (Choose two.)",
+  "correct": [
+   "Session",
+   "Presentation"
+  ],
+  "wrong": [
+   "Transport layer",
+   "Network layer",
+   "Data link layer"
+  ],
+  "ex": "TCP/IP Application maps to OSI Session, Presentation, and Application."
+ },
+ {
+  "q": "An application creates a separate logical conversation for each user, even though all users share one TCP connection to a server.\nWhich OSI layer is responsible for keeping those conversations separate?",
+  "correct": [
+   "Session"
+  ],
+  "wrong": [
+   "Physical",
+   "Data link",
+   "Network"
+  ],
+  "ex": "Managing multiple logical sessions is a Layer 5 task."
+ },
+ {
+  "q": "Which of the following statements BEST describes session establishment?",
+  "correct": [
+   "The two applications agree to communicate and set the rules for the dialog."
+  ],
+  "wrong": [
+   "The technician chooses a cable type for the link between hosts.",
+   "The switch learns the MAC address of each connected device.",
+   "The router decrements the TTL before forwarding each packet."
+  ],
+  "ex": "Hosts set up session parameters before exchanging data."
+ },
+ {
+  "q": "A video conference supports both people talking at the same time without waiting for a turn.\nWhich dialog mode is being used?",
+  "correct": [
+   "Full duplex"
+  ],
+  "wrong": [
+   "Half duplex",
+   "Simplex",
+   "Token passing"
+  ],
+  "ex": "Full duplex allows simultaneous two-way communication."
+ },
+ {
+  "q": "Which of the following is an example of simplex communication?",
+  "correct": [
+   "Radio station"
+  ],
+  "wrong": [
+   "Phone call",
+   "Walkie-talkie",
+   "Video chat call"
+  ],
+  "ex": "Simplex is one direction only."
+ },
+ {
+  "q": "A two-way radio system lets only one person speak at a time while the other listens.\nWhich of the following describes this dialog?",
+  "correct": [
+   "Half duplex"
+  ],
+  "wrong": [
+   "Full duplex",
+   "Simplex only",
+   "Multiplexed"
+  ],
+  "ex": "Walkie-talkies are half duplex."
+ },
+ {
+  "q": "Which of the following describes Layer 5 synchronization?",
+  "correct": [
+   "Marking recovery points"
+  ],
+  "wrong": [
+   "Syncing system clocks",
+   "Matching duplex settings",
+   "Matching VLAN IDs"
+  ],
+  "ex": "Synchronization inserts checkpoints in a data stream."
+ },
+ {
+  "q": "A troubleshooting guide says the network path, ports, and encryption all work, but the application keeps dropping its logon session.\nWhich OSI layer should the technician focus on?",
+  "correct": [
+   "Session"
+  ],
+  "wrong": [
+   "Physical",
+   "Data link",
+   "Network"
+  ],
+  "ex": "Problems keeping sessions open point to Layer 5."
+ },
+ {
+  "q": "Which of the following protocols uses sessions to share files and printers on Windows networks?",
+  "correct": [
+   "SMB"
+  ],
+  "wrong": [
+   "ARP",
+   "STP",
+   "ICMP"
+  ],
+  "ex": "SMB sets up sessions between clients and servers."
+ },
+ {
+  "q": "A user maps a network drive, and the drive disconnects after the server restarts. Remapping restores access.\nWhich of the following BEST describes what was lost?",
+  "correct": [
+   "The SMB session"
+  ],
+  "wrong": [
+   "The switch MAC table",
+   "The IP route",
+   "The cable link"
+  ],
+  "ex": "Server restarts end active sessions."
+ },
+ {
+  "q": "Which of the following are Session layer responsibilities? (Choose two.)",
+  "correct": [
+   "Opening sessions",
+   "Closing sessions"
+  ],
+  "wrong": [
+   "Routing packets",
+   "Framing data",
+   "Amplifying signals"
+  ],
+  "ex": "Layer 5 opens and closes sessions."
+ },
+ {
+  "q": "A load balancer sends a user to different web servers on each request, and the user's shopping cart keeps emptying.\nWhich of the following should be enabled?",
+  "correct": [
+   "Session persistence (sticky sessions) on the load balancer"
+  ],
+  "wrong": [
+   "Spanning Tree Protocol",
+   "Jumbo frame support",
+   "PoE power budgeting"
+  ],
+  "ex": "Sticky sessions keep a user on the same server."
+ },
+ {
+  "q": "Which of the following statements BEST describes \"sticky sessions\"?",
+  "correct": [
+   "A load balancer keeps sending a user's requests to the same server."
+  ],
+  "wrong": [
+   "A switch keeps each access port assigned to the same VLAN.",
+   "A router keeps one MAC address mapped to each IP address.",
+   "A firewall keeps each packet on the same route for every hop."
+  ],
+  "ex": "Persistence keeps session state on one server."
+ },
+ {
+  "q": "A remote procedure call (RPC) service lets a client run a function on a server as if it were local.\nWhich OSI layer is RPC MOST often associated with?",
+  "correct": [
+   "Session"
+  ],
+  "wrong": [
+   "Physical",
+   "Data link",
+   "Transport"
+  ],
+  "ex": "RPC is a classic Session layer example."
+ },
+ {
+  "q": "Which of the following is NOT a Session layer task?",
+  "correct": [
+   "Path selection"
+  ],
+  "wrong": [
+   "Dialog control",
+   "Synchronization",
+   "Session teardown"
+  ],
+  "ex": "Path selection is Layer 3."
+ },
+ {
+  "q": "An application's session token expires, but the user's TCP connection stays open. The user must log in again.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The application session timed out even though the TCP connection stayed open."
+  ],
+  "wrong": [
+   "A router withdrew the route to the application server.",
+   "The user's network cable was unplugged during the session.",
+   "The switch MAC address table aged out the user's entry."
+  ],
+  "ex": "The application session ended even though the connection did not."
+ },
+ {
+  "q": "Which of the following BEST describes the difference between a session and a TCP connection?",
+  "correct": [
+   "A session can outlast or span several TCP connections."
+  ],
+  "wrong": [
+   "Sessions operate at Layer 2 only.",
+   "TCP connections control dialogs.",
+   "They are identical in every way."
+  ],
+  "ex": "A logical session can use multiple connections over time."
+ },
+ {
+  "q": "A SQL client keeps a session open to run many queries without logging in again each time.\nWhich OSI layer concept is being used?",
+  "correct": [
+   "Persistent session"
+  ],
+  "wrong": [
+   "Static routing entries",
+   "Port mirroring (SPAN)",
+   "MAC address filtering"
+  ],
+  "ex": "Keeping a session open reduces setup overhead."
+ },
+ {
+  "q": "Which of the following is MOST closely related to Layer 5?",
+  "correct": [
+   "Session timeouts"
+  ],
+  "wrong": [
+   "Cable categories",
+   "MAC addresses",
+   "Subnet masks"
+  ],
+  "ex": "Timeouts manage session lifetimes."
+ },
+ {
+  "q": "A team troubleshoots by layer. They confirm that packets and ports work, but users are disconnected when an authentication session expires too early.\nWhich change is MOST appropriate?",
+  "correct": [
+   "Increase the session timeout"
+  ],
+  "wrong": [
+   "Replace the cable",
+   "Add a VLAN",
+   "Change the subnet"
+  ],
+  "ex": "The session lifetime setting controls disconnects."
+ },
+ {
+  "q": "Which of the following statements BEST describes graceful session termination?",
+  "correct": [
+   "Both sides agree to end the session and release its resources."
+  ],
+  "wrong": [
+   "One side cuts the cable so the session ends immediately.",
+   "A router drops packets until the session times out.",
+   "A switch floods frames to end every open session."
+  ],
+  "ex": "Clean teardown ends sessions in an orderly way."
+ },
+ {
+  "q": "A network technician is matching symptoms to the Session layer.\nWhich symptoms suggest a Layer 5 problem? (Choose two.)",
+  "correct": [
+   "Logons drop",
+   "No resuming"
+  ],
+  "wrong": [
+   "No link light",
+   "CRC errors",
+   "Wrong IP mask"
+  ],
+  "ex": "Session drops and failed resumptions point to Layer 5."
+ },
+ {
+  "q": "A video call app uses H.323 to set up and manage the call between endpoints.\nWhich OSI layer function is H.323 performing during call setup?",
+  "correct": [
+   "Session setup"
+  ],
+  "wrong": [
+   "Signal encoding",
+   "Frame switching",
+   "IP routing"
+  ],
+  "ex": "Call signaling protocols set up sessions."
+ },
+ {
+  "q": "Which of the following is the PDU name often used for Layers 5–7?",
+  "correct": [
+   "Data"
+  ],
+  "wrong": [
+   "Frames",
+   "Packets",
+   "Bits"
+  ],
+  "ex": "Upper layers are usually described as handling data."
+ },
+ {
+  "q": "An instructor demonstrates that a PPTP VPN sets up a control session before tunneling user traffic.\nWhich OSI layer is MOST associated with managing that control session?",
+  "correct": [
+   "Session"
+  ],
+  "wrong": [
+   "Physical",
+   "Data link",
+   "Presentation"
+  ],
+  "ex": "PPTP's control connection is often placed at Layer 5 in teaching models."
+ },
+ {
+  "q": "Which of the following describes session recovery?",
+  "correct": [
+   "Resuming work"
+  ],
+  "wrong": [
+   "Replacing a cable",
+   "Clearing ARP entries",
+   "Restarting a switch"
+  ],
+  "ex": "Recovery resumes a session after a failure."
+ },
+ {
+  "q": "Users of a web portal are logged out whenever their IP changes as they roam between Wi-Fi and cellular.\nWhich design would BEST keep users signed in?",
+  "correct": [
+   "Use token-based sessions that do not depend on the client's IP address."
+  ],
+  "wrong": [
+   "Add static MAC entries for each user on the access switches.",
+   "Install longer cable runs to the wireless access points.",
+   "Add more VLAN tags to the users' wireless traffic."
+  ],
+  "ex": "Sessions tied to tokens survive address changes."
+ },
+ {
+  "q": "Which of the following OSI layers sits directly above the Session layer?",
+  "correct": [
+   "Presentation"
+  ],
+  "wrong": [
+   "Transport",
+   "Network layer",
+   "Application"
+  ],
+  "ex": "Layer 6 is above Layer 5."
+ },
+ {
+  "q": "Which of the following OSI layers sits directly below the Session layer?",
+  "correct": [
+   "Transport"
+  ],
+  "wrong": [
+   "Presentation",
+   "Application",
+   "Network"
+  ],
+  "ex": "Layer 4 is below Layer 5."
+ },
+ {
+  "q": "An engineer reads that \"sessions are opened, used, and closed.\"\nWhich OSI layer is being described?",
+  "correct": [
+   "Layer 5"
+  ],
+  "wrong": [
+   "Layer 2",
+   "Layer 3",
+   "Layer 1"
+  ],
+  "ex": "Session lifecycle management is Layer 5."
+ },
+ {
+  "q": "Which of the following describes session hijacking?",
+  "correct": [
+   "Taking over a session"
+  ],
+  "wrong": [
+   "Flooding a MAC table",
+   "Spoofing a DHCP server",
+   "Jamming a radio link"
+  ],
+  "ex": "Attackers steal session tokens to impersonate users."
+ },
+ {
+  "q": "An attacker steals a user's web session cookie and uses it to access the account without a password.\nWhich of the following attacks is this?",
+  "correct": [
+   "Session hijacking"
+  ],
+  "wrong": [
+   "MAC flooding",
+   "VLAN hopping",
+   "Evil twin"
+  ],
+  "ex": "Stolen session tokens allow hijacking."
+ },
+ {
+  "q": "A security team wants to reduce session hijacking risk on a web application.\nWhich of the following controls help? (Choose two.)",
+  "correct": [
+   "Short lifetimes",
+   "HTTPS cookies"
+  ],
+  "wrong": [
+   "Plain HTTP logins",
+   "Shared user accounts",
+   "Disabled logouts"
+  ],
+  "ex": "Encryption and short lifetimes limit stolen-token use."
+ },
+ {
+  "q": "Which of the following BEST describes the OSI model's purpose?",
+  "correct": [
+   "A reference model"
+  ],
+  "wrong": [
+   "A cabling standard",
+   "A routing protocol",
+   "An encryption method"
+  ],
+  "ex": "The OSI model is a conceptual guide for networking."
+ },
+ {
+  "q": "A help desk technician uses the OSI model to explain to a user that \"the line is fine, but the conversation keeps getting cut off.\"\nWhich layer is the technician describing?",
+  "correct": [
+   "Session"
+  ],
+  "wrong": [
+   "Physical",
+   "Data link",
+   "Network"
+  ],
+  "ex": "The conversation itself is the session."
+ },
+ {
+  "q": "Which of the following correctly lists Layers 5, 6, and 7?",
+  "correct": [
+   "Session, Presentation, Application"
+  ],
+  "wrong": [
+   "Presentation, Session, Application",
+   "Application, Session, Presentation",
+   "Session, Application, Presentation"
+  ],
+  "ex": "From Layer 5 up: Session, Presentation, Application."
+ },
+ {
+  "q": "A student uses the mnemonic \"All People Seem To Need Data Processing.\"\nWhich layer does the word \"Seem\" represent?",
+  "correct": [
+   "Session"
+  ],
+  "wrong": [
+   "Presentation",
+   "Transport",
+   "Network"
+  ],
+  "ex": "Top down: Application, Presentation, Session, Transport, Network, Data link, Physical."
+ },
+ {
+  "q": "A network technician is identifying full-duplex and half-duplex examples.\nWhich of the following are full duplex? (Choose two.)",
+  "correct": [
+   "Phone call",
+   "Switched LAN"
+  ],
+  "wrong": [
+   "Walkie-talkie",
+   "Hub network",
+   "Broadcast TV"
+  ],
+  "ex": "Phones and switched Ethernet send both ways at once."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes scalability in cloud computing?",
+  "correct": [
+   "The system can grow its capacity to handle increased demand over time."
+  ],
+  "wrong": [
+   "The system automatically shrinks its capacity only at night.",
+   "The system keeps a fixed capacity that never changes.",
+   "The system replicates its data to another region for recovery."
+  ],
+  "ex": "Scalability is the ability to increase capacity to handle more load."
+ },
+ {
+  "q": "Which of the following statements BEST describes elasticity?",
+  "correct": [
+   "Resources are added and removed automatically as demand rises and falls."
+  ],
+  "wrong": [
+   "Capacity can only be increased manually by an administrator.",
+   "Capacity upgrades are permanent once they are applied.",
+   "Backups of the workload are taken on a fixed schedule."
+  ],
+  "ex": "Elasticity automatically adjusts resources up and down as demand changes."
+ },
+ {
+  "q": "An e-commerce site automatically adds web servers during a flash sale and removes them when traffic drops.\nWhich of the following cloud characteristics does this demonstrate?",
+  "correct": [
+   "Elasticity"
+  ],
+  "wrong": [
+   "Multitenancy",
+   "Data sovereignty",
+   "High latency"
+  ],
+  "ex": "Automatic expansion and contraction is elasticity."
+ },
+ {
+  "q": "A company plans to support twice as many users next year by adding larger database servers and more storage.\nWhich of the following characteristics is the company planning for?",
+  "correct": [
+   "Scalability"
+  ],
+  "wrong": [
+   "Elasticity",
+   "Multitenancy",
+   "Redundancy"
+  ],
+  "ex": "Planned growth in capacity is scalability."
+ },
+ {
+  "q": "Which of the following statements BEST describes vertical scaling?",
+  "correct": [
+   "A single node is given more CPU, memory, or storage resources."
+  ],
+  "wrong": [
+   "More identical nodes are added to the pool behind a load balancer.",
+   "The workload is moved to a new region closer to its users.",
+   "Traffic is split across servers using several DNS records."
+  ],
+  "ex": "Scaling up adds CPU, memory or storage to an existing instance."
+ },
+ {
+  "q": "Which of the following BEST describes horizontal scaling?",
+  "correct": [
+   "Adding more instances"
+  ],
+  "wrong": [
+   "A larger CPU",
+   "More VM RAM",
+   "A faster disk"
+  ],
+  "ex": "Scaling out adds more nodes to share the load."
+ },
+ {
+  "q": "A database server is CPU bound. The administrator resizes the VM from 4 vCPUs to 16 vCPUs.\nWhich type of scaling is this?",
+  "correct": [
+   "Vertical"
+  ],
+  "wrong": [
+   "Horizontal",
+   "Diagonal",
+   "Elastic scale-in"
+  ],
+  "ex": "Increasing resources of one instance is vertical scaling (scale up)."
+ },
+ {
+  "q": "A web tier behind a load balancer grows from 3 to 10 identical servers to handle traffic.\nWhich of the following types of scaling does this describe?",
+  "correct": [
+   "Horizontal"
+  ],
+  "wrong": [
+   "Vertical",
+   "Scale up",
+   "Scale down"
+  ],
+  "ex": "Adding instances is horizontal scaling (scale out)."
+ },
+ {
+  "q": "A cloud architect explains horizontal scaling to a team.\nWhich of the following are advantages of horizontal scaling? (Choose two.)",
+  "correct": [
+   "No single-node limit",
+   "Better fault tolerance"
+  ],
+  "wrong": [
+   "Never needs load balancing",
+   "No application changes ever",
+   "Always requires downtime"
+  ],
+  "ex": "More nodes avoid hardware ceilings and survive single failures."
+ },
+ {
+  "q": "A team evaluates vertical scaling for a legacy application.\nWhich of the following are limitations of vertical scaling? (Choose two.)",
+  "correct": [
+   "Hardware size ceiling",
+   "Often needs a reboot"
+  ],
+  "wrong": [
+   "Requires a load balancer",
+   "Adds more instances",
+   "Spreads data across nodes"
+  ],
+  "ex": "There's a maximum instance size, and resizing often causes downtime."
+ },
+ {
+  "q": "Which of the following is required for most horizontally scaled web tiers?",
+  "correct": [
+   "A load balancer"
+  ],
+  "wrong": [
+   "A larger single VM",
+   "A read replica",
+   "A scaling schedule"
+  ],
+  "ex": "A load balancer distributes requests among instances."
+ },
+ {
+  "q": "A company's auto-scaling group adds VMs when average CPU exceeds 70% and removes them below 30%.\nWhich of the following does this policy implement?",
+  "correct": [
+   "Elasticity"
+  ],
+  "wrong": [
+   "Vertical scaling only",
+   "Manual scaling",
+   "Multitenancy"
+  ],
+  "ex": "Threshold-based automatic adjustment is elasticity."
+ },
+ {
+  "q": "Which of the following describes \"scale in\"?",
+  "correct": [
+   "Removing instances"
+  ],
+  "wrong": [
+   "Adding instances",
+   "Adding RAM to a VM",
+   "Adding CPU to a VM"
+  ],
+  "ex": "Scaling in reduces the number of instances."
+ },
+ {
+  "q": "Which of the following describes \"scale up\"?",
+  "correct": [
+   "Bigger single instance"
+  ],
+  "wrong": [
+   "More instances in a pool",
+   "Fewer instances in a pool",
+   "Smaller single instance"
+  ],
+  "ex": "Scale up = vertical increase in one resource."
+ },
+ {
+  "q": "A news website experiences unpredictable traffic spikes when stories go viral. The company wants to pay only for capacity when needed.\nWhich of the following is MOST important?",
+  "correct": [
+   "Elasticity"
+  ],
+  "wrong": [
+   "Vertical scaling",
+   "Static capacity",
+   "Community cloud"
+  ],
+  "ex": "Elastic resources expand during spikes and shrink afterward to save cost."
+ },
+ {
+  "q": "Which of the following is a key cost benefit of elasticity?",
+  "correct": [
+   "Pay only for capacity used"
+  ],
+  "wrong": [
+   "Fixed predictable monthly cost",
+   "Removes need for load balancers",
+   "Larger maximum instance sizes"
+  ],
+  "ex": "Removing unneeded resources reduces cost."
+ },
+ {
+  "q": "An auto-scaling group keeps adding and removing instances every few minutes, causing instability.\nWhich of the following settings should be adjusted?",
+  "correct": [
+   "The cooldown period between scaling actions"
+  ],
+  "wrong": [
+   "Maximum capacity",
+   "Health check path",
+   "Instance type"
+  ],
+  "ex": "Cooldown periods prevent rapid flapping of scaling actions."
+ },
+ {
+  "q": "An administrator configures auto-scaling triggers for a web tier.\nWhich of the following metrics are commonly used? (Choose two.)",
+  "correct": [
+   "CPU utilization",
+   "Request count"
+  ],
+  "wrong": [
+   "Instance disk size",
+   "Subnet CIDR length",
+   "Number of security groups"
+  ],
+  "ex": "CPU usage and request rates are typical scaling metrics."
+ },
+ {
+  "q": "Which of the following describes scheduled scaling?",
+  "correct": [
+   "Capacity changes at set times"
+  ],
+  "wrong": [
+   "Changes based on CPU only",
+   "Manual resize by the staff",
+   "Changes after an instance fails"
+  ],
+  "ex": "Scheduled scaling adjusts capacity at known times."
+ },
+ {
+  "q": "A payroll system has heavy load every Friday from 8:00 a.m. to noon.\nWhich of the following scaling approaches is BEST?",
+  "correct": [
+   "Scheduled scaling"
+  ],
+  "wrong": [
+   "Permanent vertical scale",
+   "No scaling",
+   "Random scaling"
+  ],
+  "ex": "Predictable peaks suit scheduled scaling."
+ },
+ {
+  "q": "Which of the following application design traits BEST supports horizontal scaling?",
+  "correct": [
+   "Stateless servers"
+  ],
+  "wrong": [
+   "Local sessions",
+   "Hard-coded IPs",
+   "A disk lock"
+  ],
+  "ex": "Stateless servers can be added or removed freely."
+ },
+ {
+  "q": "After scaling out a web app, users are randomly logged out because sessions are stored on each server's local memory.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Store sessions in a shared session store"
+  ],
+  "wrong": [
+   "Use a larger server",
+   "Use a longer DNS TTL",
+   "Add more VLANs"
+  ],
+  "ex": "Centralizing session state allows any server to handle any request."
+ },
+ {
+  "q": "Which of the following describes \"scale out\"?",
+  "correct": [
+   "Adding more nodes"
+  ],
+  "wrong": [
+   "Adding RAM to one node",
+   "Removing nodes",
+   "Shrinking one node"
+  ],
+  "ex": "Scale out = horizontal growth."
+ },
+ {
+  "q": "A student matches scaling terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Scale up – bigger VM",
+   "Scale out – more VMs"
+  ],
+  "wrong": [
+   "Scale in – bigger VM",
+   "Scale down – more VMs",
+   "Scale up – more VMs"
+  ],
+  "ex": "Up/down change size; out/in change count."
+ },
+ {
+  "q": "A cloud database reaches the largest instance size the provider offers and still can't meet demand.\nWhich of the following should be considered NEXT?",
+  "correct": [
+   "Horizontal scaling"
+  ],
+  "wrong": [
+   "Vertical scaling again",
+   "Smaller instance",
+   "Disable caching"
+  ],
+  "ex": "When vertical limits are reached, scale out (e.g., read replicas, sharding)."
+ },
+ {
+  "q": "Which of the following database techniques supports horizontal scaling of reads?",
+  "correct": [
+   "Read replicas"
+  ],
+  "wrong": [
+   "Larger single disk",
+   "Static routing",
+   "Port mirroring"
+  ],
+  "ex": "Read replicas spread read queries across copies."
+ },
+ {
+  "q": "Which of the following statements BEST describes sharding?",
+  "correct": [
+   "Data is split across several database nodes so each holds a portion."
+  ],
+  "wrong": [
+   "Data is copied to a single backup server every night.",
+   "Data is compressed on the disk to save storage space.",
+   "Data is cached at edge locations close to the users."
+  ],
+  "ex": "Sharding partitions data across multiple servers."
+ },
+ {
+  "q": "A cloud bill spikes because instances added during a campaign never scaled back in.\nWhich of the following was MOST likely misconfigured?",
+  "correct": [
+   "Scale-in policy"
+  ],
+  "wrong": [
+   "Health check path",
+   "Launch template",
+   "Scale-out alarm"
+  ],
+  "ex": "Without scale-in rules, capacity stays at the peak level."
+ },
+ {
+  "q": "Which of the following BEST describes the difference between scalability and elasticity?",
+  "correct": [
+   "Elasticity adds and removes resources automatically; scalability is the ability to grow."
+  ],
+  "wrong": [
+   "Scalability is always automatic, while elasticity is always manual.",
+   "Scalability and elasticity are identical terms with the same meaning.",
+   "Elasticity applies only to manual resizing of a single server."
+  ],
+  "ex": "Scalability is capacity to grow; elasticity is automatic, dynamic adjustment."
+ },
+ {
+  "q": "A network engineer prepares the network for an elastic web tier.\nWhich of the following should be in place? (Choose two.)",
+  "correct": [
+   "Subnet with spare IPs",
+   "Health checks on the LB"
+  ],
+  "wrong": [
+   "Static IPs on each VM",
+   "Manual DNS per instance",
+   "Hard-coded server list"
+  ],
+  "ex": "Auto-scaled instances need address space and health-checked load balancing."
+ },
+ {
+  "q": "An auto-scaling group fails to launch new instances during a spike. Logs show \"insufficient free addresses in subnet.\"\nWhich of the following is the BEST fix?",
+  "correct": [
+   "The subnet has run out of free IP addresses for new instances."
+  ],
+  "wrong": [
+   "The instance type is too small for the application.",
+   "The cooldown period is too short for the workload.",
+   "The health check path is pointing to the wrong page."
+  ],
+  "ex": "Each instance needs an IP; the subnet must be large enough."
+ },
+ {
+  "q": "Which of the following is MOST likely to limit elasticity in a cloud account?",
+  "correct": [
+   "Service quotas"
+  ],
+  "wrong": [
+   "Cooldown timers",
+   "Health check paths",
+   "Launch templates"
+  ],
+  "ex": "Providers enforce per-account resource limits."
+ },
+ {
+  "q": "During a launch, scaling stops at 20 instances even though the maximum is set to 50.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "Account service quota"
+  ],
+  "wrong": [
+   "Load balancer listener",
+   "Cooldown period length",
+   "Health check interval"
+  ],
+  "ex": "Account-level limits can block further scaling."
+ },
+ {
+  "q": "Which of the following describes predictive scaling?",
+  "correct": [
+   "Forecast-based capacity"
+  ],
+  "wrong": [
+   "Manual resize by staff",
+   "Scaling after a failure",
+   "Scaling on a CPU threshold"
+  ],
+  "ex": "Predictive scaling uses historical data to provision ahead of demand."
+ },
+ {
+  "q": "An application takes 10 minutes to start on new instances, so reactive scaling is always too late for morning traffic.\nWhich approach would BEST help?",
+  "correct": [
+   "Predictive or scheduled scaling"
+  ],
+  "wrong": [
+   "Disable all auto-scaling",
+   "Use a shorter cooldown period",
+   "Run fewer health checks per minute"
+  ],
+  "ex": "Scale ahead of demand when startup time is long."
+ },
+ {
+  "q": "A manager asks why the company should design for elasticity.\nWhich of the following are benefits? (Choose two.)",
+  "correct": [
+   "Lower idle costs",
+   "Handles traffic spikes"
+  ],
+  "wrong": [
+   "Fixed, predictable invoices",
+   "No need for load balancing",
+   "Larger single instances"
+  ],
+  "ex": "Elasticity matches cost and capacity to actual demand."
+ },
+ {
+  "q": "Which of the following describes a \"minimum capacity\" setting in auto-scaling?",
+  "correct": [
+   "Lowest instance count kept"
+  ],
+  "wrong": [
+   "Max instances allowed",
+   "Max CPU per instance",
+   "Minimum disk size per instance"
+  ],
+  "ex": "The minimum ensures baseline availability."
+ },
+ {
+  "q": "An auto-scaling group scales to zero overnight, and the first morning users see errors while instances start.\nWhich change is BEST?",
+  "correct": [
+   "Raise minimum capacity"
+  ],
+  "wrong": [
+   "Lower maximum capacity",
+   "Disable health checks",
+   "Remove load balancer"
+  ],
+  "ex": "Keeping a baseline avoids cold-start outages."
+ },
+ {
+  "q": "Which of the following is MOST closely related to horizontal scaling at the network layer?",
+  "correct": [
+   "Load balancing"
+  ],
+  "wrong": [
+   "Port security",
+   "Static NAT only",
+   "MAC filtering"
+  ],
+  "ex": "Load balancers spread traffic across scaled-out nodes."
+ },
+ {
+  "q": "A web service is scaled out across three availability zones behind a load balancer.\nWhich additional benefit does this provide besides capacity?",
+  "correct": [
+   "High availability"
+  ],
+  "wrong": [
+   "Lower storage cost",
+   "Fewer IP addresses",
+   "No need for DNS"
+  ],
+  "ex": "Spreading across zones survives a zone failure."
+ },
+ {
+  "q": "Which of the following BEST describes containers in relation to scaling?",
+  "correct": [
+   "Start fast, scale quickly"
+  ],
+  "wrong": [
+   "Need full OS boot each time",
+   "Cannot be scaled out",
+   "Only scale vertically"
+  ],
+  "ex": "Lightweight containers scale rapidly."
+ },
+ {
+  "q": "A DevOps team compares VMs and containers for elastic workloads.\nWhich of the following are container advantages? (Choose two.)",
+  "correct": [
+   "Faster start times",
+   "Smaller footprint"
+  ],
+  "wrong": [
+   "Full separate kernels",
+   "Slower deployment",
+   "Larger disk images"
+  ],
+  "ex": "Containers share the host kernel, making them lightweight and quick."
+ },
+ {
+  "q": "A company sees steady traffic year-round with slow, predictable growth.\nWhich of the following matters MORE than elasticity for this workload?",
+  "correct": [
+   "Planned scalability"
+  ],
+  "wrong": [
+   "Instant scale-in rules",
+   "Spot instance pricing",
+   "Burstable CPU credits"
+  ],
+  "ex": "Predictable growth needs planned capacity rather than rapid elasticity."
+ },
+ {
+  "q": "Which of the following statements BEST describes burstable instances?",
+  "correct": [
+   "They can temporarily run above a baseline CPU level using earned credits."
+  ],
+  "wrong": [
+   "They have fixed dedicated CPU cores that never vary in speed.",
+   "They can grow their memory without any limit during peaks.",
+   "They run at full CPU speed at all times with no limits."
+  ],
+  "ex": "Burstable instances accumulate credits for short CPU bursts."
+ },
+ {
+  "q": "A burstable instance slows to a crawl after several hours of heavy CPU use.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The instance used up its CPU credits"
+  ],
+  "wrong": [
+   "Health check failures",
+   "A scale-in trigger",
+   "A failed launch template"
+  ],
+  "ex": "Once credits run out, performance drops to baseline."
+ },
+ {
+  "q": "Which of the following describes the \"maximum capacity\" in an auto-scaling group?",
+  "correct": [
+   "Highest instance limit"
+  ],
+  "wrong": [
+   "Lowest instance count",
+   "Max disk per VM",
+   "Desired capacity value"
+  ],
+  "ex": "The maximum caps scaling to control cost."
+ },
+ {
+  "q": "A finance team worries that auto-scaling could cause runaway costs.\nWhich controls BEST limit cost? (Choose two.)",
+  "correct": [
+   "Maximum capacity",
+   "Budget alerts"
+  ],
+  "wrong": [
+   "Disable logging",
+   "Remove health checks",
+   "Larger subnets"
+  ],
+  "ex": "Caps and alerts prevent unexpected spending."
+ },
+ {
+  "q": "A web app runs on one large VM. The team wants to survive a VM failure without downtime.\nWhich of the following is BEST?",
+  "correct": [
+   "Scale out behind LB"
+  ],
+  "wrong": [
+   "Scale up to bigger VM",
+   "Add more RAM",
+   "Use a faster disk"
+  ],
+  "ex": "Multiple instances provide redundancy; one big VM is a single point of failure."
+ },
+ {
+  "q": "Which of the following is a typical health check used by load balancers in scaled environments?",
+  "correct": [
+   "HTTP status probe"
+  ],
+  "wrong": [
+   "ARP table lookup",
+   "Traceroute to the subnet",
+   "Ping to the gateway only"
+  ],
+  "ex": "LBs probe endpoints and remove unhealthy targets."
+ },
+ {
+  "q": "New instances launch but receive no traffic from the load balancer.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "Health check status"
+  ],
+  "wrong": [
+   "Cooldown period length",
+   "Scheduled scaling times",
+   "Maximum capacity value"
+  ],
+  "ex": "Instances failing health checks aren't sent traffic."
+ }
+]

@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a VLAN?",
+  "correct": [
+   "A VLAN is a logical broadcast domain created on one or more switches."
+  ],
+  "wrong": [
+   "A VLAN is a physical cable that connects two switches together.",
+   "A VLAN is an encrypted tunnel that links two remote sites.",
+   "A VLAN is a wireless channel assigned to one access point."
+  ],
+  "ex": "A VLAN separates a switch into multiple logical Layer 2 networks."
+ },
+ {
+  "q": "Which of the following statements BEST describes a switch virtual interface (SVI)?",
+  "correct": [
+   "An SVI is a virtual Layer 3 interface that represents a VLAN on a switch."
+  ],
+  "wrong": [
+   "An SVI is a physical access port that connects one end device.",
+   "An SVI is a trunk port that carries all VLANs to a router.",
+   "An SVI is a console port used for local switch management."
+  ],
+  "ex": "An SVI is a virtual routed interface for a VLAN."
+ },
+ {
+  "q": "A Layer 3 switch must route between VLAN 10 (192.168.10.0/24) and VLAN 20 (192.168.20.0/24).\nWhich of the following should be configured?",
+  "correct": [
+   "SVIs for each VLAN"
+  ],
+  "wrong": [
+   "One access port per VLAN",
+   "A hub per VLAN",
+   "A trunk to a hub"
+  ],
+  "ex": "SVIs act as default gateways and route between VLANs."
+ },
+ {
+  "q": "A network engineer creates a working SVI for VLAN 30 on a Layer 3 switch.\nWhich of the following are required? (Choose two.)",
+  "correct": [
+   "VLAN 30 exists",
+   "ip routing enabled"
+  ],
+  "wrong": [
+   "PoE enabled on all ports",
+   "Spanning tree disabled",
+   "A router-on-a-stick link"
+  ],
+  "ex": "The VLAN must exist with active ports, and routing must be enabled to route between SVIs."
+ },
+ {
+  "q": "Which of the following Cisco commands creates VLAN 50 in the VLAN database?",
+  "correct": [
+   "vlan 50"
+  ],
+  "wrong": [
+   "interface vlan 50",
+   "switchport vlan 50",
+   "vlan database 50"
+  ],
+  "ex": "\"vlan 50\" in global config adds it to the VLAN database."
+ },
+ {
+  "q": "Which of the following Cisco commands creates an SVI for VLAN 50?",
+  "correct": [
+   "interface vlan 50"
+  ],
+  "wrong": [
+   "vlan 50 interface create",
+   "switchport access vlan 50",
+   "encapsulation dot1q 50"
+  ],
+  "ex": "interface vlan <id> creates the SVI."
+ },
+ {
+  "q": "An SVI for VLAN 40 shows \"up/down.\" VLAN 40 exists, but no ports are assigned to it.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "No active ports in VLAN 40"
+  ],
+  "wrong": [
+   "The SVI has the wrong mask",
+   "DNS server is unreachable",
+   "The switch needs a reboot"
+  ],
+  "ex": "An SVI stays down until at least one port in the VLAN is up (or a trunk carries it)."
+ },
+ {
+  "q": "Which of the following file stores the VLAN database on many Cisco switches?",
+  "correct": [
+   "vlan.dat"
+  ],
+  "wrong": [
+   "startup-config.txt",
+   "running-vlan.cfg",
+   "nvram-vlan.bin"
+  ],
+  "ex": "VLAN information is stored in flash:vlan.dat."
+ },
+ {
+  "q": "A technician erases the startup configuration and reloads a switch, but the old VLANs still appear.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The vlan.dat file was not deleted, so the VLANs remained."
+  ],
+  "wrong": [
+   "VLANs are stored in DNS",
+   "The reload failed",
+   "VTP restored them"
+  ],
+  "ex": "VLANs remain in vlan.dat unless that file is also deleted."
+ },
+ {
+  "q": "Which of the following is the default VLAN on most switches?",
+  "correct": [
+   "VLAN 1"
+  ],
+  "wrong": [
+   "VLAN 0",
+   "VLAN 99",
+   "VLAN 4094"
+  ],
+  "ex": "All ports belong to VLAN 1 by default."
+ },
+ {
+  "q": "A security engineer hardens VLAN usage.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Avoid VLAN 1 for users",
+   "Park unused ports"
+  ],
+  "wrong": [
+   "Put all users in VLAN 1",
+   "Use VLAN 1 for management",
+   "Leave unused ports active"
+  ],
+  "ex": "Avoid default VLAN 1 and park unused ports."
+ },
+ {
+  "q": "Which of the following is the usable range of normal VLAN IDs?",
+  "correct": [
+   "1–1005"
+  ],
+  "wrong": [
+   "0–4095",
+   "1–255",
+   "2–64"
+  ],
+  "ex": "Normal range is 1–1005; extended is 1006–4094."
+ },
+ {
+  "q": "Which of the following VLAN IDs are reserved for legacy Token Ring/FDDI on Cisco switches?",
+  "correct": [
+   "1002–1005"
+  ],
+  "wrong": [
+   "1–10",
+   "100–200",
+   "4000–4094"
+  ],
+  "ex": "VLANs 1002–1005 are reserved defaults."
+ },
+ {
+  "q": "A switch needs VLAN 2500 for a data center segment.\nWhich of the following BEST describes this VLAN?",
+  "correct": [
+   "Extended-range VLAN"
+  ],
+  "wrong": [
+   "Reserved Token Ring VLAN",
+   "Invalid VLAN ID",
+   "Default VLAN"
+  ],
+  "ex": "VLANs 1006–4094 are extended range."
+ },
+ {
+  "q": "Which of the following command assigns an access port to VLAN 20?",
+  "correct": [
+   "switchport access vlan 20"
+  ],
+  "wrong": [
+   "switchport trunk vlan 20",
+   "vlan 20 port add",
+   "interface vlan 20"
+  ],
+  "ex": "Access ports belong to one VLAN."
+ },
+ {
+  "q": "A user plugged into port Gi1/0/12 can't get an address. The port is in VLAN 1, but the user's DHCP scope serves VLAN 30.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Assign port to VLAN 30"
+  ],
+  "wrong": [
+   "Create a new SVI for VLAN 1",
+   "Enable PortFast on uplink",
+   "Lower the DHCP lease time"
+  ],
+  "ex": "The port must be in the correct VLAN."
+ },
+ {
+  "q": "Which of the following commands displays VLANs and their assigned ports?",
+  "correct": [
+   "show vlan brief"
+  ],
+  "wrong": [
+   "show ip route",
+   "show interfaces trunk",
+   "show ip nat translations"
+  ],
+  "ex": "show vlan brief lists VLANs and access ports."
+ },
+ {
+  "q": "A technician verifies an inter-VLAN routing configuration on a Layer 3 switch.\nWhich commands are MOST useful? (Choose two.)",
+  "correct": [
+   "show ip interface brief",
+   "show vlan brief"
+  ],
+  "wrong": [
+   "show power inline",
+   "show ntp status",
+   "show interfaces counters errors"
+  ],
+  "ex": "Check SVI status/IPs and VLAN membership."
+ },
+ {
+  "q": "Which of the following describes the default gateway for hosts in a VLAN routed by a Layer 3 switch?",
+  "correct": [
+   "The SVI IP address"
+  ],
+  "wrong": [
+   "The switch's MAC address",
+   "The trunk port's IP",
+   "The VLAN ID number"
+  ],
+  "ex": "Hosts use the SVI address as their gateway."
+ },
+ {
+  "q": "Hosts in VLAN 10 can ping their SVI 10.1.10.1, but can't reach VLAN 20 hosts. Both SVIs are up.\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "ip routing"
+  ],
+  "wrong": [
+   "vlan.dat file",
+   "Access ports",
+   "DNS records"
+  ],
+  "ex": "Without ip routing, a Layer 3 switch won't route between SVIs."
+ },
+ {
+  "q": "Which of the following is a benefit of VLANs?",
+  "correct": [
+   "They split a network into smaller broadcast domains for performance and security."
+  ],
+  "wrong": [
+   "They create larger collision domains so more hosts share each link.",
+   "They remove the need for any routing between departments.",
+   "They make the copper cables run at faster speeds."
+  ],
+  "ex": "VLANs contain broadcasts and segment traffic."
+ },
+ {
+  "q": "Which of the following is required for hosts in different VLANs to communicate?",
+  "correct": [
+   "Layer 3 routing"
+  ],
+  "wrong": [
+   "A longer patch cable",
+   "A hub between switches",
+   "The same IP subnet"
+  ],
+  "ex": "VLANs are separate Layer 2 networks; routing connects them."
+ },
+ {
+  "q": "A company wants to separate HR, engineering, and guest traffic on the same switches.\nWhich of the following is BEST?",
+  "correct": [
+   "Separate VLANs"
+  ],
+  "wrong": [
+   "One VLAN",
+   "Static ARP",
+   "More hubs"
+  ],
+  "ex": "VLANs isolate groups logically."
+ },
+ {
+  "q": "Which of the following statements BEST describes a management VLAN?",
+  "correct": [
+   "It is a VLAN reserved for administrators to reach and manage network devices."
+  ],
+  "wrong": [
+   "It is a VLAN used to give internet access to guest users.",
+   "It is a VLAN that carries VoIP phone traffic on each port.",
+   "It is a VLAN that carries storage traffic between servers."
+  ],
+  "ex": "A dedicated management VLAN carries switch and AP management traffic."
+ },
+ {
+  "q": "An admin wants to manage a Layer 2 switch remotely over the network.\nWhich of the following must be configured on the switch?",
+  "correct": [
+   "Management SVI with IP"
+  ],
+  "wrong": [
+   "A routed port per VLAN",
+   "PoE on all ports",
+   "A DHCP pool for clients"
+  ],
+  "ex": "A Layer 2 switch needs an SVI IP and default gateway for remote management."
+ },
+ {
+  "q": "Which of the following command sets the default gateway on a Layer 2 switch for management?",
+  "correct": [
+   "ip default-gateway"
+  ],
+  "wrong": [
+   "ip route 0.0.0.0 only",
+   "ip helper-address",
+   "vlan default-gateway"
+  ],
+  "ex": "Layer 2 switches use ip default-gateway for management traffic."
+ },
+ {
+  "q": "A student compares VLAN concepts.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "VLANs split broadcasts",
+   "SVIs are VLAN gateways"
+  ],
+  "wrong": [
+   "VLANs require separate switches",
+   "SVIs are physical switch ports",
+   "VLAN 1 can never be used"
+  ],
+  "ex": "VLANs logically segment; SVIs route."
+ },
+ {
+  "q": "An SVI for VLAN 100 is configured with an IP but shows \"administratively down.\"\nWhich of the following is the BEST fix?",
+  "correct": [
+   "no shutdown on the SVI"
+  ],
+  "wrong": [
+   "Delete vlan.dat",
+   "Assign VLAN 1 to ports",
+   "Enable DHCP snooping"
+  ],
+  "ex": "Admin down means it was shut."
+ },
+ {
+  "q": "Which of the following describes a \"VLAN database\" mismatch problem with VTP?",
+  "correct": [
+   "VLANs get overwritten across switches"
+  ],
+  "wrong": [
+   "VLAN IDs become MACs",
+   "All VLANs become routed",
+   "VLAN tags are stripped"
+  ],
+  "ex": "A higher-revision VTP switch can overwrite VLANs across the domain."
+ },
+ {
+  "q": "A switch from the lab with a high VTP revision number is connected to production, and many VLANs disappear.\nWhich of the following BEST explains this?",
+  "correct": [
+   "VTP overwrote the VLANs"
+  ],
+  "wrong": [
+   "DHCP removed them",
+   "STP removed them",
+   "DNS removed them"
+  ],
+  "ex": "VTP propagated the lab switch's VLAN database."
+ },
+ {
+  "q": "Which of the following VTP mode prevents a switch from changing other switches' VLANs?",
+  "correct": [
+   "Transparent"
+  ],
+  "wrong": [
+   "Server",
+   "Client",
+   "Primary"
+  ],
+  "ex": "Transparent switches don't sync VLAN databases."
+ },
+ {
+  "q": "A network engineer prevents VTP accidents.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "VTP transparent/off",
+   "Reset revision first"
+  ],
+  "wrong": [
+   "Connect lab switches freely",
+   "Use VTP server mode everywhere",
+   "Disable all VLANs on access"
+  ],
+  "ex": "Avoid VTP propagation risks."
+ },
+ {
+  "q": "Which of the following statements BEST describes a routed port compared to an SVI?",
+  "correct": [
+   "A routed port is a physical interface configured directly as a Layer 3 port."
+  ],
+  "wrong": [
+   "A routed port is a virtual interface that represents a whole VLAN.",
+   "A routed port is a trunk interface that carries many VLANs.",
+   "A routed port is an access interface assigned to one VLAN."
+  ],
+  "ex": "A routed port is a physical interface with \"no switchport.\""
+ },
+ {
+  "q": "A Layer 3 switch connects to a router using a point-to-point link that shouldn't belong to any VLAN.\nWhich of the following is BEST?",
+  "correct": [
+   "A routed port"
+  ],
+  "wrong": [
+   "An access port",
+   "A trunk port",
+   "A voice port"
+  ],
+  "ex": "A routed port provides a dedicated Layer 3 link."
+ },
+ {
+  "q": "Which of the following should DHCP clients in VLAN 30 use for relay when the DHCP server is elsewhere?",
+  "correct": [
+   "ip helper on SVI 30"
+  ],
+  "wrong": [
+   "ip helper on VLAN 1",
+   "DHCP on the access port",
+   "DNS on the SVI"
+  ],
+  "ex": "The VLAN's SVI relays DHCP."
+ },
+ {
+  "q": "A new VLAN's hosts receive APIPA addresses. The SVI is up with the correct IP.\nWhich of the following is MOST likely missing?",
+  "correct": [
+   "ip helper-address"
+  ],
+  "wrong": [
+   "vlan.dat file",
+   "PortFast on uplink",
+   "VTP server mode"
+  ],
+  "ex": "Without a helper, DHCP broadcasts don't reach the server."
+ },
+ {
+  "q": "Which of the following is MOST likely the subnet design for VLANs?",
+  "correct": [
+   "Each VLAN uses its own IP subnet."
+  ],
+  "wrong": [
+   "One VLAN holds every subnet in the network.",
+   "Several VLANs share one IP subnet between them.",
+   "VLANs need no IP subnets because they are Layer 2."
+  ],
+  "ex": "Each VLAN typically maps to one IP subnet."
+ },
+ {
+  "q": "A student lists SVI facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Made with interface vlan",
+   "Can be a gateway"
+  ],
+  "wrong": [
+   "Requires a physical cable",
+   "Acts as a trunk port",
+   "Can't have an IP address"
+  ],
+  "ex": "SVIs are virtual interfaces with IPs."
+ },
+ {
+  "q": "Users in VLAN 50 can reach VLAN 60 but not the internet. The Layer 3 switch has SVIs for both.\nWhich of the following is MOST likely missing on the switch?",
+  "correct": [
+   "A default route"
+  ],
+  "wrong": [
+   "An SVI for VLAN 60",
+   "A trunk port",
+   "An access port"
+  ],
+  "ex": "Inter-VLAN works; the switch needs a route to the internet."
+ },
+ {
+  "q": "Which of the following statements BEST describes what deleting a VLAN does to access ports assigned to it?",
+  "correct": [
+   "The ports stay assigned to the missing VLAN and stop forwarding traffic."
+  ],
+  "wrong": [
+   "The ports automatically move into VLAN 1 and keep working.",
+   "The ports automatically become trunk ports to the core.",
+   "The ports are err-disabled until the switch is rebooted."
+  ],
+  "ex": "Ports remain assigned to the missing VLAN and stop forwarding."
+ },
+ {
+  "q": "After VLAN 25 was deleted accidentally, several users lost connectivity, though their ports are still configured for VLAN 25.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Recreate VLAN 25"
+  ],
+  "wrong": [
+   "Reboot the PCs",
+   "Change the SVI IP",
+   "Clear the ARP cache"
+  ],
+  "ex": "Recreating the VLAN reactivates the ports."
+ },
+ {
+  "q": "Which of the following describes a \"native VLAN\" relationship to VLAN 1?",
+  "correct": [
+   "The native VLAN defaults to VLAN 1."
+  ],
+  "wrong": [
+   "Native VLAN is always 99",
+   "VLAN 1 can never be native",
+   "There is no relationship"
+  ],
+  "ex": "By default, trunks use VLAN 1 as the native VLAN."
+ },
+ {
+  "q": "An engineer plans VLANs for a school.\nWhich groups should typically be separated? (Choose two.)",
+  "correct": [
+   "Students and staff",
+   "Guests and internal"
+  ],
+  "wrong": [
+   "Ports by cable length",
+   "Users by monitor size",
+   "Devices by purchase date"
+  ],
+  "ex": "Segment by trust level and function."
+ },
+ {
+  "q": "A switch shows VLAN 30 named \"Sales\" on switch A but \"Finance\" on switch B.\nWhich of the following BEST describes the impact?",
+  "correct": [
+   "Only names differ"
+  ],
+  "wrong": [
+   "VLANs can't communicate",
+   "Trunks shut down between them",
+   "Spanning tree fails on VLAN 30"
+  ],
+  "ex": "VLAN ID matters for tagging; names are local labels."
+ },
+ {
+  "q": "Which of the following command names VLAN 30 \"Voice\"?",
+  "correct": [
+   "name Voice"
+  ],
+  "wrong": [
+   "vlan name Voice",
+   "interface Voice",
+   "switchport name"
+  ],
+  "ex": "Under vlan 30, use the name command."
+ },
+ {
+  "q": "A Layer 3 switch has SVIs for VLANs 10–40. The security team wants guest VLAN 40 blocked from reaching other VLANs.\nWhich of the following is BEST?",
+  "correct": [
+   "ACL on SVI 40"
+  ],
+  "wrong": [
+   "Delete SVI 10",
+   "Disable ip routing",
+   "Use VLAN 1"
+  ],
+  "ex": "ACLs on SVIs control inter-VLAN traffic."
+ },
+ {
+  "q": "Which of the following BEST describes \"inter-VLAN routing\"?",
+  "correct": [
+   "Routing between VLANs"
+  ],
+  "wrong": [
+   "Bridging VLANs",
+   "Tagging frames",
+   "Assigning ports"
+  ],
+  "ex": "Traffic between VLANs needs Layer 3 forwarding."
+ },
+ {
+  "q": "A technician troubleshoots a host that can't reach its SVI gateway.\nWhich should be checked? (Choose two.)",
+  "correct": [
+   "Port VLAN",
+   "Host gateway"
+  ],
+  "wrong": [
+   "Switch fan speed",
+   "PoE class of the port",
+   "STP root bridge ID"
+  ],
+  "ex": "VLAN membership and correct gateway are key."
+ },
+ {
+  "q": "Which of the following is MOST likely to show \"VLAN0040\" as a VLAN name?",
+  "correct": [
+   "The default name"
+  ],
+  "wrong": [
+   "A DNS name",
+   "A DHCP scope",
+   "An SVI IP"
+  ],
+  "ex": "Unnamed VLANs show default names like VLAN0040."
+ },
+ {
+  "q": "A technician adds a new printer VLAN 70 on a Layer 3 switch that already routes for other VLANs.\nWhich of the following must be configured for printers to reach users? (Choose two.)",
+  "correct": [
+   "vlan 70",
+   "SVI 70 with an IP"
+  ],
+  "wrong": [
+   "VTP server mode",
+   "Native VLAN 70 on trunks",
+   "PoE disabled on ports"
+  ],
+  "ex": "Create the VLAN and its SVI gateway."
+ }
+]

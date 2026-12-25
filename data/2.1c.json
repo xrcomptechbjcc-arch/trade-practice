@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following does a router consider FIRST when selecting among routes to a destination?",
+  "correct": [
+   "The longest prefix match"
+  ],
+  "wrong": [
+   "Lowest AD",
+   "Lowest metric",
+   "Newest route"
+  ],
+  "ex": "The most specific matching prefix wins before AD or metric are compared."
+ },
+ {
+  "q": "Which of the following statements BEST describes administrative distance?",
+  "correct": [
+   "It rates how trustworthy a route source is when two sources offer the same prefix."
+  ],
+  "wrong": [
+   "It counts the number of hops between the router and the destination.",
+   "It measures the bandwidth of the outgoing link for a route.",
+   "It records how long ago the route was learned by the router."
+  ],
+  "ex": "AD ranks route sources; lower is more trusted."
+ },
+ {
+  "q": "Which of the following statements BEST describes a routing metric?",
+  "correct": [
+   "It is the value one routing protocol uses to compare its own paths."
+  ],
+  "wrong": [
+   "It is the value used to compare routes learned from different protocols.",
+   "It is the length of the subnet mask attached to a route.",
+   "It is the order in which the router learned each route."
+  ],
+  "ex": "Metrics compare paths learned by the same protocol."
+ },
+ {
+  "q": "A router has routes to 10.1.0.0/16 via OSPF and 10.1.5.0/24 via a static route. A packet arrives for 10.1.5.9.\nWhich route will be used?",
+  "correct": [
+   "The /24 static route"
+  ],
+  "wrong": [
+   "The /16 OSPF route",
+   "Both routes equally shared",
+   "The router's default route"
+  ],
+  "ex": "Longest prefix match selects the /24."
+ },
+ {
+  "q": "A router learns 172.16.0.0/16 from both OSPF (AD 110) and EIGRP (AD 90).\nWhich route is installed in the routing table?",
+  "correct": [
+   "EIGRP route"
+  ],
+  "wrong": [
+   "OSPF route",
+   "Both, load-balanced",
+   "Neither route"
+  ],
+  "ex": "For identical prefixes, the lower AD wins."
+ },
+ {
+  "q": "A student lists default Cisco administrative distances.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Connected – 0",
+   "Static – 1"
+  ],
+  "wrong": [
+   "OSPF – 90",
+   "EIGRP – 110",
+   "eBGP – 200 (external)"
+  ],
+  "ex": "Connected 0, static 1, eBGP 20, EIGRP 90, OSPF 110, RIP 120, iBGP 200."
+ },
+ {
+  "q": "Which of the following route sources has the LOWEST default administrative distance?",
+  "correct": [
+   "Directly connected"
+  ],
+  "wrong": [
+   "A static route",
+   "An eBGP route",
+   "An OSPF route"
+  ],
+  "ex": "Connected routes have AD 0."
+ },
+ {
+  "q": "Which of the following is the default administrative distance of OSPF on Cisco routers?",
+  "correct": [
+   "110"
+  ],
+  "wrong": [
+   "90 (EIGRP)",
+   "120 (RIP)",
+   "20 (eBGP)"
+  ],
+  "ex": "OSPF's AD is 110."
+ },
+ {
+  "q": "Which of the following is the default administrative distance of RIP?",
+  "correct": [
+   "120"
+  ],
+  "wrong": [
+   "110 (OSPF)",
+   "90 (EIGRP)",
+   "1 (static)"
+  ],
+  "ex": "RIP uses AD 120."
+ },
+ {
+  "q": "Which of the following is the default administrative distance of eBGP?",
+  "correct": [
+   "20"
+  ],
+  "wrong": [
+   "200",
+   "110",
+   "90"
+  ],
+  "ex": "eBGP routes default to 20; iBGP to 200."
+ },
+ {
+  "q": "OSPF offers two paths to 10.9.0.0/24 with costs 20 and 30.\nWhich path will OSPF install?",
+  "correct": [
+   "Cost 20 path"
+  ],
+  "wrong": [
+   "Cost 30 path",
+   "Both paths equally",
+   "Neither path"
+  ],
+  "ex": "Within one protocol, the lowest metric wins."
+ },
+ {
+  "q": "OSPF has two paths to the same network, both with a cost of 15.\nWhich of the following will occur by default?",
+  "correct": [
+   "Equal-cost load balancing"
+  ],
+  "wrong": [
+   "Only the newest path is used",
+   "Only the oldest path is used",
+   "Neither path is installed"
+  ],
+  "ex": "OSPF supports ECMP for equal-cost paths."
+ },
+ {
+  "q": "Which of the following statements BEST describes ECMP?",
+  "correct": [
+   "Traffic is shared across several paths that have the same lowest cost."
+  ],
+  "wrong": [
+   "One path is chosen because it has the lowest administrative distance.",
+   "Paths with different subnet masks are combined into one route.",
+   "Only a single backup path is kept for failover purposes."
+  ],
+  "ex": "Equal-cost multipath shares traffic across equal routes."
+ },
+ {
+  "q": "A network engineer explains route selection order on a router.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Prefix length checked first",
+   "AD compares protocols"
+  ],
+  "wrong": [
+   "Metric compares protocols",
+   "AD is checked before prefix",
+   "The newest route always wins"
+  ],
+  "ex": "Longest match, then AD between sources, then metric within a protocol."
+ },
+ {
+  "q": "A router has a default route 0.0.0.0/0 and a route 192.168.0.0/16. A packet is destined for 8.8.8.8.\nWhich route is used?",
+  "correct": [
+   "Default route"
+  ],
+  "wrong": [
+   "192.168.0.0/16 route",
+   "No route; dropped",
+   "Both routes"
+  ],
+  "ex": "Only the default matches 8.8.8.8."
+ },
+ {
+  "q": "A router has 10.0.0.0/8 via EIGRP, 10.10.0.0/16 via OSPF, and 10.10.10.0/24 via RIP. A packet arrives for 10.10.10.5.\nWhich route will be used?",
+  "correct": [
+   "RIP /24"
+  ],
+  "wrong": [
+   "EIGRP /8",
+   "OSPF /16",
+   "Default route"
+  ],
+  "ex": "The most specific prefix wins regardless of AD."
+ },
+ {
+  "q": "Which of the following metrics does RIP use?",
+  "correct": [
+   "Hop count"
+  ],
+  "wrong": [
+   "Bandwidth cost",
+   "Bandwidth and delay",
+   "AS path length"
+  ],
+  "ex": "RIP counts hops (max 15)."
+ },
+ {
+  "q": "Which of the following is the maximum valid hop count in RIP?",
+  "correct": [
+   "15"
+  ],
+  "wrong": [
+   "16",
+   "255",
+   "30"
+  ],
+  "ex": "16 hops means unreachable."
+ },
+ {
+  "q": "A floating static route with AD 130 backs up an OSPF route. OSPF fails.\nWhich of the following happens?",
+  "correct": [
+   "Static route installed"
+  ],
+  "wrong": [
+   "Traffic dropped forever",
+   "OSPF AD changes to 130",
+   "Static route deleted"
+  ],
+  "ex": "When the lower-AD route disappears, the backup is installed."
+ },
+ {
+  "q": "Which of the following makes a route LESS preferred than an OSPF route for the same prefix?",
+  "correct": [
+   "AD higher than 110"
+  ],
+  "wrong": [
+   "AD lower than 110",
+   "Longer prefix length",
+   "Lower OSPF cost"
+  ],
+  "ex": "Higher AD means less trusted."
+ },
+ {
+  "q": "A technician compares two routes to the same prefix from different protocols.\nWhich factors decide which one is installed? (Choose two.)",
+  "correct": [
+   "Administrative distance",
+   "Same prefix length"
+  ],
+  "wrong": [
+   "Interface description text",
+   "Hostname of the next hop",
+   "Uptime of the router"
+  ],
+  "ex": "For identical prefixes, AD decides between protocols."
+ },
+ {
+  "q": "An engineer wants a static route to be preferred over OSPF for 10.20.0.0/16.\nWhich of the following is TRUE by default?",
+  "correct": [
+   "Static wins (AD 1 < 110)"
+  ],
+  "wrong": [
+   "OSPF wins (lower metric)",
+   "Both are load shared",
+   "Neither is installed"
+  ],
+  "ex": "Default static AD 1 beats OSPF 110."
+ },
+ {
+  "q": "Which of the following statements BEST describes a host route?",
+  "correct": [
+   "A host route is a /32 route that points to one specific IP address."
+  ],
+  "wrong": [
+   "A host route is a /24 route that covers a typical LAN subnet.",
+   "A host route is a /0 route that matches every destination.",
+   "A host route is a /16 route that covers a large network."
+  ],
+  "ex": "A /32 matches a single host."
+ },
+ {
+  "q": "A router has 10.1.1.0/24 via OSPF and a host route 10.1.1.10/32 via static. Traffic to 10.1.1.10 arrives.\nWhich route is used?",
+  "correct": [
+   "The /32 host route"
+  ],
+  "wrong": [
+   "The /24 OSPF route",
+   "Load shared between both",
+   "The default route"
+  ],
+  "ex": "/32 is the longest possible match."
+ },
+ {
+  "q": "Which of the following statements BEST describes the metric in EIGRP?",
+  "correct": [
+   "It is a composite value calculated mainly from bandwidth and delay."
+  ],
+  "wrong": [
+   "It is a simple count of router hops to the destination network.",
+   "It is the number of autonomous systems in the path to a network.",
+   "It is the administrative distance value assigned to EIGRP."
+  ],
+  "ex": "EIGRP combines bandwidth and delay by default."
+ },
+ {
+  "q": "A network admin changes an OSPF interface cost from 10 to 50 on the primary link.\nWhich of the following is the MOST likely result?",
+  "correct": [
+   "Traffic shifts to other path"
+  ],
+  "wrong": [
+   "Route AD changes to 50",
+   "Prefix length of route changes",
+   "The OSPF adjacency drops"
+  ],
+  "ex": "Higher cost makes that path less preferred."
+ },
+ {
+  "q": "Which of the following does OSPF cost typically depend on?",
+  "correct": [
+   "Interface bandwidth"
+  ],
+  "wrong": [
+   "VLAN count",
+   "Router CPU",
+   "Hop count"
+  ],
+  "ex": "Cost = reference bandwidth / interface bandwidth."
+ },
+ {
+  "q": "On a network with 1 Gbps and 10 Gbps links, OSPF treats both with a cost of 1.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Raise the OSPF reference bandwidth"
+  ],
+  "wrong": [
+   "Lower hello timers",
+   "Change the AD",
+   "Add a VLAN"
+  ],
+  "ex": "The default 100 Mbps reference makes all fast links cost 1."
+ },
+ {
+  "q": "A student matches route selection terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "AD – source trust",
+   "Metric – path cost"
+  ],
+  "wrong": [
+   "AD – hop count",
+   "Metric – source trust",
+   "Prefix – link speed"
+  ],
+  "ex": "AD ranks sources; metrics rank paths within a protocol."
+ },
+ {
+  "q": "Which of the following is MOST likely displayed in brackets in a Cisco route like \"[110/20]\"?",
+  "correct": [
+   "AD/metric"
+  ],
+  "wrong": [
+   "VLAN/port",
+   "Hops/time",
+   "Mask/prefix"
+  ],
+  "ex": "The first number is AD, the second is the metric."
+ },
+ {
+  "q": "A routing table shows \"O 10.5.0.0/16 [110/65] via 192.168.1.2.\"\nWhich of the following does 65 represent?",
+  "correct": [
+   "OSPF cost metric"
+  ],
+  "wrong": [
+   "Administrative distance",
+   "Hop count to destination",
+   "Prefix length"
+  ],
+  "ex": "[AD/metric] = [110/65]."
+ },
+ {
+  "q": "Which of the following statements BEST describes the gateway of last resort?",
+  "correct": [
+   "It is the default route the router uses when no more specific route matches."
+  ],
+  "wrong": [
+   "It is the most specific route that matches a destination.",
+   "It is any route that has an administrative distance of 0.",
+   "It is a directly connected network on the router."
+  ],
+  "ex": "The default route is used when nothing more specific matches."
+ },
+ {
+  "q": "A router has no default route and receives a packet for an unknown network.\nWhich of the following happens?",
+  "correct": [
+   "Dropped as unreachable"
+  ],
+  "wrong": [
+   "Flooded to all ports",
+   "Queued until a route appears",
+   "Broadcast to neighbors"
+  ],
+  "ex": "Without a matching route, the packet is dropped and ICMP unreachable may be sent."
+ },
+ {
+  "q": "Which of the following summary routes would match the FEWEST addresses?",
+  "correct": [
+   "10.1.1.0/24"
+  ],
+  "wrong": [
+   "10.1.0.0/16",
+   "10.0.0.0/8",
+   "0.0.0.0/0"
+  ],
+  "ex": "Longer prefixes are more specific."
+ },
+ {
+  "q": "An engineer advertises 10.0.0.0/8 from HQ and 10.50.0.0/16 from a branch. Traffic to 10.50.1.1 should go to the branch.\nWhich of the following ensures this?",
+  "correct": [
+   "Longest prefix match"
+  ],
+  "wrong": [
+   "Lower AD at HQ",
+   "Higher metric at branch",
+   "Route age"
+  ],
+  "ex": "The /16 is more specific than the /8."
+ },
+ {
+  "q": "Which of the following statements BEST describes route preference across vendors?",
+  "correct": [
+   "It is another vendor's name for administrative distance between route sources."
+  ],
+  "wrong": [
+   "It is another vendor's name for the VLAN ID on a routed port.",
+   "It is another vendor's name for the MTU of a routed link.",
+   "It is another vendor's name for the TTL in an IP header."
+  ],
+  "ex": "Some vendors call AD \"preference.\""
+ },
+ {
+  "q": "A technician predicts which route a router will use.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "/28 beats /24",
+   "AD 90 beats AD 110"
+  ],
+  "wrong": [
+   "/24 beats /28 for the address",
+   "AD 110 beats AD 90 for a prefix",
+   "Higher metric is preferred"
+  ],
+  "ex": "Specific prefixes win; then lower AD; then lower metric."
+ },
+ {
+  "q": "BGP and OSPF both provide 0.0.0.0/0 to an edge router. eBGP (AD 20) and OSPF external (AD 110).\nWhich default route is installed?",
+  "correct": [
+   "eBGP default"
+  ],
+  "wrong": [
+   "OSPF default",
+   "Both load-balanced",
+   "Neither route"
+  ],
+  "ex": "Lower AD wins."
+ },
+ {
+  "q": "Which of the following describes route summarization's effect on route selection?",
+  "correct": [
+   "Specifics still preferred"
+  ],
+  "wrong": [
+   "The summary always wins",
+   "The summary has an AD of 0",
+   "Summaries are ignored"
+  ],
+  "ex": "More specific routes are chosen over a summary when present."
+ },
+ {
+  "q": "A branch summary 10.30.0.0/16 points to Branch A, but 10.30.5.0/24 actually lives at Branch B, which advertises it.\nWhere will traffic to 10.30.5.20 go?",
+  "correct": [
+   "Branch B"
+  ],
+  "wrong": [
+   "Branch A",
+   "Both branches",
+   "Dropped"
+  ],
+  "ex": "The /24 is more specific."
+ },
+ {
+  "q": "Which of the following is used to choose between equal AD and equal metric routes in most routers?",
+  "correct": [
+   "Load balancing (ECMP)"
+  ],
+  "wrong": [
+   "Dropping both routes",
+   "The oldest route",
+   "The newest route"
+  ],
+  "ex": "Equal routes are typically installed together."
+ },
+ {
+  "q": "An engineer sets a static route's AD to 255.\nWhich of the following will happen?",
+  "correct": [
+   "Route never installed"
+  ],
+  "wrong": [
+   "Route always preferred",
+   "Route load-balanced",
+   "Route becomes default"
+  ],
+  "ex": "AD 255 means unusable."
+ },
+ {
+  "q": "A network engineer designs failover using AD.\nWhich configurations provide backup routing? (Choose two.)",
+  "correct": [
+   "Floating static AD 200",
+   "Backup OSPF higher cost"
+  ],
+  "wrong": [
+   "Static AD 1 over OSPF primary",
+   "AD 0 for the backup route",
+   "Same prefix, AD 255 primary"
+  ],
+  "ex": "Higher AD or higher cost creates backup paths."
+ },
+ {
+  "q": "Which of the following is MOST likely the AD of an internal EIGRP route?",
+  "correct": [
+   "90"
+  ],
+  "wrong": [
+   "170 (external)",
+   "110 (OSPF)",
+   "20 (eBGP)"
+  ],
+  "ex": "Internal EIGRP is 90; external EIGRP is 170."
+ },
+ {
+  "q": "Which of the following is the AD of an external EIGRP route?",
+  "correct": [
+   "170"
+  ],
+  "wrong": [
+   "90",
+   "110",
+   "200"
+  ],
+  "ex": "Redistributed EIGRP routes have AD 170."
+ },
+ {
+  "q": "A packet for 192.168.10.100 arrives. Routes: 192.168.10.0/24 and 192.168.10.96/27.\nWhich route matches BEST?",
+  "correct": [
+   "192.168.10.96/27"
+  ],
+  "wrong": [
+   "192.168.10.0/24",
+   "192.168.0.0/16",
+   "10.0.0.0/8 (summary)"
+  ],
+  "ex": ".100 is within .96–.127, and /27 is more specific."
+ },
+ {
+  "q": "A student lists route selection facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Connected AD is 0",
+   "Metric compares within"
+  ],
+  "wrong": [
+   "AD compares the same protocol",
+   "RIP AD is 90 by default",
+   "Static AD is 110 by default"
+  ],
+  "ex": "Connected routes are AD 0; metrics apply within a protocol."
+ },
+ {
+  "q": "Traffic to 10.2.2.2 takes an unexpected path. The engineer wants to see which route entry matches.\nWhich of the following commands is BEST?",
+  "correct": [
+   "show ip route 10.2.2.2"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show mac address-table",
+   "show interfaces status"
+  ],
+  "ex": "Querying the routing table for the address shows the matching route."
+ },
+ {
+  "q": "A help desk technician reads a routing table and sees two entries for 10.40.0.0/16: one static [1/0] and one OSPF [110/30].\nWhich entry will the router use, and why?",
+  "correct": [
+   "Static, lower AD"
+  ],
+  "wrong": [
+   "OSPF, lower metric",
+   "OSPF, newer route",
+   "Both, equal prefixes"
+  ],
+  "ex": "For identical prefixes, the lower administrative distance wins."
+ },
+ {
+  "q": "A network technician must predict how a router chooses routes to 172.20.8.50. The table holds 172.20.0.0/16 (OSPF), 172.20.8.0/22 (EIGRP), and 0.0.0.0/0 (static).\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "The /22 route is used",
+   "Prefix length decides first"
+  ],
+  "wrong": [
+   "The /16 OSPF route is used",
+   "The default route is used",
+   "AD decides before the prefix"
+  ],
+  "ex": "172.20.8.50 is in 172.20.8.0/22, the most specific match."
+ }
+]

@@ -1,0 +1,613 @@
+[
+ {
+  "q": "Which of the following layers of the three-tier hierarchical model connects end-user devices?",
+  "correct": [
+   "Access layer"
+  ],
+  "wrong": [
+   "Core",
+   "Distribution",
+   "Internet edge"
+  ],
+  "ex": "The access layer provides ports for PCs, phones, and APs."
+ },
+ {
+  "q": "Which of the following layers of the three-tier model provides high-speed transport between distribution blocks?",
+  "correct": [
+   "Core layer"
+  ],
+  "wrong": [
+   "Access",
+   "Distribution",
+   "Physical"
+  ],
+  "ex": "The core is a fast, highly available backbone."
+ },
+ {
+  "q": "Which of the following layers of the three-tier model aggregates access switches and applies routing and policy?",
+  "correct": [
+   "Distribution layer"
+  ],
+  "wrong": [
+   "Core",
+   "Access",
+   "Physical"
+  ],
+  "ex": "Distribution aggregates access, routes between VLANs, and enforces policy."
+ },
+ {
+  "q": "A network architect describes the core layer.\nWhich of the following are typical core layer characteristics? (Choose two.)",
+  "correct": [
+   "High-speed switching",
+   "High redundancy"
+  ],
+  "wrong": [
+   "Connects user PCs",
+   "Heavy packet filtering",
+   "Port security on ports"
+  ],
+  "ex": "The core moves traffic fast and reliably with minimal processing."
+ },
+ {
+  "q": "An engineer plans to apply complex ACLs and QoS policies on the core switches of a large campus.\nWhich of the following is the BEST recommendation?",
+  "correct": [
+   "Apply policy at distribution"
+  ],
+  "wrong": [
+   "Apply policy at the core only",
+   "Apply no policy anywhere",
+   "Apply policy at the ISP"
+  ],
+  "ex": "The core should stay fast; policy belongs at distribution."
+ },
+ {
+  "q": "Which of the following statements BEST describes a collapsed core design?",
+  "correct": [
+   "The core and distribution layers are combined into one pair of switches."
+  ],
+  "wrong": [
+   "The access and core layers are combined into one set of switches.",
+   "The design removes the access layer and connects users to the core.",
+   "The design gives each VLAN its own separate core switch."
+  ],
+  "ex": "Collapsed core merges core and distribution into one layer."
+ },
+ {
+  "q": "A mid-sized office has one building with four access switches. A separate core layer would add cost without benefit.\nWhich of the following designs is BEST?",
+  "correct": [
+   "Collapsed core"
+  ],
+  "wrong": [
+   "Full three-tier",
+   "Spine and leaf",
+   "Full mesh access"
+  ],
+  "ex": "Smaller networks often combine core and distribution."
+ },
+ {
+  "q": "A student compares three-tier and collapsed core designs.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Collapsed core costs less",
+   "Three-tier scales larger"
+  ],
+  "wrong": [
+   "Collapsed core has no access layer",
+   "Three-tier has no core",
+   "Collapsed core needs more switches"
+  ],
+  "ex": "Collapsed core suits smaller sites; three-tier scales to large campuses."
+ },
+ {
+  "q": "Which of the following features is MOST commonly configured at the access layer?",
+  "correct": [
+   "Port security and PoE"
+  ],
+  "wrong": [
+   "BGP peering to ISPs",
+   "High-speed core routing",
+   "WAN optimization"
+  ],
+  "ex": "Access switches provide PoE, VLAN assignment, and port security."
+ },
+ {
+  "q": "IP phones and wireless APs need power from the switches they plug into.\nWhich layer's switches should provide PoE?",
+  "correct": [
+   "Access layer"
+  ],
+  "wrong": [
+   "Core layer",
+   "Distribution layer",
+   "WAN edge"
+  ],
+  "ex": "Endpoints connect at the access layer."
+ },
+ {
+  "q": "Which of the following functions is typically performed at the distribution layer?",
+  "correct": [
+   "Inter-VLAN routing"
+  ],
+  "wrong": [
+   "End-user port connections",
+   "Internet peering",
+   "Physical cabling only"
+  ],
+  "ex": "Distribution routes between VLANs."
+ },
+ {
+  "q": "A network engineer designs redundancy in a three-tier campus.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Dual uplinks from access",
+   "Redundant core switches"
+  ],
+  "wrong": [
+   "Single core switch",
+   "One uplink per closet",
+   "No redundancy at distribution"
+  ],
+  "ex": "Redundant links and devices avoid single points of failure."
+ },
+ {
+  "q": "An access switch has a single uplink to the distribution layer, and when it fails, the whole floor loses access.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Add a second uplink"
+  ],
+  "wrong": [
+   "Add more access ports",
+   "Increase DHCP leases",
+   "Change the VLAN ID"
+  ],
+  "ex": "Dual-homed uplinks provide redundancy."
+ },
+ {
+  "q": "Which of the following is a benefit of the hierarchical network model?",
+  "correct": [
+   "Its modular layers make the network easier to grow and troubleshoot."
+  ],
+  "wrong": [
+   "It always requires fewer cables than any other network design.",
+   "It eliminates the need for VLANs in every part of the campus.",
+   "It removes all redundancy so the design is simpler to manage."
+  ],
+  "ex": "Hierarchical designs are modular and predictable."
+ },
+ {
+  "q": "A company adds a new building. With a three-tier design, the team adds a new distribution pair and access switches without changing other buildings.\nWhich benefit does this demonstrate?",
+  "correct": [
+   "Modularity"
+  ],
+  "wrong": [
+   "Lower security",
+   "Fewer IP addresses",
+   "No routing needed"
+  ],
+  "ex": "Hierarchical designs expand in blocks."
+ },
+ {
+  "q": "Which of the following protocols provides first-hop gateway redundancy at the distribution layer?",
+  "correct": [
+   "HSRP/VRRP"
+  ],
+  "wrong": [
+   "DHCP snooping",
+   "DNSSEC",
+   "NTP authentication"
+  ],
+  "ex": "FHRPs provide a virtual default gateway."
+ },
+ {
+  "q": "A network architect assigns features to hierarchical layers.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Access – endpoint ports",
+   "Core – fast transport"
+  ],
+  "wrong": [
+   "Core – user PoE ports",
+   "Access – ISP BGP peering",
+   "Distribution – end-user ports"
+  ],
+  "ex": "Access connects endpoints; core provides fast transport."
+ },
+ {
+  "q": "A collapsed core switch pair connects all access switches and the internet edge firewalls in a single-building office.\nWhich layers are combined in the collapsed core?",
+  "correct": [
+   "Core and distribution"
+  ],
+  "wrong": [
+   "Access and distribution",
+   "Access and core",
+   "All three layers"
+  ],
+  "ex": "Collapsed core merges core and distribution functions."
+ },
+ {
+  "q": "Which of the following describes the access layer's role in security?",
+  "correct": [
+   "First user control point"
+  ],
+  "wrong": [
+   "Internet perimeter filtering",
+   "Backbone link encryption",
+   "ISP-side traffic filtering"
+  ],
+  "ex": "Access switches enforce port-level controls like 802.1X."
+ },
+ {
+  "q": "A security team wants to authenticate devices before they gain network access on wired ports.\nWhich of the following should be configured, and at which layer?",
+  "correct": [
+   "802.1X on the access layer switch ports"
+  ],
+  "wrong": [
+   "BGP at the core",
+   "STP at distribution",
+   "NAT at the edge"
+  ],
+  "ex": "Port-based authentication happens at the access layer."
+ },
+ {
+  "q": "Which of the following layers in a three-tier model typically uses the highest-speed links?",
+  "correct": [
+   "Core"
+  ],
+  "wrong": [
+   "Access layer",
+   "Endpoint layer",
+   "Wireless edge"
+  ],
+  "ex": "The core carries aggregated traffic."
+ },
+ {
+  "q": "A student lists collapsed core characteristics.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Two-tier design",
+   "Common in smaller sites"
+  ],
+  "wrong": [
+   "Requires four separate tiers",
+   "No redundancy is possible",
+   "Used only in data centers"
+  ],
+  "ex": "Collapsed core is a two-tier design for smaller environments."
+ },
+ {
+  "q": "A campus core switch also performs deep packet inspection, and core performance suffers.\nWhich of the following is the BEST redesign?",
+  "correct": [
+   "Move inspection off the core"
+  ],
+  "wrong": [
+   "Add more inspection to core",
+   "Remove the distribution layer",
+   "Move endpoints to the core"
+  ],
+  "ex": "Keep the core simple and fast."
+ },
+ {
+  "q": "Which of the following statements BEST describes oversubscription at the access-to-distribution uplink?",
+  "correct": [
+   "The total speed of the access ports is greater than the uplink speed."
+  ],
+  "wrong": [
+   "The uplink speed is greater than the total capacity of access ports.",
+   "Each access port carries too many VLANs for the switch to handle.",
+   "The distribution switch has more ports than the access switch."
+  ],
+  "ex": "Ratios like 20:1 assume not all users transmit at once."
+ },
+ {
+  "q": "An access switch has 48 × 1 Gbps ports and two 10 Gbps uplinks.\nWhat is the oversubscription ratio?",
+  "correct": [
+   "2.4:1"
+  ],
+  "wrong": [
+   "1:1",
+   "4.8:1",
+   "24:1"
+  ],
+  "ex": "48 Gbps / 20 Gbps = 2.4:1."
+ },
+ {
+  "q": "Which of the following statements BEST describes the distribution layer's role for broadcast domains?",
+  "correct": [
+   "It acts as the routed boundary that separates VLANs and their broadcasts."
+  ],
+  "wrong": [
+   "It extends one VLAN across every building on the campus.",
+   "It floods all broadcast traffic to every switch in the campus.",
+   "It removes VLANs so that all users share one segment."
+  ],
+  "ex": "Routing at distribution terminates broadcast domains."
+ },
+ {
+  "q": "A network engineer troubleshoots slow inter-VLAN traffic in a three-tier campus.\nWhich devices are MOST likely involved? (Choose two.)",
+  "correct": [
+   "Distribution switches",
+   "Access uplinks"
+  ],
+  "wrong": [
+   "ISP DNS resolvers",
+   "Wireless SSID settings",
+   "Core NTP time sources"
+  ],
+  "ex": "Inter-VLAN routing and uplinks carry this traffic."
+ },
+ {
+  "q": "A small business has a single router and one switch serving 20 users.\nWhich architecture BEST describes this network?",
+  "correct": [
+   "Flat (single-tier)"
+  ],
+  "wrong": [
+   "Three-tier",
+   "Spine and leaf",
+   "Full mesh"
+  ],
+  "ex": "Very small networks often have no hierarchy."
+ },
+ {
+  "q": "Which of the following is MOST likely connected to the core layer?",
+  "correct": [
+   "Distribution switches from each building or block"
+  ],
+  "wrong": [
+   "User laptops in offices on each floor",
+   "IP phones on desks in each department",
+   "Network printers in shared work areas"
+  ],
+  "ex": "The core interconnects distribution blocks."
+ },
+ {
+  "q": "A university's core switches fail, but each building's distribution and access layers keep working locally.\nWhich of the following will users MOST likely experience?",
+  "correct": [
+   "Local only; no inter-building"
+  ],
+  "wrong": [
+   "No local connectivity at all",
+   "Faster internet for users",
+   "Users receive new IP addresses"
+  ],
+  "ex": "The core links buildings together."
+ },
+ {
+  "q": "Which of the following statements BEST describes a distribution block?",
+  "correct": [
+   "A distribution switch pair together with the access switches it serves."
+  ],
+  "wrong": [
+   "A core switch pair together with the internet edge routers.",
+   "A single user PC together with the switch port it plugs into.",
+   "A wireless controller by itself without any connected APs."
+  ],
+  "ex": "A block is a distribution pair with its access switches."
+ },
+ {
+  "q": "An architect compares campus and data center designs.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Three-tier common in campus",
+   "Spine-leaf common in DC"
+  ],
+  "wrong": [
+   "Spine-leaf common in homes",
+   "Three-tier needs no switches",
+   "DC never uses redundancy"
+  ],
+  "ex": "Campuses often use hierarchical models; data centers use spine-leaf."
+ },
+ {
+  "q": "A network team wants to limit the impact of a spanning-tree problem to a single building.\nWhich of the following designs BEST helps?",
+  "correct": [
+   "Routed links at distribution"
+  ],
+  "wrong": [
+   "One VLAN spanning the campus",
+   "Remove the distribution layer",
+   "Bridge all buildings together"
+  ],
+  "ex": "Layer 3 boundaries contain Layer 2 failures."
+ },
+ {
+  "q": "Which of the following is MOST likely the default gateway for users in a three-tier campus?",
+  "correct": [
+   "A distribution-layer SVI using an FHRP virtual IP"
+  ],
+  "wrong": [
+   "The ISP edge router",
+   "The access port",
+   "The DNS server"
+  ],
+  "ex": "Distribution switches host VLAN gateways."
+ },
+ {
+  "q": "Users in VLAN 20 lose their default gateway when one distribution switch reboots.\nWhich of the following would prevent this?",
+  "correct": [
+   "HSRP or VRRP"
+  ],
+  "wrong": [
+   "Longer DHCP leases",
+   "More access ports",
+   "A second DNS server"
+  ],
+  "ex": "FHRPs provide a shared virtual gateway."
+ },
+ {
+  "q": "A student matches layers to equipment.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Access – closet switch",
+   "Core – backbone switch"
+  ],
+  "wrong": [
+   "Core – desk phone",
+   "Access – ISP edge router",
+   "Distribution – user laptop"
+  ],
+  "ex": "Closet switches are access; backbone switches are core."
+ },
+ {
+  "q": "Which of the following is a reason to use a collapsed core?",
+  "correct": [
+   "Reduce cost and complexity"
+  ],
+  "wrong": [
+   "Increase the number of tiers",
+   "Remove all redundancy",
+   "Avoid using any switches"
+  ],
+  "ex": "Fewer devices lower cost."
+ },
+ {
+  "q": "A company outgrows its collapsed core as it adds five new buildings.\nWhich of the following changes is BEST?",
+  "correct": [
+   "Add a dedicated core layer"
+  ],
+  "wrong": [
+   "Remove the access layer",
+   "Replace switches with hubs",
+   "Flatten to one VLAN"
+  ],
+  "ex": "A separate core scales for many distribution blocks."
+ },
+ {
+  "q": "Which of the following statements BEST describes north-facing uplinks in a hierarchical design?",
+  "correct": [
+   "They are uplinks that point toward the core and the network edge."
+  ],
+  "wrong": [
+   "They are ports that connect directly to user devices on desks.",
+   "They are links that connect only to local network printers.",
+   "They are console ports used for out-of-band device management."
+  ],
+  "ex": "Uplinks point upward toward distribution/core."
+ },
+ {
+  "q": "An engineer must place an IPS so it inspects traffic between campus buildings without slowing the backbone.\nWhich of the following placements is BEST?",
+  "correct": [
+   "At distribution or edge"
+  ],
+  "wrong": [
+   "In every core path inline",
+   "On every access port",
+   "Inside user PCs only"
+  ],
+  "ex": "Keep heavy inspection off the core."
+ },
+ {
+  "q": "A network team reviews three-tier redundancy.\nWhich are single points of failure to eliminate? (Choose two.)",
+  "correct": [
+   "Single core switch",
+   "Single access uplink"
+  ],
+  "wrong": [
+   "Dual distribution switch pair",
+   "Redundant power supplies",
+   "Dual core switches"
+  ],
+  "ex": "Single devices and links should be duplicated."
+ },
+ {
+  "q": "Which of the following statements BEST describes the purpose of the hierarchical model?",
+  "correct": [
+   "It organizes the network into layers that each perform specific functions."
+  ],
+  "wrong": [
+   "It encrypts all traffic that crosses the campus backbone.",
+   "It assigns IP addresses automatically to every device.",
+   "It replaces routing protocols with static VLAN assignments."
+  ],
+  "ex": "It divides the network into functional layers."
+ },
+ {
+  "q": "A campus network has 30 access switches and two collapsed core switches. CPU on the collapsed core is high due to routing and policy for all VLANs.\nWhich of the following is the BEST long-term option?",
+  "correct": [
+   "Move to three-tier"
+  ],
+  "wrong": [
+   "Remove all VLANs",
+   "Replace with hubs",
+   "Disable inter-VLAN routing"
+  ],
+  "ex": "Separate distribution layers spread the load."
+ },
+ {
+  "q": "Which of the following is MOST likely to connect directly to an access switch?",
+  "correct": [
+   "Wireless AP"
+  ],
+  "wrong": [
+   "Core router",
+   "ISP edge",
+   "Spine switch"
+  ],
+  "ex": "APs are endpoints at the access layer."
+ },
+ {
+  "q": "A student lists distribution layer responsibilities.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Aggregates access switches",
+   "Applies routing policy"
+  ],
+  "wrong": [
+   "Connects end-user devices",
+   "Peers with the ISP only",
+   "Provides PoE to desk phones"
+  ],
+  "ex": "Distribution aggregates and applies policy."
+ },
+ {
+  "q": "A two-building company wants redundancy but has a small budget. Each building has three access switches.\nWhich design is MOST appropriate?",
+  "correct": [
+   "Redundant collapsed core pair"
+  ],
+  "wrong": [
+   "Separate core and distribution",
+   "Single unmanaged switch",
+   "Full mesh of access switches"
+  ],
+  "ex": "A redundant collapsed core balances cost and resilience."
+ },
+ {
+  "q": "Which layer of the three-tier model typically has the MOST switches?",
+  "correct": [
+   "Access"
+  ],
+  "wrong": [
+   "Core layer",
+   "Distribution layer",
+   "Internet edge"
+  ],
+  "ex": "Many access switches serve users throughout a campus."
+ },
+ {
+  "q": "A network technician is documenting a three-building campus. Each building has closet switches that uplink to a pair of building switches, and those pairs connect to two backbone switches in the data center.\nWhich of the following BEST describes this design?",
+  "correct": [
+   "Three-tier hierarchical"
+  ],
+  "wrong": [
+   "Collapsed core (two-tier)",
+   "Spine-and-leaf fabric",
+   "Single-tier flat network"
+  ],
+  "ex": "Access (closets), distribution (building pairs), and core (backbone) form three tiers."
+ },
+ {
+  "q": "A new branch office will have 60 users on three access switches. The manager wants a design that is affordable yet avoids a single point of failure.\nWhich of the following should be included? (Choose two.)",
+  "correct": [
+   "Two collapsed core switches",
+   "Dual uplinks from each access"
+  ],
+  "wrong": [
+   "A separate core and distribution",
+   "One core switch only",
+   "Hubs at the access layer"
+  ],
+  "ex": "A redundant collapsed core with dual uplinks fits a small site."
+ },
+ {
+  "q": "Which layer of the hierarchical model is MOST likely to host VLAN gateways and route summarization?",
+  "correct": [
+   "Distribution"
+  ],
+  "wrong": [
+   "Access",
+   "Core",
+   "Endpoint"
+  ],
+  "ex": "Distribution routes between VLANs and summarizes toward the core."
+ }
+]

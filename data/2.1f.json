@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a virtual IP (VIP)?",
+  "correct": [
+   "A VIP is an address that is not tied to one NIC and can move between devices."
+  ],
+  "wrong": [
+   "A VIP is a hardware address that is burned into a network card.",
+   "A VIP is an address that is assigned only by APIPA.",
+   "A VIP is an address that is used only for loopback testing."
+  ],
+  "ex": "A VIP is shared or moved between devices rather than bound to one physical interface."
+ },
+ {
+  "q": "Which of the following devices commonly presents a VIP for a pool of web servers?",
+  "correct": [
+   "A load balancer"
+  ],
+  "wrong": [
+   "An unmanaged switch",
+   "A patch panel",
+   "An access point"
+  ],
+  "ex": "Clients connect to the load balancer's VIP, which distributes traffic to real servers."
+ },
+ {
+  "q": "Three web servers host the same application. Users should reach one address, and traffic should be spread across the servers.\nWhich of the following is BEST?",
+  "correct": [
+   "A load balancer VIP"
+  ],
+  "wrong": [
+   "Three DNS A records only",
+   "Static NAT for each server",
+   "A shared hosts file"
+  ],
+  "ex": "A VIP on a load balancer fronts the server pool."
+ },
+ {
+  "q": "A network engineer explains uses of virtual IPs.\nWhich of the following commonly use a VIP? (Choose two.)",
+  "correct": [
+   "FHRP gateways",
+   "Load balancer services"
+  ],
+  "wrong": [
+   "Physical switch ports",
+   "Interface MAC address tables",
+   "Patch panel port labels"
+  ],
+  "ex": "FHRPs and load balancers both present VIPs."
+ },
+ {
+  "q": "Which of the following describes the relationship between an FHRP and a VIP?",
+  "correct": [
+   "The gateway address that an FHRP presents to hosts is itself a VIP."
+  ],
+  "wrong": [
+   "FHRPs remove the need for any virtual IP addresses.",
+   "VIPs replace dynamic routing protocols on the router.",
+   "FHRPs assign a separate VIP to every host on the subnet."
+  ],
+  "ex": "The shared default gateway address is a virtual IP."
+ },
+ {
+  "q": "A two-node server cluster uses a floating IP. When node 1 fails, clients continue connecting to the same address on node 2.\nWhich of the following does this demonstrate?",
+  "correct": [
+   "VIP failover"
+  ],
+  "wrong": [
+   "DHCP failover",
+   "DNS round robin",
+   "Port mirroring"
+  ],
+  "ex": "The VIP moved to the surviving node."
+ },
+ {
+  "q": "Which of the following does a device announce after taking over a VIP so switches update their MAC tables?",
+  "correct": [
+   "A gratuitous ARP"
+  ],
+  "wrong": [
+   "A DHCP release",
+   "A reverse ARP",
+   "A DNS update"
+  ],
+  "ex": "Gratuitous ARP advertises the new owner of the IP."
+ },
+ {
+  "q": "After a cluster failover, clients on the same subnet can't reach the VIP for several minutes, while remote clients work.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Stale ARP caches"
+  ],
+  "wrong": [
+   "DNS TTL too long",
+   "Default route missing",
+   "DHCP scope full"
+  ],
+  "ex": "Local hosts still map the VIP to the old MAC until ARP updates."
+ },
+ {
+  "q": "Which of the following statements BEST describes a load balancer pool (server farm)?",
+  "correct": [
+   "It is the group of real servers that receive traffic sent to the VIP."
+  ],
+  "wrong": [
+   "It is the set of VLANs carried across a trunk link.",
+   "It is the set of virtual IPs on one high-availability pair.",
+   "It is the list of health checks used to monitor servers."
+  ],
+  "ex": "The pool holds the backend servers that receive traffic."
+ },
+ {
+  "q": "Which of the following does a load balancer use to remove failed servers from rotation?",
+  "correct": [
+   "Health checks"
+  ],
+  "wrong": [
+   "Persistence cookies",
+   "Round-robin DNS",
+   "Server weights"
+  ],
+  "ex": "Health probes detect unresponsive servers."
+ },
+ {
+  "q": "A load balancer keeps sending users to a crashed server behind the VIP.\nWhich of the following is MOST likely misconfigured?",
+  "correct": [
+   "Health monitor"
+  ],
+  "wrong": [
+   "Session persistence profile",
+   "Load-balancing algorithm",
+   "VIP listener port number"
+  ],
+  "ex": "Without working health checks, failed servers stay in rotation."
+ },
+ {
+  "q": "A student lists load balancing methods.\nWhich of the following are common algorithms? (Choose two.)",
+  "correct": [
+   "Round robin",
+   "Least connections"
+  ],
+  "wrong": [
+   "Highest MAC first",
+   "Longest prefix match",
+   "Spanning tree priority"
+  ],
+  "ex": "Round robin and least connections are common distribution methods."
+ },
+ {
+  "q": "Which of the following statements BEST describes session persistence on a load balancer?",
+  "correct": [
+   "Requests from the same client keep going to the same back-end server."
+  ],
+  "wrong": [
+   "Each request from a client is sent to a different server.",
+   "Each session between the client and server is encrypted.",
+   "Sessions are stored on the client so servers stay stateless."
+  ],
+  "ex": "Sticky sessions keep a user on one backend server."
+ },
+ {
+  "q": "A shopping cart app loses items as users browse, because each request goes to a different server behind the VIP.\nWhich of the following should be enabled?",
+  "correct": [
+   "Session persistence"
+  ],
+  "wrong": [
+   "Round-robin DNS records",
+   "A larger server pool",
+   "Faster health checks"
+  ],
+  "ex": "Persistence keeps user sessions on one server."
+ },
+ {
+  "q": "Which of the following VIP is used by hosts as their default gateway in VRRP?",
+  "correct": [
+   "Virtual router IP"
+  ],
+  "wrong": [
+   "Master's physical IP",
+   "Backup's physical IP",
+   "Broadcast IP"
+  ],
+  "ex": "Hosts point at the virtual router address."
+ },
+ {
+  "q": "A firewall HA pair uses a VIP on its inside interface. A technician sets the gateway on a server to the primary firewall's physical IP.\nWhich of the following will happen during a failover?",
+  "correct": [
+   "Server loses its gateway"
+  ],
+  "wrong": [
+   "Server fails over cleanly",
+   "Server gets a new lease",
+   "Nothing changes"
+  ],
+  "ex": "Devices must use the VIP to benefit from failover."
+ },
+ {
+  "q": "Which of the following describes \"anycast\" compared to a VIP on a load balancer?",
+  "correct": [
+   "Anycast advertises one IP from many sites, while an LB VIP lives in one place."
+  ],
+  "wrong": [
+   "Anycast binds one IP to a single NIC on one server.",
+   "Anycast assigns addresses to hosts through APIPA.",
+   "Anycast and a load balancer VIP are exactly the same thing."
+  ],
+  "ex": "Anycast advertises an address from multiple locations; routing picks the nearest."
+ },
+ {
+  "q": "A network engineer designs a highly available web service.\nWhich components help? (Choose two.)",
+  "correct": [
+   "Load balancer VIP",
+   "Health-checked pool"
+  ],
+  "wrong": [
+   "A single larger web server",
+   "A pool with no health checks",
+   "Static ARP entries on clients"
+  ],
+  "ex": "A VIP with health-checked backends avoids single points of failure."
+ },
+ {
+  "q": "Which of the following is MOST likely configured as a VIP on a Kubernetes or cloud load balancer?",
+  "correct": [
+   "Service frontend IP"
+  ],
+  "wrong": [
+   "Pod MAC address",
+   "Node serial number",
+   "Switch port number on node"
+  ],
+  "ex": "Clients reach the frontend IP; traffic is distributed to backends."
+ },
+ {
+  "q": "Two load balancers run as an HA pair sharing a VIP. The active unit fails.\nWhich of the following should happen?",
+  "correct": [
+   "The standby unit takes over the VIP."
+  ],
+  "wrong": [
+   "The VIP is deleted",
+   "DNS is updated",
+   "Clients reconfigure"
+  ],
+  "ex": "The standby assumes the VIP to keep the service available."
+ },
+ {
+  "q": "Which of the following DNS record usually points users to a load-balanced service?",
+  "correct": [
+   "A record for the VIP"
+  ],
+  "wrong": [
+   "PTR record for each server",
+   "MX record for each server",
+   "CNAME for each pool member"
+  ],
+  "ex": "DNS maps the service name to the VIP."
+ },
+ {
+  "q": "An admin adds a fourth web server to the pool behind a VIP.\nWhich of the following changes are needed on client devices?",
+  "correct": [
+   "None; VIP unchanged"
+  ],
+  "wrong": [
+   "New gateway setting",
+   "New DNS server",
+   "New subnet mask"
+  ],
+  "ex": "Clients still connect to the same VIP."
+ },
+ {
+  "q": "Which of the following BEST describes SSL/TLS offload at a VIP?",
+  "correct": [
+   "LB decrypts for servers"
+  ],
+  "wrong": [
+   "Servers decrypt for the LB",
+   "No encryption is used",
+   "Clients decrypt traffic"
+  ],
+  "ex": "The load balancer terminates TLS on the VIP."
+ },
+ {
+  "q": "A student matches terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "VIP – shared address",
+   "Pool – backend servers"
+  ],
+  "wrong": [
+   "VIP – physical MAC address",
+   "Pool – a DNS zone",
+   "VIP – a DHCP scope"
+  ],
+  "ex": "The VIP fronts the server pool."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to use a VIP for a database cluster?",
+  "correct": [
+   "Survives node failover"
+  ],
+  "wrong": [
+   "Faster disk access for queries",
+   "Smaller subnets for nodes",
+   "Fewer DNS records needed"
+  ],
+  "ex": "Applications keep one address regardless of which node is active."
+ },
+ {
+  "q": "An application's connection string points to db1.corp.local's real IP. When the cluster fails over to db2, the app breaks.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Use the cluster VIP"
+  ],
+  "wrong": [
+   "Add db2 to hosts file",
+   "Lower DHCP lease",
+   "Restart the switch"
+  ],
+  "ex": "Connecting to the VIP follows the active node."
+ },
+ {
+  "q": "Which of the following does a VIP help remove in a service design?",
+  "correct": [
+   "Single point of failure"
+  ],
+  "wrong": [
+   "All routing requirements",
+   "The need for DNS records",
+   "The need for IP addressing"
+  ],
+  "ex": "VIPs enable failover and load sharing."
+ },
+ {
+  "q": "Clients reach a VIP, but return traffic from backend servers bypasses the load balancer, and sessions fail.\nWhich of the following should be configured?",
+  "correct": [
+   "SNAT or LB as gateway"
+  ],
+  "wrong": [
+   "Add more VIPs for the service",
+   "A DHCP relay for the servers",
+   "Jumbo frames on the servers"
+  ],
+  "ex": "Return traffic must flow back through the load balancer (or use DSR correctly)."
+ },
+ {
+  "q": "Which of the following describes a \"real IP\" (RIP) on a load balancer?",
+  "correct": [
+   "It is the actual address of a back-end server in the pool."
+  ],
+  "wrong": [
+   "It is the virtual frontend address that clients connect to.",
+   "It is the loopback address configured on the router.",
+   "It is the address of the DNS server used by clients."
+  ],
+  "ex": "Real servers have their own addresses behind the VIP."
+ },
+ {
+  "q": "A network technician troubleshoots an unreachable VIP.\nWhich items should be checked? (Choose two.)",
+  "correct": [
+   "VIP listener/port",
+   "Backend health"
+  ],
+  "wrong": [
+   "Client browser cache settings",
+   "Wireless channel width",
+   "Patch panel labels in rack"
+  ],
+  "ex": "Listener configuration and healthy backends are required."
+ },
+ {
+  "q": "Which of the following protocol is MOST commonly used to share a VIP between two Linux load balancers?",
+  "correct": [
+   "VRRP (keepalived)"
+  ],
+  "wrong": [
+   "RIPv1",
+   "LACP",
+   "STP"
+  ],
+  "ex": "keepalived uses VRRP to float a VIP."
+ },
+ {
+  "q": "A service's VIP responds to ping but HTTPS connections time out.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "No listener on TCP 443"
+  ],
+  "wrong": [
+   "Wrong subnet mask on the VIP",
+   "Duplicate MAC on the segment",
+   "Duplex mismatch on the LB"
+  ],
+  "ex": "The VIP exists, but the HTTPS virtual server/listener is missing or failing."
+ },
+ {
+  "q": "Which of the following is NOT a typical feature of a VIP?",
+  "correct": [
+   "Being permanently bound to one physical NIC"
+  ],
+  "wrong": [
+   "Being able to move between devices",
+   "Fronting multiple back-end servers",
+   "Surviving a single node failure"
+  ],
+  "ex": "VIPs are not tied to a single physical interface."
+ },
+ {
+  "q": "A company uses round-robin DNS with three server IPs. When one server fails, some users still get its IP.\nWhich of the following would BEST improve this?",
+  "correct": [
+   "A health-checked VIP"
+  ],
+  "wrong": [
+   "A longer DNS TTL",
+   "More DNS A records",
+   "A shorter DHCP lease"
+  ],
+  "ex": "A load balancer removes failed servers; DNS round robin doesn't check health."
+ },
+ {
+  "q": "A student compares DNS round robin and a load balancer VIP.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "LB health-checks",
+   "DNS RR does not"
+  ],
+  "wrong": [
+   "DNS RR detects failed servers",
+   "LB needs no backend servers",
+   "Both always encrypt traffic"
+  ],
+  "ex": "Load balancers monitor backends; basic round-robin DNS doesn't."
+ },
+ {
+  "q": "Which of the following does a VIP in a firewall HA pair provide?",
+  "correct": [
+   "A stable gateway address"
+  ],
+  "wrong": [
+   "A second DHCP pool for hosts",
+   "A second DNS zone for hosts",
+   "A new VLAN for each host"
+  ],
+  "ex": "Hosts keep one gateway address across failovers."
+ },
+ {
+  "q": "An admin needs maintenance on one web server behind a VIP without user impact.\nWhich of the following is BEST?",
+  "correct": [
+   "Drain it in the pool"
+  ],
+  "wrong": [
+   "Shut down the VIP for an hour",
+   "Change the service DNS records",
+   "Reboot the load balancer pair"
+  ],
+  "ex": "Draining removes the server gracefully."
+ },
+ {
+  "q": "Which of the following statements BEST describes direct server return (DSR)?",
+  "correct": [
+   "Back-end servers send replies straight to clients instead of through the load balancer."
+  ],
+  "wrong": [
+   "Clients connect directly to back-end servers without using the VIP.",
+   "The load balancer replies to clients on behalf of every server.",
+   "Servers return traffic to the load balancer for logging only."
+  ],
+  "ex": "In DSR, return traffic bypasses the load balancer."
+ },
+ {
+  "q": "A network engineer lists objective terms related to routing technologies.\nWhich are part of N10-009 objective 2.1? (Choose two.)",
+  "correct": [
+   "Virtual IP (VIP)",
+   "FHRP"
+  ],
+  "wrong": [
+   "Captive portal",
+   "Jumbo frames",
+   "Wireless heat map"
+  ],
+  "ex": "2.1 includes static/dynamic routing, NAT/PAT, FHRP, VIP, and subinterfaces."
+ },
+ {
+  "q": "Clients resolve app.corp.local to 10.1.1.100, which is a VIP. A tech pings 10.1.1.100 and gets replies from the load balancer's MAC.\nWhich of the following is TRUE?",
+  "correct": [
+   "VIP is on the LB"
+  ],
+  "wrong": [
+   "VIP is on a server NIC",
+   "VIP is APIPA",
+   "VIP is broadcast"
+  ],
+  "ex": "The load balancer owns and answers for the VIP."
+ },
+ {
+  "q": "Which of the following BEST explains why a VIP improves maintainability?",
+  "correct": [
+   "Backends change; IP stays"
+  ],
+  "wrong": [
+   "It removes the need for monitoring",
+   "It removes the need for routing",
+   "It removes the need for DNS"
+  ],
+  "ex": "The front-end address remains constant."
+ },
+ {
+  "q": "A VIP must be reachable from the internet, but backend servers use private IPs.\nWhich of the following is MOST likely configured?",
+  "correct": [
+   "Public VIP, NAT to pool"
+  ],
+  "wrong": [
+   "Public IP on each server",
+   "APIPA addresses on servers",
+   "Proxy ARP on the clients"
+  ],
+  "ex": "The load balancer's public VIP forwards to private backends."
+ },
+ {
+  "q": "A technician compares FHRP VIPs and load balancer VIPs.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "FHRP VIP is a gateway",
+   "LB VIP fronts services"
+  ],
+  "wrong": [
+   "FHRP VIP fronts web pools",
+   "LB VIP is a default gateway",
+   "Both are MAC-only"
+  ],
+  "ex": "FHRP VIPs serve as gateways; LB VIPs front applications."
+ },
+ {
+  "q": "Which of the following does a load balancer use to decide which server gets the next connection with \"least connections\"?",
+  "correct": [
+   "The server with the fewest active sessions"
+  ],
+  "wrong": [
+   "The lowest backend IP",
+   "The newest server",
+   "The oldest server"
+  ],
+  "ex": "The server with the fewest connections gets the next one."
+ },
+ {
+  "q": "Servers in a pool have different capacities: two are twice as powerful as the others.\nWhich of the following algorithms is BEST?",
+  "correct": [
+   "Weighted round robin"
+  ],
+  "wrong": [
+   "Plain round robin",
+   "Random distribution",
+   "Source IP hash only method"
+  ],
+  "ex": "Weights send more traffic to stronger servers."
+ },
+ {
+  "q": "Which of the following is MOST likely to break if a VIP moves without gratuitous ARP?",
+  "correct": [
+   "Clients on the same subnet"
+  ],
+  "wrong": [
+   "Remote DNS resolution",
+   "Clients on other subnets",
+   "Routing protocols"
+  ],
+  "ex": "Local ARP caches point to the old MAC."
+ },
+ {
+  "q": "A network engineer plans VIP addressing.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Exclude VIP from DHCP",
+   "Document VIP owner"
+  ],
+  "wrong": [
+   "Reuse the VIP on a host",
+   "Assign the VIP via APIPA",
+   "Use the broadcast as a VIP"
+  ],
+  "ex": "Prevent conflicts and document which device owns each VIP."
+ },
+ {
+  "q": "A new PC gets the same IP as a load balancer VIP from DHCP, and the service goes intermittently down.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Exclude VIP from scope"
+  ],
+  "wrong": [
+   "Lower the NAT idle timeout",
+   "Add more DNS servers",
+   "Enable PortFast on the LB"
+  ],
+  "ex": "The VIP must be excluded to avoid duplicates."
+ },
+ {
+  "q": "A technician is told that the company intranet \"lives on a VIP\" in front of two web servers. One web server is shut down for patching.\nWhich of the following BEST describes what users experience?",
+  "correct": [
+   "Site stays up via other server"
+  ],
+  "wrong": [
+   "Site goes down until patched",
+   "Users must use a new URL",
+   "Users need a new default gateway"
+  ],
+  "ex": "The VIP keeps sending users to the healthy server."
+ },
+ {
+  "q": "A network technician documents a new load-balanced application.\nWhich of the following details should be recorded? (Choose two.)",
+  "correct": [
+   "VIP and port",
+   "Pool member IPs"
+  ],
+  "wrong": [
+   "Client default gateways",
+   "Switch STP priorities",
+   "DHCP lease durations"
+  ],
+  "ex": "Documenting the frontend and backends supports troubleshooting."
+ }
+]

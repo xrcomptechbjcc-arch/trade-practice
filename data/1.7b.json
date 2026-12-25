@@ -1,0 +1,613 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a public IPv4 address?",
+  "correct": [
+   "It is globally unique and can be routed across the internet."
+  ],
+  "wrong": [
+   "It is usable only inside one LAN and is never routed outside it.",
+   "It is assigned automatically through APIPA when DHCP fails.",
+   "It is reserved for loopback testing on the local host only."
+  ],
+  "ex": "Public addresses are unique and routable across the internet."
+ },
+ {
+  "q": "Which of the following statements BEST describes a private IPv4 address?",
+  "correct": [
+   "It can be reused by many organizations because internet routers do not route it."
+  ],
+  "wrong": [
+   "It must be unique across the entire internet to work.",
+   "It is reserved only for multicast groups on the LAN.",
+   "It is reserved only for loopback tests on each host."
+  ],
+  "ex": "Private (RFC 1918) addresses are reused internally and need NAT for internet access."
+ },
+ {
+  "q": "A home user's PC shows 192.168.1.25, but a \"what is my IP\" website reports 203.0.113.40.\nWhich of the following BEST explains the difference?",
+  "correct": [
+   "NAT on the home router"
+  ],
+  "wrong": [
+   "DNS is misconfigured",
+   "The PC has APIPA",
+   "The website is wrong"
+  ],
+  "ex": "The router translates the private address to its public address."
+ },
+ {
+  "q": "A network administrator plans addressing for a new office that needs internet access.\nWhich of the following are typically required? (Choose two.)",
+  "correct": [
+   "Private IPs for hosts",
+   "NAT at the edge"
+  ],
+  "wrong": [
+   "Public IP on every PC",
+   "APIPA on all hosts",
+   "Loopback on the LAN"
+  ],
+  "ex": "Hosts use private addresses translated by NAT to public addresses."
+ },
+ {
+  "q": "Which of the following organizations allocates public IPv4 address blocks to ISPs in a region?",
+  "correct": [
+   "Regional Internet Registry"
+  ],
+  "wrong": [
+   "The local DNS server",
+   "The office DHCP server",
+   "A public certificate authority"
+  ],
+  "ex": "RIRs such as ARIN allocate public IP space."
+ },
+ {
+  "q": "A company wants to host a public web server on-premises.\nWhich of the following does the web server MOST likely need?",
+  "correct": [
+   "Public IP or static NAT"
+  ],
+  "wrong": [
+   "Only a private RFC 1918 IP",
+   "An APIPA 169.254.x.x address",
+   "A 127.x.x.x loopback address"
+  ],
+  "ex": "Internet clients need a public address to reach the server."
+ },
+ {
+  "q": "Which of the following technologies allows many private hosts to share one public IPv4 address?",
+  "correct": [
+   "PAT (NAT overload)"
+  ],
+  "wrong": [
+   "Static NAT one-to-one",
+   "APIPA addressing",
+   "DHCP reservations"
+  ],
+  "ex": "Port address translation maps many inside hosts to one public IP using ports."
+ },
+ {
+  "q": "A company has one public IP from its ISP and 150 internal users who need internet access.\nWhich of the following should be configured on the edge router?",
+  "correct": [
+   "PAT/NAT overload"
+  ],
+  "wrong": [
+   "Static NAT per user",
+   "150 public IPs",
+   "APIPA on clients"
+  ],
+  "ex": "PAT lets all users share the single public address."
+ },
+ {
+  "q": "A student compares public and private IPv4 addresses.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Private IPs can be reused",
+   "Public IPs must be unique"
+  ],
+  "wrong": [
+   "Private IPs route on internet",
+   "Public IPs are only 10.x.x.x",
+   "Private IPs need registration"
+  ],
+  "ex": "Private space is reusable internally; public space is globally unique."
+ },
+ {
+  "q": "Which of the following statements BEST describes static NAT?",
+  "correct": [
+   "One private address is permanently mapped to one public address."
+  ],
+  "wrong": [
+   "Many private addresses share one public address by using ports.",
+   "One public address is mapped to many ports on different hosts.",
+   "No address translation takes place between the networks."
+  ],
+  "ex": "Static NAT maps one inside address to one outside address."
+ },
+ {
+  "q": "An internal mail server at 10.1.1.25 must always appear on the internet as 198.51.100.25.\nWhich of the following should be configured?",
+  "correct": [
+   "Static NAT"
+  ],
+  "wrong": [
+   "Dynamic PAT",
+   "APIPA",
+   "Proxy ARP"
+  ],
+  "ex": "A fixed one-to-one mapping is static NAT."
+ },
+ {
+  "q": "Which of the following describes Carrier-Grade NAT (CGNAT)?",
+  "correct": [
+   "ISP-level NAT"
+  ],
+  "wrong": [
+   "Home router NAT only",
+   "NAT used only for IPv6",
+   "DNS-based address rewriting"
+  ],
+  "ex": "ISPs use CGNAT to share public IPv4 among many subscribers."
+ },
+ {
+  "q": "Which of the following address ranges is reserved for CGNAT shared address space?",
+  "correct": [
+   "100.64.0.0/10"
+  ],
+  "wrong": [
+   "10.0.0.0/8",
+   "169.254.0.0/16",
+   "224.0.0.0/4"
+  ],
+  "ex": "RFC 6598 defines 100.64.0.0/10 for carrier NAT."
+ },
+ {
+  "q": "A customer's router WAN interface shows 100.72.10.5, and inbound port forwarding doesn't work.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The ISP is using carrier-grade NAT (CGNAT) for the customer."
+  ],
+  "wrong": [
+   "The router has APIPA",
+   "DNS is misconfigured",
+   "The firewall is off"
+  ],
+  "ex": "With CGNAT the customer doesn't have a public IP for inbound connections."
+ },
+ {
+  "q": "A network technician troubleshoots inbound access to a home camera system.\nWhich conditions would prevent port forwarding from working? (Choose two.)",
+  "correct": [
+   "ISP CGNAT",
+   "Double NAT"
+  ],
+  "wrong": [
+   "Static public IP",
+   "Correct forward rule",
+   "Open firewall port"
+  ],
+  "ex": "Multiple translation layers block unsolicited inbound traffic."
+ },
+ {
+  "q": "Which of the following statements BEST describes double NAT?",
+  "correct": [
+   "Traffic is translated by two NAT devices in a row before reaching the internet."
+  ],
+  "wrong": [
+   "Each host is given two public IP addresses at the same time.",
+   "NAT is combined with DNS so names are rewritten as well.",
+   "NAT is applied to multicast traffic instead of unicast."
+  ],
+  "ex": "Traffic passes through two translations, complicating inbound access."
+ },
+ {
+  "q": "A user plugs a personal router behind the ISP's gateway router. Gaming consoles report \"strict NAT.\"\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Double NAT"
+  ],
+  "wrong": [
+   "APIPA",
+   "DNS failure",
+   "Wrong VLAN"
+  ],
+  "ex": "Two layers of NAT restrict inbound connections."
+ },
+ {
+  "q": "Which of the following is a benefit of using private addressing internally?",
+  "correct": [
+   "It conserves public IPv4 space because private ranges can be reused."
+  ],
+  "wrong": [
+   "It makes every internal host routable across the internet.",
+   "It removes the need for routers between internal subnets.",
+   "It replaces the need for DNS on the internal network."
+  ],
+  "ex": "Private addresses reduce demand for public IPs."
+ },
+ {
+  "q": "Two companies that both use 10.0.0.0/8 merge their networks.\nWhich of the following problems is MOST likely?",
+  "correct": [
+   "Overlapping addresses"
+  ],
+  "wrong": [
+   "Loss of internet access",
+   "DNS TTL errors on clients",
+   "Loopback address conflicts"
+  ],
+  "ex": "Both use the same private space, causing routing conflicts."
+ },
+ {
+  "q": "A network engineer resolves overlapping private ranges after a merger.\nWhich solutions could work? (Choose two.)",
+  "correct": [
+   "Re-address one network",
+   "NAT between networks"
+  ],
+  "wrong": [
+   "Add more DNS servers",
+   "Use longer DHCP leases",
+   "Enable APIPA"
+  ],
+  "ex": "Renumbering or translation resolves overlaps."
+ },
+ {
+  "q": "Which of the following is MOST likely a public IPv4 address?",
+  "correct": [
+   "8.8.8.8"
+  ],
+  "wrong": [
+   "10.10.10.10",
+   "172.16.5.5",
+   "192.168.0.1"
+  ],
+  "ex": "8.8.8.8 is outside RFC 1918 ranges."
+ },
+ {
+  "q": "Which of the following is a private IPv4 address?",
+  "correct": [
+   "172.20.1.1"
+  ],
+  "wrong": [
+   "172.32.1.1",
+   "11.0.0.1",
+   "193.168.1.1"
+  ],
+  "ex": "172.16.0.0–172.31.255.255 is private."
+ },
+ {
+  "q": "A firewall at the internet edge receives packets with a source address of 192.168.10.50 from the ISP side.\nWhich of the following BEST describes these packets?",
+  "correct": [
+   "Spoofed/bogon source"
+  ],
+  "wrong": [
+   "Normal internet traffic",
+   "Valid multicast",
+   "APIPA broadcast"
+  ],
+  "ex": "Private addresses shouldn't arrive from the internet."
+ },
+ {
+  "q": "Which of the following statements BEST describes a bogon address?",
+  "correct": [
+   "It is an address that should never appear as a source on the public internet."
+  ],
+  "wrong": [
+   "It is a valid public address assigned to a company by an RIR.",
+   "It is an IPv6 link-local address used on a single segment.",
+   "It is a DNS record type used to route mail for a domain."
+  ],
+  "ex": "Bogons include private, reserved, and unallocated space."
+ },
+ {
+  "q": "A security engineer writes ingress filters on the internet edge.\nWhich source ranges should be dropped? (Choose two.)",
+  "correct": [
+   "10.0.0.0/8",
+   "192.168.0.0/16"
+  ],
+  "wrong": [
+   "8.8.8.0/24",
+   "1.1.1.0/24",
+   "198.51.100.0/24"
+  ],
+  "ex": "RFC 1918 sources from the internet are spoofed."
+ },
+ {
+  "q": "A cloud VM has a private IP 10.0.1.5 and a public IP 52.10.20.30 shown in the console. The OS shows only 10.0.1.5.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Provider performs 1:1 NAT"
+  ],
+  "wrong": [
+   "The OS is misconfigured",
+   "APIPA was assigned at boot",
+   "DNS is overriding the IP"
+  ],
+  "ex": "Cloud providers map public IPs to private IPs via NAT."
+ },
+ {
+  "q": "Which of the following statements BEST describes how NAT affects end-to-end connectivity?",
+  "correct": [
+   "Outside hosts cannot start connections to inside hosts unless a mapping exists."
+  ],
+  "wrong": [
+   "Inside hosts become easier for any outside host to reach.",
+   "Port numbers are removed from every packet that crosses NAT.",
+   "All traffic that crosses NAT is encrypted automatically."
+  ],
+  "ex": "NAT hides internal hosts, requiring forwarding for inbound connections."
+ },
+ {
+  "q": "A company needs remote access to an internal server at 10.5.5.5 on TCP 8443 through its public IP.\nWhich of the following should be configured on the edge?",
+  "correct": [
+   "Port forwarding (DNAT)"
+  ],
+  "wrong": [
+   "APIPA on the server",
+   "A static ARP entry",
+   "A loopback address on server"
+  ],
+  "ex": "Destination NAT forwards the public port to the internal host."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of RFC 1918?",
+  "correct": [
+   "Defines private IPv4 ranges"
+  ],
+  "wrong": [
+   "Defines DNS record types",
+   "Defines 802.1Q VLAN tags",
+   "Defines IPv6 address prefixes"
+  ],
+  "ex": "RFC 1918 reserves private address blocks."
+ },
+ {
+  "q": "A student lists characteristics of public IP addresses.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Assigned via ISPs/RIRs",
+   "Routable on the internet"
+  ],
+  "wrong": [
+   "Can be freely reused anywhere",
+   "Always start with 10",
+   "Never need routers"
+  ],
+  "ex": "Public IPs come from registries and are internet-routable."
+ },
+ {
+  "q": "An organization needs 30 public IPs for servers in a screened subnet, and the ISP offers a /27 block.\nHow many usable addresses does a /27 provide?",
+  "correct": [
+   "30"
+  ],
+  "wrong": [
+   "32",
+   "62",
+   "14"
+  ],
+  "ex": "2⁵ − 2 = 30."
+ },
+ {
+  "q": "Which of the following describes IPv4 address exhaustion?",
+  "correct": [
+   "Few unallocated public IPv4 addresses remain."
+  ],
+  "wrong": [
+   "Too many private ranges",
+   "Too many VLANs",
+   "DNS running out of names"
+  ],
+  "ex": "The public IPv4 pool is depleted, driving NAT and IPv6."
+ },
+ {
+  "q": "A startup can't obtain public IPv4 space directly from its RIR due to scarcity.\nWhich of the following is the MOST likely option?",
+  "correct": [
+   "Lease from ISP or market"
+  ],
+  "wrong": [
+   "Use 10.0.0.0/8 on the internet",
+   "Use APIPA addresses publicly",
+   "Use 127.0.0.0/8 for servers"
+  ],
+  "ex": "Organizations lease IPs from providers or buy on transfer markets."
+ },
+ {
+  "q": "Which of the following technologies is the long-term solution to IPv4 public address shortages?",
+  "correct": [
+   "IPv6"
+  ],
+  "wrong": [
+   "APIPA",
+   "Class E use",
+   "Larger DHCP scopes"
+  ],
+  "ex": "IPv6 provides vastly more public addresses."
+ },
+ {
+  "q": "A network engineer documents edge addressing.\nWhich items typically use public addresses? (Choose two.)",
+  "correct": [
+   "Internet-facing firewall",
+   "Public web server"
+  ],
+  "wrong": [
+   "Internal network printers",
+   "User workstations on VLAN 10",
+   "Internal file servers"
+  ],
+  "ex": "Internet-facing interfaces need public addresses."
+ },
+ {
+  "q": "A remote worker's laptop gets 10.0.0.12 at home and 10.0.0.12 at the office, and VPN routing breaks.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Overlapping private subnets"
+  ],
+  "wrong": [
+   "APIPA address conflict",
+   "Public IP address conflict",
+   "DNS TTL mismatch on the laptop"
+  ],
+  "ex": "The home and office networks use the same private range."
+ },
+ {
+  "q": "Which of the following describes the inside local address in NAT terminology?",
+  "correct": [
+   "Inside host private IP"
+  ],
+  "wrong": [
+   "Public address of inside host",
+   "Address of the outside host",
+   "The router's loopback address"
+  ],
+  "ex": "Inside local is the host's real internal address."
+ },
+ {
+  "q": "Which of the following describes the inside global address in NAT terminology?",
+  "correct": [
+   "Public IP for inside host"
+  ],
+  "wrong": [
+   "Private IP of inside host",
+   "Outside server's private IP",
+   "Loopback of router"
+  ],
+  "ex": "Inside global is how the inside host appears outside."
+ },
+ {
+  "q": "A router's NAT table shows 192.168.1.10:51000 mapped to 203.0.113.5:61000.\nWhich of the following is 203.0.113.5:61000?",
+  "correct": [
+   "Inside global"
+  ],
+  "wrong": [
+   "Inside local",
+   "Outside local",
+   "Loopback"
+  ],
+  "ex": "The translated public address and port is inside global."
+ },
+ {
+  "q": "A student matches NAT types.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Static NAT – one-to-one",
+   "PAT – many-to-one"
+  ],
+  "wrong": [
+   "PAT – one-to-one only",
+   "Static NAT – many-to-one",
+   "APIPA – one-to-many"
+  ],
+  "ex": "Static NAT is 1:1; PAT shares one IP among many."
+ },
+ {
+  "q": "Which of the following does PAT use to keep track of many inside hosts sharing one public IP?",
+  "correct": [
+   "Port numbers"
+  ],
+  "wrong": [
+   "MAC addresses",
+   "VLAN IDs",
+   "DNS names"
+  ],
+  "ex": "Unique source ports distinguish sessions."
+ },
+ {
+  "q": "Users behind a PAT router can't connect to more sites during peak times, and logs show translation failures.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "The router ran out of available source ports for PAT translations."
+  ],
+  "wrong": [
+   "A DNS server outage",
+   "APIPA addresses",
+   "A duplex mismatch"
+  ],
+  "ex": "Too many sessions can exhaust available ports."
+ },
+ {
+  "q": "Which of the following is MOST likely a private address used for a home router's LAN?",
+  "correct": [
+   "192.168.0.1"
+  ],
+  "wrong": [
+   "192.169.0.1",
+   "172.32.0.1",
+   "11.0.0.1"
+  ],
+  "ex": "192.168.0.0/16 is commonly used for home LANs."
+ },
+ {
+  "q": "An admin adds more public IPs to a NAT pool to reduce port exhaustion.\nWhich of the following does this accomplish? (Choose two.)",
+  "correct": [
+   "More port pairs",
+   "More concurrent sessions"
+  ],
+  "wrong": [
+   "Removes the need for NAT",
+   "Converts the network to IPv6",
+   "Disables PAT on the router"
+  ],
+  "ex": "Each public IP adds ~64,000 ports for translation."
+ },
+ {
+  "q": "A security team wants internal hosts' private addresses hidden from external sites.\nWhich of the following provides this as a side effect?",
+  "correct": [
+   "NAT/PAT"
+  ],
+  "wrong": [
+   "DHCP",
+   "ARP",
+   "Spanning tree"
+  ],
+  "ex": "External sites see only the translated public address."
+ },
+ {
+  "q": "Which of the following addresses would an ISP NOT route across the internet?",
+  "correct": [
+   "172.16.0.1"
+  ],
+  "wrong": [
+   "172.15.0.1",
+   "172.32.0.1",
+   "173.16.0.1"
+  ],
+  "ex": "Only 172.16–172.31 is private."
+ },
+ {
+  "q": "A technician must give a branch office a public IP on its firewall WAN interface, and the ISP assigns 198.51.100.2/30.\nHow many usable host addresses are in this subnet?",
+  "correct": [
+   "2"
+  ],
+  "wrong": [
+   "4",
+   "6",
+   "30"
+  ],
+  "ex": "A /30 has 4 addresses with 2 usable."
+ },
+ {
+  "q": "A network team reviews where NAT is MOST commonly applied.\nWhich locations are typical? (Choose two.)",
+  "correct": [
+   "Internet edge firewall",
+   "Home router"
+  ],
+  "wrong": [
+   "Access switch ports",
+   "Internal DNS server",
+   "DHCP relay agent on VLAN"
+  ],
+  "ex": "NAT is typically at the boundary to the internet."
+ },
+ {
+  "q": "A small business owner asks why the office's printers and PCs use addresses like 192.168.10.x while the website host gave them 203.0.113.80 for their web server.\nWhich of the following is the BEST explanation?",
+  "correct": [
+   "One private, one public"
+  ],
+  "wrong": [
+   "Both are private addresses",
+   "Both are public addresses",
+   "192.168 is a Class A range"
+  ],
+  "ex": "192.168.0.0/16 is private for internal use; 203.0.113.80 is a public address."
+ },
+ {
+  "q": "A technician audits a firewall's addressing.\nWhich of the following addresses are private? (Choose two.)",
+  "correct": [
+   "10.200.1.1",
+   "172.31.255.1"
+  ],
+  "wrong": [
+   "172.32.0.1",
+   "192.169.10.1",
+   "11.10.10.1"
+  ],
+  "ex": "10/8 and 172.16/12 (through 172.31) are private."
+ }
+]

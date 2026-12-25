@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a router subinterface?",
+  "correct": [
+   "It is a logical interface created on one physical port, often per VLAN."
+  ],
+  "wrong": [
+   "It is a second physical Ethernet port added to the router.",
+   "It is the console port used for local router management.",
+   "It is a loopback interface used as the router ID."
+  ],
+  "ex": "Subinterfaces divide one physical interface into multiple logical interfaces."
+ },
+ {
+  "q": "Which of the following designs uses subinterfaces to route between VLANs over one physical link?",
+  "correct": [
+   "Router on a stick"
+  ],
+  "wrong": [
+   "Collapsed core with SVIs only",
+   "Spine-and-leaf with VXLAN",
+   "Hub-and-spoke DMVPN design"
+  ],
+  "ex": "Router-on-a-stick uses one trunk link with a subinterface per VLAN."
+ },
+ {
+  "q": "A small office has a Layer 2 switch with VLANs 10, 20, and 30 and a router with one free Ethernet port. Hosts in each VLAN must communicate.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Router on a stick"
+  ],
+  "wrong": [
+   "Three separate switches",
+   "One flat VLAN for all",
+   "Static ARP on all hosts"
+  ],
+  "ex": "A trunk to the router with subinterfaces routes between VLANs."
+ },
+ {
+  "q": "Which of the following Cisco commands creates subinterface 10 on G0/0?",
+  "correct": [
+   "interface g0/0.10"
+  ],
+  "wrong": [
+   "interface vlan 10",
+   "subinterface g0/0 10",
+   "vlan 10 g0/0"
+  ],
+  "ex": "The dot notation creates a subinterface."
+ },
+ {
+  "q": "Which of the following commands assigns VLAN 20 tagging to a router subinterface?",
+  "correct": [
+   "encapsulation dot1q 20"
+  ],
+  "wrong": [
+   "switchport access vlan 20",
+   "vlan 20 name tag",
+   "ip helper-address 20"
+  ],
+  "ex": "The subinterface must be told which 802.1Q VLAN it handles."
+ },
+ {
+  "q": "A network engineer configures router-on-a-stick for VLAN 30.\nWhich of the following are required on the subinterface? (Choose two.)",
+  "correct": [
+   "encapsulation dot1q 30",
+   "IP address for VLAN 30"
+  ],
+  "wrong": [
+   "switchport mode access",
+   "spanning-tree portfast",
+   "channel-group 30"
+  ],
+  "ex": "Each subinterface needs the VLAN tag and a gateway IP."
+ },
+ {
+  "q": "Which switch port mode is required on the link connecting to a router-on-a-stick?",
+  "correct": [
+   "Trunk"
+  ],
+  "wrong": [
+   "Access",
+   "Voice",
+   "Monitor"
+  ],
+  "ex": "The link must carry multiple tagged VLANs."
+ },
+ {
+  "q": "Router-on-a-stick is configured, but hosts in all VLANs can't reach their gateways. The switch port to the router is in access mode for VLAN 1.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Set the port to trunk"
+  ],
+  "wrong": [
+   "Shorten the DHCP lease",
+   "Add a second VLAN 1",
+   "Enable PortFast on it"
+  ],
+  "ex": "Tagged traffic requires a trunk."
+ },
+ {
+  "q": "Hosts in VLAN 20 can't reach their gateway, while VLAN 10 works. The router subinterface for VLAN 20 uses \"encapsulation dot1q 21.\"\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Wrong VLAN tag"
+  ],
+  "wrong": [
+   "Wrong DNS server",
+   "Duplex mismatch",
+   "STP blocking"
+  ],
+  "ex": "The subinterface tag must match the VLAN."
+ },
+ {
+  "q": "Which of the following is the default gateway for hosts in a router-on-a-stick VLAN?",
+  "correct": [
+   "The subinterface IP"
+  ],
+  "wrong": [
+   "The switch IP",
+   "The trunk MAC",
+   "The physical IP"
+  ],
+  "ex": "Each VLAN's gateway is its subinterface address."
+ },
+ {
+  "q": "A student compares router-on-a-stick and Layer 3 switch SVIs.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "ROAS shares one link",
+   "SVIs route in hardware"
+  ],
+  "wrong": [
+   "ROAS needs no trunk link",
+   "SVIs require an external router",
+   "ROAS scales best for large sites"
+  ],
+  "ex": "ROAS concentrates all inter-VLAN traffic on one link; L3 switches route at wire speed."
+ },
+ {
+  "q": "A router-on-a-stick link is saturated because all inter-VLAN traffic crosses it twice.\nWhich of the following is the BEST long-term improvement?",
+  "correct": [
+   "Use L3 switch SVIs"
+  ],
+  "wrong": [
+   "Add more subinterfaces",
+   "Lower VLAN count",
+   "Use hubs"
+  ],
+  "ex": "Routing on a Layer 3 switch removes the single-link bottleneck."
+ },
+ {
+  "q": "Which of the following describes the \"native VLAN\" on a router subinterface?",
+  "correct": [
+   "The VLAN for untagged frames"
+  ],
+  "wrong": [
+   "The voice VLAN",
+   "The guest VLAN",
+   "The jumbo VLAN"
+  ],
+  "ex": "Native VLAN traffic is sent untagged."
+ },
+ {
+  "q": "Which of the following commands marks a subinterface as the native VLAN?",
+  "correct": [
+   "encapsulation dot1q 99 native"
+  ],
+  "wrong": [
+   "switchport trunk native vlan 99",
+   "vlan 99 native untagged",
+   "ip native-vlan 99 on g0/0"
+  ],
+  "ex": "The native keyword makes that subinterface handle untagged frames."
+ },
+ {
+  "q": "The switch trunk uses native VLAN 99, but the router's subinterfaces expect native VLAN 1.\nWhich of the following problems can occur?",
+  "correct": [
+   "Untagged traffic is sent to the wrong VLAN."
+  ],
+  "wrong": [
+   "Tagged VLAN 10 frames are dropped",
+   "The trunk goes err-disabled",
+   "DHCP fails everywhere"
+  ],
+  "ex": "Native VLAN mismatches send untagged frames to the wrong VLAN."
+ },
+ {
+  "q": "Which of the following other uses do subinterfaces commonly support?",
+  "correct": [
+   "Several separate circuits or services can be delivered over one physical port."
+  ],
+  "wrong": [
+   "Several wireless SSIDs can be broadcast from one router port.",
+   "PoE can be delivered to several devices from one router port.",
+   "Copper links can be converted to fiber on one router port."
+  ],
+  "ex": "Subinterfaces separate logical connections such as multiple VLAN handoffs or virtual circuits."
+ },
+ {
+  "q": "An ISP delivers internet on VLAN 100 and an MPLS service on VLAN 200 over the same fiber to a customer router.\nWhich of the following should be configured on the router?",
+  "correct": [
+   "Two tagged subinterfaces"
+  ],
+  "wrong": [
+   "Two physical ports",
+   "One access port",
+   "A single SVI"
+  ],
+  "ex": "Subinterfaces separate services by VLAN tag on one port."
+ },
+ {
+  "q": "Which of the following statements BEST describes how the physical interface state affects its subinterfaces?",
+  "correct": [
+   "If the parent physical interface goes down, every subinterface goes down too."
+  ],
+  "wrong": [
+   "The subinterfaces stay up even when the physical port goes down.",
+   "Only the subinterface for VLAN 1 goes down with the physical port.",
+   "Each subinterface has its own cable, so it is unaffected."
+  ],
+  "ex": "Subinterfaces depend on the parent interface."
+ },
+ {
+  "q": "A technician troubleshoots a router-on-a-stick setup.\nWhich of the following should be checked? (Choose two.)",
+  "correct": [
+   "Trunk allowed VLANs",
+   "Subinterface tags"
+  ],
+  "wrong": [
+   "Host DNS suffix settings",
+   "Router OSPF hello timers",
+   "Switch PoE power budget"
+  ],
+  "ex": "VLANs must be allowed on the trunk and tagged correctly."
+ },
+ {
+  "q": "VLAN 40 hosts can't reach their gateway. The router subinterface is correct, but the switch trunk shows \"allowed vlan 10,20,30.\"\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Allow VLAN 40 on trunk"
+  ],
+  "wrong": [
+   "Change native VLAN to 40",
+   "Enable PortFast on the trunk",
+   "Disable STP on the trunk"
+  ],
+  "ex": "The trunk must permit the VLAN."
+ },
+ {
+  "q": "Which of the following commands verifies subinterface IPs and status on a Cisco router?",
+  "correct": [
+   "show ip interface brief"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show mac address-table",
+   "show spanning-tree summary"
+  ],
+  "ex": "It lists interfaces, IPs and up/down status."
+ },
+ {
+  "q": "Which of the following does a router use to determine which subinterface receives a tagged frame?",
+  "correct": [
+   "802.1Q VLAN ID"
+  ],
+  "wrong": [
+   "Source MAC address",
+   "Destination port",
+   "IP TTL value"
+  ],
+  "ex": "The VLAN tag maps the frame to a subinterface."
+ },
+ {
+  "q": "A router-on-a-stick has subinterfaces for VLANs 10 and 20. A host in VLAN 10 pings a host in VLAN 20.\nHow many times does the traffic cross the trunk?",
+  "correct": [
+   "Twice, once in and once out"
+  ],
+  "wrong": [
+   "Once only",
+   "Never",
+   "Three times"
+  ],
+  "ex": "Traffic goes up to the router and back down the same link."
+ },
+ {
+  "q": "Which of the following is a benefit of router-on-a-stick?",
+  "correct": [
+   "Inter-VLAN routing needs only one physical router port and a trunk."
+  ],
+  "wrong": [
+   "It provides the highest possible throughput for routed traffic.",
+   "It removes the need for any trunk link to the switch.",
+   "It removes the need to assign IP addresses to each VLAN."
+  ],
+  "ex": "It saves physical interfaces."
+ },
+ {
+  "q": "Which of the following is a drawback of router-on-a-stick?",
+  "correct": [
+   "The single link is a bottleneck"
+  ],
+  "wrong": [
+   "Needs many router ports",
+   "Cannot route VLANs",
+   "Needs fiber"
+  ],
+  "ex": "All inter-VLAN traffic shares one link."
+ },
+ {
+  "q": "A network engineer lists components of a router-on-a-stick design.\nWhich components are required? (Choose two.)",
+  "correct": [
+   "802.1Q trunk",
+   "Subinterface per VLAN"
+  ],
+  "wrong": [
+   "Separate cable for each VLAN",
+   "A hub between the devices",
+   "A VXLAN tunnel to the switch"
+  ],
+  "ex": "A trunk and per-VLAN subinterfaces are needed."
+ },
+ {
+  "q": "An admin wants DHCP to work for VLAN 30 hosts in a router-on-a-stick setup with a central DHCP server.\nWhere should the ip helper-address be configured?",
+  "correct": [
+   "On subinterface .30"
+  ],
+  "wrong": [
+   "On the physical port",
+   "On the switch",
+   "On the DHCP server"
+  ],
+  "ex": "Each VLAN's gateway subinterface relays DHCP."
+ },
+ {
+  "q": "Which of the following firewall features is similar to subinterfaces?",
+  "correct": [
+   "VLAN-tagged interfaces"
+  ],
+  "wrong": [
+   "NAT pools",
+   "URL filters",
+   "IPS signatures"
+  ],
+  "ex": "Firewalls also create logical interfaces per VLAN."
+ },
+ {
+  "q": "A firewall has one physical inside port but must enforce policy between user, server, and guest VLANs.\nWhich of the following is BEST?",
+  "correct": [
+   "Firewall VLAN subinterfaces"
+  ],
+  "wrong": [
+   "One flat inside network",
+   "Three unmanaged switches",
+   "Disable VLANs on the switch"
+  ],
+  "ex": "Logical interfaces let the firewall act as gateway for each VLAN."
+ },
+ {
+  "q": "Which of the following numbering conventions is common for subinterfaces?",
+  "correct": [
+   "Match subinterface to VLAN"
+  ],
+  "wrong": [
+   "Random subinterface numbers",
+   "Match only the IP's last octet",
+   "Match the MAC address value"
+  ],
+  "ex": "Matching numbers (e.g., .10 for VLAN 10) simplifies management."
+ },
+ {
+  "q": "An engineer configured g0/0.10 with \"encapsulation dot1q 20.\" Troubleshooting is confusing.\nWhich of the following BEST practice was ignored?",
+  "correct": [
+   "Match number to VLAN"
+  ],
+  "wrong": [
+   "Use the same native VLAN",
+   "Use only one subinterface",
+   "Use access mode on the switch"
+  ],
+  "ex": "Matching the subinterface number to the VLAN avoids confusion."
+ },
+ {
+  "q": "A student lists facts about subinterfaces.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Share one physical port",
+   "Each has its own IP"
+  ],
+  "wrong": [
+   "Each needs its own cable",
+   "They can't use VLAN tags",
+   "They replace trunks"
+  ],
+  "ex": "Subinterfaces are logical interfaces with separate addressing."
+ },
+ {
+  "q": "Which of the following statements BEST describes a Layer 3 switch alternative to subinterfaces?",
+  "correct": [
+   "The switch routes between VLANs using one SVI configured for each VLAN."
+  ],
+  "wrong": [
+   "The switch uses one access port for each VLAN to reach the router.",
+   "The switch uses a separate hub for each VLAN to share traffic.",
+   "The switch uses a separate DNS zone for each VLAN."
+  ],
+  "ex": "Switch virtual interfaces provide VLAN gateways."
+ },
+ {
+  "q": "A router-on-a-stick physical interface is shut down for maintenance.\nWhich of the following will occur?",
+  "correct": [
+   "All VLANs lose gateway"
+  ],
+  "wrong": [
+   "Only VLAN 1 is affected",
+   "No impact to any VLAN",
+   "DHCP keeps routing traffic"
+  ],
+  "ex": "All subinterfaces go down with the parent."
+ },
+ {
+  "q": "Which of the following statements BEST describes the MTU consideration for 802.1Q tagged subinterfaces?",
+  "correct": [
+   "The 802.1Q tag adds 4 bytes to each Ethernet frame on the link."
+  ],
+  "wrong": [
+   "The 802.1Q tag removes 4 bytes from each frame on the link.",
+   "The 802.1Q tag adds 50 bytes of overhead to each frame.",
+   "The 802.1Q tag causes no change at all to the frame size."
+  ],
+  "ex": "The 802.1Q tag adds 4 bytes to the Ethernet frame."
+ },
+ {
+  "q": "A switch trunk to a router uses ISL on old equipment, while the router subinterfaces use dot1q.\nWhich of the following will happen?",
+  "correct": [
+   "An encapsulation mismatch"
+  ],
+  "wrong": [
+   "Routing works normally",
+   "The link speed doubles",
+   "DHCP stops"
+  ],
+  "ex": "Both ends must use the same trunk encapsulation."
+ },
+ {
+  "q": "A network technician verifies a working router-on-a-stick.\nWhich results indicate success? (Choose two.)",
+  "correct": [
+   "Hosts ping own gateway",
+   "Inter-VLAN ping works"
+  ],
+  "wrong": [
+   "Trunk shows access mode",
+   "Subinterfaces admin down",
+   "Native mismatch logged"
+  ],
+  "ex": "Gateway and inter-VLAN reachability confirm the design."
+ },
+ {
+  "q": "Which of the following is NOT configured on a router subinterface?",
+  "correct": [
+   "switchport mode trunk"
+  ],
+  "wrong": [
+   "encapsulation dot1q 10",
+   "ip address 10.1.10.1/24",
+   "ip helper-address 10.0.0.5"
+  ],
+  "ex": "switchport commands apply to switch ports, not router subinterfaces."
+ },
+ {
+  "q": "An engineer uses subinterfaces to connect to several customers over one physical port, each customer in its own VLAN.\nWhich benefit does this provide?",
+  "correct": [
+   "Logical separation per customer"
+  ],
+  "wrong": [
+   "Physical isolation per customer",
+   "Encryption per customer",
+   "PoE per customer"
+  ],
+  "ex": "Each customer gets its own logical interface."
+ },
+ {
+  "q": "Which of the following does the \"native\" keyword on a subinterface affect?",
+  "correct": [
+   "Untagged frames"
+  ],
+  "wrong": [
+   "Voice frames",
+   "Jumbo frames",
+   "Broadcasts"
+  ],
+  "ex": "Native handles untagged traffic."
+ },
+ {
+  "q": "Hosts in VLAN 10 can ping the router subinterface, but not hosts in VLAN 20. VLAN 20 hosts use a gateway of 192.168.21.1, while the subinterface is 192.168.20.1.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Wrong gateway on VLAN 20"
+  ],
+  "wrong": [
+   "Wrong trunk mode on switch",
+   "Wrong VLAN 10 dot1q tag",
+   "Router is powered down"
+  ],
+  "ex": "VLAN 20 hosts must use the subinterface IP as gateway."
+ },
+ {
+  "q": "An admin chooses between router-on-a-stick and an L3 switch for a growing school.\nWhich factors favor an L3 switch? (Choose two.)",
+  "correct": [
+   "Heavy inter-VLAN traffic",
+   "Many VLANs"
+  ],
+  "wrong": [
+   "A very small office",
+   "Only one VLAN in use",
+   "No budget for new switches"
+  ],
+  "ex": "Busy multi-VLAN networks benefit from hardware routing."
+ },
+ {
+  "q": "Which of the following statements BEST describes 802.1Q?",
+  "correct": [
+   "802.1Q is the IEEE standard for tagging Ethernet frames with VLAN IDs."
+  ],
+  "wrong": [
+   "802.1Q is the IEEE standard for wireless network security.",
+   "802.1Q is the IEEE standard for delivering power over Ethernet.",
+   "802.1Q is the IEEE standard for single-mode fiber optics."
+  ],
+  "ex": "802.1Q defines VLAN tags on trunks."
+ },
+ {
+  "q": "After adding a subinterface for VLAN 50, it shows \"up/down.\" The parent interface is up.\nWhich of the following should be checked?",
+  "correct": [
+   "Trunk carries VLAN 50"
+  ],
+  "wrong": [
+   "Native VLAN on the router",
+   "IP helper on the subinterface",
+   "OSPF on the subinterface"
+  ],
+  "ex": "Without VLAN 50 on the trunk, the subinterface may not function."
+ },
+ {
+  "q": "Which of the following commands removes subinterface g0/0.30?",
+  "correct": [
+   "no interface g0/0.30"
+  ],
+  "wrong": [
+   "delete vlan 30",
+   "shutdown vlan 30",
+   "no switchport"
+  ],
+  "ex": "The no form removes the logical interface."
+ },
+ {
+  "q": "A firewall admin configures VLAN subinterfaces on an inside port.\nWhich settings are needed per subinterface? (Choose two.)",
+  "correct": [
+   "VLAN ID",
+   "Zone and IP"
+  ],
+  "wrong": [
+   "PoE class for the port",
+   "Fiber type on the port",
+   "Duplex for each VLAN"
+  ],
+  "ex": "Each logical interface needs a VLAN and addressing/zone."
+ },
+ {
+  "q": "A technician inherits a branch where a single router port carries VLANs 10, 20, and 99 to the switch. VLAN 99 traffic arrives untagged.\nWhich of the following is MOST likely configured on the router?",
+  "correct": [
+   "g0/0.99 dot1q 99 native"
+  ],
+  "wrong": [
+   "g0/0 in access mode for VLAN 99",
+   "Three physical router ports",
+   "No subinterfaces configured"
+  ],
+  "ex": "The native subinterface handles untagged VLAN 99 frames."
+ },
+ {
+  "q": "Which of the following is MOST closely related to subinterfaces in the N10-009 objectives?",
+  "correct": [
+   "Routing (2.1)"
+  ],
+  "wrong": [
+   "Wireless technologies (2.3)",
+   "Physical installations (2.4)",
+   "DR concepts (3.3)"
+  ],
+  "ex": "Subinterfaces appear under 2.1 routing technologies."
+ },
+ {
+  "q": "A technician must add a new guest VLAN 60 to an office that uses router-on-a-stick.\nWhich of the following must be added? (Choose two.)",
+  "correct": [
+   "Subinterface .60",
+   "VLAN 60 on trunk"
+  ],
+  "wrong": [
+   "Second router port for 60",
+   "New cable to the router",
+   "VXLAN tunnel for VLAN 60"
+  ],
+  "ex": "A new tagged subinterface and trunk permission are needed."
+ },
+ {
+  "q": "A help desk technician notices that users in VLAN 10 and VLAN 20 can each reach their own gateway on the router, but traffic between the VLANs is slow during busy hours. The router has one 1 Gbps link to the switch.\nWhich of the following BEST explains the slowdown?",
+  "correct": [
+   "One-link bottleneck"
+  ],
+  "wrong": [
+   "Native VLAN mismatch",
+   "Wrong dot1q tags",
+   "Missing default route"
+  ],
+  "ex": "All inter-VLAN traffic crosses the one router-on-a-stick link twice."
+ }
+]
