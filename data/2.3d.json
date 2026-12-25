@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following wireless network types uses access points to connect clients to a wired network?",
+  "correct": [
+   "Infrastructure"
+  ],
+  "wrong": [
+   "Ad hoc",
+   "Point-to-point",
+   "Mesh only"
+  ],
+  "ex": "Infrastructure mode clients associate with an AP."
+ },
+ {
+  "q": "Which of the following wireless network types connects devices directly without an AP?",
+  "correct": [
+   "Ad hoc mode, where devices connect directly to each other"
+  ],
+  "wrong": [
+   "Infrastructure mode, where clients join through a controller-managed AP",
+   "Mesh mode, where every AP relays traffic to a root AP",
+   "Point-to-point mode, where two dishes link remote sites"
+  ],
+  "ex": "Ad hoc (IBSS) networks are peer-to-peer."
+ },
+ {
+  "q": "Which of the following wireless network types has APs relay traffic wirelessly between each other?",
+  "correct": [
+   "Mesh"
+  ],
+  "wrong": [
+   "Ad hoc",
+   "Infrastructure",
+   "Point-to-point"
+  ],
+  "ex": "Mesh APs forward traffic over wireless backhaul."
+ },
+ {
+  "q": "Which of the following wireless network types links two sites with directional antennas?",
+  "correct": [
+   "Point to point"
+  ],
+  "wrong": [
+   "Ad hoc",
+   "Infrastructure",
+   "Mesh"
+  ],
+  "ex": "PtP links connect two locations, often across a distance."
+ },
+ {
+  "q": "Two buildings 800 m apart need network connectivity, and trenching fiber is too expensive.\nWhich of the following wireless solutions is BEST?",
+  "correct": [
+   "Point-to-point bridge"
+  ],
+  "wrong": [
+   "Ad hoc laptops in both",
+   "Indoor mesh APs only",
+   "Bluetooth tethering"
+  ],
+  "ex": "A directional PtP bridge links the buildings."
+ },
+ {
+  "q": "An outdoor event in a park needs Wi-Fi coverage across a wide area with power available only at a few poles and no cabling between them.\nWhich of the following is BEST?",
+  "correct": [
+   "A wireless mesh"
+  ],
+  "wrong": [
+   "An ad hoc network",
+   "One AP at max power",
+   "A wired backbone"
+  ],
+  "ex": "Mesh APs need only power and relay data wirelessly."
+ },
+ {
+  "q": "A student compares wireless network types.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Infrastructure uses APs",
+   "Ad hoc needs no AP"
+  ],
+  "wrong": [
+   "Ad hoc needs a controller",
+   "Mesh requires cabling to all",
+   "PtP serves many clients"
+  ],
+  "ex": "Infrastructure uses APs; ad hoc is peer-to-peer."
+ },
+ {
+  "q": "Which of the following is a limitation of ad hoc networks?",
+  "correct": [
+   "Poor scalability and no central management"
+  ],
+  "wrong": [
+   "Needs controllers",
+   "Needs fiber",
+   "Outdoor only"
+  ],
+  "ex": "Ad hoc networks lack central management and scale poorly."
+ },
+ {
+  "q": "Two field technicians need to share a file between laptops at a remote site with no infrastructure.\nWhich of the following is the QUICKEST option?",
+  "correct": [
+   "Ad hoc/Wi-Fi Direct"
+  ],
+  "wrong": [
+   "Deploy a mesh network",
+   "Install a PtP bridge",
+   "Set up a WLAN controller"
+  ],
+  "ex": "Direct peer-to-peer links require no AP."
+ },
+ {
+  "q": "Which of the following does a mesh network need at minimum to reach the wired network?",
+  "correct": [
+   "One wired root AP"
+  ],
+  "wrong": [
+   "Every AP cabled",
+   "No wired AP at all",
+   "A satellite uplink"
+  ],
+  "ex": "Root (portal) APs connect the mesh to the LAN."
+ },
+ {
+  "q": "A mesh network has one root AP. Users farthest from it experience slow speeds.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Multiple wireless hops"
+  ],
+  "wrong": [
+   "Too many SSIDs on the root",
+   "WPA3 encryption overhead",
+   "Band steering on far APs"
+  ],
+  "ex": "Each hop shares airtime and reduces throughput."
+ },
+ {
+  "q": "A mesh deployment's throughput drops at distant APs.\nWhich of the following is the BEST improvement?",
+  "correct": [
+   "Add wired root APs"
+  ],
+  "wrong": [
+   "Increase SSID count",
+   "Lower channel width to 5 MHz",
+   "Disable encryption"
+  ],
+  "ex": "More wired portals reduce hop counts."
+ },
+ {
+  "q": "A network engineer designs a point-to-point wireless link.\nWhich of the following are required? (Choose two.)",
+  "correct": [
+   "Line of sight",
+   "Directional antennas"
+  ],
+  "wrong": [
+   "Omni antennas on both",
+   "Ad hoc mode",
+   "Captive portal"
+  ],
+  "ex": "PtP links need clear line of sight and focused antennas."
+ },
+ {
+  "q": "Which of the following statements BEST describes the Fresnel zone for point-to-point links?",
+  "correct": [
+   "It is the oval-shaped area around the line of sight that must stay mostly clear."
+  ],
+  "wrong": [
+   "It is the area that is protected by the link's WPA encryption key.",
+   "It is the range of channels the link is allowed to use legally.",
+   "It is the distance at which the antennas lose all signal."
+  ],
+  "ex": "Obstructions in the Fresnel zone degrade signal."
+ },
+ {
+  "q": "A PtP link works in winter but degrades in summer when trees grow leaves.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Leaves are blocking the Fresnel zone of the link."
+  ],
+  "wrong": [
+   "Seasonal DFS radar",
+   "A DHCP failure",
+   "A wrong SSID"
+  ],
+  "ex": "Foliage blocks the clearance zone."
+ },
+ {
+  "q": "Which of the following statements BEST describes a point-to-multipoint wireless link?",
+  "correct": [
+   "One central site communicates wirelessly with several remote sites."
+  ],
+  "wrong": [
+   "Exactly two sites are linked by one pair of directional antennas.",
+   "Client devices connect to each other without an access point.",
+   "Access points connect to each other through a mesh backhaul."
+  ],
+  "ex": "A central antenna serves several remote sites."
+ },
+ {
+  "q": "A campus wants to connect four remote buildings to a central tower using wireless.\nWhich design is BEST?",
+  "correct": [
+   "Point to multipoint"
+  ],
+  "wrong": [
+   "Ad hoc network per building",
+   "One single PtP link",
+   "Bluetooth mesh network"
+  ],
+  "ex": "One central radio serves multiple remotes."
+ },
+ {
+  "q": "Which of the following is the MOST common wireless network type in offices?",
+  "correct": [
+   "Infrastructure mode, with clients connecting through APs"
+  ],
+  "wrong": [
+   "Ad hoc mode, with laptops connecting directly to each other",
+   "Point-to-point bridging between two separate office buildings",
+   "IBSS mode, where no access points are used at all"
+  ],
+  "ex": "Offices use APs connected to the LAN."
+ },
+ {
+  "q": "A technician lists characteristics of infrastructure mode.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Clients join APs",
+   "Supports roaming"
+  ],
+  "wrong": [
+   "No AP is required",
+   "Only two devices connect",
+   "Requires line of sight"
+  ],
+  "ex": "Infrastructure mode uses APs and supports roaming."
+ },
+ {
+  "q": "Which of the following describes Wi-Fi Direct?",
+  "correct": [
+   "Device-to-device Wi-Fi"
+  ],
+  "wrong": [
+   "AP mesh backhaul",
+   "Cellular tethering",
+   "Wired bridging"
+  ],
+  "ex": "Wi-Fi Direct connects devices without a traditional AP."
+ },
+ {
+  "q": "A security team finds employees creating ad hoc networks between laptops in the office.\nWhich of the following is the GREATEST risk?",
+  "correct": [
+   "Unmanaged, uncontrolled links"
+  ],
+  "wrong": [
+   "Faster Wi-Fi",
+   "Better roaming",
+   "Stronger signals"
+  ],
+  "ex": "Ad hoc links bypass security controls."
+ },
+ {
+  "q": "Which of the following BEST describes a mesh \"portal\" or root AP?",
+  "correct": [
+   "A mesh AP that has a wired uplink"
+  ],
+  "wrong": [
+   "A dual-radio client",
+   "An AP with no uplink",
+   "A cloud controller"
+  ],
+  "ex": "Root APs bridge the mesh to the wired network."
+ },
+ {
+  "q": "A mesh AP loses its wireless link to its parent but finds another neighbor AP.\nWhich mesh benefit does this demonstrate?",
+  "correct": [
+   "Self-healing paths"
+  ],
+  "wrong": [
+   "Static routing",
+   "Faster DHCP",
+   "Hidden SSIDs"
+  ],
+  "ex": "Mesh networks reroute around failures."
+ },
+ {
+  "q": "Which of the following is MOST likely a drawback of mesh networks?",
+  "correct": [
+   "Throughput loss per hop"
+  ],
+  "wrong": [
+   "No redundancy",
+   "Requires cabling everywhere",
+   "No roaming"
+  ],
+  "ex": "Each wireless hop reduces available bandwidth."
+ },
+ {
+  "q": "A school must cover a historic building where new cabling is forbidden.\nWhich approaches could work? (Choose two.)",
+  "correct": [
+   "Mesh APs",
+   "Existing PoE paths"
+  ],
+  "wrong": [
+   "Ad hoc laptops in each room",
+   "One AP at maximum power",
+   "New fiber to each room"
+  ],
+  "ex": "Mesh avoids new cabling; existing paths can help."
+ },
+ {
+  "q": "Which of the following statements BEST describes a wireless bridge?",
+  "correct": [
+   "It links two wired networks together over a wireless connection."
+  ],
+  "wrong": [
+   "It connects a single wireless client to one access point.",
+   "It filters wireless clients by their MAC addresses.",
+   "It encrypts DNS traffic between two separate buildings."
+  ],
+  "ex": "Bridges join separate LAN segments wirelessly."
+ },
+ {
+  "q": "A warehouse needs a wired security camera in a detached shed 100 m away with no cable path.\nWhich of the following is BEST?",
+  "correct": [
+   "Wireless bridge pair"
+  ],
+  "wrong": [
+   "Ad hoc link to the camera",
+   "A longer Cat 6 patch cable",
+   "A Bluetooth adapter on camera"
+  ],
+  "ex": "A PtP bridge carries Ethernet to the shed."
+ },
+ {
+  "q": "Which of the following does \"infrastructure mode\" require?",
+  "correct": [
+   "Access point"
+  ],
+  "wrong": [
+   "Mesh backhaul",
+   "Directional antenna",
+   "Satellite link"
+  ],
+  "ex": "Infrastructure mode needs an AP."
+ },
+ {
+  "q": "A student matches network types to uses.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "PtP – between buildings",
+   "Mesh – no-cable area"
+  ],
+  "wrong": [
+   "Ad hoc – campus Wi-Fi",
+   "PtP – office clients",
+   "Mesh – single laptop pair"
+  ],
+  "ex": "PtP links sites; mesh extends coverage without cables."
+ },
+ {
+  "q": "A long-range PtP link must carry heavy traffic between two buildings.\nWhich antenna type is MOST appropriate?",
+  "correct": [
+   "Parabolic dish"
+  ],
+  "wrong": [
+   "Omnidirectional",
+   "Dipole",
+   "Internal laptop antenna"
+  ],
+  "ex": "High-gain dishes focus energy for distance."
+ },
+ {
+  "q": "Which of the following is MOST important when aligning a PtP link?",
+  "correct": [
+   "Antenna alignment and RSSI"
+  ],
+  "wrong": [
+   "SSID length",
+   "DHCP scope",
+   "Beacon interval"
+  ],
+  "ex": "Precise alignment maximizes signal."
+ },
+ {
+  "q": "Wind moves a PtP antenna mount, and the link drops intermittently.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Realign the mount"
+  ],
+  "wrong": [
+   "Change the bridge SSID",
+   "Lower the DHCP lease",
+   "Switch to ad hoc mode"
+  ],
+  "ex": "Stable mounts maintain alignment."
+ },
+ {
+  "q": "Which of the following wireless types typically uses IBSS?",
+  "correct": [
+   "Ad hoc"
+  ],
+  "wrong": [
+   "Infrastructure",
+   "Mesh",
+   "PtMP"
+  ],
+  "ex": "IBSS is independent (ad hoc)."
+ },
+ {
+  "q": "A network engineer chooses between mesh and wired APs.\nWhich factors favor wired APs? (Choose two.)",
+  "correct": [
+   "High throughput",
+   "Cabling available"
+  ],
+  "wrong": [
+   "No cabling is possible",
+   "A temporary outdoor event",
+   "Rapid deployment needed"
+  ],
+  "ex": "Wired backhaul provides best performance when available."
+ },
+ {
+  "q": "A temporary disaster-relief site needs Wi-Fi within hours.\nWhich of the following is BEST?",
+  "correct": [
+   "Portable mesh kit"
+  ],
+  "wrong": [
+   "Trench fiber",
+   "Pull Cat 6a",
+   "Install a controller rack"
+  ],
+  "ex": "Mesh deploys quickly with only power."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to disable ad hoc mode on corporate laptops?",
+  "correct": [
+   "To block unmanaged links"
+  ],
+  "wrong": [
+   "Faster laptop Wi-Fi",
+   "Better roaming",
+   "Stronger signal"
+  ],
+  "ex": "Policy blocks peer networks that bypass controls."
+ },
+ {
+  "q": "An engineer compares PtP and PtMP for connecting a single remote office.\nWhich is MOST appropriate?",
+  "correct": [
+   "Point to point"
+  ],
+  "wrong": [
+   "Point to multipoint",
+   "Ad hoc",
+   "Mesh with clients"
+  ],
+  "ex": "One remote site needs a single link."
+ },
+ {
+  "q": "Which of the following statements BEST describes backhaul in mesh networks?",
+  "correct": [
+   "Backhaul is the wireless link mesh APs use to carry traffic toward the root AP."
+  ],
+  "wrong": [
+   "Backhaul is the connection between each client and its access point.",
+   "Backhaul is the guest traffic that passes through a captive portal.",
+   "Backhaul is the management traffic sent to the cloud controller."
+  ],
+  "ex": "Backhaul carries traffic between mesh nodes."
+ },
+ {
+  "q": "A mesh AP uses one radio for clients and another radio for backhaul.\nWhich benefit does this provide?",
+  "correct": [
+   "Less airtime contention"
+  ],
+  "wrong": [
+   "More SSIDs per radio",
+   "Stronger WPA encryption",
+   "Fewer channels needed"
+  ],
+  "ex": "Dedicated backhaul radios avoid sharing airtime with clients."
+ },
+ {
+  "q": "A technician troubleshoots a PtP link with low throughput.\nWhich should be checked? (Choose two.)",
+  "correct": [
+   "Line of sight",
+   "Antenna alignment"
+  ],
+  "wrong": [
+   "Client DNS settings",
+   "Client web browsers",
+   "Captive portal pages"
+  ],
+  "ex": "Physical path and alignment affect PtP links."
+ },
+ {
+  "q": "Which of the following statements BEST describes a client bridge or workgroup bridge?",
+  "correct": [
+   "It connects wired-only equipment to a Wi-Fi network as a wireless client."
+  ],
+  "wrong": [
+   "It is an access point that serves many wireless clients at once.",
+   "It is a managed wired switch used in wiring closets.",
+   "It is a router that performs NAT for wireless clients."
+  ],
+  "ex": "It lets wired devices join the WLAN."
+ },
+ {
+  "q": "A lab instrument has only an Ethernet port but must connect over Wi-Fi.\nWhich device is BEST?",
+  "correct": [
+   "Client bridge"
+  ],
+  "wrong": [
+   "Second AP in ad hoc mode",
+   "PoE injector for the device",
+   "Unmanaged Ethernet hub"
+  ],
+  "ex": "A client bridge provides Wi-Fi to wired devices."
+ },
+ {
+  "q": "Which of the following is MOST likely when an infrastructure AP fails in an ESS?",
+  "correct": [
+   "Clients roam to others"
+  ],
+  "wrong": [
+   "All clients lose network forever",
+   "Network becomes ad hoc",
+   "Mesh forms automatically"
+  ],
+  "ex": "Nearby APs with coverage can serve clients."
+ },
+ {
+  "q": "A student lists mesh facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Self-healing",
+   "Fewer cables needed"
+  ],
+  "wrong": [
+   "No throughput loss",
+   "Needs no wired AP",
+   "Only ad hoc clients"
+  ],
+  "ex": "Mesh reroutes and reduces cabling."
+ },
+ {
+  "q": "An ISP provides fixed wireless internet to rural homes from a tower.\nWhich wireless type BEST describes this?",
+  "correct": [
+   "Point to multipoint"
+  ],
+  "wrong": [
+   "Ad hoc peer network",
+   "Indoor mesh network",
+   "Independent BSS (IBSS)"
+  ],
+  "ex": "One tower serves many subscribers."
+ },
+ {
+  "q": "Which of the following describes a typical use for ad hoc networks today?",
+  "correct": [
+   "Temporary file sharing"
+  ],
+  "wrong": [
+   "Campus Wi-Fi",
+   "Data center links",
+   "ISP core"
+  ],
+  "ex": "Ad hoc suits short-term peer connections."
+ },
+ {
+  "q": "A technician tests a new PtP link and sees strong signal but heavy retransmissions.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "RF interference"
+  ],
+  "wrong": [
+   "Wrong SSID on one end",
+   "Hidden SSID on the link",
+   "Band steering on the bridge"
+  ],
+  "ex": "Interference corrupts frames despite strong signal."
+ },
+ {
+  "q": "Which of the following network type is described as \"one AP serving many clients in an office\"?",
+  "correct": [
+   "Infrastructure"
+  ],
+  "wrong": [
+   "Point-to-point",
+   "Ad hoc (IBSS)",
+   "Mesh only"
+  ],
+  "ex": "A single AP with clients is a BSS in infrastructure mode."
+ },
+ {
+  "q": "A technician is asked to describe the Wi-Fi in a typical office where ceiling APs connect to switches and laptops join the APs.\nWhich terms apply? (Choose two.)",
+  "correct": [
+   "Infrastructure mode",
+   "ESS with one SSID"
+  ],
+  "wrong": [
+   "Ad hoc IBSS network",
+   "Point-to-point bridge",
+   "Mesh-only backhaul"
+  ],
+  "ex": "Cabled APs serving clients under one SSID form an infrastructure ESS."
+ },
+ {
+  "q": "A farm wants internet in a barn 1 km from the house, which already has a broadband connection. There is clear line of sight.\nWhich solution is BEST?",
+  "correct": [
+   "Point-to-point link"
+  ],
+  "wrong": [
+   "Ad hoc laptop link",
+   "Indoor mesh AP",
+   "Longer Ethernet run"
+  ],
+  "ex": "A directional PtP link covers the distance."
+ }
+]

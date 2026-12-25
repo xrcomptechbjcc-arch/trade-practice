@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes jitter?",
+  "correct": [
+   "Delay variation"
+  ],
+  "wrong": [
+   "The average delay",
+   "The lost packets",
+   "The link capacity"
+  ],
+  "ex": "Jitter is inconsistency in packet arrival times."
+ },
+ {
+  "q": "Ping times to a VoIP server alternate between 20 ms and 140 ms, and calls sound choppy.\nWhich metric is MOST likely the problem?",
+  "correct": [
+   "Jitter"
+  ],
+  "wrong": [
+   "Bandwidth",
+   "Throughput",
+   "PoE draw"
+  ],
+  "ex": "Large delay variation disrupts real-time audio."
+ },
+ {
+  "q": "Which of the following applications are MOST sensitive to jitter?",
+  "correct": [
+   "VoIP and video"
+  ],
+  "wrong": [
+   "Email delivery",
+   "File backups",
+   "Software updates"
+  ],
+  "ex": "Real-time streams need consistent timing."
+ },
+ {
+  "q": "A student lists causes of jitter.\nWhich are common? (Choose two.)",
+  "correct": [
+   "Variable queuing",
+   "Route changes"
+  ],
+  "wrong": [
+   "Constant low load",
+   "Certified cabling",
+   "Static routing only"
+  ],
+  "ex": "Changing congestion and paths vary delay."
+ },
+ {
+  "q": "Which of the following device feature compensates for jitter on VoIP endpoints?",
+  "correct": [
+   "Jitter buffer"
+  ],
+  "wrong": [
+   "A PoE injector",
+   "A DHCP relay",
+   "STP PortFast"
+  ],
+  "ex": "Jitter buffers smooth arrival timing."
+ },
+ {
+  "q": "Increasing a phone's jitter buffer stops choppy audio but adds noticeable delay.\nWhich trade-off occurred?",
+  "correct": [
+   "Less jitter, more latency"
+  ],
+  "wrong": [
+   "More jitter, less latency",
+   "Less loss, more jitter",
+   "No trade-off"
+  ],
+  "ex": "Buffers add delay to smooth variation."
+ },
+ {
+  "q": "Which of the following jitter value is commonly targeted for good VoIP quality?",
+  "correct": [
+   "Under 30 ms"
+  ],
+  "wrong": [
+   "Under 300 ms",
+   "Under 3 seconds",
+   "Any value"
+  ],
+  "ex": "Keep jitter under about 30 ms."
+ },
+ {
+  "q": "Jitter spikes whenever large downloads share the WAN with voice.\nWhich is the BEST fix?",
+  "correct": [
+   "QoS for voice"
+  ],
+  "wrong": [
+   "Disable voice calls",
+   "Change DNS servers",
+   "Replace patch cables"
+  ],
+  "ex": "Prioritizing voice reduces queuing variation."
+ },
+ {
+  "q": "A network engineer reduces jitter for video conferencing.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "QoS/LLQ",
+   "Stable paths"
+  ],
+  "wrong": [
+   "Add more router hops",
+   "Disable QoS",
+   "Use half duplex"
+  ],
+  "ex": "Prioritization and stable paths reduce variation."
+ },
+ {
+  "q": "Which of the following tool measures jitter between two endpoints?",
+  "correct": [
+   "iperf (UDP)"
+  ],
+  "wrong": [
+   "nslookup",
+   "arp -a",
+   "ipconfig /all"
+  ],
+  "ex": "UDP iperf reports jitter."
+ },
+ {
+  "q": "An iperf UDP test reports 1% loss and 45 ms jitter on a branch link.\nWhich conclusion is BEST for VoIP?",
+  "correct": [
+   "Quality likely poor"
+  ],
+  "wrong": [
+   "Quality perfect",
+   "DNS failure",
+   "Cable category issue"
+  ],
+  "ex": "Both values exceed VoIP targets."
+ },
+ {
+  "q": "Which of the following BEST distinguishes jitter from latency?",
+  "correct": [
+   "Variation vs. mean"
+  ],
+  "wrong": [
+   "The same metric",
+   "Loss vs. delay",
+   "Bandwidth vs. delay"
+  ],
+  "ex": "Latency is delay; jitter is how much it varies."
+ },
+ {
+  "q": "A link has a steady 120 ms latency with almost no variation.\nWhich statement is TRUE?",
+  "correct": [
+   "High latency, low jitter"
+  ],
+  "wrong": [
+   "High jitter, low latency",
+   "High loss",
+   "High bandwidth only"
+  ],
+  "ex": "Consistent delay means low jitter."
+ },
+ {
+  "q": "A technician monitors VoIP quality.\nWhich metrics are MOST relevant? (Choose two.)",
+  "correct": [
+   "Jitter",
+   "Packet loss"
+  ],
+  "wrong": [
+   "Cable jacket color",
+   "SSID name length",
+   "Rack unit position"
+  ],
+  "ex": "Jitter, loss, and latency affect voice."
+ },
+ {
+  "q": "Which of the following describes MOS?",
+  "correct": [
+   "Call quality score"
+  ],
+  "wrong": [
+   "A bandwidth measurement",
+   "A cable category rating",
+   "A PoE power class"
+  ],
+  "ex": "Mean Opinion Score rates call quality (1–5)."
+ },
+ {
+  "q": "Call quality reports show MOS dropping from 4.2 to 2.8 during busy hours.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Congestion during busy hours is causing delay and jitter for calls."
+  ],
+  "wrong": [
+   "A DNS failure is slowing down call setup for every user.",
+   "The phones' PoE power is dropping during busy hours.",
+   "A bad patch cable fails only when calls are busy."
+  ],
+  "ex": "Busy-hour congestion degrades quality."
+ },
+ {
+  "q": "Which of the following wireless condition increases jitter?",
+  "correct": [
+   "Contention/retries"
+  ],
+  "wrong": [
+   "Strong clean signal",
+   "Few clients",
+   "Wired backhaul"
+  ],
+  "ex": "Retries and contention vary delay."
+ },
+ {
+  "q": "Wi-Fi calls are choppy in a crowded area but fine on wired phones.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Wi-Fi contention and retries in the crowded area are adding jitter."
+  ],
+  "wrong": [
+   "The core router fails only for wireless phone calls.",
+   "The DNS server cannot resolve the call manager for Wi-Fi.",
+   "The wired phones are stealing bandwidth from Wi-Fi calls."
+  ],
+  "ex": "Shared airtime increases variation."
+ },
+ {
+  "q": "An engineer improves Wi-Fi voice quality.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "WMM",
+   "5 GHz band"
+  ],
+  "wrong": [
+   "Disable WMM",
+   "Use only crowded 2.4 GHz",
+   "Lower the AP count"
+  ],
+  "ex": "Wireless QoS and cleaner spectrum help."
+ },
+ {
+  "q": "Which of the following describes WMM?",
+  "correct": [
+   "Wi-Fi QoS"
+  ],
+  "wrong": [
+   "Wireless encryption",
+   "Wireless mesh mode",
+   "Wireless MAC filter"
+  ],
+  "ex": "Wi-Fi Multimedia prioritizes traffic classes."
+ },
+ {
+  "q": "Route flaps cause voice packets to alternate between two WAN paths with different delays.\nWhich symptom is MOST likely?",
+  "correct": [
+   "Increased jitter"
+  ],
+  "wrong": [
+   "Lower latency",
+   "Better MOS",
+   "Higher bandwidth"
+  ],
+  "ex": "Path changes vary delay."
+ },
+ {
+  "q": "Which of the following BEST describes \"out-of-order\" packets' relation to jitter?",
+  "correct": [
+   "Variable paths"
+  ],
+  "wrong": [
+   "Never related to jitter",
+   "Fixed by DNS caching",
+   "Caused by PoE budgets"
+  ],
+  "ex": "Variable delays can reorder packets."
+ },
+ {
+  "q": "A load balancer sends voice packets per-packet across two links of different latency.\nWhich issue results?",
+  "correct": [
+   "Per-packet balancing over unequal links causes jitter and reordered packets."
+  ],
+  "wrong": [
+   "Lower jitter because traffic is spread across two links.",
+   "No impact, since voice packets always arrive in order.",
+   "Higher call quality from the combined link bandwidth."
+  ],
+  "ex": "Per-packet balancing across unequal links varies delay."
+ },
+ {
+  "q": "Which of the following load-balancing method avoids reordering voice packets?",
+  "correct": [
+   "Per-flow balancing"
+  ],
+  "wrong": [
+   "Per-packet balancing",
+   "Random balancing",
+   "No balancing allowed"
+  ],
+  "ex": "Keeping a flow on one path keeps timing consistent."
+ },
+ {
+  "q": "A student matches jitter fixes.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Congestion – QoS",
+   "Variable path – per-flow LB"
+  ],
+  "wrong": [
+   "Congestion – more hops",
+   "Variable path – per-packet LB",
+   "Jitter – bigger DNS cache"
+  ],
+  "ex": "Address root causes."
+ },
+ {
+  "q": "Video conferencing freezes intermittently, and monitoring shows jitter rising when backups run.\nWhich is the BEST solution?",
+  "correct": [
+   "Apply QoS that prioritizes video conferencing traffic over bulk data."
+  ],
+  "wrong": [
+   "Disable video calls and use email for every meeting.",
+   "Lower the screen resolution on each user's monitor.",
+   "Replace all patch cables in the conference rooms."
+  ],
+  "ex": "QoS protects real-time traffic."
+ },
+ {
+  "q": "Which of the following DSCP marking is typical for interactive video?",
+  "correct": [
+   "AF41"
+  ],
+  "wrong": [
+   "EF only for data",
+   "CS0",
+   "CS1"
+  ],
+  "ex": "AF41 is commonly used for video."
+ },
+ {
+  "q": "Voice is marked EF on phones, but a switch rewrites all markings to 0.\nWhich result is MOST likely?",
+  "correct": [
+   "No priority"
+  ],
+  "wrong": [
+   "Better voice quality",
+   "Lower jitter",
+   "No change at all"
+  ],
+  "ex": "Lost markings remove priority."
+ },
+ {
+  "q": "Which of the following describes \"trust boundary\" in QoS?",
+  "correct": [
+   "Trust point"
+  ],
+  "wrong": [
+   "The firewall edge only",
+   "A DNS zone boundary",
+   "A VLAN boundary only"
+  ],
+  "ex": "Devices trust markings at defined points."
+ },
+ {
+  "q": "An engineer configures QoS for voice.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Trust markings",
+   "WAN priority queue"
+  ],
+  "wrong": [
+   "Remark voice to DSCP 0",
+   "Disable all queuing",
+   "Use FIFO queuing only"
+  ],
+  "ex": "Preserve markings and prioritize."
+ },
+ {
+  "q": "Jitter is high only on the branch's DSL link with no QoS.\nWhich is the BEST improvement?",
+  "correct": [
+   "Shape traffic on the DSL link and prioritize voice with QoS."
+  ],
+  "wrong": [
+   "Disable voice calls at the branch until it gets fiber.",
+   "Add more SSIDs to the branch's wireless network.",
+   "Lengthen DHCP leases for the phones at the branch."
+  ],
+  "ex": "Shaping below the link rate lets QoS work."
+ },
+ {
+  "q": "Which of the following BEST describes why shaping helps QoS on internet links?",
+  "correct": [
+   "Queue stays local"
+  ],
+  "wrong": [
+   "It speeds up the ISP",
+   "It removes all latency",
+   "It encrypts voice"
+  ],
+  "ex": "Shaping prevents ISP-side queues you can't control."
+ },
+ {
+  "q": "A SIP trunk provider reports jitter originating inside the customer network.\nWhich is the BEST first check?",
+  "correct": [
+   "Check internal QoS markings and queuing on the customer's network."
+  ],
+  "wrong": [
+   "Check the ISP's DNS servers for slow responses.",
+   "Check the SIP provider's billing records for the trunk.",
+   "Check the cable jacket colors in the phone closet."
+  ],
+  "ex": "Verify LAN/WAN queuing."
+ },
+ {
+  "q": "Which of the following BEST summarizes jitter?",
+  "correct": [
+   "Uneven delay"
+  ],
+  "wrong": [
+   "Constant delay",
+   "Packet loss",
+   "A bandwidth limit"
+  ],
+  "ex": "Jitter is delay variation."
+ },
+ {
+  "q": "A technician compares metrics for VoIP.\nWhich values indicate GOOD quality? (Choose two.)",
+  "correct": [
+   "Jitter 10 ms",
+   "Loss 0.1%"
+  ],
+  "wrong": [
+   "Jitter 80 ms",
+   "Loss 5%",
+   "Latency 400 ms"
+  ],
+  "ex": "Low jitter and loss."
+ },
+ {
+  "q": "Users on a VPN report choppy softphone calls, while office users are fine.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Jitter on the users' home internet paths is affecting the VPN calls."
+  ],
+  "wrong": [
+   "Office QoS settings are dropping only the VPN calls.",
+   "The VPN concentrator's DNS server is misconfigured.",
+   "The softphone software needs a new license key."
+  ],
+  "ex": "Remote internet paths vary."
+ },
+ {
+  "q": "Which of the following helps VPN softphone quality?",
+  "correct": [
+   "Split tunnel voice/QoS"
+  ],
+  "wrong": [
+   "Full tunnel via distant hub",
+   "Disable QoS",
+   "Use TCP for RTP"
+  ],
+  "ex": "Reduce hops and prioritize voice."
+ },
+ {
+  "q": "RTP voice is accidentally tunneled over TCP, and calls stutter.\nWhich is the MOST likely cause?",
+  "correct": [
+   "TCP retransmits"
+  ],
+  "wrong": [
+   "UDP packet loss",
+   "DNS lookup delay",
+   "PoE power drops"
+  ],
+  "ex": "TCP retransmissions add variable delay."
+ },
+ {
+  "q": "Which of the following transport protocol is typically used for RTP voice?",
+  "correct": [
+   "UDP"
+  ],
+  "wrong": [
+   "TCP only",
+   "ICMP",
+   "ARP"
+  ],
+  "ex": "UDP avoids retransmission delays."
+ },
+ {
+  "q": "A student lists real-time media protocols.\nWhich are related to VoIP? (Choose two.)",
+  "correct": [
+   "SIP",
+   "RTP"
+  ],
+  "wrong": [
+   "SMTP",
+   "FTP",
+   "SNMP"
+  ],
+  "ex": "SIP for signaling, RTP for media."
+ },
+ {
+  "q": "A call center's jitter is fine on wired but spikes when agents use Bluetooth headsets with laptops on Wi-Fi.\nWhich is the MOST likely cause?",
+  "correct": [
+   "2.4 GHz noise"
+  ],
+  "wrong": [
+   "A DNS issue",
+   "A spanning tree loop",
+   "A PoE issue"
+  ],
+  "ex": "Bluetooth and 2.4 GHz Wi-Fi share spectrum."
+ },
+ {
+  "q": "Which of the following BEST reduces jitter caused by 2.4 GHz interference?",
+  "correct": [
+   "Move to 5/6 GHz"
+  ],
+  "wrong": [
+   "Increase 2.4 GHz power",
+   "Disable WMM",
+   "Use wider 2.4 channels"
+  ],
+  "ex": "Less congested bands reduce retries."
+ },
+ {
+  "q": "Monitoring shows jitter spikes every 5 minutes on a router.\nWhich should be checked?",
+  "correct": [
+   "CPU spikes"
+  ],
+  "wrong": [
+   "Cable jacket color",
+   "SSID name length",
+   "Rack unit spacing"
+  ],
+  "ex": "Scheduled tasks can cause CPU spikes and delay."
+ },
+ {
+  "q": "Which of the following device issue can cause jitter?",
+  "correct": [
+   "Router CPU spikes"
+  ],
+  "wrong": [
+   "An idle CPU",
+   "Correct QoS policy",
+   "Low utilization"
+  ],
+  "ex": "Busy CPUs delay forwarding unevenly."
+ },
+ {
+  "q": "An analyst investigates jitter.\nWhich data helps? (Choose two.)",
+  "correct": [
+   "Delay variance",
+   "Queue drops"
+  ],
+  "wrong": [
+   "DHCP lease times",
+   "Rack unit spacing",
+   "SSID names"
+  ],
+  "ex": "Network data identifies sources."
+ },
+ {
+  "q": "After enabling LLQ on the WAN router, jitter drops from 50 ms to 8 ms.\nWhich explains the improvement?",
+  "correct": [
+   "Priority queuing"
+  ],
+  "wrong": [
+   "Bigger patch cables",
+   "Faster DNS lookups",
+   "More VLANs"
+  ],
+  "ex": "Voice bypasses other queues."
+ },
+ {
+  "q": "Which of the following describes \"packet delay variation\"?",
+  "correct": [
+   "Another term for jitter"
+  ],
+  "wrong": [
+   "Another term for loss",
+   "Another term for bandwidth",
+   "Another term for MTU"
+  ],
+  "ex": "PDV is jitter."
+ },
+ {
+  "q": "A remote site with a jittery cellular backup link fails over during a primary outage.\nWhich effect on voice is MOST likely?",
+  "correct": [
+   "Worse quality"
+  ],
+  "wrong": [
+   "Improved quality",
+   "No change at all",
+   "Calls get encrypted"
+  ],
+  "ex": "Cellular links can vary in delay."
+ },
+ {
+  "q": "Which of the following is MOST likely the jitter impact on video streaming with large buffers?",
+  "correct": [
+   "Less noticeable"
+  ],
+  "wrong": [
+   "Always freezes",
+   "No playback",
+   "Higher resolution"
+  ],
+  "ex": "Streaming buffers absorb jitter better than live calls."
+ },
+ {
+  "q": "Which of the following is MOST affected by jitter?",
+  "correct": [
+   "Live calls"
+  ],
+  "wrong": [
+   "Downloaded files",
+   "Email delivery",
+   "Batch reports"
+  ],
+  "ex": "Interactive real-time traffic suffers most."
+ }
+]

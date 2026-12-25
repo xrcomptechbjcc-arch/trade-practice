@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a captive portal?",
+  "correct": [
+   "It is a web page users must complete before the network grants access."
+  ],
+  "wrong": [
+   "It is a hidden SSID used only by guests who know the name.",
+   "It is a VLAN trunk that carries guest traffic to the firewall.",
+   "It is a MAC address filter that allows only known guests."
+  ],
+  "ex": "Captive portals redirect users to a login or terms page before granting access."
+ },
+ {
+  "q": "Which of the following is a PRIMARY purpose of a guest wireless network?",
+  "correct": [
+   "Isolating visitors"
+  ],
+  "wrong": [
+   "Full LAN access",
+   "Replacing corporate Wi-Fi",
+   "Faster staff Wi-Fi"
+  ],
+  "ex": "Guest networks provide internet access while protecting internal resources."
+ },
+ {
+  "q": "A hotel wants guests to accept terms of use before getting internet access on its Wi-Fi.\nWhich of the following should be implemented?",
+  "correct": [
+   "Captive portal"
+  ],
+  "wrong": [
+   "WPA3-Enterprise",
+   "MAC filtering",
+   "Hidden SSID"
+  ],
+  "ex": "A captive portal presents the terms page."
+ },
+ {
+  "q": "A network engineer designs a guest Wi-Fi network.\nWhich of the following are BEST practices? (Choose two.)",
+  "correct": [
+   "Separate guest VLAN",
+   "Block internal subnets"
+  ],
+  "wrong": [
+   "Same VLAN as staff",
+   "Allow access to file servers",
+   "Disable all firewall rules"
+  ],
+  "ex": "Guests should be isolated from internal networks."
+ },
+ {
+  "q": "Which of the following features prevents guest devices on the same SSID from communicating with each other?",
+  "correct": [
+   "Client isolation"
+  ],
+  "wrong": [
+   "Band steering",
+   "A captive portal",
+   "WPS pairing"
+  ],
+  "ex": "Client (peer-to-peer) isolation blocks traffic between wireless clients."
+ },
+ {
+  "q": "Guests in a coffee shop can see each other's shared folders over Wi-Fi.\nWhich of the following should be enabled?",
+  "correct": [
+   "Client isolation"
+  ],
+  "wrong": [
+   "WPS pairing",
+   "Band steering",
+   "A hidden SSID"
+  ],
+  "ex": "Isolation stops client-to-client traffic."
+ },
+ {
+  "q": "Which of the following protocols does a captive portal typically intercept to redirect users?",
+  "correct": [
+   "HTTP requests"
+  ],
+  "wrong": [
+   "DHCP discovers",
+   "ARP replies",
+   "NTP queries"
+  ],
+  "ex": "Unauthenticated web requests are redirected to the portal page."
+ },
+ {
+  "q": "A guest connects but the captive portal page never appears when visiting HTTPS sites.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The portal can't redirect HTTPS sites without errors."
+  ],
+  "wrong": [
+   "DHCP is disabled",
+   "The SSID is hidden",
+   "WPA3 is enabled"
+  ],
+  "ex": "Redirecting HTTPS triggers certificate errors; OSes use captive-portal detection URLs."
+ },
+ {
+  "q": "Which of the following does a captive portal commonly allow before authentication?",
+  "correct": [
+   "DHCP and DNS so the portal can load"
+  ],
+  "wrong": [
+   "Full internet access for all guests",
+   "Access to internal file shares",
+   "RDP sessions to internal servers"
+  ],
+  "ex": "Clients need an address and DNS to reach the portal."
+ },
+ {
+  "q": "Guests get an IP address but the portal page never loads. Pre-authentication rules block DNS.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Allow DNS before login"
+  ],
+  "wrong": [
+   "Block DHCP before login too",
+   "Hide the guest SSID",
+   "Use WEP on the guest SSID"
+  ],
+  "ex": "Portals require DNS to function."
+ },
+ {
+  "q": "A student lists captive portal authentication options.\nWhich methods are common? (Choose two.)",
+  "correct": [
+   "Click-through terms",
+   "Voucher codes"
+  ],
+  "wrong": [
+   "802.1X EAP-TLS certificates",
+   "WPA3-Enterprise accounts",
+   "MAC filtering lists"
+  ],
+  "ex": "Portals may use click-through, vouchers, social login or credentials."
+ },
+ {
+  "q": "Which of the following statements BEST describes a guest voucher system?",
+  "correct": [
+   "Guests receive temporary access codes that expire after a set time."
+  ],
+  "wrong": [
+   "Guests receive permanent administrator passwords for the portal.",
+   "Guests receive VLAN tag numbers to enter on their devices.",
+   "Guests register their MAC addresses with the help desk."
+  ],
+  "ex": "Vouchers give limited-time access."
+ },
+ {
+  "q": "A conference center needs each attendee to have a unique, time-limited Wi-Fi login.\nWhich of the following is BEST?",
+  "correct": [
+   "Portal with vouchers"
+  ],
+  "wrong": [
+   "Shared WPA2 password",
+   "Open SSID, no portal",
+   "WEP key per attendee"
+  ],
+  "ex": "Vouchers provide individual, expiring access."
+ },
+ {
+  "q": "Which of the following should guest traffic typically reach?",
+  "correct": [
+   "Only the internet, with no path to internal systems."
+  ],
+  "wrong": [
+   "Internal servers that host company file shares.",
+   "The management VLAN used to administer switches.",
+   "The domain controllers that authenticate all employees."
+  ],
+  "ex": "Guest access usually stops at the internet."
+ },
+ {
+  "q": "A security audit finds guest Wi-Fi users can ping the corporate domain controllers.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Block internal via ACL"
+  ],
+  "wrong": [
+   "A stronger SSID name",
+   "A shorter DHCP lease time",
+   "Disable DHCP on guests"
+  ],
+  "ex": "Firewall rules should deny guest access to internal networks."
+ },
+ {
+  "q": "Which of the following statements BEST describes bandwidth limiting on guest networks?",
+  "correct": [
+   "It caps how much throughput guest users can consume."
+  ],
+  "wrong": [
+   "It increases the speed that each guest receives over Wi-Fi.",
+   "It encrypts guest traffic before it leaves the access point.",
+   "It hides the guest SSID from devices that scan for networks."
+  ],
+  "ex": "Rate limits keep guests from saturating the link."
+ },
+ {
+  "q": "Guests streaming video slow down the company's business applications.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Rate-limit the guest network"
+  ],
+  "wrong": [
+   "Disable staff Wi-Fi",
+   "Add more SSIDs",
+   "Hide the guest SSID"
+  ],
+  "ex": "Bandwidth policies protect business traffic."
+ },
+ {
+  "q": "A network engineer secures a guest captive portal.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "HTTPS for portal page",
+   "Session timeouts"
+  ],
+  "wrong": [
+   "Plaintext credentials",
+   "No expiration",
+   "Shared admin login"
+  ],
+  "ex": "Protect portal logins and limit session duration."
+ },
+ {
+  "q": "Which of the following is a weakness of open (unencrypted) guest Wi-Fi with only a captive portal?",
+  "correct": [
+   "Guest traffic is not encrypted over the air, so others nearby can capture it."
+  ],
+  "wrong": [
+   "The network uses too many encryption keys for guests to manage.",
+   "The network requires a RADIUS server for every guest.",
+   "The network blocks guests from reaching any websites."
+  ],
+  "ex": "A portal doesn't encrypt wireless traffic by itself."
+ },
+ {
+  "q": "A company wants guest Wi-Fi with a captive portal but also wants traffic encrypted over the air without a shared password.\nWhich of the following is BEST?",
+  "correct": [
+   "OWE plus a captive portal"
+  ],
+  "wrong": [
+   "WEP plus a captive portal",
+   "Open with no portal at all",
+   "A shared WPA2 passphrase"
+  ],
+  "ex": "Enhanced Open encrypts without a password."
+ },
+ {
+  "q": "Which of the following identifies a guest device to the portal after login, often for session tracking?",
+  "correct": [
+   "MAC address"
+  ],
+  "wrong": [
+   "VLAN ID",
+   "STP priority",
+   "SSID length"
+  ],
+  "ex": "Portals typically track authorized clients by MAC address."
+ },
+ {
+  "q": "A guest's phone uses MAC randomization, and the guest must re-accept the portal terms often.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Its randomized MAC looks like a new client."
+  ],
+  "wrong": [
+   "WPA3 key rotation timed out",
+   "The DHCP scope ran out",
+   "The SSID was renamed"
+  ],
+  "ex": "Randomized MACs appear as new devices."
+ },
+ {
+  "q": "Which of the following is commonly placed between the guest VLAN and the internet?",
+  "correct": [
+   "A firewall performing NAT"
+  ],
+  "wrong": [
+   "Only a core switch",
+   "A domain controller",
+   "A file server"
+  ],
+  "ex": "A firewall enforces guest policies."
+ },
+ {
+  "q": "A student compares guest network designs.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Guests in separate VLAN",
+   "Portal can require terms"
+  ],
+  "wrong": [
+   "Guests on staff SSID",
+   "Portal encrypts traffic",
+   "Guests need domain accounts"
+  ],
+  "ex": "Separation and portal acceptance are common."
+ },
+ {
+  "q": "A school wants guests to log in with a code sent by text message.\nWhich of the following portal methods is this?",
+  "correct": [
+   "SMS verification"
+  ],
+  "wrong": [
+   "802.1X EAP-TLS login",
+   "WPA2-Enterprise accounts",
+   "MAC address filtering"
+  ],
+  "ex": "SMS-based portals send one-time codes."
+ },
+ {
+  "q": "Which of the following is MOST likely to be logged for legal compliance on guest Wi-Fi?",
+  "correct": [
+   "Device and session time"
+  ],
+  "wrong": [
+   "Guest browser bookmarks",
+   "Contents of guest email",
+   "Guest device battery level"
+  ],
+  "ex": "Logs identify who used the network and when."
+ },
+ {
+  "q": "Legal counsel requires the ability to show which guest device used an IP at a given time.\nWhich data should be retained?",
+  "correct": [
+   "Portal and DHCP logs"
+  ],
+  "wrong": [
+   "Wireless channel history",
+   "AP CPU utilization logs",
+   "Switch STP logs"
+  ],
+  "ex": "Portal sessions and DHCP leases map IPs to devices."
+ },
+ {
+  "q": "Which of the following statements BEST describes a walled garden on a captive portal?",
+  "correct": [
+   "It is the list of sites guests can reach before they log in."
+  ],
+  "wrong": [
+   "It is the list of sites that guests are blocked from forever.",
+   "It is an encrypted tunnel that carries all guest traffic.",
+   "It is the internal VLAN that only staff devices can join."
+  ],
+  "ex": "Walled gardens permit specific destinations before authentication."
+ },
+ {
+  "q": "A portal uses a third-party payment page, but guests can't load it before authenticating.\nWhich of the following should be configured?",
+  "correct": [
+   "Add to walled garden"
+  ],
+  "wrong": [
+   "Disable the captive portal",
+   "Block DNS before login",
+   "Hide the guest SSID"
+  ],
+  "ex": "Pre-auth destinations must be allowed."
+ },
+ {
+  "q": "A technician troubleshoots a captive portal that never appears.\nWhich items should be checked? (Choose two.)",
+  "correct": [
+   "DNS allowed pre-auth",
+   "Portal reachable"
+  ],
+  "wrong": [
+   "Guest channel width",
+   "Client band steering",
+   "Guest SSID length"
+  ],
+  "ex": "DNS and the portal server must be reachable."
+ },
+ {
+  "q": "Which of the following is MOST likely to break captive portal redirection on a client?",
+  "correct": [
+   "Hard-coded DNS"
+  ],
+  "wrong": [
+   "A valid DHCP lease",
+   "Strong Wi-Fi signal",
+   "Correct guest VLAN"
+  ],
+  "ex": "If the client's DNS can't be reached, redirection fails."
+ },
+ {
+  "q": "A guest network is on the same VLAN as corporate printers, and guests are printing to them.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Separate guest VLAN"
+  ],
+  "wrong": [
+   "Rename the staff SSID",
+   "Use WEP on guest SSID",
+   "Disable DHCP for guests"
+  ],
+  "ex": "Separate VLANs isolate guests."
+ },
+ {
+  "q": "Which of the following describes \"guest anchor\" in controller-based WLANs?",
+  "correct": [
+   "Guest traffic is tunneled to a controller in the DMZ."
+  ],
+  "wrong": [
+   "Guest IPs assigned internally",
+   "Guest passwords stored locally",
+   "Guests bypass the firewall"
+  ],
+  "ex": "Anchor controllers terminate guest traffic in a DMZ."
+ },
+ {
+  "q": "A company wants all guest traffic from every building tunneled to a controller in the DMZ.\nWhich of the following features is BEST?",
+  "correct": [
+   "Guest anchor tunneling"
+  ],
+  "wrong": [
+   "Local switching to core",
+   "Hidden SSID",
+   "MAC filtering"
+  ],
+  "ex": "Anchoring keeps guest traffic out of internal networks."
+ },
+ {
+  "q": "A security engineer writes a guest Wi-Fi policy.\nWhich rules should be included? (Choose two.)",
+  "correct": [
+   "Acceptable use terms",
+   "Session time limits"
+  ],
+  "wrong": [
+   "Unlimited bandwidth",
+   "Internal access allowed",
+   "No logging"
+  ],
+  "ex": "Terms and time limits support security and compliance."
+ },
+ {
+  "q": "Which of the following is MOST likely displayed on a captive portal splash page?",
+  "correct": [
+   "Terms and login"
+  ],
+  "wrong": [
+   "Guest VLAN configuration",
+   "Firewall rule listings",
+   "DHCP scope settings"
+  ],
+  "ex": "Splash pages show terms and authentication options."
+ },
+ {
+  "q": "Users click \"Accept\" on the guest portal, then lose access after one hour and must accept again.\nWhich of the following settings causes this?",
+  "correct": [
+   "The session timeout"
+  ],
+  "wrong": [
+   "DHCP scope size",
+   "WPA3 rekeying",
+   "Channel width"
+  ],
+  "ex": "Portal sessions expire after the configured time."
+ },
+ {
+  "q": "Which of the following is NOT a typical guest network control?",
+  "correct": [
+   "Domain admin rights"
+  ],
+  "wrong": [
+   "Applying bandwidth limits",
+   "Enabling client isolation",
+   "Allowing internet-only access"
+  ],
+  "ex": "Guests shouldn't receive internal privileges."
+ },
+ {
+  "q": "A student lists captive portal facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Redirects web requests",
+   "Grants access after login"
+  ],
+  "wrong": [
+   "Encrypts all Wi-Fi traffic",
+   "Replaces DHCP",
+   "Requires 802.1X"
+  ],
+  "ex": "Portals intercept web traffic and grant access after acceptance."
+ },
+ {
+  "q": "Guests report being redirected to the portal even after accepting terms, on every new website.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Session not recorded"
+  ],
+  "wrong": [
+   "Strong Wi-Fi signal levels",
+   "Correct DNS for guests",
+   "Valid DHCP leases"
+  ],
+  "ex": "The portal isn't marking the client as authorized."
+ },
+ {
+  "q": "Which of the following describes \"social login\" on captive portals?",
+  "correct": [
+   "Social account login"
+  ],
+  "wrong": [
+   "Login via 802.1X EAP",
+   "Login with a WEP key",
+   "Login with a voucher"
+  ],
+  "ex": "Some portals use social media accounts."
+ },
+ {
+  "q": "A retail store wants marketing data from guests but must give them a choice to opt out.\nWhich portal feature is BEST?",
+  "correct": [
+   "Optional sign-in"
+  ],
+  "wrong": [
+   "Mandatory domain login",
+   "Shared WEP key",
+   "No portal"
+  ],
+  "ex": "Optional sign-in respects privacy."
+ },
+ {
+  "q": "Which of the following is MOST closely associated with guest network segmentation?",
+  "correct": [
+   "Placing guests on their own VLAN and subnet behind a firewall."
+  ],
+  "wrong": [
+   "Placing guests on the same subnet as the company's servers.",
+   "Removing the firewall between guests and the internal network.",
+   "Sharing the administrative VLAN with all guest devices."
+  ],
+  "ex": "Guests get their own segment."
+ },
+ {
+  "q": "A technician sets up a guest SSID on a small office AP.\nWhich settings should be enabled? (Choose two.)",
+  "correct": [
+   "Guest isolation",
+   "Internet-only access"
+  ],
+  "wrong": [
+   "Access to NAS shares",
+   "Admin page access",
+   "Same VLAN as staff"
+  ],
+  "ex": "Isolation and internet-only access protect the office."
+ },
+ {
+  "q": "A hospital's guest SSID allows patient visitors internet access. Security wants to block adult and malicious sites.\nWhich control is BEST?",
+  "correct": [
+   "URL filtering"
+  ],
+  "wrong": [
+   "Hidden guest SSID",
+   "WPA3-only guest SSID",
+   "Longer DHCP lease time"
+  ],
+  "ex": "Filtering enforces acceptable use."
+ },
+ {
+  "q": "Which of the following could a captive portal require for employee contractors instead of click-through?",
+  "correct": [
+   "Sponsor approval"
+  ],
+  "wrong": [
+   "A shared WPA2 key",
+   "MAC filtering",
+   "A hidden SSID"
+  ],
+  "ex": "Sponsored access requires an employee to approve the guest."
+ },
+ {
+  "q": "A company wants employees to approve each visitor's Wi-Fi request.\nWhich portal method is BEST?",
+  "correct": [
+   "Sponsored access"
+  ],
+  "wrong": [
+   "Click-through page",
+   "Shared WEP key",
+   "Open SSID"
+  ],
+  "ex": "Sponsors approve access requests."
+ },
+ {
+  "q": "A technician sets up a guest SSID for a small dental office.\nWhich settings protect the office systems? (Choose two.)",
+  "correct": [
+   "Internet-only guest VLAN",
+   "Client isolation"
+  ],
+  "wrong": [
+   "Guests on the office VLAN",
+   "Shared admin login for guests",
+   "Portal off and no key"
+  ],
+  "ex": "Separation and isolation keep guests away from office systems."
+ },
+ {
+  "q": "A library wants patrons to accept rules before using Wi-Fi, but staff devices should connect without seeing the page.\nWhich design is BEST?",
+  "correct": [
+   "Portal on guest only"
+  ],
+  "wrong": [
+   "Portal on all of the SSIDs",
+   "No portal anywhere at all",
+   "Hide the staff SSID only"
+  ],
+  "ex": "Apply the captive portal to the guest network only."
+ },
+ {
+  "q": "Which of the following network does a captive portal MOST often protect?",
+  "correct": [
+   "Guest Wi-Fi"
+  ],
+  "wrong": [
+   "Data center SAN",
+   "Core switch trunk",
+   "Out-of-band management"
+  ],
+  "ex": "Captive portals are typical on guest wireless."
+ }
+]

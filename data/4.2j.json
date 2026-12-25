@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes an evil twin attack?",
+  "correct": [
+   "Fake AP copying SSID"
+  ],
+  "wrong": [
+   "Rogue DHCP on a wired LAN",
+   "Flooding a switch MAC table",
+   "Forging DNS cache records"
+  ],
+  "ex": "An evil twin mimics a legitimate SSID to lure clients."
+ },
+ {
+  "q": "Travelers at an airport connect to \"Airport_Free_WiFi,\" but it's an attacker's hotspot with the same name as the real one.\nWhich attack is this?",
+  "correct": [
+   "Evil twin"
+  ],
+  "wrong": [
+   "VLAN hopping",
+   "MAC flooding",
+   "DNS poisoning"
+  ],
+  "ex": "A look-alike AP is an evil twin."
+ },
+ {
+  "q": "Which of the following is the PRIMARY goal of an evil twin?",
+  "correct": [
+   "Intercept traffic"
+  ],
+  "wrong": [
+   "Increase coverage",
+   "Reduce overlap",
+   "Assign addresses"
+  ],
+  "ex": "Victims route traffic through the attacker."
+ },
+ {
+  "q": "Which of the following makes clients connect to an evil twin instead of the real AP?",
+  "correct": [
+   "Stronger signal"
+  ],
+  "wrong": [
+   "Weaker signal",
+   "Longer SSID",
+   "Hidden BSSID"
+  ],
+  "ex": "Clients often prefer the strongest signal for a known SSID."
+ },
+ {
+  "q": "An attacker sends deauthentication frames to clients, then they reconnect to the attacker's AP with the same SSID.\nWhich combination of techniques is used?",
+  "correct": [
+   "Deauth + evil twin"
+  ],
+  "wrong": [
+   "ARP + DNS spoofing",
+   "DTP + double tagging",
+   "Smurf + ping flood"
+  ],
+  "ex": "Deauth forces reconnection to the twin."
+ },
+ {
+  "q": "A security engineer protects corporate Wi-Fi from evil twins.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Validated EAP certs",
+   "802.11w (PMF)"
+  ],
+  "wrong": [
+   "An open SSID for staff",
+   "WEP encryption on APs",
+   "A hidden SSID only"
+  ],
+  "ex": "Server cert validation and protected management frames thwart twins."
+ },
+ {
+  "q": "Which of the following 802.11 feature protects against forged deauthentication frames?",
+  "correct": [
+   "PMF (802.11w)"
+  ],
+  "wrong": [
+   "WPS push-button pairing",
+   "Band steering to 5 GHz",
+   "40 MHz channel bonding"
+  ],
+  "ex": "802.11w PMF authenticates management frames."
+ },
+ {
+  "q": "Clients configured for PEAP don't validate the RADIUS certificate. An evil twin captures their credentials.\nWhich is the BEST fix?",
+  "correct": [
+   "Configure clients to validate the RADIUS server certificate and its name."
+  ],
+  "wrong": [
+   "Switch the network to WEP encryption with a longer key.",
+   "Hide the SSID so the attacker cannot copy the network name.",
+   "Move the access points to the 5 GHz band only."
+  ],
+  "ex": "Validating the server cert prevents connecting to fake RADIUS."
+ },
+ {
+  "q": "Which of the following tools BEST detects evil twin APs?",
+  "correct": [
+   "A wireless IDS"
+  ],
+  "wrong": [
+   "A cable certifier",
+   "An optical meter",
+   "A tone generator"
+  ],
+  "ex": "Wireless IDS compares APs against authorized lists."
+ },
+ {
+  "q": "A WIPS sees two APs broadcasting the corporate SSID with different BSSIDs; one isn't in inventory.\nWhich is MOST likely?",
+  "correct": [
+   "Evil twin present"
+  ],
+  "wrong": [
+   "Normal client roaming",
+   "A DHCP server failure",
+   "A spanning tree loop"
+  ],
+  "ex": "An unknown BSSID with the same SSID is suspicious."
+ },
+ {
+  "q": "Which of the following is MOST at risk from evil twins on public Wi-Fi?",
+  "correct": [
+   "Unencrypted traffic"
+  ],
+  "wrong": [
+   "TLS-encrypted traffic",
+   "VPN tunnels",
+   "SSH sessions"
+  ],
+  "ex": "Plaintext data is exposed."
+ },
+ {
+  "q": "A remote worker uses coffee shop Wi-Fi.\nWhich practices reduce evil twin risk? (Choose two.)",
+  "correct": [
+   "Use VPN",
+   "Verify HTTPS"
+  ],
+  "wrong": [
+   "Disable firewall",
+   "Accept cert warnings",
+   "Use HTTP sites"
+  ],
+  "ex": "Encryption protects data even on a twin."
+ },
+ {
+  "q": "An evil twin presents a captive portal asking for corporate email credentials.\nWhich attack is combined with the twin?",
+  "correct": [
+   "The twin is combined with a credential phishing page."
+  ],
+  "wrong": [
+   "The twin is combined with a VLAN hopping attack.",
+   "The twin is combined with a DHCP starvation attack.",
+   "The twin is combined with a MAC flooding attack."
+  ],
+  "ex": "Fake portals harvest credentials."
+ },
+ {
+  "q": "Which of the following BEST describes a \"karma\" attack?",
+  "correct": [
+   "Answers any probe"
+  ],
+  "wrong": [
+   "Floods the CAM",
+   "Poisons DNS caches",
+   "Spoofs DHCP offers"
+  ],
+  "ex": "The attacker responds to clients' probe requests for any remembered SSID."
+ },
+ {
+  "q": "A laptop automatically joins an attacker AP named after the user's home network.\nWhich technique enabled this?",
+  "correct": [
+   "Karma attack"
+  ],
+  "wrong": [
+   "DHCP snooping",
+   "VLAN hopping",
+   "ARP poisoning"
+  ],
+  "ex": "Devices probe for saved networks; the attacker answers."
+ },
+ {
+  "q": "Which of the following client setting reduces automatic connections to evil twins?",
+  "correct": [
+   "Disable auto-join"
+  ],
+  "wrong": [
+   "Auto-join everything",
+   "Save all networks",
+   "Broadcast SSIDs"
+  ],
+  "ex": "Limiting auto-connect reduces exposure."
+ },
+ {
+  "q": "An analyst explains evil twin indicators.\nWhich are indicators? (Choose two.)",
+  "correct": [
+   "Duplicate SSID, unknown BSSID",
+   "Unexpected cert prompt"
+  ],
+  "wrong": [
+   "Normal cert validation",
+   "Known BSSID list match",
+   "WPA3 handshake success with real server"
+  ],
+  "ex": "Unknown radios and cert prompts suggest a twin."
+ },
+ {
+  "q": "A user sees a certificate trust prompt when joining the usual corporate Wi-Fi.\nWhich is the BEST action?",
+  "correct": [
+   "Decline the certificate, disconnect, and report it to the security team."
+  ],
+  "wrong": [
+   "Accept the certificate because the network name looks correct.",
+   "Accept the prompt and then change the Wi-Fi password.",
+   "Restart the laptop and accept the prompt the next time."
+  ],
+  "ex": "Unexpected prompts may indicate a twin."
+ },
+ {
+  "q": "Which of the following describes the relationship between rogue APs and evil twins?",
+  "correct": [
+   "Twin mimics SSID"
+  ],
+  "wrong": [
+   "They are identical",
+   "Twins are honeynets",
+   "Rogues are always wired"
+  ],
+  "ex": "A rogue AP is unauthorized; an evil twin impersonates."
+ },
+ {
+  "q": "An attacker's AP uses a different SSID, \"FreeWiFi,\" in the lobby and connects to the internet.\nWhich term BEST describes it?",
+  "correct": [
+   "Rogue/malicious hotspot"
+  ],
+  "wrong": [
+   "Evil twin of corporate SSID",
+   "Managed guest AP",
+   "Mesh node"
+  ],
+  "ex": "It doesn't impersonate a known SSID."
+ },
+ {
+  "q": "Which of the following describes WPA3-Personal's protection relevant to evil twins?",
+  "correct": [
+   "SAE stops cracking"
+  ],
+  "wrong": [
+   "Removes all passwords",
+   "Hides the SSID",
+   "Disables PMF"
+  ],
+  "ex": "SAE protects the passphrase, but users must still connect to the right AP."
+ },
+ {
+  "q": "A company deploys WIPS.\nWhich capabilities are useful against evil twins? (Choose two.)",
+  "correct": [
+   "Detect unknown BSSIDs",
+   "Locate radios"
+  ],
+  "wrong": [
+   "Assign client IP addresses",
+   "Sign zone DNS records",
+   "Bundle uplink switch ports"
+  ],
+  "ex": "Detection and location enable response."
+ },
+ {
+  "q": "An evil twin is detected in a parking lot near the office.\nWhich is the BEST response?",
+  "correct": [
+   "Alert and locate"
+  ],
+  "wrong": [
+   "Ignore the detection",
+   "Disable all Wi-Fi forever",
+   "Share the PSK publicly"
+  ],
+  "ex": "Warn and investigate."
+ },
+ {
+  "q": "Which of the following is MOST likely the attacker's hardware for an evil twin?",
+  "correct": [
+   "Portable AP"
+  ],
+  "wrong": [
+   "A core router chassis",
+   "A copper patch panel",
+   "A rack-mount PDU"
+  ],
+  "ex": "Portable radios can impersonate APs."
+ },
+ {
+  "q": "Employees connect to a twin of the corporate PSK network because the attacker knows the shared passphrase.\nWhich change BEST prevents this?",
+  "correct": [
+   "Move to 802.1X with EAP-TLS so clients verify the network's certificate."
+  ],
+  "wrong": [
+   "Use a longer SSID so the twin is harder to copy.",
+   "Hide the SSID so the attacker cannot see the network.",
+   "Rotate the PSK monthly and email it to all employees."
+  ],
+  "ex": "Certificate-based auth prevents impersonation."
+ },
+ {
+  "q": "Which of the following is a weakness of PSK networks regarding evil twins?",
+  "correct": [
+   "Shared key known"
+  ],
+  "wrong": [
+   "Keys rotate per session",
+   "Server certs are validated",
+   "Management frames are signed"
+  ],
+  "ex": "Knowing the PSK lets an attacker build a convincing twin."
+ },
+ {
+  "q": "A security team wants clients to authenticate the network, not just the network authenticating clients.\nWhich method is BEST?",
+  "correct": [
+   "EAP-TLS mutual auth"
+  ],
+  "wrong": [
+   "Open authentication",
+   "WEP shared key",
+   "MAC filtering"
+  ],
+  "ex": "Mutual authentication verifies both sides."
+ },
+ {
+  "q": "Which of the following frame types do attackers forge to disconnect clients before an evil twin attack?",
+  "correct": [
+   "Deauthentication"
+  ],
+  "wrong": [
+   "Beacon",
+   "Probe request",
+   "Association"
+  ],
+  "ex": "Deauth frames force clients off."
+ },
+ {
+  "q": "A student lists evil twin defenses.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "Cert validation",
+   "PMF (802.11w)"
+  ],
+  "wrong": [
+   "Open Wi-Fi for all staff",
+   "Disable wireless encryption",
+   "Auto-join all networks"
+  ],
+  "ex": "Validate the network and protect management frames."
+ },
+ {
+  "q": "An evil twin uses SSLstrip to downgrade HTTPS connections to HTTP.\nWhich control BEST protects users?",
+  "correct": [
+   "HSTS"
+  ],
+  "wrong": [
+   "Hidden SSID",
+   "DHCP snooping",
+   "Port security"
+  ],
+  "ex": "HSTS prevents downgrade."
+ },
+ {
+  "q": "Which of the following BEST describes how VPNs protect against evil twins?",
+  "correct": [
+   "Encrypts traffic"
+  ],
+  "wrong": [
+   "Hide the SSID name",
+   "Boost the client signal",
+   "Assign VLANs to clients"
+  ],
+  "ex": "Data stays encrypted even through a malicious AP."
+ },
+ {
+  "q": "A hotel's legitimate Wi-Fi is open, and an attacker sets up a twin with the same name.\nWhy is the twin easy to create?",
+  "correct": [
+   "Open networks lack auth"
+  ],
+  "wrong": [
+   "WPA3 is too strong",
+   "Certificates are required",
+   "PMF is mandatory"
+  ],
+  "ex": "No credentials are needed to mimic an open network."
+ },
+ {
+  "q": "Which of the following is MOST likely affected first when users join an evil twin?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Power availability",
+   "Cooling",
+   "Licensing"
+  ],
+  "ex": "Traffic can be observed."
+ },
+ {
+  "q": "A help desk trains users on evil twins.\nWhich tips are BEST? (Choose two.)",
+  "correct": [
+   "Verify names",
+   "VPN on public Wi-Fi"
+  ],
+  "wrong": [
+   "Accept all trust prompts",
+   "Use HTTP sites only",
+   "Disable OS updates"
+  ],
+  "ex": "Careful selection and VPN use protect users."
+ },
+ {
+  "q": "An attacker sets up an evil twin of the company's guest network in the lobby to capture visitor logins.\nWhich control helps the company detect it?",
+  "correct": [
+   "WIPS sensors"
+  ],
+  "wrong": [
+   "Longer leases",
+   "Bigger DHCP pool",
+   "Static ARP"
+  ],
+  "ex": "Wireless sensors detect impostor APs."
+ },
+ {
+  "q": "Which of the following BEST describes \"BSSID\"?",
+  "correct": [
+   "AP radio MAC"
+  ],
+  "wrong": [
+   "The network name text",
+   "A DHCP scope identifier",
+   "An 802.1Q VLAN tag"
+  ],
+  "ex": "The BSSID identifies a specific AP radio."
+ },
+ {
+  "q": "Two networks with the same SSID appear, but their BSSIDs have different vendor prefixes.\nWhich is MOST likely?",
+  "correct": [
+   "An impostor AP is copying the SSID, likely as an evil twin."
+  ],
+  "wrong": [
+   "This is normal mesh operation between the company's APs.",
+   "Clients are roaming between two bands on the same AP.",
+   "The DHCP server is assigning two different gateways."
+  ],
+  "ex": "Different vendors suggest an unauthorized AP."
+ },
+ {
+  "q": "Which of the following 802.11 feature allows clients to verify they're talking to the real AP in enterprise networks?",
+  "correct": [
+   "RADIUS server cert"
+  ],
+  "wrong": [
+   "The SSID broadcast",
+   "The channel number",
+   "The beacon interval"
+  ],
+  "ex": "The cert proves the authentication server's identity."
+ },
+ {
+  "q": "A network team responds to an evil twin incident.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Remove device",
+   "Reset credentials"
+  ],
+  "wrong": [
+   "Ignore the incident",
+   "Disable all logging",
+   "Share the PSK widely"
+  ],
+  "ex": "Contain and remediate."
+ },
+ {
+  "q": "After an evil twin attack, several users' email passwords were captured.\nWhich is the BEST immediate action?",
+  "correct": [
+   "Reset the affected users' passwords and review their accounts for misuse."
+  ],
+  "wrong": [
+   "Rename the corporate SSID so users avoid the twin next time.",
+   "Reboot all of the access points to clear the attacker.",
+   "Wait to see whether any accounts are actually misused."
+  ],
+  "ex": "Compromised credentials must be changed."
+ },
+ {
+  "q": "Which of the following describes \"WiFi Pineapple\"?",
+  "correct": [
+   "Attack platform"
+  ],
+  "wrong": [
+   "A copper cable tester",
+   "A PoE power injector",
+   "An internal DNS server"
+  ],
+  "ex": "It's a tool that can create rogue/evil twin APs."
+ },
+ {
+  "q": "A security auditor uses a portable device to test whether employees connect to fake corporate SSIDs.\nWhich assessment is this?",
+  "correct": [
+   "Wireless pen test"
+  ],
+  "wrong": [
+   "Cable certification",
+   "Power audit",
+   "DNS audit"
+  ],
+  "ex": "Authorized testing evaluates evil twin susceptibility."
+ },
+ {
+  "q": "Which of the following is MOST likely required for an evil twin to intercept internet traffic?",
+  "correct": [
+   "The twin needs its own upstream internet connection so it can relay victims traffic."
+  ],
+  "wrong": [
+   "The twin works best with no internet connection at all.",
+   "The twin must be plugged into the company's core switch.",
+   "The twin must use the same BSSID as the real access point."
+  ],
+  "ex": "The twin forwards traffic to stay unnoticed."
+ },
+ {
+  "q": "An engineer hardens client devices against evil twins.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "Pinned CA",
+   "Remove old SSIDs"
+  ],
+  "wrong": [
+   "Trust any certificate",
+   "Auto-connect to open networks",
+   "Disable the VPN client"
+  ],
+  "ex": "Pin trust and limit auto-joins."
+ },
+ {
+  "q": "Corporate laptops are managed by MDM, and Wi-Fi profiles pin the RADIUS server name and CA.\nWhich effect does this have?",
+  "correct": [
+   "Fake auth blocked"
+  ],
+  "wrong": [
+   "Twins become easier to join",
+   "There is no effect at all",
+   "Wi-Fi becomes disabled"
+  ],
+  "ex": "Pinned trust prevents connecting to fake servers."
+ },
+ {
+  "q": "Which of the following CIA elements does an evil twin MOST threaten?",
+  "correct": [
+   "Confidentiality/integrity"
+  ],
+  "wrong": [
+   "Power and cooling capacity",
+   "Software licensing only",
+   "Physical door locks"
+  ],
+  "ex": "Traffic can be read and modified."
+ },
+ {
+  "q": "An attacker's twin injects ads into users' HTTP web pages.\nWhich CIA element is affected?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Physical security",
+   "Power",
+   "Cooling"
+  ],
+  "ex": "Content is modified."
+ },
+ {
+  "q": "Which of the following is the BEST summary of an evil twin?",
+  "correct": [
+   "Impostor AP"
+  ],
+  "wrong": [
+   "An impostor DHCP server",
+   "An impostor DNS record",
+   "An impostor access switch"
+  ],
+  "ex": "It impersonates a legitimate AP."
+ },
+ {
+  "q": "Which of the following wireless security mode is MOST vulnerable to evil twin impersonation?",
+  "correct": [
+   "Open network"
+  ],
+  "wrong": [
+   "WPA3-Enterprise EAP-TLS",
+   "WPA2-Enterprise with pinned CA",
+   "802.1X with certs"
+  ],
+  "ex": "Open networks offer no authentication."
+ },
+ {
+  "q": "A student contrasts evil twin and rogue AP.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Twin copies SSID",
+   "Rogue unauthorized"
+  ],
+  "wrong": [
+   "A twin is an authorized AP",
+   "A rogue must copy an SSID",
+   "Both are network switches"
+  ],
+  "ex": "Twins impersonate; rogues are unapproved."
+ }
+]

@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes a rogue DHCP server?",
+  "correct": [
+   "Unauthorized DHCP server"
+  ],
+  "wrong": [
+   "Backup DHCP server",
+   "A DHCP relay",
+   "The DNS server"
+  ],
+  "ex": "Rogue DHCP servers hand out unauthorized settings."
+ },
+ {
+  "q": "Several users receive IP addresses in 192.168.0.0/24 instead of the company's 10.10.0.0/16 range and can't reach internal servers.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Rogue DHCP server"
+  ],
+  "wrong": [
+   "Expired DNS records",
+   "Spanning tree loop",
+   "Overloaded PoE budget"
+  ],
+  "ex": "A home router plugged in can act as a rogue DHCP server."
+ },
+ {
+  "q": "Which of the following switch feature BEST prevents rogue DHCP servers?",
+  "correct": [
+   "DHCP snooping"
+  ],
+  "wrong": [
+   "Storm control",
+   "LACP uplinks",
+   "PortFast"
+  ],
+  "ex": "Snooping allows DHCP offers only from trusted ports."
+ },
+ {
+  "q": "An engineer configures DHCP snooping.\nWhich steps are correct? (Choose two.)",
+  "correct": [
+   "Trust server-facing ports",
+   "Enable on user VLANs"
+  ],
+  "wrong": [
+   "Trust all user ports",
+   "Disable on server VLAN only",
+   "Allow offers from anywhere"
+  ],
+  "ex": "Trust only legitimate DHCP paths."
+ },
+ {
+  "q": "Which of the following is the attacker's MOST likely goal with a rogue DHCP server?",
+  "correct": [
+   "Set malicious gateway/DNS"
+  ],
+  "wrong": [
+   "Increase lease times only",
+   "Improve Wi-Fi coverage",
+   "Reduce broadcast traffic"
+  ],
+  "ex": "Controlling gateway and DNS enables on-path attacks."
+ },
+ {
+  "q": "Users get correct IP ranges, but their default gateway is a laptop on the network.\nWhich attack is MOST likely?",
+  "correct": [
+   "A rogue DHCP server is assigning the laptop as the default gateway."
+  ],
+  "wrong": [
+   "A MAC flooding attack is forcing the switch to act like a hub.",
+   "The DNS server is returning the laptop's address for every lookup.",
+   "The legitimate DHCP scope was configured with a typo by IT."
+  ],
+  "ex": "The rogue server set itself as the gateway."
+ },
+ {
+  "q": "Which of the following BEST describes a rogue access point?",
+  "correct": [
+   "Unauthorized AP on network"
+  ],
+  "wrong": [
+   "The company's guest AP",
+   "A controller-managed AP",
+   "A mesh AP in the warehouse"
+  ],
+  "ex": "Rogue APs bypass network security controls."
+ },
+ {
+  "q": "An employee plugs a personal wireless router into a desk jack to get better Wi-Fi.\nWhich risk is introduced?",
+  "correct": [
+   "Rogue AP backdoor"
+  ],
+  "wrong": [
+   "Better security",
+   "Faster DNS",
+   "Stronger encryption"
+  ],
+  "ex": "It creates an unmanaged entry point to the LAN."
+ },
+ {
+  "q": "Which of the following tools BEST detects rogue APs?",
+  "correct": [
+   "Wireless IDS/IPS"
+  ],
+  "wrong": [
+   "Cable certifier",
+   "Optical power meter",
+   "Loopback plug"
+  ],
+  "ex": "WIDS/WIPS scans for unauthorized APs."
+ },
+ {
+  "q": "A security team searches for rogue APs.\nWhich methods help? (Choose two.)",
+  "correct": [
+   "Wireless scans",
+   "Switch MAC/port audits"
+  ],
+  "wrong": [
+   "DNS zone transfers",
+   "NTP monitoring",
+   "SNMP traps for PoE only"
+  ],
+  "ex": "RF surveys and wired-side checks find rogues."
+ },
+ {
+  "q": "Which of the following BEST prevents unauthorized devices like rogue APs from getting network access on wired ports?",
+  "correct": [
+   "802.1X or NAC"
+  ],
+  "wrong": [
+   "Longer DHCP leases",
+   "A hidden SSID",
+   "Static ARP entries"
+  ],
+  "ex": "Port authentication blocks unknown devices."
+ },
+ {
+  "q": "A WIPS detects an AP broadcasting the corporate SSID that is not in the controller's inventory.\nWhich is the BEST next step?",
+  "correct": [
+   "Locate the AP, contain it, and remove it from the network."
+  ],
+  "wrong": [
+   "Add the AP to the authorized list so the alerts stop.",
+   "Ignore the alert because the SSID matches the corporate name.",
+   "Change the corporate SSID so users avoid the unknown AP."
+  ],
+  "ex": "Unauthorized APs should be found and removed."
+ },
+ {
+  "q": "Which of the following DHCP snooping port state allows DHCP server messages?",
+  "correct": [
+   "Trusted"
+  ],
+  "wrong": [
+   "Untrusted",
+   "Err-disabled",
+   "Blocking"
+  ],
+  "ex": "Only trusted ports may send offers/ACKs."
+ },
+ {
+  "q": "After enabling DHCP snooping, no clients get addresses. The DHCP server is on another switch connected via uplink.\nWhich is the MOST likely issue?",
+  "correct": [
+   "The uplink toward the DHCP server was left as an untrusted port."
+  ],
+  "wrong": [
+   "The DNS server is not resolving the DHCP server's host name.",
+   "The DHCP scope ran out of addresses when snooping was enabled.",
+   "The access ports need PortFast enabled before DHCP will work."
+  ],
+  "ex": "Offers arrive on an untrusted uplink and are dropped."
+ },
+ {
+  "q": "An analyst compares rogue devices.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Rogue DHCP sets bad config",
+   "Rogue AP bypasses controls"
+  ],
+  "wrong": [
+   "Rogue DHCP fills CAM tables",
+   "Rogue AP double-tags VLANs",
+   "Both are DNS records"
+  ],
+  "ex": "Each undermines network trust differently."
+ },
+ {
+  "q": "Which of the following describes DHCP option 82?",
+  "correct": [
+   "Relay agent info"
+  ],
+  "wrong": [
+   "The default gateway",
+   "The DNS servers",
+   "The lease time"
+  ],
+  "ex": "Option 82 adds switch/port info, used with snooping."
+ },
+ {
+  "q": "A switch drops DHCP requests with option 82 inserted by a downstream switch.\nWhich setting MOST likely needs adjustment?",
+  "correct": [
+   "Option 82 settings"
+  ],
+  "wrong": [
+   "The DNS forwarder setting",
+   "The NTP server setting",
+   "The SNMP community string"
+  ],
+  "ex": "Option 82 handling must match the design."
+ },
+ {
+  "q": "Which of the following BEST describes a rogue service in general?",
+  "correct": [
+   "An unapproved service"
+  ],
+  "wrong": [
+   "An approved backup",
+   "A monitored firewall",
+   "A licensed app"
+  ],
+  "ex": "Any unapproved server or service is rogue."
+ },
+ {
+  "q": "A developer runs an unauthorized DNS server on a test VM that starts answering production queries.\nWhich term BEST describes it?",
+  "correct": [
+   "Rogue service"
+  ],
+  "wrong": [
+   "Honeypot",
+   "Load balancer",
+   "Jump box"
+  ],
+  "ex": "Unapproved services can disrupt and endanger the network."
+ },
+ {
+  "q": "Which of the following is MOST likely to detect rogue DHCP servers on the network?",
+  "correct": [
+   "DHCP snooping logs"
+  ],
+  "wrong": [
+   "Wireless heat maps",
+   "Cable maps",
+   "Rack diagrams"
+  ],
+  "ex": "Snooping logs show offers on untrusted ports."
+ },
+ {
+  "q": "A school deals with students plugging in travel routers.\nWhich controls are BEST? (Choose two.)",
+  "correct": [
+   "Port security",
+   "DHCP snooping"
+  ],
+  "wrong": [
+   "Open all switch ports",
+   "Trust all switch ports",
+   "Disable switch logging"
+  ],
+  "ex": "Authenticate ports and block rogue DHCP."
+ },
+ {
+  "q": "A rogue AP is found connected to a switch port in a storage room.\nWhich action BEST prevents recurrence?",
+  "correct": [
+   "Disable unused switch ports and enable 802.1X on active ones."
+  ],
+  "wrong": [
+   "Add a stronger lock to the storage room door and leave ports as is.",
+   "Change the corporate SSID and the Wi-Fi password every month.",
+   "Move the switch to a different rack inside the storage room."
+  ],
+  "ex": "Unused ports should be shut down."
+ },
+ {
+  "q": "Which of the following describes \"wireless containment\" by WIPS?",
+  "correct": [
+   "Disrupt rogue links"
+  ],
+  "wrong": [
+   "Encrypt rogue traffic",
+   "Authorize the rogue",
+   "Boost rogue signals"
+  ],
+  "ex": "Containment deauths clients from rogues (where legal)."
+ },
+ {
+  "q": "A company's WIPS is configured to automatically contain any AP it sees, including neighbors' APs.\nWhich concern is MOST important?",
+  "correct": [
+   "Containing neighbors' legitimate APs may break the law and disrupt other businesses."
+  ],
+  "wrong": [
+   "Containment will make the company's own wireless coverage much stronger.",
+   "Containment only works against APs using the 2.4 GHz band.",
+   "Containment requires DHCP snooping on every access switch first."
+  ],
+  "ex": "Containing third-party APs can violate regulations."
+ },
+ {
+  "q": "Which of the following is MOST likely the first sign of a rogue DHCP server for users?",
+  "correct": [
+   "Wrong IP or gateway"
+  ],
+  "wrong": [
+   "Faster internet access speeds",
+   "Better Wi-Fi signal",
+   "Shorter login times"
+  ],
+  "ex": "Clients get incorrect settings."
+ },
+ {
+  "q": "A technician investigates a suspected rogue DHCP server.\nWhich steps help locate it? (Choose two.)",
+  "correct": [
+   "Check server ID",
+   "Trace MAC to port"
+  ],
+  "wrong": [
+   "Reboot the core router",
+   "Change all of the SSIDs",
+   "Shorten the DNS TTL"
+  ],
+  "ex": "The lease shows the server; the MAC table finds the port."
+ },
+ {
+  "q": "Which of the following command on Windows shows which DHCP server issued a lease?",
+  "correct": [
+   "ipconfig /all"
+  ],
+  "wrong": [
+   "arp -a",
+   "netstat -an",
+   "nslookup"
+  ],
+  "ex": "ipconfig /all lists the DHCP server address."
+ },
+ {
+  "q": "ipconfig /all shows \"DHCP Server: 192.168.1.1,\" but the company's DHCP server is 10.0.0.5.\nWhich is the BEST conclusion?",
+  "correct": [
+   "A rogue DHCP server at 192.168.1.1 issued the lease instead of the real server."
+  ],
+  "wrong": [
+   "This is normal network operation, and no action is required.",
+   "The client's DNS cache must be flushed to fix the lease.",
+   "The company's DHCP server has changed its IP address on its own."
+  ],
+  "ex": "An unexpected DHCP server indicates a rogue."
+ },
+ {
+  "q": "Which of the following BEST describes a \"shadow IT\" device?",
+  "correct": [
+   "An unapproved device"
+  ],
+  "wrong": [
+   "An approved switch",
+   "A managed AP",
+   "A licensed server"
+  ],
+  "ex": "Shadow IT bypasses IT approval."
+ },
+ {
+  "q": "A department installs its own NAS and wireless router without IT approval.\nWhich term BEST describes this?",
+  "correct": [
+   "Shadow IT"
+  ],
+  "wrong": [
+   "Managed IT",
+   "Cloud hosting",
+   "Help desk"
+  ],
+  "ex": "Unapproved infrastructure is shadow IT."
+ },
+ {
+  "q": "Which of the following describes rogue AP risk on a wired network?",
+  "correct": [
+   "Bypasses perimeter controls"
+  ],
+  "wrong": [
+   "Adds LAN encryption",
+   "Reduces attack surface",
+   "Improves NAC coverage"
+  ],
+  "ex": "Attackers can connect wirelessly to the internal LAN."
+ },
+ {
+  "q": "A security engineer hardens wired access against rogue devices.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "802.1X",
+   "Shut unused ports"
+  ],
+  "wrong": [
+   "Leave unused ports open",
+   "VLAN 1 for all devices",
+   "Disable NAC enforcement"
+  ],
+  "ex": "Authenticate and minimize open ports."
+ },
+ {
+  "q": "A rogue DHCP server on a guest VLAN is handing out addresses, but corporate VLANs are fine.\nWhich explains the limited impact?",
+  "correct": [
+   "VLAN-scoped DHCP"
+  ],
+  "wrong": [
+   "DNS isolation between VLANs",
+   "PoE separation by VLAN",
+   "The spanning tree root"
+  ],
+  "ex": "DHCP broadcasts stay within the VLAN."
+ },
+ {
+  "q": "Which of the following describes \"DHCP starvation\" in relation to rogue DHCP?",
+  "correct": [
+   "Exhaust real pool"
+  ],
+  "wrong": [
+   "Flooding a DNS server",
+   "Flooding the ARP cache",
+   "Flooding STP BPDUs"
+  ],
+  "ex": "Attackers exhaust the real pool so clients accept rogue offers."
+ },
+ {
+  "q": "An attacker exhausts the legitimate DHCP pool, then starts a rogue DHCP server.\nWhich two attacks are combined?",
+  "correct": [
+   "Starvation + rogue"
+  ],
+  "wrong": [
+   "Smurf and SYN flood",
+   "VLAN hopping and DTP",
+   "Evil twin and WPS"
+  ],
+  "ex": "Starvation drives clients to the rogue."
+ },
+ {
+  "q": "Which of the following feature limits DHCP request rates per port?",
+  "correct": [
+   "Snooping rate limit"
+  ],
+  "wrong": [
+   "STP PortFast on edges",
+   "BPDU filtering on ports",
+   "VTP pruning on trunks"
+  ],
+  "ex": "Rate limiting mitigates starvation."
+ },
+ {
+  "q": "An admin defends against DHCP starvation.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "MAC limit",
+   "Rate limit"
+  ],
+  "wrong": [
+   "A larger DNS TTL",
+   "Disable DHCP snooping",
+   "Trust all access ports"
+  ],
+  "ex": "Limit MACs and request rates."
+ },
+ {
+  "q": "A WIPS reports an AP with the company SSID but a MAC address vendor that the company never purchased.\nWhich is MOST likely?",
+  "correct": [
+   "Rogue/evil twin AP"
+  ],
+  "wrong": [
+   "Normal neighbor AP",
+   "DHCP failure",
+   "STP issue"
+  ],
+  "ex": "Unknown hardware advertising the SSID is suspicious."
+ },
+ {
+  "q": "Which of the following describes an \"ad hoc\" network created by a user's laptop?",
+  "correct": [
+   "Peer-to-peer wireless"
+  ],
+  "wrong": [
+   "Controller-managed WLAN",
+   "Wired trunk",
+   "VPN tunnel"
+  ],
+  "ex": "Ad hoc networks bypass infrastructure APs."
+ },
+ {
+  "q": "A laptop on the corporate LAN shares its connection via a mobile hotspot feature.\nWhich risk does this create?",
+  "correct": [
+   "Unmanaged bridge"
+  ],
+  "wrong": [
+   "Faster Wi-Fi for users",
+   "Better overall security",
+   "Lower network latency"
+  ],
+  "ex": "It bridges outsiders to the LAN."
+ },
+ {
+  "q": "Which of the following policy helps prevent rogue devices?",
+  "correct": [
+   "Acceptable use"
+  ],
+  "wrong": [
+   "Password expiration policy",
+   "Data retention policy",
+   "Change freeze policy"
+  ],
+  "ex": "AUPs forbid unauthorized devices."
+ },
+ {
+  "q": "An organization finds rogue APs monthly despite policies.\nWhich technical control BEST enforces the policy?",
+  "correct": [
+   "NAC + WIPS"
+  ],
+  "wrong": [
+   "Email reminders",
+   "Bigger DHCP pool",
+   "Longer SSIDs"
+  ],
+  "ex": "Technology enforces what policy states."
+ },
+ {
+  "q": "Which of the following is MOST likely logged by a switch when DHCP snooping drops a rogue offer?",
+  "correct": [
+   "Snooping drop log"
+  ],
+  "wrong": [
+   "A DNS timeout message",
+   "An NTP sync error",
+   "An STP topology change"
+  ],
+  "ex": "Snooping logs drops on untrusted ports."
+ },
+ {
+  "q": "A student lists rogue device types.\nWhich are rogue devices/services? (Choose two.)",
+  "correct": [
+   "Unauthorized AP",
+   "Unauthorized DHCP"
+  ],
+  "wrong": [
+   "Approved firewall",
+   "Managed switch",
+   "Company DNS"
+  ],
+  "ex": "Unapproved services are rogue."
+ },
+ {
+  "q": "A rogue AP is configured as open with no password and connected to the finance VLAN.\nWhich is the GREATEST risk?",
+  "correct": [
+   "Outsiders nearby can join the AP and reach the internal network."
+  ],
+  "wrong": [
+   "Finance users will see faster file transfers to the server.",
+   "The rogue AP will encrypt all finance traffic automatically.",
+   "The switch will shut the port down because of BPDU guard."
+  ],
+  "ex": "Open access bridges attackers into the VLAN."
+ },
+ {
+  "q": "Which of the following BEST describes \"rogue DHCP\" vs. \"DHCP relay\"?",
+  "correct": [
+   "Unauthorized vs. legit"
+  ],
+  "wrong": [
+   "Both are legitimate agents",
+   "Both are malicious servers",
+   "Both are DNS record types"
+  ],
+  "ex": "Relays are legitimate forwarding agents."
+ },
+ {
+  "q": "An IP phone VLAN suddenly gets addresses from an unknown server, and phones lose registration.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Rogue DHCP"
+  ],
+  "wrong": [
+   "A SIP provider outage",
+   "NTP clock drift",
+   "A fiber cut at the ISP"
+  ],
+  "ex": "Wrong options break phone provisioning."
+ },
+ {
+  "q": "Which of the following CIA element is MOST affected when rogue DHCP sends clients to a nonexistent gateway?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality only",
+   "Physical security",
+   "Licensing"
+  ],
+  "ex": "Clients lose connectivity."
+ },
+ {
+  "q": "A SOC creates rogue device detections.\nWhich data sources help? (Choose two.)",
+  "correct": [
+   "NAC logs",
+   "WIPS alerts"
+  ],
+  "wrong": [
+   "Office floor photos",
+   "Rack temperature logs",
+   "UPS battery reports"
+  ],
+  "ex": "Access logs and wireless sensors detect rogues."
+ },
+ {
+  "q": "Which of the following is the BEST summary of rogue devices?",
+  "correct": [
+   "Unapproved devices"
+  ],
+  "wrong": [
+   "Approved infrastructure",
+   "Backup servers only",
+   "Honeypots only"
+  ],
+  "ex": "Rogues are unauthorized and untrusted."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes the recovery point objective (RPO)?",
+  "correct": [
+   "RPO is the maximum amount of data loss, measured in time, that the business accepts."
+  ],
+  "wrong": [
+   "RPO is the maximum time allowed to restore a service after an outage.",
+   "RPO is the average time that passes between two hardware failures.",
+   "RPO is the average time technicians take to repair a failure."
+  ],
+  "ex": "RPO is how much data (measured in time) the business can afford to lose."
+ },
+ {
+  "q": "Which of the following statements BEST describes the recovery time objective (RTO)?",
+  "correct": [
+   "RTO is the maximum acceptable time to restore a service after an outage."
+  ],
+  "wrong": [
+   "RTO is the maximum amount of data loss the business accepts.",
+   "RTO is the average time that passes between two failures.",
+   "RTO is the guaranteed uptime percentage written in an SLA."
+  ],
+  "ex": "RTO is the target time to restore service."
+ },
+ {
+  "q": "A business states it can lose no more than 15 minutes of transaction data after a failure.\nWhich metric does this define?",
+  "correct": [
+   "RPO"
+  ],
+  "wrong": [
+   "RTO",
+   "MTBF",
+   "MTTR"
+  ],
+  "ex": "Tolerable data loss is the RPO."
+ },
+ {
+  "q": "Management requires the order system be back online within 2 hours of an outage.\nWhich metric does this define?",
+  "correct": [
+   "RTO"
+  ],
+  "wrong": [
+   "RPO",
+   "MTBF",
+   "MTTF"
+  ],
+  "ex": "Time to restore is the RTO."
+ },
+ {
+  "q": "Which of the following statements BEST describes MTTR?",
+  "correct": [
+   "MTTR is the average time it takes to repair a failed component and restore it."
+  ],
+  "wrong": [
+   "MTTR is the average time that passes between two failures.",
+   "MTTR is the maximum amount of data loss that is tolerable.",
+   "MTTR is the maximum downtime that the business can survive."
+  ],
+  "ex": "Mean time to repair measures how long fixes take."
+ },
+ {
+  "q": "Which of the following statements BEST describes MTBF?",
+  "correct": [
+   "MTBF is the average operating time between failures of a repairable device."
+  ],
+  "wrong": [
+   "MTBF is the average time it takes to repair a failed device.",
+   "MTBF is the maximum amount of data loss that is tolerable.",
+   "MTBF is the maximum downtime the business can survive."
+  ],
+  "ex": "Mean time between failures measures reliability."
+ },
+ {
+  "q": "A student matches DR metrics.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "RPO – data loss",
+   "RTO – downtime"
+  ],
+  "wrong": [
+   "MTBF – repair time",
+   "MTTR – data loss",
+   "RPO – hardware lifespan"
+  ],
+  "ex": "RPO is data; RTO is time to restore."
+ },
+ {
+  "q": "A switch model has an MTBF of 200,000 hours, and a competing model has 80,000 hours.\nWhich statement is TRUE?",
+  "correct": [
+   "First is more reliable"
+  ],
+  "wrong": [
+   "Second is more reliable",
+   "Both repair at same speed",
+   "MTBF measures data loss"
+  ],
+  "ex": "Higher MTBF means fewer failures over time."
+ },
+ {
+  "q": "Backups run every 24 hours, but the business sets an RPO of 1 hour.\nWhich is the BEST action?",
+  "correct": [
+   "Back up more often"
+  ],
+  "wrong": [
+   "Lengthen backup interval",
+   "Increase the RTO value",
+   "Buy faster switches only"
+  ],
+  "ex": "Backup frequency must meet the RPO."
+ },
+ {
+  "q": "Which of the following does a shorter RPO typically require?",
+  "correct": [
+   "Backups or replication must happen more often so less data is lost."
+  ],
+  "wrong": [
+   "Backups must happen less often so storage costs stay low.",
+   "Technicians must take longer to repair each failed device.",
+   "The organization must use fewer recovery sites overall."
+  ],
+  "ex": "Lower data loss tolerance needs frequent backups or replication."
+ },
+ {
+  "q": "Which of the following does a shorter RTO typically require?",
+  "correct": [
+   "Faster recovery options"
+  ],
+  "wrong": [
+   "Slower manual restores",
+   "Fewer spare parts",
+   "Longer intervals"
+  ],
+  "ex": "Quick recovery requires hot sites, redundancy, or automation."
+ },
+ {
+  "q": "Technicians take an average of 4 hours to replace failed core switches. The team buys on-site spares and pre-staged configs.\nWhich metric will MOST likely improve?",
+  "correct": [
+   "MTTR"
+  ],
+  "wrong": [
+   "MTBF",
+   "RPO",
+   "MTTF"
+  ],
+  "ex": "Spares reduce repair time."
+ },
+ {
+  "q": "A manager wants to reduce downtime from failures.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Keep spare parts",
+   "Use redundant devices"
+  ],
+  "wrong": [
+   "Remove all monitoring",
+   "Increase the RTO target",
+   "Back up less often"
+  ],
+  "ex": "Spares and redundancy reduce downtime."
+ },
+ {
+  "q": "Which of the following statements BEST describes MTTF?",
+  "correct": [
+   "MTTF is the average time until a non-repairable component fails."
+  ],
+  "wrong": [
+   "MTTF is the average time it takes to restore a service.",
+   "MTTF is the maximum data loss that the business tolerates.",
+   "MTTF is the maximum downtime that the business tolerates."
+  ],
+  "ex": "MTTF applies to non-repairable components."
+ },
+ {
+  "q": "A database is replicated in real time to a second site.\nWhich metric does this MOST improve?",
+  "correct": [
+   "RPO, which approaches zero"
+  ],
+  "wrong": [
+   "The disks' MTBF",
+   "The array's MTTR",
+   "The site's RTO only"
+  ],
+  "ex": "Real-time replication minimizes data loss."
+ },
+ {
+  "q": "An organization's RTO is 4 hours, but restoring from tape takes 12 hours.\nWhich is the BEST action?",
+  "correct": [
+   "A faster recovery method"
+  ],
+  "wrong": [
+   "Accept the 12-hour restore",
+   "Ignore the RTO target",
+   "Buy more backup tapes"
+  ],
+  "ex": "Recovery must meet the RTO."
+ },
+ {
+  "q": "Which of the following is MOST likely determined during a business impact analysis (BIA)?",
+  "correct": [
+   "RTO and RPO"
+  ],
+  "wrong": [
+   "VLAN numbering",
+   "Cable color codes",
+   "SSID names"
+  ],
+  "ex": "The BIA sets recovery targets based on business needs."
+ },
+ {
+  "q": "A team must decide recovery targets for payroll, email, and the public website.\nWhich process should they use?",
+  "correct": [
+   "Business impact analysis"
+  ],
+  "wrong": [
+   "A wireless site survey",
+   "Copper cable certification",
+   "Port mirroring on the core"
+  ],
+  "ex": "BIA prioritizes systems and sets targets."
+ },
+ {
+  "q": "An engineer reviews MTBF and MTTR.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Higher MTBF is better",
+   "Lower MTTR is better"
+  ],
+  "wrong": [
+   "Lower MTBF is better",
+   "Higher MTTR is better",
+   "They measure data loss"
+  ],
+  "ex": "Reliable devices fail less; fast repairs reduce downtime."
+ },
+ {
+  "q": "Which of the following formulas approximates availability?",
+  "correct": [
+   "MTBF ÷ (MTBF+MTTR)"
+  ],
+  "wrong": [
+   "MTTR ÷ MTBF only",
+   "RPO × RTO overall",
+   "MTBF − MTTR overall"
+  ],
+  "ex": "Availability depends on uptime between failures and repair time."
+ },
+ {
+  "q": "A device has MTBF of 999 hours and MTTR of 1 hour.\nWhat is its approximate availability?",
+  "correct": [
+   "99.9%"
+  ],
+  "wrong": [
+   "90.0%",
+   "99.0%",
+   "99.99%"
+  ],
+  "ex": "999 ÷ 1000 = 99.9%."
+ },
+ {
+  "q": "Which of the following is MOST likely to reduce MTTR?",
+  "correct": [
+   "Good documentation"
+  ],
+  "wrong": [
+   "Fewer backups",
+   "No spare parts",
+   "A longer RTO"
+  ],
+  "ex": "Documentation speeds troubleshooting and repair."
+ },
+ {
+  "q": "An e-commerce site loses $10,000 per minute of downtime.\nWhich recovery target will MOST likely be set?",
+  "correct": [
+   "Very short RTO"
+  ],
+  "wrong": [
+   "Very long RTO",
+   "No RTO needed",
+   "RTO of one month"
+  ],
+  "ex": "High downtime cost demands fast recovery."
+ },
+ {
+  "q": "Which of the following is typically measured in hours or minutes of lost data?",
+  "correct": [
+   "RPO"
+  ],
+  "wrong": [
+   "MTBF",
+   "MTTR",
+   "SLA"
+  ],
+  "ex": "RPO expresses acceptable data loss in time."
+ },
+ {
+  "q": "A team designs to meet a 5-minute RPO.\nWhich approaches can help? (Choose two.)",
+  "correct": [
+   "Continuous replication",
+   "Frequent snapshots"
+  ],
+  "wrong": [
+   "Weekly tape backup to vault",
+   "Monthly full backup to disk",
+   "No backups, rely on RAID"
+  ],
+  "ex": "Frequent or continuous copies meet short RPOs."
+ },
+ {
+  "q": "A server crashed at 3:00 PM. The last good backup was at 1:00 PM, and service was restored at 5:00 PM.\nWhat were the actual data loss and downtime?",
+  "correct": [
+   "2 hrs loss, 2 hrs down"
+  ],
+  "wrong": [
+   "1 hr loss, 4 hrs down",
+   "4 hrs loss, 2 hrs down",
+   "No loss, 2 hrs down"
+  ],
+  "ex": "Data from 1–3 PM was lost; outage lasted 3–5 PM."
+ },
+ {
+  "q": "Which of the following DR metric is MOST closely tied to backup frequency?",
+  "correct": [
+   "RPO"
+  ],
+  "wrong": [
+   "RTO",
+   "MTBF",
+   "MTTF"
+  ],
+  "ex": "Backup intervals determine potential data loss."
+ },
+ {
+  "q": "A vendor advertises a 4-hour onsite hardware replacement SLA.\nWhich metric does this MOST affect?",
+  "correct": [
+   "MTTR"
+  ],
+  "wrong": [
+   "MTBF",
+   "RPO",
+   "MTTF"
+  ],
+  "ex": "Faster replacement reduces repair time."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of setting an RTO that is too long for a critical system?",
+  "correct": [
+   "Excessive downtime cost"
+  ],
+  "wrong": [
+   "Too many backups",
+   "Higher MTBF",
+   "Lower MTTR"
+  ],
+  "ex": "Long RTOs allow costly outages."
+ },
+ {
+  "q": "An analyst defines DR targets.\nWhich belong in a DR plan? (Choose two.)",
+  "correct": [
+   "RTO",
+   "RPO"
+  ],
+  "wrong": [
+   "MTBF of switches",
+   "Asset tag format",
+   "Rack unit count"
+  ],
+  "ex": "Recovery targets are central to DR plans."
+ },
+ {
+  "q": "A file server has an RPO of 4 hours. Backups run every 6 hours.\nWhich statement is TRUE?",
+  "correct": [
+   "RPO is not met"
+  ],
+  "wrong": [
+   "RPO is met",
+   "RTO is met",
+   "MTBF is too low"
+  ],
+  "ex": "Up to 6 hours of data could be lost."
+ },
+ {
+  "q": "Which of the following is a common unit for MTBF?",
+  "correct": [
+   "Hours"
+  ],
+  "wrong": [
+   "Megabits per second",
+   "Decibels",
+   "Watts"
+  ],
+  "ex": "MTBF is expressed in hours."
+ },
+ {
+  "q": "An engineer compares two firewalls. One has better MTBF; the other has a faster vendor repair SLA.\nWhich pairing describes the trade-off?",
+  "correct": [
+   "Reliability vs. repair"
+  ],
+  "wrong": [
+   "Encryption versus routing",
+   "Cost versus cable type",
+   "VLAN count versus SSIDs"
+  ],
+  "ex": "MTBF is reliability; MTTR relates to repair speed."
+ },
+ {
+  "q": "Which of the following is the BEST reason to define RTO and RPO before an outage?",
+  "correct": [
+   "Guide recovery design"
+  ],
+  "wrong": [
+   "Increase WAN bandwidth",
+   "Reduce the number of SSIDs",
+   "Label all patch cables"
+  ],
+  "ex": "Targets drive backup and recovery choices."
+ },
+ {
+  "q": "A manager reviews recovery metrics.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "RTO is about time",
+   "RPO is about data"
+  ],
+  "wrong": [
+   "RTO is about data",
+   "RPO is about time to fix",
+   "Both measure reliability"
+  ],
+  "ex": "RTO = downtime; RPO = data loss."
+ },
+ {
+  "q": "A company replaces a single storage array with a clustered, redundant design.\nWhich effect is MOST likely?",
+  "correct": [
+   "Higher availability"
+  ],
+  "wrong": [
+   "A higher MTTR",
+   "A lower MTBF",
+   "A longer RPO"
+  ],
+  "ex": "Redundancy improves availability."
+ },
+ {
+  "q": "Which of the following describes \"mean\" in MTBF and MTTR?",
+  "correct": [
+   "Average"
+  ],
+  "wrong": [
+   "Maximum value",
+   "Minimum value",
+   "Median value"
+  ],
+  "ex": "Mean means average."
+ },
+ {
+  "q": "Three outages lasted 1, 2, and 3 hours.\nWhat is the MTTR?",
+  "correct": [
+   "2 hours"
+  ],
+  "wrong": [
+   "1 hour",
+   "3 hours",
+   "6 hours"
+  ],
+  "ex": "(1+2+3) ÷ 3 = 2 hours."
+ },
+ {
+  "q": "Which of the following DR metric would a hard drive manufacturer MOST likely publish?",
+  "correct": [
+   "MTBF/MTTF"
+  ],
+  "wrong": [
+   "RPO value",
+   "RTO value",
+   "SLA uptime"
+  ],
+  "ex": "Manufacturers publish reliability metrics."
+ },
+ {
+  "q": "An engineer aims to reduce MTTR.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Runbooks",
+   "Config backups"
+  ],
+  "wrong": [
+   "Remove docs",
+   "Disable alerts",
+   "Fewer spares"
+  ],
+  "ex": "Procedures and backups speed recovery."
+ },
+ {
+  "q": "A hospital's EHR system can be down no more than 30 minutes and lose no more than 1 minute of data.\nWhich values are defined?",
+  "correct": [
+   "RTO 30 min, RPO 1 min"
+  ],
+  "wrong": [
+   "RTO 1 min, RPO 30 min",
+   "MTBF 30 min, MTTR 1 min",
+   "MTTR 30 min, MTBF 1 min"
+  ],
+  "ex": "Downtime is RTO; data loss is RPO."
+ },
+ {
+  "q": "Which of the following statements BEST describes maximum tolerable downtime (MTD)?",
+  "correct": [
+   "MTD is the longest outage the business can survive before serious harm occurs."
+  ],
+  "wrong": [
+   "MTD is the average time it takes to repair a failed device.",
+   "MTD is the limit on how much data loss is acceptable.",
+   "MTD is the average time that passes between failures."
+  ],
+  "ex": "MTD is the absolute limit; RTO must be less than MTD."
+ },
+ {
+  "q": "The MTD for a service is 8 hours.\nWhich RTO is appropriate?",
+  "correct": [
+   "Under 8 hours"
+  ],
+  "wrong": [
+   "12 hours",
+   "24 hours",
+   "48 hours"
+  ],
+  "ex": "RTO must be within the MTD."
+ },
+ {
+  "q": "Which of the following is MOST likely to increase MTBF of a network?",
+  "correct": [
+   "Quality hardware"
+  ],
+  "wrong": [
+   "Frequent unplugging",
+   "Overheating racks",
+   "Overloaded PDUs"
+  ],
+  "ex": "Reliable equipment and environment reduce failures."
+ },
+ {
+  "q": "A team evaluates backup schedules against RPO.\nWhich schedules meet a 1-hour RPO? (Choose two.)",
+  "correct": [
+   "Every 30 min",
+   "Every hour"
+  ],
+  "wrong": [
+   "Every 4 hours",
+   "Once each day",
+   "Once each week"
+  ],
+  "ex": "Backups must occur at least hourly."
+ },
+ {
+  "q": "A company's RPO is 0 for its trading platform.\nWhich solution is BEST?",
+  "correct": [
+   "Synchronous replication"
+  ],
+  "wrong": [
+   "Nightly incrementals",
+   "Weekly tapes",
+   "Monthly snapshots"
+  ],
+  "ex": "Zero data loss requires synchronous replication."
+ },
+ {
+  "q": "Which of the following describes a trade-off of very short RPO and RTO?",
+  "correct": [
+   "Higher cost"
+  ],
+  "wrong": [
+   "Lower cost",
+   "No equipment needed",
+   "Less planning"
+  ],
+  "ex": "Aggressive targets require more investment."
+ },
+ {
+  "q": "Management wants zero downtime but has a very small budget.\nWhich is the BEST response?",
+  "correct": [
+   "Balance targets and cost"
+  ],
+  "wrong": [
+   "Promise zero downtime anyway",
+   "Ignore the budget constraint",
+   "Remove backups to save money"
+  ],
+  "ex": "Recovery targets must align with resources."
+ },
+ {
+  "q": "Which of the following DR metric is MOST related to how quickly technicians fix a failed device?",
+  "correct": [
+   "MTTR"
+  ],
+  "wrong": [
+   "MTBF",
+   "RPO",
+   "MTTF"
+  ],
+  "ex": "MTTR measures repair speed."
+ },
+ {
+  "q": "Which of the following DR metric is MOST related to how often a device fails?",
+  "correct": [
+   "MTBF"
+  ],
+  "wrong": [
+   "MTTR",
+   "RTO",
+   "RPO"
+  ],
+  "ex": "MTBF measures failure frequency."
+ }
+]

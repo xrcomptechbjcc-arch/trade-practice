@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes a bottleneck?",
+  "correct": [
+   "Slowest point"
+  ],
+  "wrong": [
+   "Fastest link",
+   "Unused link",
+   "Idle backup"
+  ],
+  "ex": "The narrowest point determines end-to-end performance."
+ },
+ {
+  "q": "A user has a 1 Gbps NIC, the switch uplink is 10 Gbps, but the WAN is 50 Mbps. Remote file copies max at 50 Mbps.\nWhich is the bottleneck?",
+  "correct": [
+   "The WAN link"
+  ],
+  "wrong": [
+   "The user's NIC",
+   "The 10G uplink",
+   "The core switch"
+  ],
+  "ex": "The slowest segment limits throughput."
+ },
+ {
+  "q": "A technician hunts for a bottleneck.\nWhich data helps? (Choose two.)",
+  "correct": [
+   "Link speeds",
+   "Per-hop utilization"
+  ],
+  "wrong": [
+   "Switch port descriptions",
+   "Interface MAC addresses",
+   "STP port priorities"
+  ],
+  "ex": "Compare capacity and load along the path."
+ },
+ {
+  "q": "Which of the following device resource can become a bottleneck besides link speed?",
+  "correct": [
+   "CPU and memory"
+  ],
+  "wrong": [
+   "Port descriptions",
+   "Cable jacket color",
+   "Rack labels"
+  ],
+  "ex": "Overloaded devices limit forwarding."
+ },
+ {
+  "q": "A firewall rated for 500 Mbps of inspected traffic sits on a 1 Gbps internet link. Downloads cap near 500 Mbps.\nWhich is the bottleneck?",
+  "correct": [
+   "The firewall, since its 500 Mbps inspection rate limits the 1 Gbps link."
+  ],
+  "wrong": [
+   "The ISP link, because 1 Gbps is never fully delivered.",
+   "The internal switches, since they only support Gigabit.",
+   "The users' PCs, since their NICs run at 1 Gbps."
+  ],
+  "ex": "The firewall's inspection capacity limits speed."
+ },
+ {
+  "q": "Which of the following BEST describes a NIC bottleneck?",
+  "correct": [
+   "NIC slower than path"
+  ],
+  "wrong": [
+   "NIC faster than path",
+   "NIC on wrong VLAN",
+   "NIC with static IP"
+  ],
+  "ex": "A slow NIC limits a host's throughput."
+ },
+ {
+  "q": "A server with a 100 Mbps NIC serves files to 50 users on 1 Gbps desktops.\nWhich is the BEST fix?",
+  "correct": [
+   "Upgrade server NIC"
+  ],
+  "wrong": [
+   "Upgrade desktop NICs",
+   "Change DNS",
+   "Add VLANs"
+  ],
+  "ex": "The server link is the constraint."
+ },
+ {
+  "q": "Which of the following storage factor can bottleneck network file transfers?",
+  "correct": [
+   "Slow disk I/O"
+  ],
+  "wrong": [
+   "Fast SSD storage",
+   "A large network MTU",
+   "Short patch cables"
+  ],
+  "ex": "Disks can limit how fast data is served."
+ },
+ {
+  "q": "Network monitoring shows the server link at 20% while transfers are slow, and server disk queue is high.\nWhich is the MOST likely bottleneck?",
+  "correct": [
+   "The server's storage is likely the bottleneck, not the network link."
+  ],
+  "wrong": [
+   "The network link, since it is running at 20% utilization.",
+   "The DNS server, which is slowing every file request.",
+   "The client cables, which are limiting the transfer speeds."
+  ],
+  "ex": "The network isn't saturated; storage is."
+ },
+ {
+  "q": "An engineer verifies a suspected switch bottleneck.\nWhich metrics are useful? (Choose two.)",
+  "correct": [
+   "CPU utilization",
+   "Backplane/queue drops"
+  ],
+  "wrong": [
+   "SSID count",
+   "Cable color",
+   "Rack temperature only"
+  ],
+  "ex": "Device resources and drops reveal limits."
+ },
+ {
+  "q": "Which of the following describes an uplink bottleneck?",
+  "correct": [
+   "Uplink overrun"
+  ],
+  "wrong": [
+   "Oversized uplink",
+   "Unused uplink",
+   "Fiber uplink"
+  ],
+  "ex": "Aggregated access traffic overwhelms the uplink."
+ },
+ {
+  "q": "Twenty 1 Gbps users share a single 1 Gbps uplink and complain during peak times.\nWhich fix BEST removes the bottleneck?",
+  "correct": [
+   "10G or LAG"
+  ],
+  "wrong": [
+   "Faster user NICs",
+   "Shorter patch cables",
+   "Half-duplex uplink"
+  ],
+  "ex": "More uplink capacity relieves contention."
+ },
+ {
+  "q": "Which of the following tool measures end-to-end throughput between two hosts?",
+  "correct": [
+   "iperf"
+  ],
+  "wrong": [
+   "nslookup",
+   "arp",
+   "ipconfig"
+  ],
+  "ex": "iperf tests achievable bandwidth."
+ },
+ {
+  "q": "iperf between two hosts on the same switch shows 940 Mbps, but across the WAN shows 45 Mbps.\nWhich conclusion is BEST?",
+  "correct": [
+   "The WAN path is the bottleneck, since local transfers run at full speed."
+  ],
+  "wrong": [
+   "The switch is the bottleneck because both hosts use it.",
+   "The hosts' NICs are the bottleneck for remote transfers.",
+   "iperf is unreliable, so the results should be ignored."
+  ],
+  "ex": "Local tests are fine; the WAN limits."
+ },
+ {
+  "q": "Which of the following BEST describes half-duplex as a bottleneck?",
+  "correct": [
+   "One direction at once"
+  ],
+  "wrong": [
+   "Doubles the throughput",
+   "Removes all collisions",
+   "Encrypts the data"
+  ],
+  "ex": "Half duplex reduces effective capacity."
+ },
+ {
+  "q": "A server link negotiated 100/half due to a bad cable.\nWhich effect is MOST likely?",
+  "correct": [
+   "Severe slowdown"
+  ],
+  "wrong": [
+   "Faster transfers",
+   "Better latency",
+   "No effect at all"
+  ],
+  "ex": "Low speed and half duplex bottleneck the server."
+ },
+ {
+  "q": "A student lists bottleneck sources.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "Slow WAN",
+   "Busy firewall"
+  ],
+  "wrong": [
+   "An unused switch port",
+   "A spare SFP module",
+   "Extra rack space"
+  ],
+  "ex": "Capacity-limited components cause bottlenecks."
+ },
+ {
+  "q": "Which of the following describes a \"single-threaded\" application bottleneck?",
+  "correct": [
+   "App limits throughput"
+  ],
+  "wrong": [
+   "Network limits throughput",
+   "DNS limits throughput",
+   "Cable limits throughput"
+  ],
+  "ex": "Some apps can't use full bandwidth."
+ },
+ {
+  "q": "A single file copy uses only 200 Mbps on a 10 Gbps path, but multiple parallel copies fill the link.\nWhich is the MOST likely limit?",
+  "correct": [
+   "Per-flow limit"
+  ],
+  "wrong": [
+   "The link speed",
+   "The cable category",
+   "The switch backplane"
+  ],
+  "ex": "Single flows may be limited by TCP window or app design."
+ },
+ {
+  "q": "Which of the following TCP factor can limit throughput on high-latency links?",
+  "correct": [
+   "Window size"
+  ],
+  "wrong": [
+   "VLAN ID",
+   "Port MTU",
+   "DSCP value"
+  ],
+  "ex": "Small windows limit throughput over long RTTs."
+ },
+ {
+  "q": "A 1 Gbps link to a distant data center (100 ms RTT) shows only 50 Mbps for a single TCP stream.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The TCP window size is too small for the link's 100 ms round-trip time."
+  ],
+  "wrong": [
+   "A bad patch cable at the data center end of the link.",
+   "A DNS server that is slow to resolve the data center.",
+   "A VLAN mismatch on the switch port at the remote site."
+  ],
+  "ex": "Bandwidth-delay product limits single flows."
+ },
+ {
+  "q": "Which of the following describes bandwidth-delay product?",
+  "correct": [
+   "Data in flight"
+  ],
+  "wrong": [
+   "Length times speed",
+   "Hops times size",
+   "MTU times hops"
+  ],
+  "ex": "BDP is bandwidth multiplied by RTT."
+ },
+ {
+  "q": "An engineer improves throughput on a long-haul link.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Window scaling",
+   "Parallel streams"
+  ],
+  "wrong": [
+   "Reduce the MTU to 500",
+   "Disable QoS queues",
+   "Use half duplex"
+  ],
+  "ex": "Larger windows and parallelism fill the pipe."
+ },
+ {
+  "q": "A wireless AP connects via 100 Mbps uplink, but Wi-Fi clients could reach 800 Mbps combined.\nWhich is the bottleneck?",
+  "correct": [
+   "AP uplink"
+  ],
+  "wrong": [
+   "The client radios",
+   "The SSID name",
+   "The internet link"
+  ],
+  "ex": "The AP uplink limits total throughput."
+ },
+ {
+  "q": "Which of the following BEST describes the first step in finding a bottleneck?",
+  "correct": [
+   "Map the path"
+  ],
+  "wrong": [
+   "Replace the core switch",
+   "Upgrade every NIC",
+   "Add more VLANs"
+  ],
+  "ex": "Know every link and device in the path."
+ },
+ {
+  "q": "A VPN concentrator's CPU hits 100% when 300 users connect, and throughput drops.\nWhich is the bottleneck?",
+  "correct": [
+   "The concentrator's CPU is the bottleneck when many users connect."
+  ],
+  "wrong": [
+   "The client Wi-Fi radios cannot handle VPN encryption.",
+   "The ISP link is too fast for the concentrator to use.",
+   "The users' DNS servers are slowing the VPN tunnels."
+  ],
+  "ex": "Encryption load overwhelms the CPU."
+ },
+ {
+  "q": "Which of the following feature offloads encryption to reduce CPU bottlenecks?",
+  "correct": [
+   "Crypto offload"
+  ],
+  "wrong": [
+   "STP PortFast mode",
+   "DHCP snooping",
+   "VLAN pruning"
+  ],
+  "ex": "Dedicated hardware speeds encryption."
+ },
+ {
+  "q": "A technician compares bottleneck symptoms.\nWhich indicate a device bottleneck? (Choose two.)",
+  "correct": [
+   "High CPU",
+   "Queue drops"
+  ],
+  "wrong": [
+   "Idle CPU",
+   "Low utilization",
+   "No drops"
+  ],
+  "ex": "Saturated resources show stress."
+ },
+ {
+  "q": "Users in a branch get 10 Mbps while the ISP provides 100 Mbps; the branch router is a small consumer model.\nWhich is the MOST likely bottleneck?",
+  "correct": [
+   "The branch router cannot forward traffic at the full 100 Mbps."
+  ],
+  "wrong": [
+   "The ISP is delivering only 10 Mbps to the branch.",
+   "The branch users' NICs are limited to 10 Mbps each.",
+   "The branch DNS server is limiting download speeds."
+  ],
+  "ex": "Low-end routers may not forward at line rate."
+ },
+ {
+  "q": "Which of the following describes \"line rate\"?",
+  "correct": [
+   "Full port speed"
+  ],
+  "wrong": [
+   "Half the interface speed",
+   "The average utilization",
+   "The burst rate only"
+  ],
+  "ex": "Forwarding at the link's maximum rate."
+ },
+ {
+  "q": "An IDS inline at 1 Gbps can only inspect 300 Mbps, slowing all internet traffic.\nWhich is the BEST fix?",
+  "correct": [
+   "Upgrade or TAP"
+  ],
+  "wrong": [
+   "Disable internet access",
+   "Lower the MTU",
+   "Add more VLANs"
+  ],
+  "ex": "Inline devices must handle full traffic or be passive."
+ },
+ {
+  "q": "Which of the following is MOST likely a bottleneck in a virtualized host?",
+  "correct": [
+   "Shared vNIC/uplink"
+  ],
+  "wrong": [
+   "Separate physical NICs",
+   "Unused CPU",
+   "Spare RAM"
+  ],
+  "ex": "Many VMs share the host's uplinks."
+ },
+ {
+  "q": "An admin troubleshoots slow VM networking.\nWhich items should be checked? (Choose two.)",
+  "correct": [
+   "Host uplink",
+   "vSwitch config"
+  ],
+  "wrong": [
+   "DNS TTL values",
+   "Rack unit position",
+   "SSID broadcast name"
+  ],
+  "ex": "Virtual and physical paths matter."
+ },
+ {
+  "q": "A backup over a 1 Gbps link runs at 100 Mbps because the target NAS has a 100 Mbps port.\nWhich is the BEST fix?",
+  "correct": [
+   "Upgrade NAS port"
+  ],
+  "wrong": [
+   "Upgrade backup server",
+   "Change DNS",
+   "Add VLANs"
+  ],
+  "ex": "The NAS link is the bottleneck."
+ },
+ {
+  "q": "Which of the following BEST describes \"speed mismatch\" bottleneck?",
+  "correct": [
+   "Fast-to-slow hop"
+  ],
+  "wrong": [
+   "Equal speeds",
+   "No links",
+   "Wireless only"
+  ],
+  "ex": "Traffic from faster links can overwhelm slower ones."
+ },
+ {
+  "q": "Packets drop where a 10 Gbps core link feeds a 1 Gbps access port during bursts.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Speed mismatch"
+  ],
+  "wrong": [
+   "Copper cable faults",
+   "A duplex mismatch",
+   "An STP loop"
+  ],
+  "ex": "Buffers overflow at speed transitions."
+ },
+ {
+  "q": "Which of the following describes the result of upgrading a non-bottleneck link?",
+  "correct": [
+   "Little gain"
+  ],
+  "wrong": [
+   "Major improvement",
+   "A network outage",
+   "Lower latency everywhere"
+  ],
+  "ex": "Only fixing the bottleneck improves throughput."
+ },
+ {
+  "q": "An engineer wants to prove which hop is the bottleneck.\nWhich methods help? (Choose two.)",
+  "correct": [
+   "iperf between segments",
+   "Per-hop utilization"
+  ],
+  "wrong": [
+   "Change SSIDs",
+   "Replace cables blindly",
+   "Add VLANs"
+  ],
+  "ex": "Test segment by segment."
+ },
+ {
+  "q": "A cloud app is slow, but local LAN and ISP tests are fast.\nWhich is the MOST likely bottleneck?",
+  "correct": [
+   "Cloud side"
+  ],
+  "wrong": [
+   "The user's patch cable",
+   "The local switch",
+   "The local Wi-Fi"
+  ],
+  "ex": "The issue lies beyond your network."
+ },
+ {
+  "q": "Which of the following tool helps identify which hop adds delay?",
+  "correct": [
+   "mtr/traceroute"
+  ],
+  "wrong": [
+   "arp -a",
+   "ipconfig /all",
+   "nslookup -debug"
+  ],
+  "ex": "Per-hop timing reveals slow points."
+ },
+ {
+  "q": "mtr shows latency jumps from 5 ms to 80 ms at the ISP edge hop and stays high after.\nWhich is the MOST likely bottleneck location?",
+  "correct": [
+   "The ISP edge is the likely bottleneck, since latency rises there and stays high."
+  ],
+  "wrong": [
+   "The local switch, since it is the first hop in the path.",
+   "The destination server, since it is the last hop listed.",
+   "The user's PC, since mtr was run from that host."
+  ],
+  "ex": "The increase starts at that hop."
+ },
+ {
+  "q": "Which of the following BEST describes a bottleneck's effect on queues?",
+  "correct": [
+   "Queues fill, drop"
+  ],
+  "wrong": [
+   "Queues stay empty",
+   "Queues get encrypted",
+   "Queues disappear"
+  ],
+  "ex": "Excess traffic queues at the bottleneck."
+ },
+ {
+  "q": "A student lists ways to remove bottlenecks.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "Increase capacity",
+   "Reduce load"
+  ],
+  "wrong": [
+   "Ignore it",
+   "Disable monitoring",
+   "Add hubs"
+  ],
+  "ex": "Either add capacity or reduce demand."
+ },
+ {
+  "q": "A wireless bridge between buildings is 54 Mbps, while each building has gigabit LANs.\nWhich is the bottleneck?",
+  "correct": [
+   "Wireless bridge"
+  ],
+  "wrong": [
+   "The gigabit LANs",
+   "The core switches",
+   "The user PCs"
+  ],
+  "ex": "The bridge limits inter-building traffic."
+ },
+ {
+  "q": "Which of the following is MOST likely the bottleneck in a home office with fiber internet and old Wi-Fi?",
+  "correct": [
+   "Wi-Fi link"
+  ],
+  "wrong": [
+   "Fiber service",
+   "ISP core",
+   "Cloud app"
+  ],
+  "ex": "Old Wi-Fi can't match fiber speeds."
+ },
+ {
+  "q": "A user on Wi-Fi 4 (802.11n) gets 70 Mbps on a 1 Gbps internet plan, while wired tests show 940 Mbps.\nWhich is the bottleneck?",
+  "correct": [
+   "Wi-Fi link"
+  ],
+  "wrong": [
+   "The ISP link",
+   "The router WAN port",
+   "The cloud service"
+  ],
+  "ex": "Wired results show the internet is fine."
+ },
+ {
+  "q": "Which of the following BEST summarizes bottlenecking?",
+  "correct": [
+   "Weakest link"
+  ],
+  "wrong": [
+   "The strongest link limits it",
+   "Only routers limit it",
+   "Only Wi-Fi limits it"
+  ],
+  "ex": "The slowest component sets the pace."
+ },
+ {
+  "q": "An engineer plans a network upgrade.\nWhich practices avoid new bottlenecks? (Choose two.)",
+  "correct": [
+   "Size uplinks",
+   "Check specs"
+  ],
+  "wrong": [
+   "Upgrade edge ports only",
+   "Ignore firewall limits",
+   "Skip throughput testing"
+  ],
+  "ex": "Plan holistically."
+ },
+ {
+  "q": "After upgrading the ISP to 1 Gbps, speeds stay at 300 Mbps because of the firewall.\nWhich step was missed in planning?",
+  "correct": [
+   "Firewall capacity"
+  ],
+  "wrong": [
+   "Change DNS servers",
+   "Add more SSIDs",
+   "Shorten patch cables"
+  ],
+  "ex": "All path devices must support the new speed."
+ },
+ {
+  "q": "Which of the following describes \"bottleneck\" in relation to latency-sensitive apps?",
+  "correct": [
+   "Queuing delay"
+  ],
+  "wrong": [
+   "Reduces delay",
+   "Has no effect",
+   "Encrypts traffic"
+  ],
+  "ex": "Queues at bottlenecks add delay."
+ }
+]

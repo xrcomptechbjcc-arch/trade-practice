@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following is the PRIMARY purpose of a UPS?",
+  "correct": [
+   "It supplies short-term battery power so equipment stays up during outages."
+  ],
+  "wrong": [
+   "It supplies generator fuel so equipment can run for several days.",
+   "It distributes power outlets across the devices in a rack.",
+   "It transfers the building load between utility and generator."
+  ],
+  "ex": "A UPS bridges outages and conditions power until shutdown or generator start."
+ },
+ {
+  "q": "Which of the following is the PRIMARY purpose of a PDU?",
+  "correct": [
+   "It distributes power from one circuit to many devices in a rack."
+  ],
+  "wrong": [
+   "It supplies battery backup to equipment for several hours.",
+   "It generates electricity for the building during outages.",
+   "It transfers the building load between two power sources."
+  ],
+  "ex": "Power distribution units deliver power to rack equipment."
+ },
+ {
+  "q": "A rack has 20 devices but the wall has only two outlets.\nWhich device is BEST to supply power to the equipment?",
+  "correct": [
+   "A rack PDU"
+  ],
+  "wrong": [
+   "Extension cords",
+   "A desk strip",
+   "A wall adapter"
+  ],
+  "ex": "A rack PDU provides many outlets safely."
+ },
+ {
+  "q": "A brief power outage caused all switches to reboot. Management wants equipment to stay up for 10 minutes during outages.\nWhich is BEST?",
+  "correct": [
+   "A UPS"
+  ],
+  "wrong": [
+   "A larger PDU",
+   "A surge strip",
+   "A meter"
+  ],
+  "ex": "A UPS provides battery runtime."
+ },
+ {
+  "q": "A technician compares UPS and PDU.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "UPS provides battery",
+   "PDU distributes power"
+  ],
+  "wrong": [
+   "PDUs provide hours of battery",
+   "UPS units only add outlets",
+   "PDUs generate their own power"
+  ],
+  "ex": "UPS supplies backup; PDU distributes."
+ },
+ {
+  "q": "Which of the following describes a generator in a data center power design?",
+  "correct": [
+   "Long-term backup power"
+  ],
+  "wrong": [
+   "Seconds of battery power",
+   "Rack outlet distribution",
+   "Surge protection only"
+  ],
+  "ex": "Generators supply extended power; the UPS bridges until they start."
+ },
+ {
+  "q": "A data center loses utility power. The UPS carries the load for 30 seconds until power returns from another source.\nWhich source MOST likely took over?",
+  "correct": [
+   "A generator"
+  ],
+  "wrong": [
+   "A second PDU",
+   "A surge strip",
+   "A battery charger"
+  ],
+  "ex": "Generators start and take load from the UPS."
+ },
+ {
+  "q": "Which of the following describes a \"switched\" or \"managed\" PDU?",
+  "correct": [
+   "Remote outlet control"
+  ],
+  "wrong": [
+   "Battery backup for each outlet",
+   "Built-in surge-only protection",
+   "Automatic generator start-up"
+  ],
+  "ex": "Managed PDUs allow remote power cycling and monitoring."
+ },
+ {
+  "q": "A remote router hangs and no one is on site. The rack has a managed PDU.\nWhich is the BEST action?",
+  "correct": [
+   "Power-cycle the outlet remotely"
+  ],
+  "wrong": [
+   "Drive out later",
+   "Call the ISP",
+   "Replace the router"
+  ],
+  "ex": "Managed PDUs allow remote reboot."
+ },
+ {
+  "q": "Which of the following units measures the power drawn by equipment?",
+  "correct": [
+   "Watts"
+  ],
+  "wrong": [
+   "Ohms",
+   "Hertz",
+   "Decibels"
+  ],
+  "ex": "Power load is measured in watts (or VA)."
+ },
+ {
+  "q": "Which of the following describes VA (volt-amperes) on a UPS rating?",
+  "correct": [
+   "Apparent power"
+  ],
+  "wrong": [
+   "Battery runtime",
+   "Outlet count",
+   "Input voltage"
+  ],
+  "ex": "VA is apparent power; watts is real power."
+ },
+ {
+  "q": "A rack's equipment draws 1,800 W. A UPS is rated 1,500 W.\nWhich is the MOST likely result?",
+  "correct": [
+   "The UPS overloads"
+  ],
+  "wrong": [
+   "It runs longer",
+   "Equipment uses less",
+   "Nothing changes"
+  ],
+  "ex": "The load exceeds UPS capacity."
+ },
+ {
+  "q": "A technician adds new servers and the PDU's breaker trips.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The circuit is overloaded"
+  ],
+  "wrong": [
+   "The UPS battery is old",
+   "The generator failed",
+   "The PDU is unlabeled"
+  ],
+  "ex": "The load exceeded the breaker or PDU rating."
+ },
+ {
+  "q": "Which of the following is a common recommendation for circuit load?",
+  "correct": [
+   "Stay under 80%"
+  ],
+  "wrong": [
+   "Run at 120% of rating",
+   "Run circuits at 100% always",
+   "Ignore breaker ratings"
+  ],
+  "ex": "Continuous loads should not exceed 80% of breaker rating."
+ },
+ {
+  "q": "A 20 A circuit feeds a PDU. The admin wants to follow the 80% guideline.\nWhich is the maximum continuous load?",
+  "correct": [
+   "16 A"
+  ],
+  "wrong": [
+   "20 A",
+   "24 A",
+   "12 A"
+  ],
+  "ex": "20 × 0.8 = 16 A."
+ },
+ {
+  "q": "An engineer designs redundant power for a rack.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Dual PDUs (A/B feeds)",
+   "Dual PSUs per device"
+  ],
+  "wrong": [
+   "One PDU for every device",
+   "Both PSUs on one outlet strip",
+   "No UPS on the critical racks"
+  ],
+  "ex": "Separate feeds and redundant PSUs avoid single points of failure."
+ },
+ {
+  "q": "Which of the following statements BEST describes A/B power feeds?",
+  "correct": [
+   "Each rack receives power from two independent sources for redundancy."
+  ],
+  "wrong": [
+   "Two outlets on one power strip are labeled A and B.",
+   "Battery and solar power are combined into one feed.",
+   "One UPS is split into two halves that share one breaker."
+  ],
+  "ex": "A and B feeds come from separate circuits or UPS units."
+ },
+ {
+  "q": "A server with dual power supplies goes down when one PDU fails. Both PSUs were plugged into the same PDU.\nWhich is the BEST fix?",
+  "correct": [
+   "Split PSUs across PDUs"
+  ],
+  "wrong": [
+   "Buy a larger single PDU",
+   "Replace both server PSUs",
+   "Remove one of the PSUs"
+  ],
+  "ex": "Connect each PSU to a different feed."
+ },
+ {
+  "q": "Which of the following is the typical voltage for standard US outlets?",
+  "correct": [
+   "120 V"
+  ],
+  "wrong": [
+   "12 V DC",
+   "48 V DC",
+   "480 V"
+  ],
+  "ex": "US standard outlets supply 120 V AC."
+ },
+ {
+  "q": "Which of the following is MOST common for higher-density data center racks in the US?",
+  "correct": [
+   "208 V"
+  ],
+  "wrong": [
+   "12 V DC",
+   "5 V DC",
+   "24 V AC"
+  ],
+  "ex": "208 V circuits deliver more power efficiently."
+ },
+ {
+  "q": "A technician receives a PDU with an L6-30P plug, but the IDF has only standard 120 V outlets.\nWhich is the MOST likely issue?",
+  "correct": [
+   "A voltage or plug mismatch"
+  ],
+  "wrong": [
+   "The outlets are switched",
+   "The PDU is metered",
+   "The breaker is too small"
+  ],
+  "ex": "The PDU requires a 208/240 V circuit with a matching receptacle."
+ },
+ {
+  "q": "Which of the following DC voltage is common in telecom equipment?",
+  "correct": [
+   "-48 V"
+  ],
+  "wrong": [
+   "120 V AC",
+   "240 V AC",
+   "5 V DC"
+  ],
+  "ex": "Telecom gear often runs on -48 V DC."
+ },
+ {
+  "q": "A technician sizes a UPS.\nWhich factors matter? (Choose two.)",
+  "correct": [
+   "Total load (W/VA)",
+   "Required runtime"
+  ],
+  "wrong": [
+   "Number of rack units free",
+   "Color of the UPS bezel",
+   "Length of the patch cords"
+  ],
+  "ex": "Size by load and desired runtime."
+ },
+ {
+  "q": "Which of the following UPS types provides the cleanest power by constantly converting AC to DC and back?",
+  "correct": [
+   "An online UPS"
+  ],
+  "wrong": [
+   "A standby UPS",
+   "A surge strip",
+   "A generator"
+  ],
+  "ex": "Online UPS units isolate equipment from utility power."
+ },
+ {
+  "q": "Which of the following UPS types switches to battery only when power fails?",
+  "correct": [
+   "Standby"
+  ],
+  "wrong": [
+   "Online",
+   "Generator",
+   "Managed PDU"
+  ],
+  "ex": "Standby UPS units transfer on failure."
+ },
+ {
+  "q": "A UPS shows the battery is at end of life and runtime has dropped to 1 minute.\nWhich is the BEST action?",
+  "correct": [
+   "Replace the batteries"
+  ],
+  "wrong": [
+   "Add a PDU",
+   "Add a surge strip",
+   "Lower the load"
+  ],
+  "ex": "UPS batteries wear out and need replacement."
+ },
+ {
+  "q": "Servers shut down abruptly when the UPS battery runs out during a long outage.\nWhich feature would allow graceful shutdown?",
+  "correct": [
+   "UPS shutdown signaling to the servers"
+  ],
+  "wrong": [
+   "A longer input cord",
+   "A second PDU",
+   "A surge strip"
+  ],
+  "ex": "UPS software/network cards can trigger orderly shutdowns."
+ },
+ {
+  "q": "Which of the following statements BEST describes a surge?",
+  "correct": [
+   "A surge is a brief spike in voltage above the normal level."
+  ],
+  "wrong": [
+   "A surge is a complete loss of power that lasts for hours.",
+   "A surge is a long period of voltage below the normal level.",
+   "A surge is normal, steady power from the utility company."
+  ],
+  "ex": "Surges are short high-voltage events."
+ },
+ {
+  "q": "Which of the following statements BEST describes a brownout?",
+  "correct": [
+   "A brownout is a sustained drop in voltage below the normal level."
+  ],
+  "wrong": [
+   "A brownout is a total power failure across the building.",
+   "A brownout is a brief high-voltage spike on the line.",
+   "A brownout is normal, steady line power from the utility."
+  ],
+  "ex": "Brownouts are reduced voltage over time."
+ },
+ {
+  "q": "Which of the following statements BEST describes a blackout?",
+  "correct": [
+   "A blackout is a complete loss of utility power to the site."
+  ],
+  "wrong": [
+   "A blackout is a brief spike in voltage above the normal level.",
+   "A blackout is a sustained period of low voltage on the line.",
+   "A blackout is electrical line noise caused by nearby motors."
+  ],
+  "ex": "A blackout is a total outage."
+ },
+ {
+  "q": "A technician lists power problems a UPS can help with.\nWhich are covered? (Choose two.)",
+  "correct": [
+   "Blackouts",
+   "Brownouts"
+  ],
+  "wrong": [
+   "Duplex mismatches",
+   "Cable crosstalk",
+   "Routing loops"
+  ],
+  "ex": "UPS units handle outages and voltage sags."
+ },
+ {
+  "q": "Switches reboot randomly when large HVAC units start nearby, but power never fully goes out.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Voltage sags"
+  ],
+  "wrong": [
+   "A failed UPS battery",
+   "A generator test",
+   "A PDU label error"
+  ],
+  "ex": "Large motors cause brief voltage dips."
+ },
+ {
+  "q": "Which of the following does a PDU with metering show?",
+  "correct": [
+   "The current each outlet or the whole PDU is drawing, in amps"
+  ],
+  "wrong": [
+   "The battery runtime left on the UPS",
+   "The generator's remaining fuel level",
+   "The history of surges on each outlet"
+  ],
+  "ex": "Metered PDUs display amperage."
+ },
+ {
+  "q": "An admin wants to know whether a rack can support two more servers.\nWhich tool is BEST?",
+  "correct": [
+   "A metered PDU"
+  ],
+  "wrong": [
+   "UPS battery age",
+   "Rack unit count",
+   "The asset list"
+  ],
+  "ex": "Current load shows remaining capacity."
+ },
+ {
+  "q": "Which of the following is the formula for power?",
+  "correct": [
+   "W = V × A"
+  ],
+  "wrong": [
+   "W = V ÷ A",
+   "W = A − V",
+   "W = V + A"
+  ],
+  "ex": "Watts equals volts times amps."
+ },
+ {
+  "q": "A device draws 2 A at 120 V.\nHow much power does it use?",
+  "correct": [
+   "240 W"
+  ],
+  "wrong": [
+   "60 W",
+   "122 W",
+   "480 W"
+  ],
+  "ex": "120 × 2 = 240 W."
+ },
+ {
+  "q": "A PDU is on a 208 V circuit and the equipment draws 10 A.\nWhat is the approximate load?",
+  "correct": [
+   "2,080 W"
+  ],
+  "wrong": [
+   "218 W",
+   "1,040 W",
+   "4,160 W"
+  ],
+  "ex": "208 × 10 = 2,080 W."
+ },
+ {
+  "q": "A technician installs a new UPS.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Test runtime",
+   "Monitor battery health"
+  ],
+  "wrong": [
+   "Disable all UPS alarms",
+   "Overload it for testing",
+   "Skip load calculations"
+  ],
+  "ex": "Testing and monitoring ensure the UPS works when needed."
+ },
+ {
+  "q": "Which of the following is the purpose of an automatic transfer switch (ATS)?",
+  "correct": [
+   "Switch power sources"
+  ],
+  "wrong": [
+   "Condition voltage",
+   "Add rack outlets",
+   "Store battery power"
+  ],
+  "ex": "An ATS moves load between utility and generator."
+ },
+ {
+  "q": "During an outage, the generator starts, but the building load never moves to it.\nWhich component MOST likely failed?",
+  "correct": [
+   "The transfer switch"
+  ],
+  "wrong": [
+   "A rack PDU breaker",
+   "A UPS battery",
+   "A surge strip"
+  ],
+  "ex": "The ATS transfers load to the generator."
+ },
+ {
+  "q": "Which of the following is a benefit of PoE for power design?",
+  "correct": [
+   "Power over data cable"
+  ],
+  "wrong": [
+   "Adds hours of battery backup",
+   "Eliminates the need for a UPS",
+   "Raises the circuit voltage"
+  ],
+  "ex": "PoE delivers power and data over twisted pair."
+ },
+ {
+  "q": "A switch provides PoE to 40 APs. During outages, the APs go down even though the core is on UPS.\nWhich is the BEST fix?",
+  "correct": [
+   "Put PoE switch on UPS"
+  ],
+  "wrong": [
+   "Add more APs to the floor",
+   "Use a larger rack PDU only",
+   "Replace the AP antennas"
+  ],
+  "ex": "PoE devices depend on the switch's power."
+ },
+ {
+  "q": "Which of the following is the BEST reason to label PDU outlets?",
+  "correct": [
+   "So technicians can tell which device each outlet powers"
+  ],
+  "wrong": [
+   "To increase the amperage of each outlet",
+   "To extend the UPS battery runtime",
+   "To balance the load across circuits automatically"
+  ],
+  "ex": "Labels prevent unplugging the wrong device."
+ },
+ {
+  "q": "A manager reviews rack power redundancy.\nWhich are single points of failure? (Choose two.)",
+  "correct": [
+   "One PDU for the rack",
+   "One UPS for all gear"
+  ],
+  "wrong": [
+   "Dual PSUs on A/B feeds",
+   "Two independent UPSs",
+   "Two separate circuits"
+  ],
+  "ex": "Single PDUs and UPSs can take down the rack."
+ },
+ {
+  "q": "Which of the following is the BEST reason to keep UPS load below its maximum rating?",
+  "correct": [
+   "Longer runtime"
+  ],
+  "wrong": [
+   "Higher voltage",
+   "Smaller footprint",
+   "Fewer breakers"
+  ],
+  "ex": "Lower load extends battery runtime and reduces overload risk."
+ },
+ {
+  "q": "An admin plugs a laser printer into the rack UPS, and the UPS alarms with overload during printing.\nWhich is the BEST fix?",
+  "correct": [
+   "Remove printer from UPS"
+  ],
+  "wrong": [
+   "Add the printer to the PDU",
+   "Lower the switch PoE budget",
+   "Replace the patch panel"
+  ],
+  "ex": "Laser printers draw high surge current and should not be on network UPSs."
+ },
+ {
+  "q": "Which of the following statements BEST describes power load?",
+  "correct": [
+   "Power load is the total power that the connected equipment draws."
+  ],
+  "wrong": [
+   "Power load is the total battery runtime the UPS can provide.",
+   "Power load is the total number of outlets available on a PDU.",
+   "Power load is the total number of rack units in use."
+  ],
+  "ex": "Power load is the sum of equipment draw."
+ },
+ {
+  "q": "A technician must choose between a 1,000 VA and 3,000 VA UPS for 700 W of gear needing 15 minutes runtime.\nWhich factor should decide?",
+  "correct": [
+   "The runtime chart at that load"
+  ],
+  "wrong": [
+   "The bezel color",
+   "The brand name",
+   "The outlet shape"
+  ],
+  "ex": "Manufacturer runtime charts show minutes at a given load."
+ },
+ {
+  "q": "A technician plans power for a new IDF with a PoE switch and two access switches.\nWhich items should be included? (Choose two.)",
+  "correct": [
+   "UPS sized for load",
+   "Rack PDU"
+  ],
+  "wrong": [
+   "A household extension cord chain",
+   "Daisy-chained surge power strips",
+   "A generator with no transfer switch"
+  ],
+  "ex": "Size a UPS for the load and use a rack PDU for distribution."
+ },
+ {
+  "q": "An engineer reviews power ratings.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Watts = volts × amps",
+   "Keep load under 80%"
+  ],
+  "wrong": [
+   "VA always equals watts exactly",
+   "Breakers can run at 120% forever",
+   "PDUs provide battery runtime"
+  ],
+  "ex": "Use W = V × A and leave headroom on circuits."
+ }
+]

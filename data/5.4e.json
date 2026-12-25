@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes packet loss?",
+  "correct": [
+   "Packets fail to arrive"
+  ],
+  "wrong": [
+   "Packets arrive out of order",
+   "Packets arrive with delay",
+   "Packets arrive duplicated"
+  ],
+  "ex": "Loss means packets never reach their destination."
+ },
+ {
+  "q": "A ping test shows \"Sent = 100, Received = 92.\"\nWhat is the packet loss?",
+  "correct": [
+   "8%"
+  ],
+  "wrong": [
+   "92%",
+   "0.8%",
+   "100%"
+  ],
+  "ex": "8 of 100 were lost."
+ },
+ {
+  "q": "A student lists causes of packet loss.\nWhich are common? (Choose two.)",
+  "correct": [
+   "Congestion",
+   "Physical errors"
+  ],
+  "wrong": [
+   "Correct cabling",
+   "Idle links",
+   "Low utilization"
+  ],
+  "ex": "Queue overflows and bad links drop packets."
+ },
+ {
+  "q": "Which of the following interface counter often corresponds to packet loss from congestion?",
+  "correct": [
+   "Output drops"
+  ],
+  "wrong": [
+   "Unicast count",
+   "Uptime",
+   "Input bytes"
+  ],
+  "ex": "Full queues drop outgoing packets."
+ },
+ {
+  "q": "Which of the following interface counter often corresponds to packet loss from bad cabling?",
+  "correct": [
+   "CRC errors"
+  ],
+  "wrong": [
+   "Output byte count",
+   "Broadcast count",
+   "Port uptime"
+  ],
+  "ex": "Corrupt frames are discarded."
+ },
+ {
+  "q": "VoIP calls have gaps and robotic audio, and monitoring shows 3% loss on the WAN.\nWhich metric is MOST responsible?",
+  "correct": [
+   "Packet loss"
+  ],
+  "wrong": [
+   "Available bandwidth",
+   "Link throughput",
+   "Switch PoE budget"
+  ],
+  "ex": "Voice is sensitive to loss."
+ },
+ {
+  "q": "Which of the following loss level is generally acceptable for VoIP?",
+  "correct": [
+   "Under 1%"
+  ],
+  "wrong": [
+   "Under 20%",
+   "Under 50%",
+   "Any amount"
+  ],
+  "ex": "Voice quality degrades above about 1% loss."
+ },
+ {
+  "q": "Packet loss occurs only when a backup saturates the WAN.\nWhich is the BEST fix?",
+  "correct": [
+   "Apply QoS or reschedule the backup so it doesn't saturate the WAN."
+  ],
+  "wrong": [
+   "Replace the patch cables between the router and the switch.",
+   "Change the DNS servers for every branch user's PC.",
+   "Disable the WAN link during business hours to stop loss."
+  ],
+  "ex": "Congestion-related loss needs capacity or prioritization."
+ },
+ {
+  "q": "A technician isolates packet loss location.\nWhich tools help? (Choose two.)",
+  "correct": [
+   "mtr/pathping",
+   "Per-hop counters"
+  ],
+  "wrong": [
+   "A tone generator",
+   "A punch-down tool",
+   "A cable crimper"
+  ],
+  "ex": "Per-hop statistics locate loss."
+ },
+ {
+  "q": "mtr shows 0% loss at hops 1–3 and 15% loss at hop 4 and beyond.\nWhere is the loss MOST likely occurring?",
+  "correct": [
+   "The loss starts at hop 4 and continues onward, so the problem is there."
+  ],
+  "wrong": [
+   "At hop 1, which is the user's local gateway router.",
+   "At hop 2, since loss always begins one hop earlier.",
+   "At the destination only, since earlier hops show no loss."
+  ],
+  "ex": "Loss that persists from hop 4 onward begins there."
+ },
+ {
+  "q": "Which of the following describes \"ICMP rate limiting\" in loss tests?",
+  "correct": [
+   "Ping deprioritized"
+  ],
+  "wrong": [
+   "A real link failure",
+   "A copper cable fault",
+   "A duplex mismatch"
+  ],
+  "ex": "Some routers drop pings to themselves while forwarding normally."
+ },
+ {
+  "q": "mtr shows 30% loss at hop 5 but 0% at hops 6–10 and the destination.\nWhich is the BEST interpretation?",
+  "correct": [
+   "ICMP rate limit"
+  ],
+  "wrong": [
+   "Real loss at hop 5",
+   "The destination is down",
+   "A duplex mismatch"
+  ],
+  "ex": "Loss not carried forward isn't real forwarding loss."
+ },
+ {
+  "q": "Which of the following effect does packet loss have on TCP?",
+  "correct": [
+   "Retransmissions"
+  ],
+  "wrong": [
+   "Faster file transfers",
+   "No effect at all",
+   "More available bandwidth"
+  ],
+  "ex": "TCP retransmits and reduces its window."
+ },
+ {
+  "q": "Which of the following effect does packet loss have on UDP voice/video?",
+  "correct": [
+   "Missing audio/video"
+  ],
+  "wrong": [
+   "Automatic retransmit",
+   "Faster stream",
+   "Better quality"
+  ],
+  "ex": "UDP doesn't retransmit; data is simply missing."
+ },
+ {
+  "q": "An engineer reduces wireless packet loss.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Reduce interference",
+   "Improve signal strength"
+  ],
+  "wrong": [
+   "Lower AP count",
+   "Use only 2.4 GHz crowded",
+   "Increase distance"
+  ],
+  "ex": "Better RF conditions reduce retries and loss."
+ },
+ {
+  "q": "A Wi-Fi client far from the AP shows high retries and packet loss.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Weak signal"
+  ],
+  "wrong": [
+   "DNS failure",
+   "STP loop",
+   "Wrong mask"
+  ],
+  "ex": "Poor signal leads to failed frames."
+ },
+ {
+  "q": "Which of the following physical issue commonly causes packet loss?",
+  "correct": [
+   "Duplex mismatch"
+  ],
+  "wrong": [
+   "Correct auto-negotiation",
+   "Certified cabling",
+   "Clean connectors"
+  ],
+  "ex": "Mismatches cause collisions and drops."
+ },
+ {
+  "q": "A server link shows late collisions and 5% loss after a NIC replacement.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A duplex mismatch after the NIC replacement is causing late collisions."
+  ],
+  "wrong": [
+   "A DNS server failure that is slowing the server's replies.",
+   "A VLAN mismatch on the server's new NIC port.",
+   "An expired certificate on the server's web service."
+  ],
+  "ex": "Collisions point to duplex settings."
+ },
+ {
+  "q": "Which of the following BEST describes \"tail drop\"?",
+  "correct": [
+   "Full-queue drops"
+  ],
+  "wrong": [
+   "Dropping randomly early",
+   "Never dropping packets",
+   "Dropping by VLAN ID"
+  ],
+  "ex": "New packets are discarded when buffers are full."
+ },
+ {
+  "q": "A firewall drops packets when its session table is full.\nWhich type of loss is this?",
+  "correct": [
+   "Exhaustion"
+  ],
+  "wrong": [
+   "A copper cable fault",
+   "A duplex mismatch",
+   "A fiber bend"
+  ],
+  "ex": "Device resource limits cause drops."
+ },
+ {
+  "q": "A technician tests for loss on a LAN segment.\nWhich methods are appropriate? (Choose two.)",
+  "correct": [
+   "Extended ping",
+   "iperf UDP test"
+  ],
+  "wrong": [
+   "Toner probe",
+   "Cable stripper",
+   "Rack layout check"
+  ],
+  "ex": "Sustained tests reveal loss."
+ },
+ {
+  "q": "Which of the following ping option sends a continuous stream on Windows?",
+  "correct": [
+   "ping -t"
+  ],
+  "wrong": [
+   "ping -a",
+   "ping -n 1",
+   "ping -l 0"
+  ],
+  "ex": "-t pings until stopped."
+ },
+ {
+  "q": "Continuous ping shows bursts of loss every few minutes, matching interface flaps in logs.\nWhich is the MOST likely cause?",
+  "correct": [
+   "An unstable link is flapping, and the loss bursts match each interface reset."
+  ],
+  "wrong": [
+   "DNS record changes are happening every few minutes on the server.",
+   "DHCP lease renewals are causing every host to lose packets.",
+   "Normal ICMP rate limiting on the gateway is dropping pings."
+  ],
+  "ex": "Flapping links drop packets."
+ },
+ {
+  "q": "Which of the following describes MTU-related packet loss?",
+  "correct": [
+   "Large packets dropped"
+  ],
+  "wrong": [
+   "Small packets dropped",
+   "All packets delayed",
+   "Packets duplicated"
+  ],
+  "ex": "Oversized packets with DF set are dropped."
+ },
+ {
+  "q": "Small pings succeed, but pings with 1500-byte payload and DF set fail across a VPN.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Small path MTU"
+  ],
+  "wrong": [
+   "A DNS failure",
+   "PoE overload",
+   "A duplicate IP"
+  ],
+  "ex": "Tunnel overhead reduces MTU."
+ },
+ {
+  "q": "An engineer fixes VPN MTU-related loss.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "MSS clamping",
+   "Allow ICMP frag"
+  ],
+  "wrong": [
+   "Block all ICMP",
+   "Raise VPN MTU to 9000",
+   "Disable the VPN"
+  ],
+  "ex": "PMTUD needs ICMP; MSS clamping avoids oversize packets."
+ },
+ {
+  "q": "Which of the following ICMP message is essential for Path MTU Discovery?",
+  "correct": [
+   "Fragmentation needed"
+  ],
+  "wrong": [
+   "Echo request",
+   "Echo reply only",
+   "Router advertisement"
+  ],
+  "ex": "Blocking it causes black-hole MTU problems."
+ },
+ {
+  "q": "A firewall blocks all ICMP, and large HTTPS transfers stall while small ones work.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Path MTU discovery is broken because the firewall blocks ICMP messages."
+  ],
+  "wrong": [
+   "A DNS failure stops large transfers from finding the server.",
+   "The HTTPS certificate is too large for the firewall to pass.",
+   "A duplex mismatch drops only the large HTTPS packets."
+  ],
+  "ex": "Hosts never learn the smaller MTU."
+ },
+ {
+  "q": "Which of the following BEST describes \"packet loss\" vs. \"latency\"?",
+  "correct": [
+   "Missing vs. delayed"
+  ],
+  "wrong": [
+   "Same thing",
+   "Delayed vs. missing",
+   "Bandwidth vs. jitter"
+  ],
+  "ex": "Loss = not delivered; latency = delayed."
+ },
+ {
+  "q": "A video call freezes briefly but recovers, and stats show 2% loss.\nWhich is the BEST next step?",
+  "correct": [
+   "Find the source"
+  ],
+  "wrong": [
+   "Ignore the stats",
+   "Replace the monitor",
+   "Change the SSID"
+  ],
+  "ex": "Locate and fix the cause."
+ },
+ {
+  "q": "Which of the following QoS mechanism reduces loss for priority traffic?",
+  "correct": [
+   "Priority queuing"
+  ],
+  "wrong": [
+   "FIFO queuing only",
+   "Disabling QoS",
+   "A larger MTU"
+  ],
+  "ex": "Priority queues protect critical packets."
+ },
+ {
+  "q": "A student matches loss causes to evidence.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Congestion – output drops",
+   "Bad cable – CRC errors"
+  ],
+  "wrong": [
+   "Bad cable – output drops only",
+   "Congestion – CRC errors",
+   "DNS – CRC errors"
+  ],
+  "ex": "Different counters indicate different causes."
+ },
+ {
+  "q": "An interface shows CRC errors rising and 1% loss; utilization is low.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Physical layer fault"
+  ],
+  "wrong": [
+   "Congestion",
+   "QoS misconfiguration",
+   "DNS issue"
+  ],
+  "ex": "Errors with low load suggest physical issues."
+ },
+ {
+  "q": "Which of the following describes \"retransmission rate\"?",
+  "correct": [
+   "Percent of resent packets"
+  ],
+  "wrong": [
+   "Percent of bandwidth used",
+   "Number of VLANs",
+   "DNS queries per second"
+  ],
+  "ex": "High retransmits indicate loss."
+ },
+ {
+  "q": "A packet capture shows many TCP retransmissions between a client and server.\nWhich does this MOST likely indicate?",
+  "correct": [
+   "Packet loss somewhere between the client and the server."
+  ],
+  "wrong": [
+   "A perfectly healthy connection with no problems at all.",
+   "A DNS server that is slow to resolve the server name.",
+   "A DHCP lease that is about to expire on the client."
+  ],
+  "ex": "Retransmissions occur after loss."
+ },
+ {
+  "q": "Which of the following tool BEST reveals TCP retransmissions?",
+  "correct": [
+   "Protocol analyzer"
+  ],
+  "wrong": [
+   "Tone generator",
+   "Cable stripper",
+   "Light meter"
+  ],
+  "ex": "Wireshark flags retransmissions."
+ },
+ {
+  "q": "A technician investigates loss on a fiber link.\nWhich checks help? (Choose two.)",
+  "correct": [
+   "DOM Rx power",
+   "Clean connectors"
+  ],
+  "wrong": [
+   "Change DNS servers",
+   "Rename the SSID",
+   "Add more VLANs"
+  ],
+  "ex": "Optical issues cause errors and loss."
+ },
+ {
+  "q": "A fiber link's Rx power is near the receiver's sensitivity limit and errors fluctuate.\nWhich is the MOST likely cause of loss?",
+  "correct": [
+   "Weak optics"
+  ],
+  "wrong": [
+   "A DNS failure",
+   "A spanning tree loop",
+   "A duplicate IP"
+  ],
+  "ex": "Weak light causes bit errors."
+ },
+ {
+  "q": "Which of the following BEST describes \"burst loss\"?",
+  "correct": [
+   "Clustered losses"
+  ],
+  "wrong": [
+   "A single loss per day",
+   "No loss at all",
+   "Loss only on DNS"
+  ],
+  "ex": "Bursty loss can be worse for real-time apps."
+ },
+ {
+  "q": "Loss happens in bursts every time a large file copy starts on the LAN.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Microbursts"
+  ],
+  "wrong": [
+   "A bad DNS server",
+   "PoE overload",
+   "A wrong subnet mask"
+  ],
+  "ex": "Bursts overflow buffers."
+ },
+ {
+  "q": "Which of the following BEST describes loss impact on throughput?",
+  "correct": [
+   "Lowers it"
+  ],
+  "wrong": [
+   "Increases throughput",
+   "No impact at all",
+   "Only affects DNS"
+  ],
+  "ex": "Even small loss rates slow TCP."
+ },
+ {
+  "q": "An admin sets up loss monitoring.\nWhich tools are appropriate? (Choose two.)",
+  "correct": [
+   "IP SLA probes",
+   "Drop counters"
+  ],
+  "wrong": [
+   "A tone generator",
+   "A punch-down tool",
+   "A cable crimper"
+  ],
+  "ex": "Continuous measurement detects loss."
+ },
+ {
+  "q": "Loss appears only on the guest Wi-Fi during lunch when many visitors connect.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Contention"
+  ],
+  "wrong": [
+   "A fiber cut",
+   "A DNS outage",
+   "An STP root change"
+  ],
+  "ex": "Crowded airtime increases retries and loss."
+ },
+ {
+  "q": "Which of the following firewall issue can cause dropped packets for valid traffic?",
+  "correct": [
+   "Asymmetric paths"
+  ],
+  "wrong": [
+   "Symmetric routing paths",
+   "Correct firewall rules",
+   "Logging enabled"
+  ],
+  "ex": "Stateful firewalls drop return traffic they didn't see leave."
+ },
+ {
+  "q": "Return traffic takes a different path through a second firewall, which drops it.\nWhich issue is this?",
+  "correct": [
+   "Asymmetric routing sends return traffic through a firewall with no session state."
+  ],
+  "wrong": [
+   "A duplex mismatch on the second firewall's inside interface.",
+   "A DNS server returning different addresses for the server.",
+   "A spanning tree loop between the two firewalls' switches."
+  ],
+  "ex": "The second firewall has no session state."
+ },
+ {
+  "q": "Which of the following BEST summarizes packet loss troubleshooting?",
+  "correct": [
+   "Locate drops"
+  ],
+  "wrong": [
+   "Replace all cables",
+   "Change the SSIDs",
+   "Disable QoS"
+  ],
+  "ex": "Identify location and cause."
+ },
+ {
+  "q": "A technician verifies a packet loss fix.\nWhich evidence confirms it? (Choose two.)",
+  "correct": [
+   "0% loss",
+   "Counters stable"
+  ],
+  "wrong": [
+   "More retransmissions",
+   "Higher error counts",
+   "More complaints"
+  ],
+  "ex": "Tests and counters should be clean."
+ },
+ {
+  "q": "After replacing a patch cable, CRC errors stop and ping loss drops to 0%.\nWhich conclusion is BEST?",
+  "correct": [
+   "The cable"
+  ],
+  "wrong": [
+   "DNS caused the loss",
+   "STP caused the loss",
+   "PoE caused the loss"
+  ],
+  "ex": "Evidence confirms the fix."
+ },
+ {
+  "q": "Which of the following loss level would MOST likely be unacceptable for an e-commerce site?",
+  "correct": [
+   "5%"
+  ],
+  "wrong": [
+   "0%",
+   "0.001%",
+   "0.0%"
+  ],
+  "ex": "5% loss causes major slowdowns."
+ },
+ {
+  "q": "An ISP claims \"no loss\" but mtr consistently shows 4% loss at their edge router and beyond.\nWhich is the BEST action?",
+  "correct": [
+   "Show ISP data"
+  ],
+  "wrong": [
+   "Ignore the results",
+   "Replace LAN switches",
+   "Change DNS servers"
+  ],
+  "ex": "Share data to escalate."
+ }
+]

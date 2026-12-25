@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes bandwidth?",
+  "correct": [
+   "Maximum link capacity"
+  ],
+  "wrong": [
+   "Actual data delivered",
+   "Delay between packets",
+   "Variation in delay"
+  ],
+  "ex": "Bandwidth is the theoretical maximum rate."
+ },
+ {
+  "q": "Which of the following BEST describes throughput?",
+  "correct": [
+   "Achieved rate"
+  ],
+  "wrong": [
+   "Theoretical maximum",
+   "Round-trip delay",
+   "Delay variation"
+  ],
+  "ex": "Throughput is what is actually delivered."
+ },
+ {
+  "q": "A 1 Gbps link shows file transfers at 600 Mbps.\nWhich term describes the 600 Mbps?",
+  "correct": [
+   "Throughput"
+  ],
+  "wrong": [
+   "Bandwidth",
+   "Latency",
+   "Jitter"
+  ],
+  "ex": "Measured rate is throughput."
+ },
+ {
+  "q": "A student compares bandwidth and throughput.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Throughput ≤ bandwidth",
+   "Overhead reduces throughput"
+  ],
+  "wrong": [
+   "Throughput always exceeds bandwidth",
+   "Bandwidth is measured delay",
+   "They are always equal"
+  ],
+  "ex": "Protocol overhead and conditions reduce throughput."
+ },
+ {
+  "q": "Which of the following factors reduces throughput below bandwidth?",
+  "correct": [
+   "Protocol overhead"
+  ],
+  "wrong": [
+   "Shorter cables only",
+   "Higher bandwidth",
+   "Larger budgets"
+  ],
+  "ex": "Headers, retransmissions, and acknowledgments consume capacity."
+ },
+ {
+  "q": "A user pays for 500 Mbps internet, and a speed test shows 470 Mbps.\nWhich is the MOST likely explanation?",
+  "correct": [
+   "The 470 Mbps result is normal, reflecting protocol overhead on the link."
+  ],
+  "wrong": [
+   "The ISP is committing fraud by delivering less than promised.",
+   "The user's cable is failing and must be replaced.",
+   "The speed test server is blocking the user's traffic."
+  ],
+  "ex": "Small differences are expected."
+ },
+ {
+  "q": "Which of the following unit is commonly used for bandwidth?",
+  "correct": [
+   "Mbps/Gbps"
+  ],
+  "wrong": [
+   "Milliseconds",
+   "dBm",
+   "Watts"
+  ],
+  "ex": "Bits per second measure data rates."
+ },
+ {
+  "q": "A file of 1 GB is copied over a link at 100 Mbps.\nAbout how long will it take, ignoring overhead?",
+  "correct": [
+   "About 80 seconds"
+  ],
+  "wrong": [
+   "About 8 seconds",
+   "About 800 seconds",
+   "About 1 second"
+  ],
+  "ex": "1 GB = 8,000 Mb; 8,000 ÷ 100 = 80 s."
+ },
+ {
+  "q": "Which of the following describes the difference between MB and Mb?",
+  "correct": [
+   "Bytes vs. bits"
+  ],
+  "wrong": [
+   "Mega vs. milli",
+   "Bits vs. bauds",
+   "Bytes vs. hertz"
+  ],
+  "ex": "1 byte = 8 bits."
+ },
+ {
+  "q": "A download shows 50 MB/s.\nWhat is this approximately in Mbps?",
+  "correct": [
+   "400 Mbps"
+  ],
+  "wrong": [
+   "50 Mbps",
+   "5 Mbps",
+   "4,000 Mbps"
+  ],
+  "ex": "50 × 8 = 400 Mbps."
+ },
+ {
+  "q": "A technician measures throughput.\nWhich tools are appropriate? (Choose two.)",
+  "correct": [
+   "iperf",
+   "Speed test"
+  ],
+  "wrong": [
+   "A tone generator",
+   "A punch-down tool",
+   "A cable stripper"
+  ],
+  "ex": "Throughput tests generate traffic and measure results."
+ },
+ {
+  "q": "Which of the following BEST describes \"capacity planning\" for bandwidth?",
+  "correct": [
+   "Forecast needs"
+  ],
+  "wrong": [
+   "Ignore growth",
+   "Disable monitoring",
+   "Remove links"
+  ],
+  "ex": "Use trends to size links ahead of demand."
+ },
+ {
+  "q": "WAN utilization has grown 10% per quarter and now averages 80% at peak.\nWhich is the BEST action?",
+  "correct": [
+   "Plan a WAN upgrade before peak utilization reaches full capacity."
+  ],
+  "wrong": [
+   "Disable link monitoring so the utilization alerts stop.",
+   "Wait until users complain before upgrading anything.",
+   "Move all users to wireless to reduce WAN usage."
+  ],
+  "ex": "Growth trends indicate a need for more capacity."
+ },
+ {
+  "q": "Which of the following describes asymmetric bandwidth?",
+  "correct": [
+   "Different up/down speeds"
+  ],
+  "wrong": [
+   "Same speeds both ways",
+   "No upload allowed",
+   "Wireless links only"
+  ],
+  "ex": "Many consumer links have faster download than upload."
+ },
+ {
+  "q": "Remote employees report slow uploads of large files, but downloads are fine on cable internet.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Their home internet has asymmetric service with much slower upload speeds."
+  ],
+  "wrong": [
+   "A duplex mismatch on the company's VPN concentrator.",
+   "The company's DNS server is slow for remote users.",
+   "Their laptops' Wi-Fi radios cannot send large files."
+  ],
+  "ex": "Cable plans often have small upload speeds."
+ },
+ {
+  "q": "Which of the following BEST describes \"goodput\"?",
+  "correct": [
+   "Useful data rate"
+  ],
+  "wrong": [
+   "The raw link speed",
+   "The signal power",
+   "The error rate"
+  ],
+  "ex": "Goodput excludes overhead and retransmissions."
+ },
+ {
+  "q": "An engineer explains why throughput drops on lossy links.\nWhich factors contribute? (Choose two.)",
+  "correct": [
+   "Retransmissions",
+   "TCP backoff"
+  ],
+  "wrong": [
+   "Larger bandwidth",
+   "Lower latency",
+   "Shorter cables"
+  ],
+  "ex": "Loss triggers retransmits and slower sending."
+ },
+ {
+  "q": "Throughput is fine on the LAN but slow to cloud services 150 ms away.\nWhich factor MOST likely limits single-stream throughput?",
+  "correct": [
+   "High RTT"
+  ],
+  "wrong": [
+   "The cable category",
+   "The PoE budget",
+   "The VLAN count"
+  ],
+  "ex": "High RTT limits TCP throughput."
+ },
+ {
+  "q": "Which of the following describes Wi-Fi throughput compared with its data rate?",
+  "correct": [
+   "About half"
+  ],
+  "wrong": [
+   "Always equal to the rate",
+   "Always higher than the rate",
+   "Unrelated to the rate"
+  ],
+  "ex": "Wi-Fi overhead and contention reduce actual throughput."
+ },
+ {
+  "q": "A laptop shows a Wi-Fi link rate of 866 Mbps but speed tests show 400 Mbps.\nWhich is the BEST explanation?",
+  "correct": [
+   "Wi-Fi overhead and shared airtime keep throughput well below the link rate."
+  ],
+  "wrong": [
+   "The ISP is throttling the laptop's traffic on purpose.",
+   "The laptop's NIC driver is reporting the wrong rate.",
+   "The speed test server is on the same Wi-Fi network."
+  ],
+  "ex": "Link rate isn't actual throughput."
+ },
+ {
+  "q": "Which of the following BEST improves throughput when the link is not saturated but a single TCP flow is slow?",
+  "correct": [
+   "Tune TCP windows"
+  ],
+  "wrong": [
+   "Add bandwidth only",
+   "Replace cables",
+   "Change SSID"
+  ],
+  "ex": "Window size limits single-flow throughput."
+ },
+ {
+  "q": "A technician documents link capacity.\nWhich details are useful? (Choose two.)",
+  "correct": [
+   "CIR",
+   "Burst allowance"
+  ],
+  "wrong": [
+   "Cable jacket color",
+   "Rack unit position",
+   "SSID name"
+  ],
+  "ex": "Provider contracts specify rates."
+ },
+ {
+  "q": "Which of the following describes CIR in WAN services?",
+  "correct": [
+   "Guaranteed rate"
+  ],
+  "wrong": [
+   "Maximum burst",
+   "Latency target",
+   "Error allowance"
+  ],
+  "ex": "Committed Information Rate is the guaranteed bandwidth."
+ },
+ {
+  "q": "A provider offers 100 Mbps CIR with bursts to 200 Mbps.\nWhich is TRUE?",
+  "correct": [
+   "100 sure, burst maybe"
+  ],
+  "wrong": [
+   "200 Mbps always guaranteed",
+   "100 Mbps is the max ever",
+   "No rate is guaranteed"
+  ],
+  "ex": "Bursting depends on available capacity."
+ },
+ {
+  "q": "Which of the following BEST describes a \"speed test\" limitation?",
+  "correct": [
+   "One path only"
+  ],
+  "wrong": [
+   "It tests all network paths",
+   "It measures DNS speed only",
+   "It measures signal power"
+  ],
+  "ex": "Results depend on the test server and path."
+ },
+ {
+  "q": "A speed test to a nearby server shows 900 Mbps, but downloads from a distant site are 100 Mbps.\nWhich conclusion is BEST?",
+  "correct": [
+   "The bottleneck is on the remote path, not the local link."
+  ],
+  "wrong": [
+   "The local link is broken because one test was slow.",
+   "The laptop's NIC is failing during long downloads.",
+   "The speed test results are always wrong for local servers."
+  ],
+  "ex": "Local capacity is fine; the remote path limits it."
+ },
+ {
+  "q": "Which of the following describes bandwidth \"utilization\"?",
+  "correct": [
+   "Percent used"
+  ],
+  "wrong": [
+   "Cable length",
+   "VLAN count",
+   "Port power"
+  ],
+  "ex": "Utilization is load relative to capacity."
+ },
+ {
+  "q": "An engineer reviews utilization graphs.\nWhich patterns suggest capacity issues? (Choose two.)",
+  "correct": [
+   "Sustained >80%",
+   "Rising trend"
+  ],
+  "wrong": [
+   "Flat 10% usage",
+   "A decreasing trend",
+   "Idle links"
+  ],
+  "ex": "High and growing usage signals need."
+ },
+ {
+  "q": "A link averages 40% utilization, but users complain at specific times.\nWhich is the BEST next step?",
+  "correct": [
+   "Check peak-time utilization, since averages can hide brief saturation."
+  ],
+  "wrong": [
+   "Upgrade the link immediately because users are complaining.",
+   "Ignore the complaints because the average is only 40%.",
+   "Replace the users' PCs with faster models."
+  ],
+  "ex": "Averages hide peaks."
+ },
+ {
+  "q": "Which of the following BEST describes the effect of jumbo frames on throughput?",
+  "correct": [
+   "Less overhead per byte"
+  ],
+  "wrong": [
+   "More overhead per byte",
+   "No effect",
+   "Lower bandwidth"
+  ],
+  "ex": "Larger frames reduce header overhead."
+ },
+ {
+  "q": "A storage network enables jumbo frames end to end and sees higher throughput.\nWhich explains the improvement?",
+  "correct": [
+   "Less overhead"
+  ],
+  "wrong": [
+   "More collisions",
+   "Lower bandwidth",
+   "More retransmits"
+  ],
+  "ex": "Fewer headers per data byte."
+ },
+ {
+  "q": "Which of the following describes \"line rate\" vs. throughput?",
+  "correct": [
+   "Max vs. achieved"
+  ],
+  "wrong": [
+   "Achieved vs. max",
+   "Same thing",
+   "Unrelated"
+  ],
+  "ex": "Line rate is the max; throughput is actual."
+ },
+ {
+  "q": "A student calculates transfer time.\nWhich values are needed? (Choose two.)",
+  "correct": [
+   "File size",
+   "Throughput"
+  ],
+  "wrong": [
+   "Cable color",
+   "SSID name",
+   "VLAN ID"
+  ],
+  "ex": "Time = size ÷ rate."
+ },
+ {
+  "q": "10 GB must be transferred in under 10 minutes.\nWhich minimum throughput is needed?",
+  "correct": [
+   "About 134 Mbps"
+  ],
+  "wrong": [
+   "About 13 Mbps",
+   "About 1.3 Gbps",
+   "About 1 Mbps"
+  ],
+  "ex": "80,000 Mb ÷ 600 s ≈ 133 Mbps."
+ },
+ {
+  "q": "Which of the following BEST describes how LACP affects bandwidth?",
+  "correct": [
+   "More total capacity"
+  ],
+  "wrong": [
+   "A single flow always doubles",
+   "Latency doubles",
+   "Bandwidth halves"
+  ],
+  "ex": "More links add capacity, but single flows use one link."
+ },
+ {
+  "q": "A 2×1 Gbps LACP bundle shows a single file copy maxing at 1 Gbps.\nWhich is the explanation?",
+  "correct": [
+   "LACP hashes each flow to one member link, so one copy uses 1 Gbps."
+  ],
+  "wrong": [
+   "LACP is broken and must be reconfigured on both switches.",
+   "The second link is faulty and carries no traffic at all.",
+   "The file server's disk is too slow for 2 Gbps."
+  ],
+  "ex": "Hashing keeps a flow on one link."
+ },
+ {
+  "q": "Which of the following describes \"bandwidth throttling\"?",
+  "correct": [
+   "Deliberate limit"
+  ],
+  "wrong": [
+   "Accidental outage",
+   "Cable failure",
+   "Routing loop"
+  ],
+  "ex": "Providers or admins cap speeds."
+ },
+ {
+  "q": "A remote user reports slow throughput on hotel Wi-Fi.\nWhich factors may limit it? (Choose two.)",
+  "correct": [
+   "Shared bandwidth",
+   "Throttling"
+  ],
+  "wrong": [
+   "Corporate STP settings",
+   "Corporate PoE budget",
+   "Corporate VLAN IDs"
+  ],
+  "ex": "Hotel networks often limit per-user speeds."
+ },
+ {
+  "q": "Throughput drops sharply only when VPN is connected.\nWhich is the MOST likely cause?",
+  "correct": [
+   "VPN overhead"
+  ],
+  "wrong": [
+   "An ISP outage",
+   "A bad patch cable",
+   "A spanning tree loop"
+  ],
+  "ex": "Encryption and tunnel limits reduce throughput."
+ },
+ {
+  "q": "Which of the following describes MTU's effect on VPN throughput?",
+  "correct": [
+   "Fragmentation"
+  ],
+  "wrong": [
+   "Larger MTU is always fine",
+   "No effect at all",
+   "It increases bandwidth"
+  ],
+  "ex": "Tunnel overhead can cause fragmentation."
+ },
+ {
+  "q": "A VPN user's large transfers stall, but small web pages load.\nWhich is the MOST likely cause?",
+  "correct": [
+   "MTU issue"
+  ],
+  "wrong": [
+   "A DNS failure",
+   "PoE overload",
+   "An STP root change"
+  ],
+  "ex": "Large packets fail when MTU isn't adjusted."
+ },
+ {
+  "q": "Which of the following BEST describes \"throughput capacity\" of a device?",
+  "correct": [
+   "Forwarding rate"
+  ],
+  "wrong": [
+   "Port count only",
+   "Rack units used",
+   "Power draw"
+  ],
+  "ex": "Devices have rated forwarding limits."
+ },
+ {
+  "q": "An admin selects a firewall for a 1 Gbps internet link.\nWhich specs matter? (Choose two.)",
+  "correct": [
+   "IPS throughput",
+   "Session capacity"
+  ],
+  "wrong": [
+   "Number of USB ports",
+   "Console baud rate",
+   "Default admin username"
+  ],
+  "ex": "Real-world throughput and capacity limits."
+ },
+ {
+  "q": "A firewall datasheet lists 5 Gbps firewall throughput but 800 Mbps with threat protection.\nWhich number matters for a 1 Gbps link with IPS enabled?",
+  "correct": [
+   "800 Mbps"
+  ],
+  "wrong": [
+   "5 Gbps rating",
+   "1 Gbps rating",
+   "10 Gbps rating"
+  ],
+  "ex": "Use the rating for enabled features."
+ },
+ {
+  "q": "Which of the following BEST summarizes bandwidth vs. throughput?",
+  "correct": [
+   "Capacity vs. actual"
+  ],
+  "wrong": [
+   "Delay vs. delay variance",
+   "Loss vs. error counts",
+   "Power vs. signal level"
+  ],
+  "ex": "Bandwidth is potential; throughput is delivered."
+ },
+ {
+  "q": "A backup over a 1 Gbps link takes twice as long as expected based on bandwidth.\nWhich is the BEST first check?",
+  "correct": [
+   "Actual throughput"
+  ],
+  "wrong": [
+   "Cable jacket color",
+   "SSID name",
+   "STP root bridge"
+  ],
+  "ex": "Measure what's actually achieved and why."
+ },
+ {
+  "q": "Which of the following BEST improves throughput for many users on a congested link?",
+  "correct": [
+   "More bandwidth"
+  ],
+  "wrong": [
+   "Increase the latency",
+   "Add more errors",
+   "Reduce MTU to 200"
+  ],
+  "ex": "More capacity raises total throughput."
+ },
+ {
+  "q": "A technician compares wired and wireless throughput.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Wired steadier",
+   "Wi-Fi is shared"
+  ],
+  "wrong": [
+   "Wireless is always faster",
+   "Wired is always shared",
+   "Both are identical"
+  ],
+  "ex": "Wi-Fi is shared and variable."
+ },
+ {
+  "q": "Throughput tests vary widely throughout the day on a shared ISP connection.\nWhich explains this?",
+  "correct": [
+   "Contention"
+  ],
+  "wrong": [
+   "Cable changes",
+   "DNS changes",
+   "VLAN changes"
+  ],
+  "ex": "Shared links vary with load."
+ },
+ {
+  "q": "Which of the following describes Mbps to MB/s conversion?",
+  "correct": [
+   "Divide by 8"
+  ],
+  "wrong": [
+   "Multiply by 8",
+   "Divide by 1000",
+   "Multiply by 1000"
+  ],
+  "ex": "8 bits per byte."
+ }
+]

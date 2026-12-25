@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a jump box (jump host)?",
+  "correct": [
+   "It is a hardened system that admins must pass through to reach protected devices."
+  ],
+  "wrong": [
+   "It is a wireless access point that serves guest users in the lobby.",
+   "It is a public web server located in the company's DMZ.",
+   "It is a file server that stores shared user documents."
+  ],
+  "ex": "Admins connect to the jump box first, then to managed systems."
+ },
+ {
+  "q": "Policy states that administrators may reach production servers only through a single hardened, monitored system.\nWhich solution meets this requirement?",
+  "correct": [
+   "A jump box"
+  ],
+  "wrong": [
+   "Split-tunnel VPN",
+   "Open RDP",
+   "A guest SSID"
+  ],
+  "ex": "A jump host centralizes and controls admin access."
+ },
+ {
+  "q": "Which of the following is the PRIMARY security benefit of a jump box?",
+  "correct": [
+   "A single controlled access point for administration"
+  ],
+  "wrong": [
+   "Faster internet access for all administrators",
+   "More DHCP addresses for the admin VLAN",
+   "Better Wi-Fi coverage in the data center"
+  ],
+  "ex": "It reduces the attack surface and centralizes logging."
+ },
+ {
+  "q": "A security engineer hardens a jump box.\nWhich controls are BEST? (Choose two.)",
+  "correct": [
+   "MFA for logins",
+   "Session logging"
+  ],
+  "wrong": [
+   "Shared admin accounts",
+   "Internet browsing allowed",
+   "Default local passwords"
+  ],
+  "ex": "Strong auth and auditing protect the jump host."
+ },
+ {
+  "q": "An attacker compromises an admin's laptop, but production firewalls only allow SSH from the jump box.\nWhich statement is TRUE?",
+  "correct": [
+   "The attacker must also compromise the jump box to reach production."
+  ],
+  "wrong": [
+   "The attacker has direct access to every server.",
+   "The firewall rules no longer apply to the attacker.",
+   "The laptop's VPN gives the attacker full access."
+  ],
+  "ex": "Restricting access to the jump host adds a barrier."
+ },
+ {
+  "q": "Which of the following is MOST likely placed on a jump box?",
+  "correct": [
+   "Admin tools only"
+  ],
+  "wrong": [
+   "Personal email clients",
+   "Games and media players",
+   "Public file sharing apps"
+  ],
+  "ex": "Keep jump boxes minimal and purpose-built."
+ },
+ {
+  "q": "An auditor asks for a record of every admin command run on production routers last month.\nWhich control would BEST provide this?",
+  "correct": [
+   "Session recording"
+  ],
+  "wrong": [
+   "A heat map",
+   "A cable map",
+   "An SLA"
+  ],
+  "ex": "Jump hosts can record sessions for auditing."
+ },
+ {
+  "q": "Which of the following describes the network placement of a jump box?",
+  "correct": [
+   "At the admin/protected boundary"
+  ],
+  "wrong": [
+   "On the guest VLAN",
+   "Outside the perimeter",
+   "On the user VLAN"
+  ],
+  "ex": "It sits at the boundary of the protected management network."
+ },
+ {
+  "q": "The jump box itself allows inbound RDP from any internet address.\nWhich is the GREATEST risk?",
+  "correct": [
+   "Exposed jump box"
+  ],
+  "wrong": [
+   "The jump box is too secure",
+   "The jump box is too slow",
+   "The jump box is too small"
+  ],
+  "ex": "The jump host must be protected too."
+ },
+ {
+  "q": "A firewall admin writes rules for a jump box architecture.\nWhich rules are BEST? (Choose two.)",
+  "correct": [
+   "Admins → jump box only",
+   "Jump box → managed devices"
+  ],
+  "wrong": [
+   "Any → managed devices",
+   "Internet → jump box any port",
+   "Users → servers on SSH"
+  ],
+  "ex": "Only the jump host reaches managed systems."
+ },
+ {
+  "q": "Which of the following statements BEST describes a bastion host?",
+  "correct": [
+   "It is a hardened host exposed to an untrusted network to provide controlled access."
+  ],
+  "wrong": [
+   "It is an internal file server that holds sensitive data.",
+   "It is a guest wireless access point in a public area.",
+   "It is an internal DNS server that answers only staff queries."
+  ],
+  "ex": "A bastion host is hardened to withstand attack, often used as a jump host."
+ },
+ {
+  "q": "A cloud environment has private subnets with no public IPs. Admins need SSH to instances.\nWhich is BEST?",
+  "correct": [
+   "A bastion/jump host"
+  ],
+  "wrong": [
+   "Public IPs on all VMs",
+   "Open SSH to all",
+   "No admin access"
+  ],
+  "ex": "A bastion provides controlled entry to private subnets."
+ },
+ {
+  "q": "Which of the following is MOST important to keep updated on a jump box?",
+  "correct": [
+   "OS and security patches"
+  ],
+  "wrong": [
+   "Desktop theme and icons",
+   "Screen saver timeout value",
+   "Browser home page setting"
+  ],
+  "ex": "Unpatched jump hosts are prime targets."
+ },
+ {
+  "q": "Several admins share one local account on the jump box.\nWhich problem does this create?",
+  "correct": [
+   "No accountability"
+  ],
+  "wrong": [
+   "Faster logins for everyone",
+   "Better overall security",
+   "Fewer audits required"
+  ],
+  "ex": "Shared accounts hide who did what."
+ },
+ {
+  "q": "Which of the following authentication approach is BEST for a jump box?",
+  "correct": [
+   "Unique accounts + MFA"
+  ],
+  "wrong": [
+   "One shared admin password",
+   "No password at all required",
+   "The default vendor account"
+  ],
+  "ex": "Unique identities with MFA support accountability."
+ },
+ {
+  "q": "A manager reviews benefits of jump hosts.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Centralized auditing",
+   "Reduced attack surface"
+  ],
+  "wrong": [
+   "Removes need for firewalls",
+   "Allows direct internet admin",
+   "Eliminates patching needs"
+  ],
+  "ex": "Jump hosts centralize and limit admin access."
+ },
+ {
+  "q": "Admins copy large files through the jump box and fill its disk, causing an outage.\nWhich is the BEST improvement?",
+  "correct": [
+   "Restrict file transfers"
+  ],
+  "wrong": [
+   "Allow unlimited storage",
+   "Disable logging",
+   "Add more admins"
+  ],
+  "ex": "Jump hosts should be limited to admin sessions."
+ },
+ {
+  "q": "Which of the following tool is MOST likely used on a Linux jump box to reach routers?",
+  "correct": [
+   "SSH client"
+  ],
+  "wrong": [
+   "Web browser games",
+   "Media player",
+   "Email client"
+  ],
+  "ex": "SSH clients connect to managed devices."
+ },
+ {
+  "q": "An admin uses SSH agent forwarding through a jump box to reach servers.\nWhich risk should be considered?",
+  "correct": [
+   "Agent hijacking"
+  ],
+  "wrong": [
+   "Faster SSH key generation",
+   "Shorter SSH keys",
+   "Fewer login prompts"
+  ],
+  "ex": "A compromised jump host can misuse forwarded agents."
+ },
+ {
+  "q": "Which of the following SSH feature connects through a jump host to a target in one command?",
+  "correct": [
+   "ProxyJump (-J)"
+  ],
+  "wrong": [
+   "Telnet bridging",
+   "SNMP relay",
+   "DHCP helper"
+  ],
+  "ex": "ssh -J user@jump user@target chains connections."
+ },
+ {
+  "q": "A company replaces individual VPN access to servers with a privileged access management (PAM) gateway.\nWhich concept is this similar to?",
+  "correct": [
+   "Jump box access"
+  ],
+  "wrong": [
+   "Guest captive portal",
+   "DHCP reservation",
+   "Split tunneling"
+  ],
+  "ex": "PAM gateways act as controlled jump points."
+ },
+ {
+  "q": "An engineer designs a jump box for OT networks.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Separate admin network",
+   "Strict firewall rules"
+  ],
+  "wrong": [
+   "Internet browsing enabled",
+   "Shared credentials",
+   "No session logs"
+  ],
+  "ex": "Isolation and restriction protect OT."
+ },
+ {
+  "q": "Which of the following is MOST likely logged on a jump box?",
+  "correct": [
+   "Session activity"
+  ],
+  "wrong": [
+   "Rack temperatures",
+   "Wi-Fi channel changes",
+   "Cable test results"
+  ],
+  "ex": "Logs record who accessed what."
+ },
+ {
+  "q": "An admin bypasses the jump box by enabling SSH from their workstation directly to a core switch.\nWhich control would detect or prevent this?",
+  "correct": [
+   "Jump-IP-only ACL"
+  ],
+  "wrong": [
+   "A longer admin password",
+   "A new SSID name",
+   "A bigger jump box disk"
+  ],
+  "ex": "ACLs should permit management only from the jump host."
+ },
+ {
+  "q": "Which of the following is the BEST description of a privileged access workstation (PAW)?",
+  "correct": [
+   "A dedicated admin PC"
+  ],
+  "wrong": [
+   "A shared kiosk PC",
+   "A guest loaner laptop",
+   "A user desktop"
+  ],
+  "ex": "PAWs are hardened devices used only for admin tasks."
+ },
+ {
+  "q": "A jump box runs an unsupported operating system that no longer receives patches.\nWhich is the BEST action?",
+  "correct": [
+   "Rebuild on supported OS"
+  ],
+  "wrong": [
+   "Keep it since it works",
+   "Open it to the internet",
+   "Remove its firewall rules"
+  ],
+  "ex": "An unpatched jump host undermines the whole design."
+ },
+ {
+  "q": "Which of the following network zone is a jump box MOST often placed in?",
+  "correct": [
+   "The management zone"
+  ],
+  "wrong": [
+   "The guest Wi-Fi zone",
+   "The public internet",
+   "A home network"
+  ],
+  "ex": "It lives in a controlled management segment."
+ },
+ {
+  "q": "A security analyst compares jump boxes and direct admin access.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Jump boxes centralize logging",
+   "Direct access widens exposure"
+  ],
+  "wrong": [
+   "Direct access is easier to audit",
+   "Jump boxes remove need for auth",
+   "Jump boxes require Telnet"
+  ],
+  "ex": "Centralized access is easier to secure and audit."
+ },
+ {
+  "q": "The single jump box fails, and admins can't reach any production systems during an outage.\nWhich design change BEST helps?",
+  "correct": [
+   "Redundant jump hosts"
+  ],
+  "wrong": [
+   "Remove the jump box",
+   "Allow any-to-any SSH",
+   "Share admin passwords"
+  ],
+  "ex": "Redundancy avoids a single point of failure."
+ },
+ {
+  "q": "Which of the following is MOST likely a risk if a jump box is compromised?",
+  "correct": [
+   "An attacker could reach many protected systems."
+  ],
+  "wrong": [
+   "Guest Wi-Fi becomes slower for visitors.",
+   "DHCP leases expire for the admin VLAN.",
+   "The jump box disk fills with log files."
+  ],
+  "ex": "The jump host has broad reach to managed systems."
+ },
+ {
+  "q": "An admin installs a personal web browser and checks email on the jump box.\nWhich risk does this introduce?",
+  "correct": [
+   "Malware via web/email"
+  ],
+  "wrong": [
+   "Faster admin sessions",
+   "Better session logs",
+   "Stronger MFA prompts"
+  ],
+  "ex": "General use exposes the jump host to phishing and drive-by malware."
+ },
+ {
+  "q": "Which of the following statements BEST describes just-in-time access with a jump host?",
+  "correct": [
+   "Admins receive temporary, approved access only for the time they need it."
+  ],
+  "wrong": [
+   "Admins keep permanent standing access to every system.",
+   "Admins share one account that never expires or changes.",
+   "Admins can reach any system without approval at any time."
+  ],
+  "ex": "Access is granted only when needed and expires."
+ },
+ {
+  "q": "An organization wants admin access to the jump box only during approved change windows.\nWhich control is BEST?",
+  "correct": [
+   "Just-in-time access"
+  ],
+  "wrong": [
+   "Permanent admin rights",
+   "Shared credentials",
+   "No MFA"
+  ],
+  "ex": "JIT reduces standing privileges."
+ },
+ {
+  "q": "An admin connects to a firewall through a jump box.\nWhich connection methods might be used from the jump box? (Choose two.)",
+  "correct": [
+   "SSH",
+   "HTTPS GUI"
+  ],
+  "wrong": [
+   "Telnet in cleartext",
+   "TFTP for login",
+   "SNMPv1 set requests"
+  ],
+  "ex": "Secure protocols should be used from the jump host."
+ },
+ {
+  "q": "Which of the following BEST helps protect credentials typed on a jump box?",
+  "correct": [
+   "Using MFA and isolating each admin session"
+  ],
+  "wrong": [
+   "Saving passwords in text files on the desktop",
+   "Sharing one password among all the admins",
+   "Turning off the screen lock to save time"
+  ],
+  "ex": "Strong auth and isolation reduce credential theft."
+ },
+ {
+  "q": "An auditor finds that admins can reach the jump box from the guest Wi-Fi network.\nWhich is the BEST fix?",
+  "correct": [
+   "Restrict sources"
+  ],
+  "wrong": [
+   "Add more guest SSIDs",
+   "Disable MFA on logins",
+   "Open more firewall ports"
+  ],
+  "ex": "Only authorized admin networks should reach it."
+ },
+ {
+  "q": "Which of the following is MOST likely monitored for anomalies on a jump box?",
+  "correct": [
+   "Unusual logins"
+  ],
+  "wrong": [
+   "Rack inlet temperatures",
+   "Patch cable tests",
+   "SSID changes"
+  ],
+  "ex": "Odd logins may indicate compromise."
+ },
+ {
+  "q": "A login to the jump box occurs at 3 AM from an unfamiliar country.\nWhich is the BEST first action?",
+  "correct": [
+   "Investigate it"
+  ],
+  "wrong": [
+   "Ignore it",
+   "Reboot the box",
+   "Delete the logs"
+  ],
+  "ex": "Suspicious access should be investigated."
+ },
+ {
+  "q": "A team deploys a cloud bastion host.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "SSH from admin IPs",
+   "Public subnet with SG"
+  ],
+  "wrong": [
+   "Allow SSH from 0.0.0.0/0",
+   "Store private keys on it",
+   "Disable OS updates on it"
+  ],
+  "ex": "Restrict sources; the bastion bridges public and private subnets."
+ },
+ {
+  "q": "Which of the following is the BEST description of \"lateral movement\" prevention with jump boxes?",
+  "correct": [
+   "Limiting admin paths"
+  ],
+  "wrong": [
+   "Faster Wi-Fi roaming",
+   "More DHCP leases",
+   "Longer TTLs"
+  ],
+  "ex": "Restricting admin paths limits attacker movement."
+ },
+ {
+  "q": "Admins use the jump box to RDP into servers, but they can also RDP from server to server.\nWhich improvement BEST limits lateral movement?",
+  "correct": [
+   "Block server-to-server RDP"
+  ],
+  "wrong": [
+   "Add more admins",
+   "Disable MFA",
+   "Open more ports"
+  ],
+  "ex": "Admin protocols should only come from the jump host."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason to use a jump box instead of opening many firewall rules?",
+  "correct": [
+   "Fewer firewall rules are needed because only the jump box needs access."
+  ],
+  "wrong": [
+   "More firewall ports must be opened to every individual server.",
+   "Admin logins become faster because no rules are checked.",
+   "MFA is no longer needed for administrators who log in."
+  ],
+  "ex": "One controlled path simplifies the rule set."
+ },
+ {
+  "q": "An OT network must be managed from the IT network without direct connections.\nWhich is BEST?",
+  "correct": [
+   "Jump host in DMZ"
+  ],
+  "wrong": [
+   "Flat network merge",
+   "Direct RDP to PLCs",
+   "Open all ports"
+  ],
+  "ex": "An intermediate host enforces separation."
+ },
+ {
+  "q": "A manager writes a jump box policy.\nWhich items belong in it? (Choose two.)",
+  "correct": [
+   "Approved users",
+   "Log review process"
+  ],
+  "wrong": [
+   "Allowed entertainment apps",
+   "Personal email usage rules",
+   "Shared password list"
+  ],
+  "ex": "Define who may use it and how activity is reviewed."
+ },
+ {
+  "q": "Which of the following statements BEST describes session recording on a jump box?",
+  "correct": [
+   "It captures the commands and screens from each admin session for later review."
+  ],
+  "wrong": [
+   "It captures Wi-Fi signal levels in the admin office.",
+   "It captures rack power usage for the jump box itself.",
+   "It captures DHCP lease changes on the admin VLAN."
+  ],
+  "ex": "Recordings show what admins did."
+ },
+ {
+  "q": "After an outage, the team must determine which admin changed a router ACL through the jump box.\nWhich evidence is BEST?",
+  "correct": [
+   "Session logs"
+  ],
+  "wrong": [
+   "A wireless heat map",
+   "The floor plan",
+   "The SLA document"
+  ],
+  "ex": "Session logs identify who made the change."
+ },
+ {
+  "q": "Which of the following would MOST weaken a jump box design?",
+  "correct": [
+   "Bypass paths"
+  ],
+  "wrong": [
+   "MFA on all logins",
+   "Session recording enabled",
+   "Restricted source networks"
+  ],
+  "ex": "Bypass paths defeat the control point."
+ },
+ {
+  "q": "A vendor needs temporary access to manage a storage array.\nWhich method is BEST?",
+  "correct": [
+   "A monitored, time-limited session"
+  ],
+  "wrong": [
+   "A permanent VPN account",
+   "A shared admin login",
+   "Open remote access"
+  ],
+  "ex": "Controlled, logged, time-limited access is best."
+ },
+ {
+  "q": "A security engineer evaluates jump host options.\nWhich are valid implementations? (Choose two.)",
+  "correct": [
+   "Hardened SSH host",
+   "PAM gateway"
+  ],
+  "wrong": [
+   "A guest Wi-Fi laptop",
+   "A public kiosk PC",
+   "A shared home computer"
+  ],
+  "ex": "Purpose-built hosts or PAM gateways serve as jump points."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of placing a jump box inside the managed server VLAN with no filtering?",
+  "correct": [
+   "Little protection"
+  ],
+  "wrong": [
+   "Stronger isolation",
+   "Better auditing",
+   "Faster admin logins"
+  ],
+  "ex": "Without segmentation and rules, it adds little security."
+ }
+]

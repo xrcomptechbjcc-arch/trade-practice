@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a honeypot?",
+  "correct": [
+   "It is a decoy system designed to attract and observe attackers."
+  ],
+  "wrong": [
+   "It is a production database server that stores customer data.",
+   "It is a load balancer that spreads traffic across web servers.",
+   "It is a backup domain controller located at a branch office."
+  ],
+  "ex": "Honeypots lure attackers to observe or divert them."
+ },
+ {
+  "q": "Which of the following BEST describes a honeynet?",
+  "correct": [
+   "Network of decoys"
+  ],
+  "wrong": [
+   "A production firewall",
+   "A wireless mesh",
+   "A storage network"
+  ],
+  "ex": "A honeynet is multiple honeypots that simulate a network."
+ },
+ {
+  "q": "A security team wants to study attacker techniques without risking production systems.\nWhich solution is BEST?",
+  "correct": [
+   "A honeypot"
+  ],
+  "wrong": [
+   "A production web server",
+   "A new firewall",
+   "A VPN"
+  ],
+  "ex": "Honeypots attract and record attacker behavior safely."
+ },
+ {
+  "q": "A student compares deception technologies.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Honeypot is one decoy",
+   "Honeynet is many decoys"
+  ],
+  "wrong": [
+   "Honeypot is a firewall",
+   "Honeynet stores production data",
+   "Both replace IDS completely"
+  ],
+  "ex": "A honeynet is a network of honeypots."
+ },
+ {
+  "q": "Which of the following is the PRIMARY reason a honeypot generates high-quality alerts?",
+  "correct": [
+   "No legitimate use"
+  ],
+  "wrong": [
+   "It processes user traffic",
+   "It hosts real applications",
+   "It replaces the IDS"
+  ],
+  "ex": "Any interaction with a decoy is suspicious."
+ },
+ {
+  "q": "An internal honeypot with no business purpose receives SMB login attempts from a workstation.\nWhich conclusion is MOST likely?",
+  "correct": [
+   "Compromised host"
+  ],
+  "wrong": [
+   "Normal user file access",
+   "A DHCP renewal",
+   "A DNS update"
+  ],
+  "ex": "Legitimate users shouldn't touch decoys."
+ },
+ {
+  "q": "Which of the following is MOST important when deploying a honeypot?",
+  "correct": [
+   "Isolate it from production"
+  ],
+  "wrong": [
+   "Store real data",
+   "Give it admin rights",
+   "Join the domain"
+  ],
+  "ex": "Isolation prevents attackers from pivoting through it."
+ },
+ {
+  "q": "An attacker compromises a honeypot and uses it to attack the internal network.\nWhich design flaw caused this?",
+  "correct": [
+   "Poor isolation"
+  ],
+  "wrong": [
+   "Too many alerts",
+   "Too much logs",
+   "Too few ports"
+  ],
+  "ex": "Honeypots must be contained."
+ },
+ {
+  "q": "Which of the following statements BEST describes a low-interaction honeypot?",
+  "correct": [
+   "It emulates a limited set of services and gives attackers little to work with."
+  ],
+  "wrong": [
+   "It runs a complete real operating system for attackers to explore.",
+   "It is a production server that also processes customer orders.",
+   "It provides no services at all and only logs ping requests."
+  ],
+  "ex": "Low-interaction honeypots simulate services with limited depth."
+ },
+ {
+  "q": "Which of the following describes a high-interaction honeypot?",
+  "correct": [
+   "Real systems"
+  ],
+  "wrong": [
+   "Only fake service banners",
+   "A single open port",
+   "No services at all"
+  ],
+  "ex": "High-interaction honeypots provide full OS/service interaction."
+ },
+ {
+  "q": "A manager weighs honeypot types.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "High: more data",
+   "Low: lower risk"
+  ],
+  "wrong": [
+   "Low-interaction is riskier",
+   "High-interaction is risk-free",
+   "Both host production apps"
+  ],
+  "ex": "Richer interaction yields more intel but more risk."
+ },
+ {
+  "q": "Which of the following statements BEST describes a honeytoken?",
+  "correct": [
+   "It is fake data, such as a decoy account, that triggers an alert when used."
+  ],
+  "wrong": [
+   "It is a real administrator password stored in a vault.",
+   "It is a hardware MFA token that users carry with them.",
+   "It is the pre-shared key used to join a Wi-Fi network."
+  ],
+  "ex": "Honeytokens are decoy credentials or records that trigger alerts when used."
+ },
+ {
+  "q": "A fake \"admin\" account that no one uses is created, and an alert fires whenever it attempts to log in.\nWhich deception technique is this?",
+  "correct": [
+   "Honeytoken"
+  ],
+  "wrong": [
+   "Port mirroring",
+   "Geofencing",
+   "DHCP snooping"
+  ],
+  "ex": "Decoy credentials detect misuse."
+ },
+ {
+  "q": "Which of the following BEST describes a honeyfile?",
+  "correct": [
+   "A decoy document"
+  ],
+  "wrong": [
+   "An encrypted backup",
+   "A firewall config",
+   "A DNS zone file"
+  ],
+  "ex": "Access to the decoy file indicates intrusion."
+ },
+ {
+  "q": "A file named \"passwords.xlsx\" is placed on a file share and triggers an alert when opened.\nWhich technique is this?",
+  "correct": [
+   "A honeyfile"
+  ],
+  "wrong": [
+   "A honeynet",
+   "A malware sample",
+   "A sinkhole"
+  ],
+  "ex": "Decoy files detect snooping."
+ },
+ {
+  "q": "Which of the following is a legal or policy concern with honeypots?",
+  "correct": [
+   "Entrapment/privacy"
+  ],
+  "wrong": [
+   "Too much bandwidth used",
+   "DHCP exhaustion on LANs",
+   "DNS server overload"
+  ],
+  "ex": "Organizations should consult legal guidance."
+ },
+ {
+  "q": "A security team places a honeypot.\nWhich locations are common? (Choose two.)",
+  "correct": [
+   "DMZ",
+   "Internal segment"
+  ],
+  "wrong": [
+   "Inside a production DB",
+   "On the CEO's laptop",
+   "On the core switch OS"
+  ],
+  "ex": "Honeypots can face outward or detect internal movement."
+ },
+ {
+  "q": "The team wants early warning of attackers moving laterally inside the network.\nWhich placement is BEST?",
+  "correct": [
+   "Internal honeypots"
+  ],
+  "wrong": [
+   "Only external DMZ",
+   "Guest Wi-Fi",
+   "The internet"
+  ],
+  "ex": "Internal decoys detect lateral movement."
+ },
+ {
+  "q": "Which of the following describes a \"sinkhole\" in deception and defense?",
+  "correct": [
+   "Redirects malicious traffic"
+  ],
+  "wrong": [
+   "Increases Wi-Fi coverage",
+   "Assigns IP addresses to hosts",
+   "Balances load across servers"
+  ],
+  "ex": "DNS sinkholes send bad domains to controlled addresses."
+ },
+ {
+  "q": "Infected hosts try to reach a known malware domain. The DNS server returns an internal monitoring IP instead.\nWhich technique is this?",
+  "correct": [
+   "DNS sinkhole"
+  ],
+  "wrong": [
+   "DNS round robin",
+   "Split DNS",
+   "Zone transfer"
+  ],
+  "ex": "Sinkholing redirects malicious lookups."
+ },
+ {
+  "q": "Which of the following data is MOST useful to collect from a honeypot?",
+  "correct": [
+   "Attacker methods"
+  ],
+  "wrong": [
+   "Payroll records",
+   "Floor plans",
+   "Vendor invoices"
+  ],
+  "ex": "Honeypots reveal TTPs."
+ },
+ {
+  "q": "A honeypot captures a new malware sample.\nWhich is the BEST use of this information?",
+  "correct": [
+   "Update detections"
+  ],
+  "wrong": [
+   "Delete it now",
+   "Run in production",
+   "Email to staff"
+  ],
+  "ex": "Intelligence improves defenses."
+ },
+ {
+  "q": "An analyst monitors a honeynet.\nWhich tools help? (Choose two.)",
+  "correct": [
+   "Packet capture",
+   "Centralized logging"
+  ],
+  "wrong": [
+   "Patch panel labels",
+   "A rack PDU meter",
+   "A wireless heat map"
+  ],
+  "ex": "Captures and logs record activity."
+ },
+ {
+  "q": "Which of the following is MOST likely a benefit of deception technology?",
+  "correct": [
+   "Low false positives"
+  ],
+  "wrong": [
+   "Replaces all firewalls",
+   "Stops all malware",
+   "Requires no maintenance"
+  ],
+  "ex": "Alerts from decoys are rarely benign."
+ },
+ {
+  "q": "An organization deploys decoy credentials in memory on endpoints to detect credential theft tools.\nWhich concept is this?",
+  "correct": [
+   "Honeytokens"
+  ],
+  "wrong": [
+   "Encryption at rest",
+   "Geofencing",
+   "Port security"
+  ],
+  "ex": "Decoy credentials expose attackers."
+ },
+ {
+  "q": "Which of the following describes the goal of a research honeypot?",
+  "correct": [
+   "Study attacker behavior"
+  ],
+  "wrong": [
+   "Protect payroll servers",
+   "Replace the IDS",
+   "Host real apps"
+  ],
+  "ex": "Research honeypots gather intelligence about threats."
+ },
+ {
+  "q": "Which of the following describes the goal of a production honeypot?",
+  "correct": [
+   "Detect/divert attacks"
+  ],
+  "wrong": [
+   "Host business apps",
+   "Store backups",
+   "Route traffic"
+  ],
+  "ex": "Production honeypots support defense in the live environment."
+ },
+ {
+  "q": "A honeypot looks obviously fake, and attackers quickly avoid it.\nWhich improvement is BEST?",
+  "correct": [
+   "Make it realistic"
+  ],
+  "wrong": [
+   "Remove all logging",
+   "Connect it to production",
+   "Turn it off"
+  ],
+  "ex": "Believable decoys attract more interaction."
+ },
+ {
+  "q": "A security engineer secures a honeypot deployment.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Restrict outbound traffic",
+   "Monitor continuously"
+  ],
+  "wrong": [
+   "Grant domain admin rights",
+   "Store real PII on it",
+   "Allow pivoting to servers"
+  ],
+  "ex": "Contain and watch the decoy."
+ },
+ {
+  "q": "Which of the following statements BEST describes deception technology platforms?",
+  "correct": [
+   "They automatically deploy and manage many decoys and lures across a network."
+  ],
+  "wrong": [
+   "They install physical locks on server room doors.",
+   "They survey wireless signal strength across a building.",
+   "They test copper cables for wiring faults."
+  ],
+  "ex": "Platforms deploy many decoys and breadcrumbs."
+ },
+ {
+  "q": "An attacker scans the network and finds dozens of fake servers mixed with real ones.\nWhich effect does this MOST likely have?",
+  "correct": [
+   "Slows, exposes attacker"
+  ],
+  "wrong": [
+   "Speeds up the attack",
+   "Hides all security alerts",
+   "Disables the firewalls"
+  ],
+  "ex": "Decoys waste attacker time and trigger alerts."
+ },
+ {
+  "q": "Which of the following is MOST likely to trigger an alert on a honeypot?",
+  "correct": [
+   "Any connection attempt"
+  ],
+  "wrong": [
+   "Normal payroll processing",
+   "Scheduled backups to it",
+   "Legitimate user logins"
+  ],
+  "ex": "No legitimate traffic should reach it."
+ },
+ {
+  "q": "An internet-facing honeypot receives thousands of SSH brute-force attempts daily.\nWhich conclusion is MOST appropriate?",
+  "correct": [
+   "Background noise"
+  ],
+  "wrong": [
+   "Production is breached",
+   "The firewall failed",
+   "DNS is poisoned"
+  ],
+  "ex": "Internet-facing systems see constant scanning."
+ },
+ {
+  "q": "A manager reviews honeypot risks.\nWhich risks apply? (Choose two.)",
+  "correct": [
+   "Used as attack pivot",
+   "Legal/privacy concerns"
+  ],
+  "wrong": [
+   "Increases user bandwidth",
+   "Breaks Wi-Fi roaming",
+   "Disables DNS"
+  ],
+  "ex": "Poor containment and legal issues are risks."
+ },
+ {
+  "q": "Which of the following is MOST likely deployed alongside a honeynet to capture traffic?",
+  "correct": [
+   "IDS/packet capture"
+  ],
+  "wrong": [
+   "A wireless repeater",
+   "A media converter",
+   "A patch panel"
+  ],
+  "ex": "Monitoring tools record attacker actions."
+ },
+ {
+  "q": "A team wants to detect attackers enumerating Active Directory.\nWhich decoy is BEST?",
+  "correct": [
+   "Fake AD accounts"
+  ],
+  "wrong": [
+   "Fake Wi-Fi SSID",
+   "Fake printer driver",
+   "Fake rack label"
+  ],
+  "ex": "Decoy accounts reveal enumeration and misuse."
+ },
+ {
+  "q": "Which of the following statements BEST describes breadcrumbs in deception?",
+  "correct": [
+   "They are planted lures, such as fake credentials, that lead attackers to decoys."
+  ],
+  "wrong": [
+   "They are logs of real user activity kept for auditing.",
+   "They are comments added to firewall rules for clarity.",
+   "They are DHCP lease records stored on the server."
+  ],
+  "ex": "Breadcrumbs lead attackers toward decoys."
+ },
+ {
+  "q": "Fake saved RDP connections on workstations point to decoy servers.\nWhich technique is this?",
+  "correct": [
+   "Breadcrumbs"
+  ],
+  "wrong": [
+   "Geofencing",
+   "Multifactor",
+   "Port security"
+  ],
+  "ex": "Lures direct attackers to decoys."
+ },
+ {
+  "q": "Which of the following statements BEST describes a canary token?",
+  "correct": [
+   "It is a tripwire, such as a fake file or link, that alerts when someone touches it."
+  ],
+  "wrong": [
+   "It is an encryption key file used to protect backups.",
+   "It is a VPN client profile used by remote employees.",
+   "It is a DHCP scope option that points clients to a server."
+  ],
+  "ex": "Canary tokens alert when touched."
+ },
+ {
+  "q": "A student lists deception tools.\nWhich are deception tools? (Choose two.)",
+  "correct": [
+   "Honeypot",
+   "Honeytoken"
+  ],
+  "wrong": [
+   "Firewall ACL",
+   "Door lock",
+   "UPS"
+  ],
+  "ex": "Decoys and tokens are deception tools."
+ },
+ {
+  "q": "A honeypot detects an internal scan from a printer's IP address.\nWhich is the BEST next step?",
+  "correct": [
+   "Investigate the printer"
+  ],
+  "wrong": [
+   "Ignore the scan",
+   "Reboot the honeypot",
+   "Delete the logs"
+  ],
+  "ex": "The device may be compromised."
+ },
+ {
+  "q": "Which of the following is MOST likely a limitation of honeypots?",
+  "correct": [
+   "Limited visibility"
+  ],
+  "wrong": [
+   "Sees all network traffic",
+   "Replaces antivirus tools",
+   "Blocks every attack"
+  ],
+  "ex": "Honeypots detect only interactions with themselves."
+ },
+ {
+  "q": "A company relies only on honeypots for intrusion detection.\nWhich weakness exists?",
+  "correct": [
+   "Misses attacks elsewhere"
+  ],
+  "wrong": [
+   "Too many false positives",
+   "Blocks all users",
+   "Slows routing"
+  ],
+  "ex": "Honeypots complement, not replace, other controls."
+ },
+ {
+  "q": "Which of the following statements BEST describes a tarpit?",
+  "correct": [
+   "It deliberately slows down connections from attackers to waste their time."
+  ],
+  "wrong": [
+   "It speeds up traffic for legitimate users on the network.",
+   "It encrypts DNS queries between clients and resolvers.",
+   "It assigns VLANs to switch ports based on device type."
+  ],
+  "ex": "Tarpits delay responses to waste attacker time."
+ },
+ {
+  "q": "An analyst explains honeynet value.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Threat intelligence",
+   "Early warning"
+  ],
+  "wrong": [
+   "Replaces backups",
+   "Removes patching need",
+   "Guarantees no breaches"
+  ],
+  "ex": "Honeynets provide intel and early detection."
+ },
+ {
+  "q": "A company wants to see what attackers do after gaining a foothold, across several systems.\nWhich is BEST?",
+  "correct": [
+   "A honeynet"
+  ],
+  "wrong": [
+   "A single honeypot",
+   "A firewall rule",
+   "One sensor"
+  ],
+  "ex": "A network of decoys shows lateral movement."
+ },
+ {
+  "q": "Which of the following should a honeypot NEVER contain?",
+  "correct": [
+   "Real sensitive data"
+  ],
+  "wrong": [
+   "Fabricated documents",
+   "Fake user accounts",
+   "Logging agents"
+  ],
+  "ex": "Real data could be stolen."
+ },
+ {
+  "q": "An admin copies a real customer database to a honeypot to make it look convincing.\nWhich is the GREATEST risk?",
+  "correct": [
+   "Data exposure"
+  ],
+  "wrong": [
+   "Better realism",
+   "More alerts",
+   "Faster scans"
+  ],
+  "ex": "Use fabricated data instead."
+ },
+ {
+  "q": "Which of the following teams MOST likely manages honeypots?",
+  "correct": [
+   "Security operations"
+  ],
+  "wrong": [
+   "Facilities",
+   "Payroll",
+   "Marketing"
+  ],
+  "ex": "SOC teams deploy and monitor deception."
+ },
+ {
+  "q": "A SOC integrates honeypot alerts.\nWhich integrations are useful? (Choose two.)",
+  "correct": [
+   "SIEM",
+   "Ticketing/SOAR"
+  ],
+  "wrong": [
+   "Patch panel",
+   "PDU",
+   "Wi-Fi heat map"
+  ],
+  "ex": "Alerts feed central analysis and response."
+ }
+]

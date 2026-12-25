@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes a duplicate IP address?",
+  "correct": [
+   "Two hosts share one IP"
+  ],
+  "wrong": [
+   "One host has two MACs",
+   "Gateway on wrong subnet",
+   "Mask too small for subnet"
+  ],
+  "ex": "Two devices configured with the same IP conflict."
+ },
+ {
+  "q": "A user sees \"Windows has detected an IP address conflict,\" and connectivity drops intermittently.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Duplicate IP address"
+  ],
+  "wrong": [
+   "Wrong DNS server set",
+   "Missing default route",
+   "Exhausted PoE budget"
+  ],
+  "ex": "The OS detected another device using its IP."
+ },
+ {
+  "q": "Which of the following mechanism do hosts use to detect IP conflicts?",
+  "correct": [
+   "Gratuitous ARP"
+  ],
+  "wrong": [
+   "A DNS lookup for itself",
+   "DHCP option 6",
+   "An ICMP redirect"
+  ],
+  "ex": "Hosts send ARP probes/announcements for their IP."
+ },
+ {
+  "q": "A technician investigates a duplicate IP.\nWhich steps help locate the other device? (Choose two.)",
+  "correct": [
+   "ARP for the IP",
+   "Trace the MAC"
+  ],
+  "wrong": [
+   "Check the DNS TTL",
+   "Check the PoE class",
+   "Check STP port roles"
+  ],
+  "ex": "Map IP to MAC, then MAC to switch port."
+ },
+ {
+  "q": "A printer was given a static IP inside the DHCP pool, and a laptop later received the same address.\nWhich is the BEST long-term fix?",
+  "correct": [
+   "Exclude or reserve the printer's address so DHCP won't offer it again."
+  ],
+  "wrong": [
+   "Shorten the lease time so the laptop releases it sooner.",
+   "Change the DNS record for the printer to a new name.",
+   "Replace the laptop's NIC so it gets a different address."
+  ],
+  "ex": "Keep statics out of the dynamic range."
+ },
+ {
+  "q": "Which of the following BEST prevents DHCP from issuing an address already used statically?",
+  "correct": [
+   "Exclusion range"
+  ],
+  "wrong": [
+   "Longer lease time",
+   "Option 6",
+   "Larger DNS cache"
+  ],
+  "ex": "Exclusions block those addresses from the pool."
+ },
+ {
+  "q": "Two DHCP servers with overlapping scopes serve the same VLAN.\nWhich problem is MOST likely?",
+  "correct": [
+   "Both servers may hand out the same IP, causing duplicate addresses."
+  ],
+  "wrong": [
+   "Lease renewals become faster for clients on the VLAN.",
+   "DNS lookups fail for every client on the VLAN.",
+   "STP blocks one of the two DHCP servers' ports."
+  ],
+  "ex": "Overlapping scopes can assign the same IP twice."
+ },
+ {
+  "q": "Which of the following DHCP feature checks if an address is in use before offering?",
+  "correct": [
+   "Conflict detection"
+  ],
+  "wrong": [
+   "Option 3 (router)",
+   "Lease renewal timer",
+   "DHCP relay agent"
+  ],
+  "ex": "The server pings to detect conflicts."
+ },
+ {
+  "q": "A student lists duplicate IP causes.\nWhich are common? (Choose two.)",
+  "correct": [
+   "Static in pool",
+   "Overlapping scopes"
+  ],
+  "wrong": [
+   "Bad DNS record",
+   "Wrong default gateway",
+   "Exhausted PoE budget"
+  ],
+  "ex": "Configuration overlaps cause duplicates."
+ },
+ {
+  "q": "Two servers were cloned from the same VM image with a static IP.\nWhich issue will MOST likely occur?",
+  "correct": [
+   "Duplicate IP"
+  ],
+  "wrong": [
+   "STP loop",
+   "PoE overload",
+   "DNS amplification"
+  ],
+  "ex": "Clones keep the same static configuration."
+ },
+ {
+  "q": "Which of the following command shows the MAC address associated with an IP on a Windows host?",
+  "correct": [
+   "arp -a"
+  ],
+  "wrong": [
+   "ipconfig /renew",
+   "nslookup",
+   "tracert"
+  ],
+  "ex": "The ARP table maps IPs to MACs."
+ },
+ {
+  "q": "\"arp -a\" on a router shows the IP 10.1.1.50 alternating between two MAC addresses.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Duplicate IP"
+  ],
+  "wrong": [
+   "Normal operation",
+   "DNS change",
+   "PoE reset"
+  ],
+  "ex": "Two devices answer for the same IP."
+ },
+ {
+  "q": "Which of the following is MOST likely the symptom for BOTH devices in a duplicate IP conflict?",
+  "correct": [
+   "Intermittent drops"
+  ],
+  "wrong": [
+   "Faster connections",
+   "No effect at all",
+   "More available bandwidth"
+  ],
+  "ex": "Traffic alternates between the two devices."
+ },
+ {
+  "q": "A server's IP is taken by a newly installed IP camera, and the server becomes unreachable.\nWhich is the BEST immediate action?",
+  "correct": [
+   "Re-IP the camera"
+  ],
+  "wrong": [
+   "Reboot the server",
+   "Change DNS",
+   "Replace cables"
+  ],
+  "ex": "Restore the server's exclusive use of its IP."
+ },
+ {
+  "q": "A technician prevents future duplicate IPs.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Use IPAM",
+   "Reserve statics"
+  ],
+  "wrong": [
+   "Random static IPs",
+   "Overlapping DHCP scopes",
+   "No address documentation"
+  ],
+  "ex": "Track and reserve addresses."
+ },
+ {
+  "q": "Which of the following tool BEST tracks IP assignments to prevent conflicts?",
+  "correct": [
+   "IPAM"
+  ],
+  "wrong": [
+   "Toner probe",
+   "Light meter",
+   "Cable certifier"
+  ],
+  "ex": "IP address management tracks allocations."
+ },
+ {
+  "q": "A technician pings an IP before assigning it statically and gets a reply.\nWhich conclusion is BEST?",
+  "correct": [
+   "IP in use"
+  ],
+  "wrong": [
+   "The IP is free",
+   "DNS is working",
+   "The gateway is wrong"
+  ],
+  "ex": "A reply means another device has that IP."
+ },
+ {
+  "q": "Which of the following is MOST likely when a host detects a conflict at startup?",
+  "correct": [
+   "Falls back to APIPA"
+  ],
+  "wrong": [
+   "Takes over the IP",
+   "Changes its MAC address",
+   "Moves to another VLAN"
+  ],
+  "ex": "Some OSs refuse the address to avoid conflict."
+ },
+ {
+  "q": "After boot, a Windows PC shows 169.254.x.x and an IP conflict message.\nWhich explains the APIPA address?",
+  "correct": [
+   "Conflict forced fallback"
+  ],
+  "wrong": [
+   "DHCP pool exhausted only",
+   "DNS failure",
+   "STP loop"
+  ],
+  "ex": "The OS backed off due to the conflict."
+ },
+ {
+  "q": "Which of the following IPv6 mechanism detects duplicate addresses?",
+  "correct": [
+   "DAD (NDP)"
+  ],
+  "wrong": [
+   "ARP",
+   "DHCP option 3",
+   "DNS"
+  ],
+  "ex": "Duplicate Address Detection uses Neighbor Solicitation."
+ },
+ {
+  "q": "An engineer reviews IPv6 address conflicts.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "DAD checks",
+   "Uses NS messages"
+  ],
+  "wrong": [
+   "Uses ARP broadcasts",
+   "Uses DHCP option 3",
+   "Requires DNS records"
+  ],
+  "ex": "IPv6 DAD is part of NDP."
+ },
+ {
+  "q": "A switch's management IP was set to the same address as the default gateway.\nWhich symptom is MOST likely?",
+  "correct": [
+   "Gateway issues"
+  ],
+  "wrong": [
+   "Faster routing",
+   "No effect at all",
+   "PoE overload on switch"
+  ],
+  "ex": "Hosts may ARP the switch instead of the router."
+ },
+ {
+  "q": "Which of the following BEST describes the danger of duplicate gateway IP?",
+  "correct": [
+   "Misdirected traffic"
+  ],
+  "wrong": [
+   "Faster routing",
+   "Better DNS response",
+   "More PoE available"
+  ],
+  "ex": "Hosts may send traffic to the wrong device."
+ },
+ {
+  "q": "An attacker sets their laptop to the gateway IP to intercept traffic.\nWhich attack overlaps with duplicate IP behavior?",
+  "correct": [
+   "IP/ARP spoofing"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "Smurf",
+   "Tailgating"
+  ],
+  "ex": "Claiming another IP is spoofing."
+ },
+ {
+  "q": "Which of the following switch feature can block a host using an IP it wasn't assigned via DHCP?",
+  "correct": [
+   "IP Source Guard"
+  ],
+  "wrong": [
+   "STP PortFast on edge",
+   "STP root guard",
+   "VTP pruning mode"
+  ],
+  "ex": "IPSG enforces DHCP bindings."
+ },
+ {
+  "q": "A technician resolves a duplicate IP between a printer and a PC.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Reserve printer IP",
+   "Renew PC lease"
+  ],
+  "wrong": [
+   "Disable DHCP entirely",
+   "Change all DNS records",
+   "Reboot the core switch"
+  ],
+  "ex": "Fix assignments and refresh the client."
+ },
+ {
+  "q": "A network has a DHCP pool of .100–.200, and a technician sets a server to .150 statically.\nWhich risk exists?",
+  "correct": [
+   "DHCP may later assign the same address to a client, causing a conflict."
+  ],
+  "wrong": [
+   "The server will run faster because it uses a static IP.",
+   "The DNS server will reject the server's static address.",
+   "The switch will block the server's port as a rogue device."
+  ],
+  "ex": "DHCP may hand .150 to another device."
+ },
+ {
+  "q": "Which of the following describes a \"reservation\" vs. a static IP for avoiding conflicts?",
+  "correct": [
+   "Tracked fixed IP"
+  ],
+  "wrong": [
+   "Random IP each boot",
+   "No IP assigned at all",
+   "An APIPA address"
+  ],
+  "ex": "Reservations prevent the server from leasing it to others."
+ },
+ {
+  "q": "A help desk receives conflict reports only after the DHCP server was restored from an old backup.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Lost lease data"
+  ],
+  "wrong": [
+   "A new DNS server",
+   "A spanning tree change",
+   "A PoE upgrade"
+  ],
+  "ex": "The restored server may reissue addresses already in use."
+ },
+ {
+  "q": "Which of the following BEST mitigates conflicts after DHCP database loss?",
+  "correct": [
+   "Conflict detection"
+  ],
+  "wrong": [
+   "Disable DHCP",
+   "Use longer leases",
+   "Make all clients static"
+  ],
+  "ex": "Ping checks avoid reissuing active addresses."
+ },
+ {
+  "q": "An analyst investigates a duplicate IP in logs.\nWhich log sources help? (Choose two.)",
+  "correct": [
+   "DHCP logs",
+   "ARP logs"
+  ],
+  "wrong": [
+   "Rack temperature logs",
+   "PoE status reports",
+   "SSID broadcast lists"
+  ],
+  "ex": "DHCP and ARP data show assignments and conflicts."
+ },
+ {
+  "q": "A router logs \"Duplicate address 10.0.0.1 on Vlan10, sourced by 001a.2b3c.4d5e.\"\nWhich is the BEST next step?",
+  "correct": [
+   "Find MAC port"
+  ],
+  "wrong": [
+   "Reboot the router",
+   "Change DNS servers",
+   "Disable VLAN 10"
+  ],
+  "ex": "Find and correct the device using the router's IP."
+ },
+ {
+  "q": "Which of the following command finds which port a MAC is on (Cisco)?",
+  "correct": [
+   "show mac address-table"
+  ],
+  "wrong": [
+   "show ip route",
+   "show vlan brief",
+   "show spanning-tree vlan 10"
+  ],
+  "ex": "The MAC table shows the learned port."
+ },
+ {
+  "q": "A duplicate IP is traced to a port in a conference room with an unknown device.\nWhich is the BEST action?",
+  "correct": [
+   "Correct the device"
+  ],
+  "wrong": [
+   "Ignore the conflict",
+   "Reboot the core switch",
+   "Change the SSID"
+  ],
+  "ex": "Remove the conflict at the source."
+ },
+ {
+  "q": "Which of the following BEST describes the duplicate IP impact on ARP caches?",
+  "correct": [
+   "Entries flip"
+  ],
+  "wrong": [
+   "Entries stay stable",
+   "Entries are deleted",
+   "Entries are encrypted"
+  ],
+  "ex": "Caches update with each conflicting reply."
+ },
+ {
+  "q": "A student lists duplicate IP symptoms.\nWhich are typical? (Choose two.)",
+  "correct": [
+   "Conflict warnings",
+   "Intermittent drops"
+  ],
+  "wrong": [
+   "No link light",
+   "PoE power denied",
+   "CRC errors on port"
+  ],
+  "ex": "Conflicts cause warnings and unstable connectivity."
+ },
+ {
+  "q": "Two VPN clients receive the same IP from overlapping VPN and LAN DHCP pools.\nWhich is the BEST fix?",
+  "correct": [
+   "Use separate, non-overlapping address pools for the VPN and the LAN."
+  ],
+  "wrong": [
+   "Shorten the leases for VPN clients to five minutes.",
+   "Add more DNS servers to the VPN client settings.",
+   "Disable DHCP on the LAN so only VPN clients get IPs."
+  ],
+  "ex": "Pools must not overlap."
+ },
+ {
+  "q": "Which of the following describes why a static IP outside the DHCP range is BEST practice?",
+  "correct": [
+   "Avoids conflicts"
+  ],
+  "wrong": [
+   "Speeds up DNS lookups",
+   "Increases PoE budget",
+   "Changes the VLAN"
+  ],
+  "ex": "Keeping statics out of the pool prevents duplicates."
+ },
+ {
+  "q": "A technician changes a duplicate host's IP, but other hosts still send traffic to the old MAC for a few minutes.\nWhich explains this?",
+  "correct": [
+   "Other hosts still have the old IP-to-MAC entry in their ARP caches."
+  ],
+  "wrong": [
+   "DNS TTL caching is sending traffic to the old host name.",
+   "STP convergence is still blocking the host's new port.",
+   "The DHCP server has not yet released the old lease."
+  ],
+  "ex": "ARP caches take time to update."
+ },
+ {
+  "q": "Which of the following BEST speeds recovery after correcting a duplicate IP?",
+  "correct": [
+   "Clear ARP caches"
+  ],
+  "wrong": [
+   "Increase DNS TTL",
+   "Disable STP",
+   "Add VLANs"
+  ],
+  "ex": "Clearing caches forces relearning."
+ },
+ {
+  "q": "An engineer prevents duplicate IPs in a lab.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Document IPs",
+   "Lab subnet"
+  ],
+  "wrong": [
+   "Reuse production IPs",
+   "Assign random statics",
+   "Skip IPAM tracking"
+  ],
+  "ex": "Isolation and documentation prevent conflicts."
+ },
+ {
+  "q": "An IP phone and a PC share an IP after a technician manually configured the phone.\nWhich is the MOST likely outcome?",
+  "correct": [
+   "Both devices will have unstable connectivity as ARP entries keep changing."
+  ],
+  "wrong": [
+   "Both devices will work normally with no visible problems.",
+   "Only the IP phone will work because it uses PoE.",
+   "The switch will merge both devices into a single MAC entry."
+  ],
+  "ex": "Conflicts affect both devices."
+ },
+ {
+  "q": "Which of the following describes a \"rogue static\" in IP management?",
+  "correct": [
+   "Unrecorded manual IP"
+  ],
+  "wrong": [
+   "Approved reservation",
+   "DHCP lease",
+   "APIPA address"
+  ],
+  "ex": "Undocumented statics cause conflicts."
+ },
+ {
+  "q": "An audit finds 30 static IPs not documented in IPAM.\nWhich risk is GREATEST?",
+  "correct": [
+   "Future conflicts"
+  ],
+  "wrong": [
+   "Faster networks",
+   "DNS improvements",
+   "More PoE capacity"
+  ],
+  "ex": "Unknown statics may be reassigned."
+ },
+ {
+  "q": "Which of the following BEST summarizes duplicate IP troubleshooting?",
+  "correct": [
+   "Find the conflicting IP's MAC, then trace that MAC to a switch port."
+  ],
+  "wrong": [
+   "Change the DNS servers on every host in the subnet.",
+   "Replace all of the cables in the affected wiring closet.",
+   "Reboot every switch so the conflict clears on its own."
+  ],
+  "ex": "Find both devices and correct one."
+ },
+ {
+  "q": "A technician uses DHCP snooping data.\nWhich help with duplicate IPs? (Choose two.)",
+  "correct": [
+   "IP/MAC bindings",
+   "Port mapping"
+  ],
+  "wrong": [
+   "PoE class information",
+   "STP root bridge ID",
+   "Wireless SSID names"
+  ],
+  "ex": "Snooping bindings show who holds which IP."
+ },
+ {
+  "q": "A cloned Linux VM gets a duplicate IP despite DHCP because both clones present the same client ID.\nWhich is the BEST fix?",
+  "correct": [
+   "New client ID"
+  ],
+  "wrong": [
+   "Change DNS servers",
+   "Disable DHCP",
+   "Replace the NIC"
+  ],
+  "ex": "DHCP uses client identifiers; clones must be unique."
+ },
+ {
+  "q": "Which of the following CIA element is MOST affected by duplicate IP issues?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Physical security",
+   "Licensing"
+  ],
+  "ex": "Conflicts disrupt service."
+ },
+ {
+  "q": "A newly connected device takes the IP of the DNS server, and name resolution fails for many users.\nWhich is the BEST immediate action?",
+  "correct": [
+   "Re-IP device"
+  ],
+  "wrong": [
+   "Restart all user PCs",
+   "Change DNS records",
+   "Disable STP"
+  ],
+  "ex": "Restore the DNS server's address quickly."
+ },
+ {
+  "q": "Which of the following BEST prevents users from manually assigning conflicting IPs?",
+  "correct": [
+   "DHCP + IPSG"
+  ],
+  "wrong": [
+   "Hidden SSIDs",
+   "Longer leases",
+   "More VLANs"
+  ],
+  "ex": "Enforcement blocks unassigned addresses."
+ }
+]

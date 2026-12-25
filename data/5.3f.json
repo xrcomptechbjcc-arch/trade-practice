@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following is a common symptom of an incorrect subnet mask?",
+  "correct": [
+   "Hosts can reach some addresses but not others they should reach."
+  ],
+  "wrong": [
+   "The link light on the host's NIC stays off.",
+   "The switch denies PoE power to the host's port.",
+   "The host's DNS server is removed from its settings."
+  ],
+  "ex": "The host misjudges which addresses are local."
+ },
+ {
+  "q": "A host is 192.168.1.50 with mask 255.255.255.128 (/25) on a network that is actually /24. It can't reach 192.168.1.200.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Mask too long (/25)"
+  ],
+  "wrong": [
+   "Gateway too far away",
+   "DNS server down",
+   "DHCP pool exhausted"
+  ],
+  "ex": "The host thinks .200 is remote and sends it to the gateway."
+ },
+ {
+  "q": "A host is 10.1.1.10 with mask 255.255.0.0, but the network is 10.1.1.0/24 with gateway 10.1.1.1. It can't reach 10.1.5.20 on another subnet.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The mask is too short, so the host thinks remote 10.1.x.x hosts are local."
+  ],
+  "wrong": [
+   "The gateway address is outside the host's configured subnet.",
+   "The DNS server is unreachable from the 10.1.1.0 network.",
+   "The switch port is assigned to the wrong VLAN for the host."
+  ],
+  "ex": "The host thinks 10.1.5.20 is local and ARPs for it directly."
+ },
+ {
+  "q": "A technician compares a failing host with a working one.\nWhich values should match for hosts on the same subnet? (Choose two.)",
+  "correct": [
+   "Subnet mask",
+   "Default gateway"
+  ],
+  "wrong": [
+   "Host IP address",
+   "MAC address",
+   "Hostname"
+  ],
+  "ex": "Mask and gateway should be identical; IPs differ."
+ },
+ {
+  "q": "Which of the following mask corresponds to /24?",
+  "correct": [
+   "255.255.255.0"
+  ],
+  "wrong": [
+   "255.255.0.0",
+   "255.255.255.128",
+   "255.0.0.0"
+  ],
+  "ex": "/24 = 255.255.255.0."
+ },
+ {
+  "q": "Which of the following mask corresponds to /26?",
+  "correct": [
+   "255.255.255.192"
+  ],
+  "wrong": [
+   "255.255.255.128",
+   "255.255.255.224",
+   "255.255.255.240"
+  ],
+  "ex": "/26 = 255.255.255.192."
+ },
+ {
+  "q": "A DHCP scope hands out mask 255.255.255.0, but the router interface is /23.\nWhich symptom is MOST likely?",
+  "correct": [
+   "About half of the subnet's hosts appear unreachable to the DHCP clients."
+  ],
+  "wrong": [
+   "No hosts receive an IP address from the DHCP server.",
+   "Every host loses its link light on the switch.",
+   "DNS names fail to resolve for all clients on the VLAN."
+  ],
+  "ex": "Clients see a smaller local network than exists."
+ },
+ {
+  "q": "Which of the following command shows a Windows host's subnet mask?",
+  "correct": [
+   "ipconfig"
+  ],
+  "wrong": [
+   "arp -a",
+   "nslookup",
+   "tracert"
+  ],
+  "ex": "ipconfig lists IP, mask, and gateway."
+ },
+ {
+  "q": "A user on 172.16.10.20/24 can't reach a printer at 172.16.11.5 on the same VLAN, which is actually a /23.\nWhich is the BEST fix?",
+  "correct": [
+   "Set /23 mask on user PC"
+  ],
+  "wrong": [
+   "Change the printer's DNS",
+   "Replace the switch",
+   "Shorten DHCP leases"
+  ],
+  "ex": "The PC's mask must match the real subnet."
+ },
+ {
+  "q": "Which of the following BEST describes the role of the subnet mask?",
+  "correct": [
+   "Network vs. host"
+  ],
+  "wrong": [
+   "Encrypt traffic on the LAN",
+   "Assign MAC addresses",
+   "Define VLAN IDs on ports"
+  ],
+  "ex": "The mask identifies the network portion of an address."
+ },
+ {
+  "q": "A student lists mask misconfiguration effects.\nWhich are possible? (Choose two.)",
+  "correct": [
+   "Local seen as remote",
+   "Remote seen as local"
+  ],
+  "wrong": [
+   "Duplicate MAC addresses",
+   "Link light turns off",
+   "CRC errors on port"
+  ],
+  "ex": "Wrong masks misclassify destinations."
+ },
+ {
+  "q": "A router interface is configured 10.10.10.1/30 but should be /24 for a user VLAN.\nWhich symptom is MOST likely?",
+  "correct": [
+   "Most can't reach it"
+  ],
+  "wrong": [
+   "All hosts work normally",
+   "Only DNS lookups fail",
+   "Duplicate IPs appear"
+  ],
+  "ex": "Hosts outside the /30 can't reach the gateway as local."
+ },
+ {
+  "q": "Which of the following addresses are usable hosts in 192.168.5.0/30?",
+  "correct": [
+   ".1 and .2"
+  ],
+  "wrong": [
+   ".0 and .3",
+   ".1 through .254",
+   ".4 and .5"
+  ],
+  "ex": "/30 has two usable hosts."
+ },
+ {
+  "q": "A host is configured 192.168.1.63/26.\nWhich problem exists?",
+  "correct": [
+   "Broadcast address"
+  ],
+  "wrong": [
+   "A valid host address",
+   "The network address",
+   "The gateway address"
+  ],
+  "ex": "In 192.168.1.0/26, .63 is the broadcast."
+ },
+ {
+  "q": "Which of the following is the broadcast address of 10.0.0.0/25?",
+  "correct": [
+   "10.0.0.127"
+  ],
+  "wrong": [
+   "10.0.0.255",
+   "10.0.0.128",
+   "10.0.0.126"
+  ],
+  "ex": "/25 spans .0–.127."
+ },
+ {
+  "q": "A static host uses 10.20.0.0 with mask 255.255.255.0.\nWhich problem exists?",
+  "correct": [
+   "Network address"
+  ],
+  "wrong": [
+   "A valid host address",
+   "The broadcast address",
+   "The gateway address"
+  ],
+  "ex": ".0 is the network ID."
+ },
+ {
+  "q": "An engineer verifies subnet settings on a router.\nWhich commands help? (Choose two.)",
+  "correct": [
+   "show ip int brief",
+   "show run interface"
+  ],
+  "wrong": [
+   "show power inline",
+   "show spanning-tree",
+   "show mac address-table"
+  ],
+  "ex": "View interface IPs and masks."
+ },
+ {
+  "q": "Which of the following is MOST likely when a mask is too short (e.g., /16 instead of /24)?",
+  "correct": [
+   "ARP for remote hosts"
+  ],
+  "wrong": [
+   "Sends all to gateway",
+   "No ARP at all",
+   "Faster routing"
+  ],
+  "ex": "The host thinks remote hosts are local."
+ },
+ {
+  "q": "Which of the following is MOST likely when a mask is too long (e.g., /25 instead of /24)?",
+  "correct": [
+   "Local sent to gateway"
+  ],
+  "wrong": [
+   "All traffic is treated local",
+   "No gateway is needed",
+   "DNS lookups fail"
+  ],
+  "ex": "The host thinks some local hosts are remote."
+ },
+ {
+  "q": "With proxy ARP enabled on the router, a host with a wrong /16 mask still reaches remote subnets.\nWhich explains this?",
+  "correct": [
+   "Proxy ARP replies"
+  ],
+  "wrong": [
+   "DNS answers the ARP",
+   "DHCP fixes the mask",
+   "STP reroutes traffic"
+  ],
+  "ex": "Proxy ARP can mask mask errors."
+ },
+ {
+  "q": "A technician subnets 192.168.10.0/24 into /26 networks.\nWhich are valid subnet IDs? (Choose two.)",
+  "correct": [
+   "192.168.10.64",
+   "192.168.10.128"
+  ],
+  "wrong": [
+   "192.168.10.32",
+   "192.168.10.100",
+   "192.168.10.200"
+  ],
+  "ex": "/26 increments by 64: .0, .64, .128, .192."
+ },
+ {
+  "q": "Which of the following is the usable host range of 172.16.4.0/22?",
+  "correct": [
+   "172.16.4.1–172.16.7.254"
+  ],
+  "wrong": [
+   "172.16.4.1–172.16.4.254",
+   "172.16.0.1–172.16.3.254",
+   "172.16.4.1–172.16.8.254"
+  ],
+  "ex": "/22 spans 4.0–7.255."
+ },
+ {
+  "q": "Two hosts, 10.1.1.10/24 and 10.1.2.10/24, are on the same VLAN with no router between them.\nWhich result is MOST likely?",
+  "correct": [
+   "They can't communicate"
+  ],
+  "wrong": [
+   "They communicate directly",
+   "DNS fixes it",
+   "STP fixes it"
+  ],
+  "ex": "Different subnets need routing."
+ },
+ {
+  "q": "Which of the following IPv6 prefix length is standard for LAN subnets?",
+  "correct": [
+   "/64"
+  ],
+  "wrong": [
+   "/24",
+   "/128",
+   "/48"
+  ],
+  "ex": "/64 is standard for SLAAC."
+ },
+ {
+  "q": "An IPv6 host is configured with a /80 prefix on a /64 network, and SLAAC fails for other hosts.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Non-/64 prefix"
+  ],
+  "wrong": [
+   "Wrong gateway MAC",
+   "DNS failure",
+   "PoE issue"
+  ],
+  "ex": "SLAAC requires /64."
+ },
+ {
+  "q": "A student matches CIDR to usable hosts.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "/27 – 30 hosts",
+   "/28 – 14 hosts"
+  ],
+  "wrong": [
+   "/29 – 8 hosts",
+   "/26 – 64 hosts",
+   "/30 – 4 hosts"
+  ],
+  "ex": "Usable = 2^(32−prefix) − 2."
+ },
+ {
+  "q": "Which of the following mask allows 62 usable hosts?",
+  "correct": [
+   "/26"
+  ],
+  "wrong": [
+   "/25",
+   "/27",
+   "/24"
+  ],
+  "ex": "2^6 − 2 = 62."
+ },
+ {
+  "q": "A DHCP server pushes mask 255.255.255.224, but the network design is /27 with 50 hosts.\nWhich problem exists?",
+  "correct": [
+   "A /27 mask is too small, so clients cannot reach part of the network."
+  ],
+  "wrong": [
+   "The mask is too large, so clients see extra subnets.",
+   "The mask is correct, and the problem is the gateway.",
+   "The mask causes DNS lookups to fail for all clients."
+  ],
+  "ex": "/27 supports only 30 hosts."
+ },
+ {
+  "q": "Which of the following is the network address for 192.168.20.77/27?",
+  "correct": [
+   "192.168.20.64"
+  ],
+  "wrong": [
+   "192.168.20.0",
+   "192.168.20.96",
+   "192.168.20.32"
+  ],
+  "ex": "/27 blocks of 32: .64–.95."
+ },
+ {
+  "q": "A printer at 192.168.20.100/27 has gateway 192.168.20.65.\nWhich is the MOST likely issue?",
+  "correct": [
+   "The gateway .65 is in a different /27 subnet than the printer's .100."
+  ],
+  "wrong": [
+   "The configuration is correct, and the printer should work.",
+   "The printer's address is the subnet's broadcast address.",
+   "The gateway address is the subnet's network address."
+  ],
+  "ex": ".100/27 is in .96–.127; .65 is in another block."
+ },
+ {
+  "q": "A technician troubleshoots a mask mismatch.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Compare masks",
+   "Check scope mask"
+  ],
+  "wrong": [
+   "Replace patch cables",
+   "Check the PoE budget",
+   "Disable STP"
+  ],
+  "ex": "Masks must be consistent across devices."
+ },
+ {
+  "q": "Which of the following BEST describes the use of VLSM in an addressing plan?",
+  "correct": [
+   "Different mask sizes"
+  ],
+  "wrong": [
+   "One mask for all",
+   "No masks used",
+   "Masks for VLANs only"
+  ],
+  "ex": "Variable-length subnet masks right-size subnets."
+ },
+ {
+  "q": "A point-to-point WAN link uses a /24, wasting addresses.\nWhich mask is MOST efficient?",
+  "correct": [
+   "/30 or /31"
+  ],
+  "wrong": [
+   "/16 subnet",
+   "/24 subnet",
+   "/23 subnet"
+  ],
+  "ex": "Point-to-point links need two addresses."
+ },
+ {
+  "q": "Which of the following BEST describes /31 on point-to-point links?",
+  "correct": [
+   "Two hosts, no bcast"
+  ],
+  "wrong": [
+   "One usable host only",
+   "Not allowed ever",
+   "254 usable hosts"
+  ],
+  "ex": "RFC 3021 allows /31 for P2P."
+ },
+ {
+  "q": "Hosts on a /24 receive a /25 mask via DHCP after a scope edit; half the users can't reach the printer.\nWhich is the BEST fix?",
+  "correct": [
+   "Restore /24"
+  ],
+  "wrong": [
+   "Replace the printer",
+   "Change DNS servers",
+   "Disable STP"
+  ],
+  "ex": "Correct the scope mask."
+ },
+ {
+  "q": "Which of the following is MOST likely affected first by a wrong mask on a server?",
+  "correct": [
+   "Clients on other subnets may be unable to reach the server reliably."
+  ],
+  "wrong": [
+   "The server's CPU load rises because of the wrong mask.",
+   "The server's disk fills up with failed routing entries.",
+   "The server's power supply is overloaded by extra traffic."
+  ],
+  "ex": "Communication patterns break."
+ },
+ {
+  "q": "An engineer reviews addresses for 10.0.0.0/29.\nWhich are usable host addresses? (Choose two.)",
+  "correct": [
+   "10.0.0.1",
+   "10.0.0.6"
+  ],
+  "wrong": [
+   "10.0.0.0",
+   "10.0.0.7",
+   "10.0.0.8"
+  ],
+  "ex": "/29 hosts are .1–.6."
+ },
+ {
+  "q": "A technician sets 10.0.0.7/29 on a host.\nWhich problem exists?",
+  "correct": [
+   "Broadcast address"
+  ],
+  "wrong": [
+   "A valid host address",
+   "The network address",
+   "The gateway address"
+  ],
+  "ex": ".7 is the /29 broadcast."
+ },
+ {
+  "q": "Which of the following mask is 255.255.240.0 in CIDR?",
+  "correct": [
+   "/20"
+  ],
+  "wrong": [
+   "/21",
+   "/22",
+   "/19"
+  ],
+  "ex": "240 = 11110000 → 16+4 = /20."
+ },
+ {
+  "q": "Which of the following mask is /21 in dotted decimal?",
+  "correct": [
+   "255.255.248.0"
+  ],
+  "wrong": [
+   "255.255.240.0",
+   "255.255.252.0",
+   "255.255.254.0"
+  ],
+  "ex": "/21 = 248 in the third octet."
+ },
+ {
+  "q": "A host on 172.16.0.0/20 uses 255.255.255.0 and can't reach 172.16.8.10.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Mask too long"
+  ],
+  "wrong": [
+   "Gateway missing",
+   "DNS wrong",
+   "STP loop"
+  ],
+  "ex": "The /24 mask treats .8.x as remote."
+ },
+ {
+  "q": "A student lists ways to verify a mask problem.\nWhich methods help? (Choose two.)",
+  "correct": [
+   "ipconfig",
+   "Subnet calculator"
+  ],
+  "wrong": [
+   "A tone generator",
+   "An optical light meter",
+   "A punch-down tool"
+  ],
+  "ex": "Check configuration and compute ranges."
+ },
+ {
+  "q": "Which of the following describes \"subnet ID\" for 10.5.200.13/16?",
+  "correct": [
+   "10.5.0.0"
+  ],
+  "wrong": [
+   "10.0.0.0",
+   "10.5.200.0",
+   "10.5.255.255"
+  ],
+  "ex": "/16 keeps the first two octets."
+ },
+ {
+  "q": "A router interface 192.168.1.1/24 and hosts using /16 masks share a VLAN.\nWhich symptom is MOST likely?",
+  "correct": [
+   "Hosts can reach local devices, but traffic to remote networks fails."
+  ],
+  "wrong": [
+   "No local devices can be reached by any host on the VLAN.",
+   "The router interface shuts down because of the mask mismatch.",
+   "DNS lookups succeed, but every local ping fails."
+  ],
+  "ex": "Hosts ARP for addresses they think are local."
+ },
+ {
+  "q": "Which of the following BEST describes the danger of overlapping subnets?",
+  "correct": [
+   "Ambiguous routes"
+  ],
+  "wrong": [
+   "Faster routing",
+   "Better DNS resolution",
+   "More PoE available"
+  ],
+  "ex": "Overlaps cause unpredictable forwarding."
+ },
+ {
+  "q": "Two sites both use 10.1.0.0/16 and are connected via VPN.\nWhich problem occurs?",
+  "correct": [
+   "Address overlap"
+  ],
+  "wrong": [
+   "A faster VPN tunnel",
+   "DNS improvements",
+   "Duplex mismatches"
+  ],
+  "ex": "Overlaps prevent proper routing."
+ },
+ {
+  "q": "An engineer fixes overlapping subnets between sites.\nWhich solutions apply? (Choose two.)",
+  "correct": [
+   "Renumber a site",
+   "NAT between sites"
+  ],
+  "wrong": [
+   "Ignore the overlap",
+   "Increase the MTU",
+   "Disable STP"
+  ],
+  "ex": "Renumber or translate."
+ },
+ {
+  "q": "Which of the following BEST summarizes incorrect subnet mask issues?",
+  "correct": [
+   "Wrong local/remote"
+  ],
+  "wrong": [
+   "Physical link failures",
+   "DNS-only failures",
+   "PoE power failures"
+  ],
+  "ex": "Masks determine what's local."
+ },
+ {
+  "q": "A technician corrects a host mask and then verifies connectivity to both local and remote hosts.\nWhich step is this?",
+  "correct": [
+   "Verification"
+  ],
+  "wrong": [
+   "Identification",
+   "Theory",
+   "Escalation"
+  ],
+  "ex": "Confirm the fix works."
+ },
+ {
+  "q": "Which of the following mask is MOST appropriate for a subnet that needs 100 hosts?",
+  "correct": [
+   "/25"
+  ],
+  "wrong": [
+   "/26",
+   "/27",
+   "/28"
+  ],
+  "ex": "/25 provides 126 hosts."
+ }
+]

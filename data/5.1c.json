@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following is the THIRD step of the CompTIA troubleshooting methodology?",
+  "correct": [
+   "Test the theory"
+  ],
+  "wrong": [
+   "Establish a plan of action",
+   "Identify the problem",
+   "Verify functionality"
+  ],
+  "ex": "Testing confirms or rejects the theory."
+ },
+ {
+  "q": "Which of the following should happen if a theory is confirmed?",
+  "correct": [
+   "Determine next steps"
+  ],
+  "wrong": [
+   "Close the ticket now",
+   "Form another theory",
+   "Document only"
+  ],
+  "ex": "Once confirmed, plan how to resolve it."
+ },
+ {
+  "q": "Which of the following should happen if a theory is NOT confirmed?",
+  "correct": [
+   "Re-theorize or escalate"
+  ],
+  "wrong": [
+   "Implement it anyway",
+   "Close the ticket",
+   "Blame the user"
+  ],
+  "ex": "Re-establish a theory or escalate."
+ },
+ {
+  "q": "A technician suspects a bad patch cable, swaps it, and the PC immediately gets a link.\nWhich outcome occurred?",
+  "correct": [
+   "Theory confirmed"
+  ],
+  "wrong": [
+   "Theory disproven",
+   "Problem escalated",
+   "Lessons documented"
+  ],
+  "ex": "The test validated the theory."
+ },
+ {
+  "q": "A technician suspects DNS, but nslookup resolves correctly and the issue persists.\nWhich is the BEST next step?",
+  "correct": [
+   "Form a new theory"
+  ],
+  "wrong": [
+   "Implement DNS changes",
+   "Close the ticket",
+   "Replace the PC"
+  ],
+  "ex": "The theory was not confirmed."
+ },
+ {
+  "q": "A student lists ways to test a cabling theory.\nWhich tests are appropriate? (Choose two.)",
+  "correct": [
+   "Cable tester",
+   "Known-good swap"
+  ],
+  "wrong": [
+   "Reboot the core router",
+   "Change the DNS servers",
+   "Update the PC BIOS"
+  ],
+  "ex": "Direct tests of the cable confirm or deny."
+ },
+ {
+  "q": "Which of the following BEST describes \"escalate\" in troubleshooting?",
+  "correct": [
+   "Hand off upward"
+  ],
+  "wrong": [
+   "Ignore the issue",
+   "Close the ticket",
+   "Make random changes"
+  ],
+  "ex": "Escalate when you can't resolve it or lack authority."
+ },
+ {
+  "q": "A tier 1 technician confirms a core router issue but lacks access to change its configuration.\nWhich action is BEST?",
+  "correct": [
+   "Escalate the issue to the team that has access to the core router."
+  ],
+  "wrong": [
+   "Guess the router password and make the change anyway.",
+   "Close the ticket because the issue is outside tier 1's scope.",
+   "Reboot every switch in the building to see if it helps."
+  ],
+  "ex": "Escalate to those with authority/expertise."
+ },
+ {
+  "q": "Which of the following is a good test for a \"wrong default gateway\" theory?",
+  "correct": [
+   "Check the gateway setting"
+  ],
+  "wrong": [
+   "Replace the user's NIC",
+   "Change the wireless channel",
+   "Reinstall the OS"
+  ],
+  "ex": "Verify the configured gateway and reachability."
+ },
+ {
+  "q": "A technician thinks a switch port is faulty. They move the PC to another port, and it works.\nWhich conclusion is BEST?",
+  "correct": [
+   "The original switch port is faulty because the PC works on another port."
+  ],
+  "wrong": [
+   "The cable is faulty and must be replaced right away.",
+   "DNS is failing because the PC needed a new port.",
+   "The PC's NIC is faulty because it worked on another port."
+  ],
+  "ex": "Swapping isolates the port."
+ },
+ {
+  "q": "A technician tests a theory that a VLAN is misassigned.\nWhich checks help? (Choose two.)",
+  "correct": [
+   "show vlan",
+   "Compare ports"
+  ],
+  "wrong": [
+   "Replace the rack UPS",
+   "Reinstall the user's OS",
+   "Change the DNS TTL"
+  ],
+  "ex": "Inspect the VLAN assignment directly."
+ },
+ {
+  "q": "Which of the following is MOST important when testing a theory on production equipment?",
+  "correct": [
+   "Minimize disruption"
+  ],
+  "wrong": [
+   "Change many things",
+   "Skip backups",
+   "Reboot everything"
+  ],
+  "ex": "Tests shouldn't cause new outages."
+ },
+ {
+  "q": "Testing a theory requires rebooting a core switch during business hours.\nWhich is the BEST approach?",
+  "correct": [
+   "Use a safer test, such as a lab replica or an approved maintenance window."
+  ],
+  "wrong": [
+   "Reboot the core switch immediately to confirm the theory.",
+   "Skip testing and implement the fix during business hours.",
+   "Ask users to log off while the core switch is rebooted."
+  ],
+  "ex": "Prefer safe tests or schedule disruptive ones."
+ },
+ {
+  "q": "Which of the following BEST describes using a \"known-good\" component?",
+  "correct": [
+   "Isolate faults"
+  ],
+  "wrong": [
+   "Buy new equipment",
+   "Ignore hardware",
+   "Replace everything"
+  ],
+  "ex": "Substituting known-good parts isolates the faulty one."
+ },
+ {
+  "q": "A laptop can't connect to Wi-Fi. Another laptop connects fine in the same spot.\nWhat does this test suggest?",
+  "correct": [
+   "The problem is most likely with the first laptop, not the access point."
+  ],
+  "wrong": [
+   "The access point is down for every device in the room.",
+   "The wireless controller has failed for that entire floor.",
+   "The DHCP server has run out of addresses for the room."
+  ],
+  "ex": "The working laptop rules out the AP."
+ },
+ {
+  "q": "Which of the following describes a test that DISPROVES a theory?",
+  "correct": [
+   "Symptom persists"
+  ],
+  "wrong": [
+   "Symptom disappears",
+   "Users report success",
+   "Errors stop"
+  ],
+  "ex": "If the change doesn't help, the theory may be wrong."
+ },
+ {
+  "q": "A technician tests a DHCP theory for a host with APIPA.\nWhich tests are appropriate? (Choose two.)",
+  "correct": [
+   "ipconfig /renew",
+   "Check scope"
+  ],
+  "wrong": [
+   "Replace the PC's NIC",
+   "Reinstall the OS",
+   "Update the printer driver"
+  ],
+  "ex": "Test DHCP directly."
+ },
+ {
+  "q": "After three theories fail, the technician still can't find the cause.\nWhich is the BEST next step?",
+  "correct": [
+   "Escalate the issue"
+  ],
+  "wrong": [
+   "Keep guessing forever",
+   "Close the ticket",
+   "Blame the vendor"
+  ],
+  "ex": "Escalation brings more expertise."
+ },
+ {
+  "q": "Which of the following tool BEST tests a theory of packet loss on a path?",
+  "correct": [
+   "ping/pathping"
+  ],
+  "wrong": [
+   "A tone generator",
+   "A punch-down tool",
+   "A cable crimper"
+  ],
+  "ex": "Path tools measure loss and latency."
+ },
+ {
+  "q": "A technician suspects duplex mismatch and checks both ends of the link.\nWhich result confirms the theory?",
+  "correct": [
+   "Full vs. half"
+  ],
+  "wrong": [
+   "Both set to full duplex",
+   "Both auto at 1 Gbps",
+   "Both links down"
+  ],
+  "ex": "Mismatched duplex settings confirm it."
+ },
+ {
+  "q": "Which of the following describes testing a theory \"in isolation\"?",
+  "correct": [
+   "Change one variable"
+  ],
+  "wrong": [
+   "Change everything at once",
+   "Ignore results",
+   "Skip verification"
+  ],
+  "ex": "Changing one thing at a time shows cause and effect."
+ },
+ {
+  "q": "A technician changes the DNS server, gateway, and VLAN at once, and the issue resolves.\nWhich problem does this create?",
+  "correct": [
+   "Unknown true cause"
+  ],
+  "wrong": [
+   "Faster documentation",
+   "Better root cause",
+   "Fewer changes"
+  ],
+  "ex": "Multiple changes obscure what fixed it."
+ },
+ {
+  "q": "Which of the following describes \"duplicate in a lab\" as a test method?",
+  "correct": [
+   "Reproduce in lab"
+  ],
+  "wrong": [
+   "Change production directly",
+   "Ignore the problem",
+   "Escalate only"
+  ],
+  "ex": "Labs let you test theories without risk."
+ },
+ {
+  "q": "A senior engineer reviews test results.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Record results",
+   "Revert failures"
+  ],
+  "wrong": [
+   "Leave failed changes in place",
+   "Skip writing notes",
+   "Test many changes at once"
+  ],
+  "ex": "Document and revert to avoid side effects."
+ },
+ {
+  "q": "A technician changes a port speed to test a theory, but it doesn't help.\nWhich is the BEST action before trying the next theory?",
+  "correct": [
+   "Revert the change"
+  ],
+  "wrong": [
+   "Leave it changed",
+   "Change more settings",
+   "Reboot everything"
+  ],
+  "ex": "Undo failed test changes."
+ },
+ {
+  "q": "Which of the following BEST describes the goal of testing a theory?",
+  "correct": [
+   "Confirm or reject cause"
+  ],
+  "wrong": [
+   "Implement the final fix",
+   "Write lessons learned",
+   "Order new hardware"
+  ],
+  "ex": "Testing validates the theory."
+ },
+ {
+  "q": "A theory says the firewall blocks port 8443. The technician checks firewall logs and sees denies for 8443 from the user.\nWhich outcome is this?",
+  "correct": [
+   "Theory confirmed"
+  ],
+  "wrong": [
+   "Theory rejected",
+   "Problem escalated",
+   "Problem documented"
+  ],
+  "ex": "Logs confirm the cause."
+ },
+ {
+  "q": "Which of the following tool BEST tests whether a TCP port is reachable on a server?",
+  "correct": [
+   "nc / port test"
+  ],
+  "wrong": [
+   "A tone generator",
+   "An optical light meter",
+   "A punch-down tool"
+  ],
+  "ex": "Port tests confirm service reachability."
+ },
+ {
+  "q": "A technician theorizes that a server's service is down. netstat on the server shows the port listening.\nWhich is the BEST conclusion?",
+  "correct": [
+   "The theory is likely wrong, so the technician should form a new theory."
+  ],
+  "wrong": [
+   "The service is down even though netstat shows it listening.",
+   "The server's NIC is faulty and must be replaced at once.",
+   "The firewall is blocking traffic to the service, which is confirmed."
+  ],
+  "ex": "The theory isn't supported."
+ },
+ {
+  "q": "A technician tests a theory about DNS.\nWhich tests help? (Choose two.)",
+  "correct": [
+   "nslookup to server",
+   "Ping by IP vs. name"
+  ],
+  "wrong": [
+   "Crimp a new cable",
+   "Replace UPS battery",
+   "Change rack location"
+  ],
+  "ex": "Compare name and IP behavior."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to escalate?",
+  "correct": [
+   "Beyond authority"
+  ],
+  "wrong": [
+   "The problem is already fixed",
+   "A simple cable swap worked",
+   "The user is satisfied"
+  ],
+  "ex": "Escalate when the issue exceeds your role or skills."
+ },
+ {
+  "q": "A technician confirms the ISP circuit is down after testing.\nWhich is the BEST next step?",
+  "correct": [
+   "Contact ISP/escalate"
+  ],
+  "wrong": [
+   "Replace LAN switches",
+   "Reinstall Windows",
+   "Change Wi-Fi password"
+  ],
+  "ex": "External issues go to the provider."
+ },
+ {
+  "q": "Which of the following describes \"confirm the theory\" before \"plan of action\"?",
+  "correct": [
+   "Avoid wrong fix"
+  ],
+  "wrong": [
+   "To skip the planning step",
+   "To speed up ticket closure",
+   "To reduce documentation"
+  ],
+  "ex": "You must know the cause before planning a fix."
+ },
+ {
+  "q": "A technician suspects a failing SFP and replaces it with a spare; errors stop.\nWhich is the BEST next step?",
+  "correct": [
+   "Plan the fix to replace the failing SFP permanently."
+  ],
+  "wrong": [
+   "Form a new theory because the errors have stopped.",
+   "Replace the switch chassis since the SFP was fine.",
+   "Close the ticket without documenting the SFP change."
+  ],
+  "ex": "Confirmed theory leads to planning."
+ },
+ {
+  "q": "Which of the following describes \"top-down testing\" of a web issue?",
+  "correct": [
+   "App layer first"
+  ],
+  "wrong": [
+   "Test the cable first",
+   "Test the power first",
+   "Test a random layer"
+  ],
+  "ex": "Start at the application layer."
+ },
+ {
+  "q": "An engineer tests a routing theory.\nWhich commands help? (Choose two.)",
+  "correct": [
+   "show ip route",
+   "traceroute"
+  ],
+  "wrong": [
+   "show power",
+   "show clock only",
+   "show license"
+  ],
+  "ex": "Route table and path traces confirm routing issues."
+ },
+ {
+  "q": "A technician runs traceroute and sees traffic stop at the branch router.\nWhich theory does this support?",
+  "correct": [
+   "Branch router"
+  ],
+  "wrong": [
+   "The user's NIC failed",
+   "DNS is the cause",
+   "The desk cable is bad"
+  ],
+  "ex": "The path stops at that hop."
+ },
+ {
+  "q": "Which of the following describes the result of a successful test?",
+  "correct": [
+   "Cause identified"
+  ],
+  "wrong": [
+   "The ticket is closed",
+   "Users are notified",
+   "A report is written"
+  ],
+  "ex": "Testing identifies the cause."
+ },
+ {
+  "q": "Testing shows the issue only occurs when a specific application update is installed.\nWhich conclusion is BEST?",
+  "correct": [
+   "The application update is the cause, not the network itself."
+  ],
+  "wrong": [
+   "The network is the cause because the update uses bandwidth.",
+   "The DNS server is the cause because the update failed.",
+   "The user's hardware is the cause of the application problem."
+  ],
+  "ex": "Correlation with the update confirms it."
+ },
+ {
+  "q": "Which of the following describes \"rule out\" in troubleshooting?",
+  "correct": [
+   "Eliminate a cause"
+  ],
+  "wrong": [
+   "Confirm all causes at once",
+   "Fix the issue directly",
+   "Document lessons learned"
+  ],
+  "ex": "Testing eliminates unlikely causes."
+ },
+ {
+  "q": "A technician uses a loopback test on a NIC.\nWhich can it help determine? (Choose two.)",
+  "correct": [
+   "NIC TX/RX",
+   "Port hardware"
+  ],
+  "wrong": [
+   "DNS records are correct",
+   "Firewall rules are correct",
+   "DHCP scope size"
+  ],
+  "ex": "Loopback tests check local hardware."
+ },
+ {
+  "q": "A technician tests a theory by reading interface counters before and after reseating a cable; CRC errors stop increasing.\nWhich is the BEST conclusion?",
+  "correct": [
+   "Bad connection"
+  ],
+  "wrong": [
+   "DNS caused the errors",
+   "DHCP caused the errors",
+   "STP caused the errors"
+  ],
+  "ex": "Errors stopping confirms the physical theory."
+ },
+ {
+  "q": "Which of the following BEST describes escalating to a vendor?",
+  "correct": [
+   "Vendor support"
+  ],
+  "wrong": [
+   "Ignore the vendor",
+   "Replace all vendor gear",
+   "Close the ticket"
+  ],
+  "ex": "Vendors can resolve product defects."
+ },
+ {
+  "q": "A switch crashes with a firmware error message that matches a known bug.\nWhich is the BEST next step?",
+  "correct": [
+   "Open vendor case"
+  ],
+  "wrong": [
+   "Keep rebooting the switch",
+   "Ignore the message",
+   "Replace patch cables"
+  ],
+  "ex": "Known bugs need vendor guidance."
+ },
+ {
+  "q": "Which of the following describes testing a theory with monitoring data?",
+  "correct": [
+   "Correlate metrics"
+  ],
+  "wrong": [
+   "Change configs randomly",
+   "Ignore graphs",
+   "Close ticket"
+  ],
+  "ex": "Metrics can confirm or refute theories."
+ },
+ {
+  "q": "A technician tests a Wi-Fi interference theory.\nWhich tools help? (Choose two.)",
+  "correct": [
+   "Wi-Fi analyzer",
+   "Spectrum analyzer"
+  ],
+  "wrong": [
+   "A cable crimper",
+   "A punch-down tool",
+   "A tone generator"
+  ],
+  "ex": "RF tools reveal interference."
+ },
+ {
+  "q": "A spectrum analyzer shows a strong non-Wi-Fi signal on channel 6 near the break room.\nWhich theory is confirmed?",
+  "correct": [
+   "RF interference"
+  ],
+  "wrong": [
+   "A DNS server failure",
+   "DHCP scope exhaustion",
+   "A spanning tree loop"
+  ],
+  "ex": "Non-Wi-Fi energy indicates interference."
+ },
+ {
+  "q": "Which of the following BEST describes a theory that is confirmed but can't be fixed by the technician?",
+  "correct": [
+   "Escalate"
+  ],
+  "wrong": [
+   "Ignore it",
+   "Close it",
+   "Guess a fix"
+  ],
+  "ex": "Escalate to the right team."
+ },
+ {
+  "q": "A technician confirms that a wrong VLAN is assigned on a port.\nWhich step comes NEXT?",
+  "correct": [
+   "Plan of action"
+  ],
+  "wrong": [
+   "Identify the problem",
+   "Form a new theory",
+   "Escalate to the ISP"
+  ],
+  "ex": "Plan the fix after confirmation."
+ },
+ {
+  "q": "Which of the following BEST summarizes \"test the theory\"?",
+  "correct": [
+   "Confirm, then plan"
+  ],
+  "wrong": [
+   "Implement without testing",
+   "Close immediately",
+   "Document only"
+  ],
+  "ex": "Validate the theory and proceed accordingly."
+ }
+]

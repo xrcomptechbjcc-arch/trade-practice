@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes an autonomous access point?",
+  "correct": [
+   "An autonomous AP holds its own configuration and works without a controller."
+  ],
+  "wrong": [
+   "An autonomous AP is managed entirely by a wireless LAN controller.",
+   "An autonomous AP tunnels all client traffic to a central controller.",
+   "An autonomous AP has no radios and only forwards wired traffic."
+  ],
+  "ex": "Autonomous (fat) APs are configured and managed individually."
+ },
+ {
+  "q": "Which of the following statements BEST describes a lightweight access point?",
+  "correct": [
+   "A lightweight AP gets its configuration from a controller instead of locally."
+  ],
+  "wrong": [
+   "A lightweight AP is configured one at a time through its console.",
+   "A lightweight AP never needs any controller or management system.",
+   "A lightweight AP is a home router that also provides Wi-Fi."
+  ],
+  "ex": "Lightweight (thin) APs rely on a WLC for configuration."
+ },
+ {
+  "q": "A company has 150 APs across three buildings and wants to push one configuration change to all APs at once.\nWhich design is BEST?",
+  "correct": [
+   "Lightweight APs with a WLC"
+  ],
+  "wrong": [
+   "Autonomous APs configured individually",
+   "Home routers in each building",
+   "Ad hoc mode on laptops"
+  ],
+  "ex": "Centralized controllers manage many APs."
+ },
+ {
+  "q": "A small office has one AP and no budget for extra hardware.\nWhich AP type is MOST appropriate?",
+  "correct": [
+   "An autonomous AP"
+  ],
+  "wrong": [
+   "Lightweight APs with a WLC",
+   "A controller-based mesh",
+   "A cloud WLC cluster"
+  ],
+  "ex": "A single autonomous AP is simple and cost-effective."
+ },
+ {
+  "q": "Which of the following protocols do lightweight APs commonly use to communicate with a controller?",
+  "correct": [
+   "CAPWAP"
+  ],
+  "wrong": [
+   "SNMPv1",
+   "STP",
+   "LLDP"
+  ],
+  "ex": "CAPWAP carries control and data between AP and WLC."
+ },
+ {
+  "q": "A technician compares AP architectures.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Lightweight needs a WLC",
+   "Autonomous is standalone"
+  ],
+  "wrong": [
+   "Autonomous APs require CAPWAP",
+   "Lightweight APs work with no WLC",
+   "Both types need a cloud license"
+  ],
+  "ex": "Thin APs depend on a controller; fat APs stand alone."
+ },
+ {
+  "q": "Which of the following UDP ports does CAPWAP use for control traffic?",
+  "correct": [
+   "5246"
+  ],
+  "wrong": [
+   "1812",
+   "161",
+   "514"
+  ],
+  "ex": "CAPWAP control uses UDP 5246; data uses 5247."
+ },
+ {
+  "q": "Which of the following UDP ports does CAPWAP use for data traffic?",
+  "correct": [
+   "5247"
+  ],
+  "wrong": [
+   "5246",
+   "1813",
+   "69"
+  ],
+  "ex": "CAPWAP data uses UDP 5247."
+ },
+ {
+  "q": "New lightweight APs power on but never appear on the controller. They are on a different subnet from the WLC.\nWhich of the following should be configured?",
+  "correct": [
+   "DHCP option 43 or DNS"
+  ],
+  "wrong": [
+   "A longer SSID broadcast name",
+   "WPA3-Personal on every AP",
+   "Larger channel width setting"
+  ],
+  "ex": "APs discover controllers via DHCP option 43 or DNS lookup."
+ },
+ {
+  "q": "Which of the following DHCP options can tell lightweight APs the controller address?",
+  "correct": [
+   "Option 43"
+  ],
+  "wrong": [
+   "Option 3",
+   "Option 6",
+   "Option 66"
+  ],
+  "ex": "Option 43 carries vendor-specific info such as WLC IPs."
+ },
+ {
+  "q": "A firewall sits between lightweight APs and the WLC. APs join but clients cannot pass traffic.\nWhich is the MOST likely cause?",
+  "correct": [
+   "UDP 5247 is blocked"
+  ],
+  "wrong": [
+   "The SSID is hidden",
+   "DHCP is down",
+   "WPA3 is off"
+  ],
+  "ex": "CAPWAP data (5247) carries client traffic in tunnel mode."
+ },
+ {
+  "q": "Which of the following statements BEST describes a split MAC architecture?",
+  "correct": [
+   "The AP handles real-time radio tasks while the WLC handles management tasks."
+  ],
+  "wrong": [
+   "The AP handles all management functions completely on its own.",
+   "The controller transmits the RF signals instead of the AP.",
+   "Clients manage their own channels and power without an AP."
+  ],
+  "ex": "Real-time functions stay on the AP; management goes to the WLC."
+ },
+ {
+  "q": "A network engineer lists WLC functions.\nWhich are typical controller tasks? (Choose two.)",
+  "correct": [
+   "RF management",
+   "Central configuration"
+  ],
+  "wrong": [
+   "Providing PoE to the APs",
+   "Running the client OS updates",
+   "Assigning client IP addresses"
+  ],
+  "ex": "WLCs handle RF tuning and central config."
+ },
+ {
+  "q": "An AP loses connection to its controller and all clients drop.\nWhich feature allows a lightweight AP to keep serving clients locally?",
+  "correct": [
+   "FlexConnect mode"
+  ],
+  "wrong": [
+   "A hidden SSID",
+   "Local mode",
+   "Monitor mode"
+  ],
+  "ex": "FlexConnect lets remote APs switch traffic locally when the WLC is down."
+ },
+ {
+  "q": "Which of the following BEST describes a cloud-managed AP?",
+  "correct": [
+   "Managed through a cloud portal"
+  ],
+  "wrong": [
+   "Configured only by console cable",
+   "Needs an on-site WLC to work",
+   "Has no management interface"
+  ],
+  "ex": "Cloud-managed APs use a web dashboard hosted by the vendor."
+ },
+ {
+  "q": "A retail chain with 200 small stores and no IT staff on site wants central AP management without installing controllers.\nWhich is BEST?",
+  "correct": [
+   "Cloud-managed APs"
+  ],
+  "wrong": [
+   "Autonomous APs",
+   "A WLC per store",
+   "Ad hoc networks"
+  ],
+  "ex": "Cloud management scales across distributed sites."
+ },
+ {
+  "q": "Which of the following is a drawback of autonomous APs in a large deployment?",
+  "correct": [
+   "Per-AP configuration"
+  ],
+  "wrong": [
+   "Central management of APs",
+   "Automatic RF tuning",
+   "Easy client roaming"
+  ],
+  "ex": "Each AP must be configured individually."
+ },
+ {
+  "q": "An admin configures 40 autonomous APs and later finds 6 have a different SSID security setting.\nWhich change BEST prevents this?",
+  "correct": [
+   "Move the APs to controller management so one config is pushed to all."
+  ],
+  "wrong": [
+   "Add more autonomous APs to the network.",
+   "Hide the SSID on the six mismatched APs.",
+   "Reboot the autonomous APs every week."
+  ],
+  "ex": "Centralized control keeps settings consistent."
+ },
+ {
+  "q": "Which of the following provides seamless roaming across many APs more easily?",
+  "correct": [
+   "A controller-based WLAN"
+  ],
+  "wrong": [
+   "Separate autonomous SSIDs",
+   "A unique PSK per AP",
+   "Different channels per AP"
+  ],
+  "ex": "Controllers coordinate roaming."
+ },
+ {
+  "q": "A technician lists benefits of a controller-based WLAN.\nWhich are benefits? (Choose two.)",
+  "correct": [
+   "Auto RF tuning",
+   "Central policy"
+  ],
+  "wrong": [
+   "Needs no network cabling",
+   "No configuration needed",
+   "No single point of failure"
+  ],
+  "ex": "WLCs centralize RF and security policy."
+ },
+ {
+  "q": "A company has one WLC, and it fails. All lightweight APs stop serving clients.\nWhich design change BEST prevents this?",
+  "correct": [
+   "A redundant WLC"
+  ],
+  "wrong": [
+   "More autonomous APs",
+   "Longer DHCP leases",
+   "A hidden SSID"
+  ],
+  "ex": "Controller redundancy (HA) avoids a single point of failure."
+ },
+ {
+  "q": "Which of the following describes \"fat AP\"?",
+  "correct": [
+   "An autonomous AP"
+  ],
+  "wrong": [
+   "A lightweight AP joined to a WLC",
+   "A cloud-managed AP in a fleet",
+   "A mesh AP with no uplink"
+  ],
+  "ex": "Fat AP is another name for autonomous."
+ },
+ {
+  "q": "Which of the following describes \"thin AP\"?",
+  "correct": [
+   "A lightweight AP"
+  ],
+  "wrong": [
+   "An autonomous AP",
+   "A home router",
+   "A range extender"
+  ],
+  "ex": "Thin AP is another name for lightweight."
+ },
+ {
+  "q": "A technician tries to console into a lightweight AP to change the SSID, but the setting reverts.\nWhich is the MOST likely reason?",
+  "correct": [
+   "The WLC pushes the config"
+  ],
+  "wrong": [
+   "AP firmware is outdated",
+   "DHCP failed on the AP",
+   "The console cable is bad"
+  ],
+  "ex": "The controller overrides local settings on thin APs."
+ },
+ {
+  "q": "Which of the following statements BEST describes local mode on a lightweight AP?",
+  "correct": [
+   "Client traffic is tunneled from the AP back to the WLC for switching."
+  ],
+  "wrong": [
+   "All client traffic is switched locally at the AP's own port.",
+   "The AP operates without any controller after it boots.",
+   "The AP acts only as a sensor and serves no clients."
+  ],
+  "ex": "In local mode, client traffic goes to the WLC via CAPWAP."
+ },
+ {
+  "q": "An engineer plans a branch office with lightweight APs and the WLC at headquarters.\nWhich are concerns? (Choose two.)",
+  "correct": [
+   "WAN link outage",
+   "WAN bandwidth use"
+  ],
+  "wrong": [
+   "SSID name length limits",
+   "SSID broadcast interval",
+   "Client screen resolution"
+  ],
+  "ex": "Tunneling over the WAN uses bandwidth and depends on WAN uptime."
+ },
+ {
+  "q": "Which of the following statements BEST describes a wireless LAN controller?",
+  "correct": [
+   "It centrally manages configuration, RF, and roaming for many APs."
+  ],
+  "wrong": [
+   "It routes WAN traffic between branch offices and headquarters.",
+   "It filters traffic at the internet perimeter for all users.",
+   "It provides access ports and PoE to wired desktop users."
+  ],
+  "ex": "A WLC manages and configures lightweight APs."
+ },
+ {
+  "q": "A school is replacing 10 consumer routers with an enterprise solution that supports central monitoring and roaming.\nWhich is BEST?",
+  "correct": [
+   "Controller- or cloud-managed APs"
+  ],
+  "wrong": [
+   "More consumer-grade routers",
+   "Ad hoc laptop networks",
+   "Wireless range extenders"
+  ],
+  "ex": "Managed APs provide central monitoring and roaming."
+ },
+ {
+  "q": "Which of the following describes how a lightweight AP gets its firmware?",
+  "correct": [
+   "Downloaded from the WLC"
+  ],
+  "wrong": [
+   "Typed in at the console",
+   "Copied from client devices",
+   "Pulled from a DNS server"
+  ],
+  "ex": "Thin APs download matching firmware from the controller."
+ },
+ {
+  "q": "After a WLC upgrade, all APs reboot and stay offline for several minutes.\nWhich is the MOST likely reason?",
+  "correct": [
+   "The APs are downloading new firmware from the upgraded WLC before rejoining."
+  ],
+  "wrong": [
+   "All of the SSIDs were renamed during the WLC upgrade.",
+   "The DHCP server stopped handing out addresses to APs.",
+   "The switch ports were disabled during the upgrade."
+  ],
+  "ex": "APs download new code to match the controller."
+ },
+ {
+  "q": "A technician compares autonomous and lightweight APs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Autonomous: local config",
+   "Lightweight: WLC config"
+  ],
+  "wrong": [
+   "Autonomous: needs CAPWAP",
+   "Lightweight: no WLC needed",
+   "Both: no config needed"
+  ],
+  "ex": "Configuration location is the key difference."
+ },
+ {
+  "q": "Which of the following is MOST likely to use an autonomous AP?",
+  "correct": [
+   "A small office"
+  ],
+  "wrong": [
+   "A large campus",
+   "A retail chain",
+   "A hospital"
+  ],
+  "ex": "Small sites suit standalone APs."
+ },
+ {
+  "q": "A WLC automatically changes AP channels after detecting interference.\nWhich feature is this?",
+  "correct": [
+   "RRM"
+  ],
+  "wrong": [
+   "STP",
+   "DHCP snooping",
+   "LACP"
+  ],
+  "ex": "Radio Resource Management adjusts channels and power."
+ },
+ {
+  "q": "Which of the following does RRM on a controller adjust automatically?",
+  "correct": [
+   "Channel and power"
+  ],
+  "wrong": [
+   "VLAN IDs on trunks",
+   "DNS records for APs",
+   "Firewall ACL rules"
+  ],
+  "ex": "RRM tunes RF settings."
+ },
+ {
+  "q": "A company wants one dashboard to see every AP's clients, alerts, and RF health.\nWhich is the BEST option?",
+  "correct": [
+   "Central WLAN management"
+  ],
+  "wrong": [
+   "Logging in to each AP",
+   "Checking each switch",
+   "Walking the floors"
+  ],
+  "ex": "Controllers or cloud dashboards centralize visibility."
+ },
+ {
+  "q": "A technician sets up lightweight AP discovery.\nWhich methods can APs use to find a WLC? (Choose two.)",
+  "correct": [
+   "DHCP option 43",
+   "DNS lookup"
+  ],
+  "wrong": [
+   "STP root bridge ID",
+   "LACP partner info",
+   "Gratuitous ARP from clients"
+  ],
+  "ex": "DHCP option 43 and DNS are common discovery methods."
+ },
+ {
+  "q": "Which of the following DNS name do some lightweight APs query to find a controller?",
+  "correct": [
+   "CISCO-CAPWAP-CONTROLLER"
+  ],
+  "wrong": [
+   "WPAD",
+   "_ldap._tcp",
+   "wlc-dhcp"
+  ],
+  "ex": "APs resolve a well-known controller name in the local domain."
+ },
+ {
+  "q": "A remote branch has two lightweight APs. The WAN link is slow, and users complain about latency to local file servers.\nWhich change BEST helps?",
+  "correct": [
+   "FlexConnect local switching"
+  ],
+  "wrong": [
+   "Tunnel everything",
+   "Hide the SSID",
+   "Disable 5 GHz"
+  ],
+  "ex": "Local switching keeps branch traffic local."
+ },
+ {
+  "q": "Which of the following is a benefit of autonomous APs?",
+  "correct": [
+   "They work on their own without any controller or cloud service."
+  ],
+  "wrong": [
+   "They provide central RF management for an entire campus.",
+   "They tune roaming automatically across hundreds of APs.",
+   "They share a single configuration that is pushed to all APs."
+  ],
+  "ex": "They work independently without extra hardware."
+ },
+ {
+  "q": "An admin must replace an autonomous AP and wants the same settings on the new unit.\nWhich step is BEST?",
+  "correct": [
+   "Restore the saved config"
+  ],
+  "wrong": [
+   "Let a WLC push it",
+   "Hide the SSID",
+   "Reset to defaults"
+  ],
+  "ex": "Autonomous APs need their own config backup."
+ },
+ {
+  "q": "An engineer designs a large campus WLAN.\nWhich choices are BEST? (Choose two.)",
+  "correct": [
+   "Lightweight APs",
+   "Redundant WLCs"
+  ],
+  "wrong": [
+   "One autonomous AP per floor set by hand",
+   "Consumer routers in every room",
+   "Ad hoc mode for all laptops"
+  ],
+  "ex": "Lightweight APs with redundant controllers scale well."
+ },
+ {
+  "q": "Which of the following describes a mesh AP?",
+  "correct": [
+   "An AP with wireless backhaul"
+  ],
+  "wrong": [
+   "A wired-only AP",
+   "An AP with no radio",
+   "A PoE switch"
+  ],
+  "ex": "Mesh APs relay traffic wirelessly to a root AP."
+ },
+ {
+  "q": "An outdoor area has no cabling to some AP locations, but power is available.\nWhich is BEST?",
+  "correct": [
+   "Mesh APs"
+  ],
+  "wrong": [
+   "Autonomous APs",
+   "Longer cables",
+   "Range extenders"
+  ],
+  "ex": "Mesh uses wireless backhaul where cabling isn't possible."
+ },
+ {
+  "q": "Which of the following is the root AP in a mesh network?",
+  "correct": [
+   "The wired-uplink AP"
+  ],
+  "wrong": [
+   "An unconnected AP",
+   "A client laptop",
+   "The farthest AP"
+  ],
+  "ex": "The root AP connects to the wired network."
+ },
+ {
+  "q": "A company wants to add guest access to all 60 lightweight APs in one step.\nWhich is the BEST place to configure it?",
+  "correct": [
+   "The WLC"
+  ],
+  "wrong": [
+   "Each AP console",
+   "Each client",
+   "Each switch"
+  ],
+  "ex": "Controllers push WLANs to all APs."
+ },
+ {
+  "q": "A student lists autonomous AP characteristics.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Standalone operation",
+   "Local management"
+  ],
+  "wrong": [
+   "Requires a WLC to boot",
+   "Uses CAPWAP tunnels",
+   "Managed only by RRM"
+  ],
+  "ex": "Autonomous APs work alone with local configuration."
+ },
+ {
+  "q": "Which of the following is MOST likely a single point of failure in a lightweight WLAN?",
+  "correct": [
+   "A single WLC"
+  ],
+  "wrong": [
+   "Each client",
+   "The SSID name",
+   "One antenna"
+  ],
+  "ex": "Without redundancy, the controller is a single point of failure."
+ },
+ {
+  "q": "An admin needs to see which AP a roaming user is connected to in real time.\nWhich tool is BEST?",
+  "correct": [
+   "The WLC client view"
+  ],
+  "wrong": [
+   "Ping each AP manually",
+   "Check switch MAC tables",
+   "Read DHCP server logs"
+  ],
+  "ex": "The controller tracks client associations."
+ },
+ {
+  "q": "Which of the following AP deployment types is MOST scalable for hundreds of APs?",
+  "correct": [
+   "Controller-based"
+  ],
+  "wrong": [
+   "Autonomous only",
+   "Ad hoc",
+   "Range extenders"
+  ],
+  "ex": "Central control scales best."
+ },
+ {
+  "q": "A lightweight AP shows \"joined\" on the WLC, but its LED blinks and clients cannot associate. The WLC shows no WLANs assigned to the AP group.\nWhich is the BEST fix?",
+  "correct": [
+   "Assign WLANs to its group"
+  ],
+  "wrong": [
+   "Reset it to autonomous mode",
+   "Replace the AP hardware",
+   "Change the AP's channel"
+  ],
+  "ex": "APs broadcast only the WLANs mapped to their AP group."
+ }
+]

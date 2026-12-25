@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following antenna types radiates signal in all horizontal directions?",
+  "correct": [
+   "Omnidirectional"
+  ],
+  "wrong": [
+   "Yagi antenna",
+   "Parabolic dish",
+   "Patch panel"
+  ],
+  "ex": "Omnidirectional antennas cover 360 degrees horizontally."
+ },
+ {
+  "q": "Which of the following antenna types focuses signal in one direction?",
+  "correct": [
+   "Directional"
+  ],
+  "wrong": [
+   "Omni dipole",
+   "Ceiling dome",
+   "Isotropic"
+  ],
+  "ex": "Directional antennas concentrate energy in a narrow beam."
+ },
+ {
+  "q": "A warehouse needs Wi-Fi coverage in a large open area with the AP mounted in the center of the ceiling.\nWhich antenna type is BEST?",
+  "correct": [
+   "Omnidirectional"
+  ],
+  "wrong": [
+   "Yagi",
+   "Parabolic dish",
+   "Patch panel"
+  ],
+  "ex": "A center-mounted omni covers the surrounding area."
+ },
+ {
+  "q": "Two buildings 800 meters apart need a wireless point-to-point bridge.\nWhich antenna type is BEST?",
+  "correct": [
+   "Directional (dish/Yagi)"
+  ],
+  "wrong": [
+   "Omni dipoles",
+   "Ceiling domes",
+   "Rubber ducks"
+  ],
+  "ex": "Point-to-point links need focused, high-gain antennas."
+ },
+ {
+  "q": "Which of the following is an example of a directional antenna?",
+  "correct": [
+   "Yagi"
+  ],
+  "wrong": [
+   "Dipole antenna",
+   "Ceiling dome",
+   "Vertical whip"
+  ],
+  "ex": "Yagi antennas are directional."
+ },
+ {
+  "q": "Which of the following is an example of an omnidirectional antenna?",
+  "correct": [
+   "Dipole"
+  ],
+  "wrong": [
+   "Yagi antenna",
+   "Parabolic dish",
+   "Panel antenna"
+  ],
+  "ex": "Dipoles radiate around their axis."
+ },
+ {
+  "q": "Which of the following units measures antenna gain relative to an isotropic radiator?",
+  "correct": [
+   "dBi"
+  ],
+  "wrong": [
+   "dBm",
+   "mW",
+   "MHz"
+  ],
+  "ex": "dBi expresses gain compared with a theoretical isotropic antenna."
+ },
+ {
+  "q": "A technician compares antenna types.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Omni covers 360 degrees",
+   "Directional extends range"
+  ],
+  "wrong": [
+   "Omni antennas have the narrowest beam",
+   "Directional antennas cover all directions",
+   "Yagi antennas are omnidirectional types"
+  ],
+  "ex": "Omni spreads coverage; directional focuses it for distance."
+ },
+ {
+  "q": "Users at the far end of a long, narrow hallway have weak signal. The AP is at one end.\nWhich antenna change BEST helps?",
+  "correct": [
+   "Directional down the hall"
+  ],
+  "wrong": [
+   "Omni antenna with lower gain",
+   "Second omni facing the ceiling",
+   "Remove the antennas entirely"
+  ],
+  "ex": "A directional antenna aims energy along the hallway."
+ },
+ {
+  "q": "Which of the following statements BEST describes a patch antenna?",
+  "correct": [
+   "It is a flat directional antenna that covers an area in front of it."
+  ],
+  "wrong": [
+   "It is an omnidirectional ceiling dome that covers all directions.",
+   "It is a long-range parabolic dish used between buildings.",
+   "It is an isotropic reference antenna used only in testing."
+  ],
+  "ex": "Patch (panel) antennas are flat and semi-directional."
+ },
+ {
+  "q": "An AP with high-gain omni antennas is mounted on a tall ceiling. Users directly below have poor signal.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Flattened coverage pattern"
+  ],
+  "wrong": [
+   "The SSID is hidden",
+   "DHCP is exhausted",
+   "WPA3 is enabled"
+  ],
+  "ex": "Higher-gain omnis flatten the donut, leaving weaker coverage below."
+ },
+ {
+  "q": "Which of the following describes the coverage shape of a typical omni antenna?",
+  "correct": [
+   "Donut"
+  ],
+  "wrong": [
+   "Pencil beam",
+   "Rear cone",
+   "Perfect sphere"
+  ],
+  "ex": "Omni antennas produce a donut-shaped pattern."
+ },
+ {
+  "q": "Which of the following is a trade-off of increasing antenna gain?",
+  "correct": [
+   "Narrower coverage"
+  ],
+  "wrong": [
+   "Wider coverage",
+   "Lower range",
+   "No change"
+  ],
+  "ex": "Gain is achieved by focusing energy, narrowing coverage."
+ },
+ {
+  "q": "An engineer plans an outdoor point-to-point link.\nWhich items are MOST important? (Choose two.)",
+  "correct": [
+   "Line of sight",
+   "Antenna alignment"
+  ],
+  "wrong": [
+   "SSID broadcast name chosen",
+   "DHCP lease time on clients",
+   "Captive portal page design"
+  ],
+  "ex": "Directional links need clear LOS and aligned antennas."
+ },
+ {
+  "q": "A parking-lot AP placed on a building wall should cover only the lot, not the street behind the building.\nWhich antenna is BEST?",
+  "correct": [
+   "Patch/sector antenna"
+  ],
+  "wrong": [
+   "High-gain omni",
+   "Rubber duck",
+   "Dipole antenna"
+  ],
+  "ex": "Semi-directional antennas cover one side."
+ },
+ {
+  "q": "Which of the following is the term for the area that must be kept clear for a point-to-point link?",
+  "correct": [
+   "Fresnel zone"
+  ],
+  "wrong": [
+   "BSS area",
+   "Dead zone",
+   "Roaming zone"
+  ],
+  "ex": "Obstructions in the Fresnel zone degrade the link."
+ },
+ {
+  "q": "A wireless bridge works in winter but degrades in summer when trees leaf out.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Fresnel zone blocked"
+  ],
+  "wrong": [
+   "DHCP leases expired",
+   "WPA3 changed",
+   "The SSID changed"
+  ],
+  "ex": "Foliage intrudes into the Fresnel zone."
+ },
+ {
+  "q": "Which of the following antenna polarization issue causes signal loss?",
+  "correct": [
+   "Mismatched polarization"
+  ],
+  "wrong": [
+   "Matched vertical",
+   "Matched horizontal",
+   "Circular on both"
+  ],
+  "ex": "Antennas should share the same polarization."
+ },
+ {
+  "q": "After maintenance, a point-to-point link drops from -55 dBm to -80 dBm. One antenna was rotated 90 degrees.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Fix the polarization"
+  ],
+  "wrong": [
+   "Increase DHCP scope",
+   "Change the SSID",
+   "Enable WPA3"
+  ],
+  "ex": "A 90-degree rotation causes cross-polarization loss."
+ },
+ {
+  "q": "A technician lists directional antenna types.\nWhich are directional? (Choose two.)",
+  "correct": [
+   "Yagi",
+   "Parabolic"
+  ],
+  "wrong": [
+   "Dipole whip antenna",
+   "Ceiling dome omni",
+   "Rubber duck antenna"
+  ],
+  "ex": "Yagi and parabolic dishes are directional."
+ },
+ {
+  "q": "Which of the following is the effect of adding antenna gain on EIRP?",
+  "correct": [
+   "EIRP increases"
+  ],
+  "wrong": [
+   "EIRP decreases",
+   "No effect",
+   "EIRP becomes zero"
+  ],
+  "ex": "EIRP = transmit power + antenna gain − cable loss."
+ },
+ {
+  "q": "A technician installs a higher-gain antenna and the AP now exceeds the regulatory EIRP limit.\nWhich action is BEST?",
+  "correct": [
+   "Lower transmit power"
+  ],
+  "wrong": [
+   "Raise transmit power",
+   "Use a dish instead",
+   "Remove the antenna"
+  ],
+  "ex": "Reduce TX power to stay within limits."
+ },
+ {
+  "q": "Which of the following is the effect of a long, thin coax cable between AP and antenna?",
+  "correct": [
+   "Signal loss"
+  ],
+  "wrong": [
+   "Signal gain",
+   "Wider channels",
+   "More streams"
+  ],
+  "ex": "Cable attenuates RF."
+ },
+ {
+  "q": "An outdoor antenna is mounted 15 m from the AP using thin coax. Clients report weak signal despite a high-gain antenna.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Coax cable attenuation"
+  ],
+  "wrong": [
+   "Too many SSIDs",
+   "DHCP lease time",
+   "WPA3 overhead"
+  ],
+  "ex": "Long thin cable loses significant signal."
+ },
+ {
+  "q": "Which of the following MIMO feature uses multiple antennas to focus signal toward a client?",
+  "correct": [
+   "Beamforming"
+  ],
+  "wrong": [
+   "Channel bonding",
+   "Band steering",
+   "DFS"
+  ],
+  "ex": "Beamforming adjusts phase to direct energy."
+ },
+ {
+  "q": "A network engineer explains MIMO.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Uses multiple antennas",
+   "Enables spatial streams"
+  ],
+  "wrong": [
+   "Requires one antenna only",
+   "Disables beamforming support",
+   "Works only on 2.4 GHz bands"
+  ],
+  "ex": "MIMO uses several antennas for spatial streams."
+ },
+ {
+  "q": "Which of the following does \"2x2:2\" describe on an AP?",
+  "correct": [
+   "Antennas and streams"
+  ],
+  "wrong": [
+   "SSIDs and bands",
+   "VLANs and trunks",
+   "Channels and widths"
+  ],
+  "ex": "TX x RX antennas : spatial streams."
+ },
+ {
+  "q": "A stadium needs coverage for seating sections, with each AP covering one section only.\nWhich antenna design is BEST?",
+  "correct": [
+   "Directional per section"
+  ],
+  "wrong": [
+   "Omni antennas on the field",
+   "One high-gain omni at center",
+   "Rubber duck antennas only"
+  ],
+  "ex": "Directional antennas limit each cell's coverage."
+ },
+ {
+  "q": "Which of the following statements BEST describes a sector antenna?",
+  "correct": [
+   "It is a directional antenna that covers a wide arc, such as 90 or 120 degrees."
+  ],
+  "wrong": [
+   "It is an antenna that radiates a full 360-degree pattern.",
+   "It is a narrow pencil-beam dish used for long links.",
+   "It is an isotropic radiator used to test other antennas."
+  ],
+  "ex": "Sector antennas cover a wide wedge (e.g., 60–120°)."
+ },
+ {
+  "q": "A WISP tower uses three antennas, each covering 120 degrees.\nWhich antenna type is in use?",
+  "correct": [
+   "Sector"
+  ],
+  "wrong": [
+   "Omni dipole",
+   "Parabolic dish",
+   "Rubber duck"
+  ],
+  "ex": "Three 120° sectors cover 360°."
+ },
+ {
+  "q": "Which of the following statements BEST describes an isotropic antenna?",
+  "correct": [
+   "It is a theoretical antenna that radiates equally in every direction, used as a reference."
+  ],
+  "wrong": [
+   "It is the common built-in antenna found in indoor ceiling APs.",
+   "It is a long-range Yagi array used for point-to-point links.",
+   "It is an outdoor sector panel mounted on a WISP tower."
+  ],
+  "ex": "An isotropic radiator is a theoretical point source used for dBi."
+ },
+ {
+  "q": "A technician mounts an AP with external omni antennas.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Antennas vertical",
+   "Match polarization"
+  ],
+  "wrong": [
+   "Point all antennas at the floor",
+   "Bend the antennas flat together",
+   "Remove one antenna to save power"
+  ],
+  "ex": "Vertical, matched polarization gives proper omni coverage."
+ },
+ {
+  "q": "Users on the floor above an AP get strong signal, but the target floor has weak spots.\nWhich change BEST focuses coverage?",
+  "correct": [
+   "Downtilt patch antenna"
+  ],
+  "wrong": [
+   "Higher-gain omni antenna",
+   "Hide the SSID on the AP",
+   "Increase the DHCP lease time"
+  ],
+  "ex": "A downward-facing directional antenna limits bleed upward."
+ },
+ {
+  "q": "Which of the following statements BEST describes antenna beamwidth?",
+  "correct": [
+   "It is the angle over which the antenna radiates most of its signal."
+  ],
+  "wrong": [
+   "It is the width of the Wi-Fi channel measured in megahertz.",
+   "It is the number of spatial streams the antenna supports.",
+   "It is the length of the cable from the antenna to the AP."
+  ],
+  "ex": "Beamwidth is the angle of the main lobe."
+ },
+ {
+  "q": "A directional antenna has 10° beamwidth and the link keeps dropping in high wind.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Mast sway"
+  ],
+  "wrong": [
+   "DHCP exhaustion",
+   "A hidden SSID",
+   "WPA2 rekeying"
+  ],
+  "ex": "Narrow beams lose alignment when the mount moves."
+ },
+ {
+  "q": "Which of the following frequencies generally travels farther through walls?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "5 GHz",
+   "6 GHz",
+   "60 GHz"
+  ],
+  "ex": "Lower frequencies penetrate better."
+ },
+ {
+  "q": "An engineer plans antennas for a long outdoor link.\nWhich items affect link budget? (Choose two.)",
+  "correct": [
+   "Antenna gain",
+   "Cable loss"
+  ],
+  "wrong": [
+   "SSID name length",
+   "DHCP lease time",
+   "VLAN number used"
+  ],
+  "ex": "Gains and losses determine received signal."
+ },
+ {
+  "q": "Which of the following is the term for unwanted signal radiating behind a directional antenna?",
+  "correct": [
+   "Back lobe"
+  ],
+  "wrong": [
+   "Main lobe forward",
+   "Fresnel clearance",
+   "Spatial stream"
+  ],
+  "ex": "Back lobes are minor radiation to the rear."
+ },
+ {
+  "q": "An AP mounted in a metal enclosure has poor coverage.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Metal blocks RF"
+  ],
+  "wrong": [
+   "SSID name too long",
+   "DHCP is misconfigured",
+   "WPA3 is too strong"
+  ],
+  "ex": "Metal enclosures reflect and absorb RF."
+ },
+ {
+  "q": "Which of the following statements BEST describes a rubber duck antenna?",
+  "correct": [
+   "It is a small omnidirectional dipole often attached to APs and routers."
+  ],
+  "wrong": [
+   "It is a long-range dish antenna used between buildings.",
+   "It is a narrow Yagi directional antenna used for bridges.",
+   "It is a wall-mounted patch panel aimed at one room."
+  ],
+  "ex": "Rubber duck antennas are short, flexible omnis."
+ },
+ {
+  "q": "A technician must connect a remote gate camera 300 m away with no cable path.\nWhich is BEST?",
+  "correct": [
+   "Directional PtP bridge"
+  ],
+  "wrong": [
+   "Omni AP at the office",
+   "A stronger password",
+   "A second SSID"
+  ],
+  "ex": "A directional bridge reaches remote sites."
+ },
+ {
+  "q": "A student matches antennas to uses.\nWhich matches are CORRECT? (Choose two.)",
+  "correct": [
+   "Omni – open office",
+   "Yagi – long link"
+  ],
+  "wrong": [
+   "Omni – PtP across a city",
+   "Dish – classroom ceiling",
+   "Yagi – 360 coverage area"
+  ],
+  "ex": "Omni for area coverage; Yagi for distance."
+ },
+ {
+  "q": "Which of the following is the effect of placing APs with high-gain omnis on every floor of a tall building?",
+  "correct": [
+   "Co-channel interference"
+  ],
+  "wrong": [
+   "Better isolation",
+   "Fewer roams",
+   "Lower power use"
+  ],
+  "ex": "High gain spreads signal widely and increases overlap."
+ },
+ {
+  "q": "An engineer wants to reduce co-channel interference between APs on adjacent floors.\nWhich action is BEST?",
+  "correct": [
+   "Lower power/gain"
+  ],
+  "wrong": [
+   "Raise all power",
+   "Use high-gain omnis",
+   "Add more SSIDs"
+  ],
+  "ex": "Reducing power and gain shrinks cells."
+ },
+ {
+  "q": "Which of the following is MOST likely the antenna type built into a typical enterprise ceiling AP?",
+  "correct": [
+   "An internal omni"
+  ],
+  "wrong": [
+   "An external dish",
+   "An external Yagi",
+   "A sector panel"
+  ],
+  "ex": "Most ceiling APs use internal omnidirectional antennas."
+ },
+ {
+  "q": "A technician aims a Yagi at a distant building but gets weak signal. A survey shows the beam points 15 degrees off target.\nWhich is the BEST fix?",
+  "correct": [
+   "Realign the antenna"
+  ],
+  "wrong": [
+   "Increase DHCP scope",
+   "Change to WPA3",
+   "Rename the SSID"
+  ],
+  "ex": "Directional antennas need precise alignment."
+ },
+ {
+  "q": "A technician troubleshoots a degraded point-to-point link.\nWhich should be checked? (Choose two.)",
+  "correct": [
+   "Alignment",
+   "Fresnel obstructions"
+  ],
+  "wrong": [
+   "SSID name length used",
+   "DHCP scope size set",
+   "Captive portal timer"
+  ],
+  "ex": "Alignment and clearance affect PtP links."
+ },
+ {
+  "q": "Which of the following statements BEST describes an antenna's main lobe?",
+  "correct": [
+   "It is the direction where the antenna radiates its strongest signal."
+  ],
+  "wrong": [
+   "It is the small area of radiation behind a directional antenna.",
+   "It is an area around the antenna that receives no coverage.",
+   "It is the connector where the cable attaches to the antenna."
+  ],
+  "ex": "The main lobe carries most energy."
+ },
+ {
+  "q": "A university courtyard is between two buildings. An AP on one building should cover the courtyard but not the far building interior.\nWhich antenna is BEST?",
+  "correct": [
+   "Patch antenna"
+  ],
+  "wrong": [
+   "High-gain omni",
+   "Parabolic dish",
+   "Rubber duck"
+  ],
+  "ex": "A patch antenna aims coverage into the courtyard."
+ },
+ {
+  "q": "Which of the following statements BEST describes a parabolic dish antenna?",
+  "correct": [
+   "It is a high-gain directional antenna used for long point-to-point links."
+  ],
+  "wrong": [
+   "It is a low-gain omnidirectional whip used on small APs.",
+   "It is a ceiling dome antenna that covers 360 degrees indoors.",
+   "It is a short rubber duck antenna attached to a home router."
+  ],
+  "ex": "Dishes are highly directional with high gain."
+ }
+]

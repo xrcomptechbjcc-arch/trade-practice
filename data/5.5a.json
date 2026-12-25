@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A technician needs to capture and decode packets to see why a TLS handshake fails.\nWhich tool should the technician use?",
+  "correct": [
+   "Protocol analyzer"
+  ],
+  "wrong": [
+   "Cable tester",
+   "Toner probe",
+   "Light meter"
+  ],
+  "ex": "A protocol analyzer (e.g., Wireshark) decodes packets."
+ },
+ {
+  "q": "Which of the following tools tests basic reachability using ICMP echo?",
+  "correct": [
+   "ping"
+  ],
+  "wrong": [
+   "netstat",
+   "nslookup",
+   "arp"
+  ],
+  "ex": "ping sends ICMP echo requests."
+ },
+ {
+  "q": "A user can reach a website by IP address but not by name.\nWhich tool should the technician use NEXT?",
+  "correct": [
+   "nslookup"
+  ],
+  "wrong": [
+   "traceroute",
+   "netstat",
+   "arp"
+  ],
+  "ex": "Name resolution must be tested."
+ },
+ {
+  "q": "Which of the following tools shows each hop to a destination?",
+  "correct": [
+   "traceroute"
+  ],
+  "wrong": [
+   "ipconfig",
+   "nslookup",
+   "netstat"
+  ],
+  "ex": "traceroute/tracert lists routers along the path."
+ },
+ {
+  "q": "Pings to a remote server time out, and the technician wants to find where packets stop.\nWhich command should the technician run?",
+  "correct": [
+   "Run tracert to see the last hop that responds before the timeouts."
+  ],
+  "wrong": [
+   "Run ipconfig /all to check the DNS servers on the PC.",
+   "Run netstat -an to list the PC's open ports.",
+   "Run arp -a to view the local ARP cache entries."
+  ],
+  "ex": "Traceroute identifies the failing hop."
+ },
+ {
+  "q": "A technician queries DNS records for a domain.\nWhich tools can do this? (Choose two.)",
+  "correct": [
+   "nslookup",
+   "dig"
+  ],
+  "wrong": [
+   "netstat -an",
+   "arp -a listing",
+   "tcpdump -i eth0"
+  ],
+  "ex": "Both query DNS servers."
+ },
+ {
+  "q": "Which of the following commands lists active TCP connections and listening ports on a host?",
+  "correct": [
+   "netstat"
+  ],
+  "wrong": [
+   "nslookup",
+   "traceroute",
+   "ipconfig"
+  ],
+  "ex": "netstat shows sockets and their states."
+ },
+ {
+  "q": "A server admin suspects an unknown service is listening on port 4444.\nWhich local command BEST confirms this?",
+  "correct": [
+   "netstat -an"
+  ],
+  "wrong": [
+   "tracert 4444",
+   "nslookup 4444",
+   "ipconfig /flushdns"
+  ],
+  "ex": "netstat -an shows listening ports."
+ },
+ {
+  "q": "Which of the following commands displays a Windows host's IP configuration, including DNS servers?",
+  "correct": [
+   "ipconfig /all"
+  ],
+  "wrong": [
+   "netstat -r",
+   "arp -a",
+   "nslookup"
+  ],
+  "ex": "ipconfig /all shows full adapter settings."
+ },
+ {
+  "q": "Which of the following Linux commands shows interface addresses on modern distributions?",
+  "correct": [
+   "ip addr"
+  ],
+  "wrong": [
+   "ipconfig /all",
+   "arp -d all",
+   "netstat -s stats"
+  ],
+  "ex": "The ip command replaces ifconfig."
+ },
+ {
+  "q": "A workstation has a 169.254.x.x address.\nWhich command should the technician run to request a new lease on Windows?",
+  "correct": [
+   "ipconfig /renew"
+  ],
+  "wrong": [
+   "ipconfig /displaydns",
+   "arp -a listing",
+   "netstat -an output"
+  ],
+  "ex": "/renew requests a DHCP lease."
+ },
+ {
+  "q": "A technician suspects a stale DNS cache entry on a Windows PC.\nWhich commands help? (Choose two.)",
+  "correct": [
+   "ipconfig /displaydns",
+   "ipconfig /flushdns"
+  ],
+  "wrong": [
+   "arp -s static entry add",
+   "netstat -r route listing",
+   "tracert -h 5 hop limit"
+  ],
+  "ex": "Display and clear the resolver cache."
+ },
+ {
+  "q": "Which of the following commands displays the IP-to-MAC mappings a host has learned?",
+  "correct": [
+   "arp -a"
+  ],
+  "wrong": [
+   "netstat -an output",
+   "nslookup query",
+   "ipconfig /renew"
+  ],
+  "ex": "arp -a shows the ARP cache."
+ },
+ {
+  "q": "Two hosts report an IP conflict, and the technician wants to see which MAC currently answers for the IP.\nWhich tool is BEST?",
+  "correct": [
+   "arp"
+  ],
+  "wrong": [
+   "tracert",
+   "nslookup",
+   "netstat"
+  ],
+  "ex": "The ARP cache reveals the responding MAC."
+ },
+ {
+  "q": "Which of the following tools scans a network for live hosts and open ports?",
+  "correct": [
+   "Nmap"
+  ],
+  "wrong": [
+   "nslookup",
+   "ipconfig",
+   "tracert"
+  ],
+  "ex": "Nmap performs host discovery and port scans."
+ },
+ {
+  "q": "A security team wants an inventory of which hosts on a subnet expose SSH.\nWhich tool is BEST?",
+  "correct": [
+   "Nmap"
+  ],
+  "wrong": [
+   "arp",
+   "ipconfig",
+   "tracert"
+  ],
+  "ex": "Nmap can scan for port 22."
+ },
+ {
+  "q": "Which of the following is a command-line packet capture tool on Linux?",
+  "correct": [
+   "tcpdump"
+  ],
+  "wrong": [
+   "nslookup",
+   "ipconfig",
+   "traceroute"
+  ],
+  "ex": "tcpdump captures packets from the CLI."
+ },
+ {
+  "q": "An admin needs to capture traffic on a headless Linux server and analyze it later in Wireshark.\nWhich tool should the admin use?",
+  "correct": [
+   "Use tcpdump -w to save a capture file for analysis in Wireshark."
+  ],
+  "wrong": [
+   "Use netstat -an to save the connection list to a file.",
+   "Use ipconfig /all to record the server's network settings.",
+   "Use nslookup to log every DNS query the server makes."
+  ],
+  "ex": "tcpdump can write a pcap file."
+ },
+ {
+  "q": "A technician documents which switch port a device connects to.\nWhich protocols can reveal neighbor details? (Choose two.)",
+  "correct": [
+   "LLDP",
+   "CDP"
+  ],
+  "wrong": [
+   "ICMP echo only",
+   "ARP broadcasts",
+   "DNS queries"
+  ],
+  "ex": "Discovery protocols share neighbor info."
+ },
+ {
+  "q": "Which of the following BEST describes LLDP?",
+  "correct": [
+   "Vendor-neutral discovery"
+  ],
+  "wrong": [
+   "Cisco-only device discovery",
+   "A dynamic routing protocol",
+   "A DNS resource record type"
+  ],
+  "ex": "LLDP is an IEEE standard."
+ },
+ {
+  "q": "Which of the following discovery protocols is Cisco proprietary?",
+  "correct": [
+   "CDP"
+  ],
+  "wrong": [
+   "LLDP",
+   "SNMP",
+   "ICMP"
+  ],
+  "ex": "Cisco Discovery Protocol."
+ },
+ {
+  "q": "Users say the internet is slow, and the technician wants to measure actual download and upload throughput.\nWhich tool is BEST?",
+  "correct": [
+   "Speed tester"
+  ],
+  "wrong": [
+   "nslookup query",
+   "arp -a listing",
+   "Toner probe kit"
+  ],
+  "ex": "Speed tests measure throughput."
+ },
+ {
+  "q": "A technician wants to see whether a firewall is dropping DNS responses by watching packets on the client.\nWhich tool is BEST?",
+  "correct": [
+   "Capture the DNS traffic on both sides with a protocol analyzer."
+  ],
+  "wrong": [
+   "Run a speed test website to measure the internet link.",
+   "Use a cable tester on the firewall's patch cables.",
+   "Run ipconfig /release on the client and retry the lookup."
+  ],
+  "ex": "Capturing shows whether responses arrive."
+ },
+ {
+  "q": "Which of the following dig options shows the full delegation path from the root servers?",
+  "correct": [
+   "+trace"
+  ],
+  "wrong": [
+   "+short output",
+   "-x reverse only",
+   "+noall flag"
+  ],
+  "ex": "dig +trace follows referrals."
+ },
+ {
+  "q": "A technician matches tools to tasks.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "ping – reachability",
+   "nslookup – DNS query"
+  ],
+  "wrong": [
+   "arp – hop-by-hop path",
+   "netstat – DNS name query",
+   "tracert – ARP cache view"
+  ],
+  "ex": "Each tool has a specific purpose."
+ },
+ {
+  "q": "Which of the following commands shows a host's routing table on Windows?",
+  "correct": [
+   "route print"
+  ],
+  "wrong": [
+   "arp -a listing",
+   "nslookup query",
+   "ipconfig /renew"
+  ],
+  "ex": "route print (or netstat -r) shows routes."
+ },
+ {
+  "q": "A host can reach its local subnet but no remote networks.\nWhich command should the technician run FIRST to check the default gateway?",
+  "correct": [
+   "Run ipconfig /all to confirm the host's default gateway setting."
+  ],
+  "wrong": [
+   "Run nslookup to test the host's DNS server responses.",
+   "Run netstat -an to list the host's listening ports.",
+   "Run arp -s to add a static entry for the server."
+  ],
+  "ex": "Verify gateway configuration."
+ },
+ {
+  "q": "Which of the following ping options on Windows sends continuous pings until stopped?",
+  "correct": [
+   "ping -t"
+  ],
+  "wrong": [
+   "ping -a",
+   "ping -n",
+   "ping -l"
+  ],
+  "ex": "-t pings continuously."
+ },
+ {
+  "q": "A technician suspects an MTU problem and wants to send large packets that must not be fragmented.\nWhich ping options on Windows are BEST?",
+  "correct": [
+   "-f -l 1472"
+  ],
+  "wrong": [
+   "-t -a only",
+   "-n 4 only",
+   "-w 1000 only"
+  ],
+  "ex": "-f sets DF; -l sets size."
+ },
+ {
+  "q": "Which of the following tools resolves an IP address to a hostname with a reverse lookup?",
+  "correct": [
+   "nslookup"
+  ],
+  "wrong": [
+   "arp",
+   "netstat",
+   "tracert"
+  ],
+  "ex": "nslookup <IP> queries PTR records."
+ },
+ {
+  "q": "A technician investigates a host suspected of beaconing to a malicious server.\nWhich tools help? (Choose two.)",
+  "correct": [
+   "netstat",
+   "Protocol analyzer"
+  ],
+  "wrong": [
+   "Toner probe kit",
+   "Cable certifier tool",
+   "Loopback plug adapter"
+  ],
+  "ex": "Connections and captures show traffic."
+ },
+ {
+  "q": "Traceroute shows asterisks at hop 4 but later hops respond normally.\nWhich is the MOST likely explanation?",
+  "correct": [
+   "Hop 4 filters ICMP"
+  ],
+  "wrong": [
+   "Hop 4 is down",
+   "DNS failure at hop 4",
+   "The cable is cut"
+  ],
+  "ex": "Some routers don't reply but still forward."
+ },
+ {
+  "q": "Which of the following does traceroute rely on to discover hops?",
+  "correct": [
+   "TTL expiry"
+  ],
+  "wrong": [
+   "ARP broadcasts",
+   "DNS caching only",
+   "DHCP relay messages"
+  ],
+  "ex": "Increasing TTL triggers ICMP time-exceeded."
+ },
+ {
+  "q": "An engineer on a Cisco switch wants to know the model and IP of the connected upstream router.\nWhich command is BEST?",
+  "correct": [
+   "show cdp neighbors detail"
+  ],
+  "wrong": [
+   "show mac address-table dynamic",
+   "show running-config all",
+   "show vlan brief summary"
+  ],
+  "ex": "CDP detail lists neighbor IP and platform."
+ },
+ {
+  "q": "Which of the following tool output lists ESTABLISHED, LISTENING, and TIME_WAIT states?",
+  "correct": [
+   "netstat"
+  ],
+  "wrong": [
+   "nslookup",
+   "arp",
+   "dig"
+  ],
+  "ex": "netstat shows socket states."
+ },
+ {
+  "q": "An admin wants to confirm a web server's TCP port 443 is reachable from a client without a browser.\nWhich tool is BEST?",
+  "correct": [
+   "Nmap"
+  ],
+  "wrong": [
+   "arp",
+   "ipconfig",
+   "nslookup"
+  ],
+  "ex": "A port scan confirms open ports."
+ },
+ {
+  "q": "A student lists Linux equivalents of Windows commands.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "tracert – traceroute",
+   "ipconfig – ip addr"
+  ],
+  "wrong": [
+   "ping – nslookup query",
+   "arp – netstat listing",
+   "dig – tcpdump capture"
+  ],
+  "ex": "Equivalent functions."
+ },
+ {
+  "q": "Which of the following BEST describes a protocol analyzer's capability?",
+  "correct": [
+   "Decodes packet contents"
+  ],
+  "wrong": [
+   "Tests cable wire continuity",
+   "Locates fiber breaks visually",
+   "Traces cable runs by tone"
+  ],
+  "ex": "Analyzers decode headers and payloads."
+ },
+ {
+  "q": "A capture shows many TCP retransmissions and duplicate ACKs between a client and server.\nWhich is the MOST likely issue?",
+  "correct": [
+   "Packet loss on the path is forcing TCP to retransmit data."
+  ],
+  "wrong": [
+   "A DNS misconfiguration is slowing down the file transfer.",
+   "The server's certificate has expired during the session.",
+   "The client's DHCP lease is about to expire soon."
+  ],
+  "ex": "Retransmissions indicate loss."
+ },
+ {
+  "q": "Which of the following Wireshark filters shows only DNS traffic?",
+  "correct": [
+   "dns"
+  ],
+  "wrong": [
+   "http.request",
+   "arp.opcode == 1",
+   "icmp.type == 8"
+  ],
+  "ex": "The dns filter limits to DNS packets."
+ },
+ {
+  "q": "A speed test shows 50 Mbps on a 1 Gbps internet link, but iperf on the LAN shows 940 Mbps.\nWhich is the MOST likely conclusion?",
+  "correct": [
+   "The WAN or ISP link is the limit, since the LAN tests at full speed."
+  ],
+  "wrong": [
+   "LAN cabling is faulty, since the speed test was slow.",
+   "The iperf results are wrong and should be ignored.",
+   "The switch is the bottleneck for internet traffic."
+  ],
+  "ex": "The LAN performs fine; the WAN is constrained."
+ },
+ {
+  "q": "Which of the following measures throughput between two hosts you control?",
+  "correct": [
+   "iperf"
+  ],
+  "wrong": [
+   "nslookup",
+   "arp",
+   "tracert"
+  ],
+  "ex": "iperf tests host-to-host bandwidth."
+ },
+ {
+  "q": "A technician uses discovery protocols.\nWhich information can LLDP provide? (Choose two.)",
+  "correct": [
+   "Neighbor port ID",
+   "System name"
+  ],
+  "wrong": [
+   "Local user passwords",
+   "DNS zone file contents",
+   "DHCP scope options"
+  ],
+  "ex": "LLDP shares device and port info."
+ },
+ {
+  "q": "A newly installed phone shows the wrong voice VLAN, and the switch uses LLDP-MED.\nWhich should the technician check?",
+  "correct": [
+   "Check the LLDP-MED network policy that tells the phone its voice VLAN."
+  ],
+  "wrong": [
+   "Check the DNS PTR records for the phone's IP address.",
+   "Check the phone's MAC entry in the router's ARP table.",
+   "Check the DHCP lease time on the data VLAN scope."
+  ],
+  "ex": "LLDP-MED can advertise voice VLANs."
+ },
+ {
+  "q": "Which of the following dig commands returns only the answer value?",
+  "correct": [
+   "dig +short"
+  ],
+  "wrong": [
+   "dig +trace",
+   "dig -x",
+   "dig +all"
+  ],
+  "ex": "+short trims output."
+ },
+ {
+  "q": "A host has the correct IP, but the technician suspects a wrong ARP entry for the gateway.\nWhich command clears the ARP cache on Windows?",
+  "correct": [
+   "arp -d *"
+  ],
+  "wrong": [
+   "arp -a listing",
+   "ipconfig /renew",
+   "netstat -an output"
+  ],
+  "ex": "arp -d removes entries."
+ },
+ {
+  "q": "Which of the following tools would BEST confirm that a host can resolve MX records?",
+  "correct": [
+   "nslookup -type=MX"
+  ],
+  "wrong": [
+   "ping -t continuous",
+   "netstat -r routes",
+   "arp -a listing"
+  ],
+  "ex": "Query MX records directly."
+ },
+ {
+  "q": "A technician needs to see which process owns a listening port on Windows.\nWhich command is BEST?",
+  "correct": [
+   "netstat -ano"
+  ],
+  "wrong": [
+   "arp -a listing",
+   "tracert -d hops",
+   "nslookup query"
+  ],
+  "ex": "-o shows the owning PID."
+ },
+ {
+  "q": "A technician troubleshoots slow page loads.\nWhich tools help isolate the cause? (Choose two.)",
+  "correct": [
+   "Speed tester",
+   "Protocol analyzer"
+  ],
+  "wrong": [
+   "Toner probe kit",
+   "Punch-down tool",
+   "Cable crimper tool"
+  ],
+  "ex": "Measure throughput and inspect traffic."
+ },
+ {
+  "q": "Which of the following is the BEST first tool to verify a host's NIC and TCP/IP stack work locally?",
+  "correct": [
+   "ping 127.0.0.1"
+  ],
+  "wrong": [
+   "tracert 8.8.8.8",
+   "nslookup query",
+   "Nmap -sV scan"
+  ],
+  "ex": "Pinging loopback tests the local stack."
+ }
+]

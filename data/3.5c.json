@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following protocols provides encrypted command-line management of network devices?",
+  "correct": [
+   "SSH"
+  ],
+  "wrong": [
+   "Telnet",
+   "HTTP",
+   "TFTP"
+  ],
+  "ex": "SSH encrypts CLI sessions on TCP 22."
+ },
+ {
+  "q": "Which of the following TCP ports does SSH use by default?",
+  "correct": [
+   "22"
+  ],
+  "wrong": [
+   "23",
+   "80",
+   "3389"
+  ],
+  "ex": "SSH listens on TCP 22."
+ },
+ {
+  "q": "An audit finds switches managed with Telnet. The auditor wants management traffic encrypted.\nWhich is the BEST replacement?",
+  "correct": [
+   "SSH"
+  ],
+  "wrong": [
+   "HTTP",
+   "SNMPv1",
+   "Telnet"
+  ],
+  "ex": "SSH replaces Telnet with encryption."
+ },
+ {
+  "q": "Which of the following statements BEST describes console access to a network device?",
+  "correct": [
+   "A technician connects directly to the device's serial console port with a cable."
+  ],
+  "wrong": [
+   "A technician opens a remote web browser session to the device.",
+   "A script sends REST API calls to the device over HTTPS.",
+   "A technician connects over SSH from anywhere on the network."
+  ],
+  "ex": "Console ports provide local out-of-band CLI access."
+ },
+ {
+  "q": "A new switch has no IP address configured, and the technician must perform initial setup.\nWhich connection method is BEST?",
+  "correct": [
+   "A console cable"
+  ],
+  "wrong": [
+   "SSH to the IP",
+   "The web GUI",
+   "A REST API"
+  ],
+  "ex": "Without an IP, only the console works."
+ },
+ {
+  "q": "Which of the following cables is commonly used for console access on network devices?",
+  "correct": [
+   "Rollover/USB console"
+  ],
+  "wrong": [
+   "Crossover Ethernet cable",
+   "RG-6 coax cable",
+   "Fiber patch cord"
+  ],
+  "ex": "Rollover (RJ-45 to DB-9) or USB console cables are typical."
+ },
+ {
+  "q": "A technician compares management methods.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "SSH is encrypted",
+   "Console needs no IP"
+  ],
+  "wrong": [
+   "Telnet is encrypted",
+   "Console requires SSH keys",
+   "API calls require console"
+  ],
+  "ex": "SSH encrypts; console works without network config."
+ },
+ {
+  "q": "Which of the following statements BEST describes GUI-based management?",
+  "correct": [
+   "Administrators configure devices through a graphical web or application interface."
+  ],
+  "wrong": [
+   "Administrators type commands over a serial command-line session.",
+   "Administrators use an encrypted CLI session on port 22.",
+   "Administrators push configurations with Python scripts and APIs."
+  ],
+  "ex": "GUIs provide point-and-click configuration, often via HTTPS."
+ },
+ {
+  "q": "A small office manager with little CLI experience needs to change a firewall rule.\nWhich method is MOST appropriate?",
+  "correct": [
+   "GUI (HTTPS)"
+  ],
+  "wrong": [
+   "Console with CLI only",
+   "Raw REST API calls",
+   "Telnet session"
+  ],
+  "ex": "GUIs are easier for non-CLI users."
+ },
+ {
+  "q": "Which of the following should be used to secure a device's web management GUI?",
+  "correct": [
+   "HTTPS"
+  ],
+  "wrong": [
+   "HTTP",
+   "Telnet",
+   "FTP"
+  ],
+  "ex": "HTTPS encrypts web management sessions."
+ },
+ {
+  "q": "Which of the following statements BEST describes API-based management?",
+  "correct": [
+   "Software configures and queries devices programmatically through an API."
+  ],
+  "wrong": [
+   "A technician connects to a physical console port with a cable.",
+   "An administrator makes changes by clicking through a web GUI.",
+   "A technician types commands into a serial terminal session."
+  ],
+  "ex": "APIs let scripts and tools configure devices."
+ },
+ {
+  "q": "An engineer needs to update the NTP server on 500 switches using a Python script.\nWhich management method is BEST?",
+  "correct": [
+   "An API"
+  ],
+  "wrong": [
+   "A console",
+   "A GUI",
+   "Telnet"
+  ],
+  "ex": "APIs enable automation at scale."
+ },
+ {
+  "q": "Which of the following data formats is MOST commonly used with REST APIs?",
+  "correct": [
+   "JSON"
+  ],
+  "wrong": [
+   "MIB OIDs",
+   "Syslog text",
+   "Firmware binaries"
+  ],
+  "ex": "REST APIs typically exchange JSON."
+ },
+ {
+  "q": "Which of the following HTTP methods is typically used to retrieve data from a REST API?",
+  "correct": [
+   "GET"
+  ],
+  "wrong": [
+   "POST",
+   "DELETE",
+   "PUT"
+  ],
+  "ex": "GET reads resources."
+ },
+ {
+  "q": "An engineer secures API access to network devices.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Use API tokens/keys",
+   "Require HTTPS"
+  ],
+  "wrong": [
+   "Send keys in plain HTTP",
+   "Share one admin token widely",
+   "Disable authentication"
+  ],
+  "ex": "Authenticate and encrypt API traffic."
+ },
+ {
+  "q": "A switch's SSH service is down after a bad ACL change, and the device is in a remote closet.\nWhich access method can still be used?",
+  "correct": [
+   "Console/out-of-band"
+  ],
+  "wrong": [
+   "SSH from the LAN",
+   "The HTTPS GUI",
+   "A REST API"
+  ],
+  "ex": "Console access works even if the network path fails."
+ },
+ {
+  "q": "Which of the following is a disadvantage of Telnet?",
+  "correct": [
+   "Cleartext credentials"
+  ],
+  "wrong": [
+   "Requires certificates",
+   "Uses strong encryption",
+   "Needs a GUI client"
+  ],
+  "ex": "Telnet sends everything unencrypted."
+ },
+ {
+  "q": "A packet capture shows an admin's password in plaintext during device management.\nWhich protocol was MOST likely used?",
+  "correct": [
+   "Telnet"
+  ],
+  "wrong": [
+   "SSH",
+   "HTTPS",
+   "SNMPv3"
+  ],
+  "ex": "Telnet does not encrypt."
+ },
+ {
+  "q": "Which of the following SSH authentication method is MOST secure?",
+  "correct": [
+   "Public key"
+  ],
+  "wrong": [
+   "Blank password",
+   "Default password",
+   "Shared password"
+  ],
+  "ex": "Key-based authentication resists password attacks."
+ },
+ {
+  "q": "An admin wants to log in to routers without typing passwords while maintaining strong security.\nWhich is BEST?",
+  "correct": [
+   "SSH key pairs"
+  ],
+  "wrong": [
+   "Telnet with saved pw",
+   "HTTP basic auth",
+   "Shared admin account"
+  ],
+  "ex": "SSH keys allow secure passwordless login."
+ },
+ {
+  "q": "Which of the following terminal settings are commonly used for console connections?",
+  "correct": [
+   "9600 8-N-1"
+  ],
+  "wrong": [
+   "115200 7-E-2",
+   "56000 5-O-0",
+   "1200 9-N-3"
+  ],
+  "ex": "Many devices default to 9600 baud, 8 data bits, no parity, 1 stop bit."
+ },
+ {
+  "q": "A technician connects a console cable but sees garbled characters.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Wrong baud rate"
+  ],
+  "wrong": [
+   "Wrong SSH key length",
+   "Wrong management VLAN",
+   "Expired DHCP lease"
+  ],
+  "ex": "Terminal settings must match the device."
+ },
+ {
+  "q": "An admin chooses a management method for a new branch router with no network config.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Console for initial setup",
+   "Enable SSH afterward"
+  ],
+  "wrong": [
+   "Enable Telnet permanently",
+   "Use HTTP for the GUI",
+   "Skip setting a password"
+  ],
+  "ex": "Console first, then secure remote access."
+ },
+ {
+  "q": "Which of the following statements BEST describes RESTCONF and NETCONF?",
+  "correct": [
+   "They are standard APIs used to read and change network device configurations."
+  ],
+  "wrong": [
+   "They are serial console standards that set terminal speeds.",
+   "They are wireless security modes used on enterprise SSIDs.",
+   "They are cable test procedures used to certify copper runs."
+  ],
+  "ex": "These are standardized programmatic interfaces."
+ },
+ {
+  "q": "An automation tool pushes configuration in XML over SSH to routers.\nWhich protocol is MOST likely used?",
+  "correct": [
+   "NETCONF"
+  ],
+  "wrong": [
+   "Telnet scripts",
+   "SNMPv1",
+   "TFTP"
+  ],
+  "ex": "NETCONF uses XML over SSH."
+ },
+ {
+  "q": "Which of the following protocol is commonly used to access a Windows server's graphical desktop remotely?",
+  "correct": [
+   "RDP"
+  ],
+  "wrong": [
+   "SSH",
+   "Telnet",
+   "SNMP"
+  ],
+  "ex": "RDP uses TCP 3389."
+ },
+ {
+  "q": "Which of the following TCP ports does RDP use?",
+  "correct": [
+   "3389"
+  ],
+  "wrong": [
+   "22",
+   "23",
+   "443"
+  ],
+  "ex": "Remote Desktop Protocol uses 3389."
+ },
+ {
+  "q": "An admin exposes RDP directly to the internet, and logs show thousands of failed login attempts.\nWhich is the BEST mitigation?",
+  "correct": [
+   "Require VPN/jump host"
+  ],
+  "wrong": [
+   "Move RDP to TCP 3390",
+   "Add more RDP servers",
+   "Disable RDP logging"
+  ],
+  "ex": "Don't expose RDP directly; require secure gateways."
+ },
+ {
+  "q": "An engineer hardens management access on switches.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Disable Telnet/HTTP",
+   "Restrict mgmt by ACL"
+  ],
+  "wrong": [
+   "Allow mgmt from anywhere",
+   "Use default credentials",
+   "Enable SNMPv1 write"
+  ],
+  "ex": "Turn off insecure services and limit sources."
+ },
+ {
+  "q": "Which of the following describes a \"management interface\" or VLAN?",
+  "correct": [
+   "Dedicated admin network"
+  ],
+  "wrong": [
+   "Guest user access network",
+   "Public-facing DMZ network",
+   "Wireless guest SSID network"
+  ],
+  "ex": "Separating management traffic improves security."
+ },
+ {
+  "q": "A security policy requires that switch management be reachable only from the IT subnet.\nWhich is the BEST control?",
+  "correct": [
+   "ACL on mgmt access"
+  ],
+  "wrong": [
+   "Longer passwords only",
+   "Change the SSID name",
+   "Disable syslog logging"
+  ],
+  "ex": "Access lists restrict management sources."
+ },
+ {
+  "q": "Which of the following describes the main advantage of a CLI over a GUI?",
+  "correct": [
+   "Scriptable, precise control"
+  ],
+  "wrong": [
+   "No training needed",
+   "Always more secure",
+   "Prettier output"
+  ],
+  "ex": "CLIs are precise and easy to script."
+ },
+ {
+  "q": "A technician must run the same 20 commands on each of 10 switches.\nWhich approach is MOST efficient?",
+  "correct": [
+   "Script via SSH/API"
+  ],
+  "wrong": [
+   "Click through GUI each",
+   "Retype at console",
+   "Call vendor support"
+  ],
+  "ex": "Automation reduces errors and time."
+ },
+ {
+  "q": "Which of the following statements BEST describes an API key?",
+  "correct": [
+   "It is a secret token that authenticates a script or user to an API."
+  ],
+  "wrong": [
+   "It is a type of console cable used to reach a device's serial port.",
+   "It is the password used to join a wireless network's SSID.",
+   "It is the identifier assigned to a VLAN on a switch trunk."
+  ],
+  "ex": "API keys authenticate programmatic access."
+ },
+ {
+  "q": "An API key for the firewall management platform was accidentally committed to a public code repository.\nWhich is the BEST immediate action?",
+  "correct": [
+   "Revoke and rotate"
+  ],
+  "wrong": [
+   "Delete the repository only",
+   "Ignore the exposure",
+   "Share it internally instead"
+  ],
+  "ex": "Exposed keys must be revoked."
+ },
+ {
+  "q": "A student matches management methods to uses.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Console – initial setup",
+   "API – automation"
+  ],
+  "wrong": [
+   "GUI – serial cable only",
+   "SSH – unencrypted access",
+   "Telnet – secure remote"
+  ],
+  "ex": "Console for setup; API for automation."
+ },
+ {
+  "q": "Which of the following HTTP status code indicates a successful API request?",
+  "correct": [
+   "200"
+  ],
+  "wrong": [
+   "404",
+   "401",
+   "500"
+  ],
+  "ex": "200 OK means success."
+ },
+ {
+  "q": "An automation script receives HTTP 401 from a switch's REST API.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Invalid token"
+  ],
+  "wrong": [
+   "Wrong console cable",
+   "A DNS outage",
+   "A PoE failure"
+  ],
+  "ex": "401 means unauthorized."
+ },
+ {
+  "q": "Which of the following is MOST likely to require physical presence?",
+  "correct": [
+   "Console port access"
+  ],
+  "wrong": [
+   "An SSH session",
+   "A REST API call",
+   "An HTTPS GUI session"
+  ],
+  "ex": "Console requires a local cable unless using a console server."
+ },
+ {
+  "q": "Technicians need console access to 40 devices in a remote data center without traveling.\nWhich solution is BEST?",
+  "correct": [
+   "Console server"
+  ],
+  "wrong": [
+   "More SSH users",
+   "GUI bookmarks",
+   "Telnet"
+  ],
+  "ex": "Console servers provide remote serial access."
+ },
+ {
+  "q": "Which of the following statements BEST describes SSH version 2 compared with version 1?",
+  "correct": [
+   "SSHv2 fixes known weaknesses in SSHv1 and is the version that should be used."
+  ],
+  "wrong": [
+   "SSHv2 is less secure than SSHv1 and should be avoided.",
+   "SSHv2 sends all traffic unencrypted to improve performance.",
+   "SSHv2 runs over UDP port 23 instead of TCP port 22."
+  ],
+  "ex": "SSHv1 has known weaknesses; use v2."
+ },
+ {
+  "q": "A technician configures SSH on a router.\nWhich steps are typically required? (Choose two.)",
+  "correct": [
+   "Generate RSA keys",
+   "Configure AAA users"
+  ],
+  "wrong": [
+   "Enable Telnet as backup",
+   "Disable all passwords",
+   "Open UDP 69 inbound"
+  ],
+  "ex": "SSH needs keys and authentication."
+ },
+ {
+  "q": "A router has SSH enabled, but connections fail with \"no matching host key.\"\nWhich is the MOST likely cause?",
+  "correct": [
+   "An algorithm mismatch"
+  ],
+  "wrong": [
+   "A DHCP failure",
+   "A VLAN mismatch",
+   "A PoE failure"
+  ],
+  "ex": "Client and server must support common algorithms."
+ },
+ {
+  "q": "Which of the following management methods is MOST likely to use JSON or XML payloads?",
+  "correct": [
+   "API"
+  ],
+  "wrong": [
+   "Console port",
+   "Telnet session",
+   "Serial line"
+  ],
+  "ex": "APIs exchange structured data."
+ },
+ {
+  "q": "A cloud-managed AP fleet is configured from a vendor's web dashboard.\nWhich management method is this?",
+  "correct": [
+   "GUI"
+  ],
+  "wrong": [
+   "Console port",
+   "Telnet session",
+   "Serial line"
+  ],
+  "ex": "Web dashboards are GUIs."
+ },
+ {
+  "q": "Which of the following statements BEST describes in-band management?",
+  "correct": [
+   "Devices are managed over the same production network that carries user traffic."
+  ],
+  "wrong": [
+   "Devices are managed over a separate, dedicated management network.",
+   "Devices are managed only through their physical console ports.",
+   "Devices are managed only through a dial-up modem line."
+  ],
+  "ex": "In-band uses the same network as user traffic."
+ },
+ {
+  "q": "An admin wants to know whether SSH keys or passwords were used to log in to a switch.\nWhich source is BEST?",
+  "correct": [
+   "AAA or syslog"
+  ],
+  "wrong": [
+   "Wireless heat map",
+   "Cable map of jacks",
+   "PDU power logs"
+  ],
+  "ex": "Logs record authentication methods."
+ },
+ {
+  "q": "A manager compares GUI and CLI.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "GUI is easier to learn",
+   "CLI is easier to script"
+  ],
+  "wrong": [
+   "GUI is easier to script",
+   "CLI requires a mouse",
+   "GUI can't use HTTPS"
+  ],
+  "ex": "Each has strengths."
+ },
+ {
+  "q": "Which of the following is the BEST practice for management passwords?",
+  "correct": [
+   "Unique and strong"
+  ],
+  "wrong": [
+   "Default from vendor",
+   "Shared by all",
+   "Written on device"
+  ],
+  "ex": "Strong unique passwords prevent compromise."
+ },
+ {
+  "q": "A new firewall still uses \"admin/admin\" for its web GUI.\nWhich is the BEST action?",
+  "correct": [
+   "Change default creds"
+  ],
+  "wrong": [
+   "Leave the defaults in place",
+   "Post them on the wiki",
+   "Share them with all staff"
+  ],
+  "ex": "Default credentials are well known."
+ }
+]

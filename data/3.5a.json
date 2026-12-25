@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a site-to-site VPN?",
+  "correct": [
+   "It connects two entire networks through an encrypted tunnel between gateways."
+  ],
+  "wrong": [
+   "It connects one remote laptop to the corporate network.",
+   "It connects an administrator's laptop to a device console.",
+   "It connects two VLANs on the same access switch."
+  ],
+  "ex": "Site-to-site VPNs link entire networks through gateways."
+ },
+ {
+  "q": "A company wants its branch office LAN to securely reach headquarters over the internet without users launching VPN software.\nWhich is BEST?",
+  "correct": [
+   "A site-to-site VPN"
+  ],
+  "wrong": [
+   "Client VPN per PC",
+   "A clientless portal",
+   "A public website"
+  ],
+  "ex": "Gateways at each site build the tunnel transparently for users."
+ },
+ {
+  "q": "Which of the following protocol suites is MOST commonly used for site-to-site VPNs?",
+  "correct": [
+   "IPsec"
+  ],
+  "wrong": [
+   "SNMPv2c",
+   "Telnet",
+   "TFTP"
+  ],
+  "ex": "IPsec provides encrypted tunnels between gateways."
+ },
+ {
+  "q": "A site-to-site tunnel must keep payload data confidential. Which IPsec protocol is required?",
+  "correct": [
+   "ESP"
+  ],
+  "wrong": [
+   "AH",
+   "IKE",
+   "GRE"
+  ],
+  "ex": "Encapsulating Security Payload encrypts; AH only authenticates."
+ },
+ {
+  "q": "Which of the following IPsec protocols provides integrity but NOT encryption?",
+  "correct": [
+   "AH"
+  ],
+  "wrong": [
+   "ESP",
+   "TLS",
+   "SSH"
+  ],
+  "ex": "Authentication Header provides integrity and origin authentication only."
+ },
+ {
+  "q": "A student compares IPsec components.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "ESP encrypts data",
+   "IKE negotiates keys"
+  ],
+  "wrong": [
+   "AH encrypts payloads",
+   "IKE carries user data",
+   "ESP provides no integrity"
+  ],
+  "ex": "ESP encrypts; IKE handles key exchange."
+ },
+ {
+  "q": "Which of the following IPsec mode encrypts the entire original IP packet and adds a new header?",
+  "correct": [
+   "Tunnel mode"
+  ],
+  "wrong": [
+   "Transport mode only",
+   "Passive mode",
+   "Bridge mode"
+  ],
+  "ex": "Tunnel mode is typical for site-to-site VPNs."
+ },
+ {
+  "q": "Which of the following IPsec mode protects only the payload and keeps the original IP header?",
+  "correct": [
+   "Transport mode"
+  ],
+  "wrong": [
+   "Tunnel mode",
+   "Aggressive mode",
+   "Main mode"
+  ],
+  "ex": "Transport mode is common for host-to-host."
+ },
+ {
+  "q": "Two VPN gateways can't establish a tunnel. Logs show a phase 1 proposal mismatch.\nWhich should be checked?",
+  "correct": [
+   "IKE proposal settings"
+  ],
+  "wrong": [
+   "DHCP scope options",
+   "The branch SSID name",
+   "The NTP server"
+  ],
+  "ex": "Both sides must agree on IKE parameters."
+ },
+ {
+  "q": "Which of the following UDP ports does IKE use?",
+  "correct": [
+   "500"
+  ],
+  "wrong": [
+   "53",
+   "161",
+   "69"
+  ],
+  "ex": "IKE uses UDP 500; NAT-T uses UDP 4500."
+ },
+ {
+  "q": "A site-to-site VPN fails when one gateway is behind a NAT device.\nWhich feature should be enabled?",
+  "correct": [
+   "NAT-T (UDP 4500)"
+  ],
+  "wrong": [
+   "AH-only mode on peers",
+   "Telnet management access",
+   "GRE with no IPsec"
+  ],
+  "ex": "NAT-T encapsulates ESP in UDP to pass through NAT."
+ },
+ {
+  "q": "A firewall admin allows site-to-site IPsec through the edge.\nWhich must be permitted? (Choose two.)",
+  "correct": [
+   "UDP 500",
+   "UDP 4500/ESP"
+  ],
+  "wrong": [
+   "TCP 23 (Telnet)",
+   "UDP 69 (TFTP)",
+   "TCP 21 (FTP)"
+  ],
+  "ex": "IKE and NAT-T/ESP are required."
+ },
+ {
+  "q": "Which of the following statements BEST describes a pre-shared key in a site-to-site VPN?",
+  "correct": [
+   "It is a secret configured on both peers that they use to authenticate each other."
+  ],
+  "wrong": [
+   "It is a certificate that a CA issues to each VPN gateway.",
+   "It is a user's domain password used to log in to the VPN.",
+   "It is a public key published in DNS for each gateway."
+  ],
+  "ex": "PSKs authenticate peers with a configured secret."
+ },
+ {
+  "q": "A company has 50 branch VPN peers and wants to avoid managing 50 shared secrets.\nWhich authentication is BEST?",
+  "correct": [
+   "Certificates (PKI)"
+  ],
+  "wrong": [
+   "One PSK for all peers",
+   "No authentication at all",
+   "Telnet passwords per site"
+  ],
+  "ex": "Certificates scale better and are individually revocable."
+ },
+ {
+  "q": "Which of the following statements BEST describes GRE?",
+  "correct": [
+   "GRE encapsulates other protocols in a tunnel but does not encrypt them."
+  ],
+  "wrong": [
+   "GRE is an encrypted VPN protocol suite used between sites.",
+   "GRE is a wireless security protocol used on enterprise SSIDs.",
+   "GRE is a time synchronization protocol used by routers."
+  ],
+  "ex": "GRE encapsulates traffic but doesn't encrypt it."
+ },
+ {
+  "q": "An engineer needs to run OSPF multicast over a site-to-site tunnel and also encrypt it.\nWhich design is BEST?",
+  "correct": [
+   "GRE over IPsec"
+  ],
+  "wrong": [
+   "GRE alone, unencrypted",
+   "AH alone in transport",
+   "Telnet between routers"
+  ],
+  "ex": "GRE carries multicast; IPsec adds encryption."
+ },
+ {
+  "q": "Which of the following is a benefit of a site-to-site VPN over a leased line?",
+  "correct": [
+   "Lower cost"
+  ],
+  "wrong": [
+   "Guaranteed latency",
+   "Dedicated bandwidth",
+   "No encryption needed"
+  ],
+  "ex": "VPNs use inexpensive internet links."
+ },
+ {
+  "q": "An engineer plans a hub-and-spoke VPN.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Spokes tunnel to hub",
+   "Spoke-to-spoke via hub"
+  ],
+  "wrong": [
+   "Every spoke meshes fully",
+   "No hub is required",
+   "Hub needs no capacity"
+  ],
+  "ex": "Traffic between spokes passes through the hub."
+ },
+ {
+  "q": "Branches in a hub-and-spoke VPN need direct spoke-to-spoke tunnels created on demand to reduce latency.\nWhich technology is BEST?",
+  "correct": [
+   "DMVPN"
+  ],
+  "wrong": [
+   "Static GRE only",
+   "PPTP",
+   "Telnet"
+  ],
+  "ex": "Dynamic Multipoint VPN builds on-demand spoke tunnels."
+ },
+ {
+  "q": "Which of the following statements BEST describes a full-mesh VPN topology?",
+  "correct": [
+   "Every site has a direct VPN tunnel to every other site."
+  ],
+  "wrong": [
+   "All sites build tunnels only to a single hub site.",
+   "Only two sites are connected by a single tunnel.",
+   "Sites are connected one after another in a chain."
+  ],
+  "ex": "Full mesh connects all peers directly."
+ },
+ {
+  "q": "A company has 20 sites and wants each to connect directly to every other site.\nHow many tunnels are needed?",
+  "correct": [
+   "190"
+  ],
+  "wrong": [
+   "20 tunnels",
+   "40 tunnels",
+   "400 tunnels"
+  ],
+  "ex": "n(n−1)/2 = 20×19/2 = 190."
+ },
+ {
+  "q": "Which of the following is MOST likely to require matching on both VPN peers?",
+  "correct": [
+   "Interesting traffic/ACLs"
+  ],
+  "wrong": [
+   "SSID names at each site",
+   "DHCP lease times",
+   "Rack locations"
+  ],
+  "ex": "Crypto ACLs or traffic selectors must mirror each other."
+ },
+ {
+  "q": "A site-to-site tunnel is up, but only some subnets can communicate.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Selector mismatch"
+  ],
+  "wrong": [
+   "Wrong SSID at the branch",
+   "A DNS server outage",
+   "A PoE budget failure"
+  ],
+  "ex": "Subnets missing from the proxy IDs won't be tunneled."
+ },
+ {
+  "q": "A technician troubleshoots a site-to-site VPN that won't establish.\nWhich items should be verified? (Choose two.)",
+  "correct": [
+   "Peer IP addresses",
+   "Matching PSK/certs"
+  ],
+  "wrong": [
+   "Branch printer drivers",
+   "SSID passwords at HQ",
+   "Rack labels on gateways"
+  ],
+  "ex": "Peers must be reachable and authenticate each other."
+ },
+ {
+  "q": "Which of the following statements BEST describes IKE phase 1?",
+  "correct": [
+   "The peers authenticate and build a secure channel for further negotiation."
+  ],
+  "wrong": [
+   "The peers encrypt user data and send it across the tunnel.",
+   "The peers assign IP addresses to each other dynamically.",
+   "The peers resolve each other's DNS names before connecting."
+  ],
+  "ex": "Phase 1 authenticates peers and creates the IKE SA."
+ },
+ {
+  "q": "Which of the following statements BEST describes IKE phase 2?",
+  "correct": [
+   "The peers negotiate the IPsec security associations that protect user data."
+  ],
+  "wrong": [
+   "The peers authenticate users with their domain passwords only.",
+   "The peers set up DHCP so remote hosts receive addresses.",
+   "The peers discover their neighbors using LLDP messages."
+  ],
+  "ex": "Phase 2 creates the SAs that protect data."
+ },
+ {
+  "q": "Phase 1 completes, but phase 2 fails between two VPN gateways.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Transform set mismatch"
+  ],
+  "wrong": [
+   "Wrong peer IP address",
+   "No internet access at site",
+   "Wrong pre-shared key"
+  ],
+  "ex": "Phase 2 parameters or selectors don't match."
+ },
+ {
+  "q": "Which of the following is an advantage of IKEv2 over IKEv1?",
+  "correct": [
+   "More efficient, robust"
+  ],
+  "wrong": [
+   "Uses no encryption",
+   "Requires Telnet setup",
+   "Works only on IPv4"
+  ],
+  "ex": "IKEv2 is more efficient and supports features like MOBIKE."
+ },
+ {
+  "q": "Users at a branch report the VPN drops every 8 hours and reconnects.\nWhich setting is MOST likely involved?",
+  "correct": [
+   "SA lifetime/rekey"
+  ],
+  "wrong": [
+   "DHCP lease on the gateway",
+   "DNS record TTL",
+   "SSID broadcast interval"
+  ],
+  "ex": "SAs expire and rekey; mismatches can cause drops."
+ },
+ {
+  "q": "An admin designs a redundant site-to-site VPN.\nWhich options improve availability? (Choose two.)",
+  "correct": [
+   "Dual ISPs at sites",
+   "Backup tunnel"
+  ],
+  "wrong": [
+   "Single gateway only",
+   "One ISP link",
+   "No monitoring"
+  ],
+  "ex": "Redundant paths and tunnels avoid outages."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to use SD-WAN instead of traditional site-to-site VPNs?",
+  "correct": [
+   "Central path control"
+  ],
+  "wrong": [
+   "Removes all encryption",
+   "Removes all routing",
+   "Needs no hardware"
+  ],
+  "ex": "SD-WAN automates tunnels and routing decisions."
+ },
+ {
+  "q": "A site-to-site VPN performs poorly because large packets are fragmented.\nWhich is the BEST fix?",
+  "correct": [
+   "Adjust MTU/MSS"
+  ],
+  "wrong": [
+   "Disable encryption",
+   "Change SSID",
+   "Increase DHCP lease"
+  ],
+  "ex": "Tunnel overhead reduces effective MTU."
+ },
+ {
+  "q": "Which of the following causes reduced MTU in an IPsec tunnel?",
+  "correct": [
+   "Encapsulation overhead"
+  ],
+  "wrong": [
+   "Wireless interference",
+   "DNS caching",
+   "DHCP leases"
+  ],
+  "ex": "Extra headers consume bytes."
+ },
+ {
+  "q": "An auditor requires that traffic between two data centers over the internet be encrypted.\nWhich solution is BEST?",
+  "correct": [
+   "IPsec site-to-site VPN"
+  ],
+  "wrong": [
+   "A GRE tunnel only",
+   "A VLAN trunk link",
+   "A Telnet session"
+  ],
+  "ex": "IPsec encrypts traffic between sites."
+ },
+ {
+  "q": "Which of the following statements BEST describes perfect forward secrecy (PFS) in VPNs?",
+  "correct": [
+   "New keys are generated for each session, so one stolen key can't decrypt others."
+  ],
+  "wrong": [
+   "The same key is used forever so tunnels never need to rekey.",
+   "No keys are used, and data is protected only by passwords.",
+   "Keys are shared with the ISP so traffic can be inspected."
+  ],
+  "ex": "PFS ensures compromise of one key doesn't expose others."
+ },
+ {
+  "q": "A security engineer hardens a site-to-site VPN.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "AES encryption",
+   "Enable PFS"
+  ],
+  "wrong": [
+   "DES encryption",
+   "MD5 only",
+   "Shared weak PSK"
+  ],
+  "ex": "Use strong ciphers and PFS."
+ },
+ {
+  "q": "A VPN gateway uses DES and MD5 for its tunnels.\nWhich is the BEST recommendation?",
+  "correct": [
+   "Upgrade to AES/SHA-2"
+  ],
+  "wrong": [
+   "Keep the settings as-is",
+   "Disable encryption entirely",
+   "Use only AH mode"
+  ],
+  "ex": "DES and MD5 are weak."
+ },
+ {
+  "q": "Which of the following VPN types requires no software on end-user devices at each site?",
+  "correct": [
+   "Site-to-site"
+  ],
+  "wrong": [
+   "Client-to-site",
+   "SSL client VPN",
+   "Remote access VPN"
+  ],
+  "ex": "Gateways handle the tunnel."
+ },
+ {
+  "q": "Branch printers and IP phones must reach HQ servers, but they can't run VPN clients.\nWhich solution is BEST?",
+  "correct": [
+   "Site-to-site VPN"
+  ],
+  "wrong": [
+   "Client VPN on each",
+   "Clientless portal",
+   "Jump box"
+  ],
+  "ex": "Gateway tunnels cover all devices."
+ },
+ {
+  "q": "Which of the following describes \"split tunneling\" in a site-to-site context?",
+  "correct": [
+   "Some traffic tunneled"
+  ],
+  "wrong": [
+   "All traffic goes into tunnel",
+   "No traffic is encrypted",
+   "Only DNS is tunneled"
+  ],
+  "ex": "Only defined destinations use the tunnel."
+ },
+ {
+  "q": "An engineer compares site-to-site and client-to-site VPNs.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Site-to-site links networks",
+   "Client-to-site links users"
+  ],
+  "wrong": [
+   "Site-to-site needs user clients",
+   "Client-to-site links whole LANs",
+   "Both require leased lines"
+  ],
+  "ex": "Scope differs: networks vs. individual users."
+ },
+ {
+  "q": "A VPN tunnel between HQ and a branch is up, but branch users can't resolve internal hostnames.\nWhich should be checked?",
+  "correct": [
+   "DNS settings for branch"
+  ],
+  "wrong": [
+   "IKE phase 1 settings",
+   "ESP encryption algorithm",
+   "Pre-shared key value"
+  ],
+  "ex": "Name resolution must point to internal DNS."
+ },
+ {
+  "q": "Which of the following monitoring step BEST verifies a site-to-site tunnel is passing traffic?",
+  "correct": [
+   "Check SA counters"
+  ],
+  "wrong": [
+   "Check the SSID list",
+   "Check switch PoE usage",
+   "Check rack temperatures"
+  ],
+  "ex": "Encrypt/decrypt counters show traffic flow."
+ },
+ {
+  "q": "The tunnel status shows \"up,\" but encrypt counters increase while decrypt counters stay at zero.\nWhich is the MOST likely issue?",
+  "correct": [
+   "Return path not tunneled"
+  ],
+  "wrong": [
+   "The tunnel is fully working",
+   "DNS resolution is failing",
+   "DHCP is failing at the site"
+  ],
+  "ex": "The remote side isn't sending traffic back through the tunnel."
+ },
+ {
+  "q": "Which of the following is MOST likely a disadvantage of site-to-site VPNs over the internet?",
+  "correct": [
+   "Variable latency"
+  ],
+  "wrong": [
+   "Higher cost than MPLS",
+   "No encryption",
+   "Requires dial-up"
+  ],
+  "ex": "Internet performance is not guaranteed."
+ },
+ {
+  "q": "A company replaces MPLS with internet VPNs.\nWhich considerations apply? (Choose two.)",
+  "correct": [
+   "Variable performance",
+   "Encryption overhead"
+  ],
+  "wrong": [
+   "Guaranteed SLA latency",
+   "No security controls needed",
+   "No routing configuration needed"
+  ],
+  "ex": "VPNs save cost but add variability and overhead."
+ },
+ {
+  "q": "A branch VPN gateway's public IP changes daily via DHCP from the ISP.\nWhich approach helps HQ keep the tunnel working?",
+  "correct": [
+   "Dynamic peer/DDNS"
+  ],
+  "wrong": [
+   "A static peer IP address",
+   "A new SSID at the branch",
+   "A larger PoE budget"
+  ],
+  "ex": "Dynamic peers or DDNS handle changing IPs."
+ },
+ {
+  "q": "Which of the following is the BEST description of a VPN concentrator?",
+  "correct": [
+   "Terminates many tunnels"
+  ],
+  "wrong": [
+   "Routes VLANs on the LAN",
+   "Provides PoE to devices",
+   "Assigns SSIDs to APs"
+  ],
+  "ex": "Concentrators handle large numbers of VPN connections."
+ },
+ {
+  "q": "A company opens 30 new branches, each needing a VPN to HQ.\nWhich HQ device is BEST suited?",
+  "correct": [
+   "A VPN concentrator"
+  ],
+  "wrong": [
+   "An access switch",
+   "A wireless AP",
+   "A media converter"
+  ],
+  "ex": "A concentrator scales tunnel termination."
+ },
+ {
+  "q": "An engineer configures a new IPsec site-to-site tunnel between HQ and a branch.\nWhich settings must match on both peers? (Choose two.)",
+  "correct": [
+   "IKE proposals",
+   "Auth method"
+  ],
+  "wrong": [
+   "Local DHCP scope ranges",
+   "Wireless SSID names",
+   "Switch host names"
+  ],
+  "ex": "Peers must agree on IKE parameters and how they authenticate."
+ }
+]

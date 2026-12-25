@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a vulnerability?",
+  "correct": [
+   "A vulnerability is a weakness in a system that could be exploited."
+  ],
+  "wrong": [
+   "A vulnerability is a person or group who launches attacks.",
+   "A vulnerability is code written to attack a specific weakness.",
+   "A vulnerability is a control that reduces the chance of harm."
+  ],
+  "ex": "A vulnerability is a flaw or weakness."
+ },
+ {
+  "q": "Which of the following BEST describes a threat?",
+  "correct": [
+   "A potential cause of harm"
+  ],
+  "wrong": [
+   "A patch for a known flaw",
+   "A control that reduces risk",
+   "A backup of critical data"
+  ],
+  "ex": "Threats are actors or events that could exploit vulnerabilities."
+ },
+ {
+  "q": "Which of the following statements BEST describes an exploit?",
+  "correct": [
+   "An exploit is code or a technique that takes advantage of a vulnerability."
+  ],
+  "wrong": [
+   "An exploit is a security patch that is missing from a system.",
+   "An exploit is a policy that defines who may access what.",
+   "An exploit is a list of approved software for the company."
+  ],
+  "ex": "An exploit is code or a technique that takes advantage of a vulnerability."
+ },
+ {
+  "q": "Which of the following statements BEST describes risk?",
+  "correct": [
+   "Risk combines how likely a threat is with how much harm it would cause."
+  ],
+  "wrong": [
+   "Risk is a single bug that exists in a piece of software.",
+   "Risk is the set of tools an attacker uses in an attack.",
+   "Risk is the list of rules configured on a firewall."
+  ],
+  "ex": "Risk combines how likely a threat is and how bad its impact would be."
+ },
+ {
+  "q": "A web server runs an unpatched version of software with a published remote code execution flaw.\nWhich term describes the unpatched flaw?",
+  "correct": [
+   "Vulnerability"
+  ],
+  "wrong": [
+   "Threat actor",
+   "Exploit kit",
+   "Risk score"
+  ],
+  "ex": "The flaw itself is a vulnerability."
+ },
+ {
+  "q": "A criminal group is known to target healthcare organizations with ransomware.\nWhich term BEST describes the group?",
+  "correct": [
+   "A threat"
+  ],
+  "wrong": [
+   "A vulnerability",
+   "An exploit",
+   "A control"
+  ],
+  "ex": "The group is a threat (threat actor)."
+ },
+ {
+  "q": "A security researcher publishes code that takes advantage of a router firmware flaw to gain admin access.\nWhich term describes the code?",
+  "correct": [
+   "An exploit"
+  ],
+  "wrong": [
+   "A scan report",
+   "A risk register",
+   "A threat"
+  ],
+  "ex": "Code that leverages a flaw is an exploit."
+ },
+ {
+  "q": "A student matches security terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Vulnerability – flaw",
+   "Exploit – uses flaw"
+  ],
+  "wrong": [
+   "Threat – security patch",
+   "Risk – firewall appliance",
+   "Exploit – written policy"
+  ],
+  "ex": "Know the relationship between terms."
+ },
+ {
+  "q": "Which of the following does the \"C\" in the CIA triad stand for?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Compliance",
+   "Configuration",
+   "Centralization"
+  ],
+  "ex": "CIA = Confidentiality, Integrity, Availability."
+ },
+ {
+  "q": "Which of the following does the \"I\" in the CIA triad stand for?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Identification",
+   "Isolation",
+   "Inspection"
+  ],
+  "ex": "Integrity means data is accurate and unaltered."
+ },
+ {
+  "q": "Which of the following does the \"A\" in the CIA triad stand for?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Authentication",
+   "Authorization",
+   "Accounting"
+  ],
+  "ex": "Availability means systems are accessible when needed."
+ },
+ {
+  "q": "An attacker floods a web server with traffic, and customers can't reach it.\nWhich CIA element is affected?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Non-repudiation"
+  ],
+  "ex": "DoS attacks target availability."
+ },
+ {
+  "q": "An attacker modifies prices in an online store's database.\nWhich CIA element is affected?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Availability",
+   "Confidentiality",
+   "Accountability"
+  ],
+  "ex": "Unauthorized changes affect integrity."
+ },
+ {
+  "q": "Customer credit card numbers are stolen and posted online.\nWhich CIA element is affected?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Availability",
+   "Integrity",
+   "Accountability"
+  ],
+  "ex": "Unauthorized disclosure affects confidentiality."
+ },
+ {
+  "q": "A security analyst maps controls to the CIA triad.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Encryption – confidentiality",
+   "Hashing – integrity"
+  ],
+  "wrong": [
+   "Hashing – availability",
+   "RAID – confidentiality",
+   "Encryption – availability only"
+  ],
+  "ex": "Encryption protects secrecy; hashes detect changes."
+ },
+ {
+  "q": "Which of the following controls BEST supports availability?",
+  "correct": [
+   "Redundancy and backups"
+  ],
+  "wrong": [
+   "Encryption at rest",
+   "File hashing",
+   "Strong passwords"
+  ],
+  "ex": "Redundant systems and backups keep services available."
+ },
+ {
+  "q": "Which of the following controls BEST supports integrity?",
+  "correct": [
+   "Hashing/signatures"
+  ],
+  "wrong": [
+   "Load balancing servers",
+   "Adding WAN bandwidth",
+   "Fire suppression systems"
+  ],
+  "ex": "Hashes and signatures detect tampering."
+ },
+ {
+  "q": "An admin compares the SHA-256 hash of a downloaded file to the vendor's published hash.\nWhich CIA element is being verified?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Availability",
+   "Confidentiality",
+   "Accountability"
+  ],
+  "ex": "Matching hashes confirm the file is unaltered."
+ },
+ {
+  "q": "Which of the following is MOST likely to reduce risk from a known vulnerability?",
+  "correct": [
+   "Apply the patch"
+  ],
+  "wrong": [
+   "Ignore the advisory",
+   "Publish the details",
+   "Disable logging"
+  ],
+  "ex": "Patching removes the weakness."
+ },
+ {
+  "q": "A vulnerability exists in a system that is isolated with no network access and holds no sensitive data.\nWhich statement is MOST accurate?",
+  "correct": [
+   "Risk is low"
+  ],
+  "wrong": [
+   "Risk is critical",
+   "No vulnerability exists",
+   "Exploit is guaranteed"
+  ],
+  "ex": "Low likelihood and impact mean low risk."
+ },
+ {
+  "q": "Which of the following statements BEST describes a zero-day vulnerability?",
+  "correct": [
+   "It is a flaw that attackers know about before the vendor has released a fix."
+  ],
+  "wrong": [
+   "It is a flaw that the vendor patched several years ago.",
+   "It is a VLAN that was misconfigured on an access switch.",
+   "It is a weak Wi-Fi password chosen by a home user."
+  ],
+  "ex": "Zero-days have no available fix when discovered or exploited."
+ },
+ {
+  "q": "Attackers exploit a flaw in a VPN appliance before the vendor knows about it.\nWhich term describes this?",
+  "correct": [
+   "Zero-day exploit"
+  ],
+  "wrong": [
+   "Known vulnerability",
+   "Accepted risk",
+   "False positive"
+  ],
+  "ex": "No patch existed at the time."
+ },
+ {
+  "q": "A manager reviews risk responses.\nWhich are valid risk responses? (Choose two.)",
+  "correct": [
+   "Mitigate",
+   "Transfer"
+  ],
+  "wrong": [
+   "Ignore and hide",
+   "Publish exploits",
+   "Delete logs"
+  ],
+  "ex": "Responses include mitigate, transfer, accept, and avoid."
+ },
+ {
+  "q": "Which of the following statements BEST describes risk transfer?",
+  "correct": [
+   "The financial impact of a risk is shifted to another party, such as an insurer."
+  ],
+  "wrong": [
+   "The risky activity is stopped so the risk no longer exists.",
+   "New controls are added to reduce the likelihood of the risk.",
+   "The risk is formally acknowledged with no further action."
+  ],
+  "ex": "Insurance or outsourcing transfers risk."
+ },
+ {
+  "q": "A company buys cyber insurance to cover breach costs.\nWhich risk response is this?",
+  "correct": [
+   "Transfer"
+  ],
+  "wrong": [
+   "Avoid",
+   "Mitigate",
+   "Accept"
+  ],
+  "ex": "Insurance transfers financial impact."
+ },
+ {
+  "q": "Which of the following BEST describes risk avoidance?",
+  "correct": [
+   "Stop the risky activity"
+  ],
+  "wrong": [
+   "Buy cyber insurance coverage",
+   "Add a firewall rule only",
+   "Document and accept it"
+  ],
+  "ex": "Avoidance eliminates the activity that creates risk."
+ },
+ {
+  "q": "A company decides not to launch an online payment feature because the security risk is too high.\nWhich risk response is this?",
+  "correct": [
+   "Avoid"
+  ],
+  "wrong": [
+   "Transfer",
+   "Mitigate",
+   "Accept"
+  ],
+  "ex": "Not doing the activity avoids the risk."
+ },
+ {
+  "q": "Which of the following BEST describes risk acceptance?",
+  "correct": [
+   "Acknowledge, no action"
+  ],
+  "wrong": [
+   "Shift the risk to a vendor",
+   "Remove the affected asset",
+   "Apply new controls"
+  ],
+  "ex": "Acceptance is a documented decision to live with the risk."
+ },
+ {
+  "q": "The cost of fixing a low-impact vulnerability exceeds the potential loss, so management signs off on leaving it.\nWhich risk response is this?",
+  "correct": [
+   "Accept"
+  ],
+  "wrong": [
+   "Avoid",
+   "Transfer",
+   "Mitigate"
+  ],
+  "ex": "Formal sign-off is risk acceptance."
+ },
+ {
+  "q": "Which of the following BEST describes risk mitigation?",
+  "correct": [
+   "Reduce with controls"
+  ],
+  "wrong": [
+   "Ignore the risk entirely",
+   "Stop the business activity",
+   "Buy insurance coverage"
+  ],
+  "ex": "Controls lower likelihood or impact."
+ },
+ {
+  "q": "A security team handles a vulnerable web server.\nWhich actions are mitigation? (Choose two.)",
+  "correct": [
+   "Apply patches",
+   "Add a WAF"
+  ],
+  "wrong": [
+   "Buy insurance",
+   "Shut down business",
+   "Do nothing"
+  ],
+  "ex": "Patches and WAFs reduce risk."
+ },
+ {
+  "q": "Which of the following describes \"threat actor\"?",
+  "correct": [
+   "Source of a threat"
+  ],
+  "wrong": [
+   "A software security patch",
+   "A firewall access rule",
+   "A logical network diagram"
+  ],
+  "ex": "Threat actors include criminals, insiders, and nation-states."
+ },
+ {
+  "q": "A disgruntled employee copies confidential files before resigning.\nWhich type of threat is this?",
+  "correct": [
+   "Insider threat"
+  ],
+  "wrong": [
+   "External hacktivist",
+   "Natural disaster",
+   "Zero-day exploit"
+  ],
+  "ex": "Insiders have legitimate access."
+ },
+ {
+  "q": "Which of the following is an example of a non-human threat?",
+  "correct": [
+   "Flood or fire"
+  ],
+  "wrong": [
+   "A hacktivist group",
+   "A disgruntled employee",
+   "An organized crime ring"
+  ],
+  "ex": "Natural events are environmental threats."
+ },
+ {
+  "q": "A data center is located in a flood plain.\nWhich term BEST describes the flood?",
+  "correct": [
+   "Environmental threat"
+  ],
+  "wrong": [
+   "Software vulnerability",
+   "Exploit code",
+   "Access control"
+  ],
+  "ex": "Natural disasters are threats."
+ },
+ {
+  "q": "Which of the following statements BEST describes the attack surface?",
+  "correct": [
+   "It is the total set of points where an attacker could try to get in."
+  ],
+  "wrong": [
+   "It is a single rule configured on the perimeter firewall.",
+   "It is the account of one user who works in finance.",
+   "It is the set of backup tapes stored at an off-site vault."
+  ],
+  "ex": "The attack surface is the sum of exposed points."
+ },
+ {
+  "q": "A company disables unused services and closes unnecessary ports on servers.\nWhich effect does this have?",
+  "correct": [
+   "Reduces attack surface"
+  ],
+  "wrong": [
+   "Increases vulnerabilities",
+   "Removes all risk",
+   "Raises threat level"
+  ],
+  "ex": "Fewer exposed services mean fewer targets."
+ },
+ {
+  "q": "An analyst explains CIA impacts.\nWhich events affect availability? (Choose two.)",
+  "correct": [
+   "DDoS attack",
+   "Ransomware"
+  ],
+  "wrong": [
+   "Password sniffing on Wi-Fi",
+   "Customer data leaked online",
+   "Shoulder surfing at a desk"
+  ],
+  "ex": "Both prevent access to systems or data."
+ },
+ {
+  "q": "Which of the following is MOST likely a confidentiality control?",
+  "correct": [
+   "Encryption"
+  ],
+  "wrong": [
+   "Redundant power",
+   "Load balancers",
+   "Nightly backups"
+  ],
+  "ex": "Restricting access protects secrecy."
+ },
+ {
+  "q": "A hospital requires that only authorized staff view patient records.\nWhich CIA element is MOST emphasized?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Availability",
+   "Integrity",
+   "Accounting"
+  ],
+  "ex": "Limiting access protects confidentiality."
+ },
+ {
+  "q": "Which of the following BEST describes a vulnerability scan?",
+  "correct": [
+   "It identifies known flaws without exploiting them."
+  ],
+  "wrong": [
+   "It fully exploits each system it finds.",
+   "It encrypts traffic between systems.",
+   "It assigns IP addresses to hosts."
+  ],
+  "ex": "Scanners detect known vulnerabilities."
+ },
+ {
+  "q": "Which of the following statements BEST describes a penetration test?",
+  "correct": [
+   "Testers simulate a real attack to see whether weaknesses can actually be exploited."
+  ],
+  "wrong": [
+   "Testers build a passive inventory list of every device on the network.",
+   "Testers deploy security patches to every server in the company.",
+   "Testers restore backups to confirm that the data is readable."
+  ],
+  "ex": "Pen tests attempt to exploit weaknesses."
+ },
+ {
+  "q": "Management wants to know whether vulnerabilities can actually be exploited to reach sensitive data.\nWhich assessment is BEST?",
+  "correct": [
+   "Penetration test"
+  ],
+  "wrong": [
+   "Vulnerability scan only",
+   "Asset inventory",
+   "Heat map survey"
+  ],
+  "ex": "Pen tests prove exploitability."
+ },
+ {
+  "q": "A student compares assessments.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Scans find known flaws",
+   "Pen tests exploit flaws"
+  ],
+  "wrong": [
+   "Scans exploit systems",
+   "Pen tests need no permission",
+   "Scans fix vulnerabilities"
+  ],
+  "ex": "Scans identify; pen tests exploit with authorization."
+ },
+ {
+  "q": "Which of the following describes a CVE?",
+  "correct": [
+   "Public vulnerability ID"
+  ],
+  "wrong": [
+   "A firewall vendor name",
+   "A cable testing standard",
+   "A VPN tunneling protocol"
+  ],
+  "ex": "Common Vulnerabilities and Exposures catalog known flaws."
+ },
+ {
+  "q": "Which of the following describes CVSS?",
+  "correct": [
+   "Severity scoring"
+  ],
+  "wrong": [
+   "A cable testing standard",
+   "A wireless channel plan",
+   "A VLAN numbering system"
+  ],
+  "ex": "CVSS rates vulnerability severity."
+ },
+ {
+  "q": "Two vulnerabilities are found: one CVSS 9.8, one CVSS 4.3. Resources allow patching one today.\nWhich should be patched FIRST?",
+  "correct": [
+   "The 9.8 vulnerability"
+  ],
+  "wrong": [
+   "The 4.3 vulnerability",
+   "Neither one",
+   "Whichever is older"
+  ],
+  "ex": "Higher scores indicate greater severity."
+ },
+ {
+  "q": "Which of the following describes \"likelihood\" in risk analysis?",
+  "correct": [
+   "Probability"
+  ],
+  "wrong": [
+   "Firewall cost",
+   "User count",
+   "Cable length"
+  ],
+  "ex": "Likelihood estimates how probable an event is."
+ },
+ {
+  "q": "A threat is very likely but would cause only minor impact.\nWhich overall risk level is MOST likely?",
+  "correct": [
+   "Moderate or low"
+  ],
+  "wrong": [
+   "Critical risk level",
+   "Zero risk at all",
+   "Maximum risk level"
+  ],
+  "ex": "Risk depends on both likelihood and impact."
+ },
+ {
+  "q": "A security team writes a risk register.\nWhich fields are typical? (Choose two.)",
+  "correct": [
+   "Impact rating",
+   "Risk owner"
+  ],
+  "wrong": [
+   "Wireless SSID name",
+   "Patch cable color",
+   "Rack unit position"
+  ],
+  "ex": "Registers track risk, impact, likelihood, and owners."
+ }
+]

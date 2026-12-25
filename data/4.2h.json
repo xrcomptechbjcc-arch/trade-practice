@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes DNS spoofing?",
+  "correct": [
+   "Forged DNS answers"
+  ],
+  "wrong": [
+   "Flooding switch MAC tables",
+   "Double-tagging VLAN frames",
+   "Exhausting DHCP pools"
+  ],
+  "ex": "The attacker answers DNS queries with false IPs."
+ },
+ {
+  "q": "An attacker on the same Wi-Fi network answers a victim's DNS query for a webmail site faster than the real server, giving the attacker's IP.\nWhich attack is this?",
+  "correct": [
+   "DNS spoofing"
+  ],
+  "wrong": [
+   "MAC flooding attack",
+   "VLAN hopping attack",
+   "SYN flood attack"
+  ],
+  "ex": "Racing a forged reply to the client is DNS spoofing."
+ },
+ {
+  "q": "A student compares DNS spoofing and DNS poisoning.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Spoofing forges replies",
+   "Poisoning corrupts caches"
+  ],
+  "wrong": [
+   "Spoofing fills CAM tables",
+   "Poisoning uses DTP",
+   "Both require DHCP servers"
+  ],
+  "ex": "Spoofed replies can lead to poisoned caches."
+ },
+ {
+  "q": "Which of the following positions makes DNS spoofing against a client easiest?",
+  "correct": [
+   "On-path on LAN"
+  ],
+  "wrong": [
+   "Different continent with no access",
+   "Behind a separate firewall",
+   "On an isolated VLAN"
+  ],
+  "ex": "Being on-path lets the attacker see and answer queries."
+ },
+ {
+  "q": "An attacker first ARP-spoofs the gateway, then replies to DNS queries with fake IPs.\nWhich technique is used for the DNS portion?",
+  "correct": [
+   "DNS spoofing"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "DHCP starvation",
+   "Smurf attack"
+  ],
+  "ex": "Forged answers from an on-path position are DNS spoofing."
+ },
+ {
+  "q": "Which of the following protocol change protects DNS queries from on-path spoofing and snooping?",
+  "correct": [
+   "DoH/DoT"
+  ],
+  "wrong": [
+   "Plain UDP 53",
+   "Telnet",
+   "TFTP"
+  ],
+  "ex": "Encrypted DNS prevents tampering on the path."
+ },
+ {
+  "q": "Which of the following BEST validates that DNS answers are authentic?",
+  "correct": [
+   "DNSSEC validation"
+  ],
+  "wrong": [
+   "Longer lease times",
+   "Hidden SSIDs",
+   "Static MACs"
+  ],
+  "ex": "Signatures expose forged records."
+ },
+ {
+  "q": "A security engineer defends laptops on public Wi-Fi from DNS spoofing.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "Encrypted DNS",
+   "Always-on VPN"
+  ],
+  "wrong": [
+   "Plain DNS to any server",
+   "Disable TLS",
+   "Shared PSK"
+  ],
+  "ex": "Encryption and tunneling protect queries."
+ },
+ {
+  "q": "Users on a hotel network report login pages that look slightly wrong for familiar sites.\nWhich attack is MOST likely?",
+  "correct": [
+   "Someone on the hotel network is answering guests' DNS queries with forged replies."
+  ],
+  "wrong": [
+   "Another guest is double-tagging frames to hop into the hotel's VLAN.",
+   "The hotel's switch is flooding frames because of a full CAM table.",
+   "The hotel's DHCP server is assigning addresses that conflict."
+  ],
+  "ex": "Fake answers send users to look-alike sites."
+ },
+ {
+  "q": "Which of the following tool can be used to perform DNS spoofing?",
+  "correct": [
+   "dnsspoof or Ettercap"
+  ],
+  "wrong": [
+   "The traceroute tool",
+   "The iperf tool",
+   "The netstat tool"
+  ],
+  "ex": "These tools forge DNS replies."
+ },
+ {
+  "q": "An attacker sets up a rogue DHCP server that hands out the attacker's IP as the DNS server.\nWhich attack enables DNS spoofing here?",
+  "correct": [
+   "Rogue DHCP"
+  ],
+  "wrong": [
+   "MAC flooding",
+   "Smurf",
+   "SYN flood"
+  ],
+  "ex": "Clients then use the attacker's resolver."
+ },
+ {
+  "q": "Which of the following switch feature prevents rogue DHCP from assigning malicious DNS servers?",
+  "correct": [
+   "DHCP snooping"
+  ],
+  "wrong": [
+   "STP PortFast",
+   "LACP bundling",
+   "VTP pruning"
+  ],
+  "ex": "Snooping blocks DHCP offers from untrusted ports."
+ },
+ {
+  "q": "An analyst lists ways attackers manipulate name resolution.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "Rogue DHCP DNS",
+   "Hosts file edits"
+  ],
+  "wrong": [
+   "STP root bridge change",
+   "LACP port bundling",
+   "Switch PoE budgets"
+  ],
+  "ex": "Both redirect DNS for victims."
+ },
+ {
+  "q": "Malware modifies the hosts file to map a banking domain to an attacker's server.\nWhich type of attack is this?",
+  "correct": [
+   "Local DNS spoofing"
+  ],
+  "wrong": [
+   "DNS amplification attack",
+   "VLAN hopping attack",
+   "ARP flooding attack"
+  ],
+  "ex": "Hosts file entries override DNS."
+ },
+ {
+  "q": "Which of the following would a browser show if spoofed DNS leads to a site without the real certificate?",
+  "correct": [
+   "Certificate warning"
+  ],
+  "wrong": [
+   "A faster page load",
+   "A green success page",
+   "A DHCP error message"
+  ],
+  "ex": "The impostor can't present a valid cert."
+ },
+ {
+  "q": "A spoofed DNS answer redirects users to an HTTPS site with a valid certificate for a look-alike domain.\nWhich user training point is MOST relevant?",
+  "correct": [
+   "Check the exact domain name in the address bar before logging in."
+  ],
+  "wrong": [
+   "Look for the padlock icon, since it proves the site is genuine.",
+   "Clear the browser cache after every login to stay protected.",
+   "Use a longer password so a fake site cannot capture it."
+  ],
+  "ex": "Typosquatted domains can have valid certs."
+ },
+ {
+  "q": "Which of the following BEST describes typosquatting?",
+  "correct": [
+   "Look-alike domain names"
+  ],
+  "wrong": [
+   "Flooding a DNS resolver",
+   "Spoofing ARP replies",
+   "Hiding wireless SSIDs"
+  ],
+  "ex": "Attackers register misspelled domains."
+ },
+ {
+  "q": "A company protects its brand domain from spoofing abuse.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Buy look-alikes",
+   "Monitor new domains"
+  ],
+  "wrong": [
+   "Disable DNSSEC signing",
+   "Use HTTP only on site",
+   "Open DNS recursion"
+  ],
+  "ex": "Defensive registration and monitoring reduce abuse."
+ },
+ {
+  "q": "An IDS flags multiple DNS responses for the same query ID, one from the real resolver and one from a local host.\nWhich is MOST likely occurring?",
+  "correct": [
+   "DNS spoofing attempt"
+  ],
+  "wrong": [
+   "Normal load balancing",
+   "DHCP renewal",
+   "STP change"
+  ],
+  "ex": "A local host racing replies indicates spoofing."
+ },
+ {
+  "q": "Which of the following is MOST likely the goal of DNS spoofing?",
+  "correct": [
+   "Redirect victims"
+  ],
+  "wrong": [
+   "Speed up lookups",
+   "Increase TTLs",
+   "Sign zones"
+  ],
+  "ex": "Misdirection enables phishing or malware."
+ },
+ {
+  "q": "A company forces all clients to use internal resolvers with DNSSEC validation and blocks UDP/TCP 53 outbound.\nWhich risk does this reduce?",
+  "correct": [
+   "The risk of clients receiving forged answers from rogue DNS servers."
+  ],
+  "wrong": [
+   "The risk of devices being stolen from the office.",
+   "The risk of switch ports overheating in the closet.",
+   "The risk of users clicking links in phishing emails."
+  ],
+  "ex": "Controlled, validating resolvers reduce spoofing."
+ },
+ {
+  "q": "Which of the following port is blocked to prevent clients using unauthorized external DNS?",
+  "correct": [
+   "53 outbound"
+  ],
+  "wrong": [
+   "80 inbound",
+   "22 inbound",
+   "3389 inbound"
+  ],
+  "ex": "Blocking egress DNS forces internal resolver use."
+ },
+ {
+  "q": "A student lists DNS security technologies.\nWhich encrypt DNS traffic? (Choose two.)",
+  "correct": [
+   "DNS over HTTPS",
+   "DNS over TLS"
+  ],
+  "wrong": [
+   "DNSSEC record signing",
+   "DHCP snooping on switches",
+   "IPv6 RA Guard"
+  ],
+  "ex": "DoH and DoT encrypt; DNSSEC signs."
+ },
+ {
+  "q": "An organization deploys DoH on all browsers but doesn't validate DNSSEC.\nWhich statement is TRUE?",
+  "correct": [
+   "Queries are private in transit, but answers are not verified as authentic."
+  ],
+  "wrong": [
+   "All DNS threats are eliminated because the queries are encrypted.",
+   "Answers are signed by the zone owner, but queries are sent in clear text.",
+   "DoH requires DNSSEC, so validation happens automatically on clients."
+  ],
+  "ex": "Encryption protects transit, not authenticity at the source."
+ },
+ {
+  "q": "Which of the following CIA element is MOST affected by DNS spoofing?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Power",
+   "Cooling",
+   "Licensing"
+  ],
+  "ex": "Spoofed answers are tampered data."
+ },
+ {
+  "q": "Users on the corporate LAN are redirected only when connected to one specific switch.\nWhich is the MOST likely location of the attacker?",
+  "correct": [
+   "Same switch/VLAN"
+  ],
+  "wrong": [
+   "Different continent",
+   "Public root server",
+   "Registrar office"
+  ],
+  "ex": "Local on-path spoofing requires proximity."
+ },
+ {
+  "q": "Which of the following BEST describes \"DNS rebinding\"?",
+  "correct": [
+   "Switch to internal IP"
+  ],
+  "wrong": [
+   "DNS cache flushed early",
+   "DNS zone signed with new key",
+   "DNS replaced by hosts file"
+  ],
+  "ex": "Rebinding tricks browsers into accessing internal hosts."
+ },
+ {
+  "q": "A malicious site's DNS record first points to the attacker's server, then quickly to 192.168.1.1, letting scripts reach the victim's router.\nWhich attack is this?",
+  "correct": [
+   "DNS rebinding"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "ARP flooding",
+   "DHCP starvation"
+  ],
+  "ex": "Changing answers bypasses same-origin protections."
+ },
+ {
+  "q": "An engineer mitigates DNS rebinding.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Filter private answers",
+   "Auth on device UIs"
+  ],
+  "wrong": [
+   "Disable HTTPS on devices",
+   "Open admin ports to all",
+   "Lower TTLs even further"
+  ],
+  "ex": "Filter rebinding responses and protect interfaces."
+ },
+ {
+  "q": "Which of the following DNS answer TTL behavior is typical of rebinding attacks?",
+  "correct": [
+   "Very low TTL"
+  ],
+  "wrong": [
+   "Very high TTL",
+   "No TTL at all",
+   "Negative TTL"
+  ],
+  "ex": "Short TTLs let the answer change quickly."
+ },
+ {
+  "q": "A security analyst wants to detect DNS spoofing on a LAN segment.\nWhich tool is BEST?",
+  "correct": [
+   "IDS on DNS"
+  ],
+  "wrong": [
+   "A copper cable tester",
+   "An optical light meter",
+   "A Wi-Fi heat map tool"
+  ],
+  "ex": "IDS rules detect suspicious DNS responses."
+ },
+ {
+  "q": "Which of the following is MOST likely a sign of DNS spoofing in a capture?",
+  "correct": [
+   "Unexpected source"
+  ],
+  "wrong": [
+   "A normal resolver reply",
+   "A DHCP ACK message",
+   "An ARP request frame"
+  ],
+  "ex": "Replies from unexpected hosts are suspicious."
+ },
+ {
+  "q": "A user's laptop shows its DNS server as 10.0.0.66, but the company's resolver is 10.0.0.53.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Rogue DHCP"
+  ],
+  "wrong": [
+   "Normal configuration",
+   "NTP clock drift",
+   "A spanning tree change"
+  ],
+  "ex": "A wrong DNS server indicates tampering."
+ },
+ {
+  "q": "Which of the following is the BEST response when a rogue DNS server is found on the LAN?",
+  "correct": [
+   "Isolate the rogue server, remove it, and find how it was connected."
+  ],
+  "wrong": [
+   "Add the rogue server to the DHCP options so clients use it.",
+   "Leave the server in place and monitor it for several weeks.",
+   "Reboot the core switch to clear the rogue server's entries."
+  ],
+  "ex": "Remove the malicious service."
+ },
+ {
+  "q": "A SOC builds DNS spoofing detections.\nWhich data sources help? (Choose two.)",
+  "correct": [
+   "DNS query logs",
+   "DHCP logs"
+  ],
+  "wrong": [
+   "Rack temperature",
+   "PDU load",
+   "Fiber light levels"
+  ],
+  "ex": "DNS and DHCP logs reveal anomalies."
+ },
+ {
+  "q": "An attacker spoofs DNS for an internal update server, causing clients to download malware.\nWhich control would BEST prevent malicious updates?",
+  "correct": [
+   "Signed updates"
+  ],
+  "wrong": [
+   "Longer TTLs",
+   "Larger DHCP pool",
+   "Hidden SSID"
+  ],
+  "ex": "Code signing validates update integrity."
+ },
+ {
+  "q": "Which of the following describes \"split-horizon\" DNS relative to spoofing?",
+  "correct": [
+   "Legit configuration"
+  ],
+  "wrong": [
+   "A DNS spoofing tool",
+   "A cache poisoning tool",
+   "An ARP inspection feature"
+  ],
+  "ex": "Split-horizon intentionally gives different answers by source."
+ },
+ {
+  "q": "A technician sees different answers for intranet.company.com internally and externally, and suspects spoofing.\nWhich should be checked FIRST?",
+  "correct": [
+   "Check whether split-horizon DNS is configured to give different answers."
+  ],
+  "wrong": [
+   "Check the rack temperature in the server room first.",
+   "Check the DHCP lease time on the technician's laptop.",
+   "Check whether the switch uplinks are running at full duplex."
+  ],
+  "ex": "Different answers may be by design."
+ },
+ {
+  "q": "Which of the following BEST protects DNS on Wi-Fi from nearby attackers?",
+  "correct": [
+   "WPA3 + DoH"
+  ],
+  "wrong": [
+   "An open Wi-Fi network",
+   "WEP encryption",
+   "A hidden SSID only"
+  ],
+  "ex": "Encrypted Wi-Fi and DNS protect queries."
+ },
+ {
+  "q": "A company writes a DNS security policy.\nWhich items belong in it? (Choose two.)",
+  "correct": [
+   "Approved resolvers",
+   "DNSSEC validation"
+  ],
+  "wrong": [
+   "Open recursion for all",
+   "Any DNS server on clients",
+   "No DNS query logging"
+  ],
+  "ex": "Control resolvers and validate answers."
+ },
+ {
+  "q": "An attacker spoofs responses for a domain that uses DNSSEC, and the client's resolver validates.\nWhich result is MOST likely?",
+  "correct": [
+   "Forged answer rejected"
+  ],
+  "wrong": [
+   "Forged answer accepted",
+   "Resolver crashes",
+   "DHCP fails"
+  ],
+  "ex": "Validation detects invalid signatures."
+ },
+ {
+  "q": "Which of the following describes DNS spoofing's place in the attack chain?",
+  "correct": [
+   "Redirection"
+  ],
+  "wrong": [
+   "The final payload stage",
+   "A physical entry step",
+   "A power attack stage"
+  ],
+  "ex": "It redirects victims toward attacker infrastructure."
+ },
+ {
+  "q": "A remote worker's home router was compromised and now hands out a malicious DNS server.\nWhich control BEST protects company traffic?",
+  "correct": [
+   "Always-on VPN"
+  ],
+  "wrong": [
+   "Shorter leases",
+   "Hidden SSID",
+   "Static MAC"
+  ],
+  "ex": "VPN tunnels DNS to corporate resolvers."
+ },
+ {
+  "q": "Which of the following BEST describes \"DNS tunneling\" compared to spoofing?",
+  "correct": [
+   "DNS exfiltration"
+  ],
+  "wrong": [
+   "Forged DNS replies",
+   "An early cache flush",
+   "DNSSEC zone signing"
+  ],
+  "ex": "Tunneling hides data in DNS queries."
+ },
+ {
+  "q": "An analyst distinguishes DNS attacks.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Spoofing – forged reply",
+   "Tunneling – exfiltration"
+  ],
+  "wrong": [
+   "Amplification – forged cache",
+   "Spoofing – flooding",
+   "Tunneling – ARP"
+  ],
+  "ex": "Each attack has a different purpose."
+ },
+ {
+  "q": "A firewall sees very long, random subdomain queries to one domain from a single host.\nWhich is MOST likely?",
+  "correct": [
+   "A host is using DNS tunneling to exfiltrate data to that domain."
+  ],
+  "wrong": [
+   "A host is the victim of a DNS spoofing attack on the LAN.",
+   "The resolver is performing normal DNSSEC validation lookups.",
+   "The domain's TTL is too low, causing repeated lookups."
+  ],
+  "ex": "Encoded data appears in long query names."
+ },
+ {
+  "q": "Which of the following is MOST likely affected first by DNS spoofing on a client?",
+  "correct": [
+   "Name resolution"
+  ],
+  "wrong": [
+   "The physical link",
+   "The power supply",
+   "The cable length"
+  ],
+  "ex": "The client receives wrong IPs."
+ },
+ {
+  "q": "An attacker spoofs DNS for a SaaS login page, but users have MFA with phishing-resistant keys.\nWhich outcome is MOST likely?",
+  "correct": [
+   "Login theft fails"
+  ],
+  "wrong": [
+   "MFA bypassed",
+   "Passwords irrelevant",
+   "DNS fixed"
+  ],
+  "ex": "FIDO2 keys bind to the real domain."
+ },
+ {
+  "q": "Which of the following MFA type resists phishing from spoofed sites?",
+  "correct": [
+   "FIDO2 security key"
+  ],
+  "wrong": [
+   "SMS code",
+   "Email code",
+   "Security questions"
+  ],
+  "ex": "FIDO2 checks the site origin."
+ },
+ {
+  "q": "Which of the following BEST summarizes DNS spoofing?",
+  "correct": [
+   "Fake DNS replies"
+  ],
+  "wrong": [
+   "Fake ARP replies",
+   "Fake DHCP offers",
+   "Fake BPDUs"
+  ],
+  "ex": "The attacker supplies false DNS answers."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A technician must find which unlabeled patch panel port a wall jack connects to.\nWhich tool is BEST?",
+  "correct": [
+   "Toner and probe"
+  ],
+  "wrong": [
+   "Protocol analyzer app",
+   "Optical power meter",
+   "Wi-Fi analyzer app"
+  ],
+  "ex": "The toner signal is traced with the probe."
+ },
+ {
+  "q": "Which of the following BEST describes a toner probe?",
+  "correct": [
+   "Traces copper cable runs"
+  ],
+  "wrong": [
+   "Measures fiber light loss",
+   "Decodes captured packets",
+   "Scans Wi-Fi channels"
+  ],
+  "ex": "The tone generator and probe identify a cable."
+ },
+ {
+  "q": "A newly terminated Cat 6 cable does not work, and the technician wants to check for miswired pairs.\nWhich tool should the technician use?",
+  "correct": [
+   "Cable tester"
+  ],
+  "wrong": [
+   "Wi-Fi analyzer",
+   "Toner probe",
+   "Light meter"
+  ],
+  "ex": "Cable testers check wire maps."
+ },
+ {
+  "q": "Which of the following can a basic cable tester detect?",
+  "correct": [
+   "Opens and miswires"
+  ],
+  "wrong": [
+   "Packet loss rates",
+   "DNS failures",
+   "Wi-Fi channel overlap"
+  ],
+  "ex": "Basic testers verify continuity and pin mapping."
+ },
+ {
+  "q": "A technician tests a copper cable run.\nWhich faults can a cable tester identify? (Choose two.)",
+  "correct": [
+   "Split pairs",
+   "Shorts"
+  ],
+  "wrong": [
+   "Wrong DNS server",
+   "Channel overlap",
+   "Expired DHCP lease"
+  ],
+  "ex": "Wiring faults are physical-layer issues."
+ },
+ {
+  "q": "Which of the following tools certifies that a cable meets Cat 6 performance standards?",
+  "correct": [
+   "Cable certifier"
+  ],
+  "wrong": [
+   "Continuity tester",
+   "Toner probe",
+   "Wi-Fi analyzer"
+  ],
+  "ex": "Certifiers test NEXT, attenuation, and more."
+ },
+ {
+  "q": "A contractor must provide proof that new cable runs meet Cat 6a specifications.\nWhich tool is REQUIRED?",
+  "correct": [
+   "Cable certifier"
+  ],
+  "wrong": [
+   "Toner probe",
+   "Wi-Fi analyzer",
+   "Punch-down tool"
+  ],
+  "ex": "Certification reports prove compliance."
+ },
+ {
+  "q": "Which of the following devices copies traffic from a link for monitoring without affecting it?",
+  "correct": [
+   "Network tap"
+  ],
+  "wrong": [
+   "Toner probe kit",
+   "Cable crimper tool",
+   "Punch-down tool"
+  ],
+  "ex": "A tap passively copies traffic."
+ },
+ {
+  "q": "An IDS must receive a complete, unaltered copy of traffic on a critical link, even under heavy load.\nWhich is the BEST choice?",
+  "correct": [
+   "Passive tap"
+  ],
+  "wrong": [
+   "Basic SPAN port",
+   "Toner and probe",
+   "Loopback plug"
+  ],
+  "ex": "Taps don't drop frames like oversubscribed SPANs can."
+ },
+ {
+  "q": "A team compares a network tap and port mirroring.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Taps copy all frames",
+   "SPAN needs switch config"
+  ],
+  "wrong": [
+   "Taps require DNS servers",
+   "SPAN is a cable category",
+   "Taps assign IP addresses"
+  ],
+  "ex": "Taps are hardware; SPAN is a switch feature."
+ },
+ {
+  "q": "Which of the following tools shows nearby Wi-Fi networks, channels, and signal strength?",
+  "correct": [
+   "Wi-Fi analyzer"
+  ],
+  "wrong": [
+   "Cable certifier",
+   "Toner probe",
+   "Loopback plug"
+  ],
+  "ex": "Wi-Fi analyzers survey the RF environment."
+ },
+ {
+  "q": "Users report slow Wi-Fi, and the technician suspects neighboring networks on the same channel.\nWhich tool is BEST?",
+  "correct": [
+   "A Wi-Fi analyzer to view nearby networks and their channels."
+  ],
+  "wrong": [
+   "A cable tester to check the AP's patch cord.",
+   "A toner and probe to trace the AP's cable run.",
+   "A loopback plug to test the AP's Ethernet port."
+  ],
+  "ex": "It shows overlapping networks."
+ },
+ {
+  "q": "Which of the following tools shines visible red light into fiber to find breaks?",
+  "correct": [
+   "Visual fault locator"
+  ],
+  "wrong": [
+   "Optical time-domain reflectometer only",
+   "Toner and probe kit",
+   "Copper cable tester"
+  ],
+  "ex": "A VFL makes breaks and sharp bends glow."
+ },
+ {
+  "q": "A short fiber patch cord fails, and the technician wants to quickly find a break or sharp bend.\nWhich tool is BEST?",
+  "correct": [
+   "Visual fault locator"
+  ],
+  "wrong": [
+   "Wi-Fi analyzer app",
+   "Toner and probe kit",
+   "Copper wire-map tester"
+  ],
+  "ex": "Red light leaks at the fault."
+ },
+ {
+  "q": "Which of the following tools measures the distance to a break on a long fiber run?",
+  "correct": [
+   "OTDR"
+  ],
+  "wrong": [
+   "Toner and probe kit",
+   "Wi-Fi analyzer app",
+   "Loopback plug adapter"
+  ],
+  "ex": "An OTDR uses reflected light timing."
+ },
+ {
+  "q": "A technician troubleshoots a fiber link.\nWhich tools are appropriate? (Choose two.)",
+  "correct": [
+   "Visual fault locator",
+   "Optical power meter"
+  ],
+  "wrong": [
+   "Toner and probe kit",
+   "Copper wire-map tester",
+   "RJ45 crimper tool kit"
+  ],
+  "ex": "Fiber needs light-based tools."
+ },
+ {
+  "q": "Which of the following tools measures fiber signal strength in dBm?",
+  "correct": [
+   "Optical power meter"
+  ],
+  "wrong": [
+   "Copper wire-map tester",
+   "Toner and probe kit",
+   "Punch-down tool"
+  ],
+  "ex": "It measures received light power."
+ },
+ {
+  "q": "An SFP link shows errors, and the technician suspects too much light loss.\nWhich tool should be used?",
+  "correct": [
+   "Optical power meter"
+  ],
+  "wrong": [
+   "Toner and probe kit",
+   "Wi-Fi analyzer app",
+   "Copper cable tester"
+  ],
+  "ex": "Measure received power against specs."
+ },
+ {
+  "q": "Which of the following tool tests whether a switch port can send and receive by looping its signals back?",
+  "correct": [
+   "Loopback plug"
+  ],
+  "wrong": [
+   "Toner and probe kit",
+   "Wi-Fi analyzer app",
+   "Optical power meter"
+  ],
+  "ex": "The plug returns transmit to receive."
+ },
+ {
+  "q": "A technician needs to confirm that a NIC port itself works without a network attached.\nWhich tool is BEST?",
+  "correct": [
+   "A loopback plug to test the NIC port without a network."
+  ],
+  "wrong": [
+   "A Wi-Fi analyzer app to scan the NIC's wireless signal.",
+   "A toner and probe kit to trace the NIC's cable.",
+   "A punch-down tool to reterminate the NIC's patch panel."
+  ],
+  "ex": "Loopback tests the port's hardware."
+ },
+ {
+  "q": "A student matches hardware tools to tasks.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Toner – trace cable",
+   "VFL – fiber break"
+  ],
+  "wrong": [
+   "Tap – DNS lookup",
+   "Toner – Wi-Fi survey",
+   "VFL – copper short"
+  ],
+  "ex": "Each tool fits a physical-layer task."
+ },
+ {
+  "q": "Which of the following tool measures NEXT and attenuation on copper links?",
+  "correct": [
+   "Cable certifier"
+  ],
+  "wrong": [
+   "Toner and probe kit",
+   "Visual fault locator",
+   "Loopback plug adapter"
+  ],
+  "ex": "Certifiers measure performance parameters."
+ },
+ {
+  "q": "A cable passes a basic continuity test but fails at gigabit speeds.\nWhich tool should the technician use NEXT?",
+  "correct": [
+   "Test the cable with a certifier to measure its performance at speed."
+  ],
+  "wrong": [
+   "Trace the cable with a toner and probe kit.",
+   "Scan nearby networks with a Wi-Fi analyzer app.",
+   "Re-crimp both ends without testing the cable first."
+  ],
+  "ex": "Performance problems need certification-level testing."
+ },
+ {
+  "q": "Which of the following BEST describes a TDR?",
+  "correct": [
+   "Locates copper faults"
+  ],
+  "wrong": [
+   "Finds Wi-Fi channel usage",
+   "Decodes captured packets",
+   "Measures fiber light power"
+  ],
+  "ex": "A time-domain reflectometer locates copper faults."
+ },
+ {
+  "q": "A long copper run fails, and the technician needs to know how far from the panel the cable is damaged.\nWhich tool is BEST?",
+  "correct": [
+   "TDR"
+  ],
+  "wrong": [
+   "Wi-Fi analyzer app",
+   "Toner and probe kit",
+   "Loopback plug adapter"
+  ],
+  "ex": "TDR measures distance to the fault."
+ },
+ {
+  "q": "Which of the following tools is used to terminate cable onto a patch panel?",
+  "correct": [
+   "Punch-down tool"
+  ],
+  "wrong": [
+   "Visual fault locator",
+   "Wi-Fi analyzer app",
+   "Optical power meter"
+  ],
+  "ex": "Punch-down tools seat wires in IDC blocks."
+ },
+ {
+  "q": "Which of the following tools attaches RJ45 connectors to cable?",
+  "correct": [
+   "Crimper"
+  ],
+  "wrong": [
+   "Toner and probe kit",
+   "Wi-Fi analyzer app",
+   "Visual fault locator"
+  ],
+  "ex": "Crimpers press connectors onto cable."
+ },
+ {
+  "q": "A technician installs a new cable run.\nWhich tools are used to build it? (Choose two.)",
+  "correct": [
+   "Punch-down tool",
+   "Cable stripper"
+  ],
+  "wrong": [
+   "Wi-Fi analyzer app",
+   "Protocol analyzer",
+   "Optical power meter"
+  ],
+  "ex": "Termination tools prepare and seat wires."
+ },
+ {
+  "q": "A Wi-Fi analyzer shows strong signal but low SNR in one area.\nWhich is the MOST likely cause?",
+  "correct": [
+   "RF interference is raising the noise floor in that area."
+  ],
+  "wrong": [
+   "A crimped connector is failing on the AP's cable.",
+   "The AP's DHCP scope has run out of addresses.",
+   "A DNS server is slowing the clients in that area."
+  ],
+  "ex": "High noise lowers SNR."
+ },
+ {
+  "q": "Which of the following tools identifies non-Wi-Fi interference such as microwaves?",
+  "correct": [
+   "Spectrum analyzer"
+  ],
+  "wrong": [
+   "Basic cable tester",
+   "Toner and probe kit",
+   "Loopback plug adapter"
+  ],
+  "ex": "Spectrum analyzers see all RF energy."
+ },
+ {
+  "q": "A cable tester shows pins 1 and 2 on one end connected to pins 3 and 6 on the other.\nWhich is the MOST likely situation?",
+  "correct": [
+   "Crossover cable"
+  ],
+  "wrong": [
+   "Straight-through cable",
+   "Fiber patch cord",
+   "Shielded cable fault"
+  ],
+  "ex": "A crossover swaps pairs 1/2 and 3/6."
+ },
+ {
+  "q": "Which of the following BEST describes a split pair?",
+  "correct": [
+   "Wires from different pairs"
+  ],
+  "wrong": [
+   "A fully cut conductor wire",
+   "A short between all wires",
+   "Correct straight-through wiring"
+  ],
+  "ex": "Continuity passes but twist is broken."
+ },
+ {
+  "q": "A cable passes a continuity-only test but has high crosstalk at speed.\nWhich fault is MOST likely?",
+  "correct": [
+   "A split pair is passing continuity but causing crosstalk at speed."
+  ],
+  "wrong": [
+   "An open conductor is breaking the circuit on one wire.",
+   "A short between two wires is grounding the signal.",
+   "A reversed pair is swapping the transmit and receive wires."
+  ],
+  "ex": "Split pairs pass continuity but fail NEXT."
+ },
+ {
+  "q": "A technician monitors traffic between a firewall and router.\nWhich methods can provide a copy of traffic? (Choose two.)",
+  "correct": [
+   "Network tap",
+   "Port mirroring"
+  ],
+  "wrong": [
+   "Toner probe kit",
+   "Visual fault locator",
+   "Punch-down tool"
+  ],
+  "ex": "Taps and SPAN feed analyzers."
+ },
+ {
+  "q": "Which of the following is a disadvantage of SPAN compared to a tap?",
+  "correct": [
+   "May drop frames"
+  ],
+  "wrong": [
+   "Requires a new cable run",
+   "Cannot be configured",
+   "Only works on fiber"
+  ],
+  "ex": "Oversubscribed SPAN can drop traffic."
+ },
+ {
+  "q": "A Wi-Fi analyzer shows a neighbor AP on channel 3 near APs on channels 1 and 6.\nWhich is the BEST recommendation?",
+  "correct": [
+   "Ask neighbor to use 1/6/11"
+  ],
+  "wrong": [
+   "Move all APs to channel 3",
+   "Disable 2.4 GHz everywhere",
+   "Raise AP power to maximum"
+  ],
+  "ex": "Non-overlapping channels reduce interference."
+ },
+ {
+  "q": "Which of the following tools could help locate a rogue AP physically?",
+  "correct": [
+   "Wi-Fi analyzer"
+  ],
+  "wrong": [
+   "Basic cable tester",
+   "Punch-down tool",
+   "Loopback plug adapter"
+  ],
+  "ex": "Signal strength guides you toward the source."
+ },
+ {
+  "q": "A technician uses a VFL on a fiber patch cord, and red light glows brightly at a connector.\nWhich is the MOST likely issue?",
+  "correct": [
+   "Bad connector"
+  ],
+  "wrong": [
+   "Perfect connection",
+   "Copper short circuit",
+   "DNS server failure"
+  ],
+  "ex": "Light leaking indicates a fault."
+ },
+ {
+  "q": "Which of the following tool is used to clean fiber connectors?",
+  "correct": [
+   "Fiber cleaning kit"
+  ],
+  "wrong": [
+   "Toner and probe kit",
+   "Copper cable tester",
+   "Loopback plug adapter"
+  ],
+  "ex": "Dirty connectors cause loss."
+ },
+ {
+  "q": "A fiber link has high loss.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Clean connectors",
+   "Measure with power meter"
+  ],
+  "wrong": [
+   "Use a toner and probe",
+   "Crimp new RJ45 connectors",
+   "Run a Wi-Fi site survey"
+  ],
+  "ex": "Clean and measure fiber."
+ },
+ {
+  "q": "A technician must find a specific cable in a bundle of 48 unlabeled cables in the ceiling.\nWhich tool is BEST?",
+  "correct": [
+   "Toner and probe"
+  ],
+  "wrong": [
+   "Optical power meter",
+   "Wi-Fi analyzer app",
+   "Protocol analyzer app"
+  ],
+  "ex": "The probe detects the tone on the right cable."
+ },
+ {
+  "q": "Which of the following tools would BEST verify PoE voltage on a port?",
+  "correct": [
+   "PoE tester"
+  ],
+  "wrong": [
+   "Toner and probe kit",
+   "Visual fault locator",
+   "Wi-Fi analyzer app"
+  ],
+  "ex": "PoE testers confirm power delivery."
+ },
+ {
+  "q": "A camera won't power on, and the technician wants to confirm the switch port supplies PoE.\nWhich tool is BEST?",
+  "correct": [
+   "Use a PoE tester to confirm the switch port supplies power."
+  ],
+  "wrong": [
+   "Use a visual fault locator on the camera's copper cable.",
+   "Use a toner and probe to trace the camera's cable.",
+   "Use a Wi-Fi analyzer to check the camera's signal."
+  ],
+  "ex": "Test power at the port."
+ },
+ {
+  "q": "Which of the following tools is a multimeter useful for in networking?",
+  "correct": [
+   "Voltage/continuity checks"
+  ],
+  "wrong": [
+   "Wi-Fi channel surveys",
+   "Packet decoding and analysis",
+   "DNS lookup testing"
+  ],
+  "ex": "Multimeters measure electrical values."
+ },
+ {
+  "q": "A student lists physical-layer test tools.\nWhich are hardware tools? (Choose two.)",
+  "correct": [
+   "Cable tester",
+   "Visual fault locator"
+  ],
+  "wrong": [
+   "nslookup query tool",
+   "netstat output listing",
+   "dig command-line tool"
+  ],
+  "ex": "Software commands aren't hardware tools."
+ },
+ {
+  "q": "After a renovation, several cables fail. The technician wants a printed report for each run showing pass/fail.\nWhich tool is BEST?",
+  "correct": [
+   "A cable certifier, which produces a printed report for each run."
+  ],
+  "wrong": [
+   "A toner and probe kit, which traces each cable's path.",
+   "A Wi-Fi analyzer, which maps signal across the floor.",
+   "A punch-down tool, which reterminates every damaged run."
+  ],
+  "ex": "Certifiers produce reports."
+ },
+ {
+  "q": "Which of the following BEST describes a loopback adapter's use?",
+  "correct": [
+   "Tests port hardware"
+  ],
+  "wrong": [
+   "Measures Wi-Fi signal",
+   "Locates cable faults",
+   "Decodes packets"
+  ],
+  "ex": "Signals return to the same port."
+ },
+ {
+  "q": "A technician uses a tap but the analyzer sees only one direction of traffic.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Only one tap output used"
+  ],
+  "wrong": [
+   "DNS server misconfigured",
+   "Wrong SSID selected",
+   "Expired DHCP lease"
+  ],
+  "ex": "Full-duplex taps output each direction separately."
+ },
+ {
+  "q": "Which of the following BEST summarizes hardware tools?",
+  "correct": [
+   "Test physical media/signals"
+  ],
+  "wrong": [
+   "Test DNS name resolution",
+   "Configure routing protocols",
+   "Edit firewall rules"
+  ],
+  "ex": "Hardware tools work at Layer 1."
+ },
+ {
+  "q": "Which of the following tools is BEST for verifying correct pinout after crimping a patch cable?",
+  "correct": [
+   "Cable tester"
+  ],
+  "wrong": [
+   "Wi-Fi analyzer app",
+   "Optical power meter",
+   "Spectrum analyzer"
+  ],
+  "ex": "Wire map checks pinout."
+ }
+]

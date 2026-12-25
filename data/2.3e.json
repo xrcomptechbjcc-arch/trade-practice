@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following encryption protocols does WPA2 use?",
+  "correct": [
+   "AES-CCMP"
+  ],
+  "wrong": [
+   "RC4-WEP",
+   "TKIP-RC4",
+   "DES-56"
+  ],
+  "ex": "WPA2 mandates AES in CCMP mode."
+ },
+ {
+  "q": "Which of the following does WPA3-Personal use instead of a pre-shared key handshake?",
+  "correct": [
+   "SAE"
+  ],
+  "wrong": [
+   "TKIP",
+   "Open auth",
+   "WEP shared key"
+  ],
+  "ex": "Simultaneous Authentication of Equals resists offline dictionary attacks."
+ },
+ {
+  "q": "Which of the following is a key security improvement of WPA3-Personal over WPA2-Personal?",
+  "correct": [
+   "Resists offline guessing"
+  ],
+  "wrong": [
+   "Uses RC4 for speed",
+   "Removes all passwords",
+   "Disables guest encryption"
+  ],
+  "ex": "SAE prevents capturing a handshake for offline password cracking."
+ },
+ {
+  "q": "An attacker captured a WPA2-Personal four-way handshake and is cracking it offline with a wordlist.\nWhich of the following would BEST prevent this attack?",
+  "correct": [
+   "Migrate to WPA3-SAE"
+  ],
+  "wrong": [
+   "Hide the SSID",
+   "Use MAC filtering",
+   "Shorten DHCP leases"
+  ],
+  "ex": "SAE removes the offline dictionary attack vector."
+ },
+ {
+  "q": "A security engineer compares WPA2 and WPA3.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "WPA3 adds forward secrecy",
+   "WPA2 uses AES-CCMP"
+  ],
+  "wrong": [
+   "WPA3 uses TKIP for encryption",
+   "WPA2 uses SAE for handshakes",
+   "WPA3 allows WEP fallback"
+  ],
+  "ex": "WPA3 adds forward secrecy via SAE; WPA2 uses CCMP."
+ },
+ {
+  "q": "Which of the following statements about WEP is TRUE?",
+  "correct": [
+   "WEP uses weak RC4 keys and can be cracked in minutes."
+  ],
+  "wrong": [
+   "WEP is the strongest option and is required for 6 GHz networks.",
+   "WEP uses AES-GCMP and is approved for classified networks.",
+   "WEP replaced WPA3 as the newest Wi-Fi security standard."
+  ],
+  "ex": "WEP's RC4 implementation is broken."
+ },
+ {
+  "q": "Which of the following is the encryption method used by WPA3-Enterprise 192-bit mode?",
+  "correct": [
+   "GCMP-256"
+  ],
+  "wrong": [
+   "RC4-40",
+   "TKIP-128",
+   "DES-56"
+  ],
+  "ex": "WPA3-Enterprise 192-bit uses stronger suites such as GCMP-256."
+ },
+ {
+  "q": "An organization still has an SSID configured for WPA/TKIP for old scanners.\nWhich of the following is the BEST recommendation?",
+  "correct": [
+   "Replace those scanners or isolate them on a separate SSID."
+  ],
+  "wrong": [
+   "Keep TKIP for everyone",
+   "Switch everyone to WEP",
+   "Disable all encryption"
+  ],
+  "ex": "TKIP is deprecated; upgrade or segregate legacy devices."
+ },
+ {
+  "q": "Which of the following does WPA3 require for management frames?",
+  "correct": [
+   "Protected Management Frames"
+  ],
+  "wrong": [
+   "No management frames at all",
+   "WEP-protected management frames",
+   "Unencrypted beacons only"
+  ],
+  "ex": "PMF (802.11w) is mandatory in WPA3."
+ },
+ {
+  "q": "An attacker repeatedly sends deauthentication frames to kick users off a WPA2 network.\nWhich feature would MOST help prevent this?",
+  "correct": [
+   "PMF (802.11w)"
+  ],
+  "wrong": [
+   "Hidden SSID",
+   "Larger DHCP scope",
+   "2.4 GHz only"
+  ],
+  "ex": "Protected management frames block spoofed deauth frames."
+ },
+ {
+  "q": "Which of the following does \"WPA3 transition mode\" allow?",
+  "correct": [
+   "WPA2 and WPA3 clients"
+  ],
+  "wrong": [
+   "WEP and WPA2 clients",
+   "Open and WEP clients",
+   "Only WPA3 clients"
+  ],
+  "ex": "Transition mode supports both while migrating."
+ },
+ {
+  "q": "A company wants WPA3 but has some WPA2-only laptops.\nWhich of the following is the BEST interim setting?",
+  "correct": [
+   "Transition mode"
+  ],
+  "wrong": [
+   "WEP compatibility mode",
+   "Open network with no key",
+   "TKIP-only encryption"
+  ],
+  "ex": "Transition mode keeps older clients working."
+ },
+ {
+  "q": "A network technician hardens a home office Wi-Fi network.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "WPA3 or WPA2-AES",
+   "Long passphrase"
+  ],
+  "wrong": [
+   "WEP with a 128-bit key",
+   "WPS PIN mode enabled",
+   "Default admin password kept"
+  ],
+  "ex": "Strong protocol and passphrase protect the network."
+ },
+ {
+  "q": "Which of the following features should be disabled because its PIN can be brute-forced?",
+  "correct": [
+   "WPS PIN"
+  ],
+  "wrong": [
+   "WPA3 SAE",
+   "AES encryption",
+   "PMF"
+  ],
+  "ex": "WPS PIN mode is vulnerable."
+ },
+ {
+  "q": "Which of the following statements BEST describes OWE (Enhanced Open)?",
+  "correct": [
+   "It encrypts each client's traffic on an open network with no password."
+  ],
+  "wrong": [
+   "It uses WEP encryption with a shared key printed for guests.",
+   "It provides an open network with no encryption at all.",
+   "It uses WPA2 with TKIP so that older guests can connect."
+  ],
+  "ex": "Opportunistic Wireless Encryption encrypts open networks."
+ },
+ {
+  "q": "A coffee shop wants guest Wi-Fi without a password but with encryption between clients and the AP.\nWhich of the following is BEST?",
+  "correct": [
+   "Wi-Fi Enhanced Open (OWE)"
+  ],
+  "wrong": [
+   "Open with no encryption",
+   "WEP shared key",
+   "WPA2-PSK posted on a sign"
+  ],
+  "ex": "OWE encrypts without requiring a shared password."
+ },
+ {
+  "q": "Which of the following is MOST closely related to \"forward secrecy\" in Wi-Fi?",
+  "correct": [
+   "WPA3-SAE derives unique keys for each session."
+  ],
+  "wrong": [
+   "WEP reuses one static key for every session.",
+   "WPA-TKIP mixes a single shared key for all users.",
+   "Open networks protect traffic with per-user passwords."
+  ],
+  "ex": "Past sessions stay safe even if the password later leaks."
+ },
+ {
+  "q": "An employee's WPA2 passphrase is leaked. An attacker had previously recorded encrypted traffic.\nWhich of the following is TRUE with WPA2-Personal?",
+  "correct": [
+   "Old captured traffic is decryptable"
+  ],
+  "wrong": [
+   "Old traffic stays secure",
+   "Only new traffic is exposed",
+   "The handshake protects it"
+  ],
+  "ex": "WPA2-PSK lacks forward secrecy."
+ },
+ {
+  "q": "Which of the following does the WPA2 four-way handshake establish?",
+  "correct": [
+   "Fresh session encryption keys for the client and AP"
+  ],
+  "wrong": [
+   "Client IP addresses",
+   "Client VLAN tags",
+   "Client DNS servers"
+  ],
+  "ex": "It derives the pairwise transient key."
+ },
+ {
+  "q": "A student matches wireless security terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "WPA2 – CCMP",
+   "WPA3 – SAE"
+  ],
+  "wrong": [
+   "WEP – SAE",
+   "WPA2 – RC4 only",
+   "WPA3 – TKIP"
+  ],
+  "ex": "WPA2 uses CCMP; WPA3 uses SAE."
+ },
+ {
+  "q": "Which of the following is the MINIMUM recommended wireless security for business networks today?",
+  "correct": [
+   "WPA2 with AES encryption is the minimum for business use."
+  ],
+  "wrong": [
+   "WEP with 128-bit keys is acceptable for business use.",
+   "WPA with TKIP is acceptable for business use today.",
+   "An open network is acceptable if the SSID is hidden."
+  ],
+  "ex": "WPA2-AES at minimum, preferably WPA3."
+ },
+ {
+  "q": "An audit finds a legacy AP using WEP for a warehouse SSID.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Upgrade to WPA2/WPA3"
+  ],
+  "wrong": [
+   "Change the WEP key monthly",
+   "Hide the SSID",
+   "Add MAC filtering"
+  ],
+  "ex": "WEP must be replaced."
+ },
+ {
+  "q": "Which of the following encryption algorithm is used by TKIP?",
+  "correct": [
+   "RC4"
+  ],
+  "wrong": [
+   "AES",
+   "GCMP",
+   "ChaCha20"
+  ],
+  "ex": "TKIP wrapped RC4 to patch WEP."
+ },
+ {
+  "q": "Which of the following security protocols is required on 6 GHz Wi-Fi?",
+  "correct": [
+   "WPA3/OWE"
+  ],
+  "wrong": [
+   "WPA2 only",
+   "WEP",
+   "Open only"
+  ],
+  "ex": "6 GHz requires WPA3 or Enhanced Open."
+ },
+ {
+  "q": "A 6 GHz SSID won't broadcast after the admin sets it to WPA2-PSK.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Set the SSID to WPA3-SAE"
+  ],
+  "wrong": [
+   "Set WEP",
+   "Use TKIP",
+   "Use open"
+  ],
+  "ex": "6 GHz doesn't allow WPA2."
+ },
+ {
+  "q": "An admin troubleshoots clients that can't join a new WPA3-only SSID.\nWhich are LIKELY causes? (Choose two.)",
+  "correct": [
+   "No WPA3 support",
+   "Old drivers/OS"
+  ],
+  "wrong": [
+   "Too many DHCP leases",
+   "DNS server outage",
+   "Clients on VLAN 1"
+  ],
+  "ex": "Older clients may not support WPA3."
+ },
+ {
+  "q": "Which of the following is a weakness of WPA2-Personal in large organizations?",
+  "correct": [
+   "Everyone shares one key"
+  ],
+  "wrong": [
+   "It uses WEP keys",
+   "No encryption",
+   "It requires RADIUS"
+  ],
+  "ex": "Everyone shares one passphrase, hard to revoke."
+ },
+ {
+  "q": "An employee leaves the company, and the shared WPA2 passphrase must be changed on 500 devices.\nWhich of the following would avoid this problem?",
+  "correct": [
+   "Use 802.1X so each user has their own credentials."
+  ],
+  "wrong": [
+   "Hide the SSID so former staff cannot find it.",
+   "Enable WPS so new users can join with a PIN.",
+   "Increase the passphrase length every few months."
+  ],
+  "ex": "Enterprise authentication uses individual credentials."
+ },
+ {
+  "q": "Which of the following statements BEST describes CCMP?",
+  "correct": [
+   "CCMP is the AES-based encryption mode used by WPA2."
+  ],
+  "wrong": [
+   "CCMP is the RC4 key scheduling method used by WEP.",
+   "CCMP is a hashing method used to store user passwords.",
+   "CCMP is a DNS security extension that signs records."
+  ],
+  "ex": "Counter Mode CBC-MAC Protocol uses AES."
+ },
+ {
+  "q": "An attacker uses KRACK against unpatched WPA2 clients.\nWhich of the following is the BEST mitigation?",
+  "correct": [
+   "Patch clients and APs"
+  ],
+  "wrong": [
+   "Switch the SSID to WEP",
+   "Hide the SSID",
+   "Lower the AP power"
+  ],
+  "ex": "Updates fix the key reinstallation vulnerability."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of mixing TKIP and AES on one SSID?",
+  "correct": [
+   "Weaker and slower overall"
+  ],
+  "wrong": [
+   "Stronger encryption",
+   "Faster roaming",
+   "More channels"
+  ],
+  "ex": "TKIP limits speeds and security."
+ },
+ {
+  "q": "A security engineer designs secure wireless.\nWhich features should be enabled? (Choose two.)",
+  "correct": [
+   "WPA3 with PMF",
+   "Strong authentication"
+  ],
+  "wrong": [
+   "WEP fallback for old clients",
+   "WPS enabled for pairing",
+   "Open SSID for staff"
+  ],
+  "ex": "Modern encryption and strong authentication protect WLANs."
+ },
+ {
+  "q": "Which of the following does WPA3-Personal's SAE protect against?",
+  "correct": [
+   "Offline dictionary attacks"
+  ],
+  "wrong": [
+   "RF interference",
+   "Channel overlap",
+   "DHCP starvation"
+  ],
+  "ex": "SAE uses a secure key exchange."
+ },
+ {
+  "q": "A small business uses an 8-character dictionary word as its WPA2 passphrase.\nWhich of the following is the GREATEST risk?",
+  "correct": [
+   "The passphrase can be cracked offline."
+  ],
+  "wrong": [
+   "Slower roaming",
+   "Fewer channels",
+   "DHCP exhaustion"
+  ],
+  "ex": "Weak passphrases are easily guessed offline."
+ },
+ {
+  "q": "Which of the following is the recommended minimum WPA2-PSK passphrase practice?",
+  "correct": [
+   "Long and random"
+  ],
+  "wrong": [
+   "The company name",
+   "An 8-digit PIN",
+   "The SSID name"
+  ],
+  "ex": "Length and randomness resist cracking."
+ },
+ {
+  "q": "A guest network uses WPA2-PSK, and the password is printed in the lobby.\nWhich of the following BEST describes the security?",
+  "correct": [
+   "Traffic is encrypted, but anyone in the lobby can learn the key."
+  ],
+  "wrong": [
+   "Traffic is unencrypted",
+   "Traffic uses WEP",
+   "Guests are authenticated"
+  ],
+  "ex": "Traffic is encrypted, but anyone with the password can join."
+ },
+ {
+  "q": "Which of the following standard defines WPA2 security?",
+  "correct": [
+   "802.11i"
+  ],
+  "wrong": [
+   "802.11h",
+   "802.11e",
+   "802.11r"
+  ],
+  "ex": "802.11i introduced RSN/WPA2."
+ },
+ {
+  "q": "A student lists deprecated wireless security methods.\nWhich are deprecated? (Choose two.)",
+  "correct": [
+   "WEP",
+   "WPA-TKIP"
+  ],
+  "wrong": [
+   "WPA3-SAE",
+   "WPA2-AES",
+   "OWE"
+  ],
+  "ex": "WEP and TKIP are outdated."
+ },
+ {
+  "q": "An organization wants the strongest encryption suite for classified wireless networks.\nWhich of the following is BEST?",
+  "correct": [
+   "WPA3-Enterprise 192-bit"
+  ],
+  "wrong": [
+   "WPA2-Personal",
+   "WPA-TKIP",
+   "Open with OWE"
+  ],
+  "ex": "The 192-bit mode uses CNSA-grade suites."
+ },
+ {
+  "q": "Which of the following attack is MOST associated with capturing WPA2 handshakes?",
+  "correct": [
+   "Offline cracking"
+  ],
+  "wrong": [
+   "ARP spoofing",
+   "VLAN hopping",
+   "DNS poisoning"
+  ],
+  "ex": "Captured handshakes allow offline guessing."
+ },
+ {
+  "q": "A wireless audit shows the SSID uses \"WPA2-PSK (TKIP).\"\nWhich of the following should be changed?",
+  "correct": [
+   "Use AES (CCMP)"
+  ],
+  "wrong": [
+   "Use WEP",
+   "Use RC4 only",
+   "Disable encryption"
+  ],
+  "ex": "TKIP is weak; AES-CCMP is required."
+ },
+ {
+  "q": "Which of the following statements BEST describes WPA3's effect on open networks?",
+  "correct": [
+   "Through OWE, open networks can encrypt traffic without needing a password."
+  ],
+  "wrong": [
+   "It requires WEP keys for every guest that joins an open network.",
+   "It removes all encryption from open guest networks.",
+   "It blocks every open network from being broadcast."
+  ],
+  "ex": "Enhanced Open encrypts unauthenticated connections."
+ },
+ {
+  "q": "A school upgrades its wireless security.\nWhich changes improve security? (Choose two.)",
+  "correct": [
+   "Move to WPA3",
+   "Enable PMF"
+  ],
+  "wrong": [
+   "Re-enable WEP",
+   "Turn on WPS",
+   "Use open staff SSID"
+  ],
+  "ex": "WPA3 and PMF strengthen security."
+ },
+ {
+  "q": "An AP offers WPA2 and WPA3 transition mode. An attacker tries to force a client to use WPA2.\nWhich of the following describes this?",
+  "correct": [
+   "A downgrade attack"
+  ],
+  "wrong": [
+   "DHCP starvation",
+   "VLAN hopping",
+   "ARP spoofing"
+  ],
+  "ex": "Transition mode can enable downgrade attempts."
+ },
+ {
+  "q": "Which of the following is MOST likely used to encrypt Wi-Fi data in WPA3-Personal?",
+  "correct": [
+   "AES"
+  ],
+  "wrong": [
+   "RC4 cipher",
+   "DES cipher",
+   "MD5 hash"
+  ],
+  "ex": "WPA3 uses AES-based ciphers."
+ },
+ {
+  "q": "A technician configures a new AP for a home office.\nWhich security setting is BEST if all devices support it?",
+  "correct": [
+   "WPA3-Personal"
+  ],
+  "wrong": [
+   "WEP 128-bit",
+   "WPA with TKIP",
+   "Open network"
+  ],
+  "ex": "WPA3-Personal is the strongest personal option."
+ },
+ {
+  "q": "Which of the following does PMF stand for?",
+  "correct": [
+   "Protected Management Frames"
+  ],
+  "wrong": [
+   "Private MAC Filtering rules",
+   "Primary Mesh Forwarding",
+   "Public Mode Frame Flags"
+  ],
+  "ex": "PMF protects management frames from spoofing."
+ },
+ {
+  "q": "A technician audits wireless networks at three branch offices and finds WEP, WPA2-TKIP, and WPA3-SAE in use.\nWhich networks should be upgraded? (Choose two.)",
+  "correct": [
+   "WEP network",
+   "WPA2-TKIP network"
+  ],
+  "wrong": [
+   "WPA3-SAE network",
+   "All three equally",
+   "None of them"
+  ],
+  "ex": "WEP and TKIP are deprecated; WPA3-SAE is current."
+ },
+ {
+  "q": "A help desk technician sets up a new small-office AP. Every laptop supports WPA3, but one older printer only supports WPA2-AES.\nWhich setting is BEST?",
+  "correct": [
+   "WPA2/WPA3 transition"
+  ],
+  "wrong": [
+   "WEP for the printer",
+   "Open SSID for all",
+   "WPA-TKIP mode for all"
+  ],
+  "ex": "Transition mode supports the printer while others use WPA3."
+ },
+ {
+  "q": "Which of the following WPA3-Personal key exchange is based on the \"Dragonfly\" handshake?",
+  "correct": [
+   "SAE"
+  ],
+  "wrong": [
+   "TKIP",
+   "PSK-4way",
+   "WEP"
+  ],
+  "ex": "SAE uses the Dragonfly key exchange."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following 802.11 amendments adds Dynamic Frequency Selection and Transmit Power Control for 5 GHz?",
+  "correct": [
+   "802.11h"
+  ],
+  "wrong": [
+   "802.11e",
+   "802.11r",
+   "802.11k"
+  ],
+  "ex": "802.11h introduced DFS and TPC to share 5 GHz with radar systems."
+ },
+ {
+  "q": "Which of the following statements BEST describes what Transmit Power Control (TPC) does?",
+  "correct": [
+   "TPC adjusts AP transmit power to limit interference and meet regulations."
+  ],
+  "wrong": [
+   "TPC selects the strongest SSID for each client to join.",
+   "TPC encrypts management frames sent between APs and clients.",
+   "TPC assigns wireless clients to VLANs based on signal."
+  ],
+  "ex": "TPC limits transmit power to reduce interference and meet regulations."
+ },
+ {
+  "q": "Which of the following statements BEST describes what Dynamic Frequency Selection (DFS) does?",
+  "correct": [
+   "DFS detects radar and moves the AP off channels that radar is using."
+  ],
+  "wrong": [
+   "DFS bonds adjacent channels together for higher throughput.",
+   "DFS steers dual-band clients from 2.4 GHz to 5 GHz.",
+   "DFS assigns each client a channel based on its signal."
+  ],
+  "ex": "DFS detects radar and switches channels."
+ },
+ {
+  "q": "An AP near a weather radar station occasionally changes its 5 GHz channel, briefly disconnecting clients.\nWhich of the following BEST explains this behavior?",
+  "correct": [
+   "DFS radar detection"
+  ],
+  "wrong": [
+   "WPA3 key rotation",
+   "Band steering policy",
+   "Client load balancing"
+  ],
+  "ex": "DFS requires leaving a channel when radar is detected."
+ },
+ {
+  "q": "A wireless engineer explains regulatory impacts on channel planning.\nWhich of the following vary by country? (Choose two.)",
+  "correct": [
+   "Allowed channels",
+   "Maximum transmit power"
+  ],
+  "wrong": [
+   "802.1Q tag format",
+   "SSID character set",
+   "Client MAC address length"
+  ],
+  "ex": "Regulators set permitted channels and power limits."
+ },
+ {
+  "q": "Which of the following setting ensures an AP uses channels and power legal in its location?",
+  "correct": [
+   "Country/regulatory domain"
+  ],
+  "wrong": [
+   "SSID broadcast",
+   "Channel width",
+   "Beacon interval"
+  ],
+  "ex": "The regulatory domain controls permitted channels and power."
+ },
+ {
+  "q": "A company ships APs bought in the US to an office in Japan, and some channels are unavailable or the AP refuses to operate.\nWhich of the following is the BEST action?",
+  "correct": [
+   "Use region-correct APs"
+  ],
+  "wrong": [
+   "Force the US channel set anyway",
+   "Disable DFS on every AP",
+   "Raise power to the maximum"
+  ],
+  "ex": "APs must comply with local regulatory domains."
+ },
+ {
+  "q": "Which of the following are the non-overlapping 2.4 GHz channels in most of the world for 20 MHz?",
+  "correct": [
+   "1, 6, 11"
+  ],
+  "wrong": [
+   "1, 4, 7",
+   "2, 6, 10",
+   "3, 7, 11"
+  ],
+  "ex": "Channels 1, 6 and 11 don't overlap."
+ },
+ {
+  "q": "A site survey shows APs on 2.4 GHz channels 1, 4, 6, 8 and 11 in one office, with high retry rates.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Use only 1, 6, 11"
+  ],
+  "wrong": [
+   "Add channel 13 as well",
+   "Use 4 and 8 everywhere",
+   "Raise AP transmit power"
+  ],
+  "ex": "Overlapping channels cause adjacent-channel interference."
+ },
+ {
+  "q": "Which of the following channel widths is generally recommended for 2.4 GHz?",
+  "correct": [
+   "20 MHz"
+  ],
+  "wrong": [
+   "40 MHz",
+   "80 MHz",
+   "160 MHz"
+  ],
+  "ex": "40 MHz in 2.4 GHz leaves no non-overlapping channels."
+ },
+ {
+  "q": "An engineer configures 40 MHz channels on 2.4 GHz APs in a dense office, and interference increases.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Too few clean channels"
+  ],
+  "wrong": [
+   "WPA2 can't use 40 MHz channels",
+   "2.4 GHz requires DFS checks",
+   "40 MHz blocks client roaming"
+  ],
+  "ex": "Wide 2.4 GHz channels overlap with neighbors."
+ },
+ {
+  "q": "Which of the following is a benefit of wider channels?",
+  "correct": [
+   "Higher throughput"
+  ],
+  "wrong": [
+   "More channels",
+   "Less interference",
+   "Longer range"
+  ],
+  "ex": "Wider channels carry more data but reduce channel reuse."
+ },
+ {
+  "q": "Which of the following is a drawback of 160 MHz channels in 5 GHz?",
+  "correct": [
+   "Few channels are left for reuse between APs."
+  ],
+  "wrong": [
+   "Throughput is always lower",
+   "802.11ac is not supported",
+   "It only works on 2.4 GHz"
+  ],
+  "ex": "160 MHz consumes much of the band."
+ },
+ {
+  "q": "A wireless engineer designs a high-density venue.\nWhich channel settings are BEST? (Choose two.)",
+  "correct": [
+   "20 MHz on 5 GHz",
+   "Channel reuse plan"
+  ],
+  "wrong": [
+   "160 MHz widths on all APs",
+   "Same channel on every AP",
+   "40 MHz widths on 2.4 GHz"
+  ],
+  "ex": "Narrow widths allow more reuse in dense environments."
+ },
+ {
+  "q": "Which of the following statements BEST describes co-channel interference (CCI)?",
+  "correct": [
+   "Nearby APs on the same channel must share airtime and wait for each other."
+  ],
+  "wrong": [
+   "APs on non-overlapping channels interfere with each other's signals.",
+   "Microwave ovens interfere with access points that use 5 GHz.",
+   "Bluetooth headsets interfere with access points on 6 GHz."
+  ],
+  "ex": "APs sharing a channel must take turns, reducing capacity."
+ },
+ {
+  "q": "Which of the following describes adjacent-channel interference (ACI)?",
+  "correct": [
+   "Overlapping channels"
+  ],
+  "wrong": [
+   "Same channel on two nearby APs",
+   "Collisions on the wired network",
+   "Radar events on DFS channels"
+  ],
+  "ex": "Partially overlapping channels corrupt each other's signals."
+ },
+ {
+  "q": "Two neighboring APs both use channel 36 at full power, and clients see poor throughput even with strong signal.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Co-channel interference"
+  ],
+  "wrong": [
+   "Adjacent-channel interference",
+   "DFS radar events",
+   "WPA3 mismatch"
+  ],
+  "ex": "Same-channel APs contend for airtime."
+ },
+ {
+  "q": "Which of the following feature automatically selects channels and power across many APs?",
+  "correct": [
+   "RRM / auto-RF"
+  ],
+  "wrong": [
+   "WPS button pairing",
+   "MAC filtering",
+   "Captive portal"
+  ],
+  "ex": "Radio resource management tunes channels and power."
+ },
+ {
+  "q": "A wireless controller frequently changes AP channels during the day, disrupting VoIP calls.\nWhich of the following is the BEST adjustment?",
+  "correct": [
+   "Tune RRM intervals"
+  ],
+  "wrong": [
+   "Disable WPA3 on the SSID",
+   "Use only the 2.4 GHz band",
+   "Hide the SSID from clients"
+  ],
+  "ex": "Limiting RRM changes reduces disruption."
+ },
+ {
+  "q": "Which of the following 5 GHz channels commonly do NOT require DFS in the US?",
+  "correct": [
+   "UNII-1 (36–48)"
+  ],
+  "wrong": [
+   "UNII-2 (52–64)",
+   "UNII-2e (100–144)",
+   "All 5 GHz channels"
+  ],
+  "ex": "UNII-1 and UNII-3 generally don't require DFS."
+ },
+ {
+  "q": "A hospital avoids DFS channels to prevent unexpected channel changes for critical devices.\nWhich of the following channel groups should be preferred?",
+  "correct": [
+   "UNII-1 and UNII-3"
+  ],
+  "wrong": [
+   "UNII-2 channels only",
+   "UNII-2e channels only",
+   "Any available DFS channel"
+  ],
+  "ex": "Non-DFS channels avoid radar-triggered changes."
+ },
+ {
+  "q": "A student lists 802.11h features.\nWhich are part of 802.11h? (Choose two.)",
+  "correct": [
+   "DFS",
+   "TPC"
+  ],
+  "wrong": [
+   "WPA3",
+   "Band steering",
+   "OFDMA"
+  ],
+  "ex": "802.11h defines DFS and TPC."
+ },
+ {
+  "q": "Which of the following does a \"channel reuse\" plan aim to reduce?",
+  "correct": [
+   "AP interference"
+  ],
+  "wrong": [
+   "SSID count",
+   "Key length",
+   "Roaming time"
+  ],
+  "ex": "Reuse plans separate same-channel APs."
+ },
+ {
+  "q": "A warehouse needs coverage with many APs on 5 GHz. The engineer wants maximum channel reuse.\nWhich of the following is BEST?",
+  "correct": [
+   "20 MHz channels"
+  ],
+  "wrong": [
+   "160 MHz channels",
+   "80 MHz channels",
+   "2.4 GHz 40 MHz"
+  ],
+  "ex": "Narrow channels provide the most independent channels."
+ },
+ {
+  "q": "Which of the following statements BEST describes 6 GHz channel availability compared to 5 GHz?",
+  "correct": [
+   "The 6 GHz band offers many more channels, including more wide ones."
+  ],
+  "wrong": [
+   "The 6 GHz band offers far fewer channels than the 5 GHz band.",
+   "The 6 GHz band offers the same three channels as 2.4 GHz.",
+   "The 6 GHz band offers no channels without DFS radar checks."
+  ],
+  "ex": "6 GHz adds many 20 MHz channels and room for wide channels."
+ },
+ {
+  "q": "An organization deploys Wi-Fi 6E and wants 160 MHz channels without heavy interference.\nWhich band is BEST suited?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "900 MHz",
+   "5 GHz UNII-1 only"
+  ],
+  "ex": "6 GHz has room for multiple 160 MHz channels."
+ },
+ {
+  "q": "Which of the following is MOST affected by local regulatory rules on 6 GHz?",
+  "correct": [
+   "6 GHz power class"
+  ],
+  "wrong": [
+   "Channel numbering in 2.4 GHz",
+   "SSID broadcast intervals",
+   "Client association limits"
+  ],
+  "ex": "6 GHz uses power classes such as low-power indoor."
+ },
+ {
+  "q": "A wireless technician troubleshoots poor 2.4 GHz performance.\nWhich actions are appropriate? (Choose two.)",
+  "correct": [
+   "Use channels 1/6/11",
+   "Lower AP power"
+  ],
+  "wrong": [
+   "Use 40 MHz widths",
+   "Add more APs on channel 6",
+   "Disable 5 GHz"
+  ],
+  "ex": "Proper channels and power reduce interference."
+ },
+ {
+  "q": "Which of the following channels in 2.4 GHz is only allowed in some countries such as Japan for 802.11b?",
+  "correct": [
+   "14"
+  ],
+  "wrong": [
+   "1",
+   "6",
+   "11"
+  ],
+  "ex": "Channel 14 has special regional restrictions."
+ },
+ {
+  "q": "A visitor's laptop from Europe sees an AP on channel 13, but US-configured laptops can't.\nWhich of the following BEST explains this?",
+  "correct": [
+   "Regulatory differences"
+  ],
+  "wrong": [
+   "WPA3 incompatibility",
+   "DFS radar event on the AP",
+   "Band steering on the AP"
+  ],
+  "ex": "Channel 13 isn't permitted in the US."
+ },
+ {
+  "q": "Which of the following does lowering AP transmit power help achieve?",
+  "correct": [
+   "Smaller cells, which reduce co-channel interference between APs."
+  ],
+  "wrong": [
+   "Larger cells, which increase co-channel interference between APs.",
+   "More available channels in the 2.4 GHz band for each AP.",
+   "Faster DHCP address assignment for wireless clients."
+  ],
+  "ex": "Smaller cells allow more reuse."
+ },
+ {
+  "q": "Clients stick to a distant AP because all APs transmit at maximum power.\nWhich of the following is the BEST adjustment?",
+  "correct": [
+   "Reduce AP power"
+  ],
+  "wrong": [
+   "Increase AP power",
+   "Use 160 MHz",
+   "Disable roaming"
+  ],
+  "ex": "Balanced power encourages roaming to nearer APs."
+ },
+ {
+  "q": "Which of the following is MOST likely the cause of throughput dropping when bonding channels to 80 MHz in a busy building?",
+  "correct": [
+   "More contention"
+  ],
+  "wrong": [
+   "Fewer spatial streams in use",
+   "WPA2 encryption overhead",
+   "Shorter SSID names in use"
+  ],
+  "ex": "Wider channels overlap more neighbors."
+ },
+ {
+  "q": "A student matches channel terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "DFS – radar avoidance",
+   "TPC – power control"
+  ],
+  "wrong": [
+   "DFS – data encryption",
+   "TPC – channel bonding",
+   "DFS – band steering"
+  ],
+  "ex": "DFS avoids radar; TPC manages power."
+ },
+ {
+  "q": "Which of the following describes \"channel bonding\"?",
+  "correct": [
+   "Combining adjacent channels"
+  ],
+  "wrong": [
+   "Splitting one channel in two",
+   "Encrypting a channel's data",
+   "Hiding a channel from scans"
+  ],
+  "ex": "Bonding widens the channel."
+ },
+ {
+  "q": "A small office with one AP and few neighbors wants maximum speed for a few Wi-Fi 6 laptops.\nWhich of the following channel widths is MOST appropriate on 5 GHz?",
+  "correct": [
+   "80 MHz"
+  ],
+  "wrong": [
+   "20 MHz only",
+   "5 MHz",
+   "2 MHz"
+  ],
+  "ex": "With little contention, wider channels boost throughput."
+ },
+ {
+  "q": "Which of the following BEST describes why 2.4 GHz has limited channels?",
+  "correct": [
+   "Narrow, overlapping band"
+  ],
+  "wrong": [
+   "Regulators ban most of 2.4 GHz",
+   "2.4 GHz requires DFS checks",
+   "2.4 GHz uses 160 MHz channels"
+  ],
+  "ex": "The band is only about 83 MHz wide."
+ },
+ {
+  "q": "A wireless survey shows ten neighboring networks on 2.4 GHz channel 6.\nWhich of the following is the BEST choice for the company's AP in that area?",
+  "correct": [
+   "Channel 1 or 11"
+  ],
+  "wrong": [
+   "Channel 6 (same as others)",
+   "Channel 3 between them",
+   "Channel 8 between them"
+  ],
+  "ex": "Choose a less congested non-overlapping channel."
+ },
+ {
+  "q": "Which of the following tool BEST shows channel usage and interference?",
+  "correct": [
+   "Wi-Fi analyzer"
+  ],
+  "wrong": [
+   "Copper cable tester",
+   "Toner and probe kit",
+   "Digital multimeter"
+  ],
+  "ex": "Analyzers display channels, signal, and overlap."
+ },
+ {
+  "q": "An engineer prepares a channel plan document.\nWhich items should be included? (Choose two.)",
+  "correct": [
+   "Channel per AP",
+   "Width and power"
+  ],
+  "wrong": [
+   "VLAN names only",
+   "DNS records",
+   "Switch serial numbers"
+  ],
+  "ex": "Plans list channel, width and power for each AP."
+ },
+ {
+  "q": "An AP set to channel 52 drops clients each time a radar is detected and takes a minute to resume on a new channel.\nWhich of the following causes the delay?",
+  "correct": [
+   "DFS channel check"
+  ],
+  "wrong": [
+   "WPA3 SAE handshake",
+   "DHCP lease renewal",
+   "Band steering delay"
+  ],
+  "ex": "DFS requires listening before using a new DFS channel."
+ },
+ {
+  "q": "Which of the following is MOST likely regulated by local authorities for Wi-Fi?",
+  "correct": [
+   "EIRP limits"
+  ],
+  "wrong": [
+   "SSID names",
+   "VLAN IDs",
+   "DHCP scopes"
+  ],
+  "ex": "Effective radiated power is limited by regulation."
+ },
+ {
+  "q": "A technician installs a high-gain antenna on an AP, which may exceed legal power limits.\nWhich of the following should be adjusted?",
+  "correct": [
+   "Reduce transmit power"
+  ],
+  "wrong": [
+   "Increase channel width",
+   "Disable WPA3",
+   "Change SSID"
+  ],
+  "ex": "Higher antenna gain raises EIRP, so power must drop."
+ },
+ {
+  "q": "Which of the following statements BEST describes non-overlapping channels?",
+  "correct": [
+   "Their frequency ranges do not share spectrum, so they don't interfere."
+  ],
+  "wrong": [
+   "They are channels that share one frequency between several APs.",
+   "They are channels that are reserved for guest networks only.",
+   "They are channels that require DFS checks before they are used."
+  ],
+  "ex": "They don't share frequencies."
+ },
+ {
+  "q": "A school deploys many APs in classrooms.\nWhich practices reduce interference? (Choose two.)",
+  "correct": [
+   "Prefer 5 GHz",
+   "Planned reuse"
+  ],
+  "wrong": [
+   "All APs set to max power",
+   "40 MHz widths on 2.4 GHz",
+   "One channel for every AP"
+  ],
+  "ex": "Using 5 GHz and planning channels reduces CCI."
+ },
+ {
+  "q": "An AP is configured with \"auto\" channel, but it picked a congested channel used by neighbors.\nWhich of the following is the BEST next step?",
+  "correct": [
+   "Survey, set manually"
+  ],
+  "wrong": [
+   "Increase the AP's power",
+   "Use 160 MHz channel width",
+   "Disable the 5 GHz radio"
+  ],
+  "ex": "Surveys guide manual channel choices when auto selection fails."
+ },
+ {
+  "q": "Which of the following channel widths can 802.11ax use in 5 GHz?",
+  "correct": [
+   "20/40/80/160 MHz"
+  ],
+  "wrong": [
+   "5 MHz channels only",
+   "2 MHz channels only",
+   "320 MHz channels only"
+  ],
+  "ex": "Wi-Fi 6 supports up to 160 MHz (Wi-Fi 7 adds 320 MHz in 6 GHz)."
+ },
+ {
+  "q": "An engineer sees an AP reporting \"TPC limited\" power in the controller.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The controller's TPC is capping the AP's power to limit interference."
+  ],
+  "wrong": [
+   "WPA2 has been disabled on the SSID that the AP broadcasts.",
+   "The AP's channel width was changed to 160 MHz by the controller.",
+   "The AP's DHCP scope has run out of addresses for clients."
+  ],
+  "ex": "TPC limits transmit power."
+ },
+ {
+  "q": "A technician installs two new APs in a small office on 2.4 GHz and wants them to avoid interfering with each other.\nWhich channel pairs are acceptable? (Choose two.)",
+  "correct": [
+   "1 and 6",
+   "6 and 11"
+  ],
+  "wrong": [
+   "1 and 3",
+   "5 and 7",
+   "9 and 11"
+  ],
+  "ex": "Only channels 1, 6 and 11 avoid overlap at 20 MHz."
+ },
+ {
+  "q": "A help desk ticket reports that a conference room AP on channel 100 sometimes goes silent for about a minute before returning on a different channel.\nWhich of the following BEST explains this?",
+  "correct": [
+   "DFS radar detection"
+  ],
+  "wrong": [
+   "Expired DHCP lease on AP",
+   "Wrong WPA2 passphrase",
+   "Hidden SSID setting"
+  ],
+  "ex": "Channel 100 is a DFS channel; radar forces a move and channel check."
+ }
+]

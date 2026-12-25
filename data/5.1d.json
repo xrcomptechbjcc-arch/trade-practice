@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following is the FOURTH step of the CompTIA troubleshooting methodology?",
+  "correct": [
+   "Establish a plan of action"
+  ],
+  "wrong": [
+   "Test the theory to confirm",
+   "Implement the solution now",
+   "Document findings at the end"
+  ],
+  "ex": "After confirming cause, plan the resolution and its effects."
+ },
+ {
+  "q": "Which of the following should be identified when establishing a plan of action?",
+  "correct": [
+   "Potential effects"
+  ],
+  "wrong": [
+   "User's title",
+   "Vendor's logo",
+   "Office layout"
+  ],
+  "ex": "Plans must consider impact on users and systems."
+ },
+ {
+  "q": "A technician confirms a core switch needs a firmware update to fix a bug. The update requires a reboot.\nWhich is the BEST next step?",
+  "correct": [
+   "Plan timing and impact"
+  ],
+  "wrong": [
+   "Reboot it immediately",
+   "Skip the update entirely",
+   "Close the ticket now"
+  ],
+  "ex": "Plan when and how to apply the fix with minimal impact."
+ },
+ {
+  "q": "A technician builds a plan of action.\nWhich items should be included? (Choose two.)",
+  "correct": [
+   "Rollback steps",
+   "Affected users/systems"
+  ],
+  "wrong": [
+   "The user's ticket number only",
+   "Unrelated past tickets",
+   "Vendor marketing material"
+  ],
+  "ex": "Plans include impact and backout."
+ },
+ {
+  "q": "Which of the following BEST describes \"identify potential effects\"?",
+  "correct": [
+   "Predict side effects"
+  ],
+  "wrong": [
+   "Predict the root cause",
+   "Predict vendor response time",
+   "Predict hardware lifespan"
+  ],
+  "ex": "Consider what else the fix might impact."
+ },
+ {
+  "q": "Changing a VLAN on a trunk will fix one department's issue but may disconnect another department's printers.\nWhich step addresses this?",
+  "correct": [
+   "Identifying the potential effects of the change on other departments."
+  ],
+  "wrong": [
+   "Identifying the problem again from the very beginning.",
+   "Documenting lessons learned before making the change.",
+   "Verifying full functionality before the change is made."
+  ],
+  "ex": "Side effects should be considered during planning."
+ },
+ {
+  "q": "Which of the following process should a plan of action follow for production changes?",
+  "correct": [
+   "Change management"
+  ],
+  "wrong": [
+   "Asset disposal",
+   "Site survey",
+   "Cable certification"
+  ],
+  "ex": "Production changes require approval."
+ },
+ {
+  "q": "The fix requires modifying firewall rules on the perimeter firewall.\nWhich is MOST important before implementing?",
+  "correct": [
+   "Change approval"
+  ],
+  "wrong": [
+   "Faster internet",
+   "New SSID",
+   "Longer DHCP lease"
+  ],
+  "ex": "Follow change control for risky changes."
+ },
+ {
+  "q": "Which of the following BEST describes a rollback plan?",
+  "correct": [
+   "Steps to undo change"
+  ],
+  "wrong": [
+   "Steps to buy hardware",
+   "Steps to close ticket",
+   "Steps to escalate"
+  ],
+  "ex": "Rollback restores the previous state if the fix fails."
+ },
+ {
+  "q": "A technician plans to replace a failing distribution switch.\nWhich preparations are BEST? (Choose two.)",
+  "correct": [
+   "Back up config",
+   "Schedule window"
+  ],
+  "wrong": [
+   "Replace during peak hours",
+   "Skip user notification",
+   "Discard the old config"
+  ],
+  "ex": "Backups and timing reduce risk."
+ },
+ {
+  "q": "A plan to reboot a router will drop all VPN tunnels for 5 minutes.\nWhich action is BEST?",
+  "correct": [
+   "Notify affected users"
+  ],
+  "wrong": [
+   "Reboot without notice",
+   "Skip the reboot",
+   "Disable VPN logging"
+  ],
+  "ex": "Communicate expected impact."
+ },
+ {
+  "q": "Which of the following describes considering \"corporate policies\" in a plan of action?",
+  "correct": [
+   "Follow org rules"
+  ],
+  "wrong": [
+   "Ignore rules",
+   "Make up new rules",
+   "Use vendor rules only"
+  ],
+  "ex": "Plans must align with policies and procedures."
+ },
+ {
+  "q": "The quickest fix would bypass the web filter for all users temporarily.\nWhich consideration is MOST important?",
+  "correct": [
+   "Whether bypassing the filter for all users would violate security policy."
+  ],
+  "wrong": [
+   "Whether users would notice faster web browsing.",
+   "Whether the web filter vendor will approve the change.",
+   "Whether the help desk will receive fewer tickets that day."
+  ],
+  "ex": "Fixes shouldn't violate security policies."
+ },
+ {
+  "q": "Which of the following is MOST likely to require escalation during planning?",
+  "correct": [
+   "Beyond authority"
+  ],
+  "wrong": [
+   "Cable swap",
+   "PC reboot",
+   "Paper jam"
+  ],
+  "ex": "Changes outside your authority need approval or escalation."
+ },
+ {
+  "q": "A plan requires downtime for a hospital's critical systems.\nWhich approach is BEST?",
+  "correct": [
+   "Schedule the work in an approved maintenance window with a rollback plan."
+  ],
+  "wrong": [
+   "Do the work right now because the fix is urgent.",
+   "Skip the fix since the hospital's systems are too critical.",
+   "Ask each nurse to approve the downtime by email."
+  ],
+  "ex": "Coordinate with stakeholders."
+ },
+ {
+  "q": "A manager reviews a technician's plan of action.\nWhich questions should be asked? (Choose two.)",
+  "correct": [
+   "What could break?",
+   "How do we revert?"
+  ],
+  "wrong": [
+   "Who reported it first?",
+   "Which ticket queue is used?",
+   "Which vendor sold it?"
+  ],
+  "ex": "Assess risk and recovery."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of a plan of action?",
+  "correct": [
+   "Safe resolution"
+  ],
+  "wrong": [
+   "Fast closure",
+   "Assigning blame",
+   "Avoiding work"
+  ],
+  "ex": "Planning reduces risk during resolution."
+ },
+ {
+  "q": "A technician plans to update DNS records for a migrated server.\nWhich potential effect should be considered?",
+  "correct": [
+   "Cached records"
+  ],
+  "wrong": [
+   "Switch port speed changes",
+   "Rack inlet temperature",
+   "PoE budget on switches"
+  ],
+  "ex": "Cached DNS entries may delay the change."
+ },
+ {
+  "q": "Which of the following describes \"workaround\" in a plan?",
+  "correct": [
+   "Temporary bypass"
+  ],
+  "wrong": [
+   "Permanent fix",
+   "Root cause analysis",
+   "Documentation"
+  ],
+  "ex": "Workarounds restore service until a permanent fix."
+ },
+ {
+  "q": "A permanent fix requires a part that arrives in three days. Users need access now.\nWhich approach is BEST?",
+  "correct": [
+   "Provide a workaround now and apply the permanent fix when the part arrives."
+  ],
+  "wrong": [
+   "Wait three days for the part and leave users without service.",
+   "Order the part again from another vendor and wait for it.",
+   "Close the ticket and reopen it when the part finally arrives."
+  ],
+  "ex": "Provide a workaround while planning the permanent fix."
+ },
+ {
+  "q": "A technician plans a fix that affects multiple sites.\nWhich considerations apply? (Choose two.)",
+  "correct": [
+   "Stakeholder communication",
+   "Staged rollout"
+  ],
+  "wrong": [
+   "All sites at once at noon",
+   "No testing",
+   "No rollback"
+  ],
+  "ex": "Communicate and reduce risk with phased changes."
+ },
+ {
+  "q": "Which of the following describes \"impact analysis\"?",
+  "correct": [
+   "Assess impact"
+  ],
+  "wrong": [
+   "Measure cables",
+   "Count VLANs",
+   "Survey Wi-Fi"
+  ],
+  "ex": "Impact analysis identifies affected systems."
+ },
+ {
+  "q": "A planned ACL change could block monitoring traffic from the NMS.\nWhich is the BEST plan adjustment?",
+  "correct": [
+   "Add a rule that permits the NMS traffic before the deny statements."
+  ],
+  "wrong": [
+   "Ignore monitoring traffic because users matter more than the NMS.",
+   "Apply the ACL and turn off the NMS until next month.",
+   "Remove all ACLs from the device so nothing is blocked."
+  ],
+  "ex": "Account for side effects in the plan."
+ },
+ {
+  "q": "Which of the following step comes AFTER establishing a plan of action?",
+  "correct": [
+   "Implement or escalate"
+  ],
+  "wrong": [
+   "Identify the problem",
+   "Establish a theory",
+   "Document findings"
+  ],
+  "ex": "Next is implementing the solution or escalating."
+ },
+ {
+  "q": "A technician's plan requires a vendor-only procedure on a storage array.\nWhich is the BEST action?",
+  "correct": [
+   "Engage the vendor to perform or guide the procedure on the array."
+  ],
+  "wrong": [
+   "Attempt the procedure alone using an online forum post.",
+   "Skip the procedure and close the ticket as unresolved.",
+   "Replace the storage array with a new one right away."
+  ],
+  "ex": "Use the vendor for vendor-only procedures."
+ },
+ {
+  "q": "Which of the following is MOST important to verify before implementing a firmware fix?",
+  "correct": [
+   "Release notes"
+  ],
+  "wrong": [
+   "Seating plan",
+   "Asset tags",
+   "Cable colors"
+  ],
+  "ex": "Ensure the fix applies and won't break things."
+ },
+ {
+  "q": "A technician writes a plan for replacing a failed WAN router.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Restore config",
+   "Test after swap"
+  ],
+  "wrong": [
+   "Skip the config backup",
+   "Change all the IP addresses",
+   "Disable monitoring for it"
+  ],
+  "ex": "Restore and validate."
+ },
+ {
+  "q": "The fix involves rebooting a server that runs payroll at month-end.\nWhich timing is BEST?",
+  "correct": [
+   "After payroll"
+  ],
+  "wrong": [
+   "During the payroll run",
+   "Immediately, regardless",
+   "Never reboot it"
+  ],
+  "ex": "Avoid business-critical periods."
+ },
+ {
+  "q": "Which of the following BEST describes \"potential effects\" of disabling a switch port?",
+  "correct": [
+   "Devices lose access"
+  ],
+  "wrong": [
+   "Faster switch forwarding",
+   "More PoE budget only",
+   "Better Wi-Fi coverage"
+  ],
+  "ex": "Devices on that port will go offline."
+ },
+ {
+  "q": "A plan calls for changing the native VLAN on trunks.\nWhich potential effect MUST be considered?",
+  "correct": [
+   "Mismatch drops"
+  ],
+  "wrong": [
+   "Faster Wi-Fi roaming",
+   "Lower switch power draw",
+   "Better DNS performance"
+  ],
+  "ex": "Both ends must match or traffic issues occur."
+ },
+ {
+  "q": "Which of the following describes a \"maintenance window\" in planning?",
+  "correct": [
+   "Approved time"
+  ],
+  "wrong": [
+   "Random time",
+   "Peak hours",
+   "Lunch hour"
+  ],
+  "ex": "Windows minimize disruption."
+ },
+ {
+  "q": "A technician plans a DHCP scope change.\nWhich potential effects should be considered? (Choose two.)",
+  "correct": [
+   "Existing leases",
+   "Reservations"
+  ],
+  "wrong": [
+   "STP root priority",
+   "NTP stratum level",
+   "Patch cable type"
+  ],
+  "ex": "Lease and reservation behavior may be affected."
+ },
+ {
+  "q": "A plan to enable 802.1X on all ports could lock out printers without supplicants.\nWhich plan change is BEST?",
+  "correct": [
+   "MAB for printers"
+  ],
+  "wrong": [
+   "Ignore the printers",
+   "Disable 802.1X everywhere",
+   "Remove the printers"
+  ],
+  "ex": "Address known side effects."
+ },
+ {
+  "q": "Which of the following BEST describes \"escalate\" at the planning stage?",
+  "correct": [
+   "Seek approval"
+  ],
+  "wrong": [
+   "Ignore the issue",
+   "Delete the logs",
+   "Blame the users"
+  ],
+  "ex": "Some plans require higher authority."
+ },
+ {
+  "q": "A junior technician's plan affects the entire campus core.\nWhich is the BEST next step?",
+  "correct": [
+   "Senior/CAB review"
+  ],
+  "wrong": [
+   "Implement alone now",
+   "Skip review",
+   "Close ticket"
+  ],
+  "ex": "Major changes need review."
+ },
+ {
+  "q": "Which of the following is MOST likely included in a plan's communication section?",
+  "correct": [
+   "User notices"
+  ],
+  "wrong": [
+   "Vendor contract terms",
+   "Asset purchase dates",
+   "Employee org chart"
+  ],
+  "ex": "Users need to know about impacts."
+ },
+ {
+  "q": "An engineer plans a routing change.\nWhich risks should be assessed? (Choose two.)",
+  "correct": [
+   "Routing loops",
+   "Lost reachability"
+  ],
+  "wrong": [
+   "DHCP lease durations",
+   "Patch cable lengths",
+   "Wireless SSID names"
+  ],
+  "ex": "Routing changes can cause loops or outages."
+ },
+ {
+  "q": "A plan to replace a firewall includes copying rules from the old device.\nWhich potential effect should be validated?",
+  "correct": [
+   "Rule compatibility"
+  ],
+  "wrong": [
+   "Faster Wi-Fi coverage",
+   "Lower hardware costs",
+   "Shorter patch cables"
+  ],
+  "ex": "Rule syntax or features may differ."
+ },
+ {
+  "q": "Which of the following BEST describes \"test plan\" within the plan of action?",
+  "correct": [
+   "Success criteria"
+  ],
+  "wrong": [
+   "How to buy spare parts",
+   "How to blame the vendor",
+   "How to skip testing"
+  ],
+  "ex": "Define success criteria in advance."
+ },
+ {
+  "q": "A technician plans to swap a failing PoE switch.\nWhich potential effect is MOST important to plan for?",
+  "correct": [
+   "PoE devices drop"
+  ],
+  "wrong": [
+   "DNS records change",
+   "The SSID is renamed",
+   "Routing gets faster"
+  ],
+  "ex": "PoE devices go offline during the swap."
+ },
+ {
+  "q": "Which of the following describes \"least disruptive\" planning?",
+  "correct": [
+   "Minimize impact"
+  ],
+  "wrong": [
+   "Maximize the changes",
+   "Ignore the users",
+   "Work during peak hours"
+  ],
+  "ex": "Choose approaches that reduce disruption."
+ },
+ {
+  "q": "A plan to migrate users to a new VLAN is reviewed.\nWhich elements are BEST to include? (Choose two.)",
+  "correct": [
+   "Pilot group first",
+   "Rollback steps"
+  ],
+  "wrong": [
+   "All users at once",
+   "No testing",
+   "No communication"
+  ],
+  "ex": "Pilots and rollback reduce risk."
+ },
+ {
+  "q": "The planned fix requires buying new licenses that need budget approval.\nWhich is the BEST step?",
+  "correct": [
+   "Get approval"
+  ],
+  "wrong": [
+   "Buy without approval",
+   "Skip the fix entirely",
+   "Use unlicensed copies"
+  ],
+  "ex": "Purchases need authorization."
+ },
+ {
+  "q": "Which of the following is MOST likely a consequence of not identifying potential effects?",
+  "correct": [
+   "New outages"
+  ],
+  "wrong": [
+   "Faster fixes",
+   "Better morale",
+   "Fewer changes"
+  ],
+  "ex": "Unplanned side effects cause new problems."
+ },
+ {
+  "q": "An admin plans to change the management VLAN on all switches remotely.\nWhich potential effect is MOST critical?",
+  "correct": [
+   "Losing remote access to switches if the change is applied out of order."
+  ],
+  "wrong": [
+   "Faster management traffic once the new VLAN is in place.",
+   "More PoE power for phones connected to each switch.",
+   "Better Wi-Fi roaming for users near the switches."
+  ],
+  "ex": "A mistake could lock out remote management."
+ },
+ {
+  "q": "Which of the following safeguards helps when changing remote device management settings?",
+  "correct": [
+   "Reload timer/OOB"
+  ],
+  "wrong": [
+   "No configuration backups",
+   "No console access",
+   "A peak-hour change"
+  ],
+  "ex": "Timed rollback or OOB access allows recovery."
+ },
+ {
+  "q": "A technician plans a fix affecting a public website.\nWhich considerations apply? (Choose two.)",
+  "correct": [
+   "Customer impact",
+   "DNS/TTL timing"
+  ],
+  "wrong": [
+   "Office seating changes",
+   "Rack unit positions",
+   "Patch cable colors"
+  ],
+  "ex": "External users and DNS propagation matter."
+ },
+ {
+  "q": "A plan to disable an old protocol might break a legacy app.\nWhich is the BEST approach?",
+  "correct": [
+   "Test app first"
+  ],
+  "wrong": [
+   "Disable immediately",
+   "Ignore the app",
+   "Delete the app"
+  ],
+  "ex": "Validate impact before rollout."
+ },
+ {
+  "q": "Which of the following BEST summarizes \"establish a plan of action\"?",
+  "correct": [
+   "Plan, assess"
+  ],
+  "wrong": [
+   "Implement immediately",
+   "Close the ticket",
+   "Document only"
+  ],
+  "ex": "Plan the resolution and consider impacts."
+ },
+ {
+  "q": "Which of the following is the BEST time to identify potential effects of a fix?",
+  "correct": [
+   "Before implementing"
+  ],
+  "wrong": [
+   "After ticket closure",
+   "During documentation",
+   "Never at all"
+  ],
+  "ex": "Effects should be considered up front."
+ }
+]

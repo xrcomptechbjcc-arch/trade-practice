@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes an SSID?",
+  "correct": [
+   "Wireless network name"
+  ],
+  "wrong": [
+   "AP radio MAC",
+   "AP channel",
+   "Network key"
+  ],
+  "ex": "The service set identifier is the human-readable network name."
+ },
+ {
+  "q": "Which of the following statements BEST describes a BSSID?",
+  "correct": [
+   "A BSSID is the MAC address that identifies one AP radio's basic service set."
+  ],
+  "wrong": [
+   "A BSSID is the network name that every access point across the campus broadcasts.",
+   "A BSSID is the key used to encrypt WPA3 client traffic.",
+   "A BSSID is the VLAN that carries traffic for wireless clients."
+  ],
+  "ex": "The basic service set identifier is the MAC address of a specific AP radio (per SSID)."
+ },
+ {
+  "q": "Which of the following statements BEST describes an ESSID?",
+  "correct": [
+   "An ESSID is one network name shared by many APs so clients can roam."
+  ],
+  "wrong": [
+   "An ESSID is one AP that broadcasts on many different channels at the same time.",
+   "An ESSID is one client device that has several wireless radios.",
+   "An ESSID is one VLAN that is carried across many trunk links."
+  ],
+  "ex": "An extended service set lets multiple APs share an SSID so clients can roam."
+ },
+ {
+  "q": "A campus has 40 APs all broadcasting \"CampusNet.\" Students roam between buildings without reconnecting.\nWhich of the following BEST describes this network?",
+  "correct": [
+   "ESS"
+  ],
+  "wrong": [
+   "Single BSS with one AP",
+   "Independent ad hoc IBSS",
+   "Point-to-point bridge"
+  ],
+  "ex": "Multiple APs sharing an SSID form an ESS."
+ },
+ {
+  "q": "A wireless engineer reviews a Wi-Fi analyzer that lists the same SSID with several different MAC addresses.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Each MAC is a BSSID",
+   "APs share the SSID"
+  ],
+  "wrong": [
+   "The SSID is misconfigured",
+   "Each MAC is a client device",
+   "Each MAC is a separate VLAN"
+  ],
+  "ex": "One SSID can have many BSSIDs, one per AP radio."
+ },
+ {
+  "q": "A technician must identify exactly which AP a client is associated with, though all APs use the same SSID.\nWhich value should the technician check?",
+  "correct": [
+   "BSSID"
+  ],
+  "wrong": [
+   "SSID",
+   "ESSID",
+   "VLAN name"
+  ],
+  "ex": "The BSSID uniquely identifies the AP radio."
+ },
+ {
+  "q": "Which of the following is the maximum length of an SSID?",
+  "correct": [
+   "32 characters"
+  ],
+  "wrong": [
+   "8 characters",
+   "64 characters",
+   "128 characters"
+  ],
+  "ex": "SSIDs can be up to 32 bytes."
+ },
+ {
+  "q": "Which of the following BEST describes hiding (not broadcasting) an SSID?",
+  "correct": [
+   "Obscurity, not real security"
+  ],
+  "wrong": [
+   "Strong encryption",
+   "A WPA3 requirement",
+   "A way to block attacks"
+  ],
+  "ex": "Hidden SSIDs still appear in probe traffic; they aren't a security control."
+ },
+ {
+  "q": "An admin hides the corporate SSID believing it prevents attackers from finding it.\nWhich of the following is the BEST response?",
+  "correct": [
+   "Use WPA3 or 802.1X instead"
+  ],
+  "wrong": [
+   "Hiding is sufficient",
+   "Rename the SSID",
+   "Lower AP power"
+  ],
+  "ex": "Real security comes from strong authentication and encryption."
+ },
+ {
+  "q": "A student lists facts about SSIDs.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Up to 32 characters",
+   "Can map to a VLAN"
+  ],
+  "wrong": [
+   "Must always be hidden",
+   "Equals the AP's MAC address",
+   "Sets the AP's channel"
+  ],
+  "ex": "SSIDs are network names, often mapped to VLANs."
+ },
+ {
+  "q": "A company broadcasts \"Corp,\" \"Guest,\" and \"IoT\" from the same APs, each placed in a different VLAN.\nWhich of the following does this design provide?",
+  "correct": [
+   "Per-SSID separation"
+  ],
+  "wrong": [
+   "More channels",
+   "Faster roaming",
+   "Longer range"
+  ],
+  "ex": "Each SSID maps to its own VLAN and policy."
+ },
+ {
+  "q": "Which of the following is a downside of broadcasting too many SSIDs per AP?",
+  "correct": [
+   "Beacon overhead"
+  ],
+  "wrong": [
+   "More channels",
+   "Better roaming",
+   "Stronger keys"
+  ],
+  "ex": "Each SSID sends beacons, consuming airtime."
+ },
+ {
+  "q": "Each AP broadcasts eight SSIDs, and users complain of slow Wi-Fi even with few clients.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Fewer SSIDs"
+  ],
+  "wrong": [
+   "Longer SSID names",
+   "More beacons",
+   "Wider channels"
+  ],
+  "ex": "Fewer SSIDs reduce management overhead."
+ },
+ {
+  "q": "Which of the following frame type do APs send periodically to advertise an SSID?",
+  "correct": [
+   "Beacon"
+  ],
+  "wrong": [
+   "Probe response only",
+   "Deauthentication",
+   "RTS/CTS"
+  ],
+  "ex": "Beacons announce the network."
+ },
+ {
+  "q": "Which of the following frames does a client send to look for networks?",
+  "correct": [
+   "Probe request"
+  ],
+  "wrong": [
+   "Beacon frame",
+   "Deauthentication frame",
+   "Acknowledgment frame"
+  ],
+  "ex": "Clients actively scan using probe requests."
+ },
+ {
+  "q": "A client was configured for a hidden SSID and repeatedly sends probe requests containing the SSID name in public places.\nWhich risk does this create?",
+  "correct": [
+   "Network name exposed"
+  ],
+  "wrong": [
+   "Faster connection times",
+   "Stronger network security",
+   "No added risk at all"
+  ],
+  "ex": "Probing reveals the hidden SSID."
+ },
+ {
+  "q": "Which of the following statements BEST describes a BSS?",
+  "correct": [
+   "A BSS is a single AP together with the clients associated to it."
+  ],
+  "wrong": [
+   "A BSS is many APs that all share one network name across a large building.",
+   "A BSS is a group of clients that connect without any AP.",
+   "A BSS is a wired-only network segment behind a switch."
+  ],
+  "ex": "A basic service set centers on one AP."
+ },
+ {
+  "q": "Which of the following describes an IBSS?",
+  "correct": [
+   "Ad hoc, no AP"
+  ],
+  "wrong": [
+   "AP with clients",
+   "Multiple APs",
+   "Mesh backhaul only"
+  ],
+  "ex": "An independent BSS is peer-to-peer."
+ },
+ {
+  "q": "A student matches wireless terms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "BSS – one AP",
+   "ESS – many APs"
+  ],
+  "wrong": [
+   "BSS – many APs, one SSID",
+   "IBSS – AP required",
+   "ESS – no AP present"
+  ],
+  "ex": "BSS is one AP; ESS extends across many APs."
+ },
+ {
+  "q": "An evil twin AP uses the same SSID as the corporate network.\nWhich identifier would MOST likely differ and help detect it?",
+  "correct": [
+   "BSSID"
+  ],
+  "wrong": [
+   "SSID",
+   "ESSID",
+   "Channel width"
+  ],
+  "ex": "The rogue's radio MAC won't match authorized BSSIDs."
+ },
+ {
+  "q": "Which of the following does a wireless IPS compare to detect rogue APs broadcasting a corporate SSID?",
+  "correct": [
+   "Known BSSIDs"
+  ],
+  "wrong": [
+   "Client IP addresses",
+   "DNS records",
+   "DHCP leases"
+  ],
+  "ex": "Unknown BSSIDs advertising your SSID indicate rogues."
+ },
+ {
+  "q": "A user sees two \"CorpWiFi\" entries in the Wi-Fi list, one with much stronger signal in the parking lot.\nWhich of the following is the MOST likely concern?",
+  "correct": [
+   "Evil twin AP"
+  ],
+  "wrong": [
+   "DFS event",
+   "Band steering",
+   "Roaming"
+  ],
+  "ex": "A rogue may imitate the corporate SSID."
+ },
+ {
+  "q": "Which of the following identifies a virtual AP when one radio broadcasts multiple SSIDs?",
+  "correct": [
+   "BSSID per SSID"
+  ],
+  "wrong": [
+   "Same BSSID for all SSIDs",
+   "No BSSID is used at all",
+   "The client's MAC address"
+  ],
+  "ex": "Each SSID typically gets its own derived BSSID."
+ },
+ {
+  "q": "A survey tool shows one AP with four BSSIDs differing only in the last digit.\nWhich of the following is MOST likely?",
+  "correct": [
+   "Four SSIDs on one AP"
+  ],
+  "wrong": [
+   "Four separate physical APs",
+   "Four associated clients",
+   "Four different channels"
+  ],
+  "ex": "Multiple SSIDs on one radio use related BSSIDs."
+ },
+ {
+  "q": "A network engineer designs SSIDs for a school.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Few SSIDs, mapped to VLANs",
+   "Clear, non-revealing names"
+  ],
+  "wrong": [
+   "One SSID per classroom",
+   "Names with building codes for attackers",
+   "Hide all SSIDs for security"
+  ],
+  "ex": "Limit SSIDs and avoid names that reveal sensitive info."
+ },
+ {
+  "q": "Which of the following is MOST important for seamless roaming in an ESS?",
+  "correct": [
+   "The same SSID and security settings on every AP"
+  ],
+  "wrong": [
+   "A different SSID name configured on each AP",
+   "A different encryption key configured on each AP",
+   "A different VLAN assigned to each AP's clients"
+  ],
+  "ex": "Matching SSID and security settings allow roaming."
+ },
+ {
+  "q": "Users drop connections when walking between floors. Floor 1 APs use WPA3 and floor 2 APs use WPA2 with the same SSID.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Use consistent security"
+  ],
+  "wrong": [
+   "Different SSIDs per floor",
+   "Hide the SSID",
+   "Lower channel width"
+  ],
+  "ex": "Mismatched security settings break roaming."
+ },
+ {
+  "q": "Which of the following does \"SSID-to-VLAN mapping\" accomplish?",
+  "correct": [
+   "Clients on each SSID land in their own VLAN."
+  ],
+  "wrong": [
+   "It encrypts the SSID name in beacons",
+   "It hides the SSID from client scans",
+   "It changes the AP's operating channel"
+  ],
+  "ex": "Each SSID's traffic is bridged into a VLAN."
+ },
+ {
+  "q": "Guest users on the \"Guest\" SSID can reach internal servers.\nWhich of the following is MOST likely misconfigured?",
+  "correct": [
+   "Guest VLAN mapping"
+  ],
+  "wrong": [
+   "Length of the SSID name",
+   "Format of the BSSID",
+   "AP beacon interval"
+  ],
+  "ex": "The guest SSID may be mapped to an internal VLAN."
+ },
+ {
+  "q": "Which of the following is the SSID field in a beacon for a hidden network?",
+  "correct": [
+   "Blank/null"
+  ],
+  "wrong": [
+   "AP MAC address",
+   "WPA key",
+   "VLAN ID"
+  ],
+  "ex": "Hidden SSIDs send beacons with an empty SSID field."
+ },
+ {
+  "q": "A technician troubleshoots a client that can't see the SSID.\nWhich of the following could explain it? (Choose two.)",
+  "correct": [
+   "Unsupported band",
+   "Hidden SSID"
+  ],
+  "wrong": [
+   "Wrong DNS server on client",
+   "Wrong default gateway set",
+   "Expired DHCP lease on client"
+  ],
+  "ex": "Band support and hidden SSIDs affect visibility."
+ },
+ {
+  "q": "Which of the following statements BEST describes the beacon interval?",
+  "correct": [
+   "It is the time between beacon frames that an AP sends to advertise an SSID."
+  ],
+  "wrong": [
+   "It is the time between DHCP lease renewals for wireless clients.",
+   "It is the time between roaming events as clients move between APs.",
+   "It is the time between encryption key changes on the network."
+  ],
+  "ex": "Beacons are typically sent every ~102 ms."
+ },
+ {
+  "q": "A wireless analyzer shows the same BSSID appearing on two different channels in quick succession.\nWhich of the following is MOST likely?",
+  "correct": [
+   "AP changed channel"
+  ],
+  "wrong": [
+   "Two separate physical APs",
+   "A client roaming between APs",
+   "SSID switched to hidden"
+  ],
+  "ex": "A single radio moved channels."
+ },
+ {
+  "q": "Which of the following identifies a wireless network to users?",
+  "correct": [
+   "SSID"
+  ],
+  "wrong": [
+   "BSSID",
+   "OUI",
+   "PMK"
+  ],
+  "ex": "Users see SSIDs; BSSIDs identify radios."
+ },
+ {
+  "q": "A student lists BSSID facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "MAC-format value",
+   "Unique per radio"
+  ],
+  "wrong": [
+   "Same for all APs in the ESS",
+   "A human-readable name",
+   "Up to 32 characters long"
+  ],
+  "ex": "BSSIDs are MAC-format identifiers."
+ },
+ {
+  "q": "A security policy forbids SSIDs that reveal the company name.\nWhich SSID is BEST?",
+  "correct": [
+   "\"Staff-Net\""
+  ],
+  "wrong": [
+   "\"AcmeCorp-Finance\"",
+   "\"AcmeCorp-HQ-Floor2\"",
+   "\"AcmeCorp-Servers\""
+  ],
+  "ex": "Generic names avoid revealing organization details."
+ },
+ {
+  "q": "Which of the following is NOT a valid use of multiple SSIDs?",
+  "correct": [
+   "Increasing the number of available channels"
+  ],
+  "wrong": [
+   "Separating guest users from staff",
+   "Separating IoT devices from laptops",
+   "Applying different security per group"
+  ],
+  "ex": "SSIDs don't create channels."
+ },
+ {
+  "q": "A technician uses a Wi-Fi analyzer and filters by BSSID to measure one AP's signal around a room.\nWhich goal does this serve?",
+  "correct": [
+   "Map one AP's coverage"
+  ],
+  "wrong": [
+   "Find the DNS servers in use",
+   "Measure the cable length",
+   "Test the PoE power budget"
+  ],
+  "ex": "Filtering by BSSID isolates a single radio."
+ },
+ {
+  "q": "Which of the following does an ESS rely on for client mobility?",
+  "correct": [
+   "APs with overlapping coverage that share the same SSID and security"
+  ],
+  "wrong": [
+   "Different SSIDs configured on each individual AP in the building",
+   "Separate IP subnets that are always assigned to each individual AP",
+   "Hidden SSIDs so that clients cannot see the network"
+  ],
+  "ex": "Overlapping cells allow roaming."
+ },
+ {
+  "q": "A network engineer plans an ESS for a warehouse.\nWhich items should be consistent across APs? (Choose two.)",
+  "correct": [
+   "SSID name",
+   "Security settings"
+  ],
+  "wrong": [
+   "BSSID values",
+   "AP serial numbers",
+   "AP hostnames"
+  ],
+  "ex": "SSID and security must match; BSSIDs are unique."
+ },
+ {
+  "q": "A user reports Wi-Fi works near AP-3 but not AP-7. The technician checks AP-7's BSSID in the controller and sees it offline.\nWhich of the following is the BEST next step?",
+  "correct": [
+   "Check AP-7 uplink"
+  ],
+  "wrong": [
+   "Rename the SSID on all APs",
+   "Hide the SSID on AP-3",
+   "Change all of the channels"
+  ],
+  "ex": "The specific radio is down."
+ },
+ {
+  "q": "Which of the following is MOST closely associated with \"ESSID\"?",
+  "correct": [
+   "Roaming between APs"
+  ],
+  "wrong": [
+   "Single-device hotspot",
+   "Wired VLAN",
+   "Fiber link"
+  ],
+  "ex": "Extended service sets support roaming."
+ },
+ {
+  "q": "An admin creates \"Corp\" on all APs but types \"corp\" (lowercase) on two APs.\nWhich of the following will happen?",
+  "correct": [
+   "Two separate networks"
+  ],
+  "wrong": [
+   "One combined network",
+   "Faster roaming between APs",
+   "Stronger security on those APs"
+  ],
+  "ex": "SSIDs are case-sensitive."
+ },
+ {
+  "q": "Which of the following statements about SSIDs is TRUE?",
+  "correct": [
+   "SSIDs are case-sensitive, so \"Corp\" and \"corp\" are different networks."
+  ],
+  "wrong": [
+   "SSIDs are case-insensitive, so letter case never matters to clients.",
+   "SSIDs can contain only numbers and no letters or symbols.",
+   "SSIDs must be exactly eight characters long to be valid."
+  ],
+  "ex": "\"Corp\" and \"corp\" are different SSIDs."
+ },
+ {
+  "q": "A help desk technician explains Wi-Fi identifiers to a user.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "SSID = network name",
+   "BSSID = AP radio"
+  ],
+  "wrong": [
+   "BSSID is the network password",
+   "SSID is the AP's IP address",
+   "ESSID is a wired VLAN"
+  ],
+  "ex": "SSID names; BSSID identifies the radio."
+ },
+ {
+  "q": "A rogue AP is suspected. The security team has a list of all authorized BSSIDs.\nWhich tool BEST finds the rogue?",
+  "correct": [
+   "WIPS/analyzer scan"
+  ],
+  "wrong": [
+   "Copper cable tester",
+   "Tone generator and probe",
+   "Fiber loopback plug"
+  ],
+  "ex": "Scanning for unknown BSSIDs reveals rogues."
+ },
+ {
+  "q": "Which of the following is MOST likely the first 24 bits of a BSSID?",
+  "correct": [
+   "Vendor OUI"
+  ],
+  "wrong": [
+   "SSID hash",
+   "Channel number",
+   "VLAN ID"
+  ],
+  "ex": "Like any MAC, the first half often identifies the vendor."
+ },
+ {
+  "q": "Clients connect to \"Corp\" but get IPs from the guest subnet.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "Wrong SSID VLAN"
+  ],
+  "wrong": [
+   "Wrong BSSID on the AP",
+   "SSID name is too long",
+   "Beacon interval too short"
+  ],
+  "ex": "SSID-to-VLAN mapping is incorrect."
+ },
+ {
+  "q": "A technician scans a hallway and sees \"SchoolNet\" from three APs with different MAC addresses and one \"schoolnet\" network from an unknown device.\nWhich conclusions are reasonable? (Choose two.)",
+  "correct": [
+   "The three form an ESS",
+   "Lowercase is distinct"
+  ],
+  "wrong": [
+   "All four are one network",
+   "The MACs are user devices",
+   "The SSID is hidden"
+  ],
+  "ex": "SSIDs are case-sensitive; one SSID across several BSSIDs is an ESS."
+ },
+ {
+  "q": "A help desk technician must tell a user which network name to select on a new laptop.\nWhich value should the technician give?",
+  "correct": [
+   "SSID"
+  ],
+  "wrong": [
+   "BSSID",
+   "OUI",
+   "VLAN ID"
+  ],
+  "ex": "Users select the SSID."
+ }
+]

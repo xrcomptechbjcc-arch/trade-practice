@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes end-of-life (EOL) for a network product?",
+  "correct": [
+   "The vendor has stopped selling the product and is phasing it out."
+  ],
+  "wrong": [
+   "The vendor is still shipping new units and adding features.",
+   "The product was just released and is now available to buy.",
+   "The vendor guarantees support for another ten years."
+  ],
+  "ex": "EOL means the vendor stops selling the product; support may continue for a time."
+ },
+ {
+  "q": "Which of the following statements BEST describes end-of-support (EOS)?",
+  "correct": [
+   "The vendor no longer provides patches, updates, or technical support."
+  ],
+  "wrong": [
+   "The product is still fully supported with regular updates.",
+   "The product has just been released to the market.",
+   "The vendor is offering free hardware replacements."
+  ],
+  "ex": "After EOS, the vendor provides no updates or technical assistance."
+ },
+ {
+  "q": "A vendor announces that a switch model will receive no further security patches after next June.\nWhich milestone does this describe?",
+  "correct": [
+   "End of support"
+  ],
+  "wrong": [
+   "General availability",
+   "Beta release date",
+   "Firmware rollback"
+  ],
+  "ex": "No more patches means end of support."
+ },
+ {
+  "q": "A company runs firewalls that reached end of support two years ago.\nWhich is the GREATEST risk?",
+  "correct": [
+   "Unpatched vulnerabilities"
+  ],
+  "wrong": [
+   "Faster throughput",
+   "Fewer features",
+   "Lower power use"
+  ],
+  "ex": "EOS devices no longer get security fixes."
+ },
+ {
+  "q": "A manager plans for EOS switches.\nWhich actions are BEST? (Choose two.)",
+  "correct": [
+   "Budget replacements",
+   "Plan a migration"
+  ],
+  "wrong": [
+   "Ignore it until failure",
+   "Disable all logging now",
+   "Remove the switches today"
+  ],
+  "ex": "Plan and fund replacements before EOS."
+ },
+ {
+  "q": "Which of the following is the PRIMARY purpose of patch management?",
+  "correct": [
+   "Fix bugs and vulnerabilities"
+  ],
+  "wrong": [
+   "Increase cable length limits",
+   "Add new VLAN numbers",
+   "Change device IP addresses"
+  ],
+  "ex": "Patches address security flaws and bugs."
+ },
+ {
+  "q": "A critical vulnerability is announced for the company's router OS. A patch is available.\nWhich step should be taken FIRST?",
+  "correct": [
+   "Test patch in lab"
+  ],
+  "wrong": [
+   "Deploy to all routers now",
+   "Ignore until next year",
+   "Uninstall the router OS"
+  ],
+  "ex": "Test patches before production deployment when possible."
+ },
+ {
+  "q": "Which of the following BEST describes firmware?",
+  "correct": [
+   "Low-level device software"
+  ],
+  "wrong": [
+   "A productivity app",
+   "A cloud database",
+   "A web browser"
+  ],
+  "ex": "Firmware controls hardware functions."
+ },
+ {
+  "q": "After a switch firmware upgrade, several ports stop working.\nWhich is the BEST immediate action?",
+  "correct": [
+   "Roll back firmware"
+  ],
+  "wrong": [
+   "Replace every switch",
+   "Disable all ports",
+   "Change all VLAN IDs"
+  ],
+  "ex": "Revert to the previous known-good firmware."
+ },
+ {
+  "q": "Which of the following should be done BEFORE upgrading a router's OS?",
+  "correct": [
+   "Back up configuration"
+  ],
+  "wrong": [
+   "Delete the startup config",
+   "Disable all interfaces",
+   "Clear the routing table"
+  ],
+  "ex": "A backup allows restoration if the upgrade fails."
+ },
+ {
+  "q": "A technician prepares a firmware upgrade.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Verify file hash",
+   "Schedule maintenance window"
+  ],
+  "wrong": [
+   "Upgrade during peak business hours",
+   "Skip reading the release notes",
+   "Use firmware posted on a forum"
+  ],
+  "ex": "Verify integrity and minimize user impact."
+ },
+ {
+  "q": "Which of the following is the PRIMARY reason to verify a firmware file's hash?",
+  "correct": [
+   "Ensure integrity"
+  ],
+  "wrong": [
+   "Faster downloads",
+   "Smaller files",
+   "New features"
+  ],
+  "ex": "Hashes confirm the file wasn't corrupted or tampered with."
+ },
+ {
+  "q": "A technician downloads firmware from the vendor site, and the SHA-256 hash doesn't match the published value.\nWhich is the BEST action?",
+  "correct": [
+   "Do not install it"
+  ],
+  "wrong": [
+   "Install it anyway now",
+   "Rename the file first",
+   "Disable the hash check"
+  ],
+  "ex": "A mismatch indicates corruption or tampering."
+ },
+ {
+  "q": "Which of the following BEST describes decommissioning?",
+  "correct": [
+   "Retiring equipment securely"
+  ],
+  "wrong": [
+   "Installing new equipment",
+   "Patching devices",
+   "Moving racks"
+  ],
+  "ex": "Decommissioning removes devices from service properly."
+ },
+ {
+  "q": "A company is retiring old routers that contain VPN keys and passwords.\nWhich step is MOST important?",
+  "correct": [
+   "Wipe the configuration"
+  ],
+  "wrong": [
+   "Sell them as-is online",
+   "Recycle them unchanged",
+   "Store them unlocked"
+  ],
+  "ex": "Sanitize devices to protect sensitive data."
+ },
+ {
+  "q": "A technician decommissions a switch.\nWhich tasks are needed? (Choose two.)",
+  "correct": [
+   "Erase configuration",
+   "Update documentation"
+  ],
+  "wrong": [
+   "Keep it on the network",
+   "Leave its IP in DNS",
+   "Skip the asset record"
+  ],
+  "ex": "Wipe data and update records."
+ },
+ {
+  "q": "Which of the following describes software lifecycle management?",
+  "correct": [
+   "Tracking versions/updates"
+  ],
+  "wrong": [
+   "Tracking cable runs and labels",
+   "Tracking room temperature",
+   "Tracking IP address usage"
+  ],
+  "ex": "It covers installation, updates, and retirement of software."
+ },
+ {
+  "q": "An audit finds switches running five different OS versions.\nWhich practice BEST addresses this?",
+  "correct": [
+   "Standardize versions"
+  ],
+  "wrong": [
+   "Add more switches",
+   "Disable updates",
+   "Rename switches"
+  ],
+  "ex": "Standard versions simplify management and security."
+ },
+ {
+  "q": "Which of the following is a risk of running outdated OS versions on network devices?",
+  "correct": [
+   "Attackers can use known, published exploits against them."
+  ],
+  "wrong": [
+   "Devices run noticeably faster on old versions.",
+   "Older versions always have fewer bugs overall.",
+   "Older versions improve compatibility with new gear."
+  ],
+  "ex": "Older versions often have public vulnerabilities."
+ },
+ {
+  "q": "A vendor releases a firmware update that adds features but also fixes a critical security flaw.\nWhich factor should drive deployment priority?",
+  "correct": [
+   "Security fix severity"
+  ],
+  "wrong": [
+   "Length of the release notes",
+   "The vendor's logo design",
+   "The firmware file size"
+  ],
+  "ex": "Critical security issues warrant prompt patching."
+ },
+ {
+  "q": "A manager reviews lifecycle milestones.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "EOL: sales end",
+   "EOS: patches end"
+  ],
+  "wrong": [
+   "EOL: product launch",
+   "EOS: new features added",
+   "EOL: free upgrades"
+  ],
+  "ex": "EOL ends sales; EOS ends support."
+ },
+ {
+  "q": "Which of the following is the BEST source for lifecycle dates of a network device?",
+  "correct": [
+   "Vendor EOL notices"
+  ],
+  "wrong": [
+   "Online forum posts",
+   "Social media rumors",
+   "Coworker guesses"
+  ],
+  "ex": "Vendors publish official lifecycle announcements."
+ },
+ {
+  "q": "A firewall vendor announces EOL for a model, with EOS in three years.\nWhich is the BEST response now?",
+  "correct": [
+   "Plan a replacement timeline"
+  ],
+  "wrong": [
+   "Replace all units today",
+   "Ignore it until EOS",
+   "Buy more units"
+  ],
+  "ex": "EOL gives time to plan before EOS."
+ },
+ {
+  "q": "Which of the following is MOST likely to happen after a device reaches EOS?",
+  "correct": [
+   "No security updates"
+  ],
+  "wrong": [
+   "New firmware weekly",
+   "Free hardware swap",
+   "Extended features"
+  ],
+  "ex": "Vendors stop updates after EOS."
+ },
+ {
+  "q": "A patch must be applied to 300 switches with minimal user impact.\nWhich approach is BEST?",
+  "correct": [
+   "A staged rollout"
+  ],
+  "wrong": [
+   "All at once at noon",
+   "Never apply it",
+   "Only on weekends"
+  ],
+  "ex": "Staged deployment limits risk."
+ },
+ {
+  "q": "Which of the following statements BEST describes a maintenance window?",
+  "correct": [
+   "It is an approved period when changes and outages are allowed to happen."
+  ],
+  "wrong": [
+   "It is the time a switch takes to reboot after a crash.",
+   "It is the period that a DHCP lease remains valid.",
+   "It is the time between two scheduled backups."
+  ],
+  "ex": "A scheduled time when changes are allowed."
+ },
+ {
+  "q": "A technician plans OS updates for routers.\nWhich items should be checked? (Choose two.)",
+  "correct": [
+   "Release notes",
+   "Compatibility"
+  ],
+  "wrong": [
+   "SSID broadcast name",
+   "Default VLAN number",
+   "Banner message text"
+  ],
+  "ex": "Review notes and compatibility before upgrading."
+ },
+ {
+  "q": "A vendor's release notes state a new OS needs more RAM than the current routers have.\nWhich is the BEST action?",
+  "correct": [
+   "Upgrade RAM first"
+  ],
+  "wrong": [
+   "Current DHCP lease table",
+   "Wireless heat map",
+   "Rack elevation diagram"
+  ],
+  "ex": "Meet hardware requirements before upgrading."
+ },
+ {
+  "q": "Which of the following is a key step when disposing of a failed hard drive from a network appliance?",
+  "correct": [
+   "Destroy or securely wipe the data before disposal."
+  ],
+  "wrong": [
+   "Throw the drive in the regular office trash.",
+   "Sell the drive online without wiping it first.",
+   "Keep the drive in an unlocked supply drawer."
+  ],
+  "ex": "Destroy or sanitize storage media."
+ },
+ {
+  "q": "An organization must prove drives from decommissioned NAS units were destroyed.\nWhich document is BEST?",
+  "correct": [
+   "A certificate of destruction"
+  ],
+  "wrong": [
+   "A logical network diagram",
+   "A rack elevation diagram",
+   "A signed SLA document"
+  ],
+  "ex": "Certificates document secure disposal."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason to keep spare hardware for EOL devices?",
+  "correct": [
+   "Replace failures quickly"
+  ],
+  "wrong": [
+   "Increase uplink bandwidth",
+   "Reduce software licensing",
+   "Speed up patch testing"
+  ],
+  "ex": "Spares help until migration completes."
+ },
+ {
+  "q": "A company manages software lifecycles.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Track versions",
+   "Apply patches regularly"
+  ],
+  "wrong": [
+   "Never update stable devices",
+   "Use unlicensed software copies",
+   "Ignore vendor lifecycle notices"
+  ],
+  "ex": "Version tracking and patching are key."
+ },
+ {
+  "q": "A technician discovers an unmanaged switch with factory firmware from 2014.\nWhich is the BEST next step?",
+  "correct": [
+   "Assess, then update/replace"
+  ],
+  "wrong": [
+   "Leave it running unchanged",
+   "Hide it in a closet",
+   "Disable all of its ports"
+  ],
+  "ex": "Old firmware should be updated or the device replaced."
+ },
+ {
+  "q": "Which of the following is the BEST reason to subscribe to vendor security advisories?",
+  "correct": [
+   "Learn of new vulnerabilities"
+  ],
+  "wrong": [
+   "Receive free replacement hardware",
+   "Increase switch forwarding speed",
+   "Reduce the cost of new cabling"
+  ],
+  "ex": "Advisories announce flaws and patches."
+ },
+ {
+  "q": "A zero-day vulnerability affects a router OS, but no patch exists yet.\nWhich is the BEST action?",
+  "correct": [
+   "Apply the vendor's mitigations"
+  ],
+  "wrong": [
+   "Wait and do nothing",
+   "Remove all firewalls",
+   "Reboot the router"
+  ],
+  "ex": "Use workarounds until a patch is released."
+ },
+ {
+  "q": "Which of the following describes \"software management\" in network operations?",
+  "correct": [
+   "Managing OS and patches"
+  ],
+  "wrong": [
+   "Managing rack power and cooling",
+   "Managing cable runs and labels",
+   "Managing IP address plans"
+  ],
+  "ex": "It covers device software versions and updates."
+ },
+ {
+  "q": "A technician lists decommissioning steps.\nWhich are CORRECT? (Choose two.)",
+  "correct": [
+   "Remove from monitoring",
+   "Reclaim IP addresses"
+  ],
+  "wrong": [
+   "Keep its DNS record active",
+   "Leave its SNMP polling enabled",
+   "Skip wiping its configuration"
+  ],
+  "ex": "Clean up monitoring and address records."
+ },
+ {
+  "q": "After removing an old server, monitoring keeps sending \"host down\" alerts.\nWhich step was missed?",
+  "correct": [
+   "Remove from monitoring"
+  ],
+  "wrong": [
+   "Add RAM to the server",
+   "Update the DNS records",
+   "Renew the DHCP lease"
+  ],
+  "ex": "Decommissioning includes updating monitoring."
+ },
+ {
+  "q": "Which of the following is MOST likely to require a hardware refresh?",
+  "correct": [
+   "EOS devices"
+  ],
+  "wrong": [
+   "New APs",
+   "Supported devices",
+   "Patched gear"
+  ],
+  "ex": "Unsupported devices should be replaced."
+ },
+ {
+  "q": "A business must comply with a policy that forbids unsupported devices on the network.\nWhich device must be replaced?",
+  "correct": [
+   "Switch past EOS"
+  ],
+  "wrong": [
+   "Switch under warranty",
+   "Router with latest OS",
+   "AP under support"
+  ],
+  "ex": "Devices past EOS violate the policy."
+ },
+ {
+  "q": "Which of the following statements BEST describes a golden image for OS deployment?",
+  "correct": [
+   "It is an approved, tested standard image used to build devices consistently."
+  ],
+  "wrong": [
+   "It is a corrupted test build that should never be deployed.",
+   "It is a beta firmware release that is used only for evaluation.",
+   "It is a backup of user data taken from a single device."
+  ],
+  "ex": "A golden image is a known-good standard."
+ },
+ {
+  "q": "An engineer reviews patch processes.\nWhich practices reduce risk? (Choose two.)",
+  "correct": [
+   "Test before production",
+   "Have rollback plan"
+  ],
+  "wrong": [
+   "Patch with no config backup",
+   "Skip the change approval step",
+   "Patch during peak business hours"
+  ],
+  "ex": "Testing and rollback plans reduce outage risk."
+ },
+ {
+  "q": "A firmware update requires a reboot, and the switch serves a hospital ward.\nWhich approach is BEST?",
+  "correct": [
+   "Schedule an off-hours window"
+  ],
+  "wrong": [
+   "Reboot it immediately now",
+   "Never update the switch",
+   "Unplug it during the day"
+  ],
+  "ex": "Use a maintenance window to minimize impact."
+ },
+ {
+  "q": "Which of the following statements BEST describes end of sale?",
+  "correct": [
+   "The vendor stops selling the product, though support may continue for a time."
+  ],
+  "wrong": [
+   "The vendor stops patching the product immediately.",
+   "The vendor launches the product for the first time.",
+   "The vendor extends support for the product indefinitely."
+  ],
+  "ex": "End of sale is often used interchangeably with EOL."
+ },
+ {
+  "q": "A technician must replace a failed module on an EOL chassis, but the vendor no longer sells it.\nWhich is the BEST option?",
+  "correct": [
+   "Use spare/plan upgrade"
+  ],
+  "wrong": [
+   "Buy from unknown sources",
+   "Leave the slot empty forever",
+   "Downgrade the OS"
+  ],
+  "ex": "Spares bridge the gap; plan migration."
+ },
+ {
+  "q": "Which of the following lifecycle document tracks purchase and warranty dates?",
+  "correct": [
+   "Asset inventory list"
+  ],
+  "wrong": [
+   "Wireless heat map",
+   "Cable map of jacks",
+   "Layer 3 routing diagram"
+  ],
+  "ex": "Asset records track lifecycle data."
+ },
+ {
+  "q": "A manager reviews EOL and EOS.\nWhich actions should follow an EOL announcement? (Choose two.)",
+  "correct": [
+   "Identify affected assets",
+   "Budget for replacement"
+  ],
+  "wrong": [
+   "Ignore it until an outage",
+   "Turn off monitoring for them",
+   "Remove all of their backups"
+  ],
+  "ex": "Identify and plan."
+ },
+ {
+  "q": "A patch fixed a bug but caused high CPU on half the routers.\nWhich is the BEST next step?",
+  "correct": [
+   "Roll back and report"
+  ],
+  "wrong": [
+   "Install more patches now",
+   "Disable the CPU alerts",
+   "Reboot the routers hourly"
+  ],
+  "ex": "Revert and inform the vendor."
+ },
+ {
+  "q": "Which of the following is the MOST secure way to obtain firmware?",
+  "correct": [
+   "The vendor's official site"
+  ],
+  "wrong": [
+   "A torrent link",
+   "A forum post",
+   "An unknown USB drive"
+  ],
+  "ex": "Use trusted official sources."
+ },
+ {
+  "q": "A school's core switch is past EOS, and the budget for a replacement won't be approved until next fiscal year.\nWhich is the BEST interim action?",
+  "correct": [
+   "Document risk, add controls"
+  ],
+  "wrong": [
+   "Remove the switch today",
+   "Ignore the risk entirely",
+   "Disable logging on it"
+  ],
+  "ex": "Record the accepted risk and apply compensating controls until replacement."
+ }
+]

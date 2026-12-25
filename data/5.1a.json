@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following is the FIRST step in the CompTIA troubleshooting methodology?",
+  "correct": [
+   "Identify the problem"
+  ],
+  "wrong": [
+   "Establish a theory of cause",
+   "Test the theory to confirm",
+   "Implement the solution now"
+  ],
+  "ex": "Troubleshooting begins by identifying the problem."
+ },
+ {
+  "q": "A user reports \"the internet is down.\" A technician immediately replaces the user's switch.\nWhich step did the technician skip FIRST?",
+  "correct": [
+   "Identify the problem"
+  ],
+  "wrong": [
+   "Document the findings later",
+   "Verify full functionality",
+   "Implement preventive measures"
+  ],
+  "ex": "Gather information before acting."
+ },
+ {
+  "q": "A technician begins identifying a network problem.\nWhich actions belong in this step? (Choose two.)",
+  "correct": [
+   "Question users",
+   "Gather information"
+  ],
+  "wrong": [
+   "Implement the fix",
+   "Escalate immediately",
+   "Document lessons learned"
+  ],
+  "ex": "Identify the problem by collecting information and talking to users."
+ },
+ {
+  "q": "Which of the following question is MOST useful when identifying a problem?",
+  "correct": [
+   "What changed recently on the network or this device?"
+  ],
+  "wrong": [
+   "Which vendor makes the PC that you are using?",
+   "How long have you worked for the company so far?",
+   "What color is the network cable on your desk?"
+  ],
+  "ex": "Recent changes often explain new issues."
+ },
+ {
+  "q": "Several users lose network access shortly after a switch firmware upgrade.\nWhich part of \"identify the problem\" points to the cause?",
+  "correct": [
+   "Determine recent changes"
+  ],
+  "wrong": [
+   "Approach problems together",
+   "Escalate to vendor first",
+   "Document lessons learned"
+  ],
+  "ex": "Recent changes are prime suspects."
+ },
+ {
+  "q": "Which of the following BEST describes \"duplicate the problem, if possible\"?",
+  "correct": [
+   "Reproduce the issue"
+  ],
+  "wrong": [
+   "Create a second ticket",
+   "Copy the config file",
+   "Clone the user's PC"
+  ],
+  "ex": "Reproducing confirms the symptom and aids diagnosis."
+ },
+ {
+  "q": "A user says a web app fails \"sometimes.\" The technician tries the same steps on the user's PC and sees the error.\nWhich step is the technician performing?",
+  "correct": [
+   "Duplicate the problem"
+  ],
+  "wrong": [
+   "Implement the solution",
+   "Verify full functionality",
+   "Document findings"
+  ],
+  "ex": "Reproducing the issue is part of identifying it."
+ },
+ {
+  "q": "Which of the following describes \"identify symptoms\"?",
+  "correct": [
+   "Note effects"
+  ],
+  "wrong": [
+   "Guess the root cause first",
+   "Replace suspect hardware",
+   "Close the ticket early"
+  ],
+  "ex": "Symptoms are what users and tools observe."
+ },
+ {
+  "q": "A technician gathers information about an outage.\nWhich sources are useful? (Choose two.)",
+  "correct": [
+   "Device logs",
+   "User reports"
+  ],
+  "wrong": [
+   "Vendor marketing material",
+   "Last year's budget sheet",
+   "The company org chart"
+  ],
+  "ex": "Logs and user input describe the problem."
+ },
+ {
+  "q": "A help desk receives complaints about slow Wi-Fi, a printer offline, and email bouncing — all from different departments.\nWhich approach is BEST?",
+  "correct": [
+   "Approach problems individually"
+  ],
+  "wrong": [
+   "Treat as one issue",
+   "Fix the easiest first, ignore rest",
+   "Close all tickets"
+  ],
+  "ex": "Multiple problems should be handled one at a time."
+ },
+ {
+  "q": "Which of the following BEST describes \"approach multiple problems individually\"?",
+  "correct": [
+   "Separate issues"
+  ],
+  "wrong": [
+   "Combine all issues into one",
+   "Ignore the smaller issues",
+   "Escalate everything at once"
+  ],
+  "ex": "Unrelated issues should each be diagnosed."
+ },
+ {
+  "q": "A user reports no network access. The technician checks the link light and finds it off.\nWhich type of information has the technician gathered?",
+  "correct": [
+   "Symptom"
+  ],
+  "wrong": [
+   "Solution",
+   "Lesson learned",
+   "Root cause confirmed"
+  ],
+  "ex": "A dark link light is an observable symptom."
+ },
+ {
+  "q": "Which of the following is the MOST likely reason to ask \"When did it last work?\"",
+  "correct": [
+   "Build a timeline"
+  ],
+  "wrong": [
+   "Assign blame for the outage",
+   "Close the ticket faster",
+   "Order replacement hardware"
+  ],
+  "ex": "A timeline helps correlate with changes."
+ },
+ {
+  "q": "Users say the VPN worked yesterday but not today. A firewall rule change was logged overnight.\nWhich identification step revealed the likely cause?",
+  "correct": [
+   "Asking what changed recently, which revealed the firewall rule change."
+  ],
+  "wrong": [
+   "Replacing the VPN client on every laptop in the building.",
+   "Documenting the final fix in the knowledge base.",
+   "Escalating directly to the VPN vendor's support team."
+  ],
+  "ex": "Change logs highlight recent modifications."
+ },
+ {
+  "q": "A technician identifies a problem with a branch office link.\nWhich questions are BEST to ask? (Choose two.)",
+  "correct": [
+   "Who is affected?",
+   "When did it start?"
+  ],
+  "wrong": [
+   "Which vendor built the switch?",
+   "How old is the building?",
+   "What brand is the UPS?"
+  ],
+  "ex": "Scope and timing are key details."
+ },
+ {
+  "q": "Which of the following describes determining the problem's scope?",
+  "correct": [
+   "Who/what is affected"
+  ],
+  "wrong": [
+   "Which vendor to blame",
+   "What to purchase",
+   "When to document"
+  ],
+  "ex": "Scope tells whether the issue is local or widespread."
+ },
+ {
+  "q": "One user can't reach the file server, but everyone else in the department can.\nWhich conclusion about scope is BEST?",
+  "correct": [
+   "Local to user"
+  ],
+  "wrong": [
+   "The entire network is down",
+   "An ISP-wide outage",
+   "A data center failure"
+  ],
+  "ex": "A single affected user suggests a local issue."
+ },
+ {
+  "q": "Which of the following tool output is MOST helpful when identifying a problem?",
+  "correct": [
+   "Logs and errors"
+  ],
+  "wrong": [
+   "Network purchase orders",
+   "Vendor marketing brochure",
+   "Last year's budget"
+  ],
+  "ex": "Logs provide evidence."
+ },
+ {
+  "q": "A technician starts reconfiguring the core router before asking users what they see.\nWhich risk does this create?",
+  "correct": [
+   "Wasted effort"
+  ],
+  "wrong": [
+   "Faster resolution every time",
+   "Better documentation",
+   "Fewer help desk tickets"
+  ],
+  "ex": "Acting before identifying can make things worse."
+ },
+ {
+  "q": "Which of the following describes \"question the obvious\"?",
+  "correct": [
+   "Check simple causes"
+  ],
+  "wrong": [
+   "Ignore simple causes",
+   "Start with complex fixes",
+   "Replace all hardware"
+  ],
+  "ex": "Simple issues (power, cables) are often overlooked."
+ },
+ {
+  "q": "A technician identifies a printing problem.\nWhich simple checks should be confirmed early? (Choose two.)",
+  "correct": [
+   "Is it powered on?",
+   "Is it connected?"
+  ],
+  "wrong": [
+   "Is the firmware from 2010?",
+   "Is the core router new?",
+   "Is the ISP changing?"
+  ],
+  "ex": "Start with basic physical checks."
+ },
+ {
+  "q": "A user reports a \"network problem,\" but only one website fails; others load.\nWhich is the BEST next step?",
+  "correct": [
+   "Narrow down symptoms"
+  ],
+  "wrong": [
+   "Reboot the core switch",
+   "Replace the NIC",
+   "Call the ISP immediately"
+  ],
+  "ex": "Precise symptoms guide diagnosis."
+ },
+ {
+  "q": "Which of the following is MOST likely gathered during problem identification?",
+  "correct": [
+   "Error codes"
+  ],
+  "wrong": [
+   "Final fix steps",
+   "Lessons learned",
+   "Preventive measures"
+  ],
+  "ex": "Error codes are information about the problem."
+ },
+ {
+  "q": "An outage affects all users in Building B but not Building A.\nWhich information has the technician established?",
+  "correct": [
+   "The scope of the outage, which is limited to Building B."
+  ],
+  "wrong": [
+   "The confirmed root cause of the outage in Building B.",
+   "The final fix that will restore service for Building B.",
+   "The lessons learned to document after the outage ends."
+  ],
+  "ex": "Knowing which users are affected defines scope."
+ },
+ {
+  "q": "Which of the following describes the purpose of identifying the problem?",
+  "correct": [
+   "Define issue clearly"
+  ],
+  "wrong": [
+   "Close tickets quickly",
+   "Assign blame",
+   "Buy new gear"
+  ],
+  "ex": "A clear definition guides the rest of troubleshooting."
+ },
+ {
+  "q": "A senior tech coaches a junior tech on identifying problems.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Listen to the user fully",
+   "Check monitoring tools"
+  ],
+  "wrong": [
+   "Assume the cause quickly",
+   "Skip user questions entirely",
+   "Fix before investigating"
+  ],
+  "ex": "Gather facts from people and tools."
+ },
+ {
+  "q": "A user says, \"My computer can't print,\" but the printer queue shows jobs from other users printing fine.\nWhich is the BEST conclusion at this stage?",
+  "correct": [
+   "The issue is likely specific to the user's PC or print settings."
+  ],
+  "wrong": [
+   "The printer hardware has failed and must be replaced today.",
+   "The print server is down for every user in the building.",
+   "The network switch is dropping all print traffic from users."
+  ],
+  "ex": "Other users printing narrows the scope."
+ },
+ {
+  "q": "Which of the following step comes immediately AFTER identifying the problem?",
+  "correct": [
+   "Establish a theory"
+  ],
+  "wrong": [
+   "Implement solution",
+   "Verify functionality",
+   "Document findings"
+  ],
+  "ex": "Next you form a theory of probable cause."
+ },
+ {
+  "q": "Monitoring shows packet loss on one WAN link starting at 9:05 AM, when complaints began.\nWhich identification activity does this support?",
+  "correct": [
+   "Correlating the start of packet loss with a recent change or event."
+  ],
+  "wrong": [
+   "Implementing a fix by replacing the WAN router right away.",
+   "Verifying full system functionality after the fix is in place.",
+   "Documenting lessons learned in the final incident report."
+  ],
+  "ex": "Monitoring data confirms timing."
+ },
+ {
+  "q": "Which of the following describes \"gather information\" in troubleshooting?",
+  "correct": [
+   "Collect facts first"
+  ],
+  "wrong": [
+   "Make immediate changes",
+   "Order replacement parts",
+   "Write the final report"
+  ],
+  "ex": "Facts precede theories."
+ },
+ {
+  "q": "A network team responds to an outage.\nWhich activities are part of identifying the problem? (Choose two.)",
+  "correct": [
+   "Review recent changes",
+   "Check alerts/logs"
+  ],
+  "wrong": [
+   "Apply the fix",
+   "Write lessons learned",
+   "Implement prevention"
+  ],
+  "ex": "Identification is about information gathering."
+ },
+ {
+  "q": "A user reports intermittent disconnects only in the afternoon.\nWhich question BEST helps identify the problem?",
+  "correct": [
+   "What happens then?"
+  ],
+  "wrong": [
+   "Which OS version is installed?",
+   "What is your job title?",
+   "Which building entrance?"
+  ],
+  "ex": "Patterns tied to time can reveal causes."
+ },
+ {
+  "q": "Which of the following is MOST likely a symptom rather than a cause?",
+  "correct": [
+   "Slow web pages"
+  ],
+  "wrong": [
+   "Duplex mismatch",
+   "Bad cable",
+   "STP loop"
+  ],
+  "ex": "Slowness is observed; the others are causes."
+ },
+ {
+  "q": "A technician can't reproduce a user's reported problem on-site.\nWhich is the BEST next step?",
+  "correct": [
+   "Gather more details/logs"
+  ],
+  "wrong": [
+   "Close ticket immediately",
+   "Replace user's PC",
+   "Reboot the core"
+  ],
+  "ex": "More information is needed."
+ },
+ {
+  "q": "Which of the following BEST describes \"identify the problem\" outcome?",
+  "correct": [
+   "Problem statement"
+  ],
+  "wrong": [
+   "An installed fix",
+   "A final written report",
+   "A hardware purchase order"
+  ],
+  "ex": "You should know what is wrong and who is affected."
+ },
+ {
+  "q": "A help desk logs a ticket for a network issue.\nWhich details should be captured? (Choose two.)",
+  "correct": [
+   "Affected devices",
+   "Error messages"
+  ],
+  "wrong": [
+   "User's department budget",
+   "The user's PC brand only",
+   "Ticket submission time zone"
+  ],
+  "ex": "Precise details aid diagnosis."
+ },
+ {
+  "q": "A switch shows ports flapping in the log at the same times users report drops.\nWhich step is the technician performing?",
+  "correct": [
+   "Gathering info"
+  ],
+  "wrong": [
+   "Testing a theory",
+   "Implementing a fix",
+   "Documenting lessons"
+  ],
+  "ex": "Reviewing logs is information gathering."
+ },
+ {
+  "q": "Which of the following is MOST likely to mislead early troubleshooting?",
+  "correct": [
+   "Assumptions"
+  ],
+  "wrong": [
+   "Interviewing users",
+   "Reviewing device logs",
+   "Checking monitoring data"
+  ],
+  "ex": "Guessing without evidence wastes time."
+ },
+ {
+  "q": "Users report \"everything is slow.\" Monitoring shows high utilization on the internet link only.\nWhich is the BEST problem statement?",
+  "correct": [
+   "The link to the internet is saturated, causing slowness for all users."
+  ],
+  "wrong": [
+   "All switches in the building have failed at the same time.",
+   "Every user's PC needs new memory to browse faster.",
+   "The DNS server is down, so no sites can load at all."
+  ],
+  "ex": "Evidence narrows the issue."
+ },
+ {
+  "q": "Which of the following question helps determine if the problem is new or recurring?",
+  "correct": [
+   "Has this happened before?"
+  ],
+  "wrong": [
+   "Which browser is installed?",
+   "Which desk do you use?",
+   "Who approved your PC?"
+  ],
+  "ex": "History reveals patterns."
+ },
+ {
+  "q": "A technician identifies an issue with a new VoIP rollout.\nWhich information is relevant? (Choose two.)",
+  "correct": [
+   "Call quality issues",
+   "Rollout timing"
+  ],
+  "wrong": [
+   "Handset model numbers",
+   "Phone firmware vendor",
+   "Number of phone lines billed"
+  ],
+  "ex": "Symptoms and change timing."
+ },
+ {
+  "q": "A technician receives a vague ticket: \"Network bad.\"\nWhich is the BEST first action?",
+  "correct": [
+   "Contact the user"
+  ],
+  "wrong": [
+   "Reboot the firewall",
+   "Replace the switch",
+   "Close the ticket"
+  ],
+  "ex": "Clarify the problem first."
+ },
+ {
+  "q": "Which of the following BEST describes the role of users in identifying problems?",
+  "correct": [
+   "Source of symptoms"
+  ],
+  "wrong": [
+   "Source of fixes",
+   "Approvers of changes",
+   "Vendors"
+  ],
+  "ex": "Users describe what they experience."
+ },
+ {
+  "q": "Two problems are reported: a printer jam and a VLAN misconfiguration. They are unrelated.\nWhich approach is BEST?",
+  "correct": [
+   "Handle each separately"
+  ],
+  "wrong": [
+   "Fix both with one change",
+   "Ignore the printer",
+   "Escalate both to ISP"
+  ],
+  "ex": "Unrelated problems should be approached individually."
+ },
+ {
+  "q": "Which of the following is MOST important to avoid when identifying a problem?",
+  "correct": [
+   "Making assumptions about the cause before gathering enough information."
+  ],
+  "wrong": [
+   "Asking users questions about the symptoms they are seeing.",
+   "Reviewing device logs for errors around the time of failure.",
+   "Checking whether anything changed on the network recently."
+  ],
+  "ex": "Premature conclusions mislead."
+ },
+ {
+  "q": "A technician uses monitoring tools to identify a problem.\nWhich outputs help? (Choose two.)",
+  "correct": [
+   "Error counters",
+   "Recent alerts"
+  ],
+  "wrong": [
+   "Office floor plan",
+   "Vendor marketing sheets",
+   "Asset purchase dates"
+  ],
+  "ex": "Tool data supports identification."
+ },
+ {
+  "q": "A switch upgrade was done at 2 AM; at 8 AM users in that closet report no connectivity.\nWhich identification step BEST connects these facts?",
+  "correct": [
+   "Check for changes"
+  ],
+  "wrong": [
+   "Escalate to the CEO",
+   "Write lessons learned",
+   "Replace all of the PCs"
+  ],
+  "ex": "Correlating changes with symptoms."
+ },
+ {
+  "q": "Which of the following describes a \"problem statement\"?",
+  "correct": [
+   "Issue summary"
+  ],
+  "wrong": [
+   "A list of purchased parts",
+   "A logical network diagram",
+   "A final fix report"
+  ],
+  "ex": "It clearly states what is wrong."
+ },
+ {
+  "q": "Only wireless users on the 3rd floor report drops; wired users are fine.\nWhich is the BEST problem scope?",
+  "correct": [
+   "3rd-floor Wi-Fi"
+  ],
+  "wrong": [
+   "Entire network",
+   "Internet provider",
+   "Data center"
+  ],
+  "ex": "Scope narrows to wireless on one floor."
+ },
+ {
+  "q": "Which of the following BEST summarizes \"identify the problem\"?",
+  "correct": [
+   "Gather, define"
+  ],
+  "wrong": [
+   "Fix it immediately",
+   "Document only",
+   "Escalate only"
+  ],
+  "ex": "Collect facts and define the issue."
+ }
+]

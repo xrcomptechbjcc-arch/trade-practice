@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following is the SIXTH step of the CompTIA troubleshooting methodology?",
+  "correct": [
+   "Verify full functionality"
+  ],
+  "wrong": [
+   "Implement the solution",
+   "Document the findings",
+   "Establish a theory of cause"
+  ],
+  "ex": "After implementing, verify everything works and prevent recurrence."
+ },
+ {
+  "q": "Which of the following BEST describes \"verify full system functionality\"?",
+  "correct": [
+   "Confirm all services work"
+  ],
+  "wrong": [
+   "Confirm only one ping works",
+   "Confirm the ticket closed",
+   "Confirm the vendor replied"
+  ],
+  "ex": "Verify the original issue and related functions."
+ },
+ {
+  "q": "After replacing a switch, a technician confirms the user can browse the web but doesn't check VoIP phones on the same switch.\nWhich step was incomplete?",
+  "correct": [
+   "Full verification, since other services and users were not tested."
+  ],
+  "wrong": [
+   "Identifying the problem by interviewing the user.",
+   "Establishing a theory before replacing the switch.",
+   "Escalating to the vendor before replacing the switch."
+  ],
+  "ex": "All affected services should be checked."
+ },
+ {
+  "q": "A technician verifies a fix for a branch office outage.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "Test critical apps",
+   "Confirm with users"
+  ],
+  "wrong": [
+   "Close without testing",
+   "Skip monitoring review",
+   "Assume success"
+  ],
+  "ex": "Validate with tests and user confirmation."
+ },
+ {
+  "q": "Which of the following BEST describes \"implement preventive measures\"?",
+  "correct": [
+   "Prevent recurrence"
+  ],
+  "wrong": [
+   "Close the ticket faster",
+   "Blame the user for it",
+   "Skip documentation"
+  ],
+  "ex": "Address root causes to prevent repeats."
+ },
+ {
+  "q": "A switch port failed because a cable was crushed under a desk. The technician replaces the cable and installs a cable protector.\nWhich part of the step is the cable protector?",
+  "correct": [
+   "Preventive measure"
+  ],
+  "wrong": [
+   "Theory testing",
+   "Problem identification",
+   "Escalation"
+  ],
+  "ex": "The protector prevents recurrence."
+ },
+ {
+  "q": "Which of the following is MOST likely a preventive measure after a power-related outage?",
+  "correct": [
+   "Add UPS protection"
+  ],
+  "wrong": [
+   "Remove all backups",
+   "Disable monitoring",
+   "Close the ticket"
+  ],
+  "ex": "UPS units prevent repeat outages from power events."
+ },
+ {
+  "q": "A DHCP scope ran out of addresses, causing outages. The technician expands the scope.\nWhich preventive measure would BEST help detect this early next time?",
+  "correct": [
+   "Monitoring and alerting on DHCP scope utilization before it is exhausted."
+  ],
+  "wrong": [
+   "Shortening every lease to one minute for all clients.",
+   "Rebooting the DHCP server every morning before work.",
+   "Adding a second SSID for users on the wireless network."
+  ],
+  "ex": "Monitoring warns before exhaustion."
+ },
+ {
+  "q": "An engineer implements preventive measures after a broadcast storm.\nWhich measures are appropriate? (Choose two.)",
+  "correct": [
+   "BPDU guard",
+   "Storm control"
+  ],
+  "wrong": [
+   "Disable STP everywhere",
+   "Remove link monitoring",
+   "Open all trunk ports"
+  ],
+  "ex": "Loop prevention and storm control stop repeats."
+ },
+ {
+  "q": "Which of the following BEST verifies a routing fix for remote sites?",
+  "correct": [
+   "Test reachability and applications from the remote sites themselves."
+  ],
+  "wrong": [
+   "Check the print queue on the HQ printer for errors.",
+   "Reboot local user PCs at headquarters to refresh routes.",
+   "Ask the ISP to confirm the routes are working now."
+  ],
+  "ex": "Confirm traffic flows from affected locations."
+ },
+ {
+  "q": "After a fix, monitoring shows interface errors still incrementing.\nWhich is the BEST conclusion?",
+  "correct": [
+   "Not fully resolved"
+  ],
+  "wrong": [
+   "The fix was fully successful",
+   "Monitoring is broken",
+   "Close the ticket now"
+  ],
+  "ex": "Continued errors indicate an unresolved issue."
+ },
+ {
+  "q": "Which of the following should be confirmed with users during verification?",
+  "correct": [
+   "Issue resolved"
+  ],
+  "wrong": [
+   "Their browser version",
+   "Their desk location",
+   "Their manager's name"
+  ],
+  "ex": "User confirmation validates the fix."
+ },
+ {
+  "q": "A firewall change fixed one application, and the technician tests other key apps to ensure nothing broke.\nWhich activity is this?",
+  "correct": [
+   "The technician is verifying full functionality across other applications."
+  ],
+  "wrong": [
+   "The technician is establishing a theory of probable cause.",
+   "The technician is identifying the problem with the user.",
+   "The technician is documenting lessons learned for the team."
+  ],
+  "ex": "Checking for side effects is part of verification."
+ },
+ {
+  "q": "A manager reviews verification steps.\nWhich are signs of thorough verification? (Choose two.)",
+  "correct": [
+   "Monitoring shows normal",
+   "Users confirm success"
+  ],
+  "wrong": [
+   "Ticket closed quickly",
+   "No tests performed",
+   "Technician assumed success"
+  ],
+  "ex": "Evidence-based verification."
+ },
+ {
+  "q": "Which of the following preventive measure helps against repeated configuration mistakes?",
+  "correct": [
+   "Config templates"
+  ],
+  "wrong": [
+   "Manual ad hoc changes",
+   "No configuration backups",
+   "No change control"
+  ],
+  "ex": "Standardization reduces human error."
+ },
+ {
+  "q": "A misconfigured VLAN caused an outage. The team decides to require peer review for VLAN changes.\nWhich part of the methodology is this?",
+  "correct": [
+   "Prevention"
+  ],
+  "wrong": [
+   "Theory testing",
+   "Problem identification",
+   "Escalation"
+  ],
+  "ex": "Process changes prevent recurrence."
+ },
+ {
+  "q": "Which of the following is MOST likely verified after replacing a failed WAN router?",
+  "correct": [
+   "Routing and VPNs"
+  ],
+  "wrong": [
+   "The user's desktop apps",
+   "Office printer queues",
+   "Workstation screen savers"
+  ],
+  "ex": "Core functions must be confirmed."
+ },
+ {
+  "q": "A fix restores internet access, but the technician doesn't check DNS, email, or VPN.\nWhich risk remains?",
+  "correct": [
+   "Hidden failures"
+  ],
+  "wrong": [
+   "Faster resolution time",
+   "Better documentation",
+   "Fewer open tickets"
+  ],
+  "ex": "Incomplete verification misses other issues."
+ },
+ {
+  "q": "Which of the following BEST describes the relationship between verification and preventive measures?",
+  "correct": [
+   "Both in same step"
+  ],
+  "wrong": [
+   "Different steps entirely",
+   "Neither required",
+   "Only one required"
+  ],
+  "ex": "Step 6 combines verification and prevention."
+ },
+ {
+  "q": "After a fiber cut caused an outage, the team implements prevention.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "Diverse path circuit",
+   "Monitoring/alerts"
+  ],
+  "wrong": [
+   "Remove redundancy",
+   "Single provider only",
+   "Disable alerts"
+  ],
+  "ex": "Path diversity and monitoring reduce impact."
+ },
+ {
+  "q": "An expired certificate caused a service outage. After renewal, the team adds a calendar reminder and monitoring.\nWhich purpose do these serve?",
+  "correct": [
+   "Prevent recurrence"
+  ],
+  "wrong": [
+   "Identify the problem",
+   "Test the theory",
+   "Escalate"
+  ],
+  "ex": "Preventive measures stop future expirations."
+ },
+ {
+  "q": "Which of the following BEST verifies that a Wi-Fi fix worked across a floor?",
+  "correct": [
+   "Walk test/survey"
+  ],
+  "wrong": [
+   "Ping from one desk only",
+   "Ask one user only",
+   "Close ticket"
+  ],
+  "ex": "Coverage must be verified across the area."
+ },
+ {
+  "q": "A technician restores service and closes the ticket, but the problem returns the next day.\nWhich step was MOST likely weak?",
+  "correct": [
+   "Preventive measures were weak, so the underlying cause returned."
+  ],
+  "wrong": [
+   "Problem identification was skipped at the start of the ticket.",
+   "Theory testing used the wrong tool for the issue.",
+   "Documentation was too detailed for others to follow."
+  ],
+  "ex": "Root cause wasn't addressed."
+ },
+ {
+  "q": "Which of the following is MOST likely a preventive measure for overheating switches?",
+  "correct": [
+   "Improve cooling"
+  ],
+  "wrong": [
+   "Remove monitoring",
+   "Add more devices",
+   "Block the vents"
+  ],
+  "ex": "Address environmental causes."
+ },
+ {
+  "q": "An engineer verifies a QoS fix for VoIP.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "Measure jitter",
+   "Test calls"
+  ],
+  "wrong": [
+   "Check printer queues",
+   "Check DHCP lease times",
+   "Check SSID names"
+  ],
+  "ex": "Quality metrics and user tests."
+ },
+ {
+  "q": "Which of the following is MOST likely verified after fixing a DNS issue?",
+  "correct": [
+   "Name resolution works"
+  ],
+  "wrong": [
+   "Cable lengths correct",
+   "PoE budget fine",
+   "Rack doors locked"
+  ],
+  "ex": "Confirm the service that was broken."
+ },
+ {
+  "q": "After resolving a DNS problem, the technician flushes client caches and tests multiple domains.\nWhich step is this?",
+  "correct": [
+   "Verification"
+  ],
+  "wrong": [
+   "Identification",
+   "Theory",
+   "Escalation"
+  ],
+  "ex": "Testing multiple names verifies the fix."
+ },
+ {
+  "q": "Which of the following preventive measure helps detect future link failures quickly?",
+  "correct": [
+   "SNMP traps"
+  ],
+  "wrong": [
+   "A hidden SSID",
+   "Longer patch cables",
+   "More VLANs"
+  ],
+  "ex": "Monitoring alerts on failures."
+ },
+ {
+  "q": "A rogue DHCP server caused an outage. After removing it, the team enables DHCP snooping.\nWhich part of the methodology is enabling snooping?",
+  "correct": [
+   "Prevention"
+  ],
+  "wrong": [
+   "Theory testing",
+   "Problem identification",
+   "Escalation"
+  ],
+  "ex": "Snooping prevents recurrence."
+ },
+ {
+  "q": "A technician verifies a fix for a slow application.\nWhich data confirms improvement? (Choose two.)",
+  "correct": [
+   "Response times",
+   "User feedback"
+  ],
+  "wrong": [
+   "Ticket count only",
+   "Vendor marketing claims",
+   "Rack unit positions"
+  ],
+  "ex": "Metrics and users validate performance."
+ },
+ {
+  "q": "Which of the following describes \"full system\" in verification?",
+  "correct": [
+   "Related systems too"
+  ],
+  "wrong": [
+   "Only the one device",
+   "Only the user's PC",
+   "Only the ticket"
+  ],
+  "ex": "Check dependencies and related services."
+ },
+ {
+  "q": "After replacing a core switch, the technician confirms routing, VLANs, PoE, and monitoring all work.\nWhich step is complete?",
+  "correct": [
+   "Full verification"
+  ],
+  "wrong": [
+   "Problem identified",
+   "Theory established",
+   "Plan created"
+  ],
+  "ex": "Comprehensive checks confirm full functionality."
+ },
+ {
+  "q": "Which of the following preventive measure reduces human error during changes?",
+  "correct": [
+   "Peer review"
+  ],
+  "wrong": [
+   "Rushed after-hours changes",
+   "No documentation",
+   "No pre-change testing"
+  ],
+  "ex": "Process controls reduce mistakes."
+ },
+ {
+  "q": "A port was disabled by port security when a user connected a hub. The technician re-enables it.\nWhich preventive measure is BEST?",
+  "correct": [
+   "User education/policy"
+  ],
+  "wrong": [
+   "Disable port security",
+   "Allow unlimited MACs",
+   "Remove switch"
+  ],
+  "ex": "Address the behavior that caused the violation."
+ },
+ {
+  "q": "After a malware outbreak is cleaned, the team implements prevention.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "Patch systems",
+   "Segment network"
+  ],
+  "wrong": [
+   "Disable AV",
+   "Admin rights for all",
+   "Open SMB"
+  ],
+  "ex": "Reduce vulnerability and spread."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to monitor after a fix?",
+  "correct": [
+   "Confirm stability"
+  ],
+  "wrong": [
+   "Save power on switches",
+   "Change the SSIDs",
+   "Reduce support staff"
+  ],
+  "ex": "Some issues reappear later."
+ },
+ {
+  "q": "An intermittent issue appears fixed, but the technician keeps monitoring for 48 hours.\nWhich practice is this?",
+  "correct": [
+   "Extended monitoring"
+  ],
+  "wrong": [
+   "Escalation to vendor",
+   "Problem identification",
+   "Theory testing"
+  ],
+  "ex": "Intermittent issues need longer observation."
+ },
+ {
+  "q": "Which of the following preventive measure addresses a failed single ISP link?",
+  "correct": [
+   "Second ISP"
+  ],
+  "wrong": [
+   "More wireless SSIDs",
+   "A bigger DHCP scope",
+   "A new user VLAN"
+  ],
+  "ex": "Redundancy prevents future outages."
+ },
+ {
+  "q": "A manager asks how to prevent a repeat of an outage caused by an expired domain.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "Auto-renew",
+   "Expiry alerts"
+  ],
+  "wrong": [
+   "Ignore renewal notices",
+   "Remove admin contacts",
+   "Disable registrar email"
+  ],
+  "ex": "Automate and alert."
+ },
+ {
+  "q": "The verified fix works, and preventive measures are in place.\nWhich step comes NEXT?",
+  "correct": [
+   "Document findings"
+  ],
+  "wrong": [
+   "Identify the problem",
+   "Test the theory",
+   "Escalate"
+  ],
+  "ex": "Documentation is the final step."
+ },
+ {
+  "q": "Which of the following BEST describes user acceptance in verification?",
+  "correct": [
+   "User confirms fix"
+  ],
+  "wrong": [
+   "User closes ticket",
+   "User writes report",
+   "User escalates"
+  ],
+  "ex": "Users confirm their issue is resolved."
+ },
+ {
+  "q": "A user says the issue is fixed, but monitoring still shows packet loss on the link.\nWhich is the BEST action?",
+  "correct": [
+   "Keep investigating, since monitoring shows the problem is not resolved."
+  ],
+  "wrong": [
+   "Close the ticket because the user is satisfied.",
+   "Disable monitoring so the packet loss alerts stop.",
+   "Ask the user to stop reporting problems for now."
+  ],
+  "ex": "Objective data should also show resolution."
+ },
+ {
+  "q": "Which of the following preventive measure helps avoid running out of IP addresses?",
+  "correct": [
+   "Capacity planning"
+  ],
+  "wrong": [
+   "Random scope sizes",
+   "No monitoring",
+   "Static everything"
+  ],
+  "ex": "Plan for growth."
+ },
+ {
+  "q": "An engineer verifies a firewall replacement.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "Test services",
+   "Confirm logging"
+  ],
+  "wrong": [
+   "Skip VPN checks",
+   "Assume rules copied correctly",
+   "Ignore NAT behavior"
+  ],
+  "ex": "Validate function and visibility."
+ },
+ {
+  "q": "After fixing an STP issue, the engineer adds root guard on access-facing ports.\nWhich purpose does root guard serve?",
+  "correct": [
+   "Protect the root"
+  ],
+  "wrong": [
+   "Identify the problem",
+   "Test a theory",
+   "Escalate the issue"
+  ],
+  "ex": "Root guard protects the root bridge election."
+ },
+ {
+  "q": "Which of the following BEST summarizes step six?",
+  "correct": [
+   "Verify and prevent"
+  ],
+  "wrong": [
+   "Plan and escalate",
+   "Identify and question",
+   "Document and close"
+  ],
+  "ex": "Verify full functionality and implement prevention."
+ },
+ {
+  "q": "A loop caused by a user connecting two wall jacks was fixed by unplugging the cable.\nWhich preventive measure is BEST?",
+  "correct": [
+   "Enable BPDU guard on access ports to block switches and loops."
+  ],
+  "wrong": [
+   "Disable STP on all access switches to simplify the network.",
+   "Remove the wall jacks from every office in the building.",
+   "Ask users not to plug in cables without asking first."
+  ],
+  "ex": "BPDU guard shuts ports that receive BPDUs."
+ },
+ {
+  "q": "Which of the following is MOST likely included in preventive measures for physical damage?",
+  "correct": [
+   "Cable protection"
+  ],
+  "wrong": [
+   "New wireless SSIDs",
+   "More VLANs",
+   "Shorter DHCP leases"
+  ],
+  "ex": "Protect cables from damage."
+ },
+ {
+  "q": "After a failed firmware update caused downtime, a team adds prevention.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "Lab testing first",
+   "Staged rollouts"
+  ],
+  "wrong": [
+   "Update all at once",
+   "Skip backups",
+   "Ignore release notes"
+  ],
+  "ex": "Test and stage updates."
+ },
+ {
+  "q": "Which of the following BEST describes why verification includes related services?",
+  "correct": [
+   "Side effects"
+  ],
+  "wrong": [
+   "To save technician time",
+   "To close tickets faster",
+   "To avoid talking to users"
+  ],
+  "ex": "Changes can have side effects."
+ }
+]

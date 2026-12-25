@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following DR sites has power, space, and connectivity but little or no equipment installed?",
+  "correct": [
+   "A cold site"
+  ],
+  "wrong": [
+   "A hot site",
+   "A warm site",
+   "A mobile site"
+  ],
+  "ex": "A cold site is basically an empty facility."
+ },
+ {
+  "q": "Which of the following DR sites is fully equipped with current data and can take over almost immediately?",
+  "correct": [
+   "A hot site"
+  ],
+  "wrong": [
+   "A cold site",
+   "A warm site",
+   "A tape vault"
+  ],
+  "ex": "Hot sites mirror production and switch over quickly."
+ },
+ {
+  "q": "Which of the following DR sites has some equipment and connectivity but needs data restored before use?",
+  "correct": [
+   "A warm site"
+  ],
+  "wrong": [
+   "A hot site",
+   "A cold site",
+   "A tape vault"
+  ],
+  "ex": "Warm sites are partially ready and need recent data loaded."
+ },
+ {
+  "q": "A company needs its systems running at an alternate site within minutes of a disaster, regardless of cost.\nWhich site type is BEST?",
+  "correct": [
+   "A hot site"
+  ],
+  "wrong": [
+   "A cold site",
+   "A warm site",
+   "A tape vault"
+  ],
+  "ex": "Only a hot site meets a minutes-level RTO."
+ },
+ {
+  "q": "A small nonprofit has a tiny budget and can tolerate being down for two weeks after a disaster.\nWhich site type is MOST appropriate?",
+  "correct": [
+   "A cold site"
+  ],
+  "wrong": [
+   "A hot site",
+   "A warm site",
+   "Active-active"
+  ],
+  "ex": "A cold site is cheapest and fits a long RTO."
+ },
+ {
+  "q": "A company can tolerate about one day of downtime and wants moderate cost.\nWhich site type is BEST?",
+  "correct": [
+   "A warm site"
+  ],
+  "wrong": [
+   "A hot site",
+   "A cold site",
+   "A tape vault"
+  ],
+  "ex": "Warm sites balance cost and recovery time."
+ },
+ {
+  "q": "A manager compares DR sites.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Hot site costs most",
+   "Cold site recovers slowest"
+  ],
+  "wrong": [
+   "Cold site costs the most",
+   "Hot site recovers the slowest",
+   "Warm site needs no data restore"
+  ],
+  "ex": "Cost and readiness increase from cold to hot."
+ },
+ {
+  "q": "Which of the following DR site types is the LEAST expensive?",
+  "correct": [
+   "A cold site"
+  ],
+  "wrong": [
+   "A hot site",
+   "A warm site",
+   "Active-active"
+  ],
+  "ex": "Cold sites have minimal equipment."
+ },
+ {
+  "q": "Which of the following DR site types is the MOST expensive to maintain?",
+  "correct": [
+   "A hot site"
+  ],
+  "wrong": [
+   "A cold site",
+   "A warm site",
+   "A tape vault"
+  ],
+  "ex": "Hot sites duplicate production."
+ },
+ {
+  "q": "An organization's RTO is 1 hour, and the DR plan uses a cold site.\nWhich statement is TRUE?",
+  "correct": [
+   "The RTO cannot be met."
+  ],
+  "wrong": [
+   "The RTO is easily met.",
+   "Cold sites are fastest.",
+   "The RPO is too short."
+  ],
+  "ex": "Cold sites take days or weeks to bring online."
+ },
+ {
+  "q": "Which of the following is the BEST reason to place a DR site in a different geographic region?",
+  "correct": [
+   "To avoid shared regional disasters"
+  ],
+  "wrong": [
+   "Reduce WAN costs",
+   "Use the same power grid",
+   "Simplify travel"
+  ],
+  "ex": "Distance protects against regional events."
+ },
+ {
+  "q": "A company's DR site is two miles from headquarters, on the same coastline. A hurricane disables both.\nWhich planning flaw caused this?",
+  "correct": [
+   "Too little separation"
+  ],
+  "wrong": [
+   "Too much WAN bandwidth",
+   "Too many backups",
+   "Too many DR staff"
+  ],
+  "ex": "DR sites should be far enough to avoid the same disaster."
+ },
+ {
+  "q": "An engineer plans a warm site.\nWhich items are typically present? (Choose two.)",
+  "correct": [
+   "Some hardware installed",
+   "Network connectivity"
+  ],
+  "wrong": [
+   "Real-time data replication",
+   "Full duplicate of all servers",
+   "No power or cooling"
+  ],
+  "ex": "Warm sites have partial hardware and connectivity."
+ },
+ {
+  "q": "Which of the following statements BEST describes a cloud-based DR site?",
+  "correct": [
+   "Systems are recovered in a cloud provider's infrastructure instead of a second building."
+  ],
+  "wrong": [
+   "Backup tapes are stored in a locked closet at headquarters.",
+   "A spare switch is kept in an employee's car for emergencies.",
+   "Printed configuration files are kept in a binder off site."
+  ],
+  "ex": "Cloud DR uses provider infrastructure for recovery."
+ },
+ {
+  "q": "A company wants hot-site-like recovery without building a second data center.\nWhich approach is BEST?",
+  "correct": [
+   "Cloud-based DR"
+  ],
+  "wrong": [
+   "Cold site rental",
+   "Tapes in a drawer",
+   "A reciprocal deal"
+  ],
+  "ex": "Cloud DR can provide fast recovery without owning a facility."
+ },
+ {
+  "q": "Which of the following is required before a warm site can resume production?",
+  "correct": [
+   "Restore recent data"
+  ],
+  "wrong": [
+   "Build the facility",
+   "Run new power",
+   "Lay new fiber"
+  ],
+  "ex": "Warm sites must load current data."
+ },
+ {
+  "q": "During a DR test, the team brings the warm site online in 18 hours, but the RTO is 8 hours.\nWhich is the BEST improvement?",
+  "correct": [
+   "Upgrade toward hot site"
+  ],
+  "wrong": [
+   "Move to a cold site",
+   "Increase the RTO quietly",
+   "Cancel future DR tests"
+  ],
+  "ex": "Faster recovery needs a hotter site or automation."
+ },
+ {
+  "q": "Which of the following statements BEST describes a mobile site?",
+  "correct": [
+   "It is a portable facility, such as a trailer, that can be moved where it's needed."
+  ],
+  "wrong": [
+   "It is a fixed hot site building in another city.",
+   "It is a cloud region located in another state.",
+   "It is a tape vault located in a nearby building."
+  ],
+  "ex": "Mobile sites are transportable data centers."
+ },
+ {
+  "q": "A DR planner evaluates site options.\nWhich factors should be considered? (Choose two.)",
+  "correct": [
+   "RTO/RPO needs",
+   "Cost"
+  ],
+  "wrong": [
+   "Vendor of the core switches",
+   "Number of SSIDs at HQ",
+   "Brand of patch cables used"
+  ],
+  "ex": "Recovery targets and budget drive site choice."
+ },
+ {
+  "q": "A hot site's data is replicated every night, but the RPO is 5 minutes.\nWhich is the BEST fix?",
+  "correct": [
+   "Near real-time sync"
+  ],
+  "wrong": [
+   "Weekly replication to the site",
+   "Monthly tapes shipped there",
+   "Disable replication entirely"
+  ],
+  "ex": "Frequent replication meets short RPOs."
+ },
+ {
+  "q": "Which of the following is MOST important to keep at an off-site DR location?",
+  "correct": [
+   "Current backups"
+  ],
+  "wrong": [
+   "Retired inventory lists",
+   "Old brochures",
+   "Spare cables"
+  ],
+  "ex": "Recovery depends on up-to-date data."
+ },
+ {
+  "q": "A business sends backup tapes weekly to a vault 200 miles away.\nWhich DR element does this provide?",
+  "correct": [
+   "Off-site data copies"
+  ],
+  "wrong": [
+   "A hot site facility",
+   "Active-active systems",
+   "Real-time replication"
+  ],
+  "ex": "Off-site storage protects backups."
+ },
+ {
+  "q": "Which of the following statements BEST describes a reciprocal agreement for DR?",
+  "correct": [
+   "Two organizations agree to share facilities with each other during a disaster."
+  ],
+  "wrong": [
+   "Two VLANs share a single trunk link between two switches.",
+   "Two access points share one radio channel in a building.",
+   "Two ISPs share one fiber path into the same building."
+  ],
+  "ex": "Organizations agree to host each other in a disaster."
+ },
+ {
+  "q": "Two similar companies agree to use each other's data centers during disasters.\nWhich arrangement is this?",
+  "correct": [
+   "A reciprocal agreement"
+  ],
+  "wrong": [
+   "A hot site contract",
+   "A cloud DR service",
+   "A tape vault"
+  ],
+  "ex": "Mutual aid agreements share facilities."
+ },
+ {
+  "q": "A manager reviews hot site characteristics.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Current data available",
+   "Equipment ready"
+  ],
+  "wrong": [
+   "Empty floor space only",
+   "Takes weeks to activate",
+   "No network connectivity"
+  ],
+  "ex": "Hot sites are equipped and current."
+ },
+ {
+  "q": "Which of the following DR site types typically has the LONGEST recovery time?",
+  "correct": [
+   "Cold site"
+  ],
+  "wrong": [
+   "Hot site",
+   "Warm site",
+   "Active-active site"
+  ],
+  "ex": "Cold sites need equipment installed."
+ },
+ {
+  "q": "An auditor asks how long the DR site needs to be operational after activation.\nWhich document should answer this?",
+  "correct": [
+   "DR plan"
+  ],
+  "wrong": [
+   "Asset tag list",
+   "Heat map",
+   "Cable map"
+  ],
+  "ex": "The DR plan defines site activation and recovery steps."
+ },
+ {
+  "q": "Which of the following is a key consideration when choosing DR site distance?",
+  "correct": [
+   "Latency for replication"
+  ],
+  "wrong": [
+   "Number of SSIDs",
+   "Brand of racks",
+   "Color of cables"
+  ],
+  "ex": "Distance affects replication latency."
+ },
+ {
+  "q": "Synchronous replication to a DR site 2,000 miles away slows down the primary database.\nWhich is the MOST likely cause?",
+  "correct": [
+   "High replication latency"
+  ],
+  "wrong": [
+   "Too few VLANs",
+   "A wrong SSID",
+   "Weak Wi-Fi"
+  ],
+  "ex": "Synchronous writes wait for the distant site."
+ },
+ {
+  "q": "A company designs a DR site.\nWhich are essential? (Choose two.)",
+  "correct": [
+   "User connectivity",
+   "Failover steps"
+  ],
+  "wrong": [
+   "Same building as headquarters",
+   "Unlabeled equipment in racks",
+   "No staff access procedures"
+  ],
+  "ex": "Users must reach the site, and staff must know the steps."
+ },
+ {
+  "q": "Which of the following statements BEST describes failover to a DR site?",
+  "correct": [
+   "Operations are switched from the failed primary systems to the DR systems."
+  ],
+  "wrong": [
+   "Operations are moved back from the DR site to the primary site.",
+   "A single cable run is tested between two buildings.",
+   "Every server at the primary site is rebooted at once."
+  ],
+  "ex": "Failover moves operations to the alternate site."
+ },
+ {
+  "q": "Which of the following statements BEST describes failback?",
+  "correct": [
+   "Operations return from the DR site to the repaired primary site."
+  ],
+  "wrong": [
+   "Operations move from the primary site to the DR site.",
+   "One failed switch is replaced with a spare unit.",
+   "Backups are tested to confirm they can be restored."
+  ],
+  "ex": "Failback restores operations at the original site."
+ },
+ {
+  "q": "The primary data center is repaired after a fire, and the team moves operations back from the DR site.\nWhich process is this?",
+  "correct": [
+   "Failback"
+  ],
+  "wrong": [
+   "Failover",
+   "Cold start",
+   "Rollback"
+  ],
+  "ex": "Returning to the primary is failback."
+ },
+ {
+  "q": "Which of the following DR site types is MOST likely to have active replication of data?",
+  "correct": [
+   "Hot site"
+  ],
+  "wrong": [
+   "Cold site",
+   "Tape vault",
+   "Empty leased space"
+  ],
+  "ex": "Hot sites keep data current."
+ },
+ {
+  "q": "A company's warm site uses 24-hour-old backups. The RPO is 24 hours.\nWhich statement is TRUE?",
+  "correct": [
+   "RPO is met"
+  ],
+  "wrong": [
+   "RPO is not met",
+   "RTO is met by default",
+   "MTBF is exceeded"
+  ],
+  "ex": "Data loss up to 24 hours is within the RPO."
+ },
+ {
+  "q": "A student matches site types.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Cold – space/power only",
+   "Hot – ready to run"
+  ],
+  "wrong": [
+   "Warm – no hardware",
+   "Cold – instant failover",
+   "Hot – cheapest option"
+  ],
+  "ex": "Cold is empty; hot is fully ready."
+ },
+ {
+  "q": "Which of the following is MOST likely included in a DR site contract?",
+  "correct": [
+   "The activation time"
+  ],
+  "wrong": [
+   "SNMP community count",
+   "Staff parking spots",
+   "Names of VLANs"
+  ],
+  "ex": "Contracts specify how fast the site becomes available."
+ },
+ {
+  "q": "During a regional outage, several customers try to activate the same shared DR provider site.\nWhich risk does this show?",
+  "correct": [
+   "Shared capacity runs out"
+  ],
+  "wrong": [
+   "Too many VLANs on site",
+   "Too few SSIDs on site",
+   "A wrong NTP server"
+  ],
+  "ex": "Shared sites may not support all customers at once."
+ },
+ {
+  "q": "Which of the following is the BEST reason to keep DR site equipment patched and configured?",
+  "correct": [
+   "Ready for activation"
+  ],
+  "wrong": [
+   "Speed up headquarters",
+   "Lower power bills",
+   "Reduce software licenses"
+  ],
+  "ex": "Outdated DR systems delay recovery."
+ },
+ {
+  "q": "During a DR test, servers at the hot site fail to boot because firmware is two years old.\nWhich practice would prevent this?",
+  "correct": [
+   "Maintain the DR systems"
+  ],
+  "wrong": [
+   "Skip future tests",
+   "Remove the hot site",
+   "Delay patches"
+  ],
+  "ex": "DR equipment must be maintained like production."
+ },
+ {
+  "q": "A company chooses cloud DR.\nWhich benefits apply? (Choose two.)",
+  "correct": [
+   "Scalable resources",
+   "No second facility"
+  ],
+  "wrong": [
+   "No internet needed",
+   "No cost at all",
+   "No planning needed"
+  ],
+  "ex": "Cloud DR scales and avoids building a site."
+ },
+ {
+  "q": "Which of the following statements BEST describes pilot light cloud DR?",
+  "correct": [
+   "Only a minimal core, such as the database, runs until the rest is launched."
+  ],
+  "wrong": [
+   "A full duplicate of the environment runs at all times.",
+   "Nothing is running in the cloud until a disaster occurs.",
+   "Only tape backups are stored with the cloud provider."
+  ],
+  "ex": "Core components run minimally and scale up during disaster."
+ },
+ {
+  "q": "A company keeps only its database replicated in the cloud and launches app servers only when disaster strikes.\nWhich model is this?",
+  "correct": [
+   "Pilot light"
+  ],
+  "wrong": [
+   "Hot standby",
+   "Cold storage",
+   "Active-active"
+  ],
+  "ex": "Minimal core with on-demand scaling."
+ },
+ {
+  "q": "Which of the following is MOST likely the RTO range for a cold site?",
+  "correct": [
+   "Days to weeks"
+  ],
+  "wrong": [
+   "Seconds",
+   "Minutes",
+   "Under an hour"
+  ],
+  "ex": "Cold sites need setup time."
+ },
+ {
+  "q": "Which of the following is MOST likely the RTO range for a hot site?",
+  "correct": [
+   "Minutes to hours"
+  ],
+  "wrong": [
+   "Several weeks or more",
+   "Several months",
+   "Days to weeks"
+  ],
+  "ex": "Hot sites recover quickly."
+ },
+ {
+  "q": "An engineer documents DR site activation.\nWhich items belong in the runbook? (Choose two.)",
+  "correct": [
+   "DNS/routing changes",
+   "Contact lists"
+  ],
+  "wrong": [
+   "Vendor marketing sheets",
+   "Old closed help tickets",
+   "Office seating charts"
+  ],
+  "ex": "Runbooks list technical steps and contacts."
+ },
+ {
+  "q": "After failover, users still reach the failed primary site because DNS records weren't updated.\nWhich step was missed?",
+  "correct": [
+   "Update DNS to DR"
+  ],
+  "wrong": [
+   "Reboot all user PCs",
+   "Add SSIDs at the DR site",
+   "Change VLAN IDs at HQ"
+  ],
+  "ex": "DNS or routing must point to the DR site."
+ },
+ {
+  "q": "Which of the following statements BEST describes a warm site's data state?",
+  "correct": [
+   "Its data is somewhat out of date and must be updated before full use."
+  ],
+  "wrong": [
+   "Its data is always a real-time copy of production.",
+   "It has no data present at all until a disaster occurs.",
+   "Its data is fully synchronized live with production systems."
+  ],
+  "ex": "Warm sites hold periodic copies."
+ },
+ {
+  "q": "A CIO asks which site type gives the best balance of cost and recovery speed.\nWhich is the BEST answer?",
+  "correct": [
+   "Warm site"
+  ],
+  "wrong": [
+   "A hot site",
+   "A cold site",
+   "No DR site"
+  ],
+  "ex": "Warm sites balance both."
+ },
+ {
+  "q": "Which of the following is MOST important for staff during DR site activation?",
+  "correct": [
+   "Documented procedures"
+  ],
+  "wrong": [
+   "New office hardware",
+   "Faster office internet",
+   "More desk phones"
+  ],
+  "ex": "Clear procedures guide recovery."
+ }
+]

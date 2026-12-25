@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following is the FINAL step of the CompTIA troubleshooting methodology?",
+  "correct": [
+   "Document findings"
+  ],
+  "wrong": [
+   "Verify functionality",
+   "Implement solution",
+   "Establish theory"
+  ],
+  "ex": "Document findings, actions, outcomes, and lessons learned."
+ },
+ {
+  "q": "A technician closes a ticket.\nWhich items should be documented? (Choose two.)",
+  "correct": [
+   "Actions taken",
+   "Outcome"
+  ],
+  "wrong": [
+   "Vendor price quotes",
+   "Unverified guesses only",
+   "Ticket queue name only"
+  ],
+  "ex": "Record what was done and the result."
+ },
+ {
+  "q": "Which of the following BEST describes \"lessons learned\"?",
+  "correct": [
+   "Improvement insights"
+  ],
+  "wrong": [
+   "Personal blame",
+   "Vendor complaints",
+   "Unrelated notes"
+  ],
+  "ex": "Lessons learned help prevent and speed future resolutions."
+ },
+ {
+  "q": "A technician resolves a recurring Wi-Fi issue but doesn't record the fix. Months later, another technician spends hours on the same issue.\nWhich step was skipped?",
+  "correct": [
+   "Documentation"
+  ],
+  "wrong": [
+   "Problem identification",
+   "Theory testing",
+   "Escalation"
+  ],
+  "ex": "Documentation helps future troubleshooting."
+ },
+ {
+  "q": "Which of the following is the PRIMARY benefit of documenting troubleshooting?",
+  "correct": [
+   "Faster future fixes"
+  ],
+  "wrong": [
+   "Longer ticket times",
+   "More outages",
+   "Less accountability"
+  ],
+  "ex": "Records speed resolution of similar problems."
+ },
+ {
+  "q": "A knowledge base article describes symptoms, cause, and fix for a common VPN error.\nWhich purpose does this serve?",
+  "correct": [
+   "Solution reuse"
+  ],
+  "wrong": [
+   "Hiding fixes",
+   "Blaming users",
+   "Filling space"
+  ],
+  "ex": "KB articles share solutions."
+ },
+ {
+  "q": "Which of the following describes \"findings\" in documentation?",
+  "correct": [
+   "What was discovered"
+  ],
+  "wrong": [
+   "What was purchased",
+   "What was guessed only",
+   "What was ignored"
+  ],
+  "ex": "Findings record the cause and observations."
+ },
+ {
+  "q": "A manager reviews a closed ticket's documentation.\nWhich elements indicate good documentation? (Choose two.)",
+  "correct": [
+   "Root cause",
+   "Reproduction steps"
+  ],
+  "wrong": [
+   "Only \"fixed\" noted",
+   "No timestamps recorded",
+   "Missing actions taken"
+  ],
+  "ex": "Detailed records are useful."
+ },
+ {
+  "q": "A ticket says only \"Fixed it.\" Later, an auditor can't determine what changed.\nWhich practice was lacking?",
+  "correct": [
+   "Detailed notes"
+  ],
+  "wrong": [
+   "Escalation to a vendor",
+   "Theory testing",
+   "Post-fix verification"
+  ],
+  "ex": "Vague notes don't support audits."
+ },
+ {
+  "q": "Which of the following should be updated after a network change resolves an issue?",
+  "correct": [
+   "Network diagrams"
+  ],
+  "wrong": [
+   "Vendor brochures",
+   "Office layout",
+   "Seating chart"
+  ],
+  "ex": "Keep documentation current."
+ },
+ {
+  "q": "A fix required moving a server to a new VLAN, but the network diagram wasn't updated.\nWhich problem may occur later?",
+  "correct": [
+   "Future technicians may be misled by the outdated network diagram."
+  ],
+  "wrong": [
+   "Future troubleshooting will be faster because of the change.",
+   "The server will automatically return to its original VLAN.",
+   "The diagram will update itself the next time it is opened."
+  ],
+  "ex": "Outdated diagrams mislead technicians."
+ },
+ {
+  "q": "Which of the following is MOST likely recorded as an \"outcome\"?",
+  "correct": [
+   "Resolution status"
+  ],
+  "wrong": [
+   "User's department",
+   "Queue name",
+   "Ticket color"
+  ],
+  "ex": "Outcomes state whether the fix worked."
+ },
+ {
+  "q": "A team holds a post-incident review.\nWhich topics are appropriate? (Choose two.)",
+  "correct": [
+   "What went well",
+   "What to improve"
+  ],
+  "wrong": [
+   "Who to blame personally",
+   "Unrelated old incidents",
+   "The office seating plan"
+  ],
+  "ex": "Blameless reviews focus on improvement."
+ },
+ {
+  "q": "Which of the following BEST describes a \"blameless\" post-mortem?",
+  "correct": [
+   "Process focus"
+  ],
+  "wrong": [
+   "Assign personal fault",
+   "Skip documentation",
+   "Hide team mistakes"
+  ],
+  "ex": "Blameless reviews encourage honesty and improvement."
+ },
+ {
+  "q": "After a major outage, the team writes a report with a timeline, root cause, and action items.\nWhich document is this?",
+  "correct": [
+   "An incident report, which records the timeline, root cause, and actions."
+  ],
+  "wrong": [
+   "A purchase order for the replacement parts that were used.",
+   "A change request for the next planned maintenance window.",
+   "A network diagram of the devices involved in the outage."
+  ],
+  "ex": "Incident reports document what happened and next steps."
+ },
+ {
+  "q": "Which of the following is MOST important to include in a timeline?",
+  "correct": [
+   "Event timestamps"
+  ],
+  "wrong": [
+   "Shift names",
+   "Queue colors",
+   "Office names"
+  ],
+  "ex": "Timelines show when events and actions occurred."
+ },
+ {
+  "q": "A technician documents a fix in a personal notebook only.\nWhich problem does this create?",
+  "correct": [
+   "Other technicians cannot find or reuse the documented fix."
+  ],
+  "wrong": [
+   "The team shares knowledge better through personal notes.",
+   "Future fixes become faster for everyone on the team.",
+   "Audits become easier because notes are kept privately."
+  ],
+  "ex": "Documentation should be in shared systems."
+ },
+ {
+  "q": "Which of the following is the BEST place to document troubleshooting steps?",
+  "correct": [
+   "Ticket system/KB"
+  ],
+  "wrong": [
+   "Sticky notes at the desk",
+   "A personal phone note",
+   "Memory only"
+  ],
+  "ex": "Central systems preserve knowledge."
+ },
+ {
+  "q": "A technician documents a resolved DNS issue.\nWhich details are BEST to include? (Choose two.)",
+  "correct": [
+   "Records changed",
+   "Verification results"
+  ],
+  "wrong": [
+   "Personal frustrations",
+   "Unrelated old tickets",
+   "Vendor price lists"
+  ],
+  "ex": "Record changes and proof of resolution."
+ },
+ {
+  "q": "Documentation shows the same switch port has failed three times this year.\nWhich benefit of documentation does this demonstrate?",
+  "correct": [
+   "Trend spotting"
+  ],
+  "wrong": [
+   "Hiding recurring issues",
+   "Faster blame assignment",
+   "Avoiding permanent fixes"
+  ],
+  "ex": "Records reveal recurring problems."
+ },
+ {
+  "q": "Which of the following describes \"actions\" in documentation?",
+  "correct": [
+   "Steps taken to fix"
+  ],
+  "wrong": [
+   "Planned vacations",
+   "Purchasing history",
+   "Office moves"
+  ],
+  "ex": "Actions record what the technician did."
+ },
+ {
+  "q": "A technician tried three fixes; only the third worked. Which should be documented?\nWhich is BEST?",
+  "correct": [
+   "Document all three attempts, including the two that failed."
+  ],
+  "wrong": [
+   "Document only the final fix that worked for the user.",
+   "Document nothing, since the problem is already solved.",
+   "Document only the first attempt that the technician tried."
+  ],
+  "ex": "All attempts help future troubleshooting."
+ },
+ {
+  "q": "Which of the following describes why failed attempts should be documented?",
+  "correct": [
+   "Avoid repeats"
+  ],
+  "wrong": [
+   "To hide them from audits",
+   "To blame the users",
+   "To close tickets faster"
+  ],
+  "ex": "Knowing what didn't work saves time."
+ },
+ {
+  "q": "A security incident was resolved.\nWhich documentation is important? (Choose two.)",
+  "correct": [
+   "Evidence handling",
+   "Root cause"
+  ],
+  "wrong": [
+   "Ticket queue statistics",
+   "Office floor photos",
+   "Personal opinions"
+  ],
+  "ex": "Incidents require thorough records."
+ },
+ {
+  "q": "An auditor asks for proof that a change was approved and verified.\nWhich documentation provides this?",
+  "correct": [
+   "Change management records showing the approval, implementation, and verification."
+  ],
+  "wrong": [
+   "A wireless heat map of the office floor.",
+   "A purchase order for the equipment that was used.",
+   "A user's email thanking IT for the quick fix."
+  ],
+  "ex": "Records show approval and verification."
+ },
+ {
+  "q": "Which of the following BEST describes a knowledge base (KB)?",
+  "correct": [
+   "Shared solutions"
+  ],
+  "wrong": [
+   "A rack power report",
+   "A wireless survey tool",
+   "A cable testing device"
+  ],
+  "ex": "KBs store known issues and fixes."
+ },
+ {
+  "q": "Help desk staff repeatedly escalate the same printer driver issue.\nWhich documentation would MOST reduce escalations?",
+  "correct": [
+   "KB article with fix"
+  ],
+  "wrong": [
+   "Network diagram only",
+   "SLA contract",
+   "Asset inventory"
+  ],
+  "ex": "KB articles let tier 1 resolve common issues."
+ },
+ {
+  "q": "Which of the following should be updated if a fix changes a device configuration?",
+  "correct": [
+   "Config baseline"
+  ],
+  "wrong": [
+   "The office directory",
+   "The vendor contract",
+   "The asset tag list"
+  ],
+  "ex": "Configuration records must match reality."
+ },
+ {
+  "q": "An engineer completes a firewall troubleshooting ticket.\nWhich items belong in documentation? (Choose two.)",
+  "correct": [
+   "Rule changes",
+   "Testing done"
+  ],
+  "wrong": [
+   "Personal grievances",
+   "Office seating changes",
+   "Vendor rumors"
+  ],
+  "ex": "Record changes and testing."
+ },
+ {
+  "q": "A new technician fixes an issue quickly by following a previous ticket's notes.\nWhich step made this possible?",
+  "correct": [
+   "Prior notes"
+  ],
+  "wrong": [
+   "Escalation to tier 3",
+   "Guessing the fix",
+   "Calling the vendor"
+  ],
+  "ex": "Good documentation accelerates future fixes."
+ },
+ {
+  "q": "Which of the following is MOST likely a lesson learned after an outage caused by an untested change?",
+  "correct": [
+   "Test changes first"
+  ],
+  "wrong": [
+   "Skip tests next time",
+   "Blame the tester",
+   "Hide the change"
+  ],
+  "ex": "Lessons improve future processes."
+ },
+ {
+  "q": "A post-incident review identifies that alerts were ignored for two hours.\nWhich action item is BEST?",
+  "correct": [
+   "Fix the alerting process so critical alerts are seen and acted on."
+  ],
+  "wrong": [
+   "Disable the alerts so they no longer distract the team.",
+   "Blame the on-call technician in the final report.",
+   "Add more alerts so that nothing is ever missed again."
+  ],
+  "ex": "Fix process gaps."
+ },
+ {
+  "q": "Which of the following describes the purpose of documenting \"outcomes and lessons learned\" together?",
+  "correct": [
+   "Drive improvement"
+  ],
+  "wrong": [
+   "Fill space in the ticket",
+   "Delay ticket closure",
+   "Hide the results"
+  ],
+  "ex": "Results and lessons drive improvements."
+ },
+ {
+  "q": "A manager uses troubleshooting documentation.\nWhich uses are valuable? (Choose two.)",
+  "correct": [
+   "Training staff",
+   "Finding recurrences"
+  ],
+  "wrong": [
+   "Hiding past mistakes",
+   "Replacing all hardware",
+   "Avoiding future audits"
+  ],
+  "ex": "Records support training and trend analysis."
+ },
+ {
+  "q": "The same outage happens twice because lessons learned from the first weren't acted on.\nWhich is the BEST improvement?",
+  "correct": [
+   "Track action items"
+  ],
+  "wrong": [
+   "Stop documenting incidents",
+   "Skip future reviews",
+   "Blame the users"
+  ],
+  "ex": "Lessons must lead to action."
+ },
+ {
+  "q": "Which of the following BEST describes documentation for compliance?",
+  "correct": [
+   "Audit evidence"
+  ],
+  "wrong": [
+   "A personal diary",
+   "Marketing copy",
+   "An informal chat log"
+  ],
+  "ex": "Documentation proves controls were followed."
+ },
+ {
+  "q": "A ticket lacks timestamps, and an SLA dispute arises over response time.\nWhich documentation element was missing?",
+  "correct": [
+   "Timestamps"
+  ],
+  "wrong": [
+   "Diagrams",
+   "Heat maps",
+   "Rack labels"
+  ],
+  "ex": "Timestamps prove SLA adherence."
+ },
+ {
+  "q": "Which of the following is MOST likely included in a root cause section?",
+  "correct": [
+   "Underlying reason"
+  ],
+  "wrong": [
+   "The symptoms only",
+   "The user's shift time",
+   "The office location"
+  ],
+  "ex": "Root cause explains why the issue occurred."
+ },
+ {
+  "q": "An engineer writes a KB article.\nWhich sections are useful? (Choose two.)",
+  "correct": [
+   "Symptoms",
+   "Resolution steps"
+  ],
+  "wrong": [
+   "Personal opinions",
+   "Unrelated news items",
+   "Vendor price lists"
+  ],
+  "ex": "Clear structure aids reuse."
+ },
+ {
+  "q": "An outage was caused by a vendor bug, and the vendor provided a fix.\nWhich should be documented?",
+  "correct": [
+   "Bug ID, fix version"
+  ],
+  "wrong": [
+   "Nothing at all",
+   "The vendor's address only",
+   "The sales rep's name"
+  ],
+  "ex": "Record references for future use."
+ },
+ {
+  "q": "Which of the following BEST describes the documentation step's relationship to future troubleshooting?",
+  "correct": [
+   "Speeds diagnosis"
+  ],
+  "wrong": [
+   "Slows diagnosis",
+   "No relationship",
+   "Prevents tickets entirely"
+  ],
+  "ex": "Records shorten future investigations."
+ },
+ {
+  "q": "A technician updates the cable map after replacing several patch cables.\nWhich step is being performed?",
+  "correct": [
+   "Documentation"
+  ],
+  "wrong": [
+   "Escalation",
+   "Theory testing",
+   "Identification"
+  ],
+  "ex": "Updating records is documentation."
+ },
+ {
+  "q": "Which of the following is MOST likely a consequence of poor documentation?",
+  "correct": [
+   "Repeated effort"
+  ],
+  "wrong": [
+   "Faster future fixes",
+   "Better audit results",
+   "Fewer human errors"
+  ],
+  "ex": "Teams rediscover the same solutions."
+ },
+ {
+  "q": "A senior engineer reviews closed tickets weekly.\nWhich benefits result? (Choose two.)",
+  "correct": [
+   "Quality",
+   "Trend detection"
+  ],
+  "wrong": [
+   "Hiding problems",
+   "Avoiding staff training",
+   "Keeping fewer records"
+  ],
+  "ex": "Reviews improve consistency and reveal patterns."
+ },
+ {
+  "q": "A team documents that a specific switch model fails under heavy PoE load.\nWhich future action does this support?",
+  "correct": [
+   "Better purchasing decisions when replacing that switch model."
+  ],
+  "wrong": [
+   "Ignoring the failures because the switches are under warranty.",
+   "Buying more of the same switch model for PoE devices.",
+   "Disabling PoE on every switch in the company today."
+  ],
+  "ex": "Documented lessons guide decisions."
+ },
+ {
+  "q": "Which of the following describes \"close the ticket\" relative to documentation?",
+  "correct": [
+   "After documenting"
+  ],
+  "wrong": [
+   "Before documenting",
+   "Instead of documenting",
+   "Never"
+  ],
+  "ex": "Document before closure."
+ },
+ {
+  "q": "A user asks what caused their outage.\nWhich documentation helps answer?",
+  "correct": [
+   "Root cause notes"
+  ],
+  "wrong": [
+   "A rack diagram",
+   "A wireless heat map",
+   "An SLA template"
+  ],
+  "ex": "Ticket notes explain cause and fix."
+ },
+ {
+  "q": "Which of the following BEST summarizes step seven?",
+  "correct": [
+   "Record everything"
+  ],
+  "wrong": [
+   "Identify the problem",
+   "Implement the solution",
+   "Escalate the issue"
+  ],
+  "ex": "Document everything for future use."
+ },
+ {
+  "q": "A technician finishes troubleshooting.\nWhich final actions are BEST? (Choose two.)",
+  "correct": [
+   "Update ticket",
+   "Notify user"
+  ],
+  "wrong": [
+   "Delete the ticket notes",
+   "Skip ticket closure",
+   "Hide the changes made"
+  ],
+  "ex": "Complete records and communicate."
+ },
+ {
+  "q": "Which of the following is MOST likely the audience for troubleshooting documentation?",
+  "correct": [
+   "Future technicians"
+  ],
+  "wrong": [
+   "Office visitors",
+   "Delivery drivers",
+   "Vendors' marketing"
+  ],
+  "ex": "Documentation helps the team later."
+ }
+]

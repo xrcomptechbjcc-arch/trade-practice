@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes an SNMP trap?",
+  "correct": [
+   "It is an unsolicited message that an agent sends to report an event."
+  ],
+  "wrong": [
+   "It is a scheduled poll request that the manager sends to an agent.",
+   "It is a routing update that is exchanged between two peers.",
+   "It is a DHCP message that assigns an address to a device."
+  ],
+  "ex": "Agents send traps to the manager when events occur."
+ },
+ {
+  "q": "Which of the following BEST describes an SNMP MIB?",
+  "correct": [
+   "A database of managed objects"
+  ],
+  "wrong": [
+   "An encrypted VPN tunnel",
+   "A list of MAC addresses",
+   "A syslog severity table"
+  ],
+  "ex": "The Management Information Base defines OIDs that can be queried."
+ },
+ {
+  "q": "Which of the following UDP ports do SNMP traps use by default?",
+  "correct": [
+   "162"
+  ],
+  "wrong": [
+   "161",
+   "514",
+   "123"
+  ],
+  "ex": "Traps go to UDP 162; polls use UDP 161."
+ },
+ {
+  "q": "Which of the following UDP ports do SNMP agents listen on for get/set requests?",
+  "correct": [
+   "161"
+  ],
+  "wrong": [
+   "162",
+   "69",
+   "389"
+  ],
+  "ex": "SNMP polling uses UDP 161."
+ },
+ {
+  "q": "A security review requires SNMP to authenticate users and encrypt traffic.\nWhich version should be used?",
+  "correct": [
+   "SNMPv3"
+  ],
+  "wrong": [
+   "SNMPv1",
+   "SNMPv2c",
+   "SNMPv2"
+  ],
+  "ex": "Only SNMPv3 supports authentication and encryption."
+ },
+ {
+  "q": "A technician compares SNMP versions.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "v2c uses community strings",
+   "v3 supports encryption"
+  ],
+  "wrong": [
+   "v2c encrypts all traffic",
+   "v3 uses only community strings",
+   "v1 supports user authentication"
+  ],
+  "ex": "v2c relies on cleartext communities; v3 adds auth and privacy."
+ },
+ {
+  "q": "Which of the following BEST describes an SNMP community string?",
+  "correct": [
+   "Shared access password"
+  ],
+  "wrong": [
+   "Encrypted user certificate",
+   "A VLAN tag on the trunk",
+   "An OID in the MIB tree"
+  ],
+  "ex": "Community strings act as cleartext passwords in v1/v2c."
+ },
+ {
+  "q": "An audit finds switches using the community strings \"public\" and \"private.\"\nWhich is the BEST action?",
+  "correct": [
+   "Change/move to v3"
+  ],
+  "wrong": [
+   "Leave the defaults in place",
+   "Publish the strings in docs",
+   "Disable all monitoring"
+  ],
+  "ex": "Default communities are well known; change them or use SNMPv3."
+ },
+ {
+  "q": "An auditor requires SNMP polling to be authenticated AND encrypted. Which SNMPv3 level meets this?",
+  "correct": [
+   "authPriv"
+  ],
+  "wrong": [
+   "noAuthNoPriv",
+   "authNoPriv",
+   "community"
+  ],
+  "ex": "authPriv authenticates and encrypts."
+ },
+ {
+  "q": "An NMS shows no data from a new switch. The switch is configured with SNMPv2c community \"N3tM0n.\"\nWhich should be checked FIRST?",
+  "correct": [
+   "A matching community string"
+  ],
+  "wrong": [
+   "The syslog server IP",
+   "The NTP server",
+   "The VLAN name"
+  ],
+  "ex": "The NMS must use the same community."
+ },
+ {
+  "q": "Which of the following statements BEST describes flow data such as NetFlow or IPFIX?",
+  "correct": [
+   "Flow data summarizes conversations, such as who talked to whom and how much."
+  ],
+  "wrong": [
+   "Flow data contains full copies of every packet payload.",
+   "Flow data contains backups of each device's configuration.",
+   "Flow data contains the syslog messages from each device."
+  ],
+  "ex": "Flow records summarize who talked to whom, ports, and volume."
+ },
+ {
+  "q": "A manager wants to know which applications and hosts use the most WAN bandwidth, without capturing full packets.\nWhich method is BEST?",
+  "correct": [
+   "NetFlow/IPFIX"
+  ],
+  "wrong": [
+   "Full packet capture",
+   "SNMP traps",
+   "Syslog"
+  ],
+  "ex": "Flow data shows top talkers efficiently."
+ },
+ {
+  "q": "Which of the following provides the MOST detail about the contents of network traffic?",
+  "correct": [
+   "Packet capture"
+  ],
+  "wrong": [
+   "Flow records",
+   "SNMP counters",
+   "Syslog messages"
+  ],
+  "ex": "Packet captures include headers and payloads."
+ },
+ {
+  "q": "A technician must examine TCP handshake details to troubleshoot an application connection failure.\nWhich tool is BEST?",
+  "correct": [
+   "Packet capture"
+  ],
+  "wrong": [
+   "NetFlow reports",
+   "SNMP polling",
+   "Syslog alerts"
+  ],
+  "ex": "Captures show each packet in the handshake."
+ },
+ {
+  "q": "An engineer chooses monitoring data sources.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Flow – top talkers",
+   "Pcap – payload detail"
+  ],
+  "wrong": [
+   "Flow – full payloads",
+   "Pcap – power usage",
+   "SNMP – packet payloads"
+  ],
+  "ex": "Flows summarize; captures show full content."
+ },
+ {
+  "q": "Which of the following BEST describes port mirroring?",
+  "correct": [
+   "Copy traffic to a port"
+  ],
+  "wrong": [
+   "Block traffic on a port",
+   "Bundle ports into a LAG",
+   "Assign a port to a VLAN"
+  ],
+  "ex": "Mirroring (SPAN) copies traffic to a monitoring port."
+ },
+ {
+  "q": "A security analyst wants an IDS to see all traffic passing through a core switch uplink.\nWhich configuration is BEST?",
+  "correct": [
+   "Port mirroring (SPAN)"
+  ],
+  "wrong": [
+   "Disable the uplink",
+   "An SNMP trap",
+   "A syslog filter"
+  ],
+  "ex": "SPAN copies uplink traffic to the IDS."
+ },
+ {
+  "q": "Which of the following hardware devices copies traffic from a link for monitoring without using switch resources?",
+  "correct": [
+   "Network TAP"
+  ],
+  "wrong": [
+   "A Layer 3 router",
+   "A wireless controller",
+   "A DHCP relay"
+  ],
+  "ex": "TAPs passively copy traffic."
+ },
+ {
+  "q": "Which of the following is the purpose of baseline metrics?",
+  "correct": [
+   "Define normal behavior"
+  ],
+  "wrong": [
+   "Configure trap receivers",
+   "Encrypt SNMP traffic",
+   "Store config backups"
+  ],
+  "ex": "Baselines show what normal looks like so anomalies stand out."
+ },
+ {
+  "q": "Users say the network is \"slow,\" but the team doesn't know what normal utilization looks like.\nWhich should have been established beforehand?",
+  "correct": [
+   "A performance baseline"
+  ],
+  "wrong": [
+   "A larger switch",
+   "More syslog servers",
+   "A new SSID"
+  ],
+  "ex": "Baselines allow comparison."
+ },
+ {
+  "q": "Which of the following protocols sends log messages from network devices to a central server?",
+  "correct": [
+   "Syslog"
+  ],
+  "wrong": [
+   "SNMP get",
+   "NTP",
+   "LLDP"
+  ],
+  "ex": "Syslog forwards log messages, usually UDP 514."
+ },
+ {
+  "q": "An admin filters syslog to show only the highest-priority messages. Which severity level is highest?",
+  "correct": [
+   "0 – Emergency"
+  ],
+  "wrong": [
+   "7 – Debugging",
+   "4 – Warning",
+   "3 – Error"
+  ],
+  "ex": "Level 0 is emergency; level 7 is debug."
+ },
+ {
+  "q": "An admin wants to collect only error-level and more severe messages from switches.\nWhich syslog levels should be forwarded?",
+  "correct": [
+   "0 through 3"
+  ],
+  "wrong": [
+   "4 through 7 only",
+   "Only level 7",
+   "Only level 6"
+  ],
+  "ex": "Error is level 3; lower numbers are more severe."
+ },
+ {
+  "q": "An engineer configures syslog.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "UDP 514 is default",
+   "Lower level = more severe"
+  ],
+  "wrong": [
+   "Level 7 is the most severe",
+   "Syslog uses TCP 25 by default",
+   "Syslog requires SNMPv3 to send"
+  ],
+  "ex": "Syslog defaults to UDP 514; 0 is most severe."
+ },
+ {
+  "q": "Which of the following statements BEST describes a SIEM?",
+  "correct": [
+   "A SIEM collects and correlates security logs from many sources and raises alerts."
+  ],
+  "wrong": [
+   "A SIEM polls interface counters from switches and nothing else.",
+   "A SIEM copies switch traffic to a monitor port for analysis.",
+   "A SIEM exports NetFlow records from routers to a collector."
+  ],
+  "ex": "Security information and event management aggregates and correlates logs."
+ },
+ {
+  "q": "A security team wants to correlate failed logins on the VPN with firewall denies from the same IP.\nWhich tool is BEST?",
+  "correct": [
+   "A SIEM"
+  ],
+  "wrong": [
+   "A cable certifier",
+   "A wireless survey tool",
+   "A PDU meter"
+  ],
+  "ex": "SIEMs correlate events from multiple sources."
+ },
+ {
+  "q": "Which of the following is the BEST reason to aggregate logs centrally?",
+  "correct": [
+   "Easier correlation and analysis"
+  ],
+  "wrong": [
+   "Less disk on devices",
+   "Fewer log messages",
+   "Faster switch ports"
+  ],
+  "ex": "Central logs simplify analysis and protect evidence."
+ },
+ {
+  "q": "After an incident, investigators find that logs on the compromised router were erased.\nWhich practice would have preserved them?",
+  "correct": [
+   "Central log forwarding"
+  ],
+  "wrong": [
+   "Larger local log buffer",
+   "Disabling all logging",
+   "Faster router CPU"
+  ],
+  "ex": "Logs sent off-box survive local tampering."
+ },
+ {
+  "q": "Which of the following time-related setting is MOST important for log correlation?",
+  "correct": [
+   "Synchronized NTP time"
+  ],
+  "wrong": [
+   "Matching SNMP communities",
+   "Identical syslog levels",
+   "The same VLAN IDs"
+  ],
+  "ex": "Accurate timestamps allow events to be correlated."
+ },
+ {
+  "q": "A SIEM shows events from two firewalls 7 minutes apart for the same session.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Clock skew"
+  ],
+  "wrong": [
+   "Wrong SNMP community",
+   "Mismatched MTU size",
+   "Duplex mismatch"
+  ],
+  "ex": "Unsynchronized clocks misalign logs."
+ },
+ {
+  "q": "Which of the following statements BEST describes API integration in network monitoring?",
+  "correct": [
+   "Tools exchange data and trigger actions with each other programmatically."
+  ],
+  "wrong": [
+   "Traffic is physically mirrored from one switch port to another.",
+   "Technicians access each device manually through its console port.",
+   "Logs are printed and reviewed by hand at the end of each week."
+  ],
+  "ex": "APIs let tools pull or push data automatically."
+ },
+ {
+  "q": "A team wants their monitoring platform to automatically open tickets in the help desk system when a link goes down.\nWhich is BEST?",
+  "correct": [
+   "API integration"
+  ],
+  "wrong": [
+   "Port mirroring",
+   "Packet capture",
+   "Syslog level 7"
+  ],
+  "ex": "APIs connect monitoring and ticketing."
+ },
+ {
+  "q": "An engineer designs a monitoring stack.\nWhich components help with log analysis? (Choose two.)",
+  "correct": [
+   "Syslog server",
+   "SIEM"
+  ],
+  "wrong": [
+   "Patch panel",
+   "PDU meter",
+   "Fiber TAP only"
+  ],
+  "ex": "Syslog collects logs; SIEM correlates them."
+ },
+ {
+  "q": "Which of the following statements BEST describes SNMP polling?",
+  "correct": [
+   "The manager periodically queries agents for the values of specific objects."
+  ],
+  "wrong": [
+   "The agent pushes an alert to the NMS when an event occurs.",
+   "The switch mirrors one port's traffic to an IDS sensor.",
+   "The router exports flow records to a NetFlow collector."
+  ],
+  "ex": "Polling is manager-initiated; traps are agent-initiated."
+ },
+ {
+  "q": "An NMS polls interface counters every 5 minutes, but a brief link flap between polls goes unnoticed.\nWhich addition BEST detects it immediately?",
+  "correct": [
+   "SNMP traps"
+  ],
+  "wrong": [
+   "Longer polling interval",
+   "Disable syslog",
+   "Larger MIB file"
+  ],
+  "ex": "Traps report events as they occur."
+ },
+ {
+  "q": "Which of the following does an OID identify?",
+  "correct": [
+   "An OID uniquely identifies one specific object in an SNMP MIB."
+  ],
+  "wrong": [
+   "An OID identifies a VLAN that is carried on a trunk link.",
+   "An OID identifies the severity level of a syslog message.",
+   "An OID identifies the community string used for SNMP access."
+  ],
+  "ex": "Object identifiers reference MIB variables."
+ },
+ {
+  "q": "An admin needs to monitor CPU temperature on a vendor's switch, but the NMS doesn't recognize the value.\nWhich is the BEST fix?",
+  "correct": [
+   "Load vendor MIB"
+  ],
+  "wrong": [
+   "Change community to public",
+   "Disable SNMPv3",
+   "Use Telnet instead"
+  ],
+  "ex": "Vendor MIBs define proprietary OIDs."
+ },
+ {
+  "q": "Which of the following is a disadvantage of full packet capture compared with flow data?",
+  "correct": [
+   "Full packet capture needs far more storage than flow records."
+  ],
+  "wrong": [
+   "Packet capture records less detail than flow data does.",
+   "Packet capture cannot see any payload inside the packets.",
+   "Packet capture cannot be filtered by protocol or host."
+  ],
+  "ex": "Full captures consume much more storage."
+ },
+ {
+  "q": "A technician sets up port mirroring for a protocol analyzer.\nWhich considerations apply? (Choose two.)",
+  "correct": [
+   "Mirror port oversubscription",
+   "Select correct source port"
+  ],
+  "wrong": [
+   "Mirror port must be a trunk to ISP",
+   "Analyzer must be on guest SSID",
+   "SPAN requires SNMPv1"
+  ],
+  "ex": "SPAN can drop packets if oversubscribed; choose the right source."
+ },
+ {
+  "q": "A SPAN session mirrors three 1 Gbps ports to one 1 Gbps monitor port, and the analyzer misses packets.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The destination port is oversubscribed"
+  ],
+  "wrong": [
+   "The SNMP version is wrong",
+   "Syslog is disabled",
+   "NTP is unsynced"
+  ],
+  "ex": "Combined traffic exceeds the monitor port's capacity."
+ },
+ {
+  "q": "Which of the following monitoring data would BEST show interface error counters over time?",
+  "correct": [
+   "SNMP polling"
+  ],
+  "wrong": [
+   "Syslog debug only",
+   "A one-flow capture",
+   "A heat map"
+  ],
+  "ex": "SNMP counters track errors and utilization."
+ },
+ {
+  "q": "A network admin wants to graph bandwidth usage on all WAN interfaces over months.\nWhich method is BEST?",
+  "correct": [
+   "SNMP polling"
+  ],
+  "wrong": [
+   "Daily manual pings",
+   "A single capture",
+   "A cable tester"
+  ],
+  "ex": "SNMP counters can be graphed over time."
+ },
+ {
+  "q": "Which of the following is MOST important to secure when using SNMPv2c?",
+  "correct": [
+   "The community strings"
+  ],
+  "wrong": [
+   "Rack door locks",
+   "Wireless channels",
+   "The PoE budget"
+  ],
+  "ex": "Communities act as passwords in cleartext."
+ },
+ {
+  "q": "An engineer hardens SNMP.\nWhich actions are BEST? (Choose two.)",
+  "correct": [
+   "Use SNMPv3 authPriv",
+   "ACL limit to NMS"
+  ],
+  "wrong": [
+   "Use \"public\" community",
+   "Allow SNMP from anywhere",
+   "Enable SNMPv1 writes"
+  ],
+  "ex": "Use v3 and restrict sources."
+ },
+ {
+  "q": "Which of the following statements BEST describes log retention?",
+  "correct": [
+   "Log retention defines how long log data is kept before it is deleted."
+  ],
+  "wrong": [
+   "Log retention defines how quickly logs are sent to the server.",
+   "Log retention defines which port syslog messages use.",
+   "Log retention defines which SSID sends wireless logs."
+  ],
+  "ex": "Retention policies define storage duration."
+ },
+ {
+  "q": "A compliance rule requires firewall logs be kept for one year.\nWhich setting must be configured?",
+  "correct": [
+   "Log retention"
+  ],
+  "wrong": [
+   "Syslog severity 7",
+   "SNMP trap port",
+   "SPAN destination"
+  ],
+  "ex": "Retention controls how long logs are stored."
+ },
+ {
+  "q": "Which of the following port mirroring term describes mirroring traffic to a remote switch?",
+  "correct": [
+   "RSPAN"
+  ],
+  "wrong": [
+   "LACP",
+   "STP",
+   "VTP"
+  ],
+  "ex": "Remote SPAN carries mirrored traffic across switches."
+ },
+ {
+  "q": "An analyzer is in the data center, but the traffic to inspect is on a closet switch two hops away.\nWhich is BEST?",
+  "correct": [
+   "Remote SPAN"
+  ],
+  "wrong": [
+   "Local SPAN only",
+   "SNMP polling",
+   "Syslog level 7"
+  ],
+  "ex": "RSPAN transports mirrored traffic to a remote port."
+ },
+ {
+  "q": "A network engineer needs to monitor a link for an IDS without affecting production traffic.\nWhich methods can provide a copy of the traffic? (Choose two.)",
+  "correct": [
+   "Port mirroring",
+   "Network TAP"
+  ],
+  "wrong": [
+   "SNMP trap forwarding",
+   "Syslog level 7 logging",
+   "DHCP option 43 delivery"
+  ],
+  "ex": "SPAN and TAPs both copy traffic for analysis."
+ },
+ {
+  "q": "A security team configures log aggregation.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Sync clocks with NTP",
+   "Forward logs off-box"
+  ],
+  "wrong": [
+   "Keep logs only in local RAM",
+   "Disable timestamps on logs",
+   "Use a different time zone per device"
+  ],
+  "ex": "Synchronized time and central storage support analysis."
+ }
+]

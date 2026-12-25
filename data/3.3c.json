@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes an active-active high-availability design?",
+  "correct": [
+   "All nodes handle traffic at the same time and cover for each other if one fails."
+  ],
+  "wrong": [
+   "One node sits idle until the active node fails and hands over.",
+   "Only one node is ever deployed, with no redundancy at all.",
+   "Nodes take turns serving traffic on a fixed daily schedule."
+  ],
+  "ex": "In active-active, every node processes load simultaneously."
+ },
+ {
+  "q": "Which of the following statements BEST describes an active-passive high-availability design?",
+  "correct": [
+   "One node handles traffic while a standby node waits to take over."
+  ],
+  "wrong": [
+   "All nodes share the traffic load equally at all times.",
+   "No redundancy is provided for the service or its data.",
+   "Each node serves a different set of users permanently."
+  ],
+  "ex": "The passive node waits and takes over when the active fails."
+ },
+ {
+  "q": "Two firewalls are deployed. One processes all traffic while the other monitors it and takes over only if the first fails.\nWhich design is this?",
+  "correct": [
+   "Active-passive"
+  ],
+  "wrong": [
+   "Active-active",
+   "No redundancy",
+   "Load balancing"
+  ],
+  "ex": "One active, one standby is active-passive."
+ },
+ {
+  "q": "Two load-balanced web servers both serve user requests at all times.\nWhich design is this?",
+  "correct": [
+   "Active-active"
+  ],
+  "wrong": [
+   "Active-passive",
+   "A cold site",
+   "A warm site"
+  ],
+  "ex": "Both nodes are serving traffic."
+ },
+ {
+  "q": "A student compares HA designs.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Active-active uses all nodes",
+   "Active-passive has a standby"
+  ],
+  "wrong": [
+   "Active-passive uses all nodes",
+   "Active-active has an idle node",
+   "Neither provides redundancy"
+  ],
+  "ex": "Active-active shares load; active-passive keeps a spare."
+ },
+ {
+  "q": "Which of the following is a benefit of active-active over active-passive?",
+  "correct": [
+   "Better resource use"
+  ],
+  "wrong": [
+   "Simpler state handling",
+   "Lower licensing in all cases",
+   "No need for health checks"
+  ],
+  "ex": "No hardware sits idle."
+ },
+ {
+  "q": "Which of the following is a benefit of active-passive over active-active?",
+  "correct": [
+   "Simpler design"
+  ],
+  "wrong": [
+   "Higher total throughput",
+   "All nodes always busy",
+   "No failover events"
+  ],
+  "ex": "Active-passive is easier to manage and troubleshoot."
+ },
+ {
+  "q": "In an active-active pair, each node runs at 70% utilization. One node fails.\nWhich problem is MOST likely?",
+  "correct": [
+   "The survivor is overloaded"
+  ],
+  "wrong": [
+   "Both nodes go idle",
+   "Throughput doubles",
+   "Nothing changes"
+  ],
+  "ex": "The remaining node must carry 140% of its capacity."
+ },
+ {
+  "q": "An engineer designs an active-active pair so either node can handle all traffic alone.\nWhich maximum utilization per node is BEST?",
+  "correct": [
+   "About 50%"
+  ],
+  "wrong": [
+   "About 90%",
+   "About 100%",
+   "About 75%"
+  ],
+  "ex": "Keeping each node at or below ~50% lets one carry the full load."
+ },
+ {
+  "q": "Which of the following protocols provides a virtual default gateway shared by multiple routers?",
+  "correct": [
+   "VRRP/HSRP"
+  ],
+  "wrong": [
+   "LACP",
+   "STP",
+   "OSPF"
+  ],
+  "ex": "First hop redundancy protocols share a virtual IP."
+ },
+ {
+  "q": "Hosts lose connectivity when their single default gateway router fails.\nWhich is the BEST solution?",
+  "correct": [
+   "First hop redundancy"
+  ],
+  "wrong": [
+   "A larger DHCP scope",
+   "More SSIDs",
+   "Longer leases"
+  ],
+  "ex": "FHRP provides a backup gateway with the same virtual IP."
+ },
+ {
+  "q": "Which of the following describes HSRP or VRRP in its typical deployment?",
+  "correct": [
+   "An active-standby gateway"
+  ],
+  "wrong": [
+   "An active-active cluster",
+   "Wireless roaming",
+   "A storage array"
+  ],
+  "ex": "One router is active; another is standby (VRRP: master/backup)."
+ },
+ {
+  "q": "A network engineer designs a redundant gateway.\nWhich components are needed? (Choose two.)",
+  "correct": [
+   "Two routers",
+   "Virtual IP address"
+  ],
+  "wrong": [
+   "One router only",
+   "Static ARP on hosts",
+   "Disabled health checks"
+  ],
+  "ex": "FHRP uses multiple routers sharing a virtual IP."
+ },
+ {
+  "q": "Which of the following does a heartbeat link provide in an HA pair?",
+  "correct": [
+   "Peer health status"
+  ],
+  "wrong": [
+   "Internet access for users",
+   "Power to the standby",
+   "VLAN tagging on trunks"
+  ],
+  "ex": "Heartbeats tell each node whether its peer is alive."
+ },
+ {
+  "q": "The heartbeat link between two HA firewalls fails, and both become active, causing conflicts.\nWhich condition is this?",
+  "correct": [
+   "Split-brain"
+  ],
+  "wrong": [
+   "Load balancing",
+   "Graceful failover",
+   "Normal operation"
+  ],
+  "ex": "Both nodes think the other failed."
+ },
+ {
+  "q": "Which of the following BEST helps prevent split-brain in an HA cluster?",
+  "correct": [
+   "Redundant heartbeat links"
+  ],
+  "wrong": [
+   "A single heartbeat cable",
+   "Disabling all health checks",
+   "Disabling config sync"
+  ],
+  "ex": "Multiple heartbeat paths reduce false failovers."
+ },
+ {
+  "q": "After failover to the passive firewall, all user VPN sessions drop and must reconnect.\nWhich feature would prevent this?",
+  "correct": [
+   "Stateful failover"
+  ],
+  "wrong": [
+   "Stateless failover",
+   "Longer timers",
+   "Manual failover"
+  ],
+  "ex": "State synchronization preserves sessions."
+ },
+ {
+  "q": "Which of the following statements BEST describes stateful failover?",
+  "correct": [
+   "Session information is synced, so existing connections survive a failover."
+  ],
+  "wrong": [
+   "All existing sessions are always dropped during a failover.",
+   "An administrator must manually restart each user session.",
+   "No standby device is needed because sessions are cached."
+  ],
+  "ex": "Connection state is synced to the standby."
+ },
+ {
+  "q": "An engineer configures an active-passive firewall pair.\nWhich settings are important? (Choose two.)",
+  "correct": [
+   "State synchronization",
+   "Health monitoring"
+  ],
+  "wrong": [
+   "Different policies on each",
+   "Mismatched firmware versions",
+   "No heartbeat"
+  ],
+  "ex": "Sync and monitoring enable clean failover."
+ },
+ {
+  "q": "An HA pair fails over, but the standby has an older firmware and different rules.\nWhich is the MOST likely result?",
+  "correct": [
+   "Unexpected behavior"
+  ],
+  "wrong": [
+   "Faster performance",
+   "Better security",
+   "Lower latency"
+  ],
+  "ex": "Peers must match config and version."
+ },
+ {
+  "q": "Which of the following is a load balancer MOST commonly used for?",
+  "correct": [
+   "Spread server load"
+  ],
+  "wrong": [
+   "Encrypt Wi-Fi traffic",
+   "Assign VLANs to ports",
+   "Track asset inventory"
+  ],
+  "ex": "Load balancers spread requests and enable active-active."
+ },
+ {
+  "q": "A load balancer sends traffic to a web server that crashed.\nWhich feature should be enabled?",
+  "correct": [
+   "Health checks"
+  ],
+  "wrong": [
+   "Round-robin only",
+   "Static weights",
+   "Larger SSIDs"
+  ],
+  "ex": "Health checks remove failed servers."
+ },
+ {
+  "q": "Which of the following statements BEST describes N+1 redundancy?",
+  "correct": [
+   "One extra unit is installed beyond the number needed to carry the load."
+  ],
+  "wrong": [
+   "No spare units are installed beyond the required number.",
+   "Every component is fully duplicated to double the capacity.",
+   "Only half of the required capacity is installed at first."
+  ],
+  "ex": "N+1 provides one component beyond what is needed."
+ },
+ {
+  "q": "A data center needs four cooling units for its load and installs five.\nWhich redundancy model is this?",
+  "correct": [
+   "N+1"
+  ],
+  "wrong": [
+   "2N",
+   "N",
+   "N−1"
+  ],
+  "ex": "One spare beyond required capacity."
+ },
+ {
+  "q": "Which of the following statements BEST describes 2N redundancy?",
+  "correct": [
+   "Every needed component is fully duplicated, so capacity is doubled."
+  ],
+  "wrong": [
+   "One spare unit is added beyond the number that is needed.",
+   "No redundant components are provided for the system.",
+   "Only half of the required capacity is installed at first."
+  ],
+  "ex": "2N doubles every component."
+ },
+ {
+  "q": "A manager reviews HA approaches.\nWhich improve availability? (Choose two.)",
+  "correct": [
+   "Redundant PSUs",
+   "Clustered servers"
+  ],
+  "wrong": [
+   "A single core switch",
+   "One ISP link for the site",
+   "One DNS server for all users"
+  ],
+  "ex": "Redundancy removes single points of failure."
+ },
+ {
+  "q": "A company has a single ISP link, and outages take the whole office offline.\nWhich is the BEST improvement?",
+  "correct": [
+   "Second ISP link"
+  ],
+  "wrong": [
+   "Faster LAN switches",
+   "More SSIDs",
+   "Bigger DHCP scope"
+  ],
+  "ex": "A second provider adds WAN redundancy."
+ },
+ {
+  "q": "Which of the following is a single point of failure?",
+  "correct": [
+   "One core switch"
+  ],
+  "wrong": [
+   "Two core switches",
+   "Dual PSUs",
+   "Dual ISPs"
+  ],
+  "ex": "A sole device whose failure stops service."
+ },
+ {
+  "q": "Servers have dual NICs connected to one switch. The switch fails, and servers go offline.\nWhich is the BEST fix?",
+  "correct": [
+   "NICs to separate switches"
+  ],
+  "wrong": [
+   "Disable one of the NICs",
+   "Use a single NIC only",
+   "Add more VLANs"
+  ],
+  "ex": "Connect redundant NICs to different switches."
+ },
+ {
+  "q": "Which of the following describes NIC teaming in active-passive mode?",
+  "correct": [
+   "Backup NIC on standby"
+  ],
+  "wrong": [
+   "Both NICs send equally",
+   "No failover",
+   "Wireless bonding"
+  ],
+  "ex": "One NIC is active; the other takes over on failure."
+ },
+ {
+  "q": "An engineer compares NIC teaming modes.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Active-active adds bandwidth",
+   "Active-passive adds failover"
+  ],
+  "wrong": [
+   "Active-passive adds bandwidth",
+   "Active-active has no redundancy",
+   "Teaming needs Wi-Fi"
+  ],
+  "ex": "Load-sharing teams add throughput; both provide redundancy."
+ },
+ {
+  "q": "A database cluster has two nodes, and only one may write at a time to avoid corruption.\nWhich design is MOST likely?",
+  "correct": [
+   "Active-passive"
+  ],
+  "wrong": [
+   "Active-active writes",
+   "No cluster",
+   "Round robin"
+  ],
+  "ex": "A single active writer is active-passive."
+ },
+ {
+  "q": "Which of the following describes \"preemption\" in FHRP?",
+  "correct": [
+   "Higher priority retakes"
+  ],
+  "wrong": [
+   "Lower priority always wins",
+   "Roles never change",
+   "Roles change every hour"
+  ],
+  "ex": "Preemption lets the preferred router retake active role."
+ },
+ {
+  "q": "After the primary router recovers, it doesn't resume as the active gateway.\nWhich setting is MOST likely disabled?",
+  "correct": [
+   "Preemption"
+  ],
+  "wrong": [
+   "Heartbeat interval",
+   "Interface tracking",
+   "Hello timer"
+  ],
+  "ex": "Without preemption, the standby stays active."
+ },
+ {
+  "q": "Which of the following is MOST likely a downside of active-active?",
+  "correct": [
+   "More complex design"
+  ],
+  "wrong": [
+   "Idle hardware",
+   "No load sharing",
+   "Slow failover always"
+  ],
+  "ex": "Active-active needs state handling and capacity planning."
+ },
+ {
+  "q": "An architect designs redundant links.\nWhich technologies help? (Choose two.)",
+  "correct": [
+   "Link aggregation",
+   "Redundant uplinks"
+  ],
+  "wrong": [
+   "A single uplink per switch",
+   "Half-duplex uplink ports",
+   "Disabling STP on uplinks"
+  ],
+  "ex": "Aggregation and redundant paths improve availability."
+ },
+ {
+  "q": "A storage array uses two controllers, both actively serving I/O.\nWhich design is this?",
+  "correct": [
+   "Active-active"
+  ],
+  "wrong": [
+   "Active-passive",
+   "Cold standby",
+   "Single controller"
+  ],
+  "ex": "Both controllers serve I/O."
+ },
+ {
+  "q": "Which of the following BEST describes high availability?",
+  "correct": [
+   "Minimizing downtime"
+  ],
+  "wrong": [
+   "Maximizing data loss",
+   "Removing backups",
+   "Adding failure points"
+  ],
+  "ex": "HA designs keep services running."
+ },
+ {
+  "q": "A company wants its website to remain available if one data center goes offline.\nWhich design is BEST?",
+  "correct": [
+   "Multi-site active-active"
+  ],
+  "wrong": [
+   "A larger web server",
+   "One data center",
+   "A cold site"
+  ],
+  "ex": "Geographically distributed active nodes survive a site loss."
+ },
+ {
+  "q": "Which of the following describes a \"virtual IP\" in HA?",
+  "correct": [
+   "Shared floating address"
+  ],
+  "wrong": [
+   "Address on one NIC only",
+   "Public DNS name",
+   "MAC on a printer port"
+  ],
+  "ex": "A VIP moves between nodes during failover."
+ },
+ {
+  "q": "An engineer tests an active-passive firewall cluster.\nWhich results show success? (Choose two.)",
+  "correct": [
+   "Standby becomes active",
+   "Sessions continue"
+  ],
+  "wrong": [
+   "Both nodes become active",
+   "All traffic stops flowing",
+   "The VIP disappears"
+  ],
+  "ex": "Clean failover keeps traffic flowing."
+ },
+ {
+  "q": "An HA pair is configured, but no one has ever tested a failover.\nWhich is the GREATEST risk?",
+  "correct": [
+   "Failover may not work"
+  ],
+  "wrong": [
+   "Too much uptime is reported",
+   "Recovery will be faster",
+   "Licensing costs will drop"
+  ],
+  "ex": "Untested HA may fail when needed."
+ },
+ {
+  "q": "Which of the following is MOST important for active-active database clusters?",
+  "correct": [
+   "Data consistency"
+  ],
+  "wrong": [
+   "Identical hostnames",
+   "Matching NIC vendors",
+   "Equal rack heights"
+  ],
+  "ex": "Multiple writers must stay consistent."
+ },
+ {
+  "q": "A company runs two DNS servers that both answer queries for its domain.\nWhich design is this?",
+  "correct": [
+   "Active-active"
+  ],
+  "wrong": [
+   "Active-passive",
+   "Cold standby",
+   "Single server"
+  ],
+  "ex": "Both servers answer queries."
+ },
+ {
+  "q": "Which of the following statements BEST describes failover time?",
+  "correct": [
+   "It is how long it takes for the standby to take over after a failure."
+  ],
+  "wrong": [
+   "It is the time that passes between scheduled backups.",
+   "It is the time it takes to purchase replacement hardware.",
+   "It is the time a DHCP lease lasts before renewal."
+  ],
+  "ex": "Failover time is how long the switch takes."
+ },
+ {
+  "q": "A network team wants a highly available core.\nWhich choices are BEST? (Choose two.)",
+  "correct": [
+   "Dual core switches",
+   "Dual-homed distribution"
+  ],
+  "wrong": [
+   "A single core switch",
+   "One uplink per closet",
+   "Disable STP on the core"
+  ],
+  "ex": "Redundant cores and dual-homed links avoid outages."
+ },
+ {
+  "q": "An active-passive pair has a 60-second failover time, but VoIP calls drop after 3 seconds.\nWhich is the BEST improvement?",
+  "correct": [
+   "Faster failover timers"
+  ],
+  "wrong": [
+   "Slower hello timers",
+   "Longer hold timers",
+   "More hello messages"
+  ],
+  "ex": "Shorter detection improves failover."
+ },
+ {
+  "q": "Which of the following describes a cluster?",
+  "correct": [
+   "Group acting as one"
+  ],
+  "wrong": [
+   "A single standalone server",
+   "One bundle of cables",
+   "A group of SSIDs"
+  ],
+  "ex": "Clusters provide redundancy and/or scaling."
+ },
+ {
+  "q": "A manager asks which HA model avoids paying for hardware that sits idle.\nWhich is the BEST answer?",
+  "correct": [
+   "Active-active"
+  ],
+  "wrong": [
+   "Active-passive",
+   "Cold standby",
+   "Manual swap"
+  ],
+  "ex": "All hardware is in use."
+ },
+ {
+  "q": "Which of the following statements BEST describes graceful failover?",
+  "correct": [
+   "Roles are transferred in an orderly, planned way with minimal disruption."
+  ],
+  "wrong": [
+   "A node crashes suddenly and the standby must take over.",
+   "The building loses all power and every node goes down.",
+   "Both nodes become active after the heartbeat link fails."
+  ],
+  "ex": "Planned, controlled switchover."
+ }
+]

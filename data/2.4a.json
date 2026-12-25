@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a main distribution frame (MDF)?",
+  "correct": [
+   "The MDF is the central wiring room where backbone and service links meet."
+  ],
+  "wrong": [
+   "The MDF is a small wiring closet that serves each floor.",
+   "The MDF is the patch cable that connects a user's desk jack.",
+   "The MDF is the ISP's central office that serves the area."
+  ],
+  "ex": "The MDF is the primary point where external and backbone cabling terminate."
+ },
+ {
+  "q": "Which of the following statements BEST describes an intermediate distribution frame (IDF)?",
+  "correct": [
+   "An IDF is a wiring closet that serves part of a building and links to the MDF."
+  ],
+  "wrong": [
+   "An IDF is the building's main demarcation room for the ISP.",
+   "An IDF is the ISP's central office that feeds the building.",
+   "An IDF is the data center row that holds the core switches."
+  ],
+  "ex": "IDFs serve areas or floors and connect back to the MDF."
+ },
+ {
+  "q": "A three-story building has a main equipment room on floor 1 and a small closet on each floor with access switches.\nWhich term describes the floor closets?",
+  "correct": [
+   "IDF"
+  ],
+  "wrong": [
+   "MDF",
+   "Demarc",
+   "NID"
+  ],
+  "ex": "Floor closets are IDFs connected to the MDF."
+ },
+ {
+  "q": "A technician documents wiring closets.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "MDF connects to IDFs",
+   "IDFs serve floors/areas"
+  ],
+  "wrong": [
+   "IDFs are where the ISP terminates",
+   "The MDF serves only one desk",
+   "IDFs never connect to the MDF"
+  ],
+  "ex": "The MDF is central; IDFs branch out."
+ },
+ {
+  "q": "Which of the following is the standard width of a typical network equipment rack?",
+  "correct": [
+   "19 inches"
+  ],
+  "wrong": [
+   "12 inches",
+   "24 inches",
+   "30 inches"
+  ],
+  "ex": "Standard racks are 19-inch rack-mount."
+ },
+ {
+  "q": "Which of the following is the height of one rack unit (1U)?",
+  "correct": [
+   "1.75 inches"
+  ],
+  "wrong": [
+   "1.25 inches",
+   "2.50 inches",
+   "3.50 inches"
+  ],
+  "ex": "1U = 1.75 inches (44.45 mm)."
+ },
+ {
+  "q": "A technician must fit a 2U server, a 1U switch, and a 1U patch panel in a rack.\nHow many rack units are needed?",
+  "correct": [
+   "4U"
+  ],
+  "wrong": [
+   "2U",
+   "3U",
+   "6U"
+  ],
+  "ex": "2 + 1 + 1 = 4U."
+ },
+ {
+  "q": "Which of the following is the purpose of a patch panel?",
+  "correct": [
+   "Terminates cable runs"
+  ],
+  "wrong": [
+   "Routes packets between subnets",
+   "Supplies PoE to APs",
+   "Filters traffic by port"
+  ],
+  "ex": "Horizontal runs punch down to the panel; short patch cords connect to switches."
+ },
+ {
+  "q": "A technician wants to move a user to a different switch port without re-terminating the wall cable.\nWhich device makes this easiest?",
+  "correct": [
+   "A patch panel"
+  ],
+  "wrong": [
+   "A media converter",
+   "A wireless bridge",
+   "A PoE injector"
+  ],
+  "ex": "Change the patch cord at the panel."
+ },
+ {
+  "q": "Which of the following BEST describes a fiber distribution panel (FDP)?",
+  "correct": [
+   "Fiber termination point"
+  ],
+  "wrong": [
+   "Copper punch-down block only",
+   "Wireless bridge enclosure",
+   "Power strip for the rack"
+  ],
+  "ex": "FDPs organize, terminate, and protect fiber connections."
+ },
+ {
+  "q": "Backbone fiber from the MDF arrives in an IDF and must be connected to switch SFPs.\nWhich device should terminate the fiber?",
+  "correct": [
+   "An FDP"
+  ],
+  "wrong": [
+   "A 110 block",
+   "A Cat 6 coupler",
+   "A PoE injector"
+  ],
+  "ex": "Fiber terminates in a fiber distribution panel."
+ },
+ {
+  "q": "Which of the following describes hot aisle/cold aisle?",
+  "correct": [
+   "An airflow rack layout"
+  ],
+  "wrong": [
+   "A cable color code standard",
+   "A VLAN numbering scheme",
+   "A fiber polishing method"
+  ],
+  "ex": "Racks face so intakes share cold aisles and exhausts share hot aisles."
+ },
+ {
+  "q": "Servers in a rack overheat. Racks in the row face alternating directions, blowing hot exhaust into the next rack's intake.\nWhich is the BEST fix?",
+  "correct": [
+   "Hot/cold aisle layout"
+  ],
+  "wrong": [
+   "Add more servers",
+   "Install more fans",
+   "Use longer cables"
+  ],
+  "ex": "Align racks so intakes face cold aisles."
+ },
+ {
+  "q": "On most rack equipment, where is cool air drawn in?",
+  "correct": [
+   "The front"
+  ],
+  "wrong": [
+   "The rear",
+   "The top",
+   "The bottom"
+  ],
+  "ex": "Front-to-back airflow is standard."
+ },
+ {
+  "q": "A technician installs a switch in a rack with front-to-back cooling.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Match rack airflow",
+   "Use blanking panels"
+  ],
+  "wrong": [
+   "Face exhaust into cold aisle",
+   "Block the rear vents with cable",
+   "Remove all side panels at once"
+  ],
+  "ex": "Matching airflow and blanking panels prevent recirculation."
+ },
+ {
+  "q": "Which of the following is the purpose of blanking panels in a rack?",
+  "correct": [
+   "Prevent air recirculation"
+  ],
+  "wrong": [
+   "Add extra power outlets",
+   "Hold patch cords in place",
+   "Ground the rack frame"
+  ],
+  "ex": "They close empty spaces so hot air doesn't return to intakes."
+ },
+ {
+  "q": "A rack has several empty U spaces, and inlet temperatures are high at the top servers.\nWhich is the BEST low-cost fix?",
+  "correct": [
+   "Install blanking panels"
+  ],
+  "wrong": [
+   "Add more servers",
+   "Remove the doors",
+   "Turn off fans"
+  ],
+  "ex": "Blanking panels stop hot air recirculation."
+ },
+ {
+  "q": "Which of the following describes a lockable rack?",
+  "correct": [
+   "Physical security"
+  ],
+  "wrong": [
+   "More power",
+   "Built-in cooling",
+   "Fiber trays"
+  ],
+  "ex": "Locks prevent unauthorized physical access to equipment."
+ },
+ {
+  "q": "An IDF is in a shared storage room that janitors can access.\nWhich control is BEST for the network equipment?",
+  "correct": [
+   "A lockable cabinet"
+  ],
+  "wrong": [
+   "A longer SSID name",
+   "A new VLAN",
+   "More PoE power"
+  ],
+  "ex": "Locking cabinets restrict physical access."
+ },
+ {
+  "q": "A manager reviews wiring-closet security.\nWhich controls are appropriate? (Choose two.)",
+  "correct": [
+   "Locked door",
+   "Lockable rack"
+  ],
+  "wrong": [
+   "Propped-open door for airflow",
+   "Shared master key under the mat",
+   "Unlabeled open rack in hallway"
+  ],
+  "ex": "Restrict physical access to network gear."
+ },
+ {
+  "q": "Which of the following statements BEST describes the demarcation point (demarc)?",
+  "correct": [
+   "It is where the provider's responsibility ends and the customer's begins."
+  ],
+  "wrong": [
+   "It is the location of the core switch in the main data center.",
+   "It is the hot aisle located behind a row of server racks.",
+   "It is the patch panel inside a floor's wiring closet."
+  ],
+  "ex": "The demarcation point is where provider responsibility ends."
+ },
+ {
+  "q": "An ISP technician installs a circuit and leaves an NID on the wall of the MDF.\nWhich term describes this location?",
+  "correct": [
+   "Demarcation point"
+  ],
+  "wrong": [
+   "IDF",
+   "Hot aisle",
+   "Patch panel"
+  ],
+  "ex": "The NID marks the demarc."
+ },
+ {
+  "q": "Which of the following is MOST often found in the MDF?",
+  "correct": [
+   "Core switches/routers"
+  ],
+  "wrong": [
+   "End-user desktop PCs",
+   "Desk phones and headsets",
+   "Wireless client adapters"
+  ],
+  "ex": "The MDF houses core and WAN equipment."
+ },
+ {
+  "q": "A rack's rear is a tangle of cables, and the technician cannot reach power supplies to replace them.\nWhich is the BEST improvement?",
+  "correct": [
+   "Cable management"
+  ],
+  "wrong": [
+   "Remove blanking panels",
+   "Turn the rack",
+   "Add more cables"
+  ],
+  "ex": "Organized cable management improves access and airflow."
+ },
+ {
+  "q": "Which of the following is a benefit of labeling patch panel ports?",
+  "correct": [
+   "Faster troubleshooting"
+  ],
+  "wrong": [
+   "Higher throughput",
+   "More PoE power",
+   "Stronger Wi-Fi"
+  ],
+  "ex": "Labels map ports to outlets."
+ },
+ {
+  "q": "A technician installs a new IDF rack.\nWhich items belong in the rack? (Choose two.)",
+  "correct": [
+   "Patch panel",
+   "Access switch"
+  ],
+  "wrong": [
+   "Desktop PCs for users",
+   "Wireless client adapters",
+   "VoIP desk handsets"
+  ],
+  "ex": "Patch panels and switches are rack equipment."
+ },
+ {
+  "q": "Which of the following is typically used to connect a patch panel port to a switch port?",
+  "correct": [
+   "A patch cord"
+  ],
+  "wrong": [
+   "A horizontal run",
+   "A fiber trunk",
+   "A coax drop"
+  ],
+  "ex": "Short patch cords connect panels to switches."
+ },
+ {
+  "q": "An IDF on floor 4 is 350 meters from the MDF. The link must support 10 Gbps.\nWhich backbone medium is BEST?",
+  "correct": [
+   "Fiber"
+  ],
+  "wrong": [
+   "Cat 5e",
+   "Cat 6 UTP",
+   "Coax"
+  ],
+  "ex": "Copper is limited to 100 m; fiber handles longer runs."
+ },
+ {
+  "q": "Which of the following racks is MOST likely used for a small wall-mounted IDF?",
+  "correct": [
+   "A wall-mount cabinet"
+  ],
+  "wrong": [
+   "A 48U floor rack",
+   "A data center cage",
+   "A server room"
+  ],
+  "ex": "Wall-mount cabinets suit small closets."
+ },
+ {
+  "q": "A technician installs heavy UPS units in a rack.\nWhere should they be placed?",
+  "correct": [
+   "Bottom of the rack"
+  ],
+  "wrong": [
+   "Top of the rack",
+   "On the rear rails only",
+   "Middle of the rack"
+  ],
+  "ex": "Heavy gear goes at the bottom for stability."
+ },
+ {
+  "q": "Which of the following statements BEST describes a two-post rack?",
+  "correct": [
+   "It is an open relay rack with two vertical posts and no enclosure."
+  ],
+  "wrong": [
+   "It is an enclosed cabinet with locking front and rear doors.",
+   "It is a small enclosure that mounts only on a wall.",
+   "It is a rack that includes a built-in UPS and fans."
+  ],
+  "ex": "Two-post racks are open frames for lighter gear."
+ },
+ {
+  "q": "A technician plans rack airflow.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Intakes face cold aisle",
+   "Exhaust faces hot aisle"
+  ],
+  "wrong": [
+   "Intakes face the hot aisle",
+   "Exhaust faces the cold aisle",
+   "Airflow direction never matters"
+  ],
+  "ex": "Separate cold intake and hot exhaust."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason a switch has reversible fans?",
+  "correct": [
+   "Match rack airflow"
+  ],
+  "wrong": [
+   "Increase port bandwidth",
+   "Supply more PoE power",
+   "Reduce cable length"
+  ],
+  "ex": "Some switches mount backward, so fan direction must match the aisle layout."
+ },
+ {
+  "q": "A switch is mounted with ports facing the rear of the rack, and it now blows hot air into the cold aisle.\nWhich is the BEST fix?",
+  "correct": [
+   "Reverse the fan airflow"
+  ],
+  "wrong": [
+   "Add patch cords",
+   "Change the VLAN",
+   "Add a blanking panel"
+  ],
+  "ex": "Use a reverse-airflow fan module or remount."
+ },
+ {
+  "q": "Which of the following is the purpose of a rack's grounding bar?",
+  "correct": [
+   "Electrical safety"
+  ],
+  "wrong": [
+   "Signal strength",
+   "Holding fiber trays",
+   "Mounting panels"
+  ],
+  "ex": "Grounding protects people and equipment."
+ },
+ {
+  "q": "A new hire cannot find which IDF serves a conference room.\nWhich documentation would help MOST?",
+  "correct": [
+   "Floor plan/wiring diagram"
+  ],
+  "wrong": [
+   "A list of SSID names",
+   "The DHCP lease table",
+   "The firewall rule set"
+  ],
+  "ex": "Physical diagrams show closet locations and runs."
+ },
+ {
+  "q": "Which of the following describes a \"110 block\"?",
+  "correct": [
+   "A copper punch-down block"
+  ],
+  "wrong": [
+   "A fiber splice tray",
+   "A rack sizing standard",
+   "An antenna mount"
+  ],
+  "ex": "110 blocks terminate twisted-pair wiring."
+ },
+ {
+  "q": "A technician terminates fiber in an IDF.\nWhich items are needed? (Choose two.)",
+  "correct": [
+   "FDP/enclosure",
+   "Fiber patch cords"
+  ],
+  "wrong": [
+   "A 110 punch-down tool",
+   "RJ11 phone jacks",
+   "Coax F connectors"
+  ],
+  "ex": "Fiber uses enclosures and fiber jumpers."
+ },
+ {
+  "q": "Which of the following statements BEST describes horizontal cabling?",
+  "correct": [
+   "It runs from the IDF to the wall outlets in the work area."
+  ],
+  "wrong": [
+   "It runs between the MDF and each IDF as backbone cabling.",
+   "It runs from the ISP's network to the building demarc.",
+   "It runs between two separate buildings on a campus."
+  ],
+  "ex": "Horizontal runs go from the telecom room to work areas."
+ },
+ {
+  "q": "Which of the following statements BEST describes vertical (backbone) cabling?",
+  "correct": [
+   "It links the MDF to each IDF, often running between floors."
+  ],
+  "wrong": [
+   "It runs from an IDF to the wall outlets at user desks.",
+   "It is the short patch cords used at each user desk.",
+   "It runs from a wall jack to a phone on the user's desk."
+  ],
+  "ex": "Backbone cabling connects closets and floors."
+ },
+ {
+  "q": "An auditor notes that patch cords in the IDF are all the same color, making it hard to tell uplinks from user ports.\nWhich is the BEST improvement?",
+  "correct": [
+   "Color-coded patch cords"
+  ],
+  "wrong": [
+   "Remove the panel",
+   "Use longer cords",
+   "Add a VLAN"
+  ],
+  "ex": "Color coding identifies cable purpose."
+ },
+ {
+  "q": "Which of the following is MOST important when placing an IDF?",
+  "correct": [
+   "Within 100 m runs"
+  ],
+  "wrong": [
+   "Next to the main lobby",
+   "Inside the ISP's building",
+   "On the rooftop exposed"
+  ],
+  "ex": "Copper horizontal runs are limited to 100 meters."
+ },
+ {
+  "q": "Users on the far end of floor 2 are 140 meters of cable away from the only IDF.\nWhich is the BEST solution?",
+  "correct": [
+   "Add another IDF"
+  ],
+  "wrong": [
+   "Use longer cables",
+   "Raise switch power",
+   "Add a repeater"
+  ],
+  "ex": "A closer IDF keeps runs under 100 m."
+ },
+ {
+  "q": "A technician audits an MDF.\nWhich items should be documented? (Choose two.)",
+  "correct": [
+   "Rack elevations",
+   "Port labels"
+  ],
+  "wrong": [
+   "Wi-Fi client roaming logs",
+   "DHCP lease expirations",
+   "Browser history of users"
+  ],
+  "ex": "Rack diagrams and labels support troubleshooting."
+ },
+ {
+  "q": "Which of the following statements BEST describes what a rack elevation diagram shows?",
+  "correct": [
+   "It shows where each device is mounted in a rack and how many units it uses."
+  ],
+  "wrong": [
+   "It shows a wireless coverage heat map for each floor.",
+   "It shows the logical VLAN assigned to each switch port.",
+   "It shows how IP addresses are allocated to each subnet."
+  ],
+  "ex": "Rack elevations show what is mounted in each U."
+ },
+ {
+  "q": "A technician must install a 1U switch where a blanking panel was. The rack is in a hot aisle/cold aisle room.\nWhich orientation is BEST?",
+  "correct": [
+   "Intake toward cold aisle"
+  ],
+  "wrong": [
+   "Intake facing the hot aisle",
+   "Sideways to both aisles",
+   "Upside down in the rack"
+  ],
+  "ex": "Keep airflow consistent with the room layout."
+ },
+ {
+  "q": "Which of the following is the BEST reason to secure an IDF with access logs or badges?",
+  "correct": [
+   "Track physical access"
+  ],
+  "wrong": [
+   "Speed up switch ports",
+   "Improve Wi-Fi roaming",
+   "Lower power usage"
+  ],
+  "ex": "Access logs record who entered."
+ },
+ {
+  "q": "Which of the following describes a \"cable tray\" or ladder rack?",
+  "correct": [
+   "Overhead cable support"
+  ],
+  "wrong": [
+   "A rack UPS shelf",
+   "A switch fan tray",
+   "A fiber cleaning tool"
+  ],
+  "ex": "Trays route cables between racks."
+ },
+ {
+  "q": "A technician plans power and weight placement in a new rack.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Heavy gear at bottom",
+   "Patch panels near switches"
+  ],
+  "wrong": [
+   "UPS units mounted at the very top",
+   "Patch panels far from all switches",
+   "Empty spaces left open with no panels"
+  ],
+  "ex": "Low center of gravity and short patch runs are best practice."
+ },
+ {
+  "q": "A student compares MDF and IDF roles.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "MDF holds core gear",
+   "IDF holds access switches"
+  ],
+  "wrong": [
+   "IDF is the ISP demarcation room",
+   "MDF serves only a single floor",
+   "IDFs connect directly to the ISP"
+  ],
+  "ex": "The MDF is the core hub; IDFs host access-layer equipment."
+ }
+]

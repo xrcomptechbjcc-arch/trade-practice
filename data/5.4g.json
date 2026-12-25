@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following 2.4 GHz channels are non-overlapping in North America?",
+  "correct": [
+   "1, 6, 11"
+  ],
+  "wrong": [
+   "1, 2, 3",
+   "2, 7, 12",
+   "3, 8, 13"
+  ],
+  "ex": "Channels 1, 6, and 11 don't overlap."
+ },
+ {
+  "q": "Three nearby APs are on 2.4 GHz channels 1, 3, and 6, and users see slow speeds.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Channel overlap"
+  ],
+  "wrong": [
+   "Weak WPA3 keys",
+   "DHCP exhaustion",
+   "Wrong DNS server"
+  ],
+  "ex": "Channel 3 overlaps both 1 and 6."
+ },
+ {
+  "q": "An engineer reduces co-channel interference.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Plan 1/6/11",
+   "Tune AP power"
+  ],
+  "wrong": [
+   "Put all APs on channel 6",
+   "Max power on every AP",
+   "Use 40 MHz in 2.4 GHz"
+  ],
+  "ex": "Proper channel reuse and power reduce overlap."
+ },
+ {
+  "q": "Which of the following is a common non-Wi-Fi interference source in 2.4 GHz?",
+  "correct": [
+   "Microwave ovens"
+  ],
+  "wrong": [
+   "Fiber optic patch cords",
+   "Shielded Cat 6 cables",
+   "Rack-mounted UPS units"
+  ],
+  "ex": "Microwaves emit near 2.45 GHz."
+ },
+ {
+  "q": "Wi-Fi drops every day around noon near the break room.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A microwave oven"
+  ],
+  "wrong": [
+   "DHCP lease renewal",
+   "A DNS server outage",
+   "A spanning tree loop"
+  ],
+  "ex": "Microwave ovens interfere with 2.4 GHz."
+ },
+ {
+  "q": "Which of the following BEST describes signal degradation in Wi-Fi?",
+  "correct": [
+   "Wi-Fi signal weakens as it travels farther and passes through obstacles."
+  ],
+  "wrong": [
+   "The signal grows stronger as it passes through walls.",
+   "The signal does not change through walls or floors.",
+   "The signal improves when more clients join the AP."
+  ],
+  "ex": "Distance and materials attenuate RF."
+ },
+ {
+  "q": "Users in a room behind a concrete elevator shaft have very weak signal.\nWhich is the BEST fix?",
+  "correct": [
+   "Add AP near that room"
+  ],
+  "wrong": [
+   "Raise DHCP lease time",
+   "Change DNS",
+   "Rename SSID"
+  ],
+  "ex": "Obstacles block RF; add coverage."
+ },
+ {
+  "q": "Which of the following RSSI value indicates the STRONGEST signal?",
+  "correct": [
+   "-45 dBm"
+  ],
+  "wrong": [
+   "-65 dBm",
+   "-75 dBm",
+   "-90 dBm"
+  ],
+  "ex": "Values closer to zero are stronger."
+ },
+ {
+  "q": "Which of the following RSSI is generally the minimum for reliable VoIP over Wi-Fi?",
+  "correct": [
+   "About -67 dBm"
+  ],
+  "wrong": [
+   "About -90 dBm",
+   "About -100 dBm",
+   "About -20 dBm"
+  ],
+  "ex": "-67 dBm is a common voice-grade target."
+ },
+ {
+  "q": "A technician measures Wi-Fi signal quality.\nWhich metrics matter? (Choose two.)",
+  "correct": [
+   "RSSI",
+   "SNR"
+  ],
+  "wrong": [
+   "MTU",
+   "DNS TTL",
+   "VLAN ID"
+  ],
+  "ex": "Signal strength and signal-to-noise ratio."
+ },
+ {
+  "q": "Which of the following BEST describes SNR?",
+  "correct": [
+   "Signal minus noise"
+  ],
+  "wrong": [
+   "Signal vs. bandwidth",
+   "Noise vs. latency",
+   "Power vs. cable length"
+  ],
+  "ex": "Higher SNR means a cleaner signal."
+ },
+ {
+  "q": "A client shows -60 dBm signal but noise floor at -65 dBm.\nWhich is the MOST likely issue?",
+  "correct": [
+   "Low SNR"
+  ],
+  "wrong": [
+   "An excellent SNR",
+   "Weak WPA2 keys",
+   "A DHCP scope problem"
+  ],
+  "ex": "Only 5 dB of SNR causes poor performance."
+ },
+ {
+  "q": "Which of the following BEST describes insufficient coverage?",
+  "correct": [
+   "Areas with coverage holes where the signal is too weak for clients."
+  ],
+  "wrong": [
+   "Too many strong APs covering the same area of the floor.",
+   "Too many SSIDs broadcast by each AP in the building.",
+   "Excess WAN bandwidth for the users at the site."
+  ],
+  "ex": "Coverage holes leave users without good signal."
+ },
+ {
+  "q": "A warehouse has dead zones between tall shelving rows.\nWhich is the BEST first step?",
+  "correct": [
+   "Perform site survey"
+  ],
+  "wrong": [
+   "Add SSIDs",
+   "Lengthen DHCP leases",
+   "Change DNS"
+  ],
+  "ex": "A survey identifies where APs are needed."
+ },
+ {
+  "q": "An engineer plans better coverage.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Add/move APs",
+   "Directional antennas"
+  ],
+  "wrong": [
+   "Remove some APs",
+   "Max power on one AP",
+   "Hide the SSID broadcast"
+  ],
+  "ex": "Proper placement and antennas improve coverage."
+ },
+ {
+  "q": "Which of the following BEST describes client disassociation?",
+  "correct": [
+   "Client drops from AP"
+  ],
+  "wrong": [
+   "Client joins new VLAN",
+   "Client gets new DNS",
+   "Client changes MAC"
+  ],
+  "ex": "Clients disconnect from the AP."
+ },
+ {
+  "q": "Clients frequently disconnect, and logs show many deauthentication frames from an unknown source.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Deauth attack"
+  ],
+  "wrong": [
+   "Normal roaming",
+   "DHCP lease expiry",
+   "DNS issue"
+  ],
+  "ex": "Spoofed deauth frames force disconnections."
+ },
+ {
+  "q": "Which of the following feature protects against forged deauthentication?",
+  "correct": [
+   "802.11w PMF"
+  ],
+  "wrong": [
+   "WPS",
+   "Band steering",
+   "Hidden SSID"
+  ],
+  "ex": "Protected Management Frames authenticate deauths."
+ },
+ {
+  "q": "Laptops disconnect when idle for 10 minutes, then reconnect when used.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A power-saving idle timeout is dropping the laptops when they are idle."
+  ],
+  "wrong": [
+   "A rogue access point is deauthenticating the laptops.",
+   "The DHCP server reclaims their addresses every ten minutes.",
+   "The SSID is hidden, so laptops forget it when idle."
+  ],
+  "ex": "Client or AP idle settings drop sessions."
+ },
+ {
+  "q": "Which of the following BEST describes roaming?",
+  "correct": [
+   "Moving between APs"
+  ],
+  "wrong": [
+   "Client changes SSID",
+   "Client changes VLAN",
+   "Client changes MAC"
+  ],
+  "ex": "Roaming keeps the session while switching APs."
+ },
+ {
+  "q": "Users walking through a building experience call drops when moving between APs.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Bad roaming settings"
+  ],
+  "wrong": [
+   "A duplex mismatch",
+   "A DNS server failure",
+   "A PoE budget overload"
+  ],
+  "ex": "Poor roaming settings break sessions."
+ },
+ {
+  "q": "An engineer improves roaming.\nWhich features help? (Choose two.)",
+  "correct": [
+   "802.11r fast transition",
+   "802.11k neighbor reports"
+  ],
+  "wrong": [
+   "Different SSIDs per AP",
+   "Different security per AP",
+   "Hidden SSIDs"
+  ],
+  "ex": "11r/11k assist roaming."
+ },
+ {
+  "q": "Which of the following BEST describes a \"sticky client\"?",
+  "correct": [
+   "Holds a far AP"
+  ],
+  "wrong": [
+   "Roams too quickly",
+   "Never associates",
+   "Uses wired only"
+  ],
+  "ex": "Sticky clients hold onto weak APs."
+ },
+ {
+  "q": "A laptop remains connected to a distant AP at -80 dBm while a closer AP is available.\nWhich feature BEST helps?",
+  "correct": [
+   "Use 802.11v steering or a minimum RSSI so the client moves to the closer AP."
+  ],
+  "wrong": [
+   "Raise AP transmit power so the distant AP reaches farther.",
+   "Hide the SSID so the laptop stops seeing the distant AP.",
+   "Lengthen DHCP leases so the laptop keeps the same address."
+  ],
+  "ex": "Steering moves clients to better APs."
+ },
+ {
+  "q": "Which of the following roaming issue occurs if APs use different SSIDs or security settings?",
+  "correct": [
+   "Roaming fails"
+  ],
+  "wrong": [
+   "Faster roaming",
+   "Better coverage",
+   "Lower latency"
+  ],
+  "ex": "Roaming requires consistent SSID and security."
+ },
+ {
+  "q": "APs in a building are on different VLANs for the same SSID, and clients lose IPs when roaming.\nWhich is the MOST likely cause?",
+  "correct": [
+   "VLAN changes on roam"
+  ],
+  "wrong": [
+   "Channel width too narrow",
+   "WPA3 too strong",
+   "DNS TTL too short"
+  ],
+  "ex": "Roaming across subnets requires the same VLAN or L3 roaming."
+ },
+ {
+  "q": "Which of the following BEST describes \"co-channel interference\"?",
+  "correct": [
+   "APs on same channel"
+  ],
+  "wrong": [
+   "APs on non-overlapping channels",
+   "Wired crosstalk",
+   "DNS collisions"
+  ],
+  "ex": "Same-channel APs must share airtime."
+ },
+ {
+  "q": "A student lists Wi-Fi interference sources.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "Bluetooth",
+   "Cordless phones"
+  ],
+  "wrong": [
+   "Fiber patch cables",
+   "Cat 6a cables",
+   "UPS batteries"
+  ],
+  "ex": "Many devices use 2.4 GHz."
+ },
+ {
+  "q": "An AP is placed inside a metal cabinet, and coverage is poor.\nWhich is the BEST fix?",
+  "correct": [
+   "Move the AP"
+  ],
+  "wrong": [
+   "Add more SSIDs",
+   "Change DNS servers",
+   "Disable WPA3"
+  ],
+  "ex": "Metal blocks RF."
+ },
+ {
+  "q": "Which of the following BEST describes channel width effect in 2.4 GHz?",
+  "correct": [
+   "More overlap"
+  ],
+  "wrong": [
+   "40 MHz reduces overlap",
+   "No effect on overlap",
+   "It removes interference"
+  ],
+  "ex": "Wider channels consume more spectrum."
+ },
+ {
+  "q": "An admin sets 80 MHz channels on many 5 GHz APs in a dense office and sees performance drop.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Wide 80 MHz channels caused co-channel interference between nearby APs."
+  ],
+  "wrong": [
+   "Too few clients connected to the APs to use the channels.",
+   "The DHCP scope ran out of addresses for the office users.",
+   "The APs' PoE budget was exceeded by the wider channels."
+  ],
+  "ex": "Wide channels reduce available non-overlapping channels."
+ },
+ {
+  "q": "Which of the following describes DFS on 5 GHz?",
+  "correct": [
+   "Avoids radar"
+  ],
+  "wrong": [
+   "Encrypts traffic",
+   "Assigns DNS servers",
+   "Steers clients to 6 GHz"
+  ],
+  "ex": "Dynamic Frequency Selection moves off channels with radar."
+ },
+ {
+  "q": "APs near an airport periodically change 5 GHz channels and clients briefly disconnect.\nWhich is the MOST likely cause?",
+  "correct": [
+   "DFS radar events"
+  ],
+  "wrong": [
+   "DHCP lease renewals",
+   "DNS server outages",
+   "Spanning tree changes"
+  ],
+  "ex": "Radar detection forces channel changes."
+ },
+ {
+  "q": "An engineer troubleshoots Wi-Fi performance.\nWhich tools help? (Choose two.)",
+  "correct": [
+   "Wi-Fi analyzer",
+   "Spectrum analyzer"
+  ],
+  "wrong": [
+   "Toner probe",
+   "Punch-down tool",
+   "Cable crimper tool"
+  ],
+  "ex": "RF tools see channels and interference."
+ },
+ {
+  "q": "Which of the following BEST describes \"hidden node\" problem?",
+  "correct": [
+   "Clients unheard"
+  ],
+  "wrong": [
+   "The AP is hidden",
+   "The SSID is hidden",
+   "The node has no IP"
+  ],
+  "ex": "Clients transmit simultaneously, causing collisions."
+ },
+ {
+  "q": "Two clients on opposite sides of an AP cause frequent collisions because they can't hear each other.\nWhich feature helps?",
+  "correct": [
+   "RTS/CTS"
+  ],
+  "wrong": [
+   "WPS",
+   "Hidden SSID",
+   "MAC filtering"
+  ],
+  "ex": "RTS/CTS coordinates transmissions."
+ },
+ {
+  "q": "Which of the following describes \"band steering\"?",
+  "correct": [
+   "Moves clients to 5 GHz"
+  ],
+  "wrong": [
+   "Moves clients to wired",
+   "Hides SSIDs",
+   "Assigns VLANs"
+  ],
+  "ex": "Encourages dual-band clients to use 5 GHz."
+ },
+ {
+  "q": "Most dual-band clients connect on crowded 2.4 GHz even though 5 GHz is available.\nWhich feature BEST helps?",
+  "correct": [
+   "Band steering"
+  ],
+  "wrong": [
+   "Lower 5 GHz power",
+   "Disable 5 GHz",
+   "Hide SSID"
+  ],
+  "ex": "Steering shifts clients to the better band."
+ },
+ {
+  "q": "A technician resolves client disassociation issues.\nWhich checks help? (Choose two.)",
+  "correct": [
+   "AP reason codes",
+   "Client power settings"
+  ],
+  "wrong": [
+   "Rack unit spacing",
+   "Cable jacket color",
+   "Office floor plan layout"
+  ],
+  "ex": "Logs and client settings reveal causes."
+ },
+ {
+  "q": "Which of the following BEST describes \"signal loss\" from walls?",
+  "correct": [
+   "Attenuation"
+  ],
+  "wrong": [
+   "Amplification",
+   "Reflection only",
+   "Encryption"
+  ],
+  "ex": "Materials absorb RF energy."
+ },
+ {
+  "q": "An outdoor AP's coverage shrinks during heavy rain.\nWhich explains this?",
+  "correct": [
+   "Heavy rain absorbs RF energy, which reduces the AP's outdoor coverage."
+  ],
+  "wrong": [
+   "A DNS server failure occurs whenever it starts to rain.",
+   "The DHCP scope fails when outdoor clients get wet.",
+   "The AP's SSID is hidden automatically during storms."
+  ],
+  "ex": "Rain attenuates signals, especially at higher frequencies."
+ },
+ {
+  "q": "Which of the following frequency band generally has the SHORTEST range?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "900 MHz",
+   "5 GHz"
+  ],
+  "ex": "Higher frequencies attenuate faster."
+ },
+ {
+  "q": "Users near the AP get 6 GHz, but farther users fall back to 5 GHz or 2.4 GHz.\nWhich explains this?",
+  "correct": [
+   "6 GHz range"
+  ],
+  "wrong": [
+   "6 GHz radio failure",
+   "A DNS server failure",
+   "A VLAN mismatch"
+  ],
+  "ex": "Higher bands cover less distance."
+ },
+ {
+  "q": "An engineer designs voice-grade Wi-Fi.\nWhich design goals are BEST? (Choose two.)",
+  "correct": [
+   "-67 dBm coverage",
+   "25 dB SNR"
+  ],
+  "wrong": [
+   "-85 dBm coverage",
+   "5 dB SNR",
+   "Max AP power only"
+  ],
+  "ex": "Strong signal and clean SNR for voice."
+ },
+ {
+  "q": "After adding APs, users complain of worse performance due to too much overlap.\nWhich is the BEST fix?",
+  "correct": [
+   "Lower power, re-plan"
+  ],
+  "wrong": [
+   "Add more APs",
+   "Increase AP power",
+   "Use one channel everywhere"
+  ],
+  "ex": "Excess overlap increases CCI."
+ },
+ {
+  "q": "Which of the following describes roaming misconfiguration with different PSKs on APs?",
+  "correct": [
+   "Roaming breaks"
+  ],
+  "wrong": [
+   "Faster roaming",
+   "Better security only",
+   "No effect at all"
+  ],
+  "ex": "Credentials must match across APs."
+ },
+ {
+  "q": "An AP's transmit power is much higher than clients' power, causing clients to hear the AP but the AP can't hear clients well.\nWhich issue is this?",
+  "correct": [
+   "Power imbalance"
+  ],
+  "wrong": [
+   "Channel overlap",
+   "DNS failure",
+   "DHCP failure"
+  ],
+  "ex": "Asymmetric power causes one-way communication problems."
+ },
+ {
+  "q": "Which of the following BEST summarizes wireless performance issues?",
+  "correct": [
+   "Most problems involve RF conditions, interference, coverage, and client roaming."
+  ],
+  "wrong": [
+   "Most problems involve DNS, DHCP, and NTP server settings.",
+   "Most problems involve VLAN, STP, and LACP misconfigurations.",
+   "Most problems involve cable, connector, and patch panel faults."
+  ],
+  "ex": "The objective covers RF and roaming problems."
+ },
+ {
+  "q": "A student matches Wi-Fi issues to fixes.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Overlap – channel plan",
+   "Dead zone – add AP"
+  ],
+  "wrong": [
+   "Overlap – max power",
+   "Dead zone – hide SSID",
+   "Roaming – different SSIDs"
+  ],
+  "ex": "Address each issue appropriately."
+ },
+ {
+  "q": "Clients disassociate when the AP reboots nightly for scheduled maintenance.\nWhich is the BEST action?",
+  "correct": [
+   "Stagger off-hours"
+  ],
+  "wrong": [
+   "Disable Wi-Fi",
+   "Change DNS servers",
+   "Add more VLANs"
+  ],
+  "ex": "Plan maintenance to limit impact."
+ }
+]

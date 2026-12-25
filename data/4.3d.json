@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes an access control list (ACL)?",
+  "correct": [
+   "Ordered rule list"
+  ],
+  "wrong": [
+   "DHCP lease list",
+   "MAC address table",
+   "Wiring diagram"
+  ],
+  "ex": "ACLs filter traffic based on criteria such as IPs and ports."
+ },
+ {
+  "q": "How are ACL entries typically processed?",
+  "correct": [
+   "Top-down, first match"
+  ],
+  "wrong": [
+   "Bottom-up, last match",
+   "Randomly each time",
+   "Alphabetically by name"
+  ],
+  "ex": "The first matching rule applies; order matters."
+ },
+ {
+  "q": "An ACL has \"deny any any\" as line 1 and \"permit tcp any host 10.1.1.10 eq 443\" as line 2.\nWhat happens to HTTPS traffic to 10.1.1.10?",
+  "correct": [
+   "It is denied"
+  ],
+  "wrong": [
+   "It is permitted",
+   "It is logged only",
+   "It is rate-limited"
+  ],
+  "ex": "The first matching line (deny) is applied."
+ },
+ {
+  "q": "Which of the following describes the implicit rule at the end of most ACLs?",
+  "correct": [
+   "Implicit deny all"
+  ],
+  "wrong": [
+   "Implicit permit all",
+   "Implicit log all",
+   "Implicit NAT all"
+  ],
+  "ex": "Unmatched traffic is denied."
+ },
+ {
+  "q": "An admin creates an ACL with only \"permit tcp any any eq 80\" and applies it inbound. Users can't resolve names.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The implicit deny at the end of the ACL blocks all other traffic, including DNS."
+  ],
+  "wrong": [
+   "The DNS server is offline because the ACL was applied.",
+   "The switch reboots each time the ACL is applied to it.",
+   "Port 80 traffic is blocked while all other traffic passes."
+  ],
+  "ex": "DNS (53) isn't permitted, so implicit deny drops it."
+ },
+ {
+  "q": "A student explains ACL best practices.\nWhich are BEST practices? (Choose two.)",
+  "correct": [
+   "Specific first",
+   "Document rules"
+  ],
+  "wrong": [
+   "Put deny any as line one",
+   "Use any-any permit rules",
+   "Never review the rules"
+  ],
+  "ex": "Order specific entries before general ones and document."
+ },
+ {
+  "q": "Which of the following ACL type filters only on source IP address (Cisco classic)?",
+  "correct": [
+   "Standard ACL"
+  ],
+  "wrong": [
+   "Extended ACL",
+   "Named URL ACL",
+   "Reflexive DNS ACL"
+  ],
+  "ex": "Standard ACLs match source addresses only."
+ },
+ {
+  "q": "Which of the following ACL type can filter on source, destination, protocol, and port?",
+  "correct": [
+   "Extended ACL"
+  ],
+  "wrong": [
+   "Standard ACL",
+   "MAC-only ACL",
+   "VLAN map only"
+  ],
+  "ex": "Extended ACLs match more fields."
+ },
+ {
+  "q": "An engineer must block only Telnet from the guest subnet to the server subnet.\nWhich ACL type is BEST?",
+  "correct": [
+   "Extended ACL"
+  ],
+  "wrong": [
+   "Standard ACL",
+   "DNS filter",
+   "URL filter"
+  ],
+  "ex": "Port-specific filtering requires extended ACLs."
+ },
+ {
+  "q": "Where should a standard ACL typically be placed?",
+  "correct": [
+   "Near the destination"
+  ],
+  "wrong": [
+   "Close to the source",
+   "On every switch port",
+   "On the DNS server"
+  ],
+  "ex": "Source-only matching could block too much if placed near the source."
+ },
+ {
+  "q": "Where should an extended ACL typically be placed?",
+  "correct": [
+   "Close to source"
+  ],
+  "wrong": [
+   "Close to destination",
+   "On the ISP router only",
+   "On wireless clients"
+  ],
+  "ex": "Filtering early saves bandwidth."
+ },
+ {
+  "q": "An admin writes firewall rules.\nWhich approaches are BEST? (Choose two.)",
+  "correct": [
+   "Least privilege",
+   "Logged denies"
+  ],
+  "wrong": [
+   "Allow any to any",
+   "Skip rule reviews",
+   "Random rule ordering"
+  ],
+  "ex": "Permit only needed traffic and log denials."
+ },
+ {
+  "q": "Which of the following BEST describes URL filtering?",
+  "correct": [
+   "By URL/category"
+  ],
+  "wrong": [
+   "Block ports",
+   "Block MACs",
+   "Block VLANs"
+  ],
+  "ex": "URL filtering controls web access by address or category."
+ },
+ {
+  "q": "A school must block gambling and adult websites for students.\nWhich control is BEST?",
+  "correct": [
+   "URL categories"
+  ],
+  "wrong": [
+   "A standard ACL",
+   "Port security",
+   "DHCP snooping"
+  ],
+  "ex": "Category-based URL filters block site types."
+ },
+ {
+  "q": "Which of the following BEST describes content filtering?",
+  "correct": [
+   "Inspects content"
+  ],
+  "wrong": [
+   "Assign IP addresses",
+   "Balance server loads",
+   "Encrypt DNS queries"
+  ],
+  "ex": "Content filters inspect data (files, keywords, types)."
+ },
+ {
+  "q": "A company wants to block executable file downloads from the web but allow other content.\nWhich control is BEST?",
+  "correct": [
+   "A content filter that blocks executable downloads but allows normal browsing."
+  ],
+  "wrong": [
+   "A standard ACL that filters traffic by source IP only.",
+   "MAC address filtering on every user's access port.",
+   "A longer DHCP lease time for every user device."
+  ],
+  "ex": "Content filters inspect file types."
+ },
+ {
+  "q": "A security engineer compares filters.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "URL filter uses sites",
+   "ACL uses IP/port"
+  ],
+  "wrong": [
+   "ACL inspects payloads",
+   "URL filter assigns IPs",
+   "Content filter routes packets"
+  ],
+  "ex": "Each control works at a different level."
+ },
+ {
+  "q": "Which of the following is required for URL filtering to see full HTTPS URLs?",
+  "correct": [
+   "TLS inspection"
+  ],
+  "wrong": [
+   "Port mirroring",
+   "DHCP snooping",
+   "NTP sync"
+  ],
+  "ex": "Without decryption, only the domain (SNI) is visible."
+ },
+ {
+  "q": "A web filter can block domains but not specific paths on HTTPS sites.\nWhich is the MOST likely reason?",
+  "correct": [
+   "The filter cannot see HTTPS paths without TLS inspection enabled."
+  ],
+  "wrong": [
+   "A DNS server outage is hiding the paths from the filter.",
+   "The filter only works on traffic that uses UDP port 53.",
+   "The HTTPS sites are hosted on IPv6, which filters ignore."
+  ],
+  "ex": "Encrypted URLs require decryption to inspect paths."
+ },
+ {
+  "q": "Which of the following BEST describes DNS filtering?",
+  "correct": [
+   "Blocks bad domains"
+  ],
+  "wrong": [
+   "Encrypts DNS queries",
+   "Signs DNS zones",
+   "Assigns DNS via DHCP"
+  ],
+  "ex": "DNS filters refuse to resolve blocked domains."
+ },
+ {
+  "q": "A company wants a lightweight way to block malware domains for all devices, including IoT.\nWhich is BEST?",
+  "correct": [
+   "DNS filtering"
+  ],
+  "wrong": [
+   "Endpoint agent on IoT",
+   "Standard ACL",
+   "Port security"
+  ],
+  "ex": "DNS-level filtering covers all clients using the resolver."
+ },
+ {
+  "q": "Which of the following ACL keyword limits rules to return traffic of established TCP sessions?",
+  "correct": [
+   "established"
+  ],
+  "wrong": [
+   "any keyword",
+   "host keyword",
+   "log keyword"
+  ],
+  "ex": "\"established\" matches packets with ACK/RST set."
+ },
+ {
+  "q": "An admin hardens management access with ACLs.\nWhich rules are BEST? (Choose two.)",
+  "correct": [
+   "SSH from admins",
+   "Deny all else"
+  ],
+  "wrong": [
+   "Permit Telnet from any",
+   "Permit SNMP from any",
+   "No ACL on VTY lines"
+  ],
+  "ex": "Restrict management protocols to authorized sources."
+ },
+ {
+  "q": "Which of the following describes a stateful firewall vs. ACL?",
+  "correct": [
+   "Tracks state"
+  ],
+  "wrong": [
+   "Uses only static rules",
+   "Has no rules at all",
+   "Uses only MAC filters"
+  ],
+  "ex": "Stateful firewalls automatically allow return traffic."
+ },
+ {
+  "q": "A stateless ACL blocks return traffic for outbound web sessions.\nWhich is the BEST fix?",
+  "correct": [
+   "Replace the ACL with a stateful firewall that tracks return traffic."
+  ],
+  "wrong": [
+   "Remove all of the ACLs from every router interface.",
+   "Allow any inbound traffic from any source to any host.",
+   "Block outbound web sessions so there is no return traffic."
+  ],
+  "ex": "Stateful inspection handles return traffic."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of an ACL \"log\" keyword?",
+  "correct": [
+   "Record matching packets"
+  ],
+  "wrong": [
+   "Encrypt matching packets",
+   "Route matching packets",
+   "Tag matching packets"
+  ],
+  "ex": "Logging helps monitor and troubleshoot rules."
+ },
+ {
+  "q": "An auditor asks for evidence of blocked inbound connection attempts.\nWhich configuration helps MOST?",
+  "correct": [
+   "Log deny rules"
+  ],
+  "wrong": [
+   "Disable logging",
+   "Permit all traffic",
+   "Remove ACLs"
+  ],
+  "ex": "Logging denials provides evidence."
+ },
+ {
+  "q": "Which of the following describes a \"shadowed\" rule?",
+  "correct": [
+   "Never matched"
+  ],
+  "wrong": [
+   "Always matched first",
+   "Hidden from admins",
+   "An encrypted rule"
+  ],
+  "ex": "A broader earlier rule prevents later rules from matching."
+ },
+ {
+  "q": "A specific deny rule for 10.1.1.5 never logs hits because a \"permit 10.1.1.0/24\" rule is above it.\nWhich issue is this?",
+  "correct": [
+   "Rule shadowing"
+  ],
+  "wrong": [
+   "Implicit permit",
+   "DNS failure",
+   "NAT overload"
+  ],
+  "ex": "Order the specific rule before the general one."
+ },
+ {
+  "q": "A firewall rule review is performed.\nWhich findings should be fixed? (Choose two.)",
+  "correct": [
+   "Unused any-any rules",
+   "Shadowed rules"
+  ],
+  "wrong": [
+   "Documented rules",
+   "Least-privilege rules",
+   "Logged denies"
+  ],
+  "ex": "Remove risky and ineffective rules."
+ },
+ {
+  "q": "Which of the following BEST describes an application-aware (next-gen) firewall rule?",
+  "correct": [
+   "By application"
+  ],
+  "wrong": [
+   "Filters by MAC only",
+   "Filters by VLAN only",
+   "Filters by cable type"
+  ],
+  "ex": "NGFWs identify apps regardless of port."
+ },
+ {
+  "q": "Users bypass a port 80/443 policy by running file sharing apps over port 443.\nWhich control BEST blocks the app?",
+  "correct": [
+   "NGFW app control"
+  ],
+  "wrong": [
+   "A standard ACL",
+   "Switch port security",
+   "DHCP snooping"
+  ],
+  "ex": "App identification recognizes traffic beyond ports."
+ },
+ {
+  "q": "Which of the following describes a URL filter \"allow list\" approach?",
+  "correct": [
+   "Approved only"
+  ],
+  "wrong": [
+   "All sites are allowed",
+   "Only blocked sites listed",
+   "No filtering at all"
+  ],
+  "ex": "Allow lists are restrictive."
+ },
+ {
+  "q": "A kiosk should only reach the company website and nothing else.\nWhich approach is BEST?",
+  "correct": [
+   "URL allow list"
+  ],
+  "wrong": [
+   "URL block list",
+   "No filter",
+   "Any-any rule"
+  ],
+  "ex": "Allow lists permit only approved destinations."
+ },
+ {
+  "q": "Which of the following BEST describes a block list?",
+  "correct": [
+   "Deny listed items"
+  ],
+  "wrong": [
+   "Allow listed items only",
+   "Allow everything",
+   "Deny everything"
+  ],
+  "ex": "Block lists deny known-bad items and allow the rest."
+ },
+ {
+  "q": "An admin compares allow and block lists.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Allow is stricter",
+   "Block needs updates"
+  ],
+  "wrong": [
+   "Allow list permits all",
+   "Block list denies all",
+   "Both are identical"
+  ],
+  "ex": "Allow lists default-deny; block lists default-allow."
+ },
+ {
+  "q": "Remote employees bypass the office web filter when working from home.\nWhich solution is BEST?",
+  "correct": [
+   "Cloud web filter"
+  ],
+  "wrong": [
+   "The office ACL only",
+   "Port security",
+   "A hidden SSID"
+  ],
+  "ex": "Cloud or endpoint filters follow users."
+ },
+ {
+  "q": "Which of the following describes \"egress filtering\"?",
+  "correct": [
+   "Outbound filtering"
+  ],
+  "wrong": [
+   "Filter inbound traffic only",
+   "Filter DNS traffic only",
+   "Filter by cable type"
+  ],
+  "ex": "Egress rules limit what leaves the network."
+ },
+ {
+  "q": "Malware on internal hosts connects to random internet ports to exfiltrate data.\nWhich control BEST limits this?",
+  "correct": [
+   "Egress filtering"
+  ],
+  "wrong": [
+   "Ingress only",
+   "Larger DHCP pool",
+   "Hidden SSID"
+  ],
+  "ex": "Restrict outbound to required ports/destinations."
+ },
+ {
+  "q": "Which of the following ACL entry would allow only HTTPS to a web server at 192.0.2.10?",
+  "correct": [
+   "permit tcp any host 192.0.2.10 eq 443"
+  ],
+  "wrong": [
+   "permit udp any host 192.0.2.10 eq 443",
+   "permit tcp any any eq 23",
+   "deny ip any any"
+  ],
+  "ex": "HTTPS uses TCP 443."
+ },
+ {
+  "q": "A network engineer applies ACLs to interfaces.\nWhich considerations matter? (Choose two.)",
+  "correct": [
+   "Direction",
+   "Rule order"
+  ],
+  "wrong": [
+   "Patch cable color",
+   "SSID name length",
+   "Rack unit position"
+  ],
+  "ex": "Direction and order determine behavior."
+ },
+ {
+  "q": "An ACL is applied outbound on the wrong interface, and the intended traffic still passes.\nWhich is the MOST likely issue?",
+  "correct": [
+   "The ACL was placed on the wrong interface or in the wrong direction."
+  ],
+  "wrong": [
+   "The DNS TTL value on the router is far too short.",
+   "The router needs a firmware update before ACLs can work.",
+   "The switch's PoE budget was exceeded by the new ACL."
+  ],
+  "ex": "ACL placement determines which traffic is filtered."
+ },
+ {
+  "q": "Which of the following content filter feature blocks sensitive data from leaving via web uploads?",
+  "correct": [
+   "DLP inspection"
+  ],
+  "wrong": [
+   "URL categories only",
+   "DHCP snooping",
+   "PortFast"
+  ],
+  "ex": "DLP detects sensitive content in traffic."
+ },
+ {
+  "q": "A company wants to stop credit card numbers from being posted to external websites.\nWhich control is BEST?",
+  "correct": [
+   "A DLP filter that inspects outbound content for card numbers."
+  ],
+  "wrong": [
+   "A standard ACL that blocks the external sites by IP.",
+   "A MAC address filter on every user's switch port.",
+   "A content filter that blocks all of the company's web traffic."
+  ],
+  "ex": "DLP inspects content for sensitive patterns."
+ },
+ {
+  "q": "Which of the following BEST describes a \"wildcard mask\" in ACLs?",
+  "correct": [
+   "Bits to match/ignore"
+  ],
+  "wrong": [
+   "Subnet mask for hosts",
+   "DNS wildcard record",
+   "VLAN range"
+  ],
+  "ex": "Wildcard masks specify which address bits matter."
+ },
+ {
+  "q": "An ACL entry uses 10.1.0.0 0.0.255.255.\nWhich addresses does it match?",
+  "correct": [
+   "10.1.0.0–10.1.255.255"
+  ],
+  "wrong": [
+   "Only 10.1.0.0",
+   "10.0.0.0–10.255.255.255",
+   "Only 10.1.255.255"
+  ],
+  "ex": "The wildcard ignores the last two octets."
+ },
+ {
+  "q": "A SOC reviews web filter logs.\nWhich insights are available? (Choose two.)",
+  "correct": [
+   "Blocked categories",
+   "Visited domains"
+  ],
+  "wrong": [
+   "Rack temperatures",
+   "Copper cable faults",
+   "Switch PoE draw"
+  ],
+  "ex": "Filter logs show web activity and blocks."
+ },
+ {
+  "q": "Which of the following is MOST likely blocked by a content filter but not a standard ACL?",
+  "correct": [
+   "Specific file types"
+  ],
+  "wrong": [
+   "Source IP ranges",
+   "Destination subnets",
+   "VLAN numbers"
+  ],
+  "ex": "Content filters inspect payload characteristics."
+ },
+ {
+  "q": "A firewall admin needs to allow DNS from internal clients only to the internal resolver.\nWhich rule is BEST?",
+  "correct": [
+   "Permit UDP/TCP 53 from internal clients only to the internal resolver."
+  ],
+  "wrong": [
+   "Permit port 53 from internal clients to any host on the internet.",
+   "Deny all port 53 traffic, including traffic to the resolver.",
+   "Permit port 53 from any source to any destination address."
+  ],
+  "ex": "Restrict DNS to approved servers."
+ },
+ {
+  "q": "Which of the following BEST summarizes security rules?",
+  "correct": [
+   "IP, URL, content"
+  ],
+  "wrong": [
+   "Assign IPs and host names",
+   "Bundle and mirror ports",
+   "Power and cool the racks"
+  ],
+  "ex": "ACLs, URL, and content filters enforce policy."
+ }
+]

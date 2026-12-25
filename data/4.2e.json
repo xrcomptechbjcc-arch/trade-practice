@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes ARP poisoning?",
+  "correct": [
+   "An attacker sends forged ARP replies so victims map an IP to the attacker's MAC."
+  ],
+  "wrong": [
+   "An attacker floods a switch's CAM table with fake MAC addresses.",
+   "An attacker forges DNS cache entries to redirect users to fake sites.",
+   "An attacker offers rogue DHCP leases with a malicious gateway."
+  ],
+  "ex": "Attackers insert false IP-to-MAC mappings into victims' caches."
+ },
+ {
+  "q": "Which of the following is the MOST common goal of ARP poisoning?",
+  "correct": [
+   "On-path interception"
+  ],
+  "wrong": [
+   "DHCP exhaustion",
+   "DNS crashes",
+   "Port bypass"
+  ],
+  "ex": "Poisoning places the attacker between victims."
+ },
+ {
+  "q": "An attacker poisons both the victim's and the gateway's ARP caches so traffic flows through the attacker's laptop.\nWhich attack results?",
+  "correct": [
+   "On-path attack"
+  ],
+  "wrong": [
+   "A DHCP starvation attack",
+   "A VLAN hopping attack",
+   "A MAC flooding attack"
+  ],
+  "ex": "Bidirectional poisoning creates an on-path position."
+ },
+ {
+  "q": "Which of the following tools is commonly used to perform ARP poisoning?",
+  "correct": [
+   "Ettercap or arpspoof"
+  ],
+  "wrong": [
+   "nslookup and dig",
+   "tracert",
+   "iperf"
+  ],
+  "ex": "These tools send forged ARP replies."
+ },
+ {
+  "q": "After ARP poisoning, the attacker forgets to enable IP forwarding on their laptop.\nWhich result is MOST likely?",
+  "correct": [
+   "Victims lose connectivity"
+  ],
+  "wrong": [
+   "Traffic is encrypted",
+   "DNS speeds up",
+   "Nothing changes"
+  ],
+  "ex": "Without forwarding, intercepted traffic is dropped (DoS)."
+ },
+ {
+  "q": "A student explains ARP poisoning impacts.\nWhich outcomes are possible? (Choose two.)",
+  "correct": [
+   "Interception",
+   "Denial of service"
+  ],
+  "wrong": [
+   "Stronger traffic encryption",
+   "Faster routing to the internet",
+   "A larger DHCP address pool"
+  ],
+  "ex": "Poisoning can enable sniffing or disrupt traffic."
+ },
+ {
+  "q": "Which of the following switch features BEST prevents ARP poisoning?",
+  "correct": [
+   "Dynamic ARP Inspection"
+  ],
+  "wrong": [
+   "Storm control on uplinks",
+   "LACP on trunk ports",
+   "Port mirroring to an IDS"
+  ],
+  "ex": "DAI validates ARP against trusted bindings."
+ },
+ {
+  "q": "An IDS alerts that the default gateway's MAC address changed on multiple hosts within seconds.\nWhich attack is MOST likely?",
+  "correct": [
+   "ARP poisoning"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "Phishing campaign",
+   "Evil twin AP"
+  ],
+  "ex": "Rapid gateway MAC changes indicate poisoning."
+ },
+ {
+  "q": "Which of the following layer does ARP poisoning operate at?",
+  "correct": [
+   "Layer 2"
+  ],
+  "wrong": [
+   "Layer 4",
+   "Layer 7",
+   "Layer 1"
+  ],
+  "ex": "ARP poisoning manipulates Layer 2 address mapping."
+ },
+ {
+  "q": "Users on one VLAN report intermittent slowness, and a capture shows a single MAC replying to ARP for many IPs.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A host on the VLAN is poisoning ARP caches and relaying traffic slowly."
+  ],
+  "wrong": [
+   "A DNS server on the VLAN is misconfigured for some clients.",
+   "The DHCP server is handing out leases that are too short.",
+   "The switch uplink is running at half duplex intermittently."
+  ],
+  "ex": "One MAC claiming many IPs suggests poisoning."
+ },
+ {
+  "q": "A security engineer reduces ARP poisoning risk.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "DAI with snooping",
+   "Encrypted protocols"
+  ],
+  "wrong": [
+   "Disable DHCP snooping",
+   "Use HTTP for all logins",
+   "Flatten all of the VLANs"
+  ],
+  "ex": "Validate ARP and encrypt traffic."
+ },
+ {
+  "q": "Which of the following data is MOST exposed if ARP poisoning succeeds against unencrypted protocols?",
+  "correct": [
+   "Cleartext credentials"
+  ],
+  "wrong": [
+   "Hashed TLS",
+   "Encrypted VPN",
+   "Signed DNS"
+  ],
+  "ex": "Plaintext protocols reveal passwords."
+ },
+ {
+  "q": "An attacker ARP-poisons a network where users log in to an internal site via HTTP.\nWhich risk is GREATEST?",
+  "correct": [
+   "The attacker can capture user passwords sent in cleartext to the site."
+  ],
+  "wrong": [
+   "Users will log in to the internal site faster than before.",
+   "The DNS server will stop resolving the internal site's name.",
+   "The DHCP server will expire every lease on the network."
+  ],
+  "ex": "HTTP sends credentials in cleartext."
+ },
+ {
+  "q": "Which of the following is MOST likely to detect ARP poisoning on a host?",
+  "correct": [
+   "Checking arp -a for an unexpected gateway MAC"
+  ],
+  "wrong": [
+   "Running nslookup on the host",
+   "Running ipconfig /release",
+   "Checking the DHCP lease time"
+  ],
+  "ex": "The ARP table may show the gateway with a wrong MAC."
+ },
+ {
+  "q": "A technician runs \"arp -a\" and sees the gateway 192.168.1.1 mapped to a MAC that belongs to a coworker's laptop.\nWhich is the BEST conclusion?",
+  "correct": [
+   "Likely ARP poisoning"
+  ],
+  "wrong": [
+   "Normal behavior",
+   "A DNS error",
+   "A DHCP issue"
+  ],
+  "ex": "The gateway IP shouldn't map to a laptop."
+ },
+ {
+  "q": "Which of the following does ARP poisoning require of the attacker?",
+  "correct": [
+   "Same local segment"
+  ],
+  "wrong": [
+   "Remote internet access only",
+   "Control of the root DNS",
+   "Access to the root CA"
+  ],
+  "ex": "ARP is local, so the attacker must be on the LAN/VLAN."
+ },
+ {
+  "q": "An analyst reviews ARP poisoning prerequisites.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Attacker on same VLAN",
+   "Victims trust ARP replies"
+  ],
+  "wrong": [
+   "Attacker needs DNS control",
+   "Works across the internet",
+   "Requires DHCP server access"
+  ],
+  "ex": "Local access and ARP trust enable poisoning."
+ },
+ {
+  "q": "Which of the following BEST describes ARP cache poisoning compared with DNS cache poisoning?",
+  "correct": [
+   "ARP poisoning corrupts IP-to-MAC mappings, while DNS poisoning corrupts name-to-IP mappings."
+  ],
+  "wrong": [
+   "Both attacks corrupt the routing tables on the default gateway.",
+   "Both attacks flood the switch's CAM table with fake entries.",
+   "ARP poisoning corrupts DNS records, and DNS poisoning corrupts ARP."
+  ],
+  "ex": "Each poisons a different cache."
+ },
+ {
+  "q": "An organization uses 802.1X, DAI, and TLS everywhere.\nWhich effect does this have on ARP poisoning risk?",
+  "correct": [
+   "Greatly reduced"
+  ],
+  "wrong": [
+   "Greatly increased",
+   "Unchanged",
+   "Eliminates DNS risk"
+  ],
+  "ex": "Layered controls limit access, block forged ARP, and protect data."
+ },
+ {
+  "q": "Which of the following describes \"ARP storm\" side effects of poisoning tools?",
+  "correct": [
+   "Excess ARP traffic"
+  ],
+  "wrong": [
+   "Fewer broadcasts on the LAN",
+   "Encrypted ARP messages",
+   "Faster switching overall"
+  ],
+  "ex": "Tools send frequent forged replies."
+ },
+ {
+  "q": "A switch shows DAI dropping thousands of ARP packets from port Gi1/0/12.\nWhich is the BEST next step?",
+  "correct": [
+   "Investigate that port"
+  ],
+  "wrong": [
+   "Disable DAI",
+   "Ignore the drops",
+   "Reboot the switch"
+  ],
+  "ex": "The connected device is sending invalid ARP."
+ },
+ {
+  "q": "Which of the following is MOST likely an indicator of ARP poisoning in a packet capture?",
+  "correct": [
+   "One IP, two MACs"
+  ],
+  "wrong": [
+   "Normal DNS query traffic",
+   "DHCP ACK messages",
+   "TLS handshake packets"
+  ],
+  "ex": "Conflicting mappings suggest poisoning."
+ },
+ {
+  "q": "A network team responds to ARP poisoning.\nWhich immediate actions help? (Choose two.)",
+  "correct": [
+   "Isolate attacker port",
+   "Clear ARP caches"
+  ],
+  "wrong": [
+   "Disable all encryption",
+   "Open trunk ports",
+   "Shorten DNS TTL"
+  ],
+  "ex": "Remove the attacker and restore correct mappings."
+ },
+ {
+  "q": "Which of the following describes the effect of a static ARP entry for the gateway on a host?",
+  "correct": [
+   "The host keeps the correct gateway MAC and resists poisoning."
+  ],
+  "wrong": [
+   "The host becomes easier to poison with forged replies.",
+   "The host stops resolving DNS names for internal sites.",
+   "The host loses its DHCP lease every few minutes."
+  ],
+  "ex": "Static entries aren't overwritten by forged replies."
+ },
+ {
+  "q": "A pen tester uses ARP poisoning but sees only encrypted traffic from HTTPS and SSH sessions.\nWhich control limited the impact?",
+  "correct": [
+   "TLS encryption"
+  ],
+  "wrong": [
+   "VLAN 1",
+   "Longer leases",
+   "Hidden SSIDs"
+  ],
+  "ex": "Encryption protects intercepted data."
+ },
+ {
+  "q": "Which of the following CIA elements can ARP poisoning affect?",
+  "correct": [
+   "Confidentiality/integrity"
+  ],
+  "wrong": [
+   "Availability of power only",
+   "Physical security only",
+   "Software licensing only"
+  ],
+  "ex": "Attackers can read and modify traffic."
+ },
+ {
+  "q": "An attacker uses ARP poisoning to modify files being downloaded by victims.\nWhich CIA element is MOST affected?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Power availability",
+   "Cooling",
+   "Licensing"
+  ],
+  "ex": "Altering data in transit affects integrity."
+ },
+ {
+  "q": "Which of the following network design reduces the number of hosts an ARP poisoner can target?",
+  "correct": [
+   "Smaller VLANs"
+  ],
+  "wrong": [
+   "One flat /16 network",
+   "Merging all subnets",
+   "Removing routers"
+  ],
+  "ex": "Smaller broadcast domains limit reach."
+ },
+ {
+  "q": "A manager asks how ARP poisoning differs from MAC flooding.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Poisoning forges ARP",
+   "Flooding fills CAM"
+  ],
+  "wrong": [
+   "Poisoning fills the CAM table",
+   "Flooding forges DNS replies",
+   "Both target the DHCP server"
+  ],
+  "ex": "Different mechanisms, similar sniffing goals."
+ },
+ {
+  "q": "Wireless clients on an open guest network are being ARP-poisoned by another guest.\nWhich control BEST prevents this?",
+  "correct": [
+   "Client isolation on the guest SSID"
+  ],
+  "wrong": [
+   "Longer DHCP lease times",
+   "A hidden guest SSID",
+   "More guest access points"
+  ],
+  "ex": "Isolation blocks client-to-client traffic."
+ },
+ {
+  "q": "Which of the following is MOST likely the first sign of an ARP poisoning DoS?",
+  "correct": [
+   "Lost connectivity"
+  ],
+  "wrong": [
+   "Faster page loads",
+   "Lower latency",
+   "More bandwidth"
+  ],
+  "ex": "Misdirected traffic is dropped."
+ },
+ {
+  "q": "DAI is enabled on access ports, but the attacker poisons hosts from a port configured as trusted.\nWhich misconfiguration allowed this?",
+  "correct": [
+   "Trusted user port"
+  ],
+  "wrong": [
+   "DAI disabled on the VLAN",
+   "VLAN 1 used for users",
+   "DNS enabled on hosts"
+  ],
+  "ex": "User ports should be untrusted."
+ },
+ {
+  "q": "Which of the following describes why DAI needs DHCP snooping?",
+  "correct": [
+   "Valid IP-MAC bindings"
+  ],
+  "wrong": [
+   "Encrypts ARP",
+   "Assigns VLANs",
+   "Resolves names"
+  ],
+  "ex": "Snooping records which IP belongs to which MAC."
+ },
+ {
+  "q": "An engineer validates DAI deployment.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "Uplinks trusted",
+   "Static-host ACLs"
+  ],
+  "wrong": [
+   "All ports set to trusted",
+   "DHCP snooping disabled",
+   "No bindings in the table"
+  ],
+  "ex": "Correct trust and bindings prevent false drops."
+ },
+ {
+  "q": "An attacker on the same VLAN as a VoIP server intercepts unencrypted calls.\nWhich attack MOST likely enabled interception?",
+  "correct": [
+   "The attacker used ARP poisoning to place itself between the endpoints."
+  ],
+  "wrong": [
+   "The attacker set up an evil twin access point near the server.",
+   "The attacker spoofed DNS answers for the VoIP server's name.",
+   "The attacker exhausted the DHCP pool to deny service to phones."
+  ],
+  "ex": "Poisoning redirects RTP streams."
+ },
+ {
+  "q": "Which of the following protocols protects VoIP media from interception after ARP poisoning?",
+  "correct": [
+   "SRTP"
+  ],
+  "wrong": [
+   "RTP",
+   "SIP over UDP",
+   "TFTP"
+  ],
+  "ex": "Secure RTP encrypts voice media."
+ },
+ {
+  "q": "A company wants to detect ARP poisoning across hundreds of switches centrally.\nWhich approach is BEST?",
+  "correct": [
+   "DAI logs to SIEM"
+  ],
+  "wrong": [
+   "Manual arp -a checks",
+   "Cable testing",
+   "Heat maps"
+  ],
+  "ex": "Centralized logging scales detection."
+ },
+ {
+  "q": "Which of the following is NOT an effective defense against ARP poisoning?",
+  "correct": [
+   "Hiding the SSID"
+  ],
+  "wrong": [
+   "Dynamic ARP Inspection",
+   "Static ARP entries",
+   "Encrypted protocols"
+  ],
+  "ex": "Hidden SSIDs don't affect ARP."
+ },
+ {
+  "q": "A student lists on-path enablers on a LAN.\nWhich can enable on-path attacks? (Choose two.)",
+  "correct": [
+   "ARP poisoning",
+   "Rogue DHCP gateway"
+  ],
+  "wrong": [
+   "Strong TLS everywhere",
+   "DAI enabled on ports",
+   "802.1X authentication"
+  ],
+  "ex": "Both redirect traffic through the attacker."
+ },
+ {
+  "q": "After an ARP poisoning incident, the team wants to prevent recurrence on wired ports.\nWhich control is BEST?",
+  "correct": [
+   "Enable DAI"
+  ],
+  "wrong": [
+   "Disable VLANs",
+   "Use HTTP",
+   "Remove DHCP"
+  ],
+  "ex": "DAI blocks forged ARP."
+ },
+ {
+  "q": "Which of the following BEST describes \"bidirectional\" ARP poisoning?",
+  "correct": [
+   "Victim and gateway"
+  ],
+  "wrong": [
+   "Poison DNS and DHCP servers",
+   "Poison two separate VLANs",
+   "Poison two core switches"
+  ],
+  "ex": "Both ends are poisoned to intercept both directions."
+ },
+ {
+  "q": "Only the victim's ARP cache is poisoned, not the gateway's.\nWhich traffic does the attacker see?",
+  "correct": [
+   "Victim outbound"
+  ],
+  "wrong": [
+   "All of the return traffic",
+   "No traffic at all",
+   "Only DNS traffic"
+  ],
+  "ex": "One-way poisoning intercepts one direction."
+ },
+ {
+  "q": "Which of the following protocol attack is MOST similar to ARP poisoning in IPv6?",
+  "correct": [
+   "NDP spoofing"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "SYN flooding",
+   "VLAN hopping"
+  ],
+  "ex": "Neighbor Discovery can be spoofed similarly."
+ },
+ {
+  "q": "An admin hardens IPv6 first-hop security.\nWhich features help? (Choose two.)",
+  "correct": [
+   "RA Guard",
+   "ND inspection"
+  ],
+  "wrong": [
+   "ARP ACLs only",
+   "DTP auto",
+   "VLAN 1"
+  ],
+  "ex": "IPv6 equivalents protect neighbor discovery."
+ },
+ {
+  "q": "A security analyst sees forged ARP replies only during lunch hour from a conference room port.\nWhich action is BEST?",
+  "correct": [
+   "Find and disable"
+  ],
+  "wrong": [
+   "Ignore the forged replies",
+   "Turn off DAI on the switch",
+   "Reboot the access switch"
+  ],
+  "ex": "Find and remove the attacker."
+ },
+ {
+  "q": "Which of the following is the BEST description of ARP poisoning's effect on switch CAM tables?",
+  "correct": [
+   "Usually unaffected"
+  ],
+  "wrong": [
+   "Always overflowed",
+   "Always cleared",
+   "Always encrypted"
+  ],
+  "ex": "Poisoning targets host ARP caches, not CAM tables."
+ },
+ {
+  "q": "An organization relies only on port security (MAC limits) to stop ARP poisoning.\nWhich statement is TRUE?",
+  "correct": [
+   "Still possible"
+  ],
+  "wrong": [
+   "Poisoning becomes impossible",
+   "DAI is enabled automatically",
+   "TLS becomes required"
+  ],
+  "ex": "An allowed device can still send forged ARP."
+ },
+ {
+  "q": "Which of the following is MOST likely affected first by gateway ARP poisoning?",
+  "correct": [
+   "Internet access"
+  ],
+  "wrong": [
+   "Local printing only",
+   "Rack cooling",
+   "UPS power"
+  ],
+  "ex": "Off-subnet traffic goes via the poisoned gateway entry."
+ },
+ {
+  "q": "An incident report on ARP poisoning is being written.\nWhich evidence is useful? (Choose two.)",
+  "correct": [
+   "Packet capture",
+   "DAI syslog"
+  ],
+  "wrong": [
+   "Office floor photos",
+   "The wireless SSID list",
+   "A rack elevation diagram"
+  ],
+  "ex": "Captures and logs document the attack."
+ },
+ {
+  "q": "Which of the following BEST summarizes ARP poisoning?",
+  "correct": [
+   "Forged ARP replies make hosts send traffic for an IP to the wrong MAC."
+  ],
+  "wrong": [
+   "Forged DNS answers misdirect host names to the wrong IP address.",
+   "Forged DHCP offers assign hosts the wrong IP configuration.",
+   "Forged STP BPDUs elect the wrong switch as the root bridge."
+  ],
+  "ex": "Fake ARP replies corrupt caches and redirect frames."
+ }
+]

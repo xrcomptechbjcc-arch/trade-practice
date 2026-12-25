@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes in-band management?",
+  "correct": [
+   "Devices are managed over the same production network that users rely on."
+  ],
+  "wrong": [
+   "Devices are managed over a separate, dedicated management network.",
+   "Devices are managed only through a dial-up modem connection.",
+   "Devices are managed only from the physical console port."
+  ],
+  "ex": "In-band management shares the same network as user data."
+ },
+ {
+  "q": "Which of the following statements BEST describes out-of-band management?",
+  "correct": [
+   "Devices are reached over a separate path that doesn't depend on production."
+  ],
+  "wrong": [
+   "Devices are reached over the same path as user traffic.",
+   "Devices are reached only through a web GUI on the LAN.",
+   "Devices are reached only through SSH over the production network."
+  ],
+  "ex": "OOB uses an independent path such as a console server or separate network."
+ },
+ {
+  "q": "A core switch misconfiguration takes down the production network, and admins can no longer SSH to any device.\nWhich would have allowed remote recovery?",
+  "correct": [
+   "Out-of-band access"
+  ],
+  "wrong": [
+   "More in-band SSH",
+   "A web GUI",
+   "A REST API"
+  ],
+  "ex": "OOB works when the production network is down."
+ },
+ {
+  "q": "A remote data center has console servers connected to every router, reachable through a separate LTE link.\nWhich management type is this?",
+  "correct": [
+   "Out-of-band"
+  ],
+  "wrong": [
+   "In-band",
+   "Console-less",
+   "Cloud-only"
+  ],
+  "ex": "A separate path to consoles is OOB."
+ },
+ {
+  "q": "A student compares in-band and out-of-band management.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "OOB survives outages",
+   "In-band costs less"
+  ],
+  "wrong": [
+   "In-band works when LAN fails",
+   "OOB uses production links",
+   "In-band needs console servers"
+  ],
+  "ex": "OOB is resilient; in-band is cheaper and simpler."
+ },
+ {
+  "q": "Which of the following devices provides remote access to many serial console ports?",
+  "correct": [
+   "Console server"
+  ],
+  "wrong": [
+   "Unmanaged switch",
+   "Wireless repeater",
+   "Patch panel"
+  ],
+  "ex": "Console (terminal) servers aggregate serial connections."
+ },
+ {
+  "q": "Which of the following is a common OOB connectivity option for remote sites?",
+  "correct": [
+   "A cellular/LTE modem"
+  ],
+  "wrong": [
+   "The user MPLS circuit",
+   "The guest Wi-Fi",
+   "A user VLAN"
+  ],
+  "ex": "Independent links such as LTE provide OOB access."
+ },
+ {
+  "q": "A branch router's WAN link fails. The router has an LTE modem on its console port.\nWhich is the BEST use of the modem?",
+  "correct": [
+   "OOB console access"
+  ],
+  "wrong": [
+   "Faster user internet",
+   "Extra guest Wi-Fi",
+   "Backup DHCP service"
+  ],
+  "ex": "The modem provides an independent management path."
+ },
+ {
+  "q": "Which of the following is a disadvantage of in-band management?",
+  "correct": [
+   "Management access is lost when the production network fails."
+  ],
+  "wrong": [
+   "A separate network is required for every device.",
+   "It is always more expensive than out-of-band access.",
+   "It cannot be secured with SSH or HTTPS at all."
+  ],
+  "ex": "If the network breaks, so does management."
+ },
+ {
+  "q": "Which of the following is a disadvantage of out-of-band management?",
+  "correct": [
+   "Extra cost"
+  ],
+  "wrong": [
+   "Fails with the LAN",
+   "No console access",
+   "No encryption"
+  ],
+  "ex": "OOB requires additional hardware and links."
+ },
+ {
+  "q": "A network team designs OOB management.\nWhich components are typical? (Choose two.)",
+  "correct": [
+   "Console servers",
+   "Separate mgmt network"
+  ],
+  "wrong": [
+   "Guest SSIDs",
+   "Production VLANs only",
+   "Public DMZ servers"
+  ],
+  "ex": "Console servers and a dedicated network form OOB."
+ },
+ {
+  "q": "Admins manage switches over a dedicated management VLAN that uses the same physical links as user traffic.\nWhich management type is this?",
+  "correct": [
+   "In-band"
+  ],
+  "wrong": [
+   "Out-of-band",
+   "Console only",
+   "Dial-up only"
+  ],
+  "ex": "A VLAN on the same links is still in-band."
+ },
+ {
+  "q": "Which of the following describes a dedicated management port on a switch?",
+  "correct": [
+   "A separate management interface"
+  ],
+  "wrong": [
+   "A user access port",
+   "A trunk uplink",
+   "A PoE port"
+  ],
+  "ex": "Mgmt ports can connect to an OOB network."
+ },
+ {
+  "q": "A firewall has a dedicated MGMT port. The admin wants management traffic isolated from production.\nWhich is BEST?",
+  "correct": [
+   "Cable MGMT to OOB"
+  ],
+  "wrong": [
+   "Leave the MGMT port unplugged",
+   "Manage it from the inside port",
+   "Manage it over guest Wi-Fi"
+  ],
+  "ex": "Use the dedicated port on a separate network."
+ },
+ {
+  "q": "Which of the following server feature provides out-of-band hardware management?",
+  "correct": [
+   "A BMC (iLO/iDRAC)"
+  ],
+  "wrong": [
+   "An OS web server",
+   "A DNS cache",
+   "A DHCP relay"
+  ],
+  "ex": "Baseboard management controllers allow remote power and console access."
+ },
+ {
+  "q": "A server is frozen, and the admin needs to power-cycle it and view the boot screen remotely.\nWhich tool is BEST?",
+  "correct": [
+   "A BMC (iLO/iDRAC)"
+  ],
+  "wrong": [
+   "SSH to the OS",
+   "RDP to the OS",
+   "A web browser"
+  ],
+  "ex": "BMCs work independently of the OS."
+ },
+ {
+  "q": "A security engineer secures OOB management.\nWhich controls are BEST? (Choose two.)",
+  "correct": [
+   "Strong console auth",
+   "Isolated OOB network"
+  ],
+  "wrong": [
+   "Default BMC passwords kept",
+   "OOB access via guest Wi-Fi",
+   "Telnet to console servers"
+  ],
+  "ex": "OOB access is powerful and must be protected."
+ },
+ {
+  "q": "BMC interfaces on servers are reachable from the user network with default passwords.\nWhich is the BEST fix?",
+  "correct": [
+   "Isolate, change creds"
+  ],
+  "wrong": [
+   "Leave them as they are",
+   "Publish the passwords",
+   "Disable all logging"
+  ],
+  "ex": "BMCs should be on a protected network with strong credentials."
+ },
+ {
+  "q": "Which of the following statements BEST describes a dial-up modem used for management?",
+  "correct": [
+   "It is a legacy out-of-band method that reaches a device over a phone line."
+  ],
+  "wrong": [
+   "It is a modern in-band method that uses the production LAN.",
+   "It is a wireless roaming tool used by access points.",
+   "It is a cable testing tool used to certify copper runs."
+  ],
+  "ex": "Analog modems on console ports were classic OOB."
+ },
+ {
+  "q": "During a ransomware attack, attackers encrypt management servers on the production network.\nWhich design would BEST preserve admin access?",
+  "correct": [
+   "Isolated OOB network"
+  ],
+  "wrong": [
+   "More in-band links",
+   "A larger LAN segment",
+   "A new guest VLAN"
+  ],
+  "ex": "An isolated OOB network is harder to compromise."
+ },
+ {
+  "q": "Which of the following is MOST likely to be in-band management?",
+  "correct": [
+   "SSH over LAN"
+  ],
+  "wrong": [
+   "Console over LTE",
+   "Serial via terminal server",
+   "BMC on isolated network"
+  ],
+  "ex": "SSH over the production LAN is in-band."
+ },
+ {
+  "q": "A company has a small office with one switch and limited budget.\nWhich management approach is MOST practical?",
+  "correct": [
+   "Secure in-band management"
+  ],
+  "wrong": [
+   "Full OOB with LTE",
+   "Console servers everywhere",
+   "A dial-up modem bank"
+  ],
+  "ex": "In-band is sufficient for small, low-risk sites."
+ },
+ {
+  "q": "A manager evaluates OOB for remote sites.\nWhich benefits apply? (Choose two.)",
+  "correct": [
+   "Recover from WAN outages",
+   "Fewer truck rolls"
+  ],
+  "wrong": [
+   "No cost involved",
+   "Replaces production links",
+   "Removes need for security"
+  ],
+  "ex": "OOB enables remote fixes and saves travel."
+ },
+ {
+  "q": "Which of the following describes a \"truck roll\"?",
+  "correct": [
+   "An on-site technician visit"
+  ],
+  "wrong": [
+   "A firmware rollback",
+   "An SSH key rotation",
+   "A port move"
+  ],
+  "ex": "A truck roll is an on-site visit; OOB can avoid them."
+ },
+ {
+  "q": "Technicians drive two hours each time a remote router needs a console fix.\nWhich investment BEST reduces this?",
+  "correct": [
+   "OOB console access"
+  ],
+  "wrong": [
+   "More Wi-Fi APs",
+   "Faster laptops",
+   "Longer cables"
+  ],
+  "ex": "Remote console access avoids travel."
+ },
+ {
+  "q": "Which of the following is the BEST reason to keep OOB management separate from the production firewall policy?",
+  "correct": [
+   "Works if firewall fails"
+  ],
+  "wrong": [
+   "Uses less electricity overall",
+   "Increases guest bandwidth",
+   "Removes need for logging"
+  ],
+  "ex": "Independence means a production failure won't block OOB."
+ },
+ {
+  "q": "An admin locks themselves out of a remote firewall by applying a bad rule over SSH.\nWhich access method can recover the firewall?",
+  "correct": [
+   "Out-of-band console"
+  ],
+  "wrong": [
+   "An SSH session",
+   "The web GUI",
+   "A REST API"
+  ],
+  "ex": "OOB console bypasses the broken data path."
+ },
+ {
+  "q": "Which of the following is MOST likely connected to a console server port?",
+  "correct": [
+   "Router console port"
+  ],
+  "wrong": [
+   "User laptop Ethernet",
+   "Wireless client NIC",
+   "IP phone handset"
+  ],
+  "ex": "Console servers connect to device serial consoles."
+ },
+ {
+  "q": "An engineer plans a console server deployment.\nWhich considerations apply? (Choose two.)",
+  "correct": [
+   "Number of serial ports",
+   "Independent uplink"
+  ],
+  "wrong": [
+   "Number of guest SSIDs",
+   "Brand of rack shelves",
+   "Desk phone models in use"
+  ],
+  "ex": "Port count and an independent path matter."
+ },
+ {
+  "q": "A console server's only network connection is the production switch it manages.\nWhich weakness does this create?",
+  "correct": [
+   "The console server fails along with the switch it is meant to recover."
+  ],
+  "wrong": [
+   "There is too much redundancy in the design.",
+   "The console server becomes faster than needed.",
+   "The console server cannot be secured with SSH."
+  ],
+  "ex": "OOB needs an independent path."
+ },
+ {
+  "q": "Which of the following statements BEST describes lights-out management?",
+  "correct": [
+   "It allows remote control of server hardware, such as power and console, without being on site."
+  ],
+  "wrong": [
+   "It turns off the lights in the server racks to save energy.",
+   "It disables the port LEDs on switches to reduce distraction.",
+   "It shuts down all servers at night when no one is working."
+  ],
+  "ex": "LOM refers to remote server management via BMC."
+ },
+ {
+  "q": "An admin needs to mount an ISO and reinstall an OS on a remote server with no working network stack.\nWhich tool is BEST?",
+  "correct": [
+   "BMC virtual media"
+  ],
+  "wrong": [
+   "SSH file copy",
+   "An RDP session",
+   "A USB stick"
+  ],
+  "ex": "BMCs offer virtual console and media."
+ },
+ {
+  "q": "Which of the following protocols is commonly used to access BMCs remotely?",
+  "correct": [
+   "HTTPS/IPMI"
+  ],
+  "wrong": [
+   "Telnet only",
+   "TFTP only",
+   "SMTP only"
+  ],
+  "ex": "BMCs expose web interfaces and IPMI."
+ },
+ {
+  "q": "A network team classifies management methods.\nWhich are out-of-band? (Choose two.)",
+  "correct": [
+   "Console over LTE",
+   "Isolated BMC"
+  ],
+  "wrong": [
+   "SSH over the user VLAN",
+   "Web GUI over production",
+   "API calls over production"
+  ],
+  "ex": "OOB uses separate paths."
+ },
+ {
+  "q": "Management traffic currently shares links with users and is congested during backups.\nWhich change BEST improves management reliability?",
+  "correct": [
+   "Dedicated OOB network"
+  ],
+  "wrong": [
+   "More user VLANs on trunks",
+   "A lower SSH idle timeout",
+   "Disable device logging"
+  ],
+  "ex": "Separating management avoids contention."
+ },
+ {
+  "q": "Which of the following BEST describes the risk of exposing OOB interfaces to the internet?",
+  "correct": [
+   "Full device takeover"
+  ],
+  "wrong": [
+   "Slower guest Wi-Fi speeds",
+   "Shorter DHCP lease times",
+   "Fewer SSIDs broadcast"
+  ],
+  "ex": "OOB access often grants complete control."
+ },
+ {
+  "q": "An OOB console server is reachable from the internet with Telnet enabled.\nWhich is the BEST fix?",
+  "correct": [
+   "VPN-only, SSH"
+  ],
+  "wrong": [
+   "Keep Telnet open for speed",
+   "Remove the passwords",
+   "Add more open ports"
+  ],
+  "ex": "Restrict access and use encrypted protocols."
+ },
+ {
+  "q": "Which of the following describes in-band management's main advantage?",
+  "correct": [
+   "Simple and low cost"
+  ],
+  "wrong": [
+   "Works during outages",
+   "Fully isolated network",
+   "Requires extra links"
+  ],
+  "ex": "It uses existing infrastructure."
+ },
+ {
+  "q": "A data center wants to reach device consoles even if both core switches fail.\nWhich design is BEST?",
+  "correct": [
+   "A separate OOB path"
+  ],
+  "wrong": [
+   "In-band SSH via core",
+   "A guest Wi-Fi link",
+   "A user VLAN"
+  ],
+  "ex": "OOB must not depend on the production core."
+ },
+ {
+  "q": "An admin connects to a remote router's console through a console server.\nWhich methods might be used to reach the console server? (Choose two.)",
+  "correct": [
+   "SSH",
+   "VPN over LTE"
+  ],
+  "wrong": [
+   "Telnet over internet",
+   "Guest Wi-Fi",
+   "HTTP over internet"
+  ],
+  "ex": "Secure remote methods should be used."
+ },
+ {
+  "q": "Which of the following statements BEST describes reverse SSH or reverse Telnet on a console server?",
+  "correct": [
+   "Each TCP port on the console server maps to one attached device's console line."
+  ],
+  "wrong": [
+   "All traffic to the server's BMC is encrypted automatically.",
+   "Each console port is assigned a DHCP address for clients.",
+   "The console server forwards syslog messages to a collector."
+  ],
+  "ex": "Each TCP port connects to a specific console line."
+ },
+ {
+  "q": "An admin connects to console server port 2003 and reaches router R3's console.\nWhich feature is in use?",
+  "correct": [
+   "Port-to-line mapping"
+  ],
+  "wrong": [
+   "DHCP relay",
+   "SNMP polling",
+   "NTP sync"
+  ],
+  "ex": "Console servers map TCP ports to serial lines."
+ },
+ {
+  "q": "Which of the following is MOST likely a reason to choose in-band management at a large site?",
+  "correct": [
+   "Daily routine tasks"
+  ],
+  "wrong": [
+   "Recovering from outages",
+   "Rebuilding failed OS",
+   "Fixing broken uplinks"
+  ],
+  "ex": "Day-to-day management often uses in-band."
+ },
+ {
+  "q": "An organization uses in-band for daily tasks and OOB for emergencies.\nWhich statement BEST describes this approach?",
+  "correct": [
+   "Balanced design"
+  ],
+  "wrong": [
+   "Insecure design",
+   "Unnecessary design",
+   "Wireless-only design"
+  ],
+  "ex": "Combining both provides convenience and resilience."
+ },
+ {
+  "q": "A security analyst reviews OOB risks.\nWhich risks apply? (Choose two.)",
+  "correct": [
+   "Bypasses controls",
+   "High privilege"
+  ],
+  "wrong": [
+   "Slows user Wi-Fi traffic",
+   "Wastes DHCP lease pools",
+   "Breaks DNS resolution"
+  ],
+  "ex": "OOB is powerful and must be secured."
+ },
+ {
+  "q": "Which of the following is MOST likely included in OOB network documentation?",
+  "correct": [
+   "Console port mappings"
+  ],
+  "wrong": [
+   "Guest SSID passwords",
+   "User desk numbers",
+   "VoIP phone extensions"
+  ],
+  "ex": "Mappings show which console port reaches which device."
+ },
+ {
+  "q": "A technician can't tell which console server port connects to which switch.\nWhich documentation would help MOST?",
+  "correct": [
+   "Console port map"
+  ],
+  "wrong": [
+   "A wireless heat map",
+   "The DHCP scope list",
+   "The SLA document"
+  ],
+  "ex": "Port maps identify connections."
+ },
+ {
+  "q": "Which of the following is MOST likely used for OOB power control of network gear?",
+  "correct": [
+   "Managed PDU"
+  ],
+  "wrong": [
+   "Unmanaged switch",
+   "Patch panel",
+   "Media converter"
+  ],
+  "ex": "Managed PDUs allow remote power cycling."
+ },
+ {
+  "q": "A remote switch is completely hung and doesn't respond on its console.\nWhich OOB tool can help?",
+  "correct": [
+   "Managed PDU power cycle"
+  ],
+  "wrong": [
+   "An in-band SSH session",
+   "The device's web GUI",
+   "A REST API call"
+  ],
+  "ex": "Power cycling via PDU can recover a hung device."
+ },
+ {
+  "q": "A team builds an OOB solution for a remote site.\nWhich items are useful? (Choose two.)",
+  "correct": [
+   "Console server",
+   "Managed PDU"
+  ],
+  "wrong": [
+   "Guest captive portal",
+   "Extra user VLANs",
+   "Ceiling APs"
+  ],
+  "ex": "Console and power control enable full remote recovery."
+ }
+]

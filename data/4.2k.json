@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes an on-path attack?",
+  "correct": [
+   "Attacker between endpoints"
+  ],
+  "wrong": [
+   "Attacker floods a website",
+   "Attacker guesses passwords",
+   "Attacker steals a laptop"
+  ],
+  "ex": "The attacker intercepts or alters traffic between two parties."
+ },
+ {
+  "q": "Which of the following is an older name for an on-path attack?",
+  "correct": [
+   "Man-in-the-middle"
+  ],
+  "wrong": [
+   "Denial of service",
+   "Brute force",
+   "Shoulder surfing"
+  ],
+  "ex": "MITM is the traditional term."
+ },
+ {
+  "q": "An attacker on a café network intercepts and alters traffic between a user's laptop and a website.\nWhich attack is this?",
+  "correct": [
+   "On-path attack"
+  ],
+  "wrong": [
+   "Brute-force attack",
+   "Tailgating attempt",
+   "Dumpster diving"
+  ],
+  "ex": "Sitting between endpoints to intercept is on-path."
+ },
+ {
+  "q": "A student lists techniques that enable on-path attacks.\nWhich are enablers? (Choose two.)",
+  "correct": [
+   "ARP spoofing",
+   "Evil twin AP"
+  ],
+  "wrong": [
+   "Strong TLS everywhere",
+   "802.1X with certs",
+   "DNSSEC validation"
+  ],
+  "ex": "Both redirect traffic through the attacker."
+ },
+ {
+  "q": "Which of the following BEST protects data confidentiality during an on-path attack?",
+  "correct": [
+   "End-to-end encryption"
+  ],
+  "wrong": [
+   "Longer DHCP lease times",
+   "Hidden wireless SSIDs",
+   "More VLANs on the LAN"
+  ],
+  "ex": "Encrypted traffic is unreadable to the attacker."
+ },
+ {
+  "q": "Which of the following describes SSL stripping?",
+  "correct": [
+   "HTTPS downgrade"
+  ],
+  "wrong": [
+   "Encrypt DNS",
+   "Flood CAM tables",
+   "Spoof DHCP"
+  ],
+  "ex": "The attacker keeps the victim on HTTP while talking HTTPS to the server."
+ },
+ {
+  "q": "A user types \"bank.com,\" and the attacker intercepts the redirect to HTTPS so the user stays on HTTP.\nWhich attack is this?",
+  "correct": [
+   "SSL stripping"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "VLAN hopping",
+   "MAC flooding"
+  ],
+  "ex": "Preventing the HTTPS upgrade is SSL stripping."
+ },
+ {
+  "q": "Which of the following BEST prevents SSL stripping?",
+  "correct": [
+   "HSTS"
+  ],
+  "wrong": [
+   "WEP encryption",
+   "Telnet",
+   "Open recursion"
+  ],
+  "ex": "HSTS tells browsers to use HTTPS only."
+ },
+ {
+  "q": "A security engineer hardens a web application against on-path attacks.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "HSTS header",
+   "TLS 1.2+ only"
+  ],
+  "wrong": [
+   "Allow HTTP logins",
+   "SSLv3 enabled",
+   "Self-signed for public"
+  ],
+  "ex": "Enforce strong HTTPS."
+ },
+ {
+  "q": "Which of the following browser behavior indicates a possible on-path attack on HTTPS?",
+  "correct": [
+   "Certificate warning"
+  ],
+  "wrong": [
+   "Fast page load",
+   "Normal padlock icon",
+   "Saved password autofill"
+  ],
+  "ex": "Mismatched certs suggest interception."
+ },
+ {
+  "q": "Users see certificate errors only when connected to the office Wi-Fi, not at home.\nWhich is MOST likely?",
+  "correct": [
+   "Interception on office Wi-Fi"
+  ],
+  "wrong": [
+   "Website certificate expired globally",
+   "Home router failure",
+   "DNS TTL too long"
+  ],
+  "ex": "Local errors suggest an on-path device."
+ },
+ {
+  "q": "Which of the following describes certificate pinning?",
+  "correct": [
+   "Trusts specific key"
+  ],
+  "wrong": [
+   "Trusts any CA",
+   "Disables TLS",
+   "Uses HTTP only"
+  ],
+  "ex": "Pinning prevents acceptance of attacker-issued certs."
+ },
+ {
+  "q": "A mobile banking app refuses to connect through a proxy that presents a different certificate.\nWhich feature caused this?",
+  "correct": [
+   "Certificate pinning rejected the proxy's certificate because it did not match."
+  ],
+  "wrong": [
+   "Split tunneling on the phone sent the traffic outside the proxy.",
+   "The app's DNS cache was flushed when the proxy connected.",
+   "The phone's Wi-Fi was using WPA3 instead of WPA2."
+  ],
+  "ex": "Pinning rejects unexpected certificates."
+ },
+ {
+  "q": "An analyst explains on-path impacts.\nWhich are possible? (Choose two.)",
+  "correct": [
+   "Credential theft",
+   "Data modification"
+  ],
+  "wrong": [
+   "Faster browsing",
+   "Stronger encryption",
+   "Lower latency"
+  ],
+  "ex": "Attackers can read and alter traffic."
+ },
+ {
+  "q": "Which of the following CIA elements are MOST affected by on-path attacks?",
+  "correct": [
+   "Confidentiality/integrity"
+  ],
+  "wrong": [
+   "Power and cooling capacity",
+   "Licensing and support cost",
+   "Cabling and rack space"
+  ],
+  "ex": "Interception and modification."
+ },
+ {
+  "q": "An attacker modifies invoice bank account numbers in unencrypted emails in transit.\nWhich CIA element is affected?",
+  "correct": [
+   "Integrity"
+  ],
+  "wrong": [
+   "Availability",
+   "Cooling",
+   "Licensing"
+  ],
+  "ex": "Altered data affects integrity."
+ },
+ {
+  "q": "Which of the following protocol is MOST vulnerable to on-path credential theft?",
+  "correct": [
+   "FTP"
+  ],
+  "wrong": [
+   "SFTP",
+   "SSH",
+   "HTTPS"
+  ],
+  "ex": "FTP sends credentials in cleartext."
+ },
+ {
+  "q": "A company uses Telnet and HTTP for internal admin tools.\nWhich is the BEST improvement against on-path attacks?",
+  "correct": [
+   "Use SSH and HTTPS"
+  ],
+  "wrong": [
+   "Use longer passwords",
+   "Add more VLANs",
+   "Lengthen leases"
+  ],
+  "ex": "Encrypted protocols defeat sniffing."
+ },
+ {
+  "q": "Which of the following describes a \"replay attack\"?",
+  "correct": [
+   "Reusing captures"
+  ],
+  "wrong": [
+   "Flooding links",
+   "Spoofing DHCP",
+   "Hiding SSIDs"
+  ],
+  "ex": "Attackers resend valid messages to gain access."
+ },
+ {
+  "q": "An attacker captures an authentication token and reuses it to access a system.\nWhich attack is this?",
+  "correct": [
+   "Replay attack"
+  ],
+  "wrong": [
+   "DNS spoofing attack",
+   "Smurf amplification",
+   "VLAN hopping attack"
+  ],
+  "ex": "Reusing captured credentials is a replay."
+ },
+ {
+  "q": "Which of the following mitigates replay attacks?",
+  "correct": [
+   "Timestamps and nonces"
+  ],
+  "wrong": [
+   "Longer DHCP leases",
+   "Hidden wireless SSIDs",
+   "Static ARP entries"
+  ],
+  "ex": "Unique per-session values make captured data useless."
+ },
+ {
+  "q": "A security team protects against session hijacking.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Secure cookies",
+   "TLS everywhere"
+  ],
+  "wrong": [
+   "Cookies sent over HTTP",
+   "Long-lived session tokens",
+   "No logout function"
+  ],
+  "ex": "Protect cookies and encrypt sessions."
+ },
+ {
+  "q": "Which of the following BEST describes session hijacking?",
+  "correct": [
+   "Session takeover"
+  ],
+  "wrong": [
+   "Password guessing",
+   "Web flooding",
+   "Hardware theft"
+  ],
+  "ex": "Attackers steal session tokens to impersonate users."
+ },
+ {
+  "q": "An on-path attacker captures a session cookie and uses it in their own browser.\nWhich attack is this?",
+  "correct": [
+   "Session hijacking"
+  ],
+  "wrong": [
+   "Brute-force attack",
+   "Smurf attack",
+   "Tailgating attempt"
+  ],
+  "ex": "Reusing the cookie hijacks the session."
+ },
+ {
+  "q": "Which of the following describes a \"proxy\" used in on-path attacks?",
+  "correct": [
+   "Relays traffic"
+  ],
+  "wrong": [
+   "Encrypts all user traffic",
+   "Assigns IP addresses",
+   "Signs DNS records"
+  ],
+  "ex": "Malicious proxies intercept connections."
+ },
+ {
+  "q": "Malware sets a system-wide proxy on a laptop that points to an attacker's server.\nWhich attack does this enable?",
+  "correct": [
+   "The attacker's proxy can intercept and read the laptop's web traffic."
+  ],
+  "wrong": [
+   "The proxy launches DNS amplification attacks against other hosts.",
+   "The laptop gains faster web access through the proxy cache.",
+   "The proxy assigns the laptop a new DHCP address each hour."
+  ],
+  "ex": "All web traffic flows through the attacker."
+ },
+ {
+  "q": "Which of the following describes an on-path attack at the BGP level?",
+  "correct": [
+   "Route hijacking"
+  ],
+  "wrong": [
+   "ARP poisoning",
+   "DHCP starvation",
+   "Evil twin"
+  ],
+  "ex": "False route announcements can redirect internet traffic."
+ },
+ {
+  "q": "Traffic to a bank's IP range is briefly routed through another country due to false route announcements.\nWhich attack is MOST likely?",
+  "correct": [
+   "BGP hijack"
+  ],
+  "wrong": [
+   "VLAN hopping",
+   "Smurf attack",
+   "Evil twin"
+  ],
+  "ex": "Malicious BGP announcements reroute traffic."
+ },
+ {
+  "q": "An engineer prevents on-path attacks on a LAN.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "DAI",
+   "DHCP snooping"
+  ],
+  "wrong": [
+   "Open trunk negotiation",
+   "Users on VLAN 1",
+   "Disable TLS internally"
+  ],
+  "ex": "These block ARP and DHCP-based redirection."
+ },
+ {
+  "q": "Which of the following BEST distinguishes mTLS from standard TLS?",
+  "correct": [
+   "Both sides present certs"
+  ],
+  "wrong": [
+   "Only server has cert",
+   "No certificates used",
+   "Client uses password only"
+  ],
+  "ex": "mTLS authenticates client and server."
+ },
+ {
+  "q": "Two microservices must ensure neither can be impersonated by an on-path attacker.\nWhich is BEST?",
+  "correct": [
+   "Mutual TLS"
+  ],
+  "wrong": [
+   "Plain HTTP",
+   "Shared API key in URL",
+   "Telnet"
+  ],
+  "ex": "mTLS authenticates both ends."
+ },
+ {
+  "q": "Which of the following is MOST likely detected by a user during an HTTPS on-path attempt?",
+  "correct": [
+   "The browser shows a certificate mismatch warning for the site."
+  ],
+  "wrong": [
+   "File downloads become noticeably faster than they were before.",
+   "A new Wi-Fi network appears in the list of saved networks.",
+   "The site's padlock icon turns green and shows extra detail."
+  ],
+  "ex": "Browsers warn on untrusted certs."
+ },
+ {
+  "q": "A company's TLS inspection proxy intentionally intercepts traffic, and managed devices trust its CA.\nWhich statement is TRUE?",
+  "correct": [
+   "Authorized inspection"
+  ],
+  "wrong": [
+   "Malicious on-path attack",
+   "DNS spoofing",
+   "Evil twin"
+  ],
+  "ex": "Corporate TLS inspection is a sanctioned on-path function."
+ },
+ {
+  "q": "Which of the following BEST describes \"on-path\" vs. \"DoS\"?",
+  "correct": [
+   "Intercept vs. disrupt"
+  ],
+  "wrong": [
+   "Both only disrupt service",
+   "Both encrypt traffic",
+   "Both are physical attacks"
+  ],
+  "ex": "On-path intercepts; DoS denies service."
+ },
+ {
+  "q": "A student lists on-path attack locations.\nWhich are possible positions? (Choose two.)",
+  "correct": [
+   "Compromised router",
+   "Malicious Wi-Fi AP"
+  ],
+  "wrong": [
+   "Encrypted endpoint only",
+   "Offline laptop",
+   "Unplugged switch"
+  ],
+  "ex": "Any device in the path can intercept."
+ },
+ {
+  "q": "An attacker compromises a branch router and mirrors traffic to their server.\nWhich attack is this?",
+  "correct": [
+   "On-path via router"
+  ],
+  "wrong": [
+   "An evil twin attack",
+   "A DHCP starvation attack",
+   "A phishing campaign"
+  ],
+  "ex": "A compromised network device is on-path."
+ },
+ {
+  "q": "Which of the following BEST protects remote users on untrusted networks from on-path attacks?",
+  "correct": [
+   "VPN"
+  ],
+  "wrong": [
+   "Hidden SSID",
+   "Longer leases",
+   "Static ARP"
+  ],
+  "ex": "VPNs encrypt traffic over untrusted networks."
+ },
+ {
+  "q": "An attacker downgrades a TLS connection to an older vulnerable cipher suite.\nWhich control BEST prevents this?",
+  "correct": [
+   "Disable weak ciphers"
+  ],
+  "wrong": [
+   "Enable SSLv3",
+   "Allow export ciphers",
+   "Use HTTP"
+  ],
+  "ex": "Only strong protocols/ciphers should be allowed."
+ },
+ {
+  "q": "Which of the following describes a \"downgrade attack\"?",
+  "correct": [
+   "Force weaker protocol"
+  ],
+  "wrong": [
+   "Force stronger protocol",
+   "Flood bandwidth",
+   "Steal hardware"
+  ],
+  "ex": "Attackers push connections to weaker security."
+ },
+ {
+  "q": "An admin hardens TLS settings.\nWhich actions are BEST? (Choose two.)",
+  "correct": [
+   "Disable TLS 1.0",
+   "Strong ciphers"
+  ],
+  "wrong": [
+   "Enable RC4 ciphers",
+   "Allow SSLv2 connections",
+   "Use NULL cipher suites"
+  ],
+  "ex": "Remove legacy protocols and weak ciphers."
+ },
+ {
+  "q": "An attacker on the LAN intercepts SIP signaling and redirects calls.\nWhich control BEST protects call signaling?",
+  "correct": [
+   "SIP over TLS"
+  ],
+  "wrong": [
+   "SIP over UDP",
+   "Telnet",
+   "HTTP"
+  ],
+  "ex": "Encrypt signaling to prevent tampering."
+ },
+ {
+  "q": "Which of the following describes the impact of on-path attacks on unencrypted VoIP?",
+  "correct": [
+   "Attackers can eavesdrop on calls and replay or alter the audio."
+  ],
+  "wrong": [
+   "Call setup becomes faster because the attacker caches signaling.",
+   "Audio quality improves because packets take a shorter path.",
+   "Phones lose PoE power whenever the attacker is listening."
+  ],
+  "ex": "RTP without encryption can be recorded."
+ },
+ {
+  "q": "A security team wants to detect ARP-based on-path attacks quickly.\nWhich control is BEST?",
+  "correct": [
+   "DAI logs to SIEM"
+  ],
+  "wrong": [
+   "Copper cable testing",
+   "Wireless heat maps",
+   "Rack elevation diagrams"
+  ],
+  "ex": "Centralized DAI logs reveal attacks."
+ },
+ {
+  "q": "Which of the following is MOST likely a sign of an on-path attack in traceroute output?",
+  "correct": [
+   "Extra hop"
+  ],
+  "wrong": [
+   "A normal hop count",
+   "Fewer hops than usual",
+   "No change in the path"
+  ],
+  "ex": "An inserted device may appear as a hop."
+ },
+ {
+  "q": "A SOC investigates suspected interception.\nWhich evidence helps? (Choose two.)",
+  "correct": [
+   "Cert mismatches",
+   "ARP/DHCP anomalies"
+  ],
+  "wrong": [
+   "Office floor photos",
+   "UPS battery logs",
+   "Rack temperature logs"
+  ],
+  "ex": "Network and TLS anomalies indicate on-path activity."
+ },
+ {
+  "q": "A user connects to a hotel Wi-Fi and is asked to install a \"security certificate\" to continue.\nWhich is the BEST response?",
+  "correct": [
+   "Decline the install, disconnect from the network, and report it."
+  ],
+  "wrong": [
+   "Install the certificate so the hotel can secure the connection.",
+   "Install it, then remove it after the hotel stay ends.",
+   "Accept it because hotels commonly require such certificates."
+  ],
+  "ex": "Installing an attacker CA enables interception."
+ },
+ {
+  "q": "Which of the following is MOST dangerous for a user to install from an untrusted source?",
+  "correct": [
+   "A root CA certificate, because it lets an attacker decrypt TLS traffic undetected."
+  ],
+  "wrong": [
+   "A browser bookmark file shared on a public forum.",
+   "A desktop wallpaper image downloaded from a fan site.",
+   "A font file used for printing documents."
+  ],
+  "ex": "A rogue root CA lets attackers impersonate any site."
+ },
+ {
+  "q": "An enterprise wants to ensure attackers can't add trusted root CAs on managed laptops.\nWhich control is BEST?",
+  "correct": [
+   "MDM cert control"
+  ],
+  "wrong": [
+   "A hidden SSID",
+   "More VLANs on the LAN",
+   "A longer DNS TTL"
+  ],
+  "ex": "Centrally manage trust stores."
+ },
+ {
+  "q": "Which of the following BEST summarizes on-path attacks?",
+  "correct": [
+   "An attacker secretly intercepts, and may alter, data moving between two parties."
+  ],
+  "wrong": [
+   "An attacker disrupts a service by flooding it with traffic.",
+   "An attacker gains building access by tailgating an employee.",
+   "An attacker guesses passwords until one of them works."
+  ],
+  "ex": "The attacker sits between communicating parties."
+ },
+ {
+  "q": "Which of the following is the MOST effective general defense against on-path attacks?",
+  "correct": [
+   "Encryption + auth"
+  ],
+  "wrong": [
+   "Bigger DHCP pools",
+   "More SSIDs per AP",
+   "Faster access switches"
+  ],
+  "ex": "Authenticated encryption defeats interception."
+ }
+]

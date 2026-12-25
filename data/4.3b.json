@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes network access control (NAC)?",
+  "correct": [
+   "Enforces who/what connects"
+  ],
+  "wrong": [
+   "Assigns DNS names to hosts",
+   "Balances server load",
+   "Measures cable length"
+  ],
+  "ex": "NAC checks identity and device posture before granting access."
+ },
+ {
+  "q": "Which of the following IEEE standard provides port-based authentication?",
+  "correct": [
+   "802.1X"
+  ],
+  "wrong": [
+   "802.3af",
+   "802.1Q",
+   "802.11ac"
+  ],
+  "ex": "802.1X authenticates devices at the port."
+ },
+ {
+  "q": "A student lists 802.1X roles.\nWhich are 802.1X roles? (Choose two.)",
+  "correct": [
+   "Supplicant",
+   "Authenticator"
+  ],
+  "wrong": [
+   "Load balancer",
+   "Proxy ARP",
+   "DNS forwarder"
+  ],
+  "ex": "Supplicant, authenticator, and authentication server."
+ },
+ {
+  "q": "A company wants wired ports to grant access only after users authenticate with domain credentials.\nWhich is BEST?",
+  "correct": [
+   "802.1X"
+  ],
+  "wrong": [
+   "MAC filtering only",
+   "Hidden SSID",
+   "DHCP reservations"
+  ],
+  "ex": "802.1X authenticates users at the switch port."
+ },
+ {
+  "q": "Which of the following is the 802.1X authentication server typically?",
+  "correct": [
+   "RADIUS server"
+  ],
+  "wrong": [
+   "DHCP server",
+   "DNS server",
+   "NTP server"
+  ],
+  "ex": "RADIUS validates credentials."
+ },
+ {
+  "q": "Which of the following BEST describes MAC filtering?",
+  "correct": [
+   "Allow/deny by MAC"
+  ],
+  "wrong": [
+   "Allow by user password",
+   "Allow by certificate",
+   "Allow by biometric"
+  ],
+  "ex": "Access is controlled by hardware address lists."
+ },
+ {
+  "q": "A small office relies on MAC filtering for Wi-Fi security. An attacker clones an allowed MAC.\nWhich weakness is exploited?",
+  "correct": [
+   "MACs are spoofable"
+  ],
+  "wrong": [
+   "WPA3 is too strong",
+   "802.1X is enabled",
+   "Certificates are pinned"
+  ],
+  "ex": "MAC addresses can be changed easily."
+ },
+ {
+  "q": "A security engineer compares access controls.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "802.1X is stronger",
+   "MAC filters bypassable"
+  ],
+  "wrong": [
+   "MAC filtering uses certificates",
+   "802.1X needs no server",
+   "Port security uses RADIUS only"
+  ],
+  "ex": "Authentication beats address-based control."
+ },
+ {
+  "q": "Which of the following BEST describes port security?",
+  "correct": [
+   "Limits MACs per port"
+  ],
+  "wrong": [
+   "Encrypts port traffic",
+   "Assigns VLAN by user",
+   "Signs DNS replies"
+  ],
+  "ex": "Port security restricts which/how many MACs use a port."
+ },
+ {
+  "q": "A company wants each desk port to allow only the first device that connects.\nWhich feature is BEST?",
+  "correct": [
+   "Sticky MAC"
+  ],
+  "wrong": [
+   "DHCP snooping on the VLAN",
+   "DNSSEC validation",
+   "STP PortFast on the port"
+  ],
+  "ex": "Sticky MAC locks the port to learned devices."
+ },
+ {
+  "q": "Which of the following describes MAC Authentication Bypass (MAB)?",
+  "correct": [
+   "MAC-based fallback"
+  ],
+  "wrong": [
+   "Bypasses security",
+   "DNS fallback",
+   "Console bypass"
+  ],
+  "ex": "MAB authenticates devices like printers by MAC via RADIUS."
+ },
+ {
+  "q": "Printers can't run an 802.1X supplicant but need wired access on 802.1X ports.\nWhich feature is BEST?",
+  "correct": [
+   "MAC Authentication Bypass"
+  ],
+  "wrong": [
+   "Disable 802.1X entirely",
+   "Open all ports",
+   "Use a hidden SSID"
+  ],
+  "ex": "MAB provides fallback for non-supplicant devices."
+ },
+ {
+  "q": "An engineer deploys NAC.\nWhich capabilities are typical? (Choose two.)",
+  "correct": [
+   "Posture checks",
+   "Dynamic VLANs"
+  ],
+  "wrong": [
+   "Signing DNS zones",
+   "Assigning wireless SSIDs",
+   "Bundling uplink ports"
+  ],
+  "ex": "NAC checks health and places devices."
+ },
+ {
+  "q": "Which of the following BEST describes posture assessment?",
+  "correct": [
+   "Checks device health"
+  ],
+  "wrong": [
+   "Tests cable continuity",
+   "Measures RF signal",
+   "Counts VLANs"
+  ],
+  "ex": "Posture checks AV, patches, and settings."
+ },
+ {
+  "q": "A laptop passes authentication but lacks current antivirus definitions.\nWhich NAC action is MOST appropriate?",
+  "correct": [
+   "Place the laptop in a quarantine VLAN until its antivirus definitions are updated."
+  ],
+  "wrong": [
+   "Grant full network access because the user passed authentication.",
+   "Shut down the switch port and disable the user's account.",
+   "Move the laptop to the management VLAN for faster updates."
+  ],
+  "ex": "Noncompliant devices get limited access to remediate."
+ },
+ {
+  "q": "Which of the following describes an agentless NAC check?",
+  "correct": [
+   "No agent needed"
+  ],
+  "wrong": [
+   "Requires an agent",
+   "Uses console cables",
+   "Wi-Fi only"
+  ],
+  "ex": "Agentless NAC uses network scans and profiling."
+ },
+ {
+  "q": "Which of the following describes a guest VLAN in 802.1X?",
+  "correct": [
+   "Non-802.1X devices"
+  ],
+  "wrong": [
+   "Domain administrators",
+   "Core switches",
+   "RADIUS servers"
+  ],
+  "ex": "Devices without supplicants may get limited guest access."
+ },
+ {
+  "q": "A visitor plugs a laptop into an 802.1X port and gets internet-only access.\nWhich configuration provides this?",
+  "correct": [
+   "Guest VLAN"
+  ],
+  "wrong": [
+   "Full trunk access",
+   "The native VLAN",
+   "Management VLAN"
+  ],
+  "ex": "Unauthenticated devices are placed in a guest VLAN."
+ },
+ {
+  "q": "An admin troubleshoots 802.1X failures.\nWhich items should be checked? (Choose two.)",
+  "correct": [
+   "Supplicant settings",
+   "RADIUS reachability"
+  ],
+  "wrong": [
+   "Rack unit positions",
+   "SSID name length",
+   "Patch cable color"
+  ],
+  "ex": "Client config and server access are common failure points."
+ },
+ {
+  "q": "Which of the following describes \"auth-fail VLAN\"?",
+  "correct": [
+   "Failed-auth VLAN"
+  ],
+  "wrong": [
+   "Administrator VLAN",
+   "Native VLAN",
+   "Voice VLAN"
+  ],
+  "ex": "Devices failing authentication get restricted access."
+ },
+ {
+  "q": "An employee's laptop fails 802.1X due to an expired certificate and lands in a limited VLAN.\nWhich is the BEST fix?",
+  "correct": [
+   "Renew the laptop's certificate so that it can pass 802.1X again."
+  ],
+  "wrong": [
+   "Disable 802.1X on the port so the laptop can connect.",
+   "Open the port permanently and turn off authentication for everyone.",
+   "Move the employee to the guest VLAN for the rest of the year."
+  ],
+  "ex": "Restore valid credentials."
+ },
+ {
+  "q": "Which of the following is MOST likely used by NAC to identify device types (printer, phone, camera)?",
+  "correct": [
+   "Device profiling"
+  ],
+  "wrong": [
+   "Ping sweeps",
+   "Cable testing",
+   "Port mirroring"
+  ],
+  "ex": "Profiling uses DHCP, CDP/LLDP, and traffic patterns."
+ },
+ {
+  "q": "NAC places an IP camera in the IoT VLAN automatically based on its DHCP fingerprint.\nWhich feature is in use?",
+  "correct": [
+   "Device profiling"
+  ],
+  "wrong": [
+   "DNSSEC validation",
+   "Spanning tree",
+   "Port security"
+  ],
+  "ex": "Profiling classifies devices."
+ },
+ {
+  "q": "Which of the following BEST describes \"multi-auth\" mode on a port?",
+  "correct": [
+   "Each authenticates"
+  ],
+  "wrong": [
+   "One device for all behind it",
+   "No authentication required",
+   "Only admins may connect"
+  ],
+  "ex": "Every MAC behind the port must authenticate."
+ },
+ {
+  "q": "A port has an IP phone and a PC behind it.\nWhich settings support 802.1X for both? (Choose two.)",
+  "correct": [
+   "Multi-domain",
+   "Voice VLAN"
+  ],
+  "wrong": [
+   "Single-host mode",
+   "Disable 802.1X",
+   "Trunk mode on the port"
+  ],
+  "ex": "Multi-domain separates voice and data authentication."
+ },
+ {
+  "q": "An attacker connects a hub behind an authenticated PC to piggyback on the port in single-host mode.\nWhich port mode BEST prevents this?",
+  "correct": [
+   "Use multi-auth mode so every device behind the port must authenticate."
+  ],
+  "wrong": [
+   "Use multi-host mode so the first authenticated PC opens the port.",
+   "Disable 802.1X on that port and rely on DHCP reservations.",
+   "Enable PortFast on the port so devices connect more quickly."
+  ],
+  "ex": "Multi-auth requires each device to authenticate."
+ },
+ {
+  "q": "Which of the following describes \"monitor mode\" in a NAC rollout?",
+  "correct": [
+   "Log, not enforce"
+  ],
+  "wrong": [
+   "Block all user traffic",
+   "Disable the RADIUS server",
+   "Open all switch ports"
+  ],
+  "ex": "Monitor mode helps tune policies before enforcement."
+ },
+ {
+  "q": "A company wants to deploy 802.1X without disrupting users on day one.\nWhich approach is BEST?",
+  "correct": [
+   "Start in monitor mode to log failures before enforcing access."
+  ],
+  "wrong": [
+   "Enforce 802.1X immediately on every port in the building.",
+   "Skip 802.1X entirely and use MAC filtering on all ports.",
+   "Deploy 802.1X only on ports that no one is currently using."
+  ],
+  "ex": "Phased rollout avoids outages."
+ },
+ {
+  "q": "Which of the following EAP method uses certificates on both sides for 802.1X?",
+  "correct": [
+   "EAP-TLS"
+  ],
+  "wrong": [
+   "PEAP-MSCHAPv2",
+   "EAP-MD5",
+   "LEAP"
+  ],
+  "ex": "EAP-TLS is mutual certificate authentication."
+ },
+ {
+  "q": "A security team strengthens NAC.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "EAP-TLS",
+   "Posture checks"
+  ],
+  "wrong": [
+   "MAC filtering only",
+   "Shared user passwords",
+   "No authentication logging"
+  ],
+  "ex": "Strong auth plus health checks."
+ },
+ {
+  "q": "The RADIUS server goes down, and all 802.1X ports deny access.\nWhich feature helps maintain access during outages?",
+  "correct": [
+   "A critical VLAN that grants limited access when RADIUS cannot be reached."
+  ],
+  "wrong": [
+   "Disabling local logging on the switches during the outage.",
+   "A guest VLAN that requires users to re-authenticate every hour.",
+   "Moving every port to the native VLAN until RADIUS is fixed."
+  ],
+  "ex": "Critical VLANs provide access when RADIUS is unreachable."
+ },
+ {
+  "q": "Which of the following describes \"dynamic VLAN assignment\"?",
+  "correct": [
+   "RADIUS assigns VLAN"
+  ],
+  "wrong": [
+   "Admin assigns by hand",
+   "DNS assigns VLAN",
+   "DHCP assigns VLAN"
+  ],
+  "ex": "RADIUS attributes place users into VLANs."
+ },
+ {
+  "q": "Teachers and students use the same wall jacks but should land in different VLANs.\nWhich is BEST?",
+  "correct": [
+   "802.1X dynamic VLANs"
+  ],
+  "wrong": [
+   "MAC filtering",
+   "Static VLAN per port",
+   "Hidden SSID"
+  ],
+  "ex": "Identity-based VLANs follow the user."
+ },
+ {
+  "q": "Which of the following is MOST likely a weakness of MAC filtering on Wi-Fi?",
+  "correct": [
+   "MACs visible over air"
+  ],
+  "wrong": [
+   "MACs encrypted",
+   "MACs randomized always",
+   "Requires certificates"
+  ],
+  "ex": "Attackers can sniff and clone MACs."
+ },
+ {
+  "q": "An admin compares port security and 802.1X.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Port security checks MAC",
+   "802.1X checks credentials"
+  ],
+  "wrong": [
+   "Port security uses EAP",
+   "802.1X limits MAC count only",
+   "Both need DNS"
+  ],
+  "ex": "Different mechanisms."
+ },
+ {
+  "q": "A port security violation shuts down a port when a user connects a second device.\nWhich setting caused this?",
+  "correct": [
+   "Max 1, shutdown"
+  ],
+  "wrong": [
+   "Maximum of 10 MACs",
+   "Protect violation mode",
+   "No port security at all"
+  ],
+  "ex": "Exceeding the limit triggers shutdown."
+ },
+ {
+  "q": "Which of the following BEST describes \"NAC remediation\"?",
+  "correct": [
+   "Fix devices"
+  ],
+  "wrong": [
+   "Delete the devices",
+   "Disable the network",
+   "Ignore the failures"
+  ],
+  "ex": "Remediation portals help devices become compliant."
+ },
+ {
+  "q": "A noncompliant laptop is redirected to a portal with links to install patches.\nWhich NAC function is this?",
+  "correct": [
+   "Remediation"
+  ],
+  "wrong": [
+   "Profiling",
+   "Accounting",
+   "Load balancing"
+  ],
+  "ex": "The portal guides compliance."
+ },
+ {
+  "q": "Which of the following is MOST likely logged by NAC?",
+  "correct": [
+   "Auth results"
+  ],
+  "wrong": [
+   "Rack temperature",
+   "UPS load readings",
+   "Cable lengths"
+  ],
+  "ex": "NAC logs access decisions."
+ },
+ {
+  "q": "A SOC uses NAC data.\nWhich investigations benefit? (Choose two.)",
+  "correct": [
+   "Device-port mapping",
+   "Failed auths"
+  ],
+  "wrong": [
+   "Office seating charts",
+   "Wireless SSID names",
+   "PoE wattage only"
+  ],
+  "ex": "NAC data links identities to ports."
+ },
+ {
+  "q": "Contractors' laptops need temporary wired access for one week.\nWhich approach is BEST?",
+  "correct": [
+   "Grant time-limited access that expires automatically after one week."
+  ],
+  "wrong": [
+   "Place the laptops in a permanent admin VLAN for convenience.",
+   "Open the switch ports with no authentication for the week.",
+   "Share an employee's credentials with the contractors for the week."
+  ],
+  "ex": "Limit scope and duration."
+ },
+ {
+  "q": "Which of the following describes MAC address randomization's impact on MAC filtering?",
+  "correct": [
+   "Breaks allow lists"
+  ],
+  "wrong": [
+   "Improves filtering",
+   "No effect",
+   "Adds encryption"
+  ],
+  "ex": "Random MACs change and fail filters."
+ },
+ {
+  "q": "Phones with MAC randomization can't join a MAC-filtered SSID.\nWhich is the BEST long-term fix?",
+  "correct": [
+   "Use 802.1X/WPA3-Ent"
+  ],
+  "wrong": [
+   "Disable randomization globally",
+   "Add every MAC",
+   "Open SSID"
+  ],
+  "ex": "Move to identity-based authentication."
+ },
+ {
+  "q": "Which of the following is the BEST description of \"pre-admission\" NAC?",
+  "correct": [
+   "Check before access"
+  ],
+  "wrong": [
+   "Check after a breach",
+   "No checks at all",
+   "Check once a year"
+  ],
+  "ex": "Devices are evaluated before joining."
+ },
+ {
+  "q": "An engineer configures port security.\nWhich violation modes exist? (Choose two.)",
+  "correct": [
+   "Restrict",
+   "Shutdown"
+  ],
+  "wrong": [
+   "Encrypt mode",
+   "Mirror mode",
+   "Tunnel mode"
+  ],
+  "ex": "Protect, restrict, and shutdown."
+ },
+ {
+  "q": "Management wants unknown devices on any wired port to be blocked automatically.\nWhich is BEST?",
+  "correct": [
+   "802.1X with NAC"
+  ],
+  "wrong": [
+   "DHCP reservations",
+   "Hidden SSID",
+   "More VLANs"
+  ],
+  "ex": "Authentication blocks unknown devices."
+ },
+ {
+  "q": "Which of the following BEST describes \"post-admission\" NAC?",
+  "correct": [
+   "Ongoing monitoring"
+  ],
+  "wrong": [
+   "Only checks before access",
+   "Never checks devices",
+   "Checks cable faults"
+  ],
+  "ex": "Ongoing monitoring catches changes in behavior."
+ },
+ {
+  "q": "A device authenticates successfully, then starts scanning the network.\nWhich NAC feature helps respond?",
+  "correct": [
+   "Post-admission monitoring can detect the scanning and quarantine the device."
+  ],
+  "wrong": [
+   "Pre-admission checks will catch the scanning before it begins.",
+   "The DHCP server will revoke the device's lease automatically.",
+   "Spanning tree will block the port once scanning is detected."
+  ],
+  "ex": "Continuous monitoring can quarantine misbehaving devices."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason to use MAB with profiling instead of MAB alone?",
+  "correct": [
+   "Reduce spoofing"
+  ],
+  "wrong": [
+   "Speed up DNS lookups",
+   "Increase PoE budgets",
+   "Disable the RADIUS server"
+  ],
+  "ex": "Profiling verifies device type matches the MAC."
+ },
+ {
+  "q": "Which of the following BEST summarizes NAC?",
+  "correct": [
+   "Enforce admission"
+  ],
+  "wrong": [
+   "Assign names to IP addresses",
+   "Bundle physical links",
+   "Encrypt DNS queries"
+  ],
+  "ex": "NAC controls network admission."
+ }
+]

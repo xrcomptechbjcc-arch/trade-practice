@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a PoE power budget?",
+  "correct": [
+   "Total PoE watts available"
+  ],
+  "wrong": [
+   "Maximum cable length allowed",
+   "Number of VLANs supported",
+   "Uplink bandwidth in Gbps"
+  ],
+  "ex": "A switch can supply only so many watts across all PoE ports."
+ },
+ {
+  "q": "A 48-port PoE switch has a 370 W budget. After adding 10 new PTZ cameras, several APs lose power.\nWhich is the MOST likely cause?",
+  "correct": [
+   "PoE budget exceeded"
+  ],
+  "wrong": [
+   "Wrong VLAN on AP ports",
+   "Duplex mismatch on uplink",
+   "Fiber TX/RX swapped"
+  ],
+  "ex": "Total draw exceeded the switch's PoE capacity."
+ },
+ {
+  "q": "Which of the following PoE standard provides up to 15.4 W per port?",
+  "correct": [
+   "802.3af"
+  ],
+  "wrong": [
+   "802.3at",
+   "802.3bt Type 3",
+   "802.3bt Type 4"
+  ],
+  "ex": "802.3af (PoE) supplies up to 15.4 W at the PSE."
+ },
+ {
+  "q": "Which of the following PoE standard provides up to 30 W per port?",
+  "correct": [
+   "802.3at"
+  ],
+  "wrong": [
+   "802.3af",
+   "802.3u",
+   "802.3ab"
+  ],
+  "ex": "PoE+ (802.3at) supplies up to 30 W."
+ },
+ {
+  "q": "Which of the following PoE standard can provide up to 60–100 W per port?",
+  "correct": [
+   "802.3bt"
+  ],
+  "wrong": [
+   "802.3af",
+   "802.3at",
+   "802.3ae"
+  ],
+  "ex": "802.3bt (PoE++) Types 3 and 4 provide 60 W and 90–100 W."
+ },
+ {
+  "q": "A new Wi-Fi 6E AP requires 802.3bt but is connected to an 802.3at switch. It boots with reduced radios.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Wrong PoE standard"
+  ],
+  "wrong": [
+   "A bad patch cable",
+   "Duplex mismatch on port",
+   "An SFP mismatch"
+  ],
+  "ex": "Insufficient power limits AP functionality."
+ },
+ {
+  "q": "A technician troubleshoots PoE devices that won't power on.\nWhich should be checked? (Choose two.)",
+  "correct": [
+   "PoE budget",
+   "PoE class"
+  ],
+  "wrong": [
+   "Fiber polarity on uplink",
+   "SFP wavelength",
+   "Port duplex setting"
+  ],
+  "ex": "Budget and standard compatibility are key."
+ },
+ {
+  "q": "Which of the following command on many Cisco switches shows PoE usage?",
+  "correct": [
+   "show power inline"
+  ],
+  "wrong": [
+   "show ip route",
+   "show vlan brief",
+   "show running-config dns"
+  ],
+  "ex": "show power inline displays PoE allocation."
+ },
+ {
+  "q": "\"show power inline\" shows 365 W used of 370 W available.\nWhich is the BEST action before adding more PoE devices?",
+  "correct": [
+   "Add PSU/PoE switch"
+  ],
+  "wrong": [
+   "Add more APs anyway",
+   "Change port VLAN",
+   "Disable logging"
+  ],
+  "ex": "The budget is nearly exhausted."
+ },
+ {
+  "q": "Which of the following BEST describes a PoE injector?",
+  "correct": [
+   "Adds power to one cable"
+  ],
+  "wrong": [
+   "Converts fiber to copper",
+   "Bundles links together",
+   "Mirrors traffic"
+  ],
+  "ex": "Injectors provide PoE when the switch can't."
+ },
+ {
+  "q": "A single camera needs PoE, but the switch has no PoE ports.\nWhich is the BEST low-cost solution?",
+  "correct": [
+   "PoE injector"
+  ],
+  "wrong": [
+   "Replace core router",
+   "New VLAN",
+   "Fiber patch"
+  ],
+  "ex": "An injector powers one device."
+ },
+ {
+  "q": "Which of the following BEST describes a transceiver mismatch?",
+  "correct": [
+   "Mismatched optics"
+  ],
+  "wrong": [
+   "Matching optics",
+   "Correct fiber",
+   "Clean connectors"
+  ],
+  "ex": "Optics must match type, wavelength, and speed."
+ },
+ {
+  "q": "One end of a fiber link uses a 1000BASE-SX SFP and the other a 1000BASE-LX SFP.\nWhich is the MOST likely result?",
+  "correct": [
+   "The link will not come up because the optic types do not match."
+  ],
+  "wrong": [
+   "The link will run faster because SX and LX combine bandwidth.",
+   "The link will work but only at half duplex.",
+   "The link will come up but drop all VLAN tags."
+  ],
+  "ex": "SX (multimode, 850 nm) and LX (1310 nm) don't match."
+ },
+ {
+  "q": "An engineer installs SFP modules for a new link.\nWhich must match? (Choose two.)",
+  "correct": [
+   "Wavelength",
+   "SM vs. MM"
+  ],
+  "wrong": [
+   "PoE class of the port",
+   "Switch port duplex",
+   "Native VLAN on port"
+  ],
+  "ex": "Optics and fiber type must align."
+ },
+ {
+  "q": "Which of the following BEST describes low optical signal strength?",
+  "correct": [
+   "Received power too low"
+  ],
+  "wrong": [
+   "Received power perfect",
+   "Too many VLANs",
+   "Wrong port duplex"
+  ],
+  "ex": "Low Rx power indicates loss in the path."
+ },
+ {
+  "q": "\"show interfaces transceiver\" shows Rx power at -22 dBm, below the module's minimum of -18 dBm.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Path loss"
+  ],
+  "wrong": [
+   "PoE budget overload",
+   "Receiver saturation",
+   "Duplex mismatch"
+  ],
+  "ex": "Dirty connectors, bends, or long distance cause loss."
+ },
+ {
+  "q": "Which of the following describes received optical power that is too HIGH?",
+  "correct": [
+   "Saturation"
+  ],
+  "wrong": [
+   "Weak received signal",
+   "No received signal",
+   "Normal operation"
+  ],
+  "ex": "Too much light can overload short-range receivers."
+ },
+ {
+  "q": "A long-range LR optic is used on a 2-meter patch between two switches, and errors occur.\nWhich is the BEST fix?",
+  "correct": [
+   "Attenuator or SR"
+  ],
+  "wrong": [
+   "Swap TX/RX strands",
+   "Clean the copper jacks",
+   "Enable PoE+ on port"
+  ],
+  "ex": "Short links with LR optics may need attenuation."
+ },
+ {
+  "q": "Which of the following issue can occur with third-party SFPs on some switches?",
+  "correct": [
+   "Module disabled"
+  ],
+  "wrong": [
+   "Faster link speeds",
+   "Free feature licenses",
+   "More PoE budget"
+  ],
+  "ex": "Some vendors restrict non-approved optics."
+ },
+ {
+  "q": "A switch logs \"unsupported transceiver\" and disables the port after a new SFP is inserted.\nWhich is the BEST action?",
+  "correct": [
+   "Install a switch-supported transceiver that matches the port and fiber type."
+  ],
+  "wrong": [
+   "Replace the whole switch with a different vendor's model.",
+   "Disable the port's error checking so the module works.",
+   "Swap the TX and RX fiber strands at both ends."
+  ],
+  "ex": "Use vendor-compatible optics or allow third-party per policy."
+ },
+ {
+  "q": "A technician checks a fiber link with errors.\nWhich data helps? (Choose two.)",
+  "correct": [
+   "DOM power",
+   "CRC errors"
+  ],
+  "wrong": [
+   "PoE class of port",
+   "Switch fan speed",
+   "Port VLAN membership"
+  ],
+  "ex": "Digital optical monitoring and error counters."
+ },
+ {
+  "q": "Which of the following BEST describes DOM/DDM on optics?",
+  "correct": [
+   "Optical diagnostics"
+  ],
+  "wrong": [
+   "A PoE budget display",
+   "A VLAN tagging tool",
+   "A cable length tester"
+  ],
+  "ex": "Digital optical monitoring reports power, temp, and voltage."
+ },
+ {
+  "q": "An SFP reports high temperature and the link flaps intermittently.\nWhich is the MOST likely fix?",
+  "correct": [
+   "Cool/replace SFP"
+  ],
+  "wrong": [
+   "Swap TX/RX strands",
+   "Increase PoE budget",
+   "Change port VLAN"
+  ],
+  "ex": "Overheated optics cause instability."
+ },
+ {
+  "q": "Which of the following PoE issue occurs when a non-PoE device is connected to a PoE port?",
+  "correct": [
+   "No power sent"
+  ],
+  "wrong": [
+   "The device is always damaged",
+   "The device receives 90 W",
+   "The switch reboots"
+  ],
+  "ex": "Standards-based PoE detects PDs before supplying power."
+ },
+ {
+  "q": "Several APs reboot whenever the switch's PoE load peaks.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Low PoE power"
+  ],
+  "wrong": [
+   "A bad fiber uplink",
+   "Duplex mismatch",
+   "Dirty SFP connectors"
+  ],
+  "ex": "APs drop when power is denied."
+ },
+ {
+  "q": "Which of the following PoE feature ensures critical devices keep power when the budget is tight?",
+  "correct": [
+   "PoE port priority"
+  ],
+  "wrong": [
+   "DHCP snooping on ports",
+   "STP PortFast on edges",
+   "VLAN pruning on trunks"
+  ],
+  "ex": "Higher-priority ports keep power first."
+ },
+ {
+  "q": "An engineer plans PoE for a new floor.\nWhich considerations are BEST? (Choose two.)",
+  "correct": [
+   "Sum wattage",
+   "Keep headroom"
+  ],
+  "wrong": [
+   "Ignore PoE classes",
+   "Use 802.3af for all",
+   "Skip power planning"
+  ],
+  "ex": "Plan capacity with margin."
+ },
+ {
+  "q": "Desk phones lose power, but cameras on the same switch stay up when budget is exceeded.\nWhich explains this?",
+  "correct": [
+   "Port priority keeps cameras powered while lower-priority phone ports lose power."
+  ],
+  "wrong": [
+   "The phones use 802.3bt, which the switch does not support.",
+   "The cameras have their own batteries that keep them on.",
+   "The phones are on a VLAN that is blocked by STP."
+  ],
+  "ex": "PoE priority determines which ports lose power."
+ },
+ {
+  "q": "Which of the following BEST describes PoE class negotiation?",
+  "correct": [
+   "PD requests power"
+  ],
+  "wrong": [
+   "Switch requests a VLAN",
+   "PD requests a speed",
+   "PD requests duplex"
+  ],
+  "ex": "Powered devices signal their class."
+ },
+ {
+  "q": "A PoE device draws more power than its advertised class and the switch shuts the port.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The switch cuts power when the device draws more than its class allows."
+  ],
+  "wrong": [
+   "A duplex mismatch on the device's switch port.",
+   "A bad DNS entry for the device on the network.",
+   "An expired DHCP lease for the device's address."
+  ],
+  "ex": "Switches police power use."
+ },
+ {
+  "q": "Which of the following cable factor can affect PoE delivery?",
+  "correct": [
+   "Cable resistance"
+  ],
+  "wrong": [
+   "Port VLAN assignment",
+   "Switch firmware version",
+   "Fiber wavelength"
+  ],
+  "ex": "Longer, thinner cables lose more power."
+ },
+ {
+  "q": "A PoE device at the end of a 100-meter run with thin patch cords fails to power on reliably.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Voltage drop"
+  ],
+  "wrong": [
+   "SFP wavelength mismatch",
+   "Duplex mismatch",
+   "Port in wrong VLAN"
+  ],
+  "ex": "Power loss over long, thin cable."
+ },
+ {
+  "q": "Which of the following BEST describes a \"media converter\"?",
+  "correct": [
+   "Fiber↔copper"
+  ],
+  "wrong": [
+   "Supplies PoE only",
+   "Bundles ports together",
+   "Mirrors traffic to IDS"
+  ],
+  "ex": "Media converters bridge fiber and copper."
+ },
+ {
+  "q": "A student lists transceiver troubleshooting checks.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "Compatibility",
+   "Clean connectors"
+  ],
+  "wrong": [
+   "Check port VLAN",
+   "Check PoE class",
+   "Check duplex setting"
+  ],
+  "ex": "Compatibility and cleanliness are common issues."
+ },
+ {
+  "q": "A 10G SFP+ is inserted into a 1G-only SFP port, and the link doesn't come up.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A speed mismatch, since the 1G-only port cannot run the 10G module."
+  ],
+  "wrong": [
+   "Fiber polarity is reversed between the two ends.",
+   "The SFP+ needs a PoE injector to power on.",
+   "The port is assigned to the wrong VLAN."
+  ],
+  "ex": "The port doesn't support the module's speed."
+ },
+ {
+  "q": "Which of the following describes \"bidirectional (BiDi)\" optics?",
+  "correct": [
+   "One strand"
+  ],
+  "wrong": [
+   "Two strands always required",
+   "Copper cabling only",
+   "Wireless links only"
+  ],
+  "ex": "BiDi uses different wavelengths on one fiber."
+ },
+ {
+  "q": "Two BiDi optics with the same wavelength pair are used on both ends, and there's no link.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Both ends use the same-side BiDi optic instead of a matched pair."
+  ],
+  "wrong": [
+   "A dirty connector on one end of the fiber link.",
+   "The fiber run is too short for BiDi optics to work.",
+   "The switch ports need a different VLAN for BiDi."
+  ],
+  "ex": "BiDi requires complementary wavelengths."
+ },
+ {
+  "q": "Which of the following hardware issue is MOST likely when an AP shows \"low power mode\"?",
+  "correct": [
+   "Low PoE class"
+  ],
+  "wrong": [
+   "Duplex mismatch",
+   "SFP wavelength mismatch",
+   "Bad fiber polarity"
+  ],
+  "ex": "The AP received less power than needed."
+ },
+ {
+  "q": "An engineer resolves low-power AP issues.\nWhich fixes help? (Choose two.)",
+  "correct": [
+   "802.3bt switch",
+   "Midspan injector"
+  ],
+  "wrong": [
+   "Lower the port speed",
+   "Change the AP VLAN",
+   "Swap the fiber strands"
+  ],
+  "ex": "Provide sufficient power."
+ },
+ {
+  "q": "An SFP shows Tx power normal but Rx power absent at both ends.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Broken fiber"
+  ],
+  "wrong": [
+   "PoE budget overload",
+   "Duplex mismatch",
+   "Receiver saturation"
+  ],
+  "ex": "No received light points to the path."
+ },
+ {
+  "q": "Which of the following tool helps locate a fiber break visually?",
+  "correct": [
+   "VFL"
+  ],
+  "wrong": [
+   "A tone generator",
+   "A digital multimeter",
+   "An RJ45 loopback plug"
+  ],
+  "ex": "VFLs shine visible light to reveal breaks."
+ },
+ {
+  "q": "A switch PSU fails in a dual-PSU chassis, and PoE devices start losing power.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Lower PoE budget"
+  ],
+  "wrong": [
+   "Duplex mismatch",
+   "Dirty SFP optics",
+   "Fiber polarity reversed"
+  ],
+  "ex": "Losing a PSU reduces available power."
+ },
+ {
+  "q": "Which of the following BEST describes \"hardware issue\" troubleshooting first steps?",
+  "correct": [
+   "LEDs, logs, power"
+  ],
+  "wrong": [
+   "Change port VLANs",
+   "Rename the switch",
+   "Reset admin passwords"
+  ],
+  "ex": "Physical indicators and logs reveal hardware faults."
+ },
+ {
+  "q": "A technician investigates an SFP port that won't link.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Swap SFP",
+   "Check polarity"
+  ],
+  "wrong": [
+   "Check PoE budget",
+   "Change port VLAN",
+   "Enable PortFast"
+  ],
+  "ex": "Isolate the optic and path."
+ },
+ {
+  "q": "A PoE switch reports \"power denied\" on a port for a new PTZ camera.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The camera needs more power than the port's class or budget allows."
+  ],
+  "wrong": [
+   "The fiber polarity is reversed on the camera's uplink.",
+   "The camera's DHCP lease has expired on the network.",
+   "The camera's VLAN is not allowed on the trunk."
+  ],
+  "ex": "The switch can't allocate enough power."
+ },
+ {
+  "q": "Which of the following is MOST likely affected by exceeding a PoE budget?",
+  "correct": [
+   "Low-priority PDs"
+  ],
+  "wrong": [
+   "Uplink SFP modules",
+   "Fiber patch cords",
+   "Switch fans"
+  ],
+  "ex": "Lower-priority devices lose power first."
+ },
+ {
+  "q": "A technician mixes multimode SR optics with single-mode fiber for a 300 m run.\nWhich issue is MOST likely?",
+  "correct": [
+   "No link"
+  ],
+  "wrong": [
+   "A faster link",
+   "Lower link latency",
+   "More PoE budget"
+  ],
+  "ex": "Optics and fiber type must match."
+ },
+ {
+  "q": "Which of the following BEST summarizes hardware issues in this objective?",
+  "correct": [
+   "PoE and optics"
+  ],
+  "wrong": [
+   "Routing and DNS",
+   "VLANs and trunks",
+   "Wireless channels"
+  ],
+  "ex": "The objective focuses on PoE and optics problems."
+ },
+ {
+  "q": "A student matches issues to symptoms.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Budget – unpowered",
+   "Mismatch – no link"
+  ],
+  "wrong": [
+   "PoE budget – no link light",
+   "Optic mismatch – PoE loss",
+   "Low Rx – faster link"
+  ],
+  "ex": "Know hardware symptom patterns."
+ },
+ {
+  "q": "An AP works on one switch but shows insufficient power on another.\nWhich is the MOST likely difference?",
+  "correct": [
+   "PoE capability"
+  ],
+  "wrong": [
+   "The AP's VLAN",
+   "The AP's cable color",
+   "The AP's SSID"
+  ],
+  "ex": "Switches differ in PoE capability."
+ }
+]

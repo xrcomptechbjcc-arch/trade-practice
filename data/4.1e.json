@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following standards applies to organizations that store, process, or transmit payment card data?",
+  "correct": [
+   "PCI DSS"
+  ],
+  "wrong": [
+   "EU GDPR",
+   "US HIPAA",
+   "US SOX"
+  ],
+  "ex": "The Payment Card Industry Data Security Standard governs cardholder data."
+ },
+ {
+  "q": "Which of the following regulations protects personal data of individuals in the European Union?",
+  "correct": [
+   "GDPR"
+  ],
+  "wrong": [
+   "PCI DSS",
+   "SOX",
+   "HIPAA"
+  ],
+  "ex": "The General Data Protection Regulation covers EU personal data."
+ },
+ {
+  "q": "An online retailer in Texas accepts credit cards from customers.\nWhich standard MUST it comply with?",
+  "correct": [
+   "PCI DSS"
+  ],
+  "wrong": [
+   "EU GDPR",
+   "US HIPAA",
+   "US SOX"
+  ],
+  "ex": "Accepting card payments requires PCI DSS compliance."
+ },
+ {
+  "q": "A US company sells products to customers living in France and Germany and stores their personal information.\nWhich regulation MOST likely applies?",
+  "correct": [
+   "GDPR"
+  ],
+  "wrong": [
+   "PCI DSS only",
+   "HIPAA only",
+   "SOX only"
+  ],
+  "ex": "GDPR applies to EU residents' data regardless of company location."
+ },
+ {
+  "q": "Which of the following statements BEST describes data locality (data sovereignty)?",
+  "correct": [
+   "Data must be stored and processed within a specific country or region."
+  ],
+  "wrong": [
+   "Data must be encrypted whenever it crosses a network link.",
+   "Data must be backed up every night to an off-site vault.",
+   "Data must be deleted as soon as a customer request arrives."
+  ],
+  "ex": "Laws may require data to be stored within specific jurisdictions."
+ },
+ {
+  "q": "A government contract requires that citizen data never be stored outside the country.\nWhich concept does this requirement address?",
+  "correct": [
+   "Data locality"
+  ],
+  "wrong": [
+   "Data minimization only",
+   "Least privilege",
+   "Load balancing"
+  ],
+  "ex": "Location requirements are data locality/sovereignty."
+ },
+ {
+  "q": "A cloud architect plans storage for EU customer records.\nWhich considerations apply? (Choose two.)",
+  "correct": [
+   "Region of data storage",
+   "GDPR obligations"
+  ],
+  "wrong": [
+   "PCI DSS rules for all data",
+   "Number of rack units used",
+   "VLAN numbering at the office"
+  ],
+  "ex": "Location and GDPR rules drive cloud placement."
+ },
+ {
+  "q": "Which of the following is a PCI DSS requirement related to networks?",
+  "correct": [
+   "Segment the card data"
+  ],
+  "wrong": [
+   "Open Wi-Fi for staff",
+   "Shared admin passwords",
+   "Flat networks"
+  ],
+  "ex": "PCI DSS requires protecting the cardholder data environment."
+ },
+ {
+  "q": "A retailer wants to reduce the number of systems in scope for PCI DSS audits.\nWhich approach is BEST?",
+  "correct": [
+   "Segment the CDE"
+  ],
+  "wrong": [
+   "Flatten the network",
+   "Store cards everywhere",
+   "Disable logging"
+  ],
+  "ex": "Segmentation limits audit scope."
+ },
+ {
+  "q": "Which of the following statements BEST describes the cardholder data environment (CDE)?",
+  "correct": [
+   "It is the people, processes, and systems that store, process, or transmit card data."
+  ],
+  "wrong": [
+   "It is every employee laptop in the company at all times.",
+   "It is the guest Wi-Fi network offered in the lobby.",
+   "It is the backup tapes stored in an off-site vault."
+  ],
+  "ex": "The CDE includes systems that store, process, or transmit card data."
+ },
+ {
+  "q": "Which of the following is a GDPR right of data subjects?",
+  "correct": [
+   "Right to erasure"
+  ],
+  "wrong": [
+   "Right to hardware",
+   "Right to admin",
+   "Right to ports"
+  ],
+  "ex": "Individuals can request deletion of their personal data."
+ },
+ {
+  "q": "A customer asks a company to delete all personal data it holds about them.\nWhich GDPR right is being exercised?",
+  "correct": [
+   "Right to erasure"
+  ],
+  "wrong": [
+   "Right to encryption",
+   "Right to firewall",
+   "Right to SSO"
+  ],
+  "ex": "Also called the right to be forgotten."
+ },
+ {
+  "q": "A compliance officer lists GDPR principles.\nWhich are GDPR principles? (Choose two.)",
+  "correct": [
+   "Data minimization",
+   "Purpose limitation"
+  ],
+  "wrong": [
+   "Unlimited retention",
+   "Open data sharing",
+   "No breach reporting"
+  ],
+  "ex": "Collect only what's needed for stated purposes."
+ },
+ {
+  "q": "Which of the following statements BEST describes an audit?",
+  "correct": [
+   "An audit is a formal review of controls and evidence against a standard."
+  ],
+  "wrong": [
+   "An audit is a routine password reset for a group of users.",
+   "An audit is an update to the scope of a DHCP server.",
+   "An audit is a wireless site survey of a new building."
+  ],
+  "ex": "Audits verify compliance with policies and regulations."
+ },
+ {
+  "q": "An external assessor reviews firewall rules, logs, and policies to confirm PCI DSS compliance.\nWhich activity is this?",
+  "correct": [
+   "Compliance audit"
+  ],
+  "wrong": [
+   "Penetration exploit",
+   "Tabletop exercise",
+   "Change request"
+  ],
+  "ex": "Assessors audit controls against requirements."
+ },
+ {
+  "q": "Which of the following is MOST likely required evidence in a network security audit?",
+  "correct": [
+   "Logs and configs"
+  ],
+  "wrong": [
+   "Vendor marketing brochures",
+   "Office floor photos",
+   "Employee social posts"
+  ],
+  "ex": "Auditors review logs, configurations, and policies."
+ },
+ {
+  "q": "A GDPR breach exposing personal data occurs.\nWithin how many hours must the supervisory authority typically be notified?",
+  "correct": [
+   "72 hours"
+  ],
+  "wrong": [
+   "7 days",
+   "30 days",
+   "24 hours"
+  ],
+  "ex": "GDPR generally requires notification within 72 hours."
+ },
+ {
+  "q": "Which of the following data should NOT be stored after authorization under PCI DSS?",
+  "correct": [
+   "The CVV code"
+  ],
+  "wrong": [
+   "The card brand",
+   "The transaction date",
+   "The merchant ID"
+  ],
+  "ex": "Sensitive authentication data such as CVV must not be retained."
+ },
+ {
+  "q": "A retailer secures payment data per PCI DSS.\nWhich controls are required? (Choose two.)",
+  "correct": [
+   "Encrypt card data",
+   "Restrict access"
+  ],
+  "wrong": [
+   "Share admin accounts",
+   "Store CVV codes",
+   "Disable logs"
+  ],
+  "ex": "Encryption and access control protect card data."
+ },
+ {
+  "q": "Which of the following is MOST likely a consequence of PCI DSS non-compliance?",
+  "correct": [
+   "Fines, lost processing"
+  ],
+  "wrong": [
+   "Faster card transactions",
+   "Free POS equipment",
+   "Lower bank processing fees"
+  ],
+  "ex": "Card brands can fine or terminate merchants."
+ },
+ {
+  "q": "A company stores EU customer data in a US cloud region without legal safeguards.\nWhich issue is MOST likely?",
+  "correct": [
+   "GDPR transfer issue"
+  ],
+  "wrong": [
+   "A PCI DSS card violation",
+   "A HIPAA health breach",
+   "A SOX audit finding"
+  ],
+  "ex": "Cross-border transfers need approved mechanisms."
+ },
+ {
+  "q": "Which of the following statements BEST describes a data controller under GDPR?",
+  "correct": [
+   "The controller decides why and how personal data is processed."
+  ],
+  "wrong": [
+   "The controller only stores personal data on its own disks.",
+   "The controller assigns IP addresses to systems holding data.",
+   "The controller manages the firewalls that protect the data."
+  ],
+  "ex": "Controllers determine purposes and means of processing."
+ },
+ {
+  "q": "Which of the following describes \"data processor\" under GDPR?",
+  "correct": [
+   "Acts for controller"
+  ],
+  "wrong": [
+   "Decides processing purposes",
+   "Regulates all companies",
+   "Issues digital certificates"
+  ],
+  "ex": "Processors act on behalf of controllers."
+ },
+ {
+  "q": "An auditor reviews network compliance.\nWhich items demonstrate compliance? (Choose two.)",
+  "correct": [
+   "Documented policies",
+   "Log retention"
+  ],
+  "wrong": [
+   "Undocumented changes",
+   "Default passwords",
+   "Flat network"
+  ],
+  "ex": "Documented controls and logs support audits."
+ },
+ {
+  "q": "A company must prove that only authorized staff accessed card data last quarter.\nWhich evidence is BEST?",
+  "correct": [
+   "Access logs"
+  ],
+  "wrong": [
+   "Heat maps",
+   "Cable maps",
+   "Floor plans"
+  ],
+  "ex": "Logs show who accessed systems."
+ },
+ {
+  "q": "Which of the following statements BEST describes regulatory compliance?",
+  "correct": [
+   "It means meeting the legal and regulatory requirements that apply to the organization."
+  ],
+  "wrong": [
+   "It means choosing faster switches for the core network.",
+   "It means renaming the wireless SSIDs on a schedule.",
+   "It means adding more VLANs to every access switch."
+  ],
+  "ex": "Compliance means following applicable laws and standards."
+ },
+ {
+  "q": "A company handles card payments and also has EU customers.\nWhich frameworks MOST likely apply?",
+  "correct": [
+   "PCI DSS and GDPR"
+  ],
+  "wrong": [
+   "Only PCI DSS applies",
+   "Only GDPR applies",
+   "Neither framework applies"
+  ],
+  "ex": "Both card data and EU personal data are in scope."
+ },
+ {
+  "q": "Which of the following statements BEST describes tokenization in payment security?",
+  "correct": [
+   "The card number is replaced with a token that has no value if stolen."
+  ],
+  "wrong": [
+   "Wi-Fi traffic between the terminal and the AP is encrypted.",
+   "VLAN tags are assigned to the ports that card readers use.",
+   "Card numbers are printed on receipts for the customer's records."
+  ],
+  "ex": "Tokens substitute for card numbers to reduce exposure."
+ },
+ {
+  "q": "A merchant wants to avoid storing card numbers but still process recurring payments.\nWhich approach is BEST?",
+  "correct": [
+   "Tokenization"
+  ],
+  "wrong": [
+   "Plaintext PANs",
+   "Emailing cards",
+   "Paper forms"
+  ],
+  "ex": "Tokens reduce PCI scope."
+ },
+ {
+  "q": "A compliance team prepares for an audit.\nWhich actions are BEST? (Choose two.)",
+  "correct": [
+   "Gather evidence",
+   "Review policies"
+  ],
+  "wrong": [
+   "Delete old logs",
+   "Hide exceptions",
+   "Disable monitoring"
+  ],
+  "ex": "Preparation includes evidence collection and policy review."
+ },
+ {
+  "q": "Which of the following is the PRIMARY goal of data locality laws?",
+  "correct": [
+   "Keep data in-country"
+  ],
+  "wrong": [
+   "Speed up data access",
+   "Reduce storage costs",
+   "Improve Wi-Fi coverage"
+  ],
+  "ex": "They ensure data remains subject to local laws."
+ },
+ {
+  "q": "A SaaS provider offers customers a choice of storage regions.\nWhich requirement does this help customers meet?",
+  "correct": [
+   "Data locality"
+  ],
+  "wrong": [
+   "PoE budgets",
+   "VLAN design",
+   "Cable limits"
+  ],
+  "ex": "Region selection supports data residency rules."
+ },
+ {
+  "q": "Which of the following BEST describes PII?",
+  "correct": [
+   "Identifies a person"
+  ],
+  "wrong": [
+   "A firewall rule entry",
+   "A VLAN number on a trunk",
+   "A cable type standard"
+  ],
+  "ex": "Personally identifiable information can identify individuals."
+ },
+ {
+  "q": "A database contains names, home addresses, and dates of birth.\nWhich type of data is this?",
+  "correct": [
+   "PII"
+  ],
+  "wrong": [
+   "Public data",
+   "Config data",
+   "Telemetry"
+  ],
+  "ex": "These fields identify individuals."
+ },
+ {
+  "q": "Which of the following is MOST likely a GDPR requirement for systems design?",
+  "correct": [
+   "Privacy by design"
+  ],
+  "wrong": [
+   "Open access by default",
+   "No encryption needed",
+   "Unlimited retention"
+  ],
+  "ex": "GDPR requires data protection by design and default."
+ },
+ {
+  "q": "A network engineer supports PCI DSS.\nWhich network practices help? (Choose two.)",
+  "correct": [
+   "Segment CDE",
+   "Log access"
+  ],
+  "wrong": [
+   "Flat network",
+   "Shared accounts",
+   "Default passwords"
+  ],
+  "ex": "Segmentation and logging are key PCI controls."
+ },
+ {
+  "q": "A PCI scan shows a card system reachable from the guest Wi-Fi network.\nWhich is the BEST fix?",
+  "correct": [
+   "Segment, filter"
+  ],
+  "wrong": [
+   "Ignore the scan result",
+   "Add more SSIDs",
+   "Disable logging"
+  ],
+  "ex": "Card systems must be isolated."
+ },
+ {
+  "q": "Which of the following describes an internal audit?",
+  "correct": [
+   "Performed by own staff"
+  ],
+  "wrong": [
+   "Performed by outside regulators",
+   "Performed by the company's customers",
+   "Performed by the company's ISPs"
+  ],
+  "ex": "Internal audits are conducted by the organization itself."
+ },
+ {
+  "q": "Which of the following describes an external audit?",
+  "correct": [
+   "An independent party"
+  ],
+  "wrong": [
+   "Own IT staff",
+   "The help desk",
+   "End users"
+  ],
+  "ex": "External auditors are independent."
+ },
+ {
+  "q": "Management wants an unbiased assessment of security controls for a regulator.\nWhich audit type is BEST?",
+  "correct": [
+   "External audit"
+  ],
+  "wrong": [
+   "Internal self-check",
+   "User survey",
+   "Vendor brochure"
+  ],
+  "ex": "Independent audits provide objective assurance."
+ },
+ {
+  "q": "A student lists PCI DSS goals.\nWhich are PCI DSS goals? (Choose two.)",
+  "correct": [
+   "Protect card data",
+   "Secure network"
+  ],
+  "wrong": [
+   "Share card data freely",
+   "Remove the firewalls",
+   "Store CVV codes"
+  ],
+  "ex": "PCI DSS focuses on protecting card data and networks."
+ },
+ {
+  "q": "Which of the following is MOST likely a penalty under GDPR?",
+  "correct": [
+   "Revenue-based fines"
+  ],
+  "wrong": [
+   "Free credits",
+   "Faster audits",
+   "Lower taxes"
+  ],
+  "ex": "GDPR fines can reach a percentage of global turnover."
+ },
+ {
+  "q": "A company keeps customer data forever \"just in case.\"\nWhich GDPR principle is violated?",
+  "correct": [
+   "Storage limitation"
+  ],
+  "wrong": [
+   "Integrity of data",
+   "Availability of data",
+   "Accuracy of data"
+  ],
+  "ex": "Data should be kept only as long as necessary."
+ },
+ {
+  "q": "Which of the following statements BEST describes a data retention policy?",
+  "correct": [
+   "It defines how long each type of data is kept before it is disposed of."
+  ],
+  "wrong": [
+   "It defines how fast data moves between two data centers.",
+   "It defines where network cables are run inside the building.",
+   "It defines which SSID each department connects to."
+  ],
+  "ex": "Retention policies define storage periods."
+ },
+ {
+  "q": "Logs must be kept for one year under PCI DSS, with three months immediately available.\nWhich policy addresses this?",
+  "correct": [
+   "Log retention"
+  ],
+  "wrong": [
+   "A password complexity policy",
+   "An SSID naming policy",
+   "A VLAN numbering policy"
+  ],
+  "ex": "Retention rules define how long logs are kept."
+ },
+ {
+  "q": "A cloud architect addresses data sovereignty.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Region-locked storage",
+   "Contractual terms"
+  ],
+  "wrong": [
+   "Random region storage",
+   "No encryption",
+   "Public buckets"
+  ],
+  "ex": "Technical and contractual controls keep data in-region."
+ },
+ {
+  "q": "Which of the following is MOST likely to be in scope for a PCI DSS audit?",
+  "correct": [
+   "Payment servers"
+  ],
+  "wrong": [
+   "Lobby displays",
+   "Break room fridge",
+   "Guest Wi-Fi APs"
+  ],
+  "ex": "Systems handling card data are in scope."
+ },
+ {
+  "q": "Auditors find that developers test with real customer card numbers.\nWhich is the BEST fix?",
+  "correct": [
+   "Use test card data"
+  ],
+  "wrong": [
+   "Keep using real data",
+   "Share the data widely",
+   "Disable all encryption"
+  ],
+  "ex": "Production card data shouldn't be used for testing."
+ },
+ {
+  "q": "Which of the following describes \"consent\" under GDPR?",
+  "correct": [
+   "Freely given and specific"
+  ],
+  "wrong": [
+   "Implied by visiting",
+   "Required for nothing",
+   "Hidden in fine print"
+  ],
+  "ex": "Consent must be informed and freely given."
+ },
+ {
+  "q": "Which of the following describes the role of a Data Protection Officer (DPO)?",
+  "correct": [
+   "Oversees privacy compliance"
+  ],
+  "wrong": [
+   "Configures firewalls",
+   "Runs the help desk",
+   "Buys hardware"
+  ],
+  "ex": "DPOs oversee GDPR compliance."
+ }
+]

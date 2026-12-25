@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes device hardening?",
+  "correct": [
+   "Reducing attack surface"
+  ],
+  "wrong": [
+   "Adding more open services",
+   "Using vendor defaults",
+   "Disabling all logging"
+  ],
+  "ex": "Hardening removes unnecessary exposure and strengthens settings."
+ },
+ {
+  "q": "Which of the following is the FIRST hardening step on a new switch?",
+  "correct": [
+   "Change defaults"
+  ],
+  "wrong": [
+   "Enable Telnet",
+   "Open all ports",
+   "Disable logging"
+  ],
+  "ex": "Default credentials are publicly known."
+ },
+ {
+  "q": "A new firewall is installed with the factory username \"admin\" and password \"admin.\"\nWhich is the BEST immediate action?",
+  "correct": [
+   "Change default password"
+  ],
+  "wrong": [
+   "Leave it for convenience",
+   "Post it on the wiki",
+   "Disable the firewall"
+  ],
+  "ex": "Defaults must be changed before production."
+ },
+ {
+  "q": "Which of the following BEST describes disabling unused switch ports?",
+  "correct": [
+   "Shut them down"
+  ],
+  "wrong": [
+   "Make them trunks",
+   "Enable PoE everywhere",
+   "Assign VLAN 1"
+  ],
+  "ex": "Shutting down ports prevents unauthorized connections."
+ },
+ {
+  "q": "A conference room has 12 active switch ports but only 2 are used.\nWhich is the BEST hardening step?",
+  "correct": [
+   "Administratively shut down the ten unused ports in the conference room."
+  ],
+  "wrong": [
+   "Enable DTP on the unused ports so they negotiate trunks.",
+   "Enable PoE on every port so devices can connect easily.",
+   "Move the unused ports into the management VLAN for later."
+  ],
+  "ex": "Unused ports are entry points."
+ },
+ {
+  "q": "An engineer hardens a router.\nWhich actions are BEST? (Choose two.)",
+  "correct": [
+   "Disable unused services",
+   "Use SSH, not Telnet"
+  ],
+  "wrong": [
+   "Enable HTTP management",
+   "Keep default SNMP strings",
+   "Allow management from anywhere"
+  ],
+  "ex": "Remove unnecessary services and use secure protocols."
+ },
+ {
+  "q": "Which of the following services should typically be disabled on a router if not needed?",
+  "correct": [
+   "HTTP server"
+  ],
+  "wrong": [
+   "SSH management",
+   "Routing process",
+   "Logging to syslog"
+  ],
+  "ex": "Unneeded services increase attack surface."
+ },
+ {
+  "q": "Which of the following SNMP setting is a hardening risk?",
+  "correct": [
+   "\"public\" community"
+  ],
+  "wrong": [
+   "SNMPv3 authPriv",
+   "ACL-restricted SNMP",
+   "Unique strong credentials"
+  ],
+  "ex": "Default communities are widely known."
+ },
+ {
+  "q": "A vulnerability scan reports that switches respond to SNMPv1 with community \"private\" (read-write).\nWhich is the BEST fix?",
+  "correct": [
+   "Disable/upgrade to v3"
+  ],
+  "wrong": [
+   "Keep v1",
+   "Publish the string",
+   "Add more SNMP managers"
+  ],
+  "ex": "Remove insecure SNMP and use v3."
+ },
+ {
+  "q": "Which of the following BEST describes a \"unused VLAN\" for parking ports?",
+  "correct": [
+   "Black-hole VLAN"
+  ],
+  "wrong": [
+   "Native VLAN 1",
+   "Voice VLAN",
+   "Management VLAN"
+  ],
+  "ex": "Unused ports go to an isolated VLAN with no routing."
+ },
+ {
+  "q": "A technician parks unused ports.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "Shutdown",
+   "Black-hole VLAN"
+  ],
+  "wrong": [
+   "Trunk mode on the ports",
+   "Native VLAN 1 assignment",
+   "DTP desirable mode"
+  ],
+  "ex": "Disable and isolate unused ports."
+ },
+ {
+  "q": "Which of the following BEST describes a security baseline?",
+  "correct": [
+   "Minimum secure config"
+  ],
+  "wrong": [
+   "Maximum bandwidth plan",
+   "Wireless coverage map",
+   "Backup schedule"
+  ],
+  "ex": "Baselines define required security settings."
+ },
+ {
+  "q": "An auditor finds 30% of switches don't match the hardening baseline.\nWhich is the BEST action?",
+  "correct": [
+   "Remediate the noncompliant switches so that they match the hardening baseline."
+  ],
+  "wrong": [
+   "Change the baseline so it matches the current switch configs.",
+   "Ignore the findings because most switches are compliant.",
+   "Replace every switch, including the compliant ones, next year."
+  ],
+  "ex": "Bring devices into compliance."
+ },
+ {
+  "q": "Which of the following BEST protects device management access?",
+  "correct": [
+   "Admin-subnet ACL"
+  ],
+  "wrong": [
+   "Allow any source",
+   "Use Telnet",
+   "Open SNMP"
+  ],
+  "ex": "Restrict who can reach management interfaces."
+ },
+ {
+  "q": "Which of the following is a hardening step for console access?",
+  "correct": [
+   "Console password"
+  ],
+  "wrong": [
+   "Remove console auth",
+   "Share the cable",
+   "Disable logging"
+  ],
+  "ex": "Even local access should require authentication."
+ },
+ {
+  "q": "An attacker with physical access connects to an unprotected router console and changes the config.\nWhich control would have prevented this?",
+  "correct": [
+   "Console password"
+  ],
+  "wrong": [
+   "A hidden SSID",
+   "DHCP snooping",
+   "DNSSEC validation"
+  ],
+  "ex": "Protect console access physically and logically."
+ },
+ {
+  "q": "A security engineer hardens wireless APs.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Change admin password",
+   "Update firmware"
+  ],
+  "wrong": [
+   "Leave WPS enabled",
+   "Use WEP",
+   "Open management on WAN"
+  ],
+  "ex": "Credentials and patches are core hardening."
+ },
+ {
+  "q": "Which of the following feature should be disabled on APs because of known PIN brute-force weaknesses?",
+  "correct": [
+   "WPS"
+  ],
+  "wrong": [
+   "WPA3",
+   "802.11w",
+   "802.1X"
+  ],
+  "ex": "WPS PINs can be brute-forced."
+ },
+ {
+  "q": "A small office router has remote administration enabled on its WAN interface.\nWhich is the BEST hardening step?",
+  "correct": [
+   "Disable remote administration on the WAN interface of the router."
+  ],
+  "wrong": [
+   "Keep it enabled but change the admin port to 8080.",
+   "Keep it enabled so the vendor can troubleshoot remotely.",
+   "Hide the router's SSID so attackers cannot find the WAN."
+  ],
+  "ex": "Remote management from the internet is risky."
+ },
+ {
+  "q": "Which of the following BEST describes \"least functionality\"?",
+  "correct": [
+   "Only needed features"
+  ],
+  "wrong": [
+   "All features are enabled",
+   "Default config is always used",
+   "No authentication needed"
+  ],
+  "ex": "Disable anything not required."
+ },
+ {
+  "q": "A server has FTP, Telnet, and SMTP services running, but only HTTPS is needed.\nWhich is the BEST action?",
+  "correct": [
+   "Disable FTP, Telnet, and SMTP, leaving only the required HTTPS service."
+  ],
+  "wrong": [
+   "Leave all services running in case someone needs them later.",
+   "Disable HTTPS and keep the other three services running.",
+   "Move the server to VLAN 1 for easier management."
+  ],
+  "ex": "Remove unnecessary services."
+ },
+ {
+  "q": "Which of the following tool BEST identifies open services on a device?",
+  "correct": [
+   "Nmap port scan"
+  ],
+  "wrong": [
+   "A copper cable tester",
+   "An optical light meter",
+   "A Wi-Fi heat map tool"
+  ],
+  "ex": "Port scanning reveals listening services."
+ },
+ {
+  "q": "An admin hardens switch management.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "SSH v2 only",
+   "Login banner"
+  ],
+  "wrong": [
+   "Telnet enabled",
+   "No exec timeout",
+   "HTTP server on"
+  ],
+  "ex": "Secure protocols and warnings are standard."
+ },
+ {
+  "q": "Which of the following is the purpose of a login banner?",
+  "correct": [
+   "Legal warning"
+  ],
+  "wrong": [
+   "Encrypt sessions",
+   "Speed logins",
+   "Assign IPs"
+  ],
+  "ex": "Banners warn unauthorized users and support prosecution."
+ },
+ {
+  "q": "A switch's admin session stays open indefinitely if a technician walks away.\nWhich setting BEST addresses this?",
+  "correct": [
+   "Exec/idle timeout"
+  ],
+  "wrong": [
+   "Longer DHCP lease",
+   "Hidden SSID",
+   "PoE limit"
+  ],
+  "ex": "Idle timeouts close unattended sessions."
+ },
+ {
+  "q": "Which of the following BEST describes password encryption on network devices?",
+  "correct": [
+   "Hide passwords in config"
+  ],
+  "wrong": [
+   "Show passwords in plain text",
+   "Remove all passwords",
+   "Share passwords publicly"
+  ],
+  "ex": "Commands like \"service password-encryption\" obscure stored passwords."
+ },
+ {
+  "q": "A config backup shows enable passwords in plain text.\nWhich is the BEST fix?",
+  "correct": [
+   "Hashed secrets"
+  ],
+  "wrong": [
+   "Keep them in plain text",
+   "Email the backup to staff",
+   "Remove all passwords"
+  ],
+  "ex": "Use strong hashed secrets."
+ },
+ {
+  "q": "Which of the following BEST describes centralized authentication for device admins?",
+  "correct": [
+   "AAA via TACACS+/RADIUS"
+  ],
+  "wrong": [
+   "Local shared account only",
+   "No authentication",
+   "Default credentials"
+  ],
+  "ex": "Central AAA provides individual accounts and logging."
+ },
+ {
+  "q": "A team replaces shared local admin accounts on switches.\nWhich benefits result from TACACS+? (Choose two.)",
+  "correct": [
+   "Accountability",
+   "Command logging"
+  ],
+  "wrong": [
+   "Shared admin passwords",
+   "No command logging",
+   "Default credentials kept"
+  ],
+  "ex": "Central AAA tracks who did what."
+ },
+ {
+  "q": "An admin leaves the job, and every switch uses the same local password they knew.\nWhich control would have made revocation easier?",
+  "correct": [
+   "Central AAA"
+  ],
+  "wrong": [
+   "A hidden SSID",
+   "More VLANs on switches",
+   "Longer DHCP leases"
+  ],
+  "ex": "Disable one central account instead of changing every device."
+ },
+ {
+  "q": "Which of the following is MOST important to update regularly as part of hardening?",
+  "correct": [
+   "Device firmware"
+  ],
+  "wrong": [
+   "Rack labels",
+   "Cable colors",
+   "Floor plans"
+  ],
+  "ex": "Patches fix vulnerabilities."
+ },
+ {
+  "q": "A firewall runs firmware with a published critical vulnerability.\nWhich is the BEST action?",
+  "correct": [
+   "Apply the vendor's patch or firmware update as soon as possible."
+  ],
+  "wrong": [
+   "Ignore the vulnerability because the firewall is still working.",
+   "Disable logging so the vulnerability cannot be seen.",
+   "Replace the firewall rules with a single any-any rule."
+  ],
+  "ex": "Apply vendor fixes."
+ },
+ {
+  "q": "Which of the following BEST describes disabling CDP/LLDP on untrusted ports?",
+  "correct": [
+   "Less disclosure"
+  ],
+  "wrong": [
+   "Speed up switching",
+   "Increase PoE budget",
+   "Enable trunk negotiation"
+  ],
+  "ex": "Discovery protocols reveal device details."
+ },
+ {
+  "q": "An engineer hardens edge switch ports.\nWhich protocols should be limited on user ports? (Choose two.)",
+  "correct": [
+   "CDP/LLDP",
+   "DTP"
+  ],
+  "wrong": [
+   "802.1X",
+   "DHCP snooping",
+   "Port security"
+  ],
+  "ex": "Limit protocols that leak info or allow negotiation."
+ },
+ {
+  "q": "An attacker plugs in and learns the switch model and IOS version from CDP announcements.\nWhich is the BEST fix?",
+  "correct": [
+   "Disable CDP there"
+  ],
+  "wrong": [
+   "Enable CDP everywhere",
+   "Move users to VLAN 1",
+   "Enable DTP on the port"
+  ],
+  "ex": "Reduce information exposure."
+ },
+ {
+  "q": "Which of the following BEST describes \"secure by default\"?",
+  "correct": [
+   "Safe defaults"
+  ],
+  "wrong": [
+   "All services open by default",
+   "No passwords by default",
+   "Telnet enabled by default"
+  ],
+  "ex": "Devices ship with minimal exposure."
+ },
+ {
+  "q": "An IoT device ships with Telnet open and a hardcoded password that can't be changed.\nWhich is the BEST approach?",
+  "correct": [
+   "Isolate the device on its own segment, or replace it with a secure model."
+  ],
+  "wrong": [
+   "Expose it to the internet so the vendor can manage it.",
+   "Keep it on the user VLAN and change nothing for now.",
+   "Write the hardcoded password on the device so it is not lost."
+  ],
+  "ex": "Unhardenable devices must be contained or removed."
+ },
+ {
+  "q": "Which of the following BEST describes a configuration compliance scan?",
+  "correct": [
+   "Baseline check"
+  ],
+  "wrong": [
+   "Test cable continuity",
+   "Measure Wi-Fi signal",
+   "Count used rack units"
+  ],
+  "ex": "Compliance tools verify hardening."
+ },
+ {
+  "q": "An auditor reviews router hardening.\nWhich findings are problems? (Choose two.)",
+  "correct": [
+   "Telnet enabled",
+   "Default SNMP strings"
+  ],
+  "wrong": [
+   "SSH v2 only enabled",
+   "NTP authentication enabled",
+   "AAA configured centrally"
+  ],
+  "ex": "Insecure services and defaults are findings."
+ },
+ {
+  "q": "A web management interface uses a self-signed cert and HTTP fallback.\nWhich hardening step is BEST?",
+  "correct": [
+   "HTTPS, trusted cert"
+  ],
+  "wrong": [
+   "Use HTTP only",
+   "Disable admin passwords",
+   "Allow any source address"
+  ],
+  "ex": "Encrypt management and use trusted certs."
+ },
+ {
+  "q": "Which of the following is the BEST reason to disable unused physical interfaces on routers?",
+  "correct": [
+   "Prevent misuse"
+  ],
+  "wrong": [
+   "Increase routing speed",
+   "Reduce DNS queries",
+   "Lower the PoE budget"
+  ],
+  "ex": "Unused interfaces can be misused."
+ },
+ {
+  "q": "A switch has a USB port that allows config import without authentication.\nWhich hardening step is BEST?",
+  "correct": [
+   "Disable USB port"
+  ],
+  "wrong": [
+   "Leave it enabled",
+   "Share USB drives",
+   "Use VLAN 1"
+  ],
+  "ex": "Remove unnecessary physical attack vectors."
+ },
+ {
+  "q": "Which of the following describes \"default deny\" on management ACLs?",
+  "correct": [
+   "Block by default"
+  ],
+  "wrong": [
+   "Allow unless blocked",
+   "Allow all admin subnets",
+   "Use no ACL at all"
+  ],
+  "ex": "Only explicitly allowed sources may connect."
+ },
+ {
+  "q": "A team writes a device hardening checklist.\nWhich items should be included? (Choose two.)",
+  "correct": [
+   "Change defaults",
+   "Disable unneeded"
+  ],
+  "wrong": [
+   "Enable Telnet access",
+   "Keep \"public\" SNMP",
+   "Disable security logging"
+  ],
+  "ex": "Core hardening steps."
+ },
+ {
+  "q": "After hardening, an admin can no longer manage switches remotely from the IT VLAN.\nWhich is MOST likely?",
+  "correct": [
+   "A strict management ACL is blocking the admin's current subnet."
+  ],
+  "wrong": [
+   "The DNS TTL value on the switches is set too high.",
+   "The switches lost their PoE budget after hardening.",
+   "The DHCP lease for the admin's laptop has expired today."
+  ],
+  "ex": "Verify ACLs permit legitimate admin sources."
+ },
+ {
+  "q": "Which of the following describes \"disable IP source routing\" on routers?",
+  "correct": [
+   "Block chosen paths"
+  ],
+  "wrong": [
+   "Disable all routing",
+   "Enable static routes",
+   "Disable NAT entirely"
+  ],
+  "ex": "Source routing can bypass controls."
+ },
+ {
+  "q": "A router responds to ICMP redirects and directed broadcasts.\nWhich hardening step is BEST?",
+  "correct": [
+   "Disable both features"
+  ],
+  "wrong": [
+   "Enable more redirects",
+   "Allow all broadcasts",
+   "Remove ACLs"
+  ],
+  "ex": "These features can be abused."
+ },
+ {
+  "q": "Which of the following BEST describes \"hardened image\"?",
+  "correct": [
+   "Pre-secured build"
+  ],
+  "wrong": [
+   "The factory default OS",
+   "A beta firmware build",
+   "Cracked vendor software"
+  ],
+  "ex": "Standard secure builds speed consistent deployment."
+ },
+ {
+  "q": "An admin hardens a Linux server on the network.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Disable unneeded daemons",
+   "Host firewall"
+  ],
+  "wrong": [
+   "Root SSH with password",
+   "Open all ports",
+   "Default accounts enabled"
+  ],
+  "ex": "Minimize services and filter traffic."
+ },
+ {
+  "q": "Which of the following BEST summarizes device hardening?",
+  "correct": [
+   "Minimize, secure"
+  ],
+  "wrong": [
+   "Maximize open services",
+   "Keep vendor defaults",
+   "Share admin credentials"
+  ],
+  "ex": "Hardening reduces risk through secure configuration."
+ }
+]

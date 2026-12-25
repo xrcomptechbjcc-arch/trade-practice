@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes attenuation?",
+  "correct": [
+   "Signal loss over distance"
+  ],
+  "wrong": [
+   "Signal leaking between pairs",
+   "Signal reflected at a connector",
+   "Signal crossing TX and RX"
+  ],
+  "ex": "Signals weaken as they travel along a cable."
+ },
+ {
+  "q": "Which of the following BEST describes crosstalk?",
+  "correct": [
+   "Interference between pairs"
+  ],
+  "wrong": [
+   "Distance signal loss",
+   "Wrong cable category",
+   "Too much slack"
+  ],
+  "ex": "Crosstalk is signal bleeding from one pair into another."
+ },
+ {
+  "q": "Which of the following crosstalk type is measured at the same end as the transmitter?",
+  "correct": [
+   "NEXT"
+  ],
+  "wrong": [
+   "FEXT",
+   "Attenuation",
+   "Return loss"
+  ],
+  "ex": "Near-end crosstalk is measured at the transmitting end."
+ },
+ {
+  "q": "A copper run of 135 meters between a switch and a PC shows intermittent errors and slow speeds.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Attenuation, because the run exceeds the 100-meter limit for copper Ethernet."
+  ],
+  "wrong": [
+   "Crosstalk from nearby cables in the same overhead pathway.",
+   "A duplex mismatch between the switch and the PC's NIC.",
+   "A DHCP lease that expires every few minutes on the PC."
+  ],
+  "ex": "Twisted pair is limited to 100 meters."
+ },
+ {
+  "q": "Network cables are run alongside fluorescent light fixtures and large motors, and users see CRC errors.\nWhich is the MOST likely cause?",
+  "correct": [
+   "EMI from the lights and equipment is interfering with the unshielded cables."
+  ],
+  "wrong": [
+   "Excessive cable length between the switch and the users.",
+   "A DHCP scope that is too small for users.",
+   "Incorrect VLAN assignments on each user's switch port."
+  ],
+  "ex": "Electromagnetic interference corrupts signals."
+ },
+ {
+  "q": "A technician troubleshoots signal degradation on copper.\nWhich causes are common? (Choose two.)",
+  "correct": [
+   "Excessive length",
+   "Nearby EMI sources"
+  ],
+  "wrong": [
+   "Wrong DNS server",
+   "Expired DHCP lease",
+   "Wrong SSID"
+  ],
+  "ex": "Distance and EMI degrade copper signals."
+ },
+ {
+  "q": "Which of the following cable type BEST resists EMI in a factory environment?",
+  "correct": [
+   "Shielded twisted pair"
+  ],
+  "wrong": [
+   "Unshielded Cat 5e",
+   "Flat untwisted cable",
+   "Unshielded patch cords"
+  ],
+  "ex": "STP shields against interference."
+ },
+ {
+  "q": "A technician terminates a cable but untwists 3 inches of each pair at the jack. The link has errors.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Too much untwisting at the termination point is causing crosstalk errors on the link."
+  ],
+  "wrong": [
+   "Excessive cable length beyond the 100-meter Ethernet limit.",
+   "A faulty switch port that must be replaced right away.",
+   "An incorrect VLAN on the PC's switch port."
+  ],
+  "ex": "Excessive untwisting increases crosstalk."
+ },
+ {
+  "q": "Which of the following BEST describes an improper termination?",
+  "correct": [
+   "Bad crimp/punch-down"
+  ],
+  "wrong": [
+   "Correct T568B wiring",
+   "Certified connector",
+   "Proper strain relief"
+  ],
+  "ex": "Poor terminations cause opens, shorts, or crosstalk."
+ },
+ {
+  "q": "A cable tester shows pins 1 and 2 swapped with pins 3 and 6 on one end only.\nWhich issue is this?",
+  "correct": [
+   "TX/RX transposed"
+  ],
+  "wrong": [
+   "Attenuation only",
+   "Correct straight-through",
+   "Correct rollover"
+  ],
+  "ex": "Swapped pairs reverse transmit and receive."
+ },
+ {
+  "q": "Which of the following describes TX/RX transposed on fiber?",
+  "correct": [
+   "Strands swapped"
+  ],
+  "wrong": [
+   "Too much light",
+   "Cable too short",
+   "Wrong VLAN"
+  ],
+  "ex": "Fiber pairs must connect TX to RX."
+ },
+ {
+  "q": "A new fiber link shows no light received at either end, but both optics work in loopback.\nWhich is the MOST likely cause?",
+  "correct": [
+   "TX/RX reversed"
+  ],
+  "wrong": [
+   "DNS misconfiguration",
+   "Duplicate IP",
+   "Wrong gateway"
+  ],
+  "ex": "Swapping strands fixes crossed fiber."
+ },
+ {
+  "q": "A technician troubleshoots a new fiber link with no link.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "Check polarity",
+   "Check connectors"
+  ],
+  "wrong": [
+   "Check the cable category",
+   "Check for EMI sources nearby",
+   "Check copper pair twists"
+  ],
+  "ex": "Polarity and connector mismatches are common."
+ },
+ {
+  "q": "Which of the following describes \"incorrect cable\" issues?",
+  "correct": [
+   "Wrong cable type"
+  ],
+  "wrong": [
+   "Correct cable used",
+   "Too much slack",
+   "New patch panel"
+  ],
+  "ex": "Using the wrong cable (e.g., Cat 5 for 10G) causes problems."
+ },
+ {
+  "q": "A 10GBASE-T link negotiates only at 1 Gbps over an older cable run.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The older cable's category is too low to support 10GBASE-T."
+  ],
+  "wrong": [
+   "Excessive EMI from the switch's own power supply.",
+   "A duplex mismatch between the two network devices.",
+   "A DNS server that limits the link speed for clients."
+  ],
+  "ex": "10GBASE-T requires Cat 6/6a."
+ },
+ {
+  "q": "Which of the following cable category supports 10 Gbps up to 100 meters?",
+  "correct": [
+   "Cat 6a"
+  ],
+  "wrong": [
+   "Cat 5e",
+   "Cat 3",
+   "Cat 5"
+  ],
+  "ex": "Cat 6a supports 10GBASE-T at 100 m."
+ },
+ {
+  "q": "A technician uses a single-mode patch cord on a multimode link and sees high loss.\nWhich issue is this?",
+  "correct": [
+   "Fiber mismatch"
+  ],
+  "wrong": [
+   "TX/RX strands transposed",
+   "Copper crosstalk",
+   "Electromagnetic interference"
+  ],
+  "ex": "Mixing fiber types causes loss."
+ },
+ {
+  "q": "Which of the following tool BEST locates a break or fault distance in copper cable?",
+  "correct": [
+   "TDR"
+  ],
+  "wrong": [
+   "Toner probe",
+   "Loopback plug",
+   "Multimeter"
+  ],
+  "ex": "Time-domain reflectometers locate faults."
+ },
+ {
+  "q": "Which of the following tool BEST locates a break in fiber cable?",
+  "correct": [
+   "OTDR"
+  ],
+  "wrong": [
+   "TDR",
+   "Toner probe",
+   "Punch-down tool"
+  ],
+  "ex": "Optical TDRs locate fiber faults."
+ },
+ {
+  "q": "A student matches cable issues to effects.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Attenuation – weak",
+   "Crosstalk – bleed"
+  ],
+  "wrong": [
+   "Crosstalk – excess length",
+   "Attenuation – swapped pairs",
+   "TX/RX swap – stronger signal"
+  ],
+  "ex": "Know each physical issue."
+ },
+ {
+  "q": "A plenum space requires cable that produces less toxic smoke in a fire.\nWhich cable should be used?",
+  "correct": [
+   "Plenum-rated cable"
+  ],
+  "wrong": [
+   "PVC riser cable",
+   "Outdoor direct-burial",
+   "Unrated patch cord"
+  ],
+  "ex": "Fire codes require plenum-rated cable in air spaces."
+ },
+ {
+  "q": "Which of the following BEST describes FEXT?",
+  "correct": [
+   "Crosstalk at far end"
+  ],
+  "wrong": [
+   "Crosstalk at near end",
+   "Loss over distance",
+   "Reflected signal"
+  ],
+  "ex": "Far-end crosstalk is measured at the receiving end."
+ },
+ {
+  "q": "A cable certifier reports a NEXT failure on a newly installed run.\nWhich is the MOST likely fix?",
+  "correct": [
+   "Re-terminate the ends of the run, keeping the pairs twisted."
+  ],
+  "wrong": [
+   "Replace the switch at the far end of the run.",
+   "Add a PoE injector to boost the signal level.",
+   "Change the VLAN on the port and test it again."
+  ],
+  "ex": "Poor terminations often cause NEXT failures."
+ },
+ {
+  "q": "Which of the following describes \"split pair\"?",
+  "correct": [
+   "Mixed pairs"
+  ],
+  "wrong": [
+   "Correct pairing",
+   "Swapped fiber strands",
+   "Too-short cable"
+  ],
+  "ex": "Split pairs pass continuity but cause crosstalk."
+ },
+ {
+  "q": "A cable passes a simple continuity test but fails certification due to crosstalk.\nWhich wiring fault is MOST likely?",
+  "correct": [
+   "Split pair"
+  ],
+  "wrong": [
+   "Open circuit",
+   "Short circuit",
+   "Perfect wiring"
+  ],
+  "ex": "Split pairs look continuous but lose twist benefits."
+ },
+ {
+  "q": "Which of the following describes an \"open\" in a cable test?",
+  "correct": [
+   "Broken conductor"
+  ],
+  "wrong": [
+   "Two wires touching",
+   "Pairs swapped",
+   "Correct wiring"
+  ],
+  "ex": "An open means no continuity on a wire."
+ },
+ {
+  "q": "Which of the following describes a \"short\" in a cable test?",
+  "correct": [
+   "Wires touching"
+  ],
+  "wrong": [
+   "Broken conductor",
+   "Swapped pairs",
+   "Excess length"
+  ],
+  "ex": "A short connects wires that shouldn't touch."
+ },
+ {
+  "q": "A cable tester shows pin 4 has no continuity end to end.\nWhich fault is this?",
+  "correct": [
+   "Open"
+  ],
+  "wrong": [
+   "Short",
+   "Split pair",
+   "Crossover"
+  ],
+  "ex": "No continuity indicates an open."
+ },
+ {
+  "q": "A technician installs new copper runs.\nWhich practices reduce signal problems? (Choose two.)",
+  "correct": [
+   "Keep twists",
+   "Avoid power runs"
+  ],
+  "wrong": [
+   "Untwist several inches",
+   "Exceed 100 m runs",
+   "Staple tightly through jacket"
+  ],
+  "ex": "Good termination and separation from EMI."
+ },
+ {
+  "q": "Which of the following describes the effect of a tightly bent fiber cable?",
+  "correct": [
+   "Signal loss"
+  ],
+  "wrong": [
+   "Faster light propagation",
+   "Lower link latency",
+   "More available bandwidth"
+  ],
+  "ex": "Exceeding bend radius causes loss."
+ },
+ {
+  "q": "A fiber link fails after the patch cord was zip-tied tightly around a rack post.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Bend radius"
+  ],
+  "wrong": [
+   "A split pair on the run",
+   "Copper crosstalk",
+   "An Auto-MDIX failure"
+  ],
+  "ex": "Tight bends attenuate light."
+ },
+ {
+  "q": "Which of the following BEST describes \"dirty connector\" effect on fiber?",
+  "correct": [
+   "Increased loss"
+  ],
+  "wrong": [
+   "Better signal",
+   "Lower latency",
+   "More throughput"
+  ],
+  "ex": "Contamination blocks light."
+ },
+ {
+  "q": "A fiber link shows high loss. Inspection reveals dust on the connector end face.\nWhich is the BEST fix?",
+  "correct": [
+   "Clean connector"
+  ],
+  "wrong": [
+   "Replace the switch",
+   "Swap to multimode optics",
+   "Reboot the router"
+  ],
+  "ex": "Cleaning restores proper light transmission."
+ },
+ {
+  "q": "Which of the following describes a crossover cable's use historically?",
+  "correct": [
+   "Like devices"
+  ],
+  "wrong": [
+   "PC to switch in all cases",
+   "Console port access",
+   "Fiber patching"
+  ],
+  "ex": "Crossover cables connected similar devices before Auto-MDIX."
+ },
+ {
+  "q": "Two older switches without Auto-MDIX are connected with a straight-through cable and get no link.\nWhich is the BEST fix?",
+  "correct": [
+   "Crossover cable"
+  ],
+  "wrong": [
+   "Use a rollover cable",
+   "Use a shielded cable",
+   "Use a longer cable"
+  ],
+  "ex": "Like devices need crossover without Auto-MDIX."
+ },
+ {
+  "q": "Which of the following feature automatically corrects TX/RX on copper?",
+  "correct": [
+   "Auto-MDIX"
+  ],
+  "wrong": [
+   "PoE+ power delivery",
+   "Spanning tree protocol",
+   "LACP link bundling"
+  ],
+  "ex": "Auto-MDIX detects and adjusts pair usage."
+ },
+ {
+  "q": "A technician checks for EMI on a factory floor.\nWhich sources are common? (Choose two.)",
+  "correct": [
+   "Motors",
+   "Ballasts"
+  ],
+  "wrong": [
+   "Fiber patch cords",
+   "Plenum cable jackets",
+   "Patch panel labels"
+  ],
+  "ex": "Electrical equipment generates EMI."
+ },
+ {
+  "q": "Users near an elevator shaft lose connectivity when the elevator runs.\nWhich is the MOST likely cause?",
+  "correct": [
+   "EMI from the elevator motor is disrupting nearby copper cabling."
+  ],
+  "wrong": [
+   "A failed fiber optic transceiver in the wiring closet.",
+   "A DHCP server that reboots whenever the elevator moves.",
+   "A spanning tree recalculation triggered by the users' PCs."
+  ],
+  "ex": "Elevator motors generate interference."
+ },
+ {
+  "q": "Which of the following describes coaxial cable attenuation issue?",
+  "correct": [
+   "Rises with length"
+  ],
+  "wrong": [
+   "Coax has no loss at all",
+   "Loss occurs only in fiber",
+   "Loss occurs only on wireless"
+  ],
+  "ex": "Coax attenuates more at higher frequencies."
+ },
+ {
+  "q": "A technician uses Cat 5e patch cords in a 10G data center with Cat 6a cabling.\nWhich issue may occur?",
+  "correct": [
+   "Errors/lower speed"
+  ],
+  "wrong": [
+   "Faster link speeds",
+   "Lower link latency",
+   "More PoE wattage"
+  ],
+  "ex": "The weakest link limits performance."
+ },
+ {
+  "q": "Which of the following describes \"return loss\"?",
+  "correct": [
+   "Reflected signal"
+  ],
+  "wrong": [
+   "Crosstalk between pairs",
+   "Signal gain",
+   "Power over Ethernet"
+  ],
+  "ex": "Impedance mismatches reflect signals."
+ },
+ {
+  "q": "A certifier shows high return loss at a patch panel connection.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Bad termination"
+  ],
+  "wrong": [
+   "Excessive EMI nearby",
+   "Fiber type mismatch",
+   "TX/RX polarity swap"
+  ],
+  "ex": "Bad connections cause reflections."
+ },
+ {
+  "q": "A technician tests a fiber link.\nWhich tools are appropriate? (Choose two.)",
+  "correct": [
+   "Power meter",
+   "VFL"
+  ],
+  "wrong": [
+   "A tone generator",
+   "A punch-down tool",
+   "An RJ45 crimper"
+  ],
+  "ex": "Measure light and locate breaks."
+ },
+ {
+  "q": "Which of the following BEST describes the impact of signal degradation on throughput?",
+  "correct": [
+   "Retransmissions"
+  ],
+  "wrong": [
+   "Higher link speed",
+   "No effect at all",
+   "Lower latency"
+  ],
+  "ex": "Errors cause retransmissions."
+ },
+ {
+  "q": "Interface counters show many CRC errors on one port. The cable is a 10-year-old patch cord.\nWhich is the BEST first step?",
+  "correct": [
+   "Replace the patch cord and see whether the CRC errors stop."
+  ],
+  "wrong": [
+   "Replace the switch, since the port is clearly failing.",
+   "Disable CRC checking on the port to hide the errors.",
+   "Reboot the user's PC and clear the counters again."
+  ],
+  "ex": "Swap the simplest component first."
+ },
+ {
+  "q": "Which of the following wiring standard pair is used for TX/RX on 100BASE-TX?",
+  "correct": [
+   "Pairs 2 and 3"
+  ],
+  "wrong": [
+   "Pairs 1 and 4",
+   "All four pairs",
+   "No pairs"
+  ],
+  "ex": "Pins 1,2 and 3,6 carry data."
+ },
+ {
+  "q": "A cable is wired T568A on one end and T568B on the other.\nWhich cable type results?",
+  "correct": [
+   "Crossover"
+  ],
+  "wrong": [
+   "Straight-through",
+   "Rollover",
+   "Shielded only"
+  ],
+  "ex": "Mixed standards create a crossover."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause intermittent link flaps?",
+  "correct": [
+   "Loose cable"
+  ],
+  "wrong": [
+   "Correct, certified cabling",
+   "A certified cable run",
+   "A brand new patch cord"
+  ],
+  "ex": "Physical damage causes flapping."
+ },
+ {
+  "q": "A student lists copper cable faults.\nWhich are cable faults? (Choose two.)",
+  "correct": [
+   "Open",
+   "Short"
+  ],
+  "wrong": [
+   "VLAN mismatch",
+   "DNS poisoning",
+   "Wrong gateway"
+  ],
+  "ex": "Opens and shorts are physical faults."
+ },
+ {
+  "q": "Which of the following BEST summarizes cable issues?",
+  "correct": [
+   "Layer 1 problems"
+  ],
+  "wrong": [
+   "Application layer problems",
+   "Transport layer problems",
+   "VLAN tagging problems"
+  ],
+  "ex": "Cable issues are Layer 1."
+ }
+]

@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following is the FIFTH step of the CompTIA troubleshooting methodology?",
+  "correct": [
+   "Implement or escalate"
+  ],
+  "wrong": [
+   "Establish a plan of action",
+   "Verify full functionality",
+   "Document the findings"
+  ],
+  "ex": "After planning, implement the solution or escalate as necessary."
+ },
+ {
+  "q": "A technician has an approved plan to replace a faulty switch module during tonight's window.\nWhich step is the technician about to perform?",
+  "correct": [
+   "Implement the solution"
+  ],
+  "wrong": [
+   "Establish a theory of cause",
+   "Identify the problem",
+   "Document lessons learned"
+  ],
+  "ex": "Carrying out the plan is implementation."
+ },
+ {
+  "q": "Which of the following BEST describes when to escalate during implementation?",
+  "correct": [
+   "Fix beyond skill/authority"
+  ],
+  "wrong": [
+   "Fix is a simple cable swap",
+   "Problem already resolved",
+   "User is satisfied"
+  ],
+  "ex": "Escalate when you can't safely implement the fix."
+ },
+ {
+  "q": "A technician implements a fix.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Follow the plan",
+   "One change at a time"
+  ],
+  "wrong": [
+   "Add unplanned changes too",
+   "Skip the rollback step",
+   "Ignore the change window"
+  ],
+  "ex": "Stick to the plan and change methodically."
+ },
+ {
+  "q": "During implementation, the technician notices another unrelated setting they'd like to change.\nWhich is the BEST action?",
+  "correct": [
+   "Log it separately"
+  ],
+  "wrong": [
+   "Change it now as well",
+   "Abandon the approved plan",
+   "Skip post-change testing"
+  ],
+  "ex": "Avoid scope creep; follow change control."
+ },
+ {
+  "q": "Which of the following should be done if the implemented fix causes a new problem?",
+  "correct": [
+   "Execute rollback"
+  ],
+  "wrong": [
+   "Leave it",
+   "Make more changes",
+   "Close the ticket"
+  ],
+  "ex": "Revert using the rollback plan."
+ },
+ {
+  "q": "After applying a new ACL, users lose access to an unrelated application.\nWhich is the BEST immediate action?",
+  "correct": [
+   "Roll back the ACL"
+  ],
+  "wrong": [
+   "Add more ACL entries",
+   "Reboot the core switch",
+   "Close the ticket"
+  ],
+  "ex": "Restore the previous working state."
+ },
+ {
+  "q": "Which of the following describes escalation to a vendor during implementation?",
+  "correct": [
+   "Vendor-only procedure"
+  ],
+  "wrong": [
+   "A simple switch port bounce",
+   "A patch cable reseat",
+   "A user PC reboot"
+  ],
+  "ex": "Some fixes require vendor involvement."
+ },
+ {
+  "q": "A storage array firmware update requires vendor engineers to perform it under warranty terms.\nWhich action is BEST?",
+  "correct": [
+   "Escalate to vendor"
+  ],
+  "wrong": [
+   "Perform it yourself",
+   "Skip the update",
+   "Void the warranty"
+  ],
+  "ex": "Follow vendor requirements."
+ },
+ {
+  "q": "A tier 1 technician must escalate a ticket.\nWhich information should be included? (Choose two.)",
+  "correct": [
+   "Steps already taken",
+   "Test results/evidence"
+  ],
+  "wrong": [
+   "Personal opinions only",
+   "Unrelated tickets",
+   "Blank description"
+  ],
+  "ex": "Escalation needs context to avoid repeating work."
+ },
+ {
+  "q": "Which of the following is MOST important during implementation on production systems?",
+  "correct": [
+   "Follow change control"
+  ],
+  "wrong": [
+   "Work fast and skip steps",
+   "Ignore users",
+   "Disable logging"
+  ],
+  "ex": "Production changes require control."
+ },
+ {
+  "q": "A fix requires a configuration change on 50 switches.\nWhich implementation approach is BEST?",
+  "correct": [
+   "Pilot the change on a few switches, verify it, then roll it out."
+  ],
+  "wrong": [
+   "Change all 50 switches at once during business hours.",
+   "Change the switches in random order as time allows.",
+   "Ask each site to make the change on its own switches."
+  ],
+  "ex": "A pilot validates the fix before broad rollout."
+ },
+ {
+  "q": "Which of the following describes implementing a \"workaround\"?",
+  "correct": [
+   "Temporary relief"
+  ],
+  "wrong": [
+   "Permanent fix",
+   "Documentation step",
+   "Theory test"
+  ],
+  "ex": "Workarounds restore service temporarily."
+ },
+ {
+  "q": "A bad SFP can't be replaced until a spare arrives. Traffic is moved to a backup link.\nWhich action is this?",
+  "correct": [
+   "Moving traffic to another link is a workaround until the spare arrives."
+  ],
+  "wrong": [
+   "Moving traffic is root cause analysis of the failed SFP.",
+   "Moving traffic is the final permanent fix for the problem.",
+   "Moving traffic is documentation of lessons learned."
+  ],
+  "ex": "Moving traffic is a temporary workaround."
+ },
+ {
+  "q": "A technician implements a VLAN fix.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Back up config",
+   "Apply planned change"
+  ],
+  "wrong": [
+   "Change unrelated ports too",
+   "Skip the config backup",
+   "Ignore the change window"
+  ],
+  "ex": "Prepare and execute the planned change."
+ },
+ {
+  "q": "Which of the following BEST describes escalation paths?",
+  "correct": [
+   "Defined tiers"
+  ],
+  "wrong": [
+   "Random reassignment",
+   "Ignoring tickets",
+   "Closing tickets"
+  ],
+  "ex": "Escalation follows defined tiers."
+ },
+ {
+  "q": "A technician lacks permissions to modify the firewall.\nWhich is the BEST action?",
+  "correct": [
+   "Escalate"
+  ],
+  "wrong": [
+   "Borrow an admin password",
+   "Guess the firewall password",
+   "Disable the firewall"
+  ],
+  "ex": "Respect access boundaries."
+ },
+ {
+  "q": "Which of the following describes \"implement the solution\"?",
+  "correct": [
+   "Apply the planned fix"
+  ],
+  "wrong": [
+   "Write lessons learned",
+   "Form a theory",
+   "Identify symptoms"
+  ],
+  "ex": "Execution of the plan."
+ },
+ {
+  "q": "During implementation, the planned window runs out before the fix is complete.\nWhich is the BEST action?",
+  "correct": [
+   "Roll back to the known-good state and reschedule the remaining work."
+  ],
+  "wrong": [
+   "Continue past the window until the fix is finally complete.",
+   "Leave the half-finished change in place until next week.",
+   "Tell users the window was extended without asking anyone."
+  ],
+  "ex": "Restore service and reschedule."
+ },
+ {
+  "q": "An engineer escalates a WAN outage to the ISP.\nWhich details help the ISP? (Choose two.)",
+  "correct": [
+   "Circuit ID",
+   "Test results"
+  ],
+  "wrong": [
+   "The office floor plan",
+   "Staff department names",
+   "Desk phone extensions"
+  ],
+  "ex": "Provide identifiers and evidence."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason to escalate to a senior engineer?",
+  "correct": [
+   "Complex issue"
+  ],
+  "wrong": [
+   "Simple fix done",
+   "User happy",
+   "Ticket closed"
+  ],
+  "ex": "Complex problems need deeper expertise."
+ },
+ {
+  "q": "An engineer implements a routing change and verifies routes before declaring success.\nWhich step comes next?",
+  "correct": [
+   "Verify functionality"
+  ],
+  "wrong": [
+   "Identify the problem",
+   "Establish a theory",
+   "Test the theory"
+  ],
+  "ex": "Verification follows implementation."
+ },
+ {
+  "q": "Which of the following is MOST important to communicate after implementing a fix?",
+  "correct": [
+   "Stakeholder status"
+  ],
+  "wrong": [
+   "Personal opinions",
+   "Unrelated gossip",
+   "Shift schedules"
+  ],
+  "ex": "Keep affected parties informed."
+ },
+ {
+  "q": "A fix is implemented without notifying the help desk, and they receive confused calls.\nWhich practice was missed?",
+  "correct": [
+   "Communication with the help desk before the change was implemented."
+  ],
+  "wrong": [
+   "Rollback planning in case the fix caused new problems.",
+   "Testing the theory before planning any fix for the issue.",
+   "Identifying the problem by interviewing the affected users."
+  ],
+  "ex": "Notify relevant teams."
+ },
+ {
+  "q": "Which of the following BEST describes implementing a fix during business hours when urgent?",
+  "correct": [
+   "Emergency change"
+  ],
+  "wrong": [
+   "No process at all",
+   "Hiding the change",
+   "Skipping documentation"
+  ],
+  "ex": "Urgent fixes use emergency change procedures."
+ },
+ {
+  "q": "A technician prepares to implement a firmware fix.\nWhich preparations are BEST? (Choose two.)",
+  "correct": [
+   "Verify hash",
+   "Have OOB access"
+  ],
+  "wrong": [
+   "Skip the config backup",
+   "Upgrade at peak hours",
+   "Ignore the release notes"
+  ],
+  "ex": "Integrity and recovery access reduce risk."
+ },
+ {
+  "q": "An implemented fix resolves the issue for most users, but a few still have problems.\nWhich is the BEST next step?",
+  "correct": [
+   "Investigate the rest"
+  ],
+  "wrong": [
+   "Close the ticket now",
+   "Ignore those users",
+   "Roll back for everyone"
+  ],
+  "ex": "Partial success needs follow-up."
+ },
+ {
+  "q": "Which of the following describes \"implement\" vs. \"escalate\" decision?",
+  "correct": [
+   "Skill/authority"
+  ],
+  "wrong": [
+   "The user's job title",
+   "The time of day only",
+   "The ticket queue name"
+  ],
+  "ex": "Choose based on capability and permissions."
+ },
+ {
+  "q": "A technician must replace a failed core router line card, which requires a vendor RMA.\nWhich step is part of implementation/escalation?",
+  "correct": [
+   "Open vendor RMA"
+  ],
+  "wrong": [
+   "Ignore the failure",
+   "Reboot repeatedly",
+   "Close ticket"
+  ],
+  "ex": "Coordinate replacement with the vendor."
+ },
+ {
+  "q": "Which of the following is MOST likely a risk of implementing without a plan?",
+  "correct": [
+   "Unexpected outages"
+  ],
+  "wrong": [
+   "Faster success",
+   "Better documentation",
+   "Fewer changes"
+  ],
+  "ex": "Unplanned changes cause problems."
+ },
+ {
+  "q": "An engineer implements a fix on a firewall cluster.\nWhich practices reduce risk? (Choose two.)",
+  "correct": [
+   "Standby first",
+   "Verify sync"
+  ],
+  "wrong": [
+   "Change both at once",
+   "Skip post-change validation",
+   "Disable HA permanently"
+  ],
+  "ex": "Staged changes on HA pairs reduce impact."
+ },
+ {
+  "q": "A junior technician is asked to implement a complex BGP change.\nWhich is the BEST action?",
+  "correct": [
+   "Ask a senior engineer for support or escalate the BGP change."
+  ],
+  "wrong": [
+   "Proceed alone without help and hope the change works.",
+   "Refuse the task and close the ticket without explanation.",
+   "Make the change during peak hours so problems show quickly."
+  ],
+  "ex": "Escalate when beyond expertise."
+ },
+ {
+  "q": "Which of the following describes tracking implementation in the ticket?",
+  "correct": [
+   "Record actions"
+  ],
+  "wrong": [
+   "Delete logs",
+   "Hide changes",
+   "Skip notes"
+  ],
+  "ex": "Records support verification and documentation."
+ },
+ {
+  "q": "A technician implements a temporary workaround and closes the ticket without a permanent fix.\nWhich problem may result?",
+  "correct": [
+   "Issue may recur"
+  ],
+  "wrong": [
+   "Issue gone forever",
+   "Better root cause",
+   "Fewer tickets"
+  ],
+  "ex": "Workarounds need follow-up."
+ },
+ {
+  "q": "Which of the following is MOST likely to require escalation to management?",
+  "correct": [
+   "Major outage"
+  ],
+  "wrong": [
+   "Cable reseat",
+   "Paper jam",
+   "Password reset"
+  ],
+  "ex": "Business-impacting decisions need management."
+ },
+ {
+  "q": "A help desk escalates an issue to network engineering.\nWhich actions should the help desk take? (Choose two.)",
+  "correct": [
+   "Document attempts",
+   "Update the user"
+  ],
+  "wrong": [
+   "Close the ticket now",
+   "Delete the ticket notes",
+   "Stop all communication"
+  ],
+  "ex": "Handoff with context and keep users informed."
+ },
+ {
+  "q": "A fix requires changes to a system owned by another department.\nWhich is the BEST action?",
+  "correct": [
+   "Coordinate with owner"
+  ],
+  "wrong": [
+   "Change it without asking",
+   "Skip the fix",
+   "Ignore owner"
+  ],
+  "ex": "Respect ownership and coordinate."
+ },
+ {
+  "q": "Which of the following describes implementing in a \"maintenance window\"?",
+  "correct": [
+   "Approved window"
+  ],
+  "wrong": [
+   "A random time of day",
+   "Peak business hours",
+   "Whenever is convenient"
+  ],
+  "ex": "Windows reduce disruption."
+ },
+ {
+  "q": "The planned fix requires a switch reboot, but the technician reboots the wrong switch.\nWhich practice would have prevented this?",
+  "correct": [
+   "Verify the target"
+  ],
+  "wrong": [
+   "Faster reboot procedures",
+   "Buying more switches",
+   "Skipping the planning step"
+  ],
+  "ex": "Confirm targets before acting."
+ },
+ {
+  "q": "Which of the following is MOST likely included in an escalation ticket?",
+  "correct": [
+   "Priority/impact"
+  ],
+  "wrong": [
+   "The office layout",
+   "The ticket template name",
+   "The submitter's office"
+  ],
+  "ex": "Priority and impact guide the next tier."
+ },
+ {
+  "q": "An engineer implements a QoS change for VoIP.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Test site first",
+   "Monitor quality"
+  ],
+  "wrong": [
+   "Apply everywhere at once",
+   "Skip call quality monitoring",
+   "Disable the rollback plan"
+  ],
+  "ex": "Test and monitor."
+ },
+ {
+  "q": "An implemented fix requires a follow-up change next week.\nWhich is the BEST action?",
+  "correct": [
+   "Schedule the follow-up change and track it in the ticket."
+  ],
+  "wrong": [
+   "Forget about it, since the main fix is already in place.",
+   "Do it now, unplanned, while the change is fresh in mind.",
+   "Close the ticket and hope someone else remembers the change."
+  ],
+  "ex": "Track follow-up work."
+ },
+ {
+  "q": "Which of the following BEST describes the purpose of escalation?",
+  "correct": [
+   "Right resources"
+  ],
+  "wrong": [
+   "Avoid doing the work",
+   "Blame other teams",
+   "Close tickets faster"
+  ],
+  "ex": "Escalation brings appropriate expertise."
+ },
+ {
+  "q": "A technician applies a fix and immediately checks that the affected users can connect.\nWhich step is beginning?",
+  "correct": [
+   "Verification"
+  ],
+  "wrong": [
+   "Identify the problem",
+   "Establish a theory",
+   "Test the theory"
+  ],
+  "ex": "Verification follows implementation."
+ },
+ {
+  "q": "Which of the following describes a \"hot fix\" implementation?",
+  "correct": [
+   "Urgent patch applied"
+  ],
+  "wrong": [
+   "Scheduled feature release",
+   "Cable replacement",
+   "Documentation update"
+  ],
+  "ex": "Hot fixes address urgent issues quickly."
+ },
+ {
+  "q": "A manager reviews an implementation.\nWhich evidence shows good practice? (Choose two.)",
+  "correct": [
+   "Approved change",
+   "Tested rollback"
+  ],
+  "wrong": [
+   "No backups were taken",
+   "Unplanned extra changes",
+   "No notes were recorded"
+  ],
+  "ex": "Approved, reversible changes."
+ },
+ {
+  "q": "During implementation, a technician discovers the root cause differs from the theory.\nWhich is the BEST action?",
+  "correct": [
+   "Reassess the theory and update the plan before continuing."
+  ],
+  "wrong": [
+   "Continue the plan anyway because it was already approved.",
+   "Close the ticket since a fix was partly implemented.",
+   "Roll back every change made in the past month."
+  ],
+  "ex": "Return to theory and testing."
+ },
+ {
+  "q": "Which of the following BEST summarizes \"implement or escalate\"?",
+  "correct": [
+   "Fix or hand off"
+  ],
+  "wrong": [
+   "Write the final report",
+   "Identify the symptoms",
+   "Close the ticket"
+  ],
+  "ex": "Execute the plan or escalate appropriately."
+ },
+ {
+  "q": "A technician implements a fix that requires users to reboot their PCs.\nWhich action is BEST?",
+  "correct": [
+   "Confirm reboots"
+  ],
+  "wrong": [
+   "Assume they rebooted",
+   "Close the ticket immediately",
+   "Skip communicating with users"
+  ],
+  "ex": "Ensure users complete required steps."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause an implementation to fail?",
+  "correct": [
+   "Untested plan"
+  ],
+  "wrong": [
+   "Approved plan",
+   "Backup taken",
+   "Rollback ready"
+  ],
+  "ex": "Untested plans risk failure."
+ }
+]

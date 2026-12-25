@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following is the PRIMARY purpose of change management?",
+  "correct": [
+   "Control and track changes"
+  ],
+  "wrong": [
+   "Speed up unapproved changes",
+   "Remove documentation steps",
+   "Let anyone edit production"
+  ],
+  "ex": "Change management reduces risk by reviewing, approving, and tracking changes."
+ },
+ {
+  "q": "Which of the following is typically the FIRST step in a change management process?",
+  "correct": [
+   "Submit a change request"
+  ],
+  "wrong": [
+   "Implement it at once",
+   "Close the change ticket",
+   "Notify users afterward"
+  ],
+  "ex": "A request starts the review and approval process."
+ },
+ {
+  "q": "A technician wants to change OSPF costs on core routers during business hours without telling anyone.\nWhich process is being bypassed?",
+  "correct": [
+   "Change management"
+  ],
+  "wrong": [
+   "Asset inventory tracking",
+   "Wireless site surveys",
+   "IPAM address tracking"
+  ],
+  "ex": "Production changes should go through change control."
+ },
+ {
+  "q": "A change request is being prepared.\nWhich items should it include? (Choose two.)",
+  "correct": [
+   "Rollback plan",
+   "Impact assessment"
+  ],
+  "wrong": [
+   "The engineer's preferred tools",
+   "A list of unrelated tickets",
+   "No description of the change"
+  ],
+  "ex": "Requests document impact and how to back out."
+ },
+ {
+  "q": "Which of the following is the purpose of a rollback (backout) plan?",
+  "correct": [
+   "Restore prior state"
+  ],
+  "wrong": [
+   "Speed up the window",
+   "Skip change testing",
+   "Approve future changes"
+  ],
+  "ex": "It defines how to undo a failed change."
+ },
+ {
+  "q": "A firewall rule change breaks access to a payroll app during the maintenance window.\nWhich document should the engineer follow?",
+  "correct": [
+   "The backout plan"
+  ],
+  "wrong": [
+   "The asset list",
+   "The heat map",
+   "The SLA"
+  ],
+  "ex": "The backout plan restores service."
+ },
+ {
+  "q": "Which of the following group typically reviews and approves significant changes?",
+  "correct": [
+   "Change advisory board"
+  ],
+  "wrong": [
+   "Help desk tier 1 queue",
+   "End-user focus group",
+   "Building facilities team"
+  ],
+  "ex": "A CAB evaluates risk and schedules changes."
+ },
+ {
+  "q": "A proposed core switch replacement affects every department.\nWhich step is required before scheduling it?",
+  "correct": [
+   "CAB approval"
+  ],
+  "wrong": [
+   "Notify no one",
+   "Do it now",
+   "Skip testing"
+  ],
+  "ex": "Major changes need CAB review."
+ },
+ {
+  "q": "Which of the following statements BEST describes an emergency change?",
+  "correct": [
+   "It is an urgent change that is expedited to fix a critical problem."
+  ],
+  "wrong": [
+   "It is a routine change scheduled for the next maintenance window.",
+   "It is a pre-approved standard change with very low risk.",
+   "It is a change that requires no documentation at any point."
+  ],
+  "ex": "Emergency changes bypass normal timelines but are still documented."
+ },
+ {
+  "q": "A zero-day exploit is being used against the company's VPN, and a vendor patch is released.\nWhich change type is MOST appropriate?",
+  "correct": [
+   "An emergency change"
+  ],
+  "wrong": [
+   "A standard change",
+   "A routine change",
+   "A service request"
+  ],
+  "ex": "Urgent security fixes use the emergency process."
+ },
+ {
+  "q": "Which of the following describes a standard change?",
+  "correct": [
+   "Pre-approved, low risk"
+  ],
+  "wrong": [
+   "High-risk, needs CAB",
+   "Unplanned, undocumented",
+   "Emergency outage fix"
+  ],
+  "ex": "Standard changes are routine and pre-approved."
+ },
+ {
+  "q": "Adding a new user port to an existing VLAN is done dozens of times a week with a documented procedure.\nWhich change type fits?",
+  "correct": [
+   "Standard change"
+  ],
+  "wrong": [
+   "Emergency change",
+   "Major change",
+   "Unauthorized change"
+  ],
+  "ex": "Routine, low-risk tasks are standard changes."
+ },
+ {
+  "q": "A manager describes change types.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Standard: pre-approved",
+   "Emergency: expedited"
+  ],
+  "wrong": [
+   "Standard: needs full CAB",
+   "Emergency: never logged",
+   "Normal: no approval"
+  ],
+  "ex": "Standard is pre-approved; emergency is fast-tracked."
+ },
+ {
+  "q": "Which of the following statements BEST describes a service request?",
+  "correct": [
+   "A user asks IT for something new, such as access, equipment, or software."
+  ],
+  "wrong": [
+   "An unplanned outage is reported as an incident by monitoring.",
+   "A firmware rollback is performed after a failed upgrade.",
+   "A vendor contract is renewed for another year of support."
+  ],
+  "ex": "Service requests ask for standard services or information."
+ },
+ {
+  "q": "A user asks for access to a shared printer queue.\nWhich ticket type is MOST appropriate?",
+  "correct": [
+   "Service request"
+  ],
+  "wrong": [
+   "Emergency change",
+   "Major incident",
+   "Problem record"
+  ],
+  "ex": "Access requests are service requests."
+ },
+ {
+  "q": "Which of the following is the BEST reason to track change requests in a ticket system?",
+  "correct": [
+   "Audit trail"
+  ],
+  "wrong": [
+   "Faster cabling",
+   "More bandwidth",
+   "Lower power use"
+  ],
+  "ex": "Tickets document who changed what and when."
+ },
+ {
+  "q": "An outage occurs, and the team needs to know what changed on the network yesterday.\nWhich record helps MOST?",
+  "correct": [
+   "Change log/tickets"
+  ],
+  "wrong": [
+   "Wireless heat map",
+   "Asset purchase list",
+   "Floor plan"
+  ],
+  "ex": "Change records show recent modifications."
+ },
+ {
+  "q": "A change has been implemented.\nWhich steps should follow? (Choose two.)",
+  "correct": [
+   "Verify/test results",
+   "Update documentation"
+  ],
+  "wrong": [
+   "Close the ticket before testing",
+   "Skip notifying affected users",
+   "Delete the pre-change backup"
+  ],
+  "ex": "Validate and document after the change."
+ },
+ {
+  "q": "Which of the following is MOST important when scheduling a change?",
+  "correct": [
+   "The maintenance window"
+  ],
+  "wrong": [
+   "The busiest time",
+   "Whenever convenient",
+   "During lunch hour"
+  ],
+  "ex": "Changes go in approved low-impact windows."
+ },
+ {
+  "q": "An engineer makes an unapproved change that causes a two-hour outage.\nWhich control would have MOST likely prevented this?",
+  "correct": [
+   "Enforced change approval"
+  ],
+  "wrong": [
+   "Faster switch hardware",
+   "More network monitoring",
+   "Longer cable runs"
+  ],
+  "ex": "Approval processes catch risky changes."
+ },
+ {
+  "q": "Which of the following statements BEST describes impact analysis in change management?",
+  "correct": [
+   "It assesses which users, services, and systems a change could affect."
+  ],
+  "wrong": [
+   "It measures the cable length from each desk to the IDF.",
+   "It counts the free rack units that remain in each cabinet.",
+   "It lists the IP addresses that are still free in a subnet."
+  ],
+  "ex": "Impact analysis identifies affected users and systems."
+ },
+ {
+  "q": "A change will reboot the switch serving the call center.\nWhich step is BEST before approval?",
+  "correct": [
+   "Notify stakeholders"
+  ],
+  "wrong": [
+   "Reboot without notice",
+   "Delete the ticket",
+   "Disable monitoring"
+  ],
+  "ex": "Affected users must be informed."
+ },
+ {
+  "q": "A CAB reviews a request.\nWhich factors do they consider? (Choose two.)",
+  "correct": [
+   "Risk",
+   "Business impact"
+  ],
+  "wrong": [
+   "Requester's job title only",
+   "Number of words in the ticket",
+   "Which office submitted it"
+  ],
+  "ex": "CABs weigh risk and impact."
+ },
+ {
+  "q": "Which of the following is the MOST likely result of skipping change management?",
+  "correct": [
+   "Unplanned outages"
+  ],
+  "wrong": [
+   "Fewer outages",
+   "Better documentation",
+   "Faster audits"
+  ],
+  "ex": "Uncontrolled changes cause outages."
+ },
+ {
+  "q": "An auditor finds firewall changes with no matching tickets.\nWhich issue does this indicate?",
+  "correct": [
+   "Unauthorized changes"
+  ],
+  "wrong": [
+   "Strong change compliance",
+   "A correct process",
+   "Good documentation habits"
+  ],
+  "ex": "Changes without tickets bypass control."
+ },
+ {
+  "q": "Which of the following statements BEST describes request tracking?",
+  "correct": [
+   "Each request is logged with its status so it can be followed to completion."
+  ],
+  "wrong": [
+   "Each cable run is traced from its jack to the patch panel.",
+   "Each floor's RF signal strength is mapped with a survey tool.",
+   "Each PDU's current draw is measured and recorded by outlet."
+  ],
+  "ex": "Tracking shows request progress and ownership."
+ },
+ {
+  "q": "A user wants to know whether their request for a new network drop has been approved.\nWhich system shows this?",
+  "correct": [
+   "The ticketing system"
+  ],
+  "wrong": [
+   "A heat map tool",
+   "A cable tester",
+   "A rack diagram"
+  ],
+  "ex": "Ticket systems track request status."
+ },
+ {
+  "q": "A technician writes an implementation plan.\nWhich details belong in it? (Choose two.)",
+  "correct": [
+   "Step-by-step tasks",
+   "Validation tests"
+  ],
+  "wrong": [
+   "Engineer's personal opinions",
+   "Unrelated syslog entries",
+   "Old closed ticket numbers"
+  ],
+  "ex": "Plans list steps and how to verify success."
+ },
+ {
+  "q": "Which of the following should happen if a change fails validation?",
+  "correct": [
+   "Execute the rollback"
+  ],
+  "wrong": [
+   "Close it as success",
+   "Ignore the errors",
+   "Delete the logs"
+  ],
+  "ex": "Failed changes are backed out."
+ },
+ {
+  "q": "A planned change exceeds its maintenance window and services remain down.\nWhich is the BEST action?",
+  "correct": [
+   "Roll back per plan"
+  ],
+  "wrong": [
+   "Keep trying all day",
+   "Leave it broken",
+   "Turn off alerts"
+  ],
+  "ex": "Revert to restore service on time."
+ },
+ {
+  "q": "Which of the following statements BEST describes a post-implementation review?",
+  "correct": [
+   "The team evaluates how the change went and what should improve next time."
+  ],
+  "wrong": [
+   "The team approves the next change in the queue without discussion.",
+   "The team purchases replacement equipment for the next project.",
+   "The team deletes the change records once the work is done."
+  ],
+  "ex": "Reviews capture lessons learned."
+ },
+ {
+  "q": "A change succeeded but caused minor issues not predicted in the plan.\nWhich step BEST improves future changes?",
+  "correct": [
+   "A post-change review"
+  ],
+  "wrong": [
+   "Hide the issues",
+   "Skip future reviews",
+   "Blame the vendor"
+  ],
+  "ex": "Lessons learned improve planning."
+ },
+ {
+  "q": "A manager lists change management benefits.\nWhich are CORRECT? (Choose two.)",
+  "correct": [
+   "Reduced risk",
+   "Accountability"
+  ],
+  "wrong": [
+   "More outages",
+   "Less documentation",
+   "Hidden changes"
+  ],
+  "ex": "Change control lowers risk and assigns responsibility."
+ },
+ {
+  "q": "Which of the following is the BEST way to communicate a scheduled outage?",
+  "correct": [
+   "Advance notification"
+  ],
+  "wrong": [
+   "Send no message",
+   "Notify afterward",
+   "Post it later"
+  ],
+  "ex": "Users should know ahead of time."
+ },
+ {
+  "q": "A change requires a new firewall rule. The ticket lacks a description of the source, destination, and port.\nWhich is the BEST action?",
+  "correct": [
+   "Return for details"
+  ],
+  "wrong": [
+   "Guess the missing values",
+   "Allow any/any temporarily",
+   "Approve it without details"
+  ],
+  "ex": "Incomplete requests should be clarified."
+ },
+ {
+  "q": "Which of the following statements BEST describes separation of duties in change management?",
+  "correct": [
+   "The person who requests a change is not the person who approves it."
+  ],
+  "wrong": [
+   "One person performs every step from request to approval.",
+   "No approvals are needed when an engineer is experienced.",
+   "Only the help desk can submit and approve changes."
+  ],
+  "ex": "Different people request and approve changes."
+ },
+ {
+  "q": "An engineer both submits and approves their own production changes.\nWhich principle is violated?",
+  "correct": [
+   "Separation of duties"
+  ],
+  "wrong": [
+   "Least functionality principle",
+   "Defense in depth layering",
+   "Implicit deny on the firewall"
+  ],
+  "ex": "Approvals should be independent."
+ },
+ {
+  "q": "A team performs an emergency change.\nWhich steps still apply? (Choose two.)",
+  "correct": [
+   "Document the change",
+   "Retroactive review"
+  ],
+  "wrong": [
+   "Skip all change records",
+   "Hide the change from the CAB",
+   "Delete the device logs after"
+  ],
+  "ex": "Emergency changes are documented and reviewed later."
+ },
+ {
+  "q": "Which of the following statements BEST describes a change freeze?",
+  "correct": [
+   "It is a period during which no nonessential changes are allowed."
+  ],
+  "wrong": [
+   "It is a cooling plan that keeps the servers from overheating.",
+   "It is a policy that locks the rack doors at night.",
+   "It is the time allowed for each change to be tested."
+  ],
+  "ex": "Freezes block changes during critical periods."
+ },
+ {
+  "q": "A retailer bans network changes during the holiday shopping season.\nWhich practice is this?",
+  "correct": [
+   "Change freeze"
+  ],
+  "wrong": [
+   "Standard change",
+   "Emergency change",
+   "Service request"
+  ],
+  "ex": "Freezes reduce risk during peak business."
+ },
+ {
+  "q": "Which of the following describes \"configuration drift\"?",
+  "correct": [
+   "Untracked configuration differences"
+  ],
+  "wrong": [
+   "Fiber signal fading",
+   "Wi-Fi channel changes",
+   "DHCP lease renewals"
+  ],
+  "ex": "Drift happens when untracked changes accumulate."
+ },
+ {
+  "q": "Two \"identical\" branch routers now behave differently after months of quick fixes.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Untracked changes"
+  ],
+  "wrong": [
+   "Faster CPUs in one router",
+   "Newer patch cables",
+   "Different VLAN names"
+  ],
+  "ex": "Changes outside change control cause drift."
+ },
+ {
+  "q": "A technician submits a normal change.\nWhich approvals or steps are typical? (Choose two.)",
+  "correct": [
+   "Manager/CAB approval",
+   "Scheduled window"
+  ],
+  "wrong": [
+   "No ticket needed",
+   "Instant production edit",
+   "Skip testing"
+  ],
+  "ex": "Normal changes are approved and scheduled."
+ },
+ {
+  "q": "Which of the following describes a \"change ticket\"?",
+  "correct": [
+   "Record of a change"
+  ],
+  "wrong": [
+   "A vendor support contract",
+   "A hardware purchase invoice",
+   "An asset inventory entry"
+  ],
+  "ex": "Tickets document the change lifecycle."
+ },
+ {
+  "q": "An engineer needs to add a VLAN to all access switches.\nWhich is the BEST first step?",
+  "correct": [
+   "Submit a change request"
+  ],
+  "wrong": [
+   "Configure all switches now",
+   "Tell the users afterward",
+   "Skip any testing"
+  ],
+  "ex": "Start with a change request."
+ },
+ {
+  "q": "Which of the following BEST helps prove a change was approved during an audit?",
+  "correct": [
+   "Approval record"
+  ],
+  "wrong": [
+   "Verbal agreement",
+   "Memory of meeting",
+   "Sticky note"
+  ],
+  "ex": "Written approvals provide evidence."
+ },
+ {
+  "q": "A rollback plan was never tested, and it fails during an outage.\nWhich practice would have helped MOST?",
+  "correct": [
+   "Test backout plan"
+  ],
+  "wrong": [
+   "Skip rollback plans",
+   "Larger DHCP scope",
+   "More SSIDs"
+  ],
+  "ex": "Test rollback procedures before relying on them."
+ },
+ {
+  "q": "A change request is reviewed for risk.\nWhich questions should be asked? (Choose two.)",
+  "correct": [
+   "What could fail?",
+   "Who is affected?"
+  ],
+  "wrong": [
+   "Which ticket template to use",
+   "Who submitted it most recently",
+   "How long the description is"
+  ],
+  "ex": "Identify failure points and impacted users."
+ },
+ {
+  "q": "Which of the following is MOST likely to require an emergency change process?",
+  "correct": [
+   "Active security breach"
+  ],
+  "wrong": [
+   "New desk installation request",
+   "Routine user port addition",
+   "Monthly capacity report"
+  ],
+  "ex": "Active incidents justify emergency changes."
+ },
+ {
+  "q": "A network team documents a normal change to replace a distribution switch.\nWhich items should the change record contain? (Choose two.)",
+  "correct": [
+   "Scheduled window",
+   "Backout plan"
+  ],
+  "wrong": [
+   "The engineer's personal phone list",
+   "An unrelated incident from last year",
+   "A blank description field"
+  ],
+  "ex": "Change records include timing and rollback details."
+ }
+]

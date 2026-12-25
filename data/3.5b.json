@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a client-to-site (remote access) VPN?",
+  "correct": [
+   "An individual user's device connects to the corporate network through a tunnel."
+  ],
+  "wrong": [
+   "A branch office network connects to the headquarters network.",
+   "Two data centers are linked by a permanent encrypted tunnel.",
+   "Two cloud VPCs are peered inside the same provider."
+  ],
+  "ex": "Remote access VPNs connect individual users to the corporate network."
+ },
+ {
+  "q": "Employees working from home need secure access to internal file servers from their laptops.\nWhich solution is BEST?",
+  "correct": [
+   "A client-to-site VPN"
+  ],
+  "wrong": [
+   "Site-to-site at homes",
+   "Public RDP access",
+   "Open file shares"
+  ],
+  "ex": "Remote users connect with VPN clients."
+ },
+ {
+  "q": "Which of the following BEST describes a clientless VPN?",
+  "correct": [
+   "Browser-based access"
+  ],
+  "wrong": [
+   "An installed agent",
+   "Two linked routers",
+   "A console cable"
+  ],
+  "ex": "Clientless VPNs use a web portal over TLS."
+ },
+ {
+  "q": "Contractors on unmanaged personal devices need access to one internal web app, and the company can't install software on their devices.\nWhich is BEST?",
+  "correct": [
+   "Clientless VPN portal"
+  ],
+  "wrong": [
+   "Full-tunnel client VPN",
+   "Site-to-site VPN to them",
+   "Direct RDP from internet"
+  ],
+  "ex": "A browser portal requires no installed client."
+ },
+ {
+  "q": "Which of the following statements BEST describes split tunneling?",
+  "correct": [
+   "Only corporate-bound traffic uses the VPN, while other traffic goes direct."
+  ],
+  "wrong": [
+   "All traffic, including internet browsing, goes through the VPN.",
+   "No traffic is encrypted between the client and the gateway.",
+   "Traffic is split evenly across two different VPN gateways."
+  ],
+  "ex": "Internet traffic goes directly; corporate traffic goes through the tunnel."
+ },
+ {
+  "q": "Which of the following BEST describes full tunneling?",
+  "correct": [
+   "All traffic via VPN"
+  ],
+  "wrong": [
+   "Only corporate via VPN",
+   "No traffic via the VPN",
+   "Only DNS via the VPN"
+  ],
+  "ex": "Every packet is sent through the corporate gateway."
+ },
+ {
+  "q": "Security requires that all remote user internet traffic pass through the corporate web filter.\nWhich VPN setting is BEST?",
+  "correct": [
+   "Full tunnel"
+  ],
+  "wrong": [
+   "Split tunnel",
+   "Clientless only",
+   "No VPN at all"
+  ],
+  "ex": "Full tunnel sends everything through corporate controls."
+ },
+ {
+  "q": "The VPN concentrator is overloaded because remote users stream video through it.\nWhich change BEST reduces load?",
+  "correct": [
+   "Split tunneling"
+  ],
+  "wrong": [
+   "Full tunneling",
+   "Add more SSIDs",
+   "Lower DHCP lease"
+  ],
+  "ex": "Split tunnel sends internet traffic directly."
+ },
+ {
+  "q": "A manager compares split and full tunnel.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Full tunnel adds control",
+   "Split tunnel saves bandwidth"
+  ],
+  "wrong": [
+   "Split tunnel inspects all traffic",
+   "Full tunnel reduces VPN load",
+   "Both send nothing encrypted"
+  ],
+  "ex": "Full gives control; split reduces load."
+ },
+ {
+  "q": "Which of the following is a security risk of split tunneling?",
+  "correct": [
+   "Unfiltered internet traffic"
+  ],
+  "wrong": [
+   "Higher VPN bandwidth use",
+   "Slower corporate apps",
+   "More DNS servers needed"
+  ],
+  "ex": "Internet traffic bypasses corporate security controls."
+ },
+ {
+  "q": "Which of the following protocols is commonly used by SSL/TLS VPNs?",
+  "correct": [
+   "TCP 443"
+  ],
+  "wrong": [
+   "UDP 500 only",
+   "TCP 23",
+   "UDP 69"
+  ],
+  "ex": "TLS VPNs use HTTPS ports and pass through most firewalls."
+ },
+ {
+  "q": "Remote users at hotels can't connect with the IPsec VPN client because UDP 500/4500 is blocked.\nWhich is BEST?",
+  "correct": [
+   "TLS VPN on 443"
+  ],
+  "wrong": [
+   "A Telnet-based tunnel",
+   "PPTP on TCP 1723",
+   "Disable the VPN for travel"
+  ],
+  "ex": "TLS VPNs work where only HTTPS is allowed."
+ },
+ {
+  "q": "Which of the following statements BEST describes always-on VPN?",
+  "correct": [
+   "The VPN connects automatically whenever the device has network access."
+  ],
+  "wrong": [
+   "Users must manually log in to the VPN every single day.",
+   "The VPN only works when the laptop is plugged into the office LAN.",
+   "The VPN never encrypts data so that performance stays high."
+  ],
+  "ex": "The VPN connects whenever the device has internet."
+ },
+ {
+  "q": "A security team configures remote access VPN.\nWhich controls are BEST? (Choose two.)",
+  "correct": [
+   "MFA for VPN logins",
+   "Posture checks"
+  ],
+  "wrong": [
+   "Shared VPN accounts",
+   "No logging",
+   "Weak ciphers"
+  ],
+  "ex": "MFA and device health checks strengthen access."
+ },
+ {
+  "q": "An attacker uses stolen VPN credentials to log in from overseas.\nWhich control would BEST have prevented this?",
+  "correct": [
+   "MFA"
+  ],
+  "wrong": [
+   "Split tunneling",
+   "A larger DHCP pool",
+   "A longer TTL"
+  ],
+  "ex": "MFA blocks password-only compromise."
+ },
+ {
+  "q": "Which of the following describes posture assessment in VPN access?",
+  "correct": [
+   "A device health check"
+  ],
+  "wrong": [
+   "A cable length test",
+   "A Wi-Fi survey",
+   "A DNS lookup"
+  ],
+  "ex": "Posture checks verify AV, patches, and settings before access."
+ },
+ {
+  "q": "Remote laptops without current antivirus should be placed in a quarantine network after connecting.\nWhich feature is BEST?",
+  "correct": [
+   "VPN posture/NAC"
+  ],
+  "wrong": [
+   "Split tunneling for laptops",
+   "A clientless portal",
+   "A larger address pool"
+  ],
+  "ex": "Posture checks enforce compliance."
+ },
+ {
+  "q": "Which of the following assigns IP addresses to remote VPN clients?",
+  "correct": [
+   "VPN address pool"
+  ],
+  "wrong": [
+   "Patch panel ports",
+   "Rack PDU outlets",
+   "STP root bridge"
+  ],
+  "ex": "The concentrator assigns addresses from a pool or DHCP."
+ },
+ {
+  "q": "Remote VPN users receive 192.168.1.x addresses, which overlap with their home networks, causing routing problems.\nWhich is the BEST fix?",
+  "correct": [
+   "Use a non-overlapping pool"
+  ],
+  "wrong": [
+   "Disable routing over VPN",
+   "Add more SSIDs at home",
+   "Shorten the DHCP leases"
+  ],
+  "ex": "Choose a pool unlikely to overlap home ranges."
+ },
+ {
+  "q": "An admin troubleshoots a remote user who connects to the VPN but can't reach internal servers.\nWhich items should be checked? (Choose two.)",
+  "correct": [
+   "Routes pushed to client",
+   "VPN ACLs/policies"
+  ],
+  "wrong": [
+   "Home router firmware version",
+   "AP channel width at home",
+   "Laptop screen resolution"
+  ],
+  "ex": "Routing and access policies control reachability."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason a clientless VPN limits access?",
+  "correct": [
+   "Only web apps proxied"
+  ],
+  "wrong": [
+   "It gives full network access",
+   "It requires site-to-site links",
+   "It needs no browser at all"
+  ],
+  "ex": "Clientless portals usually provide access to specific web resources."
+ },
+ {
+  "q": "A user on a clientless VPN cannot use a thick-client database tool.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Web apps only"
+  ],
+  "wrong": [
+   "Full tunnel is enabled",
+   "DNS is broken",
+   "MFA failed"
+  ],
+  "ex": "Clientless VPNs proxy web-based apps."
+ },
+ {
+  "q": "Which of the following VPN protocols is outdated and should NOT be used?",
+  "correct": [
+   "PPTP"
+  ],
+  "wrong": [
+   "IKEv2",
+   "TLS 1.3",
+   "OpenVPN"
+  ],
+  "ex": "PPTP has known weaknesses."
+ },
+ {
+  "q": "An old remote access system uses PPTP.\nWhich is the BEST recommendation?",
+  "correct": [
+   "Migrate to IKEv2/TLS VPN"
+  ],
+  "wrong": [
+   "Keep PPTP for compatibility",
+   "Disable encryption for speed",
+   "Manage it with Telnet"
+  ],
+  "ex": "Replace insecure protocols."
+ },
+ {
+  "q": "A student compares clientless and client VPNs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Clientless uses browser",
+   "Client VPN needs software"
+  ],
+  "wrong": [
+   "Clientless needs agent",
+   "Client VPN uses no software",
+   "Both require site gateways only"
+  ],
+  "ex": "Clientless works in a browser; client VPN installs software."
+ },
+ {
+  "q": "Which of the following authentication sources is commonly used by VPN concentrators?",
+  "correct": [
+   "RADIUS/LDAP"
+  ],
+  "wrong": [
+   "DHCP server",
+   "SNMP manager",
+   "NTP server"
+  ],
+  "ex": "Concentrators authenticate users against directories."
+ },
+ {
+  "q": "A company wants VPN users to log in with their Active Directory credentials.\nWhich integration is BEST?",
+  "correct": [
+   "RADIUS or LDAP to AD"
+  ],
+  "wrong": [
+   "Local accounts on the VPN",
+   "One shared password for all",
+   "Telnet-based authentication"
+  ],
+  "ex": "Directory integration centralizes accounts."
+ },
+ {
+  "q": "Which of the following is MOST likely logged by a VPN concentrator for auditing?",
+  "correct": [
+   "User login times"
+  ],
+  "wrong": [
+   "Patch cord colors",
+   "SSID channel",
+   "PoE draw"
+  ],
+  "ex": "VPN logs record who connected and when."
+ },
+ {
+  "q": "An employee leaves, but their VPN account is still active a month later.\nWhich process failed?",
+  "correct": [
+   "Account deprovisioning"
+  ],
+  "wrong": [
+   "Split tunneling",
+   "DNS caching",
+   "DHCP leasing"
+  ],
+  "ex": "Accounts must be disabled when staff leave."
+ },
+ {
+  "q": "An engineer improves remote access security.\nWhich changes are BEST? (Choose two.)",
+  "correct": [
+   "Device certificates",
+   "MFA for users"
+  ],
+  "wrong": [
+   "One shared group password",
+   "Disable VPN login logging",
+   "Allow PPTP for old clients"
+  ],
+  "ex": "Device and user verification strengthen security."
+ },
+ {
+  "q": "Which of the following is a benefit of a client-to-site VPN for remote employees?",
+  "correct": [
+   "Encrypted remote access"
+  ],
+  "wrong": [
+   "Free home internet",
+   "Faster home Wi-Fi",
+   "No passwords"
+  ],
+  "ex": "VPNs protect data over untrusted networks."
+ },
+ {
+  "q": "A remote user on public Wi-Fi wants to protect access to the company intranet.\nWhich is BEST?",
+  "correct": [
+   "Connect via VPN"
+  ],
+  "wrong": [
+   "Use plain HTTP",
+   "Disable the firewall",
+   "Share a hotspot"
+  ],
+  "ex": "The VPN encrypts traffic."
+ },
+ {
+  "q": "Which of the following statements BEST describes VPN kill switch behavior?",
+  "correct": [
+   "The device blocks network traffic if the VPN connection drops unexpectedly."
+  ],
+  "wrong": [
+   "The laptop turns itself off completely when the VPN disconnects.",
+   "The host firewall is disabled whenever the VPN connects.",
+   "The VPN client deletes its saved profile after each session."
+  ],
+  "ex": "Prevents leaks when the tunnel fails."
+ },
+ {
+  "q": "With full tunnel enabled, remote users report slow access to cloud apps hosted near them.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Traffic hairpins via HQ"
+  ],
+  "wrong": [
+   "The DNS cache is full",
+   "DHCP lease time is too short",
+   "The SSID is misconfigured"
+  ],
+  "ex": "All traffic travels to HQ and back out."
+ },
+ {
+  "q": "Which of the following is MOST likely required for a client VPN to connect?",
+  "correct": [
+   "VPN gateway address"
+  ],
+  "wrong": [
+   "The office SSID name",
+   "Rack location of the gateway",
+   "Patch panel port number"
+  ],
+  "ex": "Clients connect to the gateway's address or FQDN."
+ },
+ {
+  "q": "A help desk tech troubleshoots VPN connection failures.\nWhich are common causes? (Choose two.)",
+  "correct": [
+   "Wrong credentials",
+   "Ports blocked"
+  ],
+  "wrong": [
+   "Laptop battery too low",
+   "Home printer offline",
+   "Screen brightness too dim"
+  ],
+  "ex": "Auth failures and firewall blocks prevent connections."
+ },
+ {
+  "q": "A VPN client connects, but users can't reach servers by name, only by IP.\nWhich is the MOST likely cause?",
+  "correct": [
+   "VPN DNS not assigned"
+  ],
+  "wrong": [
+   "Wrong default gateway",
+   "A bad Ethernet cable",
+   "An STP loop at HQ"
+  ],
+  "ex": "The VPN must push internal DNS servers."
+ },
+ {
+  "q": "Which of the following is MOST likely used to provide remote access to only one application without network-level access?",
+  "correct": [
+   "Clientless/ZTNA proxy"
+  ],
+  "wrong": [
+   "A full-tunnel VPN client",
+   "A site-to-site VPN",
+   "Open RDP to the server"
+  ],
+  "ex": "Application-level access limits exposure."
+ },
+ {
+  "q": "A company wants remote users to access apps without exposing the whole internal network.\nWhich approach is BEST?",
+  "correct": [
+   "Per-app access (ZTNA)"
+  ],
+  "wrong": [
+   "Full network-level VPN",
+   "Open RDP ports to internet",
+   "Port forwarding to servers"
+  ],
+  "ex": "Per-app access limits lateral movement."
+ },
+ {
+  "q": "Which of the following statements BEST describes a concurrent session limit on a VPN?",
+  "correct": [
+   "It is the maximum number of users that can be connected at the same time."
+  ],
+  "wrong": [
+   "It is the maximum cable length allowed to the VPN gateway.",
+   "It is the maximum number of SSIDs each AP can broadcast.",
+   "It is the maximum number of VLANs allowed on a trunk."
+  ],
+  "ex": "Licenses or capacity limit concurrent connections."
+ },
+ {
+  "q": "An admin plans VPN capacity.\nWhich factors matter? (Choose two.)",
+  "correct": [
+   "Concurrent users",
+   "Throughput per user"
+  ],
+  "wrong": [
+   "Number of office SSIDs",
+   "Rack space at the branch",
+   "Number of VLANs at HQ"
+  ],
+  "ex": "Size by sessions and bandwidth."
+ },
+ {
+  "q": "During a snowstorm, all staff work from home and many can't connect because the VPN reached its license limit.\nWhich is the BEST improvement?",
+  "correct": [
+   "Add capacity/licenses"
+  ],
+  "wrong": [
+   "Remove MFA to speed login",
+   "Disable encryption",
+   "Use split DNS"
+  ],
+  "ex": "Plan for peak remote usage."
+ },
+ {
+  "q": "Which of the following port does PPTP use?",
+  "correct": [
+   "TCP 1723"
+  ],
+  "wrong": [
+   "UDP 500",
+   "TCP 443",
+   "UDP 4500"
+  ],
+  "ex": "PPTP uses TCP 1723 and GRE."
+ },
+ {
+  "q": "An organization wants remote users to authenticate the VPN server to prevent connecting to a fake gateway.\nWhich is BEST?",
+  "correct": [
+   "Validate server cert"
+  ],
+  "wrong": [
+   "Disable certificate checks",
+   "Connect over plain HTTP",
+   "Manage it via Telnet"
+  ],
+  "ex": "Clients should validate the gateway's certificate."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason to choose IKEv2 for mobile VPN users?",
+  "correct": [
+   "Handles network changes"
+  ],
+  "wrong": [
+   "Requires wired connections",
+   "Uses no encryption at all",
+   "Configured only via Telnet"
+  ],
+  "ex": "MOBIKE lets sessions survive IP changes."
+ },
+ {
+  "q": "A security engineer reviews split tunnel risks.\nWhich mitigations help? (Choose two.)",
+  "correct": [
+   "Endpoint protection",
+   "Cloud web filtering"
+  ],
+  "wrong": [
+   "Disable antivirus on laptops",
+   "Remove MFA from the VPN",
+   "Allow PPTP connections"
+  ],
+  "ex": "Protect endpoints and filter traffic outside the tunnel."
+ },
+ {
+  "q": "A remote user's home network uses 10.0.0.0/24, and so does a corporate subnet. They can't reach that corporate subnet over VPN.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Overlapping subnets"
+  ],
+  "wrong": [
+   "An MFA failure",
+   "A DNS outage",
+   "An expired license"
+  ],
+  "ex": "Local routes take precedence."
+ },
+ {
+  "q": "Which of the following statements BEST describes a VPN profile?",
+  "correct": [
+   "It is a saved set of connection settings, such as the gateway and auth method."
+  ],
+  "wrong": [
+   "It is a rack elevation diagram that shows the VPN appliance.",
+   "It is a cable map of the office where the VPN terminates.",
+   "It is a list of SSIDs that remote users can connect to."
+  ],
+  "ex": "Profiles store gateway, protocol, and auth settings."
+ },
+ {
+  "q": "An admin needs to push VPN settings to 500 laptops.\nWhich method is BEST?",
+  "correct": [
+   "Central management"
+  ],
+  "wrong": [
+   "Manual setup",
+   "Emailed steps",
+   "User self-config"
+  ],
+  "ex": "Central tools deploy consistent profiles."
+ },
+ {
+  "q": "Which of the following statements BEST describes remote access in network terms?",
+  "correct": [
+   "Users connect into the organization's network from an outside location."
+  ],
+  "wrong": [
+   "Two routers form a BGP peering session across the internet.",
+   "Several switches are joined together into one stack.",
+   "Access points form a mesh to extend their coverage."
+  ],
+  "ex": "Remote access lets off-site users reach internal resources."
+ }
+]

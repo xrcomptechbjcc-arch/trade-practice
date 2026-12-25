@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following protocols synchronizes clocks on network devices over IP?",
+  "correct": [
+   "NTP"
+  ],
+  "wrong": [
+   "SNMP",
+   "LLDP",
+   "DHCP"
+  ],
+  "ex": "Network Time Protocol keeps clocks in sync."
+ },
+ {
+  "q": "Which of the following UDP ports does NTP use?",
+  "correct": [
+   "123"
+  ],
+  "wrong": [
+   "161",
+   "514",
+   "69"
+  ],
+  "ex": "NTP uses UDP 123."
+ },
+ {
+  "q": "Which of the following statements BEST describes NTP stratum?",
+  "correct": [
+   "Stratum shows how many hops a server is from the reference clock."
+  ],
+  "wrong": [
+   "Stratum shows how many VLANs are carried on a trunk link.",
+   "Stratum shows the security level that the NTP server uses.",
+   "Stratum shows the bandwidth that the NTP server consumes."
+  ],
+  "ex": "Stratum 0 is the reference; stratum 1 servers attach directly to it."
+ },
+ {
+  "q": "A server is directly connected to a GPS clock receiver and provides time to the network.\nWhich stratum is the server?",
+  "correct": [
+   "Stratum 1"
+  ],
+  "wrong": [
+   "Stratum 0",
+   "Stratum 2",
+   "Stratum 16"
+  ],
+  "ex": "Devices directly attached to stratum 0 sources are stratum 1."
+ },
+ {
+  "q": "Which of the following NTP stratum value indicates a device is unsynchronized?",
+  "correct": [
+   "16"
+  ],
+  "wrong": [
+   "1",
+   "2",
+   "0"
+  ],
+  "ex": "Stratum 16 means unsynchronized."
+ },
+ {
+  "q": "Logs from a firewall and a switch show the same event 9 minutes apart.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Clocks not synchronized"
+  ],
+  "wrong": [
+   "Syslog uses the wrong port",
+   "SNMP community mismatch",
+   "DNS TTL is too long"
+  ],
+  "ex": "Without NTP, timestamps drift."
+ },
+ {
+  "q": "A network team deploys NTP.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Use multiple sources",
+   "Use internal NTP servers"
+  ],
+  "wrong": [
+   "Use one unreliable source",
+   "Let each device set its own time",
+   "Disable time sync on firewalls"
+  ],
+  "ex": "Redundant, internal sources keep time reliable."
+ },
+ {
+  "q": "Users can't log in to the domain, and errors mention clock skew. Their PCs are 10 minutes off.\nWhich protocol depends on accurate time and is failing?",
+  "correct": [
+   "Kerberos"
+  ],
+  "wrong": [
+   "DHCP renewal",
+   "SNMP polling",
+   "LLDP"
+  ],
+  "ex": "Kerberos rejects tickets when clocks differ by more than ~5 minutes."
+ },
+ {
+  "q": "Which of the following statements BEST describes Precision Time Protocol (PTP)?",
+  "correct": [
+   "PTP synchronizes clocks very precisely, often to sub-microsecond accuracy."
+  ],
+  "wrong": [
+   "PTP encrypts DNS lookups between clients and resolvers.",
+   "PTP is a wireless roaming standard for moving between APs.",
+   "PTP bundles several Ethernet links into one logical link."
+  ],
+  "ex": "PTP (IEEE 1588) offers far higher precision than NTP."
+ },
+ {
+  "q": "A trading firm and a 5G network need nanosecond-to-microsecond clock accuracy across devices.\nWhich protocol is BEST?",
+  "correct": [
+   "PTP"
+  ],
+  "wrong": [
+   "NTP over internet",
+   "SNTP per host",
+   "Manual clocks"
+  ],
+  "ex": "PTP provides much higher precision."
+ },
+ {
+  "q": "Which of the following IEEE standards defines PTP?",
+  "correct": [
+   "IEEE 1588"
+  ],
+  "wrong": [
+   "IEEE 802.1Q",
+   "IEEE 802.3af",
+   "IEEE 802.11ax"
+  ],
+  "ex": "PTP is IEEE 1588."
+ },
+ {
+  "q": "Which of the following hardware feature improves PTP accuracy?",
+  "correct": [
+   "Hardware timestamping"
+  ],
+  "wrong": [
+   "Larger buffers",
+   "Longer cables",
+   "More PoE"
+  ],
+  "ex": "NICs and switches timestamp packets in hardware."
+ },
+ {
+  "q": "A student compares NTP and PTP.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "PTP is more precise",
+   "NTP is widely used"
+  ],
+  "wrong": [
+   "NTP is more precise",
+   "PTP uses UDP 123 only",
+   "PTP needs no special hardware ever"
+  ],
+  "ex": "PTP offers higher precision; NTP is common."
+ },
+ {
+  "q": "Which of the following statements BEST describes a PTP grandmaster?",
+  "correct": [
+   "It is the primary time source that all other PTP clocks follow."
+  ],
+  "wrong": [
+   "It is a backup DNS server used when the primary fails.",
+   "It is a wireless controller that manages access points.",
+   "It is a DHCP relay agent configured on a router."
+  ],
+  "ex": "The grandmaster clock distributes time in a PTP domain."
+ },
+ {
+  "q": "Which of the following does Network Time Security (NTS) add to NTP?",
+  "correct": [
+   "Authentication"
+  ],
+  "wrong": [
+   "Higher precision timing",
+   "Wireless time delivery",
+   "Larger stratum numbers"
+  ],
+  "ex": "NTS uses TLS-based key exchange to authenticate NTP."
+ },
+ {
+  "q": "An attacker on the network sends forged NTP responses to shift server clocks and break certificate checks.\nWhich is the BEST protection?",
+  "correct": [
+   "NTS"
+  ],
+  "wrong": [
+   "PTP clocks",
+   "SNMPv2c",
+   "Longer polls"
+  ],
+  "ex": "NTS authenticates time responses."
+ },
+ {
+  "q": "Which of the following TCP port is used for the NTS key exchange?",
+  "correct": [
+   "TCP 4460"
+  ],
+  "wrong": [
+   "TCP 8443 (alt HTTPS)",
+   "TCP 4433 (custom)",
+   "TCP 853 (DoT)"
+  ],
+  "ex": "NTS-KE uses TCP 4460; NTP still uses UDP 123."
+ },
+ {
+  "q": "A security engineer secures time synchronization.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Enable NTS",
+   "Restrict NTP sources"
+  ],
+  "wrong": [
+   "Accept time from anyone",
+   "Open NTP to the internet",
+   "Disable logging of time changes"
+  ],
+  "ex": "Authenticate and limit sources."
+ },
+ {
+  "q": "TLS certificates on many servers suddenly show as \"not yet valid.\"\nWhich is the MOST likely cause?",
+  "correct": [
+   "Clocks set wrong"
+  ],
+  "wrong": [
+   "Weak cipher suites",
+   "DNS PTR missing",
+   "DHCP scope full"
+  ],
+  "ex": "Incorrect time makes valid certificates appear invalid."
+ },
+ {
+  "q": "Which of the following is MOST likely affected by incorrect time on network devices?",
+  "correct": [
+   "Log correlation"
+  ],
+  "wrong": [
+   "Cable limits",
+   "PoE budget",
+   "Wi-Fi channels"
+  ],
+  "ex": "Timestamps must match across devices."
+ },
+ {
+  "q": "A router shows \"clock is unsynchronized\" even though NTP is configured.\nWhich should be checked FIRST?",
+  "correct": [
+   "NTP server reachability"
+  ],
+  "wrong": [
+   "The SNMP community string",
+   "The syslog severity level",
+   "The VLAN ID on uplinks"
+  ],
+  "ex": "The router must reach its time source."
+ },
+ {
+  "q": "Which of the following commands on many Cisco devices shows NTP status?",
+  "correct": [
+   "show ntp status"
+  ],
+  "wrong": [
+   "show ip route",
+   "show vlan brief",
+   "show mac address-table"
+  ],
+  "ex": "show ntp status displays sync state and stratum."
+ },
+ {
+  "q": "Which of the following statements BEST describes SNTP?",
+  "correct": [
+   "SNTP is a simplified version of NTP with fewer accuracy features."
+  ],
+  "wrong": [
+   "SNTP is a secure version of NTP that uses TLS for every query.",
+   "SNTP is a version of PTP designed for wireless clients.",
+   "SNTP is a version of NTP that works only on IPv6."
+  ],
+  "ex": "Simple NTP is a lighter version for clients."
+ },
+ {
+  "q": "A firewall blocks UDP 123 outbound, and internal servers can't sync time from public NTP servers.\nWhich is the BEST design?",
+  "correct": [
+   "Internal NTP server"
+  ],
+  "wrong": [
+   "Open all UDP ports",
+   "Disable time sync",
+   "Set clocks manually"
+  ],
+  "ex": "Internal NTP servers sync externally and serve clients."
+ },
+ {
+  "q": "A technician configures PTP in a data center.\nWhich components are part of PTP? (Choose two.)",
+  "correct": [
+   "Grandmaster clock",
+   "Boundary clocks"
+  ],
+  "wrong": [
+   "Stratum 16 servers",
+   "DHCP option 42 only",
+   "SNMP trap receivers"
+  ],
+  "ex": "PTP uses grandmasters and boundary/transparent clocks."
+ },
+ {
+  "q": "Which of the following DHCP option can provide NTP server addresses to clients?",
+  "correct": [
+   "Option 42"
+  ],
+  "wrong": [
+   "Option 3 (router)",
+   "Option 6 (DNS)",
+   "Option 66 (TFTP)"
+  ],
+  "ex": "Option 42 lists NTP servers."
+ },
+ {
+  "q": "An admin wants all DHCP clients to learn the internal NTP server automatically.\nWhich DHCP option should be configured?",
+  "correct": [
+   "Option 42"
+  ],
+  "wrong": [
+   "Option 51",
+   "Option 15",
+   "Option 150"
+  ],
+  "ex": "Option 42 provides NTP servers."
+ },
+ {
+  "q": "Which of the following time references is MOST common for stratum 0?",
+  "correct": [
+   "GPS/atomic clock"
+  ],
+  "wrong": [
+   "A desktop PC clock",
+   "A switch's local clock",
+   "A wireless AP clock"
+  ],
+  "ex": "Stratum 0 devices are high-precision references."
+ },
+ {
+  "q": "An NTP client receives time from three servers; one is far off from the other two.\nWhat will NTP MOST likely do?",
+  "correct": [
+   "Discard the outlier"
+  ],
+  "wrong": [
+   "Average all three",
+   "Use only the outlier",
+   "Stop syncing"
+  ],
+  "ex": "NTP selects reliable sources and rejects falsetickers."
+ },
+ {
+  "q": "Which of the following BEST describes why logs need synchronized time for forensics?",
+  "correct": [
+   "Accurate timelines"
+  ],
+  "wrong": [
+   "Larger log files",
+   "Encrypted log files",
+   "Fewer log messages"
+  ],
+  "ex": "Investigators rely on accurate timestamps."
+ },
+ {
+  "q": "An auditor reviews time configuration.\nWhich findings are problems? (Choose two.)",
+  "correct": [
+   "Devices with no NTP",
+   "Single NTP source"
+  ],
+  "wrong": [
+   "Two internal NTP servers",
+   "NTS enabled",
+   "Synced clocks"
+  ],
+  "ex": "Lack of NTP or redundancy is a risk."
+ },
+ {
+  "q": "An industrial control network needs microsecond timing over Ethernet for motion control.\nWhich protocol is BEST?",
+  "correct": [
+   "PTP"
+  ],
+  "wrong": [
+   "SNTP",
+   "DNS",
+   "SNMP"
+  ],
+  "ex": "PTP delivers precise timing."
+ },
+ {
+  "q": "Which of the following statements BEST describes a PTP transparent clock?",
+  "correct": [
+   "It measures and corrects for the time a PTP message spends crossing the switch."
+  ],
+  "wrong": [
+   "It generates the master time that every other clock follows.",
+   "It encrypts time messages so attackers cannot modify them.",
+   "It uses NTP stratum levels to rank the available clocks."
+  ],
+  "ex": "Transparent clocks adjust for residence time in switches."
+ },
+ {
+  "q": "Which of the following statements BEST describes a PTP boundary clock?",
+  "correct": [
+   "It acts as a client to the upstream master and as a master to downstream devices."
+  ],
+  "wrong": [
+   "It is only a GPS receiver that provides the reference time.",
+   "It is only a DNS server that answers time queries.",
+   "It is only a DHCP relay agent that forwards time options."
+  ],
+  "ex": "Boundary clocks relay time between segments."
+ },
+ {
+  "q": "A company wants to authenticate time on its existing NTP infrastructure using modern standards.\nWhich is BEST?",
+  "correct": [
+   "Add NTS"
+  ],
+  "wrong": [
+   "Replace with PTP",
+   "Use SNMPv3",
+   "Use DoH"
+  ],
+  "ex": "NTS secures NTP."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of large clock drift on an authentication server?",
+  "correct": [
+   "Login failures"
+  ],
+  "wrong": [
+   "Faster logins",
+   "More bandwidth",
+   "Fewer logs"
+  ],
+  "ex": "Time-sensitive protocols reject skewed requests."
+ },
+ {
+  "q": "A technician lists time protocol facts.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "NTP uses UDP 123",
+   "PTP is IEEE 1588"
+  ],
+  "wrong": [
+   "NTS replaces DNS",
+   "PTP uses TCP 25",
+   "NTP uses UDP 53"
+  ],
+  "ex": "Know ports and standards."
+ },
+ {
+  "q": "A switch logs events with the year 1993.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Clock never set/synced"
+  ],
+  "wrong": [
+   "Old switch firmware",
+   "A bad uplink cable",
+   "A failed power supply"
+  ],
+  "ex": "Default clocks reset without NTP."
+ },
+ {
+  "q": "Which of the following statements BEST describes time zone settings versus NTP?",
+  "correct": [
+   "NTP keeps clocks in UTC, while the time zone only changes how time is displayed."
+  ],
+  "wrong": [
+   "NTP sets each device's time zone automatically from its location.",
+   "The time zone setting determines the device's NTP stratum.",
+   "Time zone and NTP are the same setting with different names."
+  ],
+  "ex": "NTP synchronizes UTC; local zone affects display."
+ },
+ {
+  "q": "Devices in two regions show logs in different local times, making correlation hard.\nWhich practice is BEST?",
+  "correct": [
+   "Log in UTC"
+  ],
+  "wrong": [
+   "Disable NTP",
+   "Use local time only",
+   "Remove timestamps"
+  ],
+  "ex": "UTC simplifies correlation across regions."
+ },
+ {
+  "q": "Which of the following is MOST likely used by an NTP server inside an air-gapped network?",
+  "correct": [
+   "Local GPS receiver"
+  ],
+  "wrong": [
+   "Public internet pool",
+   "Cloud NTP service",
+   "Remote DNS server"
+  ],
+  "ex": "Air-gapped networks need a local reference."
+ },
+ {
+  "q": "A network engineer deploys NTP hierarchy.\nWhich designs are BEST? (Choose two.)",
+  "correct": [
+   "Core syncs to external",
+   "Devices sync to core"
+  ],
+  "wrong": [
+   "Every device to internet",
+   "No hierarchy at all",
+   "Clients as stratum 1"
+  ],
+  "ex": "Hierarchical design reduces load and improves consistency."
+ },
+ {
+  "q": "An admin sees NTP traffic from thousands of internet hosts hitting a public NTP server on the edge router.\nWhich risk does this indicate?",
+  "correct": [
+   "NTP amplification"
+  ],
+  "wrong": [
+   "A DHCP starvation attack",
+   "A VLAN hopping attack",
+   "An ARP spoofing attack"
+  ],
+  "ex": "Open NTP servers can be abused for DDoS."
+ },
+ {
+  "q": "Which of the following BEST mitigates NTP amplification abuse?",
+  "correct": [
+   "Restrict NTP queries"
+  ],
+  "wrong": [
+   "Open them to all",
+   "Raise to stratum 1",
+   "Disable logging"
+  ],
+  "ex": "Limit who can query and disable monlist."
+ },
+ {
+  "q": "Financial regulations require trade timestamps accurate to 100 microseconds.\nWhich is BEST?",
+  "correct": [
+   "PTP, hardware stamps"
+  ],
+  "wrong": [
+   "Manual clock setting daily",
+   "SNTP on staff laptops",
+   "DNS-based time lookups"
+  ],
+  "ex": "PTP meets microsecond accuracy."
+ },
+ {
+  "q": "Which of the following uses TLS to establish keys for securing NTP?",
+  "correct": [
+   "NTS"
+  ],
+  "wrong": [
+   "PTP",
+   "SNTP",
+   "DHCP"
+  ],
+  "ex": "NTS Key Establishment runs over TLS."
+ },
+ {
+  "q": "An engineer compares NTS and plain NTP.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "NTS authenticates servers",
+   "NTS resists spoofing"
+  ],
+  "wrong": [
+   "NTS improves precision to ns",
+   "Plain NTP is encrypted",
+   "NTS replaces PTP"
+  ],
+  "ex": "NTS adds security, not precision."
+ },
+ {
+  "q": "A virtual machine's clock drifts minutes per day.\nWhich is the BEST fix?",
+  "correct": [
+   "Configure NTP synchronization"
+  ],
+  "wrong": [
+   "Add VM RAM",
+   "Move the VLAN",
+   "Use APIPA"
+  ],
+  "ex": "NTP corrects drift."
+ },
+ {
+  "q": "Which of the following NTP mode describes a client that gets time from a server?",
+  "correct": [
+   "Client/server mode"
+  ],
+  "wrong": [
+   "Broadcast-only mode",
+   "Grandmaster mode",
+   "Transparent mode"
+  ],
+  "ex": "Most devices use client/server mode."
+ },
+ {
+  "q": "Certificate-based Wi-Fi authentication fails after a router reboot resets its clock.\nWhich is the BEST long-term fix?",
+  "correct": [
+   "NTP on the router"
+  ],
+  "wrong": [
+   "Disable certificates",
+   "Switch to WEP",
+   "Hide the SSID"
+  ],
+  "ex": "Accurate time is needed for certificate validation."
+ }
+]

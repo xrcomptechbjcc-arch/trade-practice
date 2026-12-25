@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes key management?",
+  "correct": [
+   "Lifecycle of crypto keys"
+  ],
+  "wrong": [
+   "Managing physical door keys only",
+   "Assigning VLAN numbers",
+   "Planning Wi-Fi channels"
+  ],
+  "ex": "Key management covers generation, distribution, storage, rotation, and destruction."
+ },
+ {
+  "q": "Which of the following is the FIRST stage of the key lifecycle?",
+  "correct": [
+   "Generation"
+  ],
+  "wrong": [
+   "Destruction",
+   "Revocation",
+   "Archival"
+  ],
+  "ex": "Keys must be securely generated first."
+ },
+ {
+  "q": "A student lists key lifecycle stages.\nWhich are stages? (Choose two.)",
+  "correct": [
+   "Rotation",
+   "Revocation"
+  ],
+  "wrong": [
+   "Broadcasting",
+   "Flooding",
+   "Tagging"
+  ],
+  "ex": "Lifecycle includes generation, storage, rotation, revocation, destruction."
+ },
+ {
+  "q": "Which of the following BEST describes key rotation?",
+  "correct": [
+   "Periodic replacement"
+  ],
+  "wrong": [
+   "Public sharing",
+   "Never changing",
+   "Printing keys"
+  ],
+  "ex": "Rotation limits exposure if a key is compromised."
+ },
+ {
+  "q": "A company uses the same Wi-Fi PSK for five years, and many former employees know it.\nWhich key management practice was neglected?",
+  "correct": [
+   "Key rotation"
+  ],
+  "wrong": [
+   "Key escrow",
+   "Key stretching",
+   "Key splitting"
+  ],
+  "ex": "Keys should be changed regularly and after staff changes."
+ },
+ {
+  "q": "Which of the following hardware device securely stores and processes cryptographic keys?",
+  "correct": [
+   "HSM"
+  ],
+  "wrong": [
+   "PDU",
+   "IDF",
+   "NVR"
+  ],
+  "ex": "Hardware security modules protect keys in tamper-resistant hardware."
+ },
+ {
+  "q": "A bank wants private keys for its payment system to never exist in plaintext outside secure hardware.\nWhich solution is BEST?",
+  "correct": [
+   "Store the keys in an HSM so they never leave tamper-resistant hardware."
+  ],
+  "wrong": [
+   "Store the keys in a text file on the payment server.",
+   "Keep the keys in a shared folder for the IT team.",
+   "Email the keys to the security team for safekeeping."
+  ],
+  "ex": "HSMs keep keys inside protected hardware."
+ },
+ {
+  "q": "Which of the following chip on laptops stores keys for disk encryption?",
+  "correct": [
+   "TPM"
+  ],
+  "wrong": [
+   "NIC",
+   "BIOS battery",
+   "GPU"
+  ],
+  "ex": "Trusted Platform Modules hold encryption keys."
+ },
+ {
+  "q": "A security engineer protects private keys.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Store in HSM/TPM",
+   "Restrict access"
+  ],
+  "wrong": [
+   "Store in public repo",
+   "Email to team",
+   "Hardcode in scripts"
+  ],
+  "ex": "Protect keys physically and logically."
+ },
+ {
+  "q": "A developer commits an API private key to a public GitHub repository.\nWhich is the BEST immediate action?",
+  "correct": [
+   "Revoke and rotate key"
+  ],
+  "wrong": [
+   "Delete the commit only",
+   "Ignore it",
+   "Make repo private only"
+  ],
+  "ex": "Exposed keys must be replaced."
+ },
+ {
+  "q": "Which of the following BEST describes key escrow?",
+  "correct": [
+   "Third-party copy"
+  ],
+  "wrong": [
+   "Key destruction",
+   "Public release",
+   "Hardcoded key"
+  ],
+  "ex": "Escrow keeps a copy for authorized recovery."
+ },
+ {
+  "q": "An organization must be able to recover encrypted data if an employee leaves and their key is lost.\nWhich practice is BEST?",
+  "correct": [
+   "Use key escrow so a trusted party can recover the keys if needed."
+  ],
+  "wrong": [
+   "Keep no backups of the keys so they can never be stolen.",
+   "Share the private keys publicly so anyone can recover data.",
+   "Let each employee keep their only key copy at home."
+  ],
+  "ex": "Escrow allows authorized recovery."
+ },
+ {
+  "q": "Which of the following BEST describes key revocation?",
+  "correct": [
+   "Invalidate the key"
+  ],
+  "wrong": [
+   "Extend its lifetime",
+   "Share it widely",
+   "Generate a VLAN"
+  ],
+  "ex": "Revocation stops trust in a key."
+ },
+ {
+  "q": "Which of the following publishes revoked certificate status in real time?",
+  "correct": [
+   "OCSP"
+  ],
+  "wrong": [
+   "DHCP",
+   "SNMP",
+   "NTP"
+  ],
+  "ex": "Online Certificate Status Protocol checks revocation."
+ },
+ {
+  "q": "A VPN gateway's private key may have been stolen.\nWhich steps are BEST?",
+  "correct": [
+   "Revoke the certificate, generate a new key pair, and reissue the certificate."
+  ],
+  "wrong": [
+   "Keep using the same key and monitor the gateway closely.",
+   "Extend the certificate's expiration date by another year.",
+   "Publish the private key so peers can verify it was stolen."
+  ],
+  "ex": "Revoke and reissue."
+ },
+ {
+  "q": "An engineer manages SSH keys for administrators.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Remove keys of departed staff",
+   "Use passphrases on keys"
+  ],
+  "wrong": [
+   "Share one key for all",
+   "Store keys unencrypted on shares",
+   "Never rotate keys"
+  ],
+  "ex": "Control and protect SSH keys."
+ },
+ {
+  "q": "Which of the following BEST describes symmetric key distribution challenges?",
+  "correct": [
+   "Sharing the secret"
+  ],
+  "wrong": [
+   "Publishing public keys",
+   "Needing no key",
+   "Using two keys"
+  ],
+  "ex": "Both parties need the same secret."
+ },
+ {
+  "q": "Which of the following solves symmetric key exchange over insecure networks?",
+  "correct": [
+   "Diffie-Hellman"
+  ],
+  "wrong": [
+   "MD5 hashing",
+   "Base64 encoding",
+   "ROT13"
+  ],
+  "ex": "DH lets parties derive a shared secret."
+ },
+ {
+  "q": "Two VPN peers need to create a shared session key without sending it across the internet.\nWhich method is used?",
+  "correct": [
+   "Diffie-Hellman"
+  ],
+  "wrong": [
+   "Email the key to the peer",
+   "Print and mail the key",
+   "Transfer it via SNMP"
+  ],
+  "ex": "DH derives shared keys securely."
+ },
+ {
+  "q": "Which of the following BEST describes a private key?",
+  "correct": [
+   "Kept secret by owner"
+  ],
+  "wrong": [
+   "Shared with everyone",
+   "Printed on certificates",
+   "Published in DNS"
+  ],
+  "ex": "Private keys must remain confidential."
+ },
+ {
+  "q": "Which of the following BEST describes a public key?",
+  "correct": [
+   "Shared openly"
+  ],
+  "wrong": [
+   "Kept secret",
+   "Destroyed after use",
+   "Never distributed"
+  ],
+  "ex": "Public keys are distributed for encryption or verification."
+ },
+ {
+  "q": "A student explains asymmetric keys.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Public encrypts",
+   "Private signs"
+  ],
+  "wrong": [
+   "Public signs, private verifies",
+   "Both keys are shared openly",
+   "Only one key is used"
+  ],
+  "ex": "Key pairs serve encryption and signing."
+ },
+ {
+  "q": "A certificate expires and services fail because no one tracked expiration dates.\nWhich key management practice was missing?",
+  "correct": [
+   "Expiry monitoring"
+  ],
+  "wrong": [
+   "VLAN tagging",
+   "Port security",
+   "DNS caching"
+  ],
+  "ex": "Track and renew certificates before expiry."
+ },
+ {
+  "q": "Which of the following BEST automates certificate renewal for web servers?",
+  "correct": [
+   "ACME protocol"
+  ],
+  "wrong": [
+   "Email reminders",
+   "Sticky notes",
+   "DHCP options"
+  ],
+  "ex": "ACME automates issuance and renewal."
+ },
+ {
+  "q": "An organization manages thousands of certificates manually and frequently misses renewals.\nWhich solution is BEST?",
+  "correct": [
+   "Deploy a certificate lifecycle management tool to track and renew them."
+  ],
+  "wrong": [
+   "Create more tracking spreadsheets for each team to update manually.",
+   "Ask users to report certificates when their browser shows errors.",
+   "Extend every certificate's lifetime to ten years to avoid renewals."
+  ],
+  "ex": "Automation reduces outages."
+ },
+ {
+  "q": "Which of the following BEST describes key destruction?",
+  "correct": [
+   "Secure erasure"
+  ],
+  "wrong": [
+   "Public archiving",
+   "Reusing keys",
+   "Sharing keys"
+  ],
+  "ex": "Retired keys must be irrecoverably destroyed."
+ },
+ {
+  "q": "A decommissioned HSM still contains encryption keys.\nWhich is the BEST action?",
+  "correct": [
+   "Zeroize the HSM"
+  ],
+  "wrong": [
+   "Sell it as-is",
+   "Store it unlocked",
+   "Ship without wiping"
+  ],
+  "ex": "Zeroization destroys stored keys."
+ },
+ {
+  "q": "A team writes a key management policy.\nWhich items belong in it? (Choose two.)",
+  "correct": [
+   "Rotation schedule",
+   "Access controls"
+  ],
+  "wrong": [
+   "Office seating chart",
+   "Rack unit layout",
+   "SSID name length"
+  ],
+  "ex": "Policies define how keys are handled."
+ },
+ {
+  "q": "Which of the following BEST describes \"separation of duties\" for keys?",
+  "correct": [
+   "Split control"
+  ],
+  "wrong": [
+   "One admin",
+   "Shared keys",
+   "No control"
+  ],
+  "ex": "Split control reduces insider risk."
+ },
+ {
+  "q": "Two officers must each enter part of a passphrase to unlock a root CA key.\nWhich concept is this?",
+  "correct": [
+   "Dual control"
+  ],
+  "wrong": [
+   "Single sign-on",
+   "Key escrow only",
+   "Open access to the key"
+  ],
+  "ex": "Dual control requires multiple people."
+ },
+ {
+  "q": "Which of the following is MOST likely stored offline for maximum protection?",
+  "correct": [
+   "Root CA private key"
+  ],
+  "wrong": [
+   "Public web certificate",
+   "DNS records",
+   "DHCP leases"
+  ],
+  "ex": "Offline root CAs reduce compromise risk."
+ },
+ {
+  "q": "An enterprise PKI keeps its root CA powered off and disconnected, issuing only from subordinate CAs.\nWhich benefit does this provide?",
+  "correct": [
+   "Protects root key"
+  ],
+  "wrong": [
+   "Faster issuance",
+   "No revocation needed",
+   "Free certificates"
+  ],
+  "ex": "An offline root limits exposure."
+ },
+ {
+  "q": "Which of the following BEST describes a key management system (KMS) in the cloud?",
+  "correct": [
+   "Managed key service"
+  ],
+  "wrong": [
+   "A cloud DNS service",
+   "A cloud load balancer",
+   "A cloud CDN service"
+  ],
+  "ex": "KMS services create and control encryption keys."
+ },
+ {
+  "q": "A cloud architect secures encryption keys.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Use cloud KMS/HSM",
+   "Enable key access logging"
+  ],
+  "wrong": [
+   "Hardcode keys in code",
+   "Store keys in public buckets",
+   "Share root keys"
+  ],
+  "ex": "Managed key services with auditing."
+ },
+ {
+  "q": "An application's database password and encryption key are hardcoded in source code.\nWhich is the BEST fix?",
+  "correct": [
+   "Secrets vault"
+  ],
+  "wrong": [
+   "Leave hardcoded",
+   "Email them",
+   "Use shorter keys"
+  ],
+  "ex": "Vaults store secrets securely."
+ },
+ {
+  "q": "Which of the following BEST describes a secrets vault?",
+  "correct": [
+   "Secret storage"
+  ],
+  "wrong": [
+   "A wireless survey tool",
+   "A DNS resolver",
+   "A PoE access switch"
+  ],
+  "ex": "Vaults store and control access to secrets."
+ },
+ {
+  "q": "A RADIUS shared secret is the same on all 200 switches and hasn't changed in years.\nWhich practice is BEST?",
+  "correct": [
+   "Rotate the secret and make it unique on each switch."
+  ],
+  "wrong": [
+   "Keep the same secret forever so the switches stay in sync.",
+   "Publish the secret in the wiki so every admin can find it.",
+   "Remove the secret entirely so RADIUS no longer needs one."
+  ],
+  "ex": "Unique, rotated secrets limit compromise impact."
+ },
+ {
+  "q": "Which of the following key length guidance is MOST appropriate for modern RSA?",
+  "correct": [
+   "2048+ bits"
+  ],
+  "wrong": [
+   "512 bits only",
+   "1024 bits only",
+   "768 bits only"
+  ],
+  "ex": "RSA keys below 2048 bits are considered weak."
+ },
+ {
+  "q": "Which of the following AES key size is commonly used for strong encryption?",
+  "correct": [
+   "256-bit"
+  ],
+  "wrong": [
+   "40-bit keys",
+   "56-bit keys",
+   "64-bit keys"
+  ],
+  "ex": "AES-256 is widely used."
+ },
+ {
+  "q": "An auditor reviews crypto settings.\nWhich findings are weaknesses? (Choose two.)",
+  "correct": [
+   "RSA 1024-bit",
+   "No rotation"
+  ],
+  "wrong": [
+   "AES-256 encryption",
+   "HSM key storage",
+   "Key access logging"
+  ],
+  "ex": "Short keys and stale keys are risks."
+ },
+ {
+  "q": "An employee who managed VPN certificates leaves the company.\nWhich key management action is BEST?",
+  "correct": [
+   "Revoke their access and rotate any keys or certificates they controlled."
+  ],
+  "wrong": [
+   "Keep their access active in case questions come up later.",
+   "Give their account to the new hire without any changes.",
+   "Delete every VPN certificate in the company the same day."
+  ],
+  "ex": "Remove departing staff's key access."
+ },
+ {
+  "q": "Which of the following BEST describes \"perfect forward secrecy\"?",
+  "correct": [
+   "Ephemeral session keys"
+  ],
+  "wrong": [
+   "Same key for all sessions",
+   "Keys never expire",
+   "Keys shared publicly"
+  ],
+  "ex": "Compromising a long-term key doesn't expose past sessions."
+ },
+ {
+  "q": "An attacker steals a server's private key and recorded past traffic, but can't decrypt old sessions.\nWhich feature prevented decryption?",
+  "correct": [
+   "Perfect forward secrecy"
+  ],
+  "wrong": [
+   "Static RSA key exchange",
+   "Weak ciphers",
+   "No encryption"
+  ],
+  "ex": "Ephemeral keys protect past sessions."
+ },
+ {
+  "q": "Which of the following describes WPA2/WPA3 Wi-Fi key management concern?",
+  "correct": [
+   "Rotate PSK"
+  ],
+  "wrong": [
+   "Never change the PSK",
+   "Share the PSK publicly",
+   "Print the PSK on walls"
+  ],
+  "ex": "Shared keys should be rotated when access changes."
+ },
+ {
+  "q": "A network team handles SNMPv3 and TACACS+ keys.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Unique keys",
+   "Secure storage"
+  ],
+  "wrong": [
+   "Same key everywhere",
+   "Plaintext in email",
+   "Never changed at all"
+  ],
+  "ex": "Unique, protected keys limit blast radius."
+ },
+ {
+  "q": "A backup tape is encrypted, but the key is stored on the same tape.\nWhich is the GREATEST risk?",
+  "correct": [
+   "Anyone who obtains the tape also obtains the key to decrypt it."
+  ],
+  "wrong": [
+   "Restores from the tape will become much faster than before.",
+   "Encryption on the tape becomes stronger with the key nearby.",
+   "The tape can no longer be read by the backup software at all."
+  ],
+  "ex": "Keys must be stored separately from encrypted data."
+ },
+ {
+  "q": "Which of the following BEST practice applies to storing encryption keys and encrypted data?",
+  "correct": [
+   "Store separately"
+  ],
+  "wrong": [
+   "Store together",
+   "Store in plaintext",
+   "Store publicly"
+  ],
+  "ex": "Separation protects data if one is stolen."
+ },
+ {
+  "q": "A company wants an audit trail of every use of its encryption keys.\nWhich feature is BEST?",
+  "correct": [
+   "KMS logging"
+  ],
+  "wrong": [
+   "A hidden SSID",
+   "DHCP lease logging",
+   "Patch cable labels"
+  ],
+  "ex": "Key usage logs support auditing."
+ },
+ {
+  "q": "Which of the following BEST describes \"key stretching\"?",
+  "correct": [
+   "Harden passwords"
+  ],
+  "wrong": [
+   "Lengthen network cables",
+   "Extend VLANs across sites",
+   "Expand DHCP scopes"
+  ],
+  "ex": "Algorithms like PBKDF2/bcrypt make password keys harder to crack."
+ },
+ {
+  "q": "Which of the following BEST summarizes key management?",
+  "correct": [
+   "Lifecycle protection"
+  ],
+  "wrong": [
+   "Share keys openly",
+   "Never rotate keys",
+   "Hardcode keys in apps"
+  ],
+  "ex": "Secure handling from creation to destruction."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes social engineering?",
+  "correct": [
+   "Manipulating people"
+  ],
+  "wrong": [
+   "Exploiting software",
+   "Flooding links",
+   "Spoofing packets"
+  ],
+  "ex": "Social engineering tricks people into revealing info or granting access."
+ },
+ {
+  "q": "Which of the following BEST describes phishing?",
+  "correct": [
+   "Fraudulent messages"
+  ],
+  "wrong": [
+   "Following someone",
+   "Searching trash",
+   "Watching keyboards"
+  ],
+  "ex": "Phishing uses deceptive emails or messages to steal data."
+ },
+ {
+  "q": "Employees receive an email that appears to be from IT asking them to \"verify\" passwords on a linked page.\nWhich attack is this?",
+  "correct": [
+   "This is a phishing attempt that uses a fake IT message to steal credentials."
+  ],
+  "wrong": [
+   "This is a tailgating attempt that targets the building's front entrance.",
+   "This is dumpster diving for passwords that were thrown away by IT.",
+   "This is a vishing call that was converted into an email message."
+  ],
+  "ex": "Deceptive email requests are phishing."
+ },
+ {
+  "q": "Which of the following BEST describes spear phishing?",
+  "correct": [
+   "Targeted phishing"
+  ],
+  "wrong": [
+   "Random mass email",
+   "Physical intrusion",
+   "Trash searching"
+  ],
+  "ex": "Spear phishing targets specific people with tailored messages."
+ },
+ {
+  "q": "Which of the following BEST describes whaling?",
+  "correct": [
+   "Phishing executives"
+  ],
+  "wrong": [
+   "Phishing all staff equally",
+   "Voice calls to help desk",
+   "Texts to random numbers"
+  ],
+  "ex": "Whaling targets senior leaders."
+ },
+ {
+  "q": "The CFO receives a personalized email that appears to come from the CEO requesting an urgent wire transfer.\nWhich attack is this?",
+  "correct": [
+   "This is whaling, a form of business email compromise aimed at the CFO."
+  ],
+  "wrong": [
+   "This is a smishing campaign sent to every employee's phone.",
+   "This is tailgating by someone who followed the CEO inside.",
+   "This is shoulder surfing of the CFO's laptop screen."
+  ],
+  "ex": "Executive-targeted fraud is whaling (business email compromise)."
+ },
+ {
+  "q": "Which of the following BEST describes vishing?",
+  "correct": [
+   "Voice-call phishing"
+  ],
+  "wrong": [
+   "SMS-based phishing",
+   "Email-based phishing",
+   "QR code phishing"
+  ],
+  "ex": "Vishing uses phone calls."
+ },
+ {
+  "q": "Which of the following BEST describes smishing?",
+  "correct": [
+   "SMS phishing"
+  ],
+  "wrong": [
+   "Voice phishing",
+   "Email phishing only",
+   "In-person tailgating"
+  ],
+  "ex": "Smishing uses text messages."
+ },
+ {
+  "q": "A student matches phishing variants.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Vishing – phone",
+   "Smishing – text"
+  ],
+  "wrong": [
+   "Whaling – random users",
+   "Spear – mass email",
+   "Vishing – SMS"
+  ],
+  "ex": "Know channel-based variants."
+ },
+ {
+  "q": "Which of the following BEST describes dumpster diving?",
+  "correct": [
+   "Searching discarded items"
+  ],
+  "wrong": [
+   "Watching a user's screen",
+   "Following someone through doors",
+   "Sending fake email messages"
+  ],
+  "ex": "Attackers look for sensitive info in trash."
+ },
+ {
+  "q": "An attacker finds printed network diagrams and passwords in a recycling bin behind the office.\nWhich attack occurred?",
+  "correct": [
+   "Dumpster diving"
+  ],
+  "wrong": [
+   "Shoulder surfing",
+   "Phishing email",
+   "Evil twin AP"
+  ],
+  "ex": "Recovering discarded information is dumpster diving."
+ },
+ {
+  "q": "Which of the following BEST prevents dumpster diving?",
+  "correct": [
+   "Shredding documents"
+  ],
+  "wrong": [
+   "Longer passwords",
+   "More VLANs",
+   "Hidden SSIDs"
+  ],
+  "ex": "Shredding destroys discarded information."
+ },
+ {
+  "q": "Which of the following BEST describes shoulder surfing?",
+  "correct": [
+   "Watching someone's screen"
+  ],
+  "wrong": [
+   "Searching through trash bins",
+   "Following someone through a door",
+   "Sending fake text messages"
+  ],
+  "ex": "Observing someone enter information."
+ },
+ {
+  "q": "Someone on a train watches a user type their VPN password on a laptop.\nWhich attack is this?",
+  "correct": [
+   "Shoulder surfing"
+  ],
+  "wrong": [
+   "Dumpster diving",
+   "Tailgating attempt",
+   "Pharming redirect"
+  ],
+  "ex": "Observing input is shoulder surfing."
+ },
+ {
+  "q": "Which of the following BEST prevents shoulder surfing?",
+  "correct": [
+   "Privacy screen"
+  ],
+  "wrong": [
+   "A cable lock",
+   "A hidden SSID",
+   "DHCP snooping"
+  ],
+  "ex": "Privacy filters limit viewing angles."
+ },
+ {
+  "q": "A manager protects staff working in public places.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "Privacy screens",
+   "Awareness training"
+  ],
+  "wrong": [
+   "Post passwords on screen",
+   "Disable screen lock",
+   "Share laptops"
+  ],
+  "ex": "Physical filters and awareness reduce observation risk."
+ },
+ {
+  "q": "Which of the following BEST describes tailgating?",
+  "correct": [
+   "Following someone in"
+  ],
+  "wrong": [
+   "Watching a user's keyboard",
+   "Searching through trash",
+   "Sending fake emails to staff"
+  ],
+  "ex": "Tailgating bypasses physical access controls."
+ },
+ {
+  "q": "A person carrying boxes asks an employee to hold the secured door open, then enters without a badge.\nWhich attack is this?",
+  "correct": [
+   "Tailgating"
+  ],
+  "wrong": [
+   "Phishing",
+   "Vishing",
+   "Shoulder surfing"
+  ],
+  "ex": "Entering behind someone without authenticating is tailgating."
+ },
+ {
+  "q": "Which of the following BEST prevents tailgating?",
+  "correct": [
+   "Access vestibule"
+  ],
+  "wrong": [
+   "Longer user passwords",
+   "Email spam filters",
+   "A remote access VPN"
+  ],
+  "ex": "Mantraps allow one person at a time."
+ },
+ {
+  "q": "Which of the following describes \"piggybacking\" compared to tailgating?",
+  "correct": [
+   "With consent"
+  ],
+  "wrong": [
+   "Without anyone present",
+   "Through email only",
+   "Through phone calls only"
+  ],
+  "ex": "Piggybacking typically involves the authorized person knowingly allowing entry."
+ },
+ {
+  "q": "A security awareness program covers social engineering.\nWhich topics are appropriate? (Choose two.)",
+  "correct": [
+   "Spot phishing",
+   "Challenge tailgaters"
+  ],
+  "wrong": [
+   "Configuring BGP peers",
+   "Setting VLAN IDs",
+   "Tuning OSPF costs"
+  ],
+  "ex": "Training focuses on human behaviors."
+ },
+ {
+  "q": "A caller claiming to be from the help desk asks a user for their MFA code to \"fix an issue.\"\nWhich attack is this?",
+  "correct": [
+   "Vishing"
+  ],
+  "wrong": [
+   "Smishing",
+   "Dumpster diving",
+   "Tailgating"
+  ],
+  "ex": "Phone-based social engineering is vishing."
+ },
+ {
+  "q": "Which of the following BEST describes pretexting?",
+  "correct": [
+   "Invented scenario"
+  ],
+  "wrong": [
+   "A random mass email",
+   "Physical lock picking",
+   "Network port scanning"
+  ],
+  "ex": "Attackers create a believable story to gain trust."
+ },
+ {
+  "q": "An attacker poses as an auditor and asks the receptionist for the Wi-Fi password.\nWhich technique is used?",
+  "correct": [
+   "The attacker is pretexting by inventing a believable auditor role."
+  ],
+  "wrong": [
+   "The attacker is dumpster diving for the Wi-Fi password.",
+   "The attacker is launching a Smurf attack against the network.",
+   "The attacker is shoulder surfing the receptionist's screen and keyboard."
+  ],
+  "ex": "Impersonation with a cover story is pretexting."
+ },
+ {
+  "q": "Which of the following technical control BEST reduces phishing success?",
+  "correct": [
+   "Email filtering"
+  ],
+  "wrong": [
+   "Longer DHCP leases",
+   "More SSIDs",
+   "Static ARP"
+  ],
+  "ex": "Filters block malicious messages."
+ },
+ {
+  "q": "An email security engineer reduces spoofed sender emails.\nWhich DNS-based records help? (Choose two.)",
+  "correct": [
+   "SPF",
+   "DMARC"
+  ],
+  "wrong": [
+   "PTR only for clients",
+   "CNAME for www",
+   "AAAA for mail"
+  ],
+  "ex": "SPF and DMARC (with DKIM) validate senders."
+ },
+ {
+  "q": "Which of the following BEST describes DKIM?",
+  "correct": [
+   "Email signatures"
+  ],
+  "wrong": [
+   "DNS encryption",
+   "DHCP signing",
+   "VLAN signing"
+  ],
+  "ex": "DKIM signs messages with a domain key."
+ },
+ {
+  "q": "A user clicks a phishing link and enters credentials, but MFA with a hardware key blocks the attacker's login.\nWhich control limited the impact?",
+  "correct": [
+   "Phishing-resistant FIDO2 MFA blocked use of the stolen credentials."
+  ],
+  "wrong": [
+   "A longer password made the stolen credentials useless.",
+   "The email filter removed the phishing message after the click.",
+   "The hidden SSID stopped the attacker from reaching the site."
+  ],
+  "ex": "FIDO2 keys resist credential phishing."
+ },
+ {
+  "q": "Which of the following is MOST likely a red flag in a phishing email?",
+  "correct": [
+   "Urgency and odd links"
+  ],
+  "wrong": [
+   "Correct company domain",
+   "Expected attachment",
+   "Known sender, normal tone"
+  ],
+  "ex": "Pressure and suspicious URLs are common signs."
+ },
+ {
+  "q": "A user receives an SMS saying their package is held and must pay a fee via a link.\nWhich attack is MOST likely?",
+  "correct": [
+   "Smishing"
+  ],
+  "wrong": [
+   "Vishing",
+   "Whaling",
+   "Tailgating"
+  ],
+  "ex": "Text-based phishing is smishing."
+ },
+ {
+  "q": "Which of the following BEST describes a watering hole attack?",
+  "correct": [
+   "Infect visited sites"
+  ],
+  "wrong": [
+   "Flooding a water utility",
+   "Searching trash bins",
+   "Following staff indoors"
+  ],
+  "ex": "Attackers infect websites frequented by targets."
+ },
+ {
+  "q": "A company responds to a reported phishing email.\nWhich actions are BEST? (Choose two.)",
+  "correct": [
+   "Purge from inboxes",
+   "Block sender/URL"
+  ],
+  "wrong": [
+   "Forward it to all staff",
+   "Ignore the user report",
+   "Disable the spam filter"
+  ],
+  "ex": "Contain and block."
+ },
+ {
+  "q": "Employees routinely let delivery drivers into the secure area without badges.\nWhich control BEST addresses this?",
+  "correct": [
+   "Training + vestibule"
+  ],
+  "wrong": [
+   "Longer user passwords",
+   "A stronger email filter",
+   "A remote access VPN"
+  ],
+  "ex": "Awareness and physical controls stop tailgating."
+ },
+ {
+  "q": "Which of the following BEST describes \"impersonation\" in social engineering?",
+  "correct": [
+   "Posing as trusted"
+  ],
+  "wrong": [
+   "Encrypting network traffic",
+   "Flooding web servers",
+   "Changing VLAN assignments"
+  ],
+  "ex": "Attackers pose as staff, vendors, or authorities."
+ },
+ {
+  "q": "A technician in a vendor uniform asks to access the wiring closet without a work order.\nWhich is the BEST response?",
+  "correct": [
+   "Verify the work order with facilities or the vendor before allowing any access."
+  ],
+  "wrong": [
+   "Let the technician in because the uniform looks legitimate.",
+   "Give the technician a key and return to your own work.",
+   "Ask the technician to wait while you prop the closet door open."
+  ],
+  "ex": "Verify identity and authorization."
+ },
+ {
+  "q": "Which of the following is MOST likely found through dumpster diving?",
+  "correct": [
+   "Discarded documents"
+  ],
+  "wrong": [
+   "Encrypted TLS sessions",
+   "Live VPN tunnels",
+   "Signed DNS records"
+  ],
+  "ex": "Trash can contain sensitive papers and media."
+ },
+ {
+  "q": "A manager writes a clean desk policy.\nWhich items does it address? (Choose two.)",
+  "correct": [
+   "Lock away papers",
+   "No password notes"
+  ],
+  "wrong": [
+   "Faster access switches",
+   "More VLANs on the LAN",
+   "DNS server settings"
+  ],
+  "ex": "Clean desk reduces exposure to observation and theft."
+ },
+ {
+  "q": "A visitor photographs a whiteboard showing IP addresses and passwords in a conference room.\nWhich control would have prevented this?",
+  "correct": [
+   "Clean desk policy"
+  ],
+  "wrong": [
+   "Longer DHCP lease times",
+   "A hidden SSID",
+   "Dynamic ARP Inspection"
+  ],
+  "ex": "Sensitive info shouldn't be left visible."
+ },
+ {
+  "q": "Which of the following BEST describes a \"phishing simulation\"?",
+  "correct": [
+   "Test emails for training"
+  ],
+  "wrong": [
+   "Real attack by criminals",
+   "Network flood test",
+   "Cable test"
+  ],
+  "ex": "Organizations send safe test phishing to train users."
+ },
+ {
+  "q": "A company's phishing simulation shows 30% of employees clicked the link.\nWhich is the BEST next step?",
+  "correct": [
+   "Targeted training"
+  ],
+  "wrong": [
+   "Fire all clickers",
+   "Stop simulations",
+   "Disable email"
+  ],
+  "ex": "Use results to improve awareness."
+ },
+ {
+  "q": "Which of the following BEST describes baiting?",
+  "correct": [
+   "Leaving infected USBs"
+  ],
+  "wrong": [
+   "Watching a user's keyboard",
+   "Following people through doors",
+   "Calling the help desk"
+  ],
+  "ex": "Attackers leave tempting media for victims to use."
+ },
+ {
+  "q": "USB drives labeled \"Payroll 2026\" are found in the parking lot.\nWhich is the BEST action?",
+  "correct": [
+   "Turn the drives in to IT security without plugging them into anything."
+  ],
+  "wrong": [
+   "Plug one into a work PC to find out who owns it.",
+   "Plug one into a home PC so the work network stays safe.",
+   "Hand the drives out to the payroll team for them to check."
+  ],
+  "ex": "Unknown media may contain malware."
+ },
+ {
+  "q": "An analyst classifies social engineering attacks.\nWhich are physical techniques? (Choose two.)",
+  "correct": [
+   "Tailgating",
+   "Dumpster diving"
+  ],
+  "wrong": [
+   "Email phishing",
+   "Phone-call vishing",
+   "Text-message smishing"
+  ],
+  "ex": "These require physical presence."
+ },
+ {
+  "q": "Which of the following BEST describes the human element's role in security?",
+  "correct": [
+   "Weakest link"
+  ],
+  "wrong": [
+   "Never a security factor",
+   "Only a physical concern",
+   "Only a technical concern"
+  ],
+  "ex": "People are frequently targeted because they can be manipulated."
+ },
+ {
+  "q": "A help desk resets a user's password based only on a caller knowing the user's name and department.\nWhich control is MISSING?",
+  "correct": [
+   "Identity verification"
+  ],
+  "wrong": [
+   "Port security on switches",
+   "DNSSEC validation",
+   "DHCP snooping"
+  ],
+  "ex": "Help desks must verify identity."
+ },
+ {
+  "q": "Which of the following BEST describes typosquatting in phishing?",
+  "correct": [
+   "Look-alike domains"
+  ],
+  "wrong": [
+   "Encrypted email",
+   "Valid sender domain",
+   "Signed messages"
+  ],
+  "ex": "Misspelled domains trick users."
+ },
+ {
+  "q": "A user reports a suspicious email.\nWhich signs suggest phishing? (Choose two.)",
+  "correct": [
+   "Mismatched link URL",
+   "Unexpected attachment"
+  ],
+  "wrong": [
+   "Known sender, expected file",
+   "Correct signature",
+   "Normal tone"
+  ],
+  "ex": "Hidden URLs and surprise files are warning signs."
+ },
+ {
+  "q": "Attackers call employees claiming to be the bank's fraud department and request account details.\nWhich attack is this?",
+  "correct": [
+   "Vishing"
+  ],
+  "wrong": [
+   "Smishing",
+   "Whaling",
+   "Dumpster diving"
+  ],
+  "ex": "Phone-based fraud is vishing."
+ },
+ {
+  "q": "Which of the following describes \"quid pro quo\" social engineering?",
+  "correct": [
+   "Favor for info"
+  ],
+  "wrong": [
+   "Following through a door",
+   "Watching a keyboard",
+   "Searching through trash"
+  ],
+  "ex": "Attackers trade a favor or gift for information."
+ },
+ {
+  "q": "Which of the following is the BEST overall defense against social engineering?",
+  "correct": [
+   "Ongoing security awareness training, backed by clear reporting procedures."
+  ],
+  "wrong": [
+   "Faster access switches installed in every wiring closet.",
+   "A larger internet circuit from a second provider.",
+   "Longer DHCP lease times for all user devices."
+  ],
+  "ex": "Educated users recognize and resist manipulation."
+ }
+]

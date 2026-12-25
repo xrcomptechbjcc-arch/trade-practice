@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a tabletop exercise?",
+  "correct": [
+   "Participants talk through a disaster scenario without touching live systems."
+  ],
+  "wrong": [
+   "The team performs a full failover of all production systems.",
+   "The team restores every server from tape to prove the backups.",
+   "The team shuts down the primary data center for a full day."
+  ],
+  "ex": "Participants talk through a scenario without touching systems."
+ },
+ {
+  "q": "Which of the following statements BEST describes a validation test of a DR plan?",
+  "correct": [
+   "The team performs hands-on recovery steps to prove systems can be restored."
+  ],
+  "wrong": [
+   "The team meets in a conference room to read the plan aloud.",
+   "The team surveys staff for opinions about the DR plan.",
+   "The team updates the contact list in the plan document."
+  ],
+  "ex": "Validation tests confirm procedures actually work."
+ },
+ {
+  "q": "Department heads meet in a conference room and talk through how they would respond to a ransomware attack, step by step.\nWhich type of test is this?",
+  "correct": [
+   "A tabletop exercise"
+  ],
+  "wrong": [
+   "A full interruption",
+   "A parallel test",
+   "A validation test"
+  ],
+  "ex": "A discussion-only scenario is a tabletop."
+ },
+ {
+  "q": "The IT team restores the payroll database from backup to an isolated server and verifies records are correct.\nWhich type of test is this?",
+  "correct": [
+   "A validation test"
+  ],
+  "wrong": [
+   "A tabletop discussion",
+   "A plan document review",
+   "A contact list check"
+  ],
+  "ex": "Hands-on restoration validates the process."
+ },
+ {
+  "q": "A manager compares DR tests.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Tabletop is discussion",
+   "Validation is hands-on"
+  ],
+  "wrong": [
+   "Tabletop restores live data",
+   "Validation is only a meeting",
+   "Neither tests the DR plan"
+  ],
+  "ex": "Tabletops talk; validation tests do."
+ },
+ {
+  "q": "Which of the following is the LEAST disruptive type of DR test?",
+  "correct": [
+   "A tabletop exercise"
+  ],
+  "wrong": [
+   "A full interruption",
+   "A live failover",
+   "A parallel cutover"
+  ],
+  "ex": "Tabletops don't affect systems."
+ },
+ {
+  "q": "Which of the following DR tests carries the GREATEST risk to production?",
+  "correct": [
+   "Full interruption test"
+  ],
+  "wrong": [
+   "Tabletop discussion exercise",
+   "Checklist review of the plan",
+   "Structured plan walkthrough"
+  ],
+  "ex": "Shutting down production to test DR is risky."
+ },
+ {
+  "q": "A company runs DR systems alongside production with real data, without shutting production down.\nWhich test type is this?",
+  "correct": [
+   "A parallel test"
+  ],
+  "wrong": [
+   "A tabletop",
+   "A full interruption",
+   "A checklist review"
+  ],
+  "ex": "Parallel tests run DR in tandem with production."
+ },
+ {
+  "q": "Which of the following is the PRIMARY purpose of DR testing?",
+  "correct": [
+   "Testing finds gaps and errors in the plan before a real disaster."
+  ],
+  "wrong": [
+   "Testing increases the organization's bandwidth costs.",
+   "Testing replaces all hardware at the DR site each year.",
+   "Testing removes the need to keep any backups."
+  ],
+  "ex": "Testing reveals weaknesses before a real disaster."
+ },
+ {
+  "q": "During a tabletop exercise, the team realizes nobody knows who can authorize a failover to the DR site.\nWhich is the BEST next step?",
+  "correct": [
+   "Update plan with roles"
+  ],
+  "wrong": [
+   "Ignore the gap found",
+   "Cancel future exercises",
+   "Fail over right now"
+  ],
+  "ex": "Fix gaps identified by testing."
+ },
+ {
+  "q": "Which of the following should be produced after a DR test?",
+  "correct": [
+   "An after-action report"
+  ],
+  "wrong": [
+   "A VLAN plan",
+   "A heat map",
+   "An SSID list"
+  ],
+  "ex": "Reports capture results and improvements."
+ },
+ {
+  "q": "A backup job reports \"success\" every night, but no one has ever restored from it.\nWhich is the GREATEST risk?",
+  "correct": [
+   "Backups may be unusable"
+  ],
+  "wrong": [
+   "Backups run too fast",
+   "Backups are too small",
+   "Backups are too frequent"
+  ],
+  "ex": "Untested backups may fail when needed."
+ },
+ {
+  "q": "A team plans a validation test.\nWhich activities are appropriate? (Choose two.)",
+  "correct": [
+   "Restore backups to test",
+   "Measure recovery time"
+  ],
+  "wrong": [
+   "Only read the plan aloud",
+   "Delete production data",
+   "Skip documentation"
+  ],
+  "ex": "Restore and time the process."
+ },
+ {
+  "q": "Which of the following is MOST likely compared during a validation test?",
+  "correct": [
+   "Actual vs. target RTO"
+  ],
+  "wrong": [
+   "Actual vs. target MTBF",
+   "Number of VLANs restored",
+   "Count of SSIDs at DR site"
+  ],
+  "ex": "Measure results against targets."
+ },
+ {
+  "q": "A DR test restores systems in 10 hours, but the RTO is 4 hours.\nWhich statement is TRUE?",
+  "correct": [
+   "The RTO was not met, so the recovery process must improve."
+  ],
+  "wrong": [
+   "The RTO was met, so no action is needed after the test.",
+   "The RPO was met, so the RTO result can be ignored.",
+   "The test failed only because the RTO is set too high."
+  ],
+  "ex": "Results show the plan doesn't meet targets."
+ },
+ {
+  "q": "Which of the following statements BEST describes a checklist (read-through) test?",
+  "correct": [
+   "Team members review the plan documents to confirm they are accurate."
+  ],
+  "wrong": [
+   "The team performs a live failover of production systems.",
+   "The team shuts down the full site for an entire day.",
+   "The team restores every server from backup tapes."
+  ],
+  "ex": "Participants review the plan for completeness."
+ },
+ {
+  "q": "Each department reviews its section of the DR plan to confirm contact details and steps are current.\nWhich test type is this?",
+  "correct": [
+   "Checklist review"
+  ],
+  "wrong": [
+   "Full interruption",
+   "Parallel test",
+   "Live failover"
+  ],
+  "ex": "Document review is a checklist test."
+ },
+ {
+  "q": "A manager schedules DR testing.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Test regularly",
+   "Update plan after tests"
+  ],
+  "wrong": [
+   "Test once when plan is written",
+   "Hide test results from managers",
+   "Skip testing after major changes"
+  ],
+  "ex": "Regular testing and updates keep plans current."
+ },
+ {
+  "q": "Which of the following is MOST likely to trigger a new DR test?",
+  "correct": [
+   "A major infrastructure change"
+  ],
+  "wrong": [
+   "A new help desk queue",
+   "New desk phones",
+   "A new SSID name"
+  ],
+  "ex": "Significant changes require revalidation."
+ },
+ {
+  "q": "The company moved its data center to a new cloud provider last month.\nWhich DR action is BEST?",
+  "correct": [
+   "Retest the DR plan"
+  ],
+  "wrong": [
+   "Keep the old test results",
+   "Cancel DR testing",
+   "Delete the DR plan"
+  ],
+  "ex": "Changes may invalidate prior tests."
+ },
+ {
+  "q": "Which of the following roles is MOST important to include in a tabletop exercise?",
+  "correct": [
+   "Key decision makers"
+  ],
+  "wrong": [
+   "Only newly hired interns",
+   "Only outside vendors",
+   "Only the help desk staff"
+  ],
+  "ex": "Decision makers must practice their roles."
+ },
+ {
+  "q": "During a tabletop, the facilitator announces \"the primary ISP is also down\" midway through.\nWhich purpose does this serve?",
+  "correct": [
+   "Test adaptability"
+  ],
+  "wrong": [
+   "End the exercise early",
+   "Skip the next steps",
+   "Reduce participation"
+  ],
+  "ex": "Injects test how teams handle changing conditions."
+ },
+ {
+  "q": "Which of the following is a benefit of tabletop exercises?",
+  "correct": [
+   "Low cost, no downtime"
+  ],
+  "wrong": [
+   "Proves systems restore fully",
+   "Tests hardware failover live",
+   "Measures the actual RTO"
+  ],
+  "ex": "Tabletops are cheap and safe."
+ },
+ {
+  "q": "Which of the following is a limitation of tabletop exercises?",
+  "correct": [
+   "They do not prove that systems can actually be recovered."
+  ],
+  "wrong": [
+   "They cause outages in the production environment.",
+   "They require a full shutdown of the primary site.",
+   "They destroy backup data during the exercise."
+  ],
+  "ex": "Discussion can't confirm systems actually work."
+ },
+ {
+  "q": "An auditor reviews DR testing evidence.\nWhich items demonstrate testing occurred? (Choose two.)",
+  "correct": [
+   "Test reports",
+   "Restore logs"
+  ],
+  "wrong": [
+   "Rack photos only",
+   "SSID inventory",
+   "Purchase orders"
+  ],
+  "ex": "Reports and logs prove tests happened."
+ },
+ {
+  "q": "After a validation test, the team found DNS changes took 2 hours to propagate.\nWhich improvement is BEST?",
+  "correct": [
+   "Lower the DNS TTL before failover"
+  ],
+  "wrong": [
+   "Raise the TTL to one week",
+   "Disable DNS entirely",
+   "Add more DNS records"
+  ],
+  "ex": "Lower TTLs speed DNS changes."
+ },
+ {
+  "q": "Which of the following describes \"lessons learned\" after a test?",
+  "correct": [
+   "Documented improvements"
+  ],
+  "wrong": [
+   "Erased test results",
+   "Blame assigned",
+   "Skipped reviews"
+  ],
+  "ex": "Lessons learned guide plan updates."
+ },
+ {
+  "q": "A team tests failover to the DR site every quarter, but never tests failback.\nWhich risk remains?",
+  "correct": [
+   "Return may fail"
+  ],
+  "wrong": [
+   "Failover is faster",
+   "No risk at all",
+   "RPO improves"
+  ],
+  "ex": "Failback should also be tested."
+ },
+ {
+  "q": "Which of the following statements BEST describes a simulation test?",
+  "correct": [
+   "Teams respond to a realistic mock scenario without disrupting production."
+  ],
+  "wrong": [
+   "Production systems are shut down to force a real failover.",
+   "A vendor manual is read aloud to the response team.",
+   "New hardware is installed at the DR site for the test."
+  ],
+  "ex": "Simulations practice responses in a controlled environment."
+ },
+ {
+  "q": "A DR coordinator designs a tabletop exercise.\nWhich elements should be included? (Choose two.)",
+  "correct": [
+   "Realistic scenario",
+   "Defined objectives"
+  ],
+  "wrong": [
+   "No facilitator for the session",
+   "No participants from business",
+   "No follow-up after the session"
+  ],
+  "ex": "Clear scenarios and goals make exercises useful."
+ },
+ {
+  "q": "A backup restore test fails because the encryption key for the backups cannot be found.\nWhich is the BEST improvement?",
+  "correct": [
+   "Secure key escrow"
+  ],
+  "wrong": [
+   "Disable encryption",
+   "Skip restores",
+   "Store keys on backup tape"
+  ],
+  "ex": "Keys must be safely stored and retrievable."
+ },
+ {
+  "q": "Which of the following is MOST likely to be verified in a backup validation test?",
+  "correct": [
+   "Data integrity"
+  ],
+  "wrong": [
+   "Switch port speeds",
+   "SSID count",
+   "Cable colors"
+  ],
+  "ex": "Restored data must be complete and correct."
+ },
+ {
+  "q": "An organization tests DR once and then never again for five years.\nWhich problem is MOST likely?",
+  "correct": [
+   "The plan is outdated"
+  ],
+  "wrong": [
+   "The plan is current",
+   "The plan is too short",
+   "The plan is too long"
+  ],
+  "ex": "Systems change and plans drift."
+ },
+ {
+  "q": "Which of the following statements BEST describes a full interruption test?",
+  "correct": [
+   "Production is actually shut down so operations run entirely from the DR site."
+  ],
+  "wrong": [
+   "The team discusses the plan in a meeting without touching systems.",
+   "Each department reviews its section of the plan documents.",
+   "A single file is restored from backup to a test server."
+  ],
+  "ex": "Production is stopped and DR takes over."
+ },
+ {
+  "q": "A company chooses DR test types by risk.\nWhich are LOW risk? (Choose two.)",
+  "correct": [
+   "Tabletop",
+   "Checklist review"
+  ],
+  "wrong": [
+   "Full interruption",
+   "Live cutover",
+   "Production shutdown"
+  ],
+  "ex": "Discussion and review don't affect production."
+ },
+ {
+  "q": "Management wants proof that the hot site can actually take over, but doesn't want to stop production.\nWhich test is BEST?",
+  "correct": [
+   "Parallel test"
+  ],
+  "wrong": [
+   "Full interruption",
+   "Tabletop only",
+   "No test"
+  ],
+  "ex": "Parallel tests prove DR without shutting production."
+ },
+ {
+  "q": "Which of the following is MOST likely the outcome of skipping DR tests?",
+  "correct": [
+   "The organization will not know whether it can actually recover."
+  ],
+  "wrong": [
+   "Recovery is guaranteed to be fast when a disaster occurs.",
+   "The RPO becomes lower without any extra backups.",
+   "Uptime improves because no tests interrupt production."
+  ],
+  "ex": "Without testing, recovery is uncertain."
+ },
+ {
+  "q": "A tabletop reveals the call tree has phone numbers for employees who left last year.\nWhich is the BEST action?",
+  "correct": [
+   "Update contact list"
+  ],
+  "wrong": [
+   "Keep old numbers",
+   "Cancel the call tree",
+   "Ignore the gap"
+  ],
+  "ex": "Keep contacts current."
+ },
+ {
+  "q": "Which of the following is MOST important to record during a validation test?",
+  "correct": [
+   "Timestamps of steps"
+  ],
+  "wrong": [
+   "Names of site SSIDs",
+   "Weather during the test",
+   "Desk locations of staff"
+  ],
+  "ex": "Times show whether RTO is met."
+ },
+ {
+  "q": "A team finishes a DR validation test.\nWhich follow-up actions are BEST? (Choose two.)",
+  "correct": [
+   "Fix identified gaps",
+   "Schedule retest"
+  ],
+  "wrong": [
+   "Delete the test report",
+   "Hide failures from management",
+   "Ignore the test results"
+  ],
+  "ex": "Remediate and retest."
+ },
+ {
+  "q": "A validation test confirms systems restore but users can't reach them due to firewall rules at the DR site.\nWhich is the BEST fix?",
+  "correct": [
+   "Sync the firewall rules"
+  ],
+  "wrong": [
+   "Disable DR firewalls",
+   "Remove the DR site",
+   "Skip DNS updates"
+  ],
+  "ex": "DR network rules must match production needs."
+ },
+ {
+  "q": "Which of the following describes an \"inject\" in a tabletop exercise?",
+  "correct": [
+   "A new scenario event"
+  ],
+  "wrong": [
+   "A patch cable change",
+   "A firmware update",
+   "A DHCP renewal"
+  ],
+  "ex": "Injects add developments to the scenario."
+ },
+ {
+  "q": "An organization wants to train new staff on incident roles without risk to systems.\nWhich activity is BEST?",
+  "correct": [
+   "A tabletop exercise"
+  ],
+  "wrong": [
+   "Full interruption",
+   "Production failover",
+   "Live outage"
+  ],
+  "ex": "Tabletops are safe training tools."
+ },
+ {
+  "q": "Which of the following is MOST likely a goal of validation testing?",
+  "correct": [
+   "Confirm procedures work"
+  ],
+  "wrong": [
+   "Choose SSID names",
+   "Select rack vendors",
+   "Pick cable colors"
+  ],
+  "ex": "Validation proves the plan works."
+ },
+ {
+  "q": "A company tests backups.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Periodic test restores",
+   "Verify data integrity"
+  ],
+  "wrong": [
+   "Trust the job status only",
+   "Never perform restores",
+   "Delete data after backup"
+  ],
+  "ex": "Restoring proves backups are usable."
+ },
+ {
+  "q": "Auditors require annual proof that DR objectives can be met.\nWhich evidence is BEST?",
+  "correct": [
+   "Validation test results"
+  ],
+  "wrong": [
+   "A tabletop sign-in sheet",
+   "Vendor marketing brochures",
+   "Verbal assurances from staff"
+  ],
+  "ex": "Validation results show targets were met."
+ },
+ {
+  "q": "Which of the following describes a walkthrough test?",
+  "correct": [
+   "A step-by-step review"
+  ],
+  "wrong": [
+   "A production shutdown",
+   "A data deletion drill",
+   "A hardware swap"
+  ],
+  "ex": "Teams walk through procedures together."
+ },
+ {
+  "q": "A DR plan calls for staff to work from the DR site, but a test shows badges don't work there.\nWhich is the BEST fix?",
+  "correct": [
+   "Provision DR site access"
+  ],
+  "wrong": [
+   "Cancel the DR lease",
+   "Ignore the gap",
+   "Delay the test"
+  ],
+  "ex": "Physical access must be arranged ahead."
+ },
+ {
+  "q": "Which of the following is MOST likely to improve after regular DR tests?",
+  "correct": [
+   "Staff readiness"
+  ],
+  "wrong": [
+   "Patch cable length",
+   "Number of SSIDs",
+   "Rack unit capacity"
+  ],
+  "ex": "Practice improves response."
+ },
+ {
+  "q": "An IT director asks how often DR plans should be tested.\nWhich is the BEST answer?",
+  "correct": [
+   "Regularly, after changes"
+  ],
+  "wrong": [
+   "Never, once it's written",
+   "Only after real disasters",
+   "Once every ten years"
+  ],
+  "ex": "Ongoing testing keeps plans valid."
+ }
+]

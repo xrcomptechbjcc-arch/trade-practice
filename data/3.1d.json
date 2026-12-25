@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a baseline (golden) configuration?",
+  "correct": [
+   "It is an approved, standard configuration that devices should match."
+  ],
+  "wrong": [
+   "It is the last configuration that someone happened to type in.",
+   "It is a configuration copied from an internet forum post.",
+   "It is the factory default configuration on a new device."
+  ],
+  "ex": "A golden configuration is the approved template for devices."
+ },
+ {
+  "q": "Which of the following BEST describes the production configuration?",
+  "correct": [
+   "The running config"
+  ],
+  "wrong": [
+   "A lab-only config",
+   "A draft config",
+   "A factory default"
+  ],
+  "ex": "The production config is what is live on the device."
+ },
+ {
+  "q": "A switch fails and must be replaced. The admin wants the new switch to match the old one exactly.\nWhich item is MOST important?",
+  "correct": [
+   "A configuration backup"
+  ],
+  "wrong": [
+   "The original box",
+   "The warranty card",
+   "The serial label"
+  ],
+  "ex": "A backup config restores settings quickly."
+ },
+ {
+  "q": "A company wants every new access switch deployed with the same security settings, SNMP settings, and banners.\nWhich is BEST?",
+  "correct": [
+   "A golden configuration"
+  ],
+  "wrong": [
+   "Each admin's own template",
+   "Factory defaults",
+   "Random settings"
+  ],
+  "ex": "A golden config standardizes deployments."
+ },
+ {
+  "q": "A network team defines configuration management practices.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Scheduled config backups",
+   "Version control of configs"
+  ],
+  "wrong": [
+   "Keep configs only in memory",
+   "Let each admin use own style",
+   "Never compare to a baseline"
+  ],
+  "ex": "Regular backups and versioning support recovery and auditing."
+ },
+ {
+  "q": "Which of the following is the PRIMARY benefit of comparing a device config to its baseline?",
+  "correct": [
+   "Detect drift"
+  ],
+  "wrong": [
+   "Increase port speed",
+   "Reduce power draw",
+   "Improve Wi-Fi coverage"
+  ],
+  "ex": "Comparison shows unauthorized or accidental changes."
+ },
+ {
+  "q": "A monitoring tool alerts that a router's running config no longer matches the approved baseline.\nWhich is the BEST next step?",
+  "correct": [
+   "Investigate the change"
+  ],
+  "wrong": [
+   "Ignore the alert",
+   "Reboot the router",
+   "Delete the baseline"
+  ],
+  "ex": "Determine whether the change was authorized."
+ },
+ {
+  "q": "On a Cisco device, which of the following commands saves the running config to startup?",
+  "correct": [
+   "copy running-config startup-config"
+  ],
+  "wrong": [
+   "show running-config interface brief",
+   "erase startup-config now",
+   "reload in 10 minutes"
+  ],
+  "ex": "Copying running to startup makes changes persist after reboot."
+ },
+ {
+  "q": "A technician configures a switch, then it reboots after a power loss and all changes are gone.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Config not saved"
+  ],
+  "wrong": [
+   "The SSID was renamed",
+   "DHCP leases expired",
+   "The NTP server failed"
+  ],
+  "ex": "Unsaved running configs are lost on reboot."
+ },
+ {
+  "q": "Which of the following statements BEST describes the startup configuration?",
+  "correct": [
+   "It is stored in nonvolatile memory and loaded when the device boots."
+  ],
+  "wrong": [
+   "It exists only in RAM and is lost when the device reboots.",
+   "It is stored on the vendor's website for each customer.",
+   "It is used only for the device's wireless interfaces."
+  ],
+  "ex": "Startup config is stored in NVRAM and loaded at boot."
+ },
+ {
+  "q": "Which of the following statements BEST describes the running configuration?",
+  "correct": [
+   "It is the active configuration currently in RAM that the device is using."
+  ],
+  "wrong": [
+   "It is a configuration that loads only from a USB drive.",
+   "It is a configuration that is stored on a TFTP server.",
+   "It is the configuration that is saved for the next boot."
+  ],
+  "ex": "Running config is the live config in memory."
+ },
+ {
+  "q": "A technician compares running and startup configs.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Running is in RAM",
+   "Startup loads at boot"
+  ],
+  "wrong": [
+   "Startup is lost on reboot",
+   "Running is stored in NVRAM",
+   "Both always match automatically"
+  ],
+  "ex": "Running is live; startup persists."
+ },
+ {
+  "q": "An engineer makes a risky change and wants a quick way to undo it if the device becomes unreachable.\nWhich practice is BEST?",
+  "correct": [
+   "A rollback timer"
+  ],
+  "wrong": [
+   "Save to startup now",
+   "Erase the backup",
+   "Disable all logging"
+  ],
+  "ex": "A timed reload or rollback restores the saved config if access is lost."
+ },
+ {
+  "q": "Which of the following protocols is commonly used to copy configuration backups to a server securely?",
+  "correct": [
+   "SCP/SFTP"
+  ],
+  "wrong": [
+   "Telnet sessions",
+   "TFTP transfers",
+   "HTTP uploads"
+  ],
+  "ex": "SCP and SFTP encrypt transfers."
+ },
+ {
+  "q": "An audit finds router configs backed up via TFTP across the WAN.\nWhich is the GREATEST concern?",
+  "correct": [
+   "Unencrypted transfer"
+  ],
+  "wrong": [
+   "Too many backups",
+   "Small file sizes",
+   "Slow transfers"
+  ],
+  "ex": "TFTP sends data in cleartext with no authentication."
+ },
+ {
+  "q": "Which of the following is MOST likely stored in configuration backups and must be protected?",
+  "correct": [
+   "Passwords/keys"
+  ],
+  "wrong": [
+   "Rack unit numbers",
+   "Cable color codes",
+   "Floor numbers"
+  ],
+  "ex": "Configs contain secrets such as SNMP communities and keys."
+ },
+ {
+  "q": "An admin secures config backups.\nWhich controls are BEST? (Choose two.)",
+  "correct": [
+   "Encrypt backups",
+   "Restrict access"
+  ],
+  "wrong": [
+   "Post them on a shared wiki",
+   "Email them to all staff",
+   "Store them on a USB in a drawer"
+  ],
+  "ex": "Backups contain sensitive data."
+ },
+ {
+  "q": "An admin needs to see who changed an ACL last week and what the previous version was.\nWhich tool is BEST?",
+  "correct": [
+   "Config versioning"
+  ],
+  "wrong": [
+   "Wireless survey tool",
+   "Cable certifier",
+   "PDU meter"
+  ],
+  "ex": "Version-controlled configs show diffs and authors."
+ },
+ {
+  "q": "Which of the following BEST defines configuration drift on network devices?",
+  "correct": [
+   "Drift from baseline"
+  ],
+  "wrong": [
+   "Fiber light dispersion",
+   "Clock skew between devices",
+   "DHCP lease aging"
+  ],
+  "ex": "Drift is when configs diverge from the standard."
+ },
+ {
+  "q": "Several branch switches have different SNMP communities even though policy requires one standard.\nWhich is the BEST fix?",
+  "correct": [
+   "Reapply golden config"
+  ],
+  "wrong": [
+   "Add more SNMP managers",
+   "Disable logging",
+   "Rename the switches"
+  ],
+  "ex": "Restoring the baseline removes drift."
+ },
+ {
+  "q": "Which of the following describes automation tools like Ansible for network configuration?",
+  "correct": [
+   "Consistent deployment"
+  ],
+  "wrong": [
+   "Copper cable testing",
+   "RF coverage mapping",
+   "PDU monitoring"
+  ],
+  "ex": "Automation pushes standardized configs at scale."
+ },
+ {
+  "q": "A company has 400 switches and needs to update NTP servers on all of them.\nWhich approach is BEST?",
+  "correct": [
+   "Automation with templates"
+  ],
+  "wrong": [
+   "Log in to each by hand",
+   "Ask users to do it",
+   "Reboot every switch"
+  ],
+  "ex": "Automation applies changes consistently."
+ },
+ {
+  "q": "A team implements configuration management.\nWhich benefits result? (Choose two.)",
+  "correct": [
+   "Faster recovery",
+   "Consistent settings"
+  ],
+  "wrong": [
+   "More configuration drift",
+   "Fewer backups available",
+   "Undocumented changes"
+  ],
+  "ex": "Config management speeds restore and keeps devices uniform."
+ },
+ {
+  "q": "Which of the following should be done after an approved config change?",
+  "correct": [
+   "Update the baseline"
+  ],
+  "wrong": [
+   "Delete old backups",
+   "Disable change logs",
+   "Reset to factory"
+  ],
+  "ex": "The baseline should reflect approved changes."
+ },
+ {
+  "q": "An approved change adds a VLAN to all switches, but the golden config is not updated.\nWhich problem will MOST likely occur?",
+  "correct": [
+   "New switches miss VLAN"
+  ],
+  "wrong": [
+   "Switches forward frames faster",
+   "The PoE budget increases",
+   "Existing SSIDs disappear"
+  ],
+  "ex": "Future deployments from an outdated baseline lack the change."
+ },
+ {
+  "q": "Which of the following statements BEST describes config backup frequency?",
+  "correct": [
+   "It is how often device configurations are saved to a backup system."
+  ],
+  "wrong": [
+   "It is how fast switch ports negotiate their link speed.",
+   "It is how long DHCP leases last before they must renew.",
+   "It is how often access points change their channels."
+  ],
+  "ex": "Frequency determines potential loss of changes."
+ },
+ {
+  "q": "A router failed, and the last config backup was six months old. Many recent changes were lost.\nWhich is the BEST improvement?",
+  "correct": [
+   "Automated daily backups"
+  ],
+  "wrong": [
+   "Fewer backups",
+   "Manual yearly backups",
+   "No backups"
+  ],
+  "ex": "Frequent automated backups reduce loss."
+ },
+ {
+  "q": "Which of the following statements BEST describes a configuration template?",
+  "correct": [
+   "It is a reusable configuration pattern with variables for each device."
+  ],
+  "wrong": [
+   "It is a signed firmware image that is loaded at boot.",
+   "It is a rack elevation drawing that shows device positions.",
+   "It is an SLA document that lists uptime commitments."
+  ],
+  "ex": "Templates fill in site-specific values on a standard pattern."
+ },
+ {
+  "q": "An engineer builds a golden config for access switches.\nWhich items belong in it? (Choose two.)",
+  "correct": [
+   "AAA settings",
+   "Logging/NTP servers"
+  ],
+  "wrong": [
+   "Users' home addresses",
+   "The engineer's notes to self",
+   "Old unused VLAN passwords"
+  ],
+  "ex": "Standard security and services settings go in the baseline."
+ },
+ {
+  "q": "After a firmware upgrade, a switch boots with default settings.\nWhich is the BEST recovery step?",
+  "correct": [
+   "Restore the backup config"
+  ],
+  "wrong": [
+   "Rebuild it from memory",
+   "Use factory defaults",
+   "Copy a random config"
+  ],
+  "ex": "Restore from the saved backup."
+ },
+ {
+  "q": "Which of the following is a benefit of storing configs in a version control system?",
+  "correct": [
+   "Change history"
+  ],
+  "wrong": [
+   "Faster port speeds",
+   "More PoE power",
+   "Stronger Wi-Fi"
+  ],
+  "ex": "Version control tracks changes over time."
+ },
+ {
+  "q": "A misconfiguration was introduced, but nobody knows which line changed.\nWhich practice would MOST quickly identify it?",
+  "correct": [
+   "Diff against backup"
+  ],
+  "wrong": [
+   "Reboot the router",
+   "Erase the config",
+   "Call every admin"
+  ],
+  "ex": "Diffing configs reveals exact changes."
+ },
+ {
+  "q": "Which of the following BEST describes \"production\" in config management?",
+  "correct": [
+   "Live environment"
+  ],
+  "wrong": [
+   "Testing lab only",
+   "Vendor warehouse",
+   "Training network"
+  ],
+  "ex": "Production is the live network used by the business."
+ },
+ {
+  "q": "An engineer wants to test a new QoS config before deploying it to live routers.\nWhere should it be tested FIRST?",
+  "correct": [
+   "Lab or staging"
+  ],
+  "wrong": [
+   "Production core",
+   "A customer site",
+   "The help desk"
+  ],
+  "ex": "Test outside production first."
+ },
+ {
+  "q": "A manager reviews config management.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Baselines show intent",
+   "Backups enable restore"
+  ],
+  "wrong": [
+   "Baselines are never updated after",
+   "Backups make drift much worse",
+   "Production always equals the lab"
+  ],
+  "ex": "Baselines define the standard; backups allow recovery."
+ },
+ {
+  "q": "Which of the following commands on many network devices displays the active configuration?",
+  "correct": [
+   "show running-config"
+  ],
+  "wrong": [
+   "show startup-history",
+   "erase running-config",
+   "copy flash tftp"
+  ],
+  "ex": "show running-config displays the live config."
+ },
+ {
+  "q": "A technician wants to compare what will load at boot with what is currently active.\nWhich comparison is BEST?",
+  "correct": [
+   "Running vs startup"
+  ],
+  "wrong": [
+   "Startup vs firmware",
+   "Running vs ARP table",
+   "Startup vs MAC table"
+  ],
+  "ex": "Differences show unsaved changes."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause config drift?",
+  "correct": [
+   "Undocumented manual edits"
+  ],
+  "wrong": [
+   "Scheduled automated backups",
+   "Golden configuration templates",
+   "Formal change approvals"
+  ],
+  "ex": "Ad hoc changes cause drift."
+ },
+ {
+  "q": "An admin wants alerts whenever any production config changes.\nWhich is BEST?",
+  "correct": [
+   "Config change monitoring"
+  ],
+  "wrong": [
+   "A heat map survey",
+   "A cable certifier",
+   "An SLA review"
+  ],
+  "ex": "Config monitoring detects changes."
+ },
+ {
+  "q": "A team stores device configs off-box.\nWhich locations are appropriate? (Choose two.)",
+  "correct": [
+   "Secured config server",
+   "Encrypted repository"
+  ],
+  "wrong": [
+   "Public anonymous file share",
+   "Personal webmail account",
+   "Unlocked shared laptop"
+  ],
+  "ex": "Store backups securely."
+ },
+ {
+  "q": "Which of the following statements BEST describes a configuration item (CI)?",
+  "correct": [
+   "A CI is any managed component whose configuration is tracked in a CMDB."
+  ],
+  "wrong": [
+   "A CI is a user complaint ticket opened with the help desk.",
+   "A CI is an unlabeled patch cord found in a wiring closet.",
+   "A CI is a Wi-Fi signal reading taken during a survey."
+  ],
+  "ex": "CIs are managed items recorded in a CMDB."
+ },
+ {
+  "q": "An organization wants a database of devices, configs, and relationships.\nWhich is BEST?",
+  "correct": [
+   "CMDB"
+  ],
+  "wrong": [
+   "Heat map",
+   "SLA",
+   "Cable map"
+  ],
+  "ex": "A configuration management database tracks CIs."
+ },
+ {
+  "q": "Which of the following is MOST likely the reason to keep multiple config backup versions?",
+  "correct": [
+   "Roll back further"
+  ],
+  "wrong": [
+   "Save disk space",
+   "Speed up devices",
+   "Reduce logging"
+  ],
+  "ex": "Multiple versions allow choosing a known-good point."
+ },
+ {
+  "q": "The latest backup contains the same error that caused an outage.\nWhich is the BEST option?",
+  "correct": [
+   "Restore an older version"
+  ],
+  "wrong": [
+   "Restore the latest again",
+   "Delete all backups",
+   "Reboot repeatedly"
+  ],
+  "ex": "Use an earlier known-good version."
+ },
+ {
+  "q": "An engineer deploys a new branch router.\nWhich steps align with config management? (Choose two.)",
+  "correct": [
+   "Apply golden config",
+   "Back up after deploy"
+  ],
+  "wrong": [
+   "Skip documentation",
+   "Use random passwords on paper",
+   "Leave default creds"
+  ],
+  "ex": "Start from the baseline and capture a backup."
+ },
+ {
+  "q": "Which of the following statements BEST describes hardening in a baseline config?",
+  "correct": [
+   "Insecure defaults are disabled and secure settings are applied to every device."
+  ],
+  "wrong": [
+   "The maximum allowed cable length is increased on every port.",
+   "More SSIDs are added to the access points for each group.",
+   "Factory default passwords are kept so support can log in."
+  ],
+  "ex": "Baselines often include hardening settings."
+ },
+ {
+  "q": "An audit finds Telnet enabled on several switches, but the baseline requires SSH only.\nWhich is the BEST action?",
+  "correct": [
+   "Remediate to baseline"
+  ],
+  "wrong": [
+   "Update baseline to Telnet",
+   "Ignore the finding",
+   "Disable SSH"
+  ],
+  "ex": "Bring devices back into compliance."
+ },
+ {
+  "q": "Which of the following BEST describes a configuration compliance report?",
+  "correct": [
+   "Baseline match results"
+  ],
+  "wrong": [
+   "A rack power report",
+   "Heat map survey results",
+   "A cable test report"
+  ],
+  "ex": "Compliance reports show devices meeting the baseline."
+ },
+ {
+  "q": "Two admins edit the same router config at the same time and overwrite each other's work.\nWhich practice BEST prevents this?",
+  "correct": [
+   "Change control/locking"
+  ],
+  "wrong": [
+   "Add more admins",
+   "Disable config backups",
+   "Share one admin login"
+  ],
+  "ex": "Coordinated change control prevents conflicts."
+ },
+ {
+  "q": "A technician must restore a failed core switch quickly.\nWhich items are needed? (Choose two.)",
+  "correct": [
+   "Latest config backup",
+   "Matching OS version"
+  ],
+  "wrong": [
+   "A wireless heat map of the floor",
+   "The original packing materials",
+   "The vendor's EOL announcement"
+  ],
+  "ex": "Matching firmware and the backup config restore the device."
+ }
+]

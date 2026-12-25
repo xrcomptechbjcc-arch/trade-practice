@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following is the PRIMARY purpose of security cameras in a data center?",
+  "correct": [
+   "To monitor activity and deter intruders from entering"
+  ],
+  "wrong": [
+   "To encrypt the network traffic leaving the room",
+   "To assign IP addresses to the servers in the racks",
+   "To cool the server racks when temperatures rise"
+  ],
+  "ex": "Cameras deter intruders and record evidence."
+ },
+ {
+  "q": "Which of the following physical controls prevents unauthorized people from entering a wiring closet?",
+  "correct": [
+   "Door lock"
+  ],
+  "wrong": [
+   "Network firewall rule",
+   "Antivirus software",
+   "VLAN segmentation"
+  ],
+  "ex": "Locks restrict physical access."
+ },
+ {
+  "q": "Equipment was removed from an IDF overnight, and no one knows who entered.\nWhich control would BEST identify the person next time?",
+  "correct": [
+   "Camera with recording"
+  ],
+  "wrong": [
+   "Longer Wi-Fi password",
+   "Additional VLANs",
+   "Shorter DHCP leases"
+  ],
+  "ex": "Recorded video provides evidence."
+ },
+ {
+  "q": "A manager improves physical security for an MDF.\nWhich controls are BEST? (Choose two.)",
+  "correct": [
+   "Badge-access lock",
+   "Security camera"
+  ],
+  "wrong": [
+   "Stronger SSID name",
+   "Larger DHCP scope",
+   "More syslog servers"
+  ],
+  "ex": "Access control and surveillance protect the room."
+ },
+ {
+  "q": "Which of the following lock types uses an employee ID card to grant entry?",
+  "correct": [
+   "Badge reader"
+  ],
+  "wrong": [
+   "Cipher padlock only",
+   "Keyed deadbolt",
+   "Combination safe"
+  ],
+  "ex": "Badge readers use RFID or smart cards."
+ },
+ {
+  "q": "Which of the following is an advantage of electronic badge locks over keyed locks?",
+  "correct": [
+   "Logging/revocation"
+  ],
+  "wrong": [
+   "They never need power",
+   "They cannot be bypassed",
+   "They cost nothing"
+  ],
+  "ex": "Badges can be disabled and log each entry."
+ },
+ {
+  "q": "An employee who was fired still has a physical key to the server room.\nWhich control would have made revoking access easier?",
+  "correct": [
+   "Badge access system"
+  ],
+  "wrong": [
+   "Stronger password policy",
+   "Additional cameras only",
+   "Hidden SSIDs"
+  ],
+  "ex": "Badges can be disabled instantly."
+ },
+ {
+  "q": "Which of the following lock types requires a PIN code?",
+  "correct": [
+   "A cipher/keypad lock"
+  ],
+  "wrong": [
+   "A keyed lock",
+   "A biometric lock",
+   "A tag reader"
+  ],
+  "ex": "Cipher locks use numeric codes."
+ },
+ {
+  "q": "Which of the following lock types uses fingerprints or iris scans?",
+  "correct": [
+   "A biometric lock"
+  ],
+  "wrong": [
+   "A keypad lock",
+   "A keyed lock",
+   "A cable lock"
+  ],
+  "ex": "Biometric locks use physical characteristics."
+ },
+ {
+  "q": "A server room keypad code has been shared widely and is written on a sticky note beside the door.\nWhich is the BEST improvement?",
+  "correct": [
+   "Change code, use badges"
+  ],
+  "wrong": [
+   "Keep the same code",
+   "Add a second sticky note",
+   "Remove the door lock"
+  ],
+  "ex": "Shared codes lose effectiveness; badges add accountability."
+ },
+ {
+  "q": "A security team evaluates camera placement.\nWhich locations are MOST important? (Choose two.)",
+  "correct": [
+   "Data center entrances",
+   "Wiring closet doors"
+  ],
+  "wrong": [
+   "Break room hallway area",
+   "Lobby reception desk",
+   "Employee locker room"
+  ],
+  "ex": "Cover entry points to sensitive areas."
+ },
+ {
+  "q": "Which of the following statements BEST describes an access control vestibule (mantrap)?",
+  "correct": [
+   "It is a small entry area with two doors, where only one door can open at a time."
+  ],
+  "wrong": [
+   "It is a single door that stays unlocked during business hours.",
+   "It is a wireless captive portal that guests use to log in.",
+   "It is a fence that surrounds the data center's parking lot."
+  ],
+  "ex": "Only one door opens at a time to prevent tailgating."
+ },
+ {
+  "q": "Unauthorized people follow employees into the data center through the badge door.\nWhich control BEST prevents this?",
+  "correct": [
+   "Access vestibule"
+  ],
+  "wrong": [
+   "Add more cameras",
+   "A louder alarm",
+   "A new warning sign"
+  ],
+  "ex": "Vestibules stop tailgating."
+ },
+ {
+  "q": "Which of the following is a lockable enclosure for network devices?",
+  "correct": [
+   "Locking cabinet"
+  ],
+  "wrong": [
+   "An open relay rack",
+   "A patch cord bundle",
+   "A cable tray"
+  ],
+  "ex": "Locked cabinets protect equipment in shared spaces."
+ },
+ {
+  "q": "A switch sits on an open shelf in a hallway closet used by janitorial staff.\nWhich is the BEST physical control?",
+  "correct": [
+   "A locked cabinet"
+  ],
+  "wrong": [
+   "Rename the switch",
+   "Add a VLAN",
+   "Hide the SSID"
+  ],
+  "ex": "Lockable cabinets restrict access."
+ },
+ {
+  "q": "Which of the following statements BEST describes PTZ cameras?",
+  "correct": [
+   "They can pan, tilt, and zoom to follow activity or view different areas."
+  ],
+  "wrong": [
+   "They record only a fixed wide-angle view of a single area.",
+   "They capture only audio and do not record any video.",
+   "They detect only infrared heat and record no images."
+  ],
+  "ex": "PTZ cameras can move and zoom."
+ },
+ {
+  "q": "Which of the following camera features allows recording in low light?",
+  "correct": [
+   "Infrared night vision"
+  ],
+  "wrong": [
+   "PoE+ power support only",
+   "Higher camera frame rate",
+   "DHCP address reservation"
+  ],
+  "ex": "IR illuminators enable night recording."
+ },
+ {
+  "q": "An engineer deploys IP cameras.\nWhich network practices are BEST? (Choose two.)",
+  "correct": [
+   "Separate camera VLAN",
+   "Change default passwords"
+  ],
+  "wrong": [
+   "Cameras on guest Wi-Fi",
+   "Expose cameras to internet",
+   "Keep default firmware forever"
+  ],
+  "ex": "Segment cameras and secure them."
+ },
+ {
+  "q": "IP cameras with default passwords are accessible from the internet and have been used in a botnet.\nWhich is the BEST fix?",
+  "correct": [
+   "Change creds, isolate"
+  ],
+  "wrong": [
+   "Add more cameras to the site",
+   "Increase video storage space",
+   "Disable camera logging"
+  ],
+  "ex": "Default credentials and exposure enable compromise."
+ },
+ {
+  "q": "Which of the following is MOST likely a detective physical control?",
+  "correct": [
+   "A security camera"
+  ],
+  "wrong": [
+   "A locked door",
+   "A perimeter fence",
+   "A concrete bollard"
+  ],
+  "ex": "Cameras detect and record; locks prevent."
+ },
+ {
+  "q": "Which of the following is MOST likely a preventive physical control?",
+  "correct": [
+   "Door lock"
+  ],
+  "wrong": [
+   "Camera recording",
+   "Motion alarm log",
+   "Audit report"
+  ],
+  "ex": "Locks prevent entry."
+ },
+ {
+  "q": "A company wants to deter intruders and also have evidence after an incident.\nWhich control does BOTH?",
+  "correct": [
+   "Visible cameras"
+  ],
+  "wrong": [
+   "Hidden SSIDs",
+   "VLAN changes",
+   "Longer passwords"
+  ],
+  "ex": "Visible cameras deter and record."
+ },
+ {
+  "q": "Which of the following physical control logs each person's entry into a room?",
+  "correct": [
+   "Badge access system"
+  ],
+  "wrong": [
+   "A keyed padlock",
+   "A laptop cable lock",
+   "A standard doorknob"
+  ],
+  "ex": "Electronic badges record entries."
+ },
+ {
+  "q": "An auditor reviews data center access.\nWhich records are useful? (Choose two.)",
+  "correct": [
+   "Badge entry logs",
+   "Camera footage"
+  ],
+  "wrong": [
+   "DHCP lease history",
+   "Wireless SSID list",
+   "Switch PoE statistics"
+  ],
+  "ex": "Physical access logs and video show who entered."
+ },
+ {
+  "q": "A visitor needs temporary access to the data center to service a UPS.\nWhich is BEST?",
+  "correct": [
+   "Escort and sign-in log"
+  ],
+  "wrong": [
+   "Give them a permanent badge",
+   "Leave the door propped open",
+   "Share the keypad code"
+  ],
+  "ex": "Escorts and logs maintain control."
+ },
+ {
+  "q": "Which of the following is the BEST reason to secure network closets physically?",
+  "correct": [
+   "Prevent tampering"
+  ],
+  "wrong": [
+   "Improve Wi-Fi signal",
+   "Reduce DHCP traffic",
+   "Lower power use"
+  ],
+  "ex": "Physical access allows device tampering or rogue devices."
+ },
+ {
+  "q": "An attacker plugs a small device into an open switch port in an unlocked closet.\nWhich control would BEST have prevented this?",
+  "correct": [
+   "Locked closet door"
+  ],
+  "wrong": [
+   "A longer password",
+   "A new SSID name",
+   "More VLANs"
+  ],
+  "ex": "Physical locks keep attackers away from ports."
+ },
+ {
+  "q": "Which of the following describes a cable lock?",
+  "correct": [
+   "Secures laptop to desk"
+  ],
+  "wrong": [
+   "Locks fiber connectors",
+   "Bundles patch cords together",
+   "Labels each cable run"
+  ],
+  "ex": "Cable locks deter laptop theft."
+ },
+ {
+  "q": "Laptops in a training lab keep disappearing.\nWhich low-cost control is BEST?",
+  "correct": [
+   "Cable locks"
+  ],
+  "wrong": [
+   "More VLANs",
+   "New SSIDs",
+   "Larger PDUs"
+  ],
+  "ex": "Cable locks secure devices."
+ },
+ {
+  "q": "A manager compares lock types.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Badges are revocable",
+   "Keys are hard to track"
+  ],
+  "wrong": [
+   "Keys log each entry",
+   "Badges never fail or expire",
+   "Keypads identify each user"
+  ],
+  "ex": "Electronic access is easier to manage."
+ },
+ {
+  "q": "Which of the following statements BEST describes a camera retention policy?",
+  "correct": [
+   "It defines how long recorded video is stored before it is deleted."
+  ],
+  "wrong": [
+   "It defines the resolution that each camera records in.",
+   "It defines the field of view that each camera covers.",
+   "It defines how much power each camera may draw."
+  ],
+  "ex": "Retention defines storage duration."
+ },
+ {
+  "q": "An incident occurred three weeks ago, but camera footage is kept only 7 days.\nWhich change BEST helps future investigations?",
+  "correct": [
+   "Longer retention"
+  ],
+  "wrong": [
+   "Lower resolution",
+   "Fewer cameras",
+   "Disable motion"
+  ],
+  "ex": "Longer retention preserves evidence."
+ },
+ {
+  "q": "Which of the following is MOST likely used to power IP cameras over Ethernet?",
+  "correct": [
+   "PoE"
+  ],
+  "wrong": [
+   "Separate AC only",
+   "Solar panels only",
+   "Batteries only"
+  ],
+  "ex": "PoE supplies power through the network cable."
+ },
+ {
+  "q": "A camera mounted outdoors stops recording after a power outage, and the PoE switch is not on UPS.\nWhich is the BEST fix?",
+  "correct": [
+   "UPS for PoE switch"
+  ],
+  "wrong": [
+   "Add more cameras outdoors",
+   "Lower the camera resolution",
+   "Move cameras to a new VLAN"
+  ],
+  "ex": "Cameras need backup power."
+ },
+ {
+  "q": "Which of the following physical security control is MOST likely at a data center perimeter?",
+  "correct": [
+   "Fencing/gates"
+  ],
+  "wrong": [
+   "Laptop cable locks",
+   "Rack blanking panels",
+   "Door chimes"
+  ],
+  "ex": "Fences and gates control perimeter access."
+ },
+ {
+  "q": "A security team designs layered physical security.\nWhich layers are appropriate? (Choose two.)",
+  "correct": [
+   "Perimeter fencing",
+   "Locked server room"
+  ],
+  "wrong": [
+   "Open-door policy",
+   "Shared keys posted",
+   "No visitor logs"
+  ],
+  "ex": "Defense in depth applies physically."
+ },
+ {
+  "q": "An employee props open the server room door for convenience during a move.\nWhich control would alert security?",
+  "correct": [
+   "A door-ajar alarm"
+  ],
+  "wrong": [
+   "A hidden SSID",
+   "A new VLAN",
+   "A cable lock"
+  ],
+  "ex": "Door sensors detect propped doors."
+ },
+ {
+  "q": "Which of the following statements BEST describes tailgating?",
+  "correct": [
+   "An unauthorized person follows an authorized person through a secured door."
+  ],
+  "wrong": [
+   "An attacker sends fake emails to trick staff into clicking links.",
+   "An attacker looks over someone's shoulder to read a password.",
+   "An attacker searches through trash bins for useful documents."
+  ],
+  "ex": "Tailgating exploits physical access points."
+ },
+ {
+  "q": "Security guards notice people entering behind badge holders without swiping.\nWhich training topic is MOST relevant?",
+  "correct": [
+   "Tailgating awareness"
+  ],
+  "wrong": [
+   "Password complexity",
+   "Phishing reports",
+   "Email filtering"
+  ],
+  "ex": "Staff should challenge tailgaters."
+ },
+ {
+  "q": "Which of the following is MOST likely monitored by a video management system (VMS)?",
+  "correct": [
+   "Camera feeds"
+  ],
+  "wrong": [
+   "DHCP leases",
+   "DNS queries",
+   "BGP sessions"
+  ],
+  "ex": "VMS platforms manage camera recordings."
+ },
+ {
+  "q": "Camera recordings must be protected from tampering for legal use.\nWhich practice is BEST?",
+  "correct": [
+   "Restrict and log access to the recordings"
+  ],
+  "wrong": [
+   "Allow anyone in the company to edit the video",
+   "Store all of the footage on public file shares",
+   "Delete all of the recorded footage after one day"
+  ],
+  "ex": "Chain of custody requires controlled access."
+ },
+ {
+  "q": "A technician installs locks on network racks.\nWhich benefits result? (Choose two.)",
+  "correct": [
+   "Stops unplugging",
+   "Stops rogue devices"
+  ],
+  "wrong": [
+   "Increases switch bandwidth",
+   "Improves Wi-Fi coverage",
+   "Speeds up DHCP leases"
+  ],
+  "ex": "Locked racks prevent tampering."
+ },
+ {
+  "q": "Which of the following is the weakest form of physical access control?",
+  "correct": [
+   "A shared metal key"
+  ],
+  "wrong": [
+   "A badge plus a PIN",
+   "A fingerprint scan",
+   "A vestibule"
+  ],
+  "ex": "Shared keys are easily copied and untracked."
+ },
+ {
+  "q": "A company uses badges plus PIN entry to access its data center.\nWhich concept does this demonstrate?",
+  "correct": [
+   "Multifactor access"
+  ],
+  "wrong": [
+   "Single-factor access",
+   "Implicit trust",
+   "Open access"
+  ],
+  "ex": "Something you have plus something you know."
+ },
+ {
+  "q": "Which of the following is MOST likely the purpose of a security guard?",
+  "correct": [
+   "Verify and respond"
+  ],
+  "wrong": [
+   "Configure the routers",
+   "Assign IP addresses",
+   "Patch the servers"
+  ],
+  "ex": "Guards check identities and respond to incidents."
+ },
+ {
+  "q": "A camera faces the server room door but can't identify faces because of backlighting.\nWhich camera feature helps?",
+  "correct": [
+   "Wide dynamic range (WDR)"
+  ],
+  "wrong": [
+   "A larger PoE budget",
+   "A new VLAN",
+   "More SSIDs"
+  ],
+  "ex": "WDR handles bright backgrounds."
+ },
+ {
+  "q": "Which of the following is MOST likely recorded in a visitor log?",
+  "correct": [
+   "Name, time, and escort"
+  ],
+  "wrong": [
+   "The visitor's MAC",
+   "The guest SSID key",
+   "The VLAN ID"
+  ],
+  "ex": "Visitor logs track who entered and when."
+ },
+ {
+  "q": "An engineer secures a remote telecom cabinet outdoors.\nWhich controls are BEST? (Choose two.)",
+  "correct": [
+   "Tamper-resistant lock",
+   "Intrusion sensor"
+  ],
+  "wrong": [
+   "An open access panel",
+   "A default padlock code",
+   "A posted key location"
+  ],
+  "ex": "Locks and sensors protect remote enclosures."
+ },
+ {
+  "q": "A camera system stores video only on the camera's SD card, and a thief steals the camera.\nWhich design is BETTER?",
+  "correct": [
+   "A central NVR"
+  ],
+  "wrong": [
+   "Smaller SD cards",
+   "Fewer cameras",
+   "Hidden cameras"
+  ],
+  "ex": "Off-camera storage preserves evidence."
+ },
+ {
+  "q": "Which of the following statements BEST describes an NVR?",
+  "correct": [
+   "An NVR is a network video recorder that stores footage from IP cameras."
+  ],
+  "wrong": [
+   "An NVR is a router that forwards traffic between VLANs.",
+   "An NVR is a relay that forwards VPN traffic between sites.",
+   "An NVR is a resolver that verifies DNS names for clients."
+  ],
+  "ex": "NVRs record IP camera streams."
+ }
+]

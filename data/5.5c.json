@@ -1,0 +1,610 @@
+[
+ {
+  "q": "A technician needs to find which switch port a device with MAC 00a0.c912.3456 is connected to.\nWhich command should the technician use?",
+  "correct": [
+   "show mac address-table"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show ip route",
+   "show power inline"
+  ],
+  "ex": "The MAC table maps MACs to ports."
+ },
+ {
+  "q": "Which of the following commands displays a router's routing table?",
+  "correct": [
+   "show ip route"
+  ],
+  "wrong": [
+   "show mac address-table",
+   "show vlan brief listing",
+   "show power inline status"
+  ],
+  "ex": "show ip route lists learned and static routes."
+ },
+ {
+  "q": "Users on one subnet cannot reach a remote network, and the engineer wants to confirm the router has a path.\nWhich command is BEST?",
+  "correct": [
+   "show ip route"
+  ],
+  "wrong": [
+   "show mac address-table",
+   "show vlan brief listing",
+   "show power inline status"
+  ],
+  "ex": "Verify the route exists."
+ },
+ {
+  "q": "Which of the following commands shows interface status, errors, and speed/duplex?",
+  "correct": [
+   "show interface"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show ip route",
+   "show arp"
+  ],
+  "ex": "show interface displays counters and settings."
+ },
+ {
+  "q": "A port shows many CRC errors and late collisions.\nWhich command revealed this, and what is the MOST likely issue?",
+  "correct": [
+   "show interface revealed the errors, which point to a duplex mismatch."
+  ],
+  "wrong": [
+   "show vlan revealed the errors, which point to a VLAN mismatch.",
+   "show arp revealed the errors, which point to ARP spoofing.",
+   "show version revealed the errors, which point to old firmware."
+  ],
+  "ex": "Interface counters reveal duplex problems."
+ },
+ {
+  "q": "An engineer checks a switch port's health.\nWhich values in \"show interface\" are MOST useful? (Choose two.)",
+  "correct": [
+   "CRC errors",
+   "Speed/duplex"
+  ],
+  "wrong": [
+   "VLAN name length",
+   "Device hostname",
+   "Banner message text"
+  ],
+  "ex": "Error counters and negotiation settings."
+ },
+ {
+  "q": "Which of the following commands displays the active configuration on a device?",
+  "correct": [
+   "show running-config"
+  ],
+  "wrong": [
+   "show mac address-table",
+   "show ip route",
+   "show vlan"
+  ],
+  "ex": "The running config is what's active in memory."
+ },
+ {
+  "q": "An engineer made changes and wants to compare the active configuration to the saved one.\nWhich commands should be compared?",
+  "correct": [
+   "running vs. startup"
+  ],
+  "wrong": [
+   "route vs. arp tables",
+   "vlan vs. power output",
+   "mac vs. interface list"
+  ],
+  "ex": "Startup is saved; running is active."
+ },
+ {
+  "q": "Which of the following commands displays the IP-to-MAC table on a router or switch?",
+  "correct": [
+   "show arp"
+  ],
+  "wrong": [
+   "show vlan",
+   "show power inline",
+   "show version"
+  ],
+  "ex": "show arp (show ip arp) lists ARP entries."
+ },
+ {
+  "q": "A router can ping a server's IP, and the engineer wants to see which MAC it resolved for that IP.\nWhich command is BEST?",
+  "correct": [
+   "Use show arp to see the MAC address mapped to the server's IP."
+  ],
+  "wrong": [
+   "Use show vlan brief to list the server's VLAN ports.",
+   "Use show power inline to check the server's PoE draw.",
+   "Use show version to confirm the router's software release."
+  ],
+  "ex": "ARP maps IPs to MACs."
+ },
+ {
+  "q": "Which of the following commands lists VLANs and their assigned access ports?",
+  "correct": [
+   "show vlan"
+  ],
+  "wrong": [
+   "show ip route",
+   "show arp",
+   "show version"
+  ],
+  "ex": "show vlan brief shows VLAN membership."
+ },
+ {
+  "q": "A user plugged into port Gi1/0/12 gets an IP from the wrong subnet.\nWhich command should the technician run FIRST?",
+  "correct": [
+   "Run show vlan to confirm which VLAN port Gi1/0/12 is assigned to."
+  ],
+  "wrong": [
+   "Run show ip route to view the router's default route.",
+   "Run show power inline to check the port's PoE budget.",
+   "Run show version to see the switch's uptime and IOS."
+  ],
+  "ex": "Verify the port's VLAN assignment."
+ },
+ {
+  "q": "A technician troubleshoots VLAN issues.\nWhich commands help? (Choose two.)",
+  "correct": [
+   "show vlan",
+   "show interfaces trunk"
+  ],
+  "wrong": [
+   "show power inline detail",
+   "show clock detail output",
+   "show version output only"
+  ],
+  "ex": "VLAN and trunk status."
+ },
+ {
+  "q": "Which of the following commands shows PoE power allocation per port?",
+  "correct": [
+   "show power inline"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show ip route",
+   "show interfaces trunk"
+  ],
+  "ex": "show power inline lists PoE usage."
+ },
+ {
+  "q": "A new PoE camera won't power on, and other PoE devices on the switch work.\nWhich command should the technician run?",
+  "correct": [
+   "Run show power inline to check the camera port's power allocation."
+  ],
+  "wrong": [
+   "Run show vlan brief to check the camera's VLAN membership.",
+   "Run show arp to find the camera's IP-to-MAC mapping.",
+   "Run show ip route to confirm the camera's subnet route."
+  ],
+  "ex": "Check PoE budget and port status."
+ },
+ {
+  "q": "Which of the following state in \"show interface\" means an admin disabled the port?",
+  "correct": [
+   "administratively down"
+  ],
+  "wrong": [
+   "up/up line protocol",
+   "up/down line protocol",
+   "err-disabled by security"
+  ],
+  "ex": "shutdown sets the port administratively down."
+ },
+ {
+  "q": "\"show interface Gi1/0/5\" shows \"administratively down.\"\nWhich command fixes this?",
+  "correct": [
+   "no shutdown"
+  ],
+  "wrong": [
+   "shutdown",
+   "switchport mode trunk",
+   "show running-config"
+  ],
+  "ex": "no shutdown enables the port."
+ },
+ {
+  "q": "Which of the following states MOST likely indicates a Layer 1 problem?",
+  "correct": [
+   "down/down"
+  ],
+  "wrong": [
+   "up/up",
+   "admin down only",
+   "up with no errors"
+  ],
+  "ex": "down/down suggests no link."
+ },
+ {
+  "q": "A port shows \"down/down.\"\nWhich are likely causes? (Choose two.)",
+  "correct": [
+   "Unplugged cable",
+   "Faulty cable"
+  ],
+  "wrong": [
+   "Wrong DNS server",
+   "Missing route",
+   "Wrong SSID"
+  ],
+  "ex": "Physical issues bring the link down."
+ },
+ {
+  "q": "The MAC address table shows the same MAC on two different ports alternating rapidly.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A switching loop is causing the MAC to flap between the two ports."
+  ],
+  "wrong": [
+   "The PoE budget is exhausted on the switch's access ports.",
+   "A VLAN name mismatch exists between the two switches.",
+   "The DNS server is returning two addresses for the host."
+  ],
+  "ex": "MAC flapping indicates a loop."
+ },
+ {
+  "q": "Which of the following BEST describes \"show mac address-table\" output?",
+  "correct": [
+   "MAC, VLAN, port"
+  ],
+  "wrong": [
+   "IP, route, metric",
+   "VLAN, name, status",
+   "Port, watts, class"
+  ],
+  "ex": "It maps MACs to VLANs and ports."
+ },
+ {
+  "q": "A routing table shows \"S* 0.0.0.0/0 via 10.1.1.1.\"\nWhich statement is TRUE?",
+  "correct": [
+   "Static default route"
+  ],
+  "wrong": [
+   "OSPF learned route",
+   "Connected interface route",
+   "Host-specific route"
+  ],
+  "ex": "S* indicates a static default route."
+ },
+ {
+  "q": "Which of the following route codes indicates a directly connected network?",
+  "correct": [
+   "C"
+  ],
+  "wrong": [
+   "S*",
+   "O",
+   "B"
+  ],
+  "ex": "C means connected."
+ },
+ {
+  "q": "An engineer wants to see only trunk ports and allowed VLANs.\nWhich command is BEST?",
+  "correct": [
+   "show interfaces trunk"
+  ],
+  "wrong": [
+   "show power inline",
+   "show arp",
+   "show version"
+  ],
+  "ex": "Lists trunks and their VLANs."
+ },
+ {
+  "q": "A student matches commands to outputs.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "show arp – IP to MAC",
+   "show vlan – VLAN ports"
+  ],
+  "wrong": [
+   "show route – PoE watts",
+   "show power – VLAN list",
+   "show mac – routing table"
+  ],
+  "ex": "Each command shows a specific table."
+ },
+ {
+  "q": "Which of the following commands saves the running configuration so it survives a reboot?",
+  "correct": [
+   "copy run start"
+  ],
+  "wrong": [
+   "show running-config",
+   "show startup-config",
+   "reload in 5 minutes"
+  ],
+  "ex": "Copies running to startup."
+ },
+ {
+  "q": "After a reboot, a switch lost all recent changes.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Config not saved"
+  ],
+  "wrong": [
+   "PoE budget exceeded",
+   "A switching loop",
+   "A DNS server outage"
+  ],
+  "ex": "Changes weren't copied to startup."
+ },
+ {
+  "q": "Which of the following \"show interface\" counters indicates the port received frames with bad checksums?",
+  "correct": [
+   "CRC"
+  ],
+  "wrong": [
+   "Output drops",
+   "Broadcasts",
+   "Collisions"
+  ],
+  "ex": "CRC errors indicate corrupted frames."
+ },
+ {
+  "q": "\"show interface\" shows rising output drops on an uplink during peak hours.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Congestion"
+  ],
+  "wrong": [
+   "A bad VLAN name",
+   "A missing ARP entry",
+   "A wrong hostname"
+  ],
+  "ex": "Queues overflow when the link is saturated."
+ },
+ {
+  "q": "An engineer checks PoE status.\nWhich information does \"show power inline\" provide? (Choose two.)",
+  "correct": [
+   "Power used per port",
+   "Remaining budget"
+  ],
+  "wrong": [
+   "Routing protocol metrics",
+   "ARP cache timers",
+   "Configured DNS servers"
+  ],
+  "ex": "PoE usage and availability."
+ },
+ {
+  "q": "Which of the following describes \"show power inline\" showing a port \"faulty\"?",
+  "correct": [
+   "PoE fault on port"
+  ],
+  "wrong": [
+   "VLAN mismatch on port",
+   "Routing loop detected",
+   "DNS failure detected"
+  ],
+  "ex": "The switch detected a power fault."
+ },
+ {
+  "q": "A switch's PoE budget shows 370 W total with 365 W used, and a new AP won't power on.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The PoE budget is nearly exhausted, so the new AP cannot get power."
+  ],
+  "wrong": [
+   "A wrong VLAN on the AP's port is blocking its power.",
+   "The AP's DNS name is missing from the internal zone.",
+   "The switch needs a newer IOS version to power any AP."
+  ],
+  "ex": "Not enough power remains."
+ },
+ {
+  "q": "Which of the following BEST describes \"show arp\" entry age?",
+  "correct": [
+   "Time since learned"
+  ],
+  "wrong": [
+   "VLAN ID number",
+   "PoE wattage used",
+   "Route metric value"
+  ],
+  "ex": "Age shows how long since the entry was refreshed."
+ },
+ {
+  "q": "The ARP table shows the gateway IP mapped to an unexpected MAC.\nWhich is the MOST likely issue?",
+  "correct": [
+   "ARP spoofing"
+  ],
+  "wrong": [
+   "PoE budget fault",
+   "VLAN name mismatch",
+   "A duplex mismatch"
+  ],
+  "ex": "An attacker may be poisoning ARP."
+ },
+ {
+  "q": "Which of the following command shows the device's software version and uptime?",
+  "correct": [
+   "show version"
+  ],
+  "wrong": [
+   "show vlan",
+   "show power inline",
+   "show arp"
+  ],
+  "ex": "show version lists OS and uptime."
+ },
+ {
+  "q": "A technician documents a switch.\nWhich commands provide useful baseline info? (Choose two.)",
+  "correct": [
+   "show running-config",
+   "show version"
+  ],
+  "wrong": [
+   "show clock output only",
+   "show banner motd only",
+   "show users output only"
+  ],
+  "ex": "Config and software details."
+ },
+ {
+  "q": "A device's MAC does not appear in the MAC table, and the port shows \"down/down.\"\nWhich should the technician check FIRST?",
+  "correct": [
+   "Check the physical connection, including the cable and the device's NIC."
+  ],
+  "wrong": [
+   "Check the DNS records for the device's host name first.",
+   "Check the device's DHCP lease time on the server.",
+   "Check the router's routing table for the device's subnet."
+  ],
+  "ex": "No link means no learned MACs."
+ },
+ {
+  "q": "Which of the following commands shows a summary of all interfaces with IPs and status?",
+  "correct": [
+   "show ip interface brief"
+  ],
+  "wrong": [
+   "show mac address-table",
+   "show power inline detail",
+   "show vlan brief listing"
+  ],
+  "ex": "Compact interface status."
+ },
+ {
+  "q": "An engineer needs a quick view of which interfaces are up and their IP addresses.\nWhich command is BEST?",
+  "correct": [
+   "show ip int brief"
+  ],
+  "wrong": [
+   "show running-config all",
+   "show mac address-table",
+   "show power inline detail"
+  ],
+  "ex": "Brief interface summary."
+ },
+ {
+  "q": "Which of the following describes a port in \"err-disabled\" state?",
+  "correct": [
+   "Disabled by a violation"
+  ],
+  "wrong": [
+   "Disabled by an admin",
+   "Normal forwarding state",
+   "Waiting for DHCP lease"
+  ],
+  "ex": "Security or other violations shut the port."
+ },
+ {
+  "q": "\"show interface\" shows a port \"err-disabled\" after a user connected a personal switch.\nWhich feature MOST likely caused this?",
+  "correct": [
+   "Port security/BPDU guard"
+  ],
+  "wrong": [
+   "DHCP relay agent setting",
+   "DNS forwarding setting",
+   "NTP server setting"
+  ],
+  "ex": "Protection features shut the port."
+ },
+ {
+  "q": "A port is err-disabled.\nWhich steps restore it? (Choose two.)",
+  "correct": [
+   "Remove the cause",
+   "shutdown/no shutdown"
+  ],
+  "wrong": [
+   "Change the hostname",
+   "Delete the VLAN entirely",
+   "Reload the upstream router"
+  ],
+  "ex": "Fix the cause, then bounce the port."
+ },
+ {
+  "q": "Which of the following route code indicates OSPF?",
+  "correct": [
+   "O"
+  ],
+  "wrong": [
+   "C",
+   "S",
+   "B"
+  ],
+  "ex": "O is OSPF."
+ },
+ {
+  "q": "\"show ip route\" lists two routes to 10.20.0.0: a /16 and a /24.\nWhich route is used for 10.20.5.10?",
+  "correct": [
+   "The /24"
+  ],
+  "wrong": [
+   "The /16 route",
+   "Both routes equally",
+   "Neither route used"
+  ],
+  "ex": "Longest prefix match wins."
+ },
+ {
+  "q": "Which of the following describes \"show vlan\" showing a VLAN \"act/unsup\"?",
+  "correct": [
+   "VLAN unsupported"
+  ],
+  "wrong": [
+   "VLAN active normally",
+   "VLAN fully deleted",
+   "VLAN on a trunk only"
+  ],
+  "ex": "The VLAN is not supported on that platform."
+ },
+ {
+  "q": "An access port is listed in \"show vlan\" under VLAN 1 instead of VLAN 20.\nWhich is the BEST fix?",
+  "correct": [
+   "Assign port to VLAN 20"
+  ],
+  "wrong": [
+   "Delete VLAN 1 entirely",
+   "Add a static route",
+   "Clear the ARP cache"
+  ],
+  "ex": "Configure the access VLAN."
+ },
+ {
+  "q": "A student matches symptoms to commands.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Wrong VLAN – show vlan",
+   "No route – show ip route"
+  ],
+  "wrong": [
+   "Wrong VLAN – show power",
+   "No route – show arp only",
+   "PoE fault – show vlan"
+  ],
+  "ex": "Use the command that shows the relevant table."
+ },
+ {
+  "q": "Which of the following BEST summarizes basic device commands?",
+  "correct": [
+   "Show tables and status"
+  ],
+  "wrong": [
+   "Configure DNS zone records",
+   "Scan hosts for open ports",
+   "Test cable continuity"
+  ],
+  "ex": "show commands display device state."
+ },
+ {
+  "q": "A technician wants to see neighbors' IP addresses, platforms, and ports from a Cisco switch.\nWhich command is BEST?",
+  "correct": [
+   "show cdp neighbors"
+  ],
+  "wrong": [
+   "show power inline status",
+   "show ip route summary",
+   "show vlan brief listing"
+  ],
+  "ex": "CDP lists neighbor details."
+ },
+ {
+  "q": "Which of the following commands shows the startup configuration?",
+  "correct": [
+   "show startup-config"
+  ],
+  "wrong": [
+   "show running-config",
+   "show mac address-table",
+   "show vlan"
+  ],
+  "ex": "Displays the saved config."
+ }
+]

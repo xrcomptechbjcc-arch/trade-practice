@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following is the PRIMARY purpose of STP?",
+  "correct": [
+   "Prevent Layer 2 loops"
+  ],
+  "wrong": [
+   "Assign IP addresses",
+   "Encrypt switch traffic",
+   "Bundle uplink ports"
+  ],
+  "ex": "Spanning Tree blocks redundant paths to prevent loops."
+ },
+ {
+  "q": "After a user connects both ends of a patch cable to two wall jacks, the network slows dramatically and switch CPUs spike.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Switching loop"
+  ],
+  "wrong": [
+   "Duplex mismatch",
+   "MTU mismatch",
+   "PoE overload"
+  ],
+  "ex": "A loop causes broadcast storms when STP is disabled or slow."
+ },
+ {
+  "q": "Which of the following symptoms indicates a broadcast storm?",
+  "correct": [
+   "Broadcast traffic floods every port and drives switch CPU usage high."
+  ],
+  "wrong": [
+   "Switch CPU usage drops lower than it normally runs.",
+   "MAC address table changes become much less frequent.",
+   "The network becomes more stable and responsive for users."
+  ],
+  "ex": "Loops multiply broadcasts endlessly."
+ },
+ {
+  "q": "Which of the following switch is elected root bridge?",
+  "correct": [
+   "Lowest bridge ID"
+  ],
+  "wrong": [
+   "Highest bridge ID",
+   "Most ports",
+   "Newest model"
+  ],
+  "ex": "Lowest priority (then MAC) wins."
+ },
+ {
+  "q": "An old access switch with the default priority and a lower MAC becomes root, causing suboptimal paths through the closet.\nWhich is the BEST fix?",
+  "correct": [
+   "Lower core priority"
+  ],
+  "wrong": [
+   "Raise core priority",
+   "Disable STP",
+   "Remove VLANs"
+  ],
+  "ex": "Set the core switch as root with a lower priority."
+ },
+ {
+  "q": "An engineer designs STP root placement.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Core as primary root",
+   "Distribution as secondary"
+  ],
+  "wrong": [
+   "Access switch as root",
+   "Default priority everywhere",
+   "Disable STP on core"
+  ],
+  "ex": "Deterministic root placement keeps paths optimal."
+ },
+ {
+  "q": "Which of the following STP port role forwards toward the root bridge?",
+  "correct": [
+   "Root port"
+  ],
+  "wrong": [
+   "Designated port",
+   "Alternate port",
+   "Disabled port"
+  ],
+  "ex": "Each non-root switch has one root port."
+ },
+ {
+  "q": "Which of the following STP port role forwards on a segment away from the root?",
+  "correct": [
+   "Designated"
+  ],
+  "wrong": [
+   "Root port",
+   "Alternate port",
+   "Disabled port"
+  ],
+  "ex": "Designated ports forward for each segment."
+ },
+ {
+  "q": "Which of the following RSTP port role is a blocked backup path to root?",
+  "correct": [
+   "Alternate port"
+  ],
+  "wrong": [
+   "Root port",
+   "Designated port",
+   "Edge port"
+  ],
+  "ex": "Alternate ports provide a backup path."
+ },
+ {
+  "q": "A student matches STP states.\nWhich states exist in 802.1D STP? (Choose two.)",
+  "correct": [
+   "Listening",
+   "Learning"
+  ],
+  "wrong": [
+   "Discarding only",
+   "Bridging",
+   "Routing"
+  ],
+  "ex": "STP states: blocking, listening, learning, forwarding, disabled."
+ },
+ {
+  "q": "Which of the following STP state forwards user frames?",
+  "correct": [
+   "Forwarding"
+  ],
+  "wrong": [
+   "Blocking state",
+   "Listening state",
+   "Learning state"
+  ],
+  "ex": "Only forwarding passes data."
+ },
+ {
+  "q": "Which of the following STP state learns MAC addresses but doesn't forward frames?",
+  "correct": [
+   "Learning"
+  ],
+  "wrong": [
+   "Blocking",
+   "Forwarding",
+   "Disabled"
+  ],
+  "ex": "Learning populates the MAC table before forwarding."
+ },
+ {
+  "q": "A PC connected to a switch takes about 30 seconds before it gets network access after boot.\nWhich is the MOST likely cause?",
+  "correct": [
+   "STP listening and learning delay the port because PortFast is not enabled."
+  ],
+  "wrong": [
+   "A duplex mismatch between the PC's NIC and the switch.",
+   "The DHCP server is slow to respond to new clients.",
+   "The PC's network cable is too long for Gigabit speeds."
+  ],
+  "ex": "Classic STP takes ~30 s to reach forwarding."
+ },
+ {
+  "q": "Which of the following feature lets access ports skip STP listening/learning?",
+  "correct": [
+   "PortFast"
+  ],
+  "wrong": [
+   "BPDU filter on trunks",
+   "Root guard",
+   "Loop guard"
+  ],
+  "ex": "PortFast moves edge ports directly to forwarding."
+ },
+ {
+  "q": "PortFast is enabled on access ports. A user plugs in a switch that sends BPDUs.\nWhich feature BEST protects the network?",
+  "correct": [
+   "BPDU guard"
+  ],
+  "wrong": [
+   "PortFast only",
+   "Root bridge on access",
+   "Disable STP"
+  ],
+  "ex": "BPDU guard err-disables ports receiving BPDUs."
+ },
+ {
+  "q": "An engineer hardens STP on access switches.\nWhich features are BEST? (Choose two.)",
+  "correct": [
+   "BPDU guard",
+   "Root guard"
+  ],
+  "wrong": [
+   "Disable STP on access",
+   "PortFast on trunks",
+   "BPDU filter on all ports"
+  ],
+  "ex": "Protect against loops and rogue roots."
+ },
+ {
+  "q": "Which of the following describes root guard?",
+  "correct": [
+   "Blocks superior BPDUs"
+  ],
+  "wrong": [
+   "Enables PortFast on port",
+   "Disables STP on port",
+   "Bundles ports with LACP"
+  ],
+  "ex": "Root guard prevents a port from becoming root port."
+ },
+ {
+  "q": "A port moves to \"root-inconsistent\" state after a new switch is connected.\nWhich feature triggered this?",
+  "correct": [
+   "Root guard"
+  ],
+  "wrong": [
+   "PortFast",
+   "LACP",
+   "Port security"
+  ],
+  "ex": "Root guard blocks ports receiving superior BPDUs."
+ },
+ {
+  "q": "Which of the following BEST describes an incorrect VLAN assignment symptom?",
+  "correct": [
+   "Wrong subnet"
+  ],
+  "wrong": [
+   "Faster connections",
+   "Correct IP and access",
+   "More bandwidth"
+  ],
+  "ex": "Wrong VLAN puts the host in the wrong broadcast domain."
+ },
+ {
+  "q": "A PC on port Gi1/0/10 gets an IP from the guest DHCP scope instead of the staff scope.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Guest VLAN"
+  ],
+  "wrong": [
+   "A bad patch cable",
+   "STP blocking state",
+   "Duplex mismatch"
+  ],
+  "ex": "The access VLAN determines which DHCP scope serves it."
+ },
+ {
+  "q": "Which of the following command BEST verifies a port's VLAN on many Cisco switches?",
+  "correct": [
+   "show vlan brief"
+  ],
+  "wrong": [
+   "show ip route",
+   "show spanning-tree root",
+   "show inventory"
+  ],
+  "ex": "show vlan brief lists VLAN port membership."
+ },
+ {
+  "q": "A technician troubleshoots a VLAN issue on a trunk.\nWhich should be checked? (Choose two.)",
+  "correct": [
+   "Allowed VLANs",
+   "Native VLAN"
+  ],
+  "wrong": [
+   "PoE budget on switch",
+   "STP port cost",
+   "Port duplex setting"
+  ],
+  "ex": "Trunk VLAN settings must align."
+ },
+ {
+  "q": "Users in VLAN 30 on an IDF switch can't reach their gateway, but other VLANs work over the same trunk.\nWhich is the MOST likely cause?",
+  "correct": [
+   "VLAN 30 is not allowed on the trunk between the IDF and distribution switches."
+  ],
+  "wrong": [
+   "A bad trunk cable that only affects one VLAN's traffic.",
+   "The gateway's DNS server is down for VLAN 30 users.",
+   "The users' PCs have an incorrect subnet mask configured."
+  ],
+  "ex": "The trunk's allowed list may exclude the VLAN."
+ },
+ {
+  "q": "Which of the following BEST describes an ACL issue in switching?",
+  "correct": [
+   "Rule blocks traffic"
+  ],
+  "wrong": [
+   "A cable that is too long",
+   "PoE budget exceeded",
+   "STP root moved"
+  ],
+  "ex": "Misconfigured ACLs can drop needed traffic."
+ },
+ {
+  "q": "After a VLAN ACL is applied, printers in VLAN 40 can't be reached from user VLANs.\nWhich is the BEST next step?",
+  "correct": [
+   "Review the ACL to confirm it permits the needed printer traffic."
+  ],
+  "wrong": [
+   "Replace the printers since they stopped responding.",
+   "Reboot the core switch to clear the ACL from memory.",
+   "Move every printer to VLAN 1 so the ACL is bypassed."
+  ],
+  "ex": "Check that required traffic is permitted."
+ },
+ {
+  "q": "Which of the following protocol is a faster successor to 802.1D STP?",
+  "correct": [
+   "RSTP (802.1w)"
+  ],
+  "wrong": [
+   "VTP version 2",
+   "LACP (802.3ad)",
+   "CDP version 2"
+  ],
+  "ex": "Rapid STP converges in seconds."
+ },
+ {
+  "q": "A network using classic STP takes 50 seconds to recover after a link failure.\nWhich change BEST improves convergence?",
+  "correct": [
+   "Enable RSTP"
+  ],
+  "wrong": [
+   "Disable STP",
+   "Add more VLANs",
+   "Lower MTU"
+  ],
+  "ex": "RSTP converges much faster."
+ },
+ {
+  "q": "An analyst investigates a suspected loop.\nWhich indicators support it? (Choose two.)",
+  "correct": [
+   "MAC flapping logs",
+   "Broadcast storm"
+  ],
+  "wrong": [
+   "Low CPU",
+   "Stable MAC table",
+   "Normal utilization"
+  ],
+  "ex": "MAC flaps and storms indicate loops."
+ },
+ {
+  "q": "Which of the following log message suggests a loop?",
+  "correct": [
+   "MAC flapping"
+  ],
+  "wrong": [
+   "Port up normally",
+   "Port speed negotiated",
+   "Interface counters cleared"
+  ],
+  "ex": "A MAC appearing on multiple ports indicates looping frames."
+ },
+ {
+  "q": "A switch logs \"MAC 0011.2233.4455 flapping between Gi1/0/1 and Gi1/0/2.\"\nWhich is the MOST likely cause?",
+  "correct": [
+   "Layer 2 loop"
+  ],
+  "wrong": [
+   "DNS error",
+   "PoE issue",
+   "MTU mismatch"
+  ],
+  "ex": "Frames arriving on both ports suggest a loop."
+ },
+ {
+  "q": "Which of the following feature limits broadcast traffic during storms?",
+  "correct": [
+   "Storm control"
+  ],
+  "wrong": [
+   "STP PortFast",
+   "STP root guard",
+   "VTP pruning"
+  ],
+  "ex": "Storm control drops excess broadcasts."
+ },
+ {
+  "q": "Two switches each believe they are root bridge for VLAN 10.\nWhich is the MOST likely cause?",
+  "correct": [
+   "No BPDU exchange"
+  ],
+  "wrong": [
+   "A duplex mismatch",
+   "A PoE overload",
+   "An MTU mismatch"
+  ],
+  "ex": "Blocked BPDUs (e.g., filter, link issue) cause split roots."
+ },
+ {
+  "q": "Which of the following describes BPDU filter risk?",
+  "correct": [
+   "Can allow loops"
+  ],
+  "wrong": [
+   "Prevents all loops",
+   "Speeds DNS",
+   "Adds PoE"
+  ],
+  "ex": "Filtering BPDUs disables STP protection on the port."
+ },
+ {
+  "q": "An engineer reviews STP port states after convergence.\nWhich are final stable states? (Choose two.)",
+  "correct": [
+   "Forwarding",
+   "Blocking"
+  ],
+  "wrong": [
+   "Listening",
+   "Learning",
+   "Initializing"
+  ],
+  "ex": "Listening/learning are transitional."
+ },
+ {
+  "q": "A redundant uplink shows \"BLK\" (blocking) on a distribution switch.\nWhich is the BEST interpretation?",
+  "correct": [
+   "This is normal STP redundancy, with the backup uplink blocked to prevent loops."
+  ],
+  "wrong": [
+   "A port failure that requires replacing the uplink's SFP module.",
+   "A VLAN mismatch that blocks traffic for every user.",
+   "A duplex mismatch that STP labels as a blocked port."
+  ],
+  "ex": "STP blocks redundant paths by design."
+ },
+ {
+  "q": "Which of the following describes the bridge ID?",
+  "correct": [
+   "Priority + MAC"
+  ],
+  "wrong": [
+   "IP address + subnet",
+   "VLAN ID + port",
+   "Port number + speed"
+  ],
+  "ex": "Bridge ID combines priority and MAC address."
+ },
+ {
+  "q": "Which of the following is the default STP bridge priority on many switches?",
+  "correct": [
+   "32768"
+  ],
+  "wrong": [
+   "0",
+   "4096",
+   "65535"
+  ],
+  "ex": "Default priority is 32768 (plus VLAN ID in PVST)."
+ },
+ {
+  "q": "An engineer sets the core switch priority to 4096 for VLAN 10.\nWhich effect is MOST likely?",
+  "correct": [
+   "Core becomes root"
+  ],
+  "wrong": [
+   "Core never becomes root",
+   "STP is disabled",
+   "The VLAN is deleted"
+  ],
+  "ex": "Lower priority wins root election."
+ },
+ {
+  "q": "A technician troubleshoots an access port VLAN problem.\nWhich commands help? (Choose two.)",
+  "correct": [
+   "show vlan brief",
+   "show int switchport"
+  ],
+  "wrong": [
+   "show power inline",
+   "show spanning-tree root",
+   "show ip route"
+  ],
+  "ex": "Verify access VLAN and mode."
+ },
+ {
+  "q": "A port is set to \"switchport mode trunk\" but a PC is connected to it.\nWhich issue is MOST likely?",
+  "correct": [
+   "Native VLAN traffic"
+  ],
+  "wrong": [
+   "Faster PC link speed",
+   "PoE overload on port",
+   "STP root change"
+  ],
+  "ex": "The PC's untagged frames go to the native VLAN."
+ },
+ {
+  "q": "Which of the following causes a VLAN to exist on one switch but not another in a VTP domain?",
+  "correct": [
+   "VTP misconfig"
+  ],
+  "wrong": [
+   "STP root priority",
+   "Port duplex settings",
+   "PoE budget"
+  ],
+  "ex": "VTP mode or domain mismatches prevent propagation."
+ },
+ {
+  "q": "A new switch with a higher VTP revision is added and deletes VLANs across the domain.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The higher VTP revision overwrote the VLAN database across the domain."
+  ],
+  "wrong": [
+   "A spanning tree loop deleted the VLANs on each switch.",
+   "A DHCP server outage removed the VLANs from the trunks.",
+   "The new switch had a bad uplink cable that dropped VLANs."
+  ],
+  "ex": "Higher revision numbers overwrite VLAN databases."
+ },
+ {
+  "q": "Which of the following BEST prevents accidental VTP overwrites?",
+  "correct": [
+   "VTP transparent/off"
+  ],
+  "wrong": [
+   "VTP server everywhere",
+   "Higher revisions",
+   "Disable VLANs"
+  ],
+  "ex": "Transparent mode doesn't sync VLANs."
+ },
+ {
+  "q": "An engineer troubleshoots inter-VLAN ACL blocks.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "ACL hit counts",
+   "ACL direction"
+  ],
+  "wrong": [
+   "Replace the patch cables",
+   "Raise the PoE budget",
+   "Disable STP"
+  ],
+  "ex": "Hit counts and placement reveal blocking rules."
+ },
+ {
+  "q": "An ACL applied \"in\" on an SVI blocks return traffic unexpectedly.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The ACL is applied in the wrong direction for the traffic it should filter."
+  ],
+  "wrong": [
+   "A bad patch cable on the SVI's physical port.",
+   "The SVI's VLAN is not allowed on the access ports.",
+   "The DHCP server assigned a duplicate address to the SVI."
+  ],
+  "ex": "Direction and rule content matter."
+ },
+ {
+  "q": "Which of the following describes \"loop guard\"?",
+  "correct": [
+   "Stops false forwarding"
+  ],
+  "wrong": [
+   "Enables PortFast on edge",
+   "Disables STP on a port",
+   "Assigns VLANs dynamically"
+  ],
+  "ex": "Loop guard stops ports from forwarding when BPDUs stop unexpectedly."
+ },
+ {
+  "q": "A unidirectional fiber failure causes a blocked port to transition to forwarding and creates a loop.\nWhich feature would have prevented this?",
+  "correct": [
+   "Loop guard/UDLD"
+  ],
+  "wrong": [
+   "STP PortFast",
+   "BPDU filtering",
+   "VTP pruning mode"
+  ],
+  "ex": "These detect missing BPDUs and one-way links."
+ },
+ {
+  "q": "Which of the following BEST summarizes switching issues in this objective?",
+  "correct": [
+   "STP, VLANs, ACLs"
+  ],
+  "wrong": [
+   "DNS, DHCP, NTP",
+   "PoE, optics only",
+   "Wi-Fi channels"
+  ],
+  "ex": "The objective covers STP, VLAN assignment, and ACLs."
+ },
+ {
+  "q": "A student matches STP features to purpose.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "PortFast – no delay",
+   "BPDU guard – blocks"
+  ],
+  "wrong": [
+   "Root guard – faster links",
+   "Loop guard – assign VLANs",
+   "PortFast – on trunk ports"
+  ],
+  "ex": "Know STP protection features."
+ },
+ {
+  "q": "Which of the following describes PVST+?",
+  "correct": [
+   "STP instance per VLAN"
+  ],
+  "wrong": [
+   "One STP for all VLANs",
+   "No STP at all",
+   "Routing protocol"
+  ],
+  "ex": "Per-VLAN STP allows different roots per VLAN."
+ }
+]

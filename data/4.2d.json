@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes the purpose of ARP?",
+  "correct": [
+   "ARP finds the MAC address that belongs to a known IPv4 address on the local network."
+  ],
+  "wrong": [
+   "ARP resolves host names into IP addresses for client devices.",
+   "ARP assigns IP addresses to hosts when they join the network.",
+   "ARP routes packets between different subnets on a router."
+  ],
+  "ex": "ARP maps IPv4 addresses to MAC addresses on a local network."
+ },
+ {
+  "q": "Which of the following describes why ARP is vulnerable to attack?",
+  "correct": [
+   "No authentication"
+  ],
+  "wrong": [
+   "Uses strong encryption",
+   "Requires certificates",
+   "Runs only on routers"
+  ],
+  "ex": "Hosts accept ARP replies without verifying them."
+ },
+ {
+  "q": "Which of the following destination MAC address does an ARP request use?",
+  "correct": [
+   "Broadcast"
+  ],
+  "wrong": [
+   "Gateway unicast",
+   "Multicast group",
+   "Loopback MAC"
+  ],
+  "ex": "ARP requests are broadcast to all hosts on the segment."
+ },
+ {
+  "q": "Which of the following BEST describes a gratuitous ARP?",
+  "correct": [
+   "Unsolicited announcement"
+  ],
+  "wrong": [
+   "A DNS query",
+   "A DHCP discover",
+   "An ICMP echo"
+  ],
+  "ex": "Hosts announce their own IP-to-MAC mapping without a request."
+ },
+ {
+  "q": "An attacker sends unsolicited ARP replies claiming the gateway's IP belongs to the attacker's MAC.\nWhich ARP weakness is being abused?",
+  "correct": [
+   "Unverified ARP replies"
+  ],
+  "wrong": [
+   "ARP encryption flaws",
+   "ARP certificate expiry",
+   "ARP rate limits"
+  ],
+  "ex": "Hosts update caches from any reply."
+ },
+ {
+  "q": "A student lists ARP facts.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "IPv4 to MAC",
+   "No authentication"
+  ],
+  "wrong": [
+   "ARP is used for IPv6 hosts",
+   "ARP routes packets between subnets",
+   "ARP encrypts Ethernet frames"
+  ],
+  "ex": "ARP is IPv4-only and unauthenticated."
+ },
+ {
+  "q": "Which of the following protocol replaces ARP in IPv6?",
+  "correct": [
+   "NDP"
+  ],
+  "wrong": [
+   "DHCPv6",
+   "ICMPv4",
+   "RARP"
+  ],
+  "ex": "Neighbor Discovery Protocol handles address resolution in IPv6."
+ },
+ {
+  "q": "Which of the following command displays the ARP cache on a Windows PC?",
+  "correct": [
+   "arp -a"
+  ],
+  "wrong": [
+   "ipconfig /all",
+   "netstat -r",
+   "nslookup"
+  ],
+  "ex": "arp -a shows IP-to-MAC entries."
+ },
+ {
+  "q": "A technician runs \"arp -a\" and sees two different IPs mapped to the same MAC address, one being the default gateway.\nWhich is the MOST likely explanation?",
+  "correct": [
+   "ARP spoofing"
+  ],
+  "wrong": [
+   "DHCP lease renewal",
+   "DNS caching",
+   "NTP drift"
+  ],
+  "ex": "The attacker's MAC claims the gateway IP."
+ },
+ {
+  "q": "Which of the following OSI layers does ARP operate between?",
+  "correct": [
+   "Layers 2 and 3"
+  ],
+  "wrong": [
+   "Layers 4 and 5",
+   "Layers 6 and 7",
+   "Layers 1 and 2 only"
+  ],
+  "ex": "ARP links network-layer addresses to data-link addresses."
+ },
+ {
+  "q": "Which of the following BEST describes the ARP cache?",
+  "correct": [
+   "IP-MAC mappings"
+  ],
+  "wrong": [
+   "DNS records",
+   "DHCP leases",
+   "Routing tables"
+  ],
+  "ex": "Hosts cache recent ARP resolutions."
+ },
+ {
+  "q": "A host can't reach its gateway. The ARP cache shows an incomplete entry for the gateway IP.\nWhich is the MOST likely issue?",
+  "correct": [
+   "No ARP reply"
+  ],
+  "wrong": [
+   "The DNS server is down",
+   "DHCP failed on the host",
+   "The NTP clock drifted"
+  ],
+  "ex": "The gateway didn't respond to ARP."
+ },
+ {
+  "q": "An engineer defends against ARP-based attacks.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "DAI",
+   "DHCP snooping"
+  ],
+  "wrong": [
+   "Disable all of the VLANs",
+   "Open the trunk ports",
+   "Shorten the DNS TTL"
+  ],
+  "ex": "DAI uses the DHCP snooping database to validate ARP."
+ },
+ {
+  "q": "Which of the following switch feature validates ARP packets against trusted bindings?",
+  "correct": [
+   "Dynamic ARP Inspection"
+  ],
+  "wrong": [
+   "BPDU guard on ports",
+   "LACP on trunk links",
+   "PortFast on edge ports"
+  ],
+  "ex": "DAI drops ARP packets with invalid IP-MAC bindings."
+ },
+ {
+  "q": "Which of the following does Dynamic ARP Inspection rely on to know valid IP-MAC pairs?",
+  "correct": [
+   "The DHCP snooping binding table built from observed leases"
+  ],
+  "wrong": [
+   "The DNS zone records on the server",
+   "The NTP association list",
+   "The STP root election results"
+  ],
+  "ex": "Snooping bindings tell DAI what's legitimate."
+ },
+ {
+  "q": "DAI is enabled, but statically addressed servers lose connectivity.\nWhich is the BEST fix?",
+  "correct": [
+   "Add ARP ACLs"
+  ],
+  "wrong": [
+   "Disable the DHCP server",
+   "Disable all of the VLANs",
+   "Change the SSID name"
+  ],
+  "ex": "Static hosts need ARP ACL entries since they lack DHCP bindings."
+ },
+ {
+  "q": "Which of the following statements BEST describes a static ARP entry?",
+  "correct": [
+   "It is an IP-to-MAC mapping that an administrator configures manually."
+  ],
+  "wrong": [
+   "It is a mapping learned automatically from an ARP broadcast.",
+   "It is a mapping assigned to the host by a DHCP server.",
+   "It is a mapping learned from a DNS lookup for the host."
+  ],
+  "ex": "Static entries don't change from ARP replies."
+ },
+ {
+  "q": "A critical server must never have its gateway ARP entry changed by any reply.\nWhich option is BEST on that server?",
+  "correct": [
+   "Static ARP entry"
+  ],
+  "wrong": [
+   "Shorter ARP timeout",
+   "Larger DHCP scope",
+   "Hidden SSID"
+  ],
+  "ex": "Static entries resist spoofing on that host."
+ },
+ {
+  "q": "Which of the following is a drawback of static ARP entries?",
+  "correct": [
+   "They are hard to maintain and scale because each one is configured by hand."
+  ],
+  "wrong": [
+   "They are too secure to be useful on any production network.",
+   "They require DNSSEC to be enabled on every resolver.",
+   "They break VLAN tagging on every trunk link they cross."
+  ],
+  "ex": "Manual entries must be updated when hardware changes."
+ },
+ {
+  "q": "A student explains ARP operation.\nWhich messages are part of ARP? (Choose two.)",
+  "correct": [
+   "ARP request",
+   "ARP reply"
+  ],
+  "wrong": [
+   "DHCP offer",
+   "DNS response",
+   "ICMP redirect"
+  ],
+  "ex": "ARP uses requests and replies."
+ },
+ {
+  "q": "Which of the following network scope is ARP limited to?",
+  "correct": [
+   "Broadcast domain"
+  ],
+  "wrong": [
+   "The entire internet",
+   "All VLANs globally",
+   "Remote WAN sites"
+  ],
+  "ex": "ARP broadcasts don't cross routers."
+ },
+ {
+  "q": "An attacker on VLAN 10 tries ARP attacks against hosts on VLAN 20.\nWhich statement is TRUE?",
+  "correct": [
+   "Stays in VLAN"
+  ],
+  "wrong": [
+   "ARP crosses routers freely",
+   "DNS forwards the attack",
+   "It floods every WAN site"
+  ],
+  "ex": "ARP is confined to the local segment."
+ },
+ {
+  "q": "Which of the following describes an ARP timeout?",
+  "correct": [
+   "An entry's lifetime"
+  ],
+  "wrong": [
+   "A DHCP lease",
+   "A DNS TTL",
+   "An STP hello"
+  ],
+  "ex": "Cached entries expire after a period."
+ },
+ {
+  "q": "After replacing a server NIC, users can't reach the server for several minutes, then it works.\nWhich is the MOST likely reason?",
+  "correct": [
+   "Stale ARP caches"
+  ],
+  "wrong": [
+   "A wrong DNS TTL",
+   "A DHCP failure",
+   "An NTP error"
+  ],
+  "ex": "Clients cached the old MAC until entries expired or were updated."
+ },
+ {
+  "q": "Which of the following statements BEST describes proxy ARP?",
+  "correct": [
+   "A router answers ARP requests on behalf of hosts that are on another network."
+  ],
+  "wrong": [
+   "A host ignores every ARP request that it receives from others.",
+   "A switch floods every ARP request out all of its ports.",
+   "A DNS server answers ARP requests for its clients."
+  ],
+  "ex": "Routers reply with their MAC on behalf of remote hosts."
+ },
+ {
+  "q": "An analyst monitors for ARP abuse.\nWhich indicators are suspicious? (Choose two.)",
+  "correct": [
+   "Gateway MAC change",
+   "Gratuitous ARP flood"
+  ],
+  "wrong": [
+   "Normal ARP requests",
+   "Routine DHCP renewals",
+   "Routine DNS lookups"
+  ],
+  "ex": "Unexpected MAC changes and floods of gratuitous ARP suggest attacks."
+ },
+ {
+  "q": "Which of the following tool can alert when IP-to-MAC mappings change?",
+  "correct": [
+   "arpwatch monitoring"
+  ],
+  "wrong": [
+   "A cable certifier",
+   "A light meter",
+   "A spectrum analyzer"
+  ],
+  "ex": "arpwatch tracks ARP changes."
+ },
+ {
+  "q": "arpwatch sends an alert: \"flip flop\" for 10.0.0.1 between two MAC addresses.\nWhich does this MOST likely indicate?",
+  "correct": [
+   "ARP spoofing"
+  ],
+  "wrong": [
+   "DHCP renewal",
+   "DNS update",
+   "NTP sync"
+  ],
+  "ex": "Two MACs claiming one IP suggests spoofing."
+ },
+ {
+  "q": "Which of the following statements BEST describes RARP?",
+  "correct": [
+   "RARP is a legacy protocol that let a host learn its IP from its MAC address."
+  ],
+  "wrong": [
+   "RARP is the modern protocol that maps IP addresses to MACs.",
+   "RARP is the protocol that resolves host names to IP addresses.",
+   "RARP is the protocol that resolves IP addresses to host names."
+  ],
+  "ex": "Reverse ARP is obsolete, replaced by BOOTP/DHCP."
+ },
+ {
+  "q": "A switch has DAI enabled, and an uplink to another switch keeps dropping ARP packets.\nWhich is the BEST fix?",
+  "correct": [
+   "Trust the uplink"
+  ],
+  "wrong": [
+   "Disable VLANs",
+   "Remove DAI",
+   "Shut the port"
+  ],
+  "ex": "Inter-switch links should be trusted for DAI."
+ },
+ {
+  "q": "Which of the following DAI port state allows ARP without inspection?",
+  "correct": [
+   "Trusted"
+  ],
+  "wrong": [
+   "Untrusted",
+   "Err-disabled",
+   "Blocking"
+  ],
+  "ex": "Trusted ports bypass inspection."
+ },
+ {
+  "q": "An engineer configures DAI.\nWhich steps are needed? (Choose two.)",
+  "correct": [
+   "Enable DHCP snooping",
+   "Trust uplinks"
+  ],
+  "wrong": [
+   "Trust all user ports",
+   "Disable snooping",
+   "Disable VLANs"
+  ],
+  "ex": "DAI depends on snooping and trusted infrastructure ports."
+ },
+ {
+  "q": "Which of the following describes ARP's role in an on-path attack?",
+  "correct": [
+   "Redirects traffic"
+  ],
+  "wrong": [
+   "Encrypts traffic",
+   "Assigns an IP",
+   "Resolves names"
+  ],
+  "ex": "Poisoned ARP caches send traffic to the attacker."
+ },
+ {
+  "q": "Hosts on a LAN suddenly send all internet traffic to a laptop instead of the router.\nWhich is the MOST likely cause?",
+  "correct": [
+   "ARP cache poisoning"
+  ],
+  "wrong": [
+   "DNS TTL expiry",
+   "A DHCP failure",
+   "NTP clock drift"
+  ],
+  "ex": "Poisoned caches map the gateway IP to the laptop's MAC."
+ },
+ {
+  "q": "Which of the following encryption best protects data even if ARP is spoofed?",
+  "correct": [
+   "TLS/HTTPS"
+  ],
+  "wrong": [
+   "Plain HTTP",
+   "Telnet",
+   "FTP"
+  ],
+  "ex": "Encryption keeps intercepted data unreadable."
+ },
+ {
+  "q": "An attacker successfully intercepts traffic via ARP spoofing, but users' sessions use HTTPS.\nWhich is TRUE?",
+  "correct": [
+   "Still encrypted"
+  ],
+  "wrong": [
+   "Passwords become visible",
+   "The attack fails entirely",
+   "DNS stops working"
+  ],
+  "ex": "Encryption protects confidentiality."
+ },
+ {
+  "q": "Which of the following is MOST likely to generate legitimate gratuitous ARPs?",
+  "correct": [
+   "HA gateway failover"
+  ],
+  "wrong": [
+   "DNS lookups",
+   "DHCP option 6",
+   "SNMP traps"
+  ],
+  "ex": "Devices announce new IP/MAC ownership after failover."
+ },
+ {
+  "q": "A student compares ARP and NDP.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "ARP is for IPv4",
+   "NDP is for IPv6"
+  ],
+  "wrong": [
+   "NDP uses ARP broadcasts",
+   "ARP uses ICMPv6 messages",
+   "Both rely on DNS lookups"
+  ],
+  "ex": "ARP is IPv4; NDP uses ICMPv6 multicast."
+ },
+ {
+  "q": "Which of the following IPv6 feature protects against NDP spoofing similar to DAI?",
+  "correct": [
+   "RA Guard"
+  ],
+  "wrong": [
+   "DHCP option 43",
+   "STP PortFast",
+   "VLAN pruning"
+  ],
+  "ex": "IPv6 first-hop security features validate ND messages."
+ },
+ {
+  "q": "A security team wants to protect IPv6 hosts from rogue router advertisements.\nWhich feature is BEST?",
+  "correct": [
+   "RA Guard"
+  ],
+  "wrong": [
+   "ARP ACL",
+   "BPDU guard",
+   "PortFast"
+  ],
+  "ex": "RA Guard blocks unauthorized RAs."
+ },
+ {
+  "q": "Which of the following is MOST likely to be in an ARP reply?",
+  "correct": [
+   "Sender MAC/IP"
+  ],
+  "wrong": [
+   "DNS servers",
+   "DHCP lease time",
+   "A default route"
+  ],
+  "ex": "ARP replies include hardware and protocol addresses."
+ },
+ {
+  "q": "A network engineer captures traffic and sees an ARP reply with no matching request.\nWhich is TRUE?",
+  "correct": [
+   "Possibly spoofed"
+  ],
+  "wrong": [
+   "Always a DHCP problem",
+   "Always a DNS problem",
+   "Always normal behavior"
+  ],
+  "ex": "Unsolicited replies need scrutiny."
+ },
+ {
+  "q": "Which of the following is BEST to reduce ARP attack scope?",
+  "correct": [
+   "Smaller VLANs"
+  ],
+  "wrong": [
+   "One flat network",
+   "More broadcast domains merged",
+   "Disable segmentation"
+  ],
+  "ex": "Smaller broadcast domains limit exposure."
+ },
+ {
+  "q": "An admin reviews switch Layer 2 security.\nWhich features protect ARP? (Choose two.)",
+  "correct": [
+   "DAI",
+   "DHCP snooping"
+  ],
+  "wrong": [
+   "STP PortFast",
+   "LACP bundling",
+   "VTP pruning"
+  ],
+  "ex": "DAI and snooping work together."
+ },
+ {
+  "q": "DHCP snooping is enabled, but DAI is not.\nWhich attack is still possible?",
+  "correct": [
+   "An attacker can still send forged ARP replies to poison host caches."
+  ],
+  "wrong": [
+   "A rogue DHCP server can still hand out leases on untrusted ports.",
+   "A DHCP starvation attack can still fully exhaust the address pool.",
+   "Untrusted ports can still send DHCP offers to the clients."
+  ],
+  "ex": "Snooping alone doesn't validate ARP."
+ },
+ {
+  "q": "Which of the following is MOST likely to break if DAI is enabled without DHCP snooping bindings?",
+  "correct": [
+   "Valid ARP drops"
+  ],
+  "wrong": [
+   "DNS name lookups",
+   "NTP time sync",
+   "Wi-Fi client roaming"
+  ],
+  "ex": "Without bindings, valid ARP may be denied."
+ },
+ {
+  "q": "An IoT device uses a static IP and stops working after DAI is enabled.\nWhich is the BEST fix?",
+  "correct": [
+   "ARP ACL for device"
+  ],
+  "wrong": [
+   "Disable DAI globally now",
+   "Remove the device's VLAN",
+   "Change the SSID name"
+  ],
+  "ex": "Add a static binding or ARP ACL."
+ },
+ {
+  "q": "Which of the following CIA element is MOST at risk from ARP manipulation?",
+  "correct": [
+   "Data confidentiality"
+  ],
+  "wrong": [
+   "Power",
+   "Cooling capacity",
+   "Software licensing"
+  ],
+  "ex": "Attackers can read redirected traffic."
+ },
+ {
+  "q": "A security analyst lists ARP-based attacks.\nWhich are ARP-based? (Choose two.)",
+  "correct": [
+   "ARP poisoning",
+   "ARP spoofing"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "VLAN double tagging",
+   "SYN flood"
+  ],
+  "ex": "Both manipulate ARP mappings."
+ },
+ {
+  "q": "Which of the following describes the effect of clearing the ARP cache on a host?",
+  "correct": [
+   "The host relearns its IP-to-MAC mappings as it sends traffic."
+  ],
+  "wrong": [
+   "The host deletes every DNS record that it has cached.",
+   "The host releases its DHCP lease and requests a new one.",
+   "The host removes its default route from the routing table."
+  ],
+  "ex": "The host must ARP again for destinations."
+ }
+]

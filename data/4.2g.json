@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes DNS cache poisoning?",
+  "correct": [
+   "Forged cached records"
+  ],
+  "wrong": [
+   "Overfilling a switch CAM table",
+   "Forged ARP replies on a LAN",
+   "Rogue DHCP offers to clients"
+  ],
+  "ex": "The resolver caches attacker-supplied records and serves them to clients."
+ },
+ {
+  "q": "Users typing the correct bank URL are sent to a fake site. The company's DNS resolver returns an attacker's IP for the bank's domain.\nWhich attack is MOST likely?",
+  "correct": [
+   "DNS cache poisoning"
+  ],
+  "wrong": [
+   "ARP spoofing on the LAN",
+   "VLAN hopping attack",
+   "SYN flood attack"
+  ],
+  "ex": "The resolver cache contains a forged record."
+ },
+ {
+  "q": "Which of the following BEST protects DNS answers from being forged?",
+  "correct": [
+   "DNSSEC signing"
+  ],
+  "wrong": [
+   "Longer leases",
+   "Port security",
+   "Hidden SSIDs"
+  ],
+  "ex": "DNSSEC signs records so resolvers can validate them."
+ },
+ {
+  "q": "Which of the following is the impact of a poisoned resolver?",
+  "correct": [
+   "Many users misdirected"
+  ],
+  "wrong": [
+   "Only one host affected ever",
+   "Switch ports shut down",
+   "Wi-Fi channels change"
+  ],
+  "ex": "Every client using the resolver gets the bad answer."
+ },
+ {
+  "q": "A security engineer hardens a recursive resolver.\nWhich actions reduce poisoning risk? (Choose two.)",
+  "correct": [
+   "DNSSEC validation",
+   "Port randomization"
+  ],
+  "wrong": [
+   "Use one fixed source port",
+   "Allow open recursion to all",
+   "Disable resolver logging"
+  ],
+  "ex": "Validation and randomization make forgery harder."
+ },
+ {
+  "q": "Which of the following DNS response field randomization helps prevent poisoning?",
+  "correct": [
+   "Query ID and port"
+  ],
+  "wrong": [
+   "The record TTL value",
+   "The record type field",
+   "The zone name field"
+  ],
+  "ex": "Attackers must guess IDs and ports to forge responses."
+ },
+ {
+  "q": "An attacker floods a resolver with forged responses guessing transaction IDs while it awaits a real answer.\nWhich attack is this?",
+  "correct": [
+   "DNS cache poisoning"
+  ],
+  "wrong": [
+   "DNS amplification attack",
+   "DHCP starvation attack",
+   "MAC flooding attack"
+  ],
+  "ex": "Racing forged answers is a poisoning technique."
+ },
+ {
+  "q": "Which of the following describes the \"Kaminsky\" attack?",
+  "correct": [
+   "Poisoning via random subdomains"
+  ],
+  "wrong": [
+   "ARP spoofing with gratuitous ARP",
+   "VLAN hopping with DTP",
+   "Evil twin with captive portal"
+  ],
+  "ex": "Querying random names gives many chances to poison authority records."
+ },
+ {
+  "q": "A poisoned record has a TTL of 86,400 seconds.\nHow long could users be misdirected if not flushed?",
+  "correct": [
+   "Up to 24 hours"
+  ],
+  "wrong": [
+   "Up to 1 minute",
+   "Up to 1 second",
+   "Forever"
+  ],
+  "ex": "Cached records persist until TTL expires."
+ },
+ {
+  "q": "Which of the following is the BEST immediate response after detecting a poisoned resolver cache?",
+  "correct": [
+   "Flush the cache"
+  ],
+  "wrong": [
+   "Increase the TTL",
+   "Disable DNSSEC",
+   "Open recursion"
+  ],
+  "ex": "Flushing removes bad entries."
+ },
+ {
+  "q": "An analyst investigates DNS poisoning.\nWhich indicators are relevant? (Choose two.)",
+  "correct": [
+   "Unexpected IPs",
+   "Certificate mismatch"
+  ],
+  "wrong": [
+   "Normal TTL values only",
+   "Correct A records returned",
+   "Faster name resolution"
+  ],
+  "ex": "Wrong IPs and certificate warnings suggest redirection."
+ },
+ {
+  "q": "Users are redirected to a fake site, but browsers show certificate errors.\nWhich conclusion is MOST likely?",
+  "correct": [
+   "Redirect to impostor server"
+  ],
+  "wrong": [
+   "Valid certificate on real site",
+   "DHCP is misconfigured",
+   "NTP drift"
+  ],
+  "ex": "The impostor can't present a valid cert for the real domain."
+ },
+ {
+  "q": "Which of the following describes \"pharming\"?",
+  "correct": [
+   "DNS redirection"
+  ],
+  "wrong": [
+   "Phishing via text message",
+   "Physical tailgating",
+   "Network port scanning"
+  ],
+  "ex": "Pharming redirects users to fraudulent sites through DNS tampering."
+ },
+ {
+  "q": "A company wants clients to verify DNS answers end-to-end from authoritative servers.\nWhich is BEST?",
+  "correct": [
+   "DNSSEC validation"
+  ],
+  "wrong": [
+   "DoH only",
+   "Longer TTL",
+   "Static IP"
+  ],
+  "ex": "DNSSEC validates authenticity."
+ },
+ {
+  "q": "Which of the following does DNSSEC NOT provide?",
+  "correct": [
+   "Query confidentiality"
+  ],
+  "wrong": [
+   "Origin authentication",
+   "Data integrity",
+   "Signed records"
+  ],
+  "ex": "DNSSEC doesn't encrypt queries; DoH/DoT do."
+ },
+ {
+  "q": "A student compares DNS security tools.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "DNSSEC signs records",
+   "DoH encrypts queries"
+  ],
+  "wrong": [
+   "DNSSEC encrypts queries",
+   "DoH signs zones",
+   "Both stop DHCP spoofing"
+  ],
+  "ex": "DNSSEC = integrity; DoH = confidentiality."
+ },
+ {
+  "q": "Which of the following DNS server types is MOST likely targeted by cache poisoning?",
+  "correct": [
+   "Recursive resolver"
+  ],
+  "wrong": [
+   "Root hints file",
+   "Local hosts file",
+   "Authoritative-only server"
+  ],
+  "ex": "Resolvers cache answers."
+ },
+ {
+  "q": "A small office uses its ISP's resolver, which is poisoned. Internal servers are unaffected.\nWhich users are MOST affected?",
+  "correct": [
+   "All users who send queries to the ISP's poisoned resolver."
+  ],
+  "wrong": [
+   "Only the single host that first queried the poisoned name.",
+   "Only users whose laptops are connected through Wi-Fi.",
+   "Only the servers that are hosted inside the office."
+  ],
+  "ex": "Everyone relying on that resolver is impacted."
+ },
+ {
+  "q": "Which of the following local file can be modified by malware to poison name resolution on one host?",
+  "correct": [
+   "hosts file"
+  ],
+  "wrong": [
+   "MIB file",
+   "DHCP lease file",
+   "STP config"
+  ],
+  "ex": "The hosts file overrides DNS locally."
+ },
+ {
+  "q": "One PC always resolves a banking site to a strange IP, while others resolve correctly.\nWhich should be checked FIRST?",
+  "correct": [
+   "Hosts file"
+  ],
+  "wrong": [
+   "Root servers",
+   "DHCP scope",
+   "Switch MAC table"
+  ],
+  "ex": "Local tampering affects only that host."
+ },
+ {
+  "q": "Which of the following describes DNS cache \"TTL\" relevance to poisoning?",
+  "correct": [
+   "Sets the poison duration"
+  ],
+  "wrong": [
+   "It encrypts the records",
+   "It signs the records",
+   "It compresses the records"
+  ],
+  "ex": "Bad entries persist for the TTL."
+ },
+ {
+  "q": "An admin responds to a poisoned resolver.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Flush cache",
+   "Enable validation"
+  ],
+  "wrong": [
+   "Raise all TTL values",
+   "Disable resolver logging",
+   "Open recursion to all"
+  ],
+  "ex": "Clear bad data and prevent recurrence."
+ },
+ {
+  "q": "A company's DNS resolver allows recursion for any internet host.\nWhich risk increases?",
+  "correct": [
+   "Abuse by attackers"
+  ],
+  "wrong": [
+   "Faster lookups for users",
+   "Lower bandwidth usage",
+   "Better overall security"
+  ],
+  "ex": "Open resolvers are abused."
+ },
+ {
+  "q": "Which of the following BEST limits who can use a recursive resolver?",
+  "correct": [
+   "A recursion ACL"
+  ],
+  "wrong": [
+   "Use longer TTLs",
+   "Add more A records",
+   "Disable DNSSEC"
+  ],
+  "ex": "Allow only internal clients."
+ },
+ {
+  "q": "DNSSEC validation fails for a legitimate domain after the domain owner rolls keys incorrectly.\nWhich result is MOST likely?",
+  "correct": [
+   "Validating resolvers return SERVFAIL, so users can no longer reach the domain at all."
+  ],
+  "wrong": [
+   "Resolvers return a poisoned answer that points to an attacker.",
+   "Resolvers silently ignore DNSSEC and return the unsigned answer.",
+   "Clients fall back to the hosts file for that domain automatically."
+  ],
+  "ex": "Validating resolvers reject bad signatures."
+ },
+ {
+  "q": "Which of the following DNSSEC record type holds a signature?",
+  "correct": [
+   "RRSIG"
+  ],
+  "wrong": [
+   "MX mail record",
+   "PTR reverse record",
+   "CNAME alias record"
+  ],
+  "ex": "RRSIG records contain signatures over record sets."
+ },
+ {
+  "q": "Which of the following DNSSEC record type holds a zone's public key?",
+  "correct": [
+   "DNSKEY"
+  ],
+  "wrong": [
+   "TXT text record",
+   "SRV service record",
+   "AAAA host record"
+  ],
+  "ex": "DNSKEY publishes keys used to verify signatures."
+ },
+ {
+  "q": "A security team sees DNS responses for internal domains arriving from an external IP that never received a query.\nWhich attack is MOST likely being attempted?",
+  "correct": [
+   "Cache poisoning"
+  ],
+  "wrong": [
+   "VLAN hopping attack",
+   "Physical tailgating",
+   "Network port scanning"
+  ],
+  "ex": "Unsolicited answers are poisoning attempts."
+ },
+ {
+  "q": "An engineer lists DNS poisoning outcomes.\nWhich are possible? (Choose two.)",
+  "correct": [
+   "Credential theft",
+   "Malware downloads"
+  ],
+  "wrong": [
+   "Faster web browsing",
+   "Stronger encryption",
+   "Lower network latency"
+  ],
+  "ex": "Redirection enables phishing and malware delivery."
+ },
+ {
+  "q": "Which of the following CIA element is MOST directly attacked by DNS poisoning?",
+  "correct": [
+   "DNS data integrity"
+  ],
+  "wrong": [
+   "Availability of power",
+   "Cooling capacity",
+   "Physical cable integrity"
+  ],
+  "ex": "Poisoning corrupts DNS data."
+ },
+ {
+  "q": "After a poisoning incident, an admin wants to prevent clients from using unauthorized external resolvers.\nWhich control is BEST?",
+  "correct": [
+   "Block other DNS"
+  ],
+  "wrong": [
+   "Allow all DNS outbound",
+   "Disable internal DNS",
+   "Use plain HTTP only"
+  ],
+  "ex": "Force clients to use the protected resolver."
+ },
+ {
+  "q": "Which of the following describes \"DNS hijacking\" at the registrar level?",
+  "correct": [
+   "Altered NS records"
+  ],
+  "wrong": [
+   "Flooding a resolver",
+   "Spoofing ARP replies",
+   "Running rogue DHCP"
+  ],
+  "ex": "Attackers alter domain delegation to their servers."
+ },
+ {
+  "q": "An attacker gains access to a company's domain registrar account and changes its name servers.\nWhich control would BEST have prevented this?",
+  "correct": [
+   "Enabling MFA on the registrar account and a registrar lock on the domain."
+  ],
+  "wrong": [
+   "Enabling DNSSEC validation on the company's internal resolvers.",
+   "Using longer TTL values on all of the company's DNS records.",
+   "Adding a second MX record for the company's mail domain."
+  ],
+  "ex": "Protect registrar accounts."
+ },
+ {
+  "q": "Which of the following BEST describes \"domain lock\" at a registrar?",
+  "correct": [
+   "Blocks changes"
+  ],
+  "wrong": [
+   "Encrypts DNS queries",
+   "Signs DNS records",
+   "Blocks recursive lookups"
+  ],
+  "ex": "Registry/registrar locks prevent transfers and edits."
+ },
+ {
+  "q": "A manager reviews DNS protection layers.\nWhich are protective measures? (Choose two.)",
+  "correct": [
+   "DNSSEC",
+   "Registrar MFA"
+  ],
+  "wrong": [
+   "Open recursion",
+   "Default credentials",
+   "Static TTL 0"
+  ],
+  "ex": "Protect both records and management accounts."
+ },
+ {
+  "q": "Users report being redirected only when on the office network, not on home networks.\nWhich is the MOST likely location of the problem?",
+  "correct": [
+   "Office DNS resolver"
+  ],
+  "wrong": [
+   "Users' home routers",
+   "Public root servers",
+   "Website hosting"
+  ],
+  "ex": "The issue is local to the office resolver."
+ },
+ {
+  "q": "Which of the following tool can show which IP a resolver returns for a domain?",
+  "correct": [
+   "nslookup/dig"
+  ],
+  "wrong": [
+   "ping only",
+   "tracert only",
+   "arp -a"
+  ],
+  "ex": "DNS query tools show answers and the server used."
+ },
+ {
+  "q": "A technician runs nslookup against the internal resolver and against 1.1.1.1 and gets different IPs for the same domain.\nWhich is the MOST likely conclusion?",
+  "correct": [
+   "The internal resolver has likely been poisoned with a forged record."
+  ],
+  "wrong": [
+   "The public resolver 1.1.1.1 is returning a poisoned answer to everyone.",
+   "The technician typed the domain incorrectly in one of the two lookups.",
+   "The domain's TTL has expired, so both answers are equally valid."
+  ],
+  "ex": "A discrepancy suggests local poisoning (or split DNS)."
+ },
+ {
+  "q": "Which of the following BEST describes a DNS sinkhole compared to DNS poisoning?",
+  "correct": [
+   "Defense vs. attack"
+  ],
+  "wrong": [
+   "Both are attack types",
+   "Both encrypt queries",
+   "Both sign zone files"
+  ],
+  "ex": "Sinkholes redirect intentionally for defense."
+ },
+ {
+  "q": "A security team uses protective DNS services.\nWhich benefits apply? (Choose two.)",
+  "correct": [
+   "Block bad domains",
+   "Lookup logging"
+  ],
+  "wrong": [
+   "Faster endpoint CPUs",
+   "More DHCP leases",
+   "Larger IP subnets"
+  ],
+  "ex": "Protective DNS filters and records lookups."
+ },
+ {
+  "q": "Malware on endpoints changes their DNS server setting to an attacker's resolver.\nWhich control BEST detects or prevents this?",
+  "correct": [
+   "Egress DNS block"
+  ],
+  "wrong": [
+   "Longer DNS TTLs",
+   "A larger DHCP scope",
+   "A hidden SSID"
+  ],
+  "ex": "Egress filtering and endpoint security stop rogue DNS use."
+ },
+ {
+  "q": "Which of the following is MOST likely to show up in logs during a poisoning attempt?",
+  "correct": [
+   "Mismatched replies"
+  ],
+  "wrong": [
+   "Many DHCP ACK messages",
+   "Many ARP request frames",
+   "Many STP BPDU frames"
+  ],
+  "ex": "Spoofed responses with wrong IDs appear."
+ },
+ {
+  "q": "A resolver logs thousands of responses with mismatched transaction IDs within seconds.\nWhich is the BEST conclusion?",
+  "correct": [
+   "Someone is attempting to poison the resolver's cache with forged replies."
+  ],
+  "wrong": [
+   "This is normal resolver traffic during busy business hours.",
+   "The DHCP server is renewing leases for many clients at once.",
+   "The resolver's DNSSEC keys have expired and must be rolled."
+  ],
+  "ex": "Mass forged responses indicate attack."
+ },
+ {
+  "q": "Which of the following describes the relationship between DNS poisoning and phishing?",
+  "correct": [
+   "DNS poisoning silently sends users to fake sites built for phishing."
+  ],
+  "wrong": [
+   "Phishing emails encrypt DNS queries so poisoning cannot be seen.",
+   "DNS poisoning and phishing are unrelated attacks with no overlap.",
+   "Phishing prevents DNS poisoning by forcing users to use HTTPS."
+  ],
+  "ex": "Redirection sends users to fake login pages."
+ },
+ {
+  "q": "An analyst explains why HTTPS helps against DNS poisoning.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Fake site lacks valid cert",
+   "Browser shows warning"
+  ],
+  "wrong": [
+   "HTTPS fixes DNS cache",
+   "HTTPS signs DNS",
+   "HTTPS removes need for DNS"
+  ],
+  "ex": "Certificate validation exposes impostors."
+ },
+ {
+  "q": "A user ignores a certificate warning on a redirected banking site and enters credentials.\nWhich training topic is MOST relevant?",
+  "correct": [
+   "Heed cert warnings"
+  ],
+  "wrong": [
+   "Use longer SSID names",
+   "Change VLAN numbers",
+   "Disable DNS lookups"
+  ],
+  "ex": "Users should not bypass warnings."
+ },
+ {
+  "q": "Which of the following describes HSTS?",
+  "correct": [
+   "Forces HTTPS"
+  ],
+  "wrong": [
+   "Signs DNS records",
+   "Encrypts DNS queries",
+   "Assigns IP addresses"
+  ],
+  "ex": "HTTP Strict Transport Security prevents downgrade to HTTP."
+ },
+ {
+  "q": "A company wants browsers to refuse to connect to its site over plain HTTP or with invalid certs.\nWhich is BEST?",
+  "correct": [
+   "HSTS"
+  ],
+  "wrong": [
+   "DNSSEC only",
+   "Longer TTL",
+   "Hidden SSID"
+  ],
+  "ex": "HSTS enforces HTTPS."
+ },
+ {
+  "q": "Which of the following is the BEST summary of DNS poisoning?",
+  "correct": [
+   "Misdirect via cache"
+  ],
+  "wrong": [
+   "Flood links to deny service",
+   "Forge ARP to sniff a LAN",
+   "Rogue DHCP sets wrong gateway"
+  ],
+  "ex": "Poisoned caches send users to wrong IPs."
+ },
+ {
+  "q": "Which of the following is a key difference between DNS poisoning and DNS amplification?",
+  "correct": [
+   "Poisoning misdirects users with forged records, while amplification floods victims with traffic."
+  ],
+  "wrong": [
+   "Both attacks flood their victims with large DNS responses.",
+   "Both attacks forge records to misdirect users to fake sites.",
+   "Poisoning floods victims, while amplification forges cached records."
+  ],
+  "ex": "Poisoning misdirects; amplification floods."
+ }
+]

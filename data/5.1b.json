@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following is the SECOND step of the CompTIA troubleshooting methodology?",
+  "correct": [
+   "Establish a theory"
+  ],
+  "wrong": [
+   "Identify the problem",
+   "Test the theory",
+   "Document findings"
+  ],
+  "ex": "After identifying the problem, establish a theory of probable cause."
+ },
+ {
+  "q": "Which of the following BEST applies the \"question the obvious\" step?",
+  "correct": [
+   "Check simple causes"
+  ],
+  "wrong": [
+   "Assume complex failures first",
+   "Skip the basic checks",
+   "Replace the core switch"
+  ],
+  "ex": "Simple causes (power, cables, settings) are often overlooked."
+ },
+ {
+  "q": "A user's PC has no network access. The technician theorizes the patch cable is unplugged before checking anything else.\nWhich approach is this?",
+  "correct": [
+   "Question the obvious"
+  ],
+  "wrong": [
+   "Divide and conquer",
+   "Top-to-bottom OSI",
+   "Escalation to vendor"
+  ],
+  "ex": "Starting with the simplest likely cause."
+ },
+ {
+  "q": "Which of the following describes the bottom-to-top OSI approach?",
+  "correct": [
+   "Start at Physical layer"
+  ],
+  "wrong": [
+   "Start at Application layer",
+   "Start at Network layer",
+   "Start at random layer"
+  ],
+  "ex": "Begin with cables and links and move up."
+ },
+ {
+  "q": "Which of the following describes the top-to-bottom OSI approach?",
+  "correct": [
+   "Start at Layer 7"
+  ],
+  "wrong": [
+   "Start at the Physical layer",
+   "Start at the Data Link layer",
+   "Start at the Transport layer"
+  ],
+  "ex": "Begin with the application and work down."
+ },
+ {
+  "q": "A user can't open one website but other sites work. The technician begins by checking the browser and the site's DNS name.\nWhich approach is BEST described?",
+  "correct": [
+   "Top-to-bottom"
+  ],
+  "wrong": [
+   "Bottom-to-top",
+   "Divide and conquer",
+   "Random testing"
+  ],
+  "ex": "Starting at the application layer is top-down."
+ },
+ {
+  "q": "A PC shows no link light. The technician starts by checking the cable and switch port.\nWhich approach is this?",
+  "correct": [
+   "Bottom-to-top"
+  ],
+  "wrong": [
+   "Top-to-bottom",
+   "Divide and conquer",
+   "Escalate first"
+  ],
+  "ex": "Starting at Layer 1 is bottom-up."
+ },
+ {
+  "q": "Which of the following describes the divide-and-conquer approach?",
+  "correct": [
+   "Start mid-stack"
+  ],
+  "wrong": [
+   "Always start at Layer 1",
+   "Always start at Layer 7",
+   "Test every layer at once"
+  ],
+  "ex": "Begin at a middle layer (often Layer 3) and move up or down based on results."
+ },
+ {
+  "q": "A technician pings the default gateway first. The ping succeeds, so they move up to test DNS and applications.\nWhich approach is this?",
+  "correct": [
+   "Divide and conquer"
+  ],
+  "wrong": [
+   "Bottom-to-top only",
+   "Top-to-bottom only",
+   "Question the obvious"
+  ],
+  "ex": "Starting at Layer 3 and moving based on results."
+ },
+ {
+  "q": "A student lists OSI troubleshooting approaches.\nWhich are valid approaches? (Choose two.)",
+  "correct": [
+   "Top-to-bottom",
+   "Divide and conquer"
+  ],
+  "wrong": [
+   "Left-to-right by device",
+   "Random guessing",
+   "Vendor-first escalation"
+  ],
+  "ex": "Top-down, bottom-up, and divide-and-conquer."
+ },
+ {
+  "q": "Which of the following BEST describes a \"theory of probable cause\"?",
+  "correct": [
+   "Likely explanation"
+  ],
+  "wrong": [
+   "The final confirmed cause",
+   "A documented lesson",
+   "An implemented fix"
+  ],
+  "ex": "A theory is an educated guess to be tested."
+ },
+ {
+  "q": "Users on one VLAN can't get IP addresses after a switch change. The technician suspects the DHCP relay was removed.\nWhich step is the technician performing?",
+  "correct": [
+   "Establishing a theory"
+  ],
+  "wrong": [
+   "Implementing the fix",
+   "Verifying functionality",
+   "Documenting lessons"
+  ],
+  "ex": "Proposing a likely cause is establishing a theory."
+ },
+ {
+  "q": "Which of the following should guide the theory of probable cause?",
+  "correct": [
+   "Gathered evidence"
+  ],
+  "wrong": [
+   "Personal preference",
+   "Vendor marketing claims",
+   "Random selection"
+  ],
+  "ex": "Theories should be based on evidence."
+ },
+ {
+  "q": "A technician forms theories for a slow WAN link.\nWhich theories are reasonable? (Choose two.)",
+  "correct": [
+   "Link congestion",
+   "Duplex mismatch"
+  ],
+  "wrong": [
+   "Expired user passwords",
+   "Antivirus definition age",
+   "Desktop screen resolution"
+  ],
+  "ex": "Theories should relate to network causes."
+ },
+ {
+  "q": "A technician has three possible causes for an outage.\nWhich is the BEST way to prioritize them?",
+  "correct": [
+   "Most likely first"
+  ],
+  "wrong": [
+   "Least likely theory first",
+   "Most expensive theory first",
+   "Alphabetical order"
+  ],
+  "ex": "Test the most probable and easiest theories first."
+ },
+ {
+  "q": "Which of the following is MOST likely the first theory when one PC can't reach anything and its link light is off?",
+  "correct": [
+   "Physical issue"
+  ],
+  "wrong": [
+   "DNS server failure",
+   "A BGP route leak",
+   "A firewall rule change"
+  ],
+  "ex": "No link points to Layer 1."
+ },
+ {
+  "q": "A PC gets an APIPA address (169.254.x.x).\nWhich theory is MOST likely?",
+  "correct": [
+   "DHCP unreachable"
+  ],
+  "wrong": [
+   "DNS misconfigured",
+   "Proxy server down",
+   "Website offline"
+  ],
+  "ex": "APIPA indicates no DHCP response."
+ },
+ {
+  "q": "Which of the following theories BEST fits \"can ping IP but not hostname\"?",
+  "correct": [
+   "DNS issue"
+  ],
+  "wrong": [
+   "Bad cable",
+   "Wrong VLAN",
+   "STP loop"
+  ],
+  "ex": "IP works, so name resolution is the likely cause."
+ },
+ {
+  "q": "A user can reach local servers but not the internet. Other users are fine.\nWhich theory is MOST likely?",
+  "correct": [
+   "The PC most likely has a wrong default gateway configured."
+  ],
+  "wrong": [
+   "An ISP-wide outage is affecting every customer in the region.",
+   "The local file server's disk is full and rejecting requests.",
+   "The user's network cable is unplugged from the wall jack."
+  ],
+  "ex": "Local reachability with no remote access suggests a gateway issue."
+ },
+ {
+  "q": "A technician applies the OSI model to a VoIP quality problem.\nWhich layers are MOST relevant to check? (Choose two.)",
+  "correct": [
+   "Layer 1 cabling",
+   "Layer 3/4 QoS"
+  ],
+  "wrong": [
+   "Layer 7 (browser cache)",
+   "Layer 6 (file encoding)",
+   "Layer 5 (print spooler)"
+  ],
+  "ex": "Physical issues and network QoS affect VoIP."
+ },
+ {
+  "q": "Which of the following is NOT part of establishing a theory?",
+  "correct": [
+   "Implementing the fix"
+  ],
+  "wrong": [
+   "Questioning the obvious",
+   "Considering approaches",
+   "Using OSI model"
+  ],
+  "ex": "Implementation comes later."
+ },
+ {
+  "q": "A technician skips forming a theory and starts changing multiple settings at once.\nWhich risk is GREATEST?",
+  "correct": [
+   "Unclear cause"
+  ],
+  "wrong": [
+   "Faster documentation",
+   "Fewer help desk tickets",
+   "Clearer root cause"
+  ],
+  "ex": "Multiple simultaneous changes obscure cause."
+ },
+ {
+  "q": "Which of the following OSI approach is BEST when the problem clearly involves a single application?",
+  "correct": [
+   "Top-to-bottom"
+  ],
+  "wrong": [
+   "Bottom-to-top",
+   "Random",
+   "Vendor-first"
+  ],
+  "ex": "Start at the application layer."
+ },
+ {
+  "q": "Several users in one closet lose connectivity at once.\nWhich approach is MOST efficient to start?",
+  "correct": [
+   "Start bottom-to-top at the closet switch, power, and uplink."
+  ],
+  "wrong": [
+   "Start top-to-bottom by checking each user's applications.",
+   "Start by reinstalling the operating system on every PC.",
+   "Start by calling the ISP to report an internet outage."
+  ],
+  "ex": "Shared physical/infrastructure causes are likely."
+ },
+ {
+  "q": "Which of the following BEST describes \"consider multiple approaches\"?",
+  "correct": [
+   "Use OSI strategies"
+  ],
+  "wrong": [
+   "Make many changes at once",
+   "Ask many vendors to help",
+   "Buy several new devices"
+  ],
+  "ex": "Choose an appropriate troubleshooting approach."
+ },
+ {
+  "q": "A technician questions the obvious for a printer that won't print over the network.\nWhich checks fit? (Choose two.)",
+  "correct": [
+   "Powered on",
+   "Connected"
+  ],
+  "wrong": [
+   "Core router BGP peers",
+   "ISP peering status",
+   "DNSSEC key rollover"
+  ],
+  "ex": "Simple local causes come first."
+ },
+ {
+  "q": "A switch port's LED is amber and the device has no connectivity.\nWhich theory is MOST likely?",
+  "correct": [
+   "Port issue (err/STP)"
+  ],
+  "wrong": [
+   "DNS misconfiguration",
+   "Email server down",
+   "Certificate expired"
+  ],
+  "ex": "Amber often indicates port errors or blocking."
+ },
+ {
+  "q": "Which of the following is MOST likely to cause intermittent drops on a single wired PC?",
+  "correct": [
+   "Faulty cable"
+  ],
+  "wrong": [
+   "Root DNS outage",
+   "BGP flap",
+   "Cloud outage"
+  ],
+  "ex": "Physical faults often cause intermittent issues."
+ },
+ {
+  "q": "After a new VLAN is configured, users on it can reach each other but not other VLANs.\nWhich theory is MOST likely?",
+  "correct": [
+   "Missing SVI"
+  ],
+  "wrong": [
+   "Bad patch cables",
+   "Wrong wireless SSID",
+   "Expired certificates"
+  ],
+  "ex": "Inter-VLAN routing may be missing."
+ },
+ {
+  "q": "Which of the following describes the next step if all theories are ruled out?",
+  "correct": [
+   "New theory/escalate"
+  ],
+  "wrong": [
+   "Close the ticket",
+   "Blame the user",
+   "Stop troubleshooting"
+  ],
+  "ex": "Develop new theories or escalate."
+ },
+ {
+  "q": "A technician uses the divide-and-conquer approach.\nWhich actions fit? (Choose two.)",
+  "correct": [
+   "Ping gateway first",
+   "Move up or down"
+  ],
+  "wrong": [
+   "Always start at Layer 1",
+   "Always start at Layer 7",
+   "Skip testing entirely"
+  ],
+  "ex": "Start mid-stack and narrow."
+ },
+ {
+  "q": "A user can't reach a cloud app. Ping to 8.8.8.8 works, and nslookup resolves the app.\nWhich layer should the theory focus on NEXT?",
+  "correct": [
+   "Focus next on the application layer, such as the app or its service."
+  ],
+  "wrong": [
+   "Focus next on the physical layer by replacing the user's cable.",
+   "Focus next on DNS, since name resolution is likely failing.",
+   "Focus next on IP addressing, since the PC has no address."
+  ],
+  "ex": "Lower layers work; focus higher."
+ },
+ {
+  "q": "Which of the following describes Occam's razor in troubleshooting?",
+  "correct": [
+   "Simplest first"
+  ],
+  "wrong": [
+   "Most complex explanation first",
+   "Ignore the evidence",
+   "Test causes randomly"
+  ],
+  "ex": "The simplest cause that fits is often correct."
+ },
+ {
+  "q": "A whole floor loses network access at once.\nWhich theory is MOST likely?",
+  "correct": [
+   "Shared switch/uplink issue"
+  ],
+  "wrong": [
+   "Each PC's NIC failed",
+   "Every user's password expired",
+   "Each monitor failed"
+  ],
+  "ex": "A common component affects many users."
+ },
+ {
+  "q": "Which of the following describes a theory based on \"what changed\"?",
+  "correct": [
+   "Change-related cause"
+  ],
+  "wrong": [
+   "Hardware always fails",
+   "Users are always wrong",
+   "Vendors are always wrong"
+  ],
+  "ex": "Recent changes are common causes."
+ },
+ {
+  "q": "A firewall rule was added before an application stopped working.\nWhich theory is BEST?",
+  "correct": [
+   "New rule blocks it"
+  ],
+  "wrong": [
+   "A cable failure",
+   "A DNS root outage",
+   "Wi-Fi interference"
+  ],
+  "ex": "Correlate with the recent change."
+ },
+ {
+  "q": "A technician forms theories for \"no IP address.\"\nWhich causes are plausible? (Choose two.)",
+  "correct": [
+   "Scope exhausted",
+   "Relay missing"
+  ],
+  "wrong": [
+   "DNS server outage",
+   "Wrong subnet mask set",
+   "Duplex mismatch on port"
+  ],
+  "ex": "DHCP-related causes fit the symptom."
+ },
+ {
+  "q": "Which of the following describes the risk of skipping theory formation?",
+  "correct": [
+   "Wasted time"
+  ],
+  "wrong": [
+   "Faster fixes every time",
+   "Better documentation",
+   "Lower support costs"
+  ],
+  "ex": "Unstructured changes waste time."
+ },
+ {
+  "q": "Web browsing is slow for all users, but internal file transfers are fast.\nWhich theory is MOST likely?",
+  "correct": [
+   "An internet link or proxy issue, since internal transfers are fast."
+  ],
+  "wrong": [
+   "A LAN cable fault on every user's PC at the same time.",
+   "A failing hard drive on each workstation in the office.",
+   "A DHCP scope that has run out of addresses for users."
+  ],
+  "ex": "The issue is specific to internet traffic."
+ },
+ {
+  "q": "Which of the following BEST describes a theory at Layer 2?",
+  "correct": [
+   "VLAN misassignment"
+  ],
+  "wrong": [
+   "Bad application code",
+   "Wrong URL typed",
+   "Expired password"
+  ],
+  "ex": "VLANs are Layer 2."
+ },
+ {
+  "q": "A newly patched PC can't join the network, but an unpatched PC on the same port can.\nWhich theory is MOST likely?",
+  "correct": [
+   "A recent patch changed a setting that now fails the NAC check."
+  ],
+  "wrong": [
+   "The switch port has failed only for the patched PC.",
+   "The DNS server is refusing queries from patched PCs.",
+   "The PC's network cable was damaged during patching."
+  ],
+  "ex": "The change on the PC is the likely cause."
+ },
+ {
+  "q": "Which of the following theory fits CRC errors on an interface?",
+  "correct": [
+   "Physical issue"
+  ],
+  "wrong": [
+   "DNS misconfiguration",
+   "Wrong default gateway",
+   "An expired certificate"
+  ],
+  "ex": "CRC errors indicate frame corruption."
+ },
+ {
+  "q": "A technician applies \"question the obvious\" to a Wi-Fi complaint.\nWhich checks are appropriate? (Choose two.)",
+  "correct": [
+   "Wi-Fi on",
+   "Correct SSID"
+  ],
+  "wrong": [
+   "BGP AS path issues",
+   "Core OSPF area design",
+   "DNSSEC chain errors"
+  ],
+  "ex": "Start with simple client-side checks."
+ },
+ {
+  "q": "Two theories remain: a bad switch port or a bad cable.\nWhich test BEST distinguishes them?",
+  "correct": [
+   "Swap cable/port"
+  ],
+  "wrong": [
+   "Reboot the core",
+   "Change DNS",
+   "Call the ISP"
+  ],
+  "ex": "Swapping isolates the faulty component."
+ },
+ {
+  "q": "Which of the following step follows establishing a theory?",
+  "correct": [
+   "Test the theory"
+  ],
+  "wrong": [
+   "Document findings",
+   "Implement solution",
+   "Verify functionality"
+  ],
+  "ex": "The theory must be tested next."
+ },
+ {
+  "q": "A user can't reach a server on another subnet, but can reach local hosts. The gateway is correct.\nWhich theory is MOST likely next?",
+  "correct": [
+   "A routing or ACL problem between the user's subnet and the server."
+  ],
+  "wrong": [
+   "The user's network cable is unplugged from the wall jack.",
+   "The user's NIC driver is corrupt and must be reinstalled.",
+   "The DHCP server assigned the user a duplicate address."
+  ],
+  "ex": "Local works and gateway is set; look at routing/filtering."
+ },
+ {
+  "q": "Which of the following best explains why theories are \"probable\" not certain?",
+  "correct": [
+   "Not yet tested"
+  ],
+  "wrong": [
+   "Already confirmed",
+   "Already fixed",
+   "Already documented"
+  ],
+  "ex": "Theories must be validated."
+ },
+ {
+  "q": "A senior engineer reviews a junior's theory.\nWhich qualities make a good theory? (Choose two.)",
+  "correct": [
+   "Fits the symptoms",
+   "Testable"
+  ],
+  "wrong": [
+   "Cannot be tested",
+   "Ignores the evidence",
+   "Blames the users"
+  ],
+  "ex": "Good theories explain observations and can be tested."
+ },
+ {
+  "q": "A VoIP phone powers on but can't register. Other phones work on the same switch.\nWhich theory is MOST likely?",
+  "correct": [
+   "The phone's voice VLAN or configuration is likely incorrect."
+  ],
+  "wrong": [
+   "The switch's PoE budget has been exhausted by other phones.",
+   "The call server is down for every phone in the building.",
+   "The phone's network cable is broken and carries no data."
+  ],
+  "ex": "Power works; configuration is likely."
+ },
+ {
+  "q": "Which of the following BEST summarizes \"establish a theory\"?",
+  "correct": [
+   "Evidence-based cause"
+  ],
+  "wrong": [
+   "Implement the fix now",
+   "Close the ticket early",
+   "Document lessons learned"
+  ],
+  "ex": "Use evidence and approaches to propose a cause."
+ }
+]

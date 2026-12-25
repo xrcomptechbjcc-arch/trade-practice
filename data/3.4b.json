@@ -1,0 +1,609 @@
+[
+ {
+  "q": "A web server at 203.0.113.20 needs a name record. Which DNS record type should be created?",
+  "correct": [
+   "A"
+  ],
+  "wrong": [
+   "AAAA",
+   "PTR",
+   "MX"
+  ],
+  "ex": "A records map names to IPv4 addresses."
+ },
+ {
+  "q": "A server has only the address 2001:db8::25. Which DNS record type should point its name to it?",
+  "correct": [
+   "AAAA"
+  ],
+  "wrong": [
+   "A",
+   "CNAME",
+   "NS"
+  ],
+  "ex": "AAAA (quad-A) records hold IPv6 addresses."
+ },
+ {
+  "q": "Which of the following DNS record types identifies the mail server for a domain?",
+  "correct": [
+   "MX"
+  ],
+  "wrong": [
+   "TXT",
+   "SRV",
+   "SOA"
+  ],
+  "ex": "MX records point to mail exchangers."
+ },
+ {
+  "q": "Which of the following DNS record types creates an alias from one name to another?",
+  "correct": [
+   "CNAME"
+  ],
+  "wrong": [
+   "PTR",
+   "A",
+   "NS"
+  ],
+  "ex": "CNAMEs alias one name to a canonical name."
+ },
+ {
+  "q": "Which of the following DNS record types is used for reverse lookups?",
+  "correct": [
+   "PTR"
+  ],
+  "wrong": [
+   "MX",
+   "CNAME",
+   "AAAA"
+  ],
+  "ex": "PTR records map IPs back to names."
+ },
+ {
+  "q": "An email server's outbound messages are rejected because the receiving server can't resolve its IP back to a hostname.\nWhich record should be created?",
+  "correct": [
+   "A PTR record"
+  ],
+  "wrong": [
+   "A second MX",
+   "A mail CNAME",
+   "An SRV record"
+  ],
+  "ex": "Reverse DNS requires a PTR record."
+ },
+ {
+  "q": "Which of the following DNS record types is often used for SPF and domain verification?",
+  "correct": [
+   "TXT"
+  ],
+  "wrong": [
+   "PTR",
+   "AAAA",
+   "CNAME"
+  ],
+  "ex": "TXT records hold arbitrary text such as SPF policies."
+ },
+ {
+  "q": "Which of the following DNS record types specifies the host and port for a service such as SIP or LDAP?",
+  "correct": [
+   "SRV"
+  ],
+  "wrong": [
+   "MX",
+   "A",
+   "SOA"
+  ],
+  "ex": "SRV records locate services with priority, weight, and port."
+ },
+ {
+  "q": "Which of the following DNS record types lists the authoritative name servers for a zone?",
+  "correct": [
+   "NS"
+  ],
+  "wrong": [
+   "MX",
+   "PTR",
+   "TXT"
+  ],
+  "ex": "NS records delegate zones to name servers."
+ },
+ {
+  "q": "Which of the following DNS records contains the zone's serial number and refresh timers?",
+  "correct": [
+   "SOA"
+  ],
+  "wrong": [
+   "NS",
+   "TXT",
+   "CNAME"
+  ],
+  "ex": "The Start of Authority record holds zone metadata."
+ },
+ {
+  "q": "A technician matches DNS records.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "MX – mail server",
+   "PTR – IP to name"
+  ],
+  "wrong": [
+   "CNAME – IPv6 address",
+   "AAAA – mail server",
+   "NS – reverse lookup"
+  ],
+  "ex": "MX finds mail; PTR does reverse lookup."
+ },
+ {
+  "q": "Users should reach the website using both www.example.com and example.com, which points to 203.0.113.10.\nWhich record BEST makes www an alias?",
+  "correct": [
+   "CNAME"
+  ],
+  "wrong": [
+   "MX",
+   "PTR",
+   "SRV"
+  ],
+  "ex": "A CNAME aliases www to the main name."
+ },
+ {
+  "q": "Which of the following statements BEST describes an authoritative DNS server?",
+  "correct": [
+   "It holds the official records for a zone and answers from that zone data."
+  ],
+  "wrong": [
+   "It only caches answers that it learned from other servers.",
+   "It only forwards every query it receives to the root servers.",
+   "It only resolves names for clients on its own subnet."
+  ],
+  "ex": "Authoritative servers answer from their own zone data."
+ },
+ {
+  "q": "Which of the following BEST describes a non-authoritative DNS answer?",
+  "correct": [
+   "An answer from cache"
+  ],
+  "wrong": [
+   "From the zone file",
+   "From the SOA owner",
+   "From the root"
+  ],
+  "ex": "Cached answers are non-authoritative."
+ },
+ {
+  "q": "nslookup returns \"Non-authoritative answer\" for www.example.com.\nWhich is the BEST explanation?",
+  "correct": [
+   "Answer came from cache"
+  ],
+  "wrong": [
+   "The record does not exist",
+   "DNS is misconfigured",
+   "The zone is corrupt"
+  ],
+  "ex": "The resolver returned a cached response."
+ },
+ {
+  "q": "Which of the following statements BEST describes a recursive DNS query?",
+  "correct": [
+   "The resolver does all the lookups and returns the final answer to the client."
+  ],
+  "wrong": [
+   "The server returns only a referral to another name server.",
+   "The client contacts the root servers itself for each lookup.",
+   "The server performs a zone transfer to answer the query."
+  ],
+  "ex": "The recursive server does all lookups for the client."
+ },
+ {
+  "q": "Which of the following BEST describes an iterative DNS query?",
+  "correct": [
+   "Servers return referrals"
+  ],
+  "wrong": [
+   "Only final answers",
+   "Never any referrals",
+   "Zone transfers"
+  ],
+  "ex": "Iterative responses point to the next server to ask."
+ },
+ {
+  "q": "A student explains DNS query types.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Recursive returns full answer",
+   "Iterative returns referrals"
+  ],
+  "wrong": [
+   "Iterative always final answer",
+   "Recursive returns referrals only",
+   "Both require zone transfers"
+  ],
+  "ex": "Recursion resolves fully; iteration refers onward."
+ },
+ {
+  "q": "Which of the following statements BEST describes a primary DNS zone?",
+  "correct": [
+   "It is the writable master copy of the zone where changes are made."
+  ],
+  "wrong": [
+   "It is a read-only copy of a zone from another server.",
+   "It is a zone kept only in a caching server's memory.",
+   "It is a zone that only forwards queries to other servers."
+  ],
+  "ex": "Changes are made on the primary."
+ },
+ {
+  "q": "Which of the following BEST describes a secondary DNS zone?",
+  "correct": [
+   "A read-only copy"
+  ],
+  "wrong": [
+   "A writable master",
+   "A root hint list",
+   "A hosts file"
+  ],
+  "ex": "Secondaries receive zone transfers from the primary."
+ },
+ {
+  "q": "An admin updates a record on the secondary DNS server, but the change is lost.\nWhich is the MOST likely reason?",
+  "correct": [
+   "The secondary zone is read-only"
+  ],
+  "wrong": [
+   "The TTL is too short",
+   "The SOA is wrong",
+   "DNSSEC is off"
+  ],
+  "ex": "Changes must be made on the primary."
+ },
+ {
+  "q": "Which of the following transfers zone data from primary to secondary?",
+  "correct": [
+   "A zone transfer"
+  ],
+  "wrong": [
+   "A recursive query",
+   "A PTR lookup",
+   "A DHCP relay"
+  ],
+  "ex": "AXFR is full; IXFR is incremental."
+ },
+ {
+  "q": "A secondary DNS server still has old records a day after the primary was updated.\nWhich should be checked FIRST?",
+  "correct": [
+   "SOA serial number"
+  ],
+  "wrong": [
+   "MX priority value",
+   "CNAME target name",
+   "PTR zone name"
+  ],
+  "ex": "Secondaries transfer only if the serial increases."
+ },
+ {
+  "q": "Which of the following describes a forward lookup zone?",
+  "correct": [
+   "Names to IPs"
+  ],
+  "wrong": [
+   "IPs to host names",
+   "MACs to IP addresses",
+   "Ports to service names"
+  ],
+  "ex": "Forward zones resolve hostnames to addresses."
+ },
+ {
+  "q": "Which of the following describes a reverse lookup zone?",
+  "correct": [
+   "IPs to names"
+  ],
+  "wrong": [
+   "Names to IP addresses",
+   "Names to MAC addresses",
+   "Ports to service names"
+  ],
+  "ex": "Reverse zones contain PTR records."
+ },
+ {
+  "q": "A security engineer secures DNS.\nWhich technologies protect DNS? (Choose two.)",
+  "correct": [
+   "DNSSEC",
+   "DoH/DoT"
+  ],
+  "wrong": [
+   "SNMPv1 community strings",
+   "Telnet management access",
+   "TFTP configuration transfers"
+  ],
+  "ex": "DNSSEC validates; DoH/DoT encrypt."
+ },
+ {
+  "q": "Which of the following is the MAIN benefit of enabling DNSSEC on a zone?",
+  "correct": [
+   "Response authenticity"
+  ],
+  "wrong": [
+   "Query encryption",
+   "Faster resolution",
+   "Larger caches"
+  ],
+  "ex": "DNSSEC uses signatures to verify data integrity and origin."
+ },
+ {
+  "q": "Which of the following does DNS over HTTPS (DoH) provide?",
+  "correct": [
+   "Encrypted queries"
+  ],
+  "wrong": [
+   "Signed zone records",
+   "Zone transfers",
+   "Reverse lookups"
+  ],
+  "ex": "DoH encrypts DNS inside HTTPS on TCP 443."
+ },
+ {
+  "q": "Which of the following port does DNS over TLS (DoT) use?",
+  "correct": [
+   "TCP 853"
+  ],
+  "wrong": [
+   "UDP 53 (DNS)",
+   "TCP 443 (HTTPS)",
+   "UDP 67 (DHCP)"
+  ],
+  "ex": "DoT uses TCP 853."
+ },
+ {
+  "q": "A company wants to prevent ISPs on public Wi-Fi from seeing employees' DNS queries.\nWhich is BEST?",
+  "correct": [
+   "DoH or DoT"
+  ],
+  "wrong": [
+   "DNSSEC only",
+   "Longer TTLs",
+   "More A records"
+  ],
+  "ex": "Encryption hides query contents."
+ },
+ {
+  "q": "Attackers inject forged DNS answers into a resolver's cache. The company wants resolvers to reject unsigned or tampered answers.\nWhich is BEST?",
+  "correct": [
+   "DNSSEC validation"
+  ],
+  "wrong": [
+   "DoH alone",
+   "Shorter TTLs",
+   "More A records"
+  ],
+  "ex": "DNSSEC detects forged records."
+ },
+ {
+  "q": "Which of the following ports does standard DNS use?",
+  "correct": [
+   "53 (UDP/TCP)"
+  ],
+  "wrong": [
+   "67 (UDP)",
+   "123 (UDP)",
+   "161 (UDP)"
+  ],
+  "ex": "DNS uses port 53; TCP for zone transfers and large responses."
+ },
+ {
+  "q": "Which of the following statements BEST describes the hosts file?",
+  "correct": [
+   "It is a local file that maps names to IP addresses before DNS is used."
+  ],
+  "wrong": [
+   "It is a remote zone file that is stored on the DNS server.",
+   "It is a database file that stores DHCP lease information.",
+   "It is the ARP cache that maps IP addresses to MACs."
+  ],
+  "ex": "The hosts file maps names to IPs locally before DNS."
+ },
+ {
+  "q": "One PC resolves intranet.corp to an old IP, while others resolve correctly. ipconfig /flushdns doesn't help.\nWhich should be checked?",
+  "correct": [
+   "Hosts file"
+  ],
+  "wrong": [
+   "MX record",
+   "SOA serial",
+   "DHCP option 3"
+  ],
+  "ex": "A static hosts entry overrides DNS."
+ },
+ {
+  "q": "A technician troubleshoots name resolution on one PC.\nWhich steps are useful? (Choose two.)",
+  "correct": [
+   "Flush DNS cache",
+   "Check hosts file"
+  ],
+  "wrong": [
+   "Change the MX record",
+   "Reboot the core switch",
+   "Disable DNSSEC globally"
+  ],
+  "ex": "Local cache and hosts file affect one client."
+ },
+ {
+  "q": "Which of the following statements BEST describes TTL on a DNS record?",
+  "correct": [
+   "It tells resolvers how long they may cache the record before refreshing it."
+  ],
+  "wrong": [
+   "It limits how many router hops a DNS reply can cross.",
+   "It sets how long a DHCP lease lasts for DNS clients.",
+   "It sets the maximum number of records in the zone."
+  ],
+  "ex": "TTL tells resolvers how long to cache."
+ },
+ {
+  "q": "An admin plans to move a website to a new IP next week and wants the change to propagate quickly.\nWhich is the BEST step now?",
+  "correct": [
+   "Lower the TTL"
+  ],
+  "wrong": [
+   "Raise the TTL",
+   "Delete the A record",
+   "Add an MX record"
+  ],
+  "ex": "A low TTL reduces caching time."
+ },
+ {
+  "q": "Which of the following tools queries DNS from the command line?",
+  "correct": [
+   "nslookup/dig"
+  ],
+  "wrong": [
+   "tracert to a server",
+   "arp -a on a client",
+   "netstat -an on a host"
+  ],
+  "ex": "nslookup and dig query DNS."
+ },
+ {
+  "q": "A user can reach a server by IP but not by name.\nWhich is the MOST likely issue?",
+  "correct": [
+   "DNS resolution"
+  ],
+  "wrong": [
+   "Default gateway",
+   "Physical cable",
+   "Duplex mismatch"
+  ],
+  "ex": "IP works, so the problem is name resolution."
+ },
+ {
+  "q": "Which of the following statements BEST describes a DNS forwarder?",
+  "correct": [
+   "It sends queries it can't answer to an upstream DNS server."
+  ],
+  "wrong": [
+   "It holds the primary copy of the organization's zones.",
+   "It issues DHCP address leases to clients on the network.",
+   "It signs zone records so DNSSEC can validate them."
+  ],
+  "ex": "Forwarders pass unresolved queries to another resolver."
+ },
+ {
+  "q": "An engineer designs internal DNS.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Two DNS servers",
+   "Secondary zones"
+  ],
+  "wrong": [
+   "Single DNS server",
+   "Open recursion to all",
+   "Allow any zone transfer"
+  ],
+  "ex": "Redundancy prevents outages."
+ },
+ {
+  "q": "An internal DNS server answers recursive queries from any internet host and is used in amplification attacks.\nWhich is the BEST fix?",
+  "correct": [
+   "Restrict recursion"
+  ],
+  "wrong": [
+   "Add more A records",
+   "Raise TTLs",
+   "Enable PTR"
+  ],
+  "ex": "Limit recursion to internal clients."
+ },
+ {
+  "q": "Which of the following should zone transfers be restricted to?",
+  "correct": [
+   "Authorized secondary servers"
+  ],
+  "wrong": [
+   "Any internet host",
+   "All internal PCs",
+   "Public resolvers"
+  ],
+  "ex": "Open transfers leak the full zone."
+ },
+ {
+  "q": "An attacker runs \"dig axfr example.com\" and receives the company's entire zone.\nWhich misconfiguration exists?",
+  "correct": [
+   "Open zone transfer"
+  ],
+  "wrong": [
+   "A missing MX record",
+   "A very low TTL",
+   "A missing PTR record"
+  ],
+  "ex": "Transfers should be limited to secondaries."
+ },
+ {
+  "q": "Which of the following statements BEST describes the DNS root servers' role?",
+  "correct": [
+   "They refer resolvers to the servers responsible for each top-level domain."
+  ],
+  "wrong": [
+   "They hold every A record on the internet in a single database.",
+   "They issue IP address leases to DNS clients worldwide.",
+   "They sign every zone on the internet for DNSSEC."
+  ],
+  "ex": "Root servers point resolvers to TLD servers."
+ },
+ {
+  "q": "A technician reviews an SRV record for _sip._tcp.example.com.\nWhich fields does it include? (Choose two.)",
+  "correct": [
+   "Port",
+   "Priority/weight"
+  ],
+  "wrong": [
+   "MAC address of host",
+   "VLAN ID of the host",
+   "DHCP lease time"
+  ],
+  "ex": "SRV records contain priority, weight, port, and target."
+ },
+ {
+  "q": "Mail is delivered to a backup mail server even though the primary is online.\nWhich setting should be checked?",
+  "correct": [
+   "MX priority values"
+  ],
+  "wrong": [
+   "The CNAME target",
+   "The SOA serial number",
+   "The PTR record"
+  ],
+  "ex": "Lower MX preference is tried first."
+ },
+ {
+  "q": "Which of the following DNS record should NOT coexist with other records at the same name?",
+  "correct": [
+   "A CNAME"
+  ],
+  "wrong": [
+   "An A record",
+   "An MX record",
+   "A TXT record"
+  ],
+  "ex": "A CNAME cannot share a name with other record types."
+ },
+ {
+  "q": "A company uses split DNS.\nWhich statement BEST describes this?",
+  "correct": [
+   "Different inside/outside answers"
+  ],
+  "wrong": [
+   "One zone answers all users",
+   "DNS split across VLANs",
+   "DNS split by region"
+  ],
+  "ex": "Internal clients get private IPs; external get public."
+ },
+ {
+  "q": "A technician compares authoritative and non-authoritative answers.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Authoritative uses zone data",
+   "Cached answers are non-authoritative"
+  ],
+  "wrong": [
+   "Non-authoritative answers come from the SOA",
+   "Authoritative servers only cache answers",
+   "Secondaries can never be authoritative"
+  ],
+  "ex": "Zone owners answer authoritatively; caches do not."
+ }
+]

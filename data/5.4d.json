@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes latency?",
+  "correct": [
+   "Delay in delivery"
+  ],
+  "wrong": [
+   "Variation in delay",
+   "Percentage of lost packets",
+   "Maximum link capacity"
+  ],
+  "ex": "Latency is the time for data to travel from source to destination."
+ },
+ {
+  "q": "Which of the following unit is typically used for network latency?",
+  "correct": [
+   "Milliseconds"
+  ],
+  "wrong": [
+   "Megabits per second",
+   "Decibels milliwatt",
+   "Watts per port"
+  ],
+  "ex": "Latency is measured in ms."
+ },
+ {
+  "q": "Users at a branch connected by satellite report slow interactive apps, though bandwidth tests are fine.\nWhich is the MOST likely cause?",
+  "correct": [
+   "High latency"
+  ],
+  "wrong": [
+   "Low bandwidth",
+   "Bad patch cable",
+   "Duplicate IP"
+  ],
+  "ex": "Satellite links add hundreds of ms of delay."
+ },
+ {
+  "q": "A student lists latency components.\nWhich contribute to latency? (Choose two.)",
+  "correct": [
+   "Propagation",
+   "Queuing"
+  ],
+  "wrong": [
+   "Cable jacket color",
+   "SSID name length",
+   "VLAN ID number"
+  ],
+  "ex": "Propagation, transmission, processing, and queuing delays."
+ },
+ {
+  "q": "Which of the following latency component depends on physical distance?",
+  "correct": [
+   "Propagation delay"
+  ],
+  "wrong": [
+   "Queuing delay",
+   "Processing delay",
+   "Serialization only"
+  ],
+  "ex": "Signals take time to travel distance."
+ },
+ {
+  "q": "Which of the following latency component increases with congestion?",
+  "correct": [
+   "Queuing delay"
+  ],
+  "wrong": [
+   "Propagation delay",
+   "Cable length",
+   "Speed of light"
+  ],
+  "ex": "Packets wait in buffers when links are busy."
+ },
+ {
+  "q": "Ping times to a server rise from 5 ms to 200 ms only during busy hours.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Queuing delay from congestion during busy hours is raising the ping times."
+  ],
+  "wrong": [
+   "Longer cables were installed between the switch and the server.",
+   "The server's DNS name changes during the busy hours.",
+   "The NIC on the server switches to half duplex at night."
+  ],
+  "ex": "Congestion increases queuing delay."
+ },
+ {
+  "q": "Which of the following tool measures round-trip time?",
+  "correct": [
+   "ping"
+  ],
+  "wrong": [
+   "arp",
+   "ipconfig",
+   "netstat"
+  ],
+  "ex": "ping reports RTT."
+ },
+ {
+  "q": "Which of the following latency target is commonly recommended for one-way VoIP?",
+  "correct": [
+   "Under 150 ms"
+  ],
+  "wrong": [
+   "Under 1,000 ms",
+   "Under 5 seconds",
+   "No limit"
+  ],
+  "ex": "ITU recommends ≤150 ms one-way for good voice quality."
+ },
+ {
+  "q": "VoIP users report talking over each other with noticeable pauses on international calls.\nWhich metric is MOST likely too high?",
+  "correct": [
+   "Latency"
+  ],
+  "wrong": [
+   "Bandwidth",
+   "Throughput",
+   "PoE draw"
+  ],
+  "ex": "High delay disrupts conversation flow."
+ },
+ {
+  "q": "An engineer reduces latency for real-time apps.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "QoS priority",
+   "Shorter paths"
+  ],
+  "wrong": [
+   "Add more router hops",
+   "Use satellite links",
+   "Disable QoS queues"
+  ],
+  "ex": "Prioritization and efficient paths reduce delay."
+ },
+ {
+  "q": "Which of the following tool shows latency at each hop?",
+  "correct": [
+   "pathping"
+  ],
+  "wrong": [
+   "nslookup",
+   "arp -a",
+   "ipconfig /all"
+  ],
+  "ex": "Per-hop times reveal where delay is added."
+ },
+ {
+  "q": "traceroute shows 2 ms to the gateway, 3 ms to ISP edge, then 180 ms at the next hop overseas.\nWhich explains the jump?",
+  "correct": [
+   "Propagation delay over a long distance, such as an undersea link."
+  ],
+  "wrong": [
+   "Local LAN congestion on the user's access switch.",
+   "A duplex mismatch on the user's own PC NIC.",
+   "A DNS server that is slow to answer the traceroute."
+  ],
+  "ex": "Crossing oceans adds propagation delay."
+ },
+ {
+  "q": "Which of the following BEST describes RTT?",
+  "correct": [
+   "Round-trip time"
+  ],
+  "wrong": [
+   "Route table total",
+   "Rate of transmission",
+   "Retry timeout threshold"
+  ],
+  "ex": "RTT is send-to-reply time."
+ },
+ {
+  "q": "An app hosted in a distant region performs poorly due to many sequential requests.\nWhich is the BEST fix?",
+  "correct": [
+   "Host closer/CDN"
+  ],
+  "wrong": [
+   "Add bandwidth only",
+   "Change the DNS TTL",
+   "Disable QoS"
+  ],
+  "ex": "Reducing distance reduces latency."
+ },
+ {
+  "q": "Which of the following describes serialization delay?",
+  "correct": [
+   "Bits onto wire"
+  ],
+  "wrong": [
+   "Time light takes to travel",
+   "Time spent in queues",
+   "Time spent on DNS lookup"
+  ],
+  "ex": "Slower links take longer to transmit each packet."
+ },
+ {
+  "q": "A technician compares latency on different links.\nWhich have HIGHER latency typically? (Choose two.)",
+  "correct": [
+   "GEO satellite",
+   "Weak cellular"
+  ],
+  "wrong": [
+   "Local fiber links",
+   "Same-switch LAN links",
+   "Data center backbone"
+  ],
+  "ex": "GEO satellites and weak cellular add delay."
+ },
+ {
+  "q": "A company moves from GEO satellite to LEO satellite internet.\nWhich improvement is MOST likely?",
+  "correct": [
+   "Lower latency"
+  ],
+  "wrong": [
+   "Higher latency",
+   "No change",
+   "Less bandwidth"
+  ],
+  "ex": "LEO satellites orbit much closer."
+ },
+ {
+  "q": "Which of the following BEST describes \"bufferbloat\"?",
+  "correct": [
+   "Oversized buffers"
+  ],
+  "wrong": [
+   "Too few buffers drop all",
+   "Cable overheating",
+   "DNS cache overflow"
+  ],
+  "ex": "Oversized buffers increase latency under load."
+ },
+ {
+  "q": "Home users see latency jump from 20 ms to 500 ms when uploading, even with little other traffic.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Bufferbloat in the home router's oversized upload buffers is adding delay."
+  ],
+  "wrong": [
+   "A bad DNS server that slows lookups during uploads.",
+   "A failing Ethernet cable between the PC and the router.",
+   "The ISP's download link is saturated during the upload."
+  ],
+  "ex": "Upload buffers fill and delay all traffic."
+ },
+ {
+  "q": "Which of the following feature helps reduce bufferbloat?",
+  "correct": [
+   "AQM"
+  ],
+  "wrong": [
+   "Larger buffers",
+   "Disable QoS",
+   "Longer cables"
+  ],
+  "ex": "AQM keeps queues short."
+ },
+ {
+  "q": "A user complains about lag in a video conferencing app.\nWhich checks help isolate latency? (Choose two.)",
+  "correct": [
+   "Ping app servers",
+   "Check utilization"
+  ],
+  "wrong": [
+   "Check rack unit position",
+   "Check the SSID length",
+   "Check cable jacket color"
+  ],
+  "ex": "Measure delay and local congestion."
+ },
+ {
+  "q": "Latency is low to the gateway but high to every external destination.\nWhich is the MOST likely location of the issue?",
+  "correct": [
+   "The issue is on the WAN or ISP side, beyond the gateway."
+  ],
+  "wrong": [
+   "The user's PC NIC, since all traffic leaves through it.",
+   "The local switch, since it connects the user to the gateway.",
+   "The DNS server, since it resolves every external name."
+  ],
+  "ex": "The delay begins beyond the LAN."
+ },
+ {
+  "q": "Which of the following describes the effect of high latency on TCP throughput?",
+  "correct": [
+   "Reduces it"
+  ],
+  "wrong": [
+   "Increases it",
+   "No effect",
+   "Doubles it"
+  ],
+  "ex": "Longer RTTs slow window growth and ACKs."
+ },
+ {
+  "q": "A database app makes thousands of small queries across a WAN with 60 ms RTT, and it's slow.\nWhich is the BEST improvement?",
+  "correct": [
+   "Fewer round trips"
+  ],
+  "wrong": [
+   "Faster LAN patch cables",
+   "A new SSID",
+   "More VLANs"
+  ],
+  "ex": "Chatty apps suffer from latency."
+ },
+ {
+  "q": "Which of the following describes processing delay?",
+  "correct": [
+   "Handling time"
+  ],
+  "wrong": [
+   "Light travel time",
+   "Bits put on the wire",
+   "DNS lookup time"
+  ],
+  "ex": "Routers and firewalls need time to process packets."
+ },
+ {
+  "q": "Latency increases after enabling deep packet inspection on a busy firewall.\nWhich latency component increased?",
+  "correct": [
+   "Processing delay"
+  ],
+  "wrong": [
+   "Propagation delay",
+   "Cable distance",
+   "Speed of light"
+  ],
+  "ex": "Inspection adds processing time."
+ },
+ {
+  "q": "A technician uses ping results.\nWhich values help assess latency? (Choose two.)",
+  "correct": [
+   "Average RTT",
+   "Max RTT"
+  ],
+  "wrong": [
+   "TTL only",
+   "Packet size only",
+   "DNS name"
+  ],
+  "ex": "RTT statistics show delay."
+ },
+ {
+  "q": "Which of the following is MOST likely a normal LAN round-trip time?",
+  "correct": [
+   "Under 1–2 ms"
+  ],
+  "wrong": [
+   "About 200 ms",
+   "About 600 ms",
+   "Several seconds"
+  ],
+  "ex": "LAN latency is very low."
+ },
+ {
+  "q": "Ping to a server on the same switch shows 150 ms.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A device issue, such as a busy server or NIC, since LAN latency should be tiny."
+  ],
+  "wrong": [
+   "This is normal LAN latency for a server on the same switch.",
+   "Long physical cables in the rack are adding the delay.",
+   "The ISP is adding latency to traffic inside the LAN."
+  ],
+  "ex": "LAN RTT should be near 1 ms."
+ },
+ {
+  "q": "Which of the following describes \"one-way\" vs. \"round-trip\" latency?",
+  "correct": [
+   "One-way vs. RTT"
+  ],
+  "wrong": [
+   "The same value always",
+   "One measures bandwidth",
+   "One measures jitter"
+  ],
+  "ex": "RTT ≈ twice one-way latency."
+ },
+ {
+  "q": "An engineer plans a data center location for low-latency trading.\nWhich factors matter? (Choose two.)",
+  "correct": [
+   "Distance",
+   "Hop count"
+  ],
+  "wrong": [
+   "Rack unit spacing",
+   "SSID name",
+   "VLAN numbering"
+  ],
+  "ex": "Proximity and path efficiency reduce delay."
+ },
+ {
+  "q": "A VPN to a distant concentrator adds 80 ms, even for users near local cloud apps.\nWhich design change BEST reduces latency?",
+  "correct": [
+   "Local breakout"
+  ],
+  "wrong": [
+   "Full tunnel to distant hub",
+   "Add more VLANs",
+   "Disable QoS"
+  ],
+  "ex": "Avoid hairpinning through distant sites."
+ },
+ {
+  "q": "Which of the following BEST describes \"hairpinning\" latency?",
+  "correct": [
+   "Detour via hub"
+  ],
+  "wrong": [
+   "The direct shortest path",
+   "Local switching only",
+   "DNS caching"
+  ],
+  "ex": "Backhauling traffic adds delay."
+ },
+ {
+  "q": "Branch internet traffic is backhauled to HQ before reaching the internet, adding latency.\nWhich is the BEST solution?",
+  "correct": [
+   "Use local internet breakout at the branch instead of backhauling to HQ."
+  ],
+  "wrong": [
+   "Add more backhaul links between the branch and HQ.",
+   "Move the HQ data center closer to the branch office.",
+   "Increase the DNS cache size on the branch's PCs."
+  ],
+  "ex": "Direct internet access reduces delay."
+ },
+ {
+  "q": "Which of the following describes the effect of a congested Wi-Fi channel on latency?",
+  "correct": [
+   "Increases latency"
+  ],
+  "wrong": [
+   "Decreases latency",
+   "No effect",
+   "Removes jitter"
+  ],
+  "ex": "Contention delays transmissions."
+ },
+ {
+  "q": "A student matches latency causes to fixes.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Congestion – QoS/capacity",
+   "Distance – closer hosting"
+  ],
+  "wrong": [
+   "Distance – longer cables",
+   "Congestion – more hops",
+   "Bufferbloat – bigger buffers"
+  ],
+  "ex": "Address the root cause."
+ },
+ {
+  "q": "A cloud provider offers a region closer to the company's users.\nWhich benefit is MOST likely?",
+  "correct": [
+   "Lower latency"
+  ],
+  "wrong": [
+   "Higher latency",
+   "More jitter",
+   "More loss"
+  ],
+  "ex": "Shorter distance lowers delay."
+ },
+ {
+  "q": "Which of the following BEST describes latency's effect on user experience?",
+  "correct": [
+   "Sluggish responses"
+  ],
+  "wrong": [
+   "Higher download caps",
+   "Stronger Wi-Fi",
+   "Better DNS"
+  ],
+  "ex": "Delays make apps feel slow."
+ },
+ {
+  "q": "Ping shows 30 ms average but occasional spikes to 400 ms.\nWhich additional metric should be examined?",
+  "correct": [
+   "Jitter"
+  ],
+  "wrong": [
+   "Bandwidth only",
+   "PoE",
+   "MTU only"
+  ],
+  "ex": "Variation in delay is jitter."
+ },
+ {
+  "q": "Which of the following describes \"latency-sensitive\" applications?",
+  "correct": [
+   "Real-time voice and video, which suffer quickly when delay increases."
+  ],
+  "wrong": [
+   "Email and backups, which must finish within one second.",
+   "File archive jobs, which run once a month overnight.",
+   "Batch reporting, which only runs after business hours."
+  ],
+  "ex": "Real-time apps need low delay."
+ },
+ {
+  "q": "An admin prioritizes latency-sensitive traffic.\nWhich traffic should receive priority? (Choose two.)",
+  "correct": [
+   "VoIP",
+   "Video conferencing"
+  ],
+  "wrong": [
+   "Backups",
+   "Software updates",
+   "Bulk file transfers"
+  ],
+  "ex": "Real-time traffic first."
+ },
+ {
+  "q": "After enabling QoS for voice, call latency drops during busy hours.\nWhich explains the improvement?",
+  "correct": [
+   "Less queuing"
+  ],
+  "wrong": [
+   "Shorter patch cables",
+   "Faster DNS lookups",
+   "More VLANs"
+  ],
+  "ex": "Priority queuing cuts wait time."
+ },
+ {
+  "q": "Which of the following describes \"propagation speed\" in fiber?",
+  "correct": [
+   "About 2/3 c"
+  ],
+  "wrong": [
+   "Instantaneous delivery",
+   "The speed of sound",
+   "Same as copper always"
+  ],
+  "ex": "Light in fiber travels slower than in a vacuum."
+ },
+ {
+  "q": "A 2,000 km fiber path has about 10 ms one-way propagation delay.\nWhich change would MOST reduce this delay?",
+  "correct": [
+   "Shorter path"
+  ],
+  "wrong": [
+   "Higher bandwidth",
+   "A larger MTU",
+   "More QoS classes"
+  ],
+  "ex": "Propagation depends on distance."
+ },
+ {
+  "q": "Which of the following BEST describes the first step in troubleshooting high latency?",
+  "correct": [
+   "Locate the delay"
+  ],
+  "wrong": [
+   "Replace all cables",
+   "Change the SSID",
+   "Reboot the DNS server"
+  ],
+  "ex": "Locate the delay."
+ },
+ {
+  "q": "A network engineer monitors latency SLAs.\nWhich tools help? (Choose two.)",
+  "correct": [
+   "IP SLA probes",
+   "Synthetic tests"
+  ],
+  "wrong": [
+   "A tone generator",
+   "A punch-down tool",
+   "A cable crimper"
+  ],
+  "ex": "Probes measure delay continuously."
+ },
+ {
+  "q": "An SLA requires under 50 ms RTT between sites; monitoring shows 70 ms during the day.\nWhich is the BEST action?",
+  "correct": [
+   "Investigate path"
+  ],
+  "wrong": [
+   "Ignore the SLA",
+   "Disable monitoring",
+   "Change DNS servers"
+  ],
+  "ex": "Find the cause of excess delay."
+ },
+ {
+  "q": "Which of the following BEST summarizes latency?",
+  "correct": [
+   "Delay to arrive"
+  ],
+  "wrong": [
+   "Data lost in transit",
+   "Variation of delay",
+   "Maximum capacity"
+  ],
+  "ex": "Latency is delay."
+ },
+ {
+  "q": "Which of the following link type typically has the LOWEST latency?",
+  "correct": [
+   "Local fiber"
+  ],
+  "wrong": [
+   "GEO satellite",
+   "Congested cellular",
+   "Long-haul microwave"
+  ],
+  "ex": "Short fiber links have minimal delay."
+ }
+]

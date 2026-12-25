@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes network congestion?",
+  "correct": [
+   "Demand > capacity"
+  ],
+  "wrong": [
+   "Short cable length",
+   "Duplicate host IP",
+   "Wrong subnet mask"
+  ],
+  "ex": "Too much traffic for the available bandwidth."
+ },
+ {
+  "q": "Which of the following BEST describes contention?",
+  "correct": [
+   "Devices competing for media"
+  ],
+  "wrong": [
+   "Devices using separate links",
+   "Devices with static IPs",
+   "Devices on different VLANs"
+  ],
+  "ex": "Contention occurs when multiple devices share a medium."
+ },
+ {
+  "q": "Every day at 9 AM, users report slow file access as everyone logs in and syncs files.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Congestion at peak time"
+  ],
+  "wrong": [
+   "Duplex mismatch on uplink",
+   "Wrong default gateway",
+   "Expired certificate"
+  ],
+  "ex": "Peak demand saturates links."
+ },
+ {
+  "q": "A technician identifies congestion.\nWhich indicators help? (Choose two.)",
+  "correct": [
+   "High utilization",
+   "Output drops"
+  ],
+  "wrong": [
+   "Low switch CPU usage",
+   "Fewer packets sent",
+   "Idle uplink ports"
+  ],
+  "ex": "Utilization and drops indicate congestion."
+ },
+ {
+  "q": "A 1 Gbps uplink from an access switch to the core runs at 98% utilization during the day.\nWhich is the BEST long-term fix?",
+  "correct": [
+   "Upgrade the uplink or add links with LACP to increase capacity."
+  ],
+  "wrong": [
+   "Shorten the patch cables between the switch and the core.",
+   "Reboot the access switch each morning before users arrive.",
+   "Move all users to VLAN 1 to reduce broadcast traffic."
+  ],
+  "ex": "More capacity relieves congestion."
+ },
+ {
+  "q": "Which of the following technology combines multiple links to increase bandwidth?",
+  "correct": [
+   "LACP"
+  ],
+  "wrong": [
+   "Spanning tree",
+   "802.1Q tagging",
+   "PortFast"
+  ],
+  "ex": "LAG bundles links into one logical link."
+ },
+ {
+  "q": "Which of the following technology prioritizes critical traffic during congestion?",
+  "correct": [
+   "QoS"
+  ],
+  "wrong": [
+   "NAT",
+   "DNS",
+   "ARP"
+  ],
+  "ex": "Quality of Service queues and prioritizes traffic."
+ },
+ {
+  "q": "VoIP calls become choppy when large file backups run over the WAN.\nWhich is the BEST solution?",
+  "correct": [
+   "QoS for voice"
+  ],
+  "wrong": [
+   "Disable VoIP during backups",
+   "Lower the MTU on WAN",
+   "Add more VLANs"
+  ],
+  "ex": "Prioritize real-time traffic."
+ },
+ {
+  "q": "Which of the following describes \"contention\" on wireless networks?",
+  "correct": [
+   "Clients share airtime"
+  ],
+  "wrong": [
+   "Clients use separate wires",
+   "Clients have unique VLANs",
+   "Clients avoid collisions fully"
+  ],
+  "ex": "Wi-Fi is a shared medium."
+ },
+ {
+  "q": "A classroom of 40 tablets on one AP experiences slow speeds even though the internet link is lightly used.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Airtime contention, since 40 tablets share one AP's channel."
+  ],
+  "wrong": [
+   "A WAN link outage affecting only the classroom's AP.",
+   "A DNS server that cannot handle 40 tablets at once.",
+   "A bad patch cable between the AP and its switch."
+  ],
+  "ex": "Too many clients share one radio."
+ },
+ {
+  "q": "An engineer reduces Wi-Fi contention in a dense room.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "More APs/channels",
+   "Use 5/6 GHz"
+  ],
+  "wrong": [
+   "Raise power on one AP",
+   "Use only 2.4 GHz",
+   "Disable band steering"
+  ],
+  "ex": "More cells and wider spectrum reduce contention."
+ },
+ {
+  "q": "Which of the following legacy technology suffered contention via collisions?",
+  "correct": [
+   "Shared Ethernet hubs"
+  ],
+  "wrong": [
+   "Full-duplex switches",
+   "Fiber links",
+   "Point-to-point serial"
+  ],
+  "ex": "Hubs create a single collision domain."
+ },
+ {
+  "q": "An old hub connects 10 PCs, and users report slow speeds and many collisions.\nWhich is the BEST fix?",
+  "correct": [
+   "Use a switch"
+  ],
+  "wrong": [
+   "Add more PCs to the hub",
+   "Lower the MTU",
+   "Use longer cables"
+  ],
+  "ex": "Switches eliminate shared collision domains."
+ },
+ {
+  "q": "Which of the following metric BEST indicates congestion over time?",
+  "correct": [
+   "Utilization trends"
+  ],
+  "wrong": [
+   "Interface CRC counts",
+   "Rack temperature",
+   "Cable test results"
+  ],
+  "ex": "Trends show sustained high usage."
+ },
+ {
+  "q": "Monitoring shows a link at 100% for brief seconds-long bursts but 30% average.\nWhich is the MOST likely issue?",
+  "correct": [
+   "Microbursts are briefly filling buffers even though average use is low."
+  ],
+  "wrong": [
+   "Steady congestion that requires an immediate link upgrade.",
+   "A duplex mismatch that only appears at peak times.",
+   "A routing loop that repeats every few seconds."
+  ],
+  "ex": "Short bursts can overflow buffers despite low averages."
+ },
+ {
+  "q": "Which of the following BEST describes microbursts?",
+  "correct": [
+   "Short spikes"
+  ],
+  "wrong": [
+   "Long steady utilization",
+   "Fiber link breaks",
+   "Duplex mismatches"
+  ],
+  "ex": "Bursts last milliseconds and can cause drops."
+ },
+ {
+  "q": "A technician addresses microburst drops.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Bigger buffers",
+   "Faster uplink"
+  ],
+  "wrong": [
+   "Lower the MTU",
+   "Disable QoS queues",
+   "Add more VLANs"
+  ],
+  "ex": "Buffers and capacity absorb bursts."
+ },
+ {
+  "q": "A backup job runs at noon and saturates the WAN, slowing business apps.\nWhich is the BEST quick fix?",
+  "correct": [
+   "Reschedule the backup job to run after business hours."
+  ],
+  "wrong": [
+   "Disable the business applications during the backup window.",
+   "Delete the backups so the WAN is no longer busy.",
+   "Replace the WAN router with one that has more ports."
+  ],
+  "ex": "Move bulk traffic to quieter times."
+ },
+ {
+  "q": "Which of the following describes traffic shaping?",
+  "correct": [
+   "Smooths rates"
+  ],
+  "wrong": [
+   "Drops all excess traffic",
+   "Encrypts traffic",
+   "Assigns VLANs"
+  ],
+  "ex": "Shaping buffers traffic to a target rate."
+ },
+ {
+  "q": "Which of the following describes traffic policing?",
+  "correct": [
+   "Drops/marks excess"
+  ],
+  "wrong": [
+   "Buffers all excess",
+   "Assigns VLANs",
+   "Encrypts excess"
+  ],
+  "ex": "Policing enforces a hard limit."
+ },
+ {
+  "q": "A guest network consumes most of the internet bandwidth.\nWhich control is BEST?",
+  "correct": [
+   "Rate-limit guests"
+  ],
+  "wrong": [
+   "Disable staff Wi-Fi",
+   "Remove QoS policies",
+   "Lengthen DHCP leases"
+  ],
+  "ex": "Limit guest bandwidth."
+ },
+ {
+  "q": "A student lists congestion solutions.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "Add bandwidth",
+   "QoS"
+  ],
+  "wrong": [
+   "Disable switches",
+   "Shorter cables only",
+   "Bigger DHCP pool"
+  ],
+  "ex": "Capacity and prioritization."
+ },
+ {
+  "q": "Which of the following DSCP value is commonly used for voice traffic?",
+  "correct": [
+   "EF (46)"
+  ],
+  "wrong": [
+   "0 (best effort)",
+   "CS1 (8)",
+   "AF11 (10)"
+  ],
+  "ex": "Expedited Forwarding is used for voice."
+ },
+ {
+  "q": "Voice traffic is marked EF, but the WAN router doesn't honor markings.\nWhich is the MOST likely result?",
+  "correct": [
+   "Voice is treated as best effort and suffers during congestion."
+  ],
+  "wrong": [
+   "Voice gets priority because it is marked EF anyway.",
+   "Voice traffic is dropped entirely by the WAN router.",
+   "Voice is encrypted automatically by the WAN router."
+  ],
+  "ex": "Without QoS policy, markings are ignored."
+ },
+ {
+  "q": "Which of the following describes \"head-of-line blocking\"?",
+  "correct": [
+   "Front blocks queue"
+  ],
+  "wrong": [
+   "Back packet delays front",
+   "Queue drops at random",
+   "Links flap repeatedly"
+  ],
+  "ex": "A blocked packet holds up the queue."
+ },
+ {
+  "q": "An internet link shows 95% utilization, and many users stream video for personal use.\nWhich is the BEST policy-based fix?",
+  "correct": [
+   "Limit streaming"
+  ],
+  "wrong": [
+   "Disable all internet access",
+   "Lower the WAN MTU",
+   "Shorten patch cables"
+  ],
+  "ex": "Control non-business traffic."
+ },
+ {
+  "q": "Which of the following BEST distinguishes congestion from a hardware fault?",
+  "correct": [
+   "Correlates with traffic load"
+  ],
+  "wrong": [
+   "Occurs randomly with no load",
+   "Always shows CRC errors",
+   "Always shows link down"
+  ],
+  "ex": "Congestion tracks demand."
+ },
+ {
+  "q": "An engineer plans for future congestion.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Capacity planning",
+   "Baselines"
+  ],
+  "wrong": [
+   "Ignore traffic growth",
+   "Disable utilization alerts",
+   "Remove QoS policies"
+  ],
+  "ex": "Plan ahead using data."
+ },
+ {
+  "q": "A server NIC is 1 Gbps, but many clients access it simultaneously at 1 Gbps each.\nWhich is the MOST likely bottleneck?",
+  "correct": [
+   "The server's single 1 Gbps NIC is the bottleneck for all clients."
+  ],
+  "wrong": [
+   "The clients' patch cables are too long for Gigabit speeds.",
+   "The DNS server cannot resolve the server name fast enough.",
+   "The core switch backplane is too slow for 1 Gbps."
+  ],
+  "ex": "Many-to-one traffic saturates the server link."
+ },
+ {
+  "q": "Which of the following BEST describes \"oversubscription\"?",
+  "correct": [
+   "More demand than uplink"
+  ],
+  "wrong": [
+   "Less demand than uplink",
+   "Equal demand always",
+   "No uplink used"
+  ],
+  "ex": "Access ports' total bandwidth exceeds uplink capacity."
+ },
+ {
+  "q": "A 48-port 1G access switch has a single 1G uplink.\nWhich ratio of oversubscription exists?",
+  "correct": [
+   "48:1"
+  ],
+  "wrong": [
+   "1:1",
+   "2:1",
+   "1:48"
+  ],
+  "ex": "48 Gbps of access vs. 1 Gbps uplink."
+ },
+ {
+  "q": "Which of the following describes the impact of congestion on TCP?",
+  "correct": [
+   "Retransmits"
+  ],
+  "wrong": [
+   "Faster TCP throughput",
+   "No effect on TCP",
+   "Larger TCP windows"
+  ],
+  "ex": "TCP backs off when packets drop."
+ },
+ {
+  "q": "A technician investigates a congested WAN.\nWhich tools help identify top users? (Choose two.)",
+  "correct": [
+   "NetFlow",
+   "App reports"
+  ],
+  "wrong": [
+   "A tone generator",
+   "A cable tester",
+   "An optical light meter"
+  ],
+  "ex": "Flow data identifies talkers."
+ },
+ {
+  "q": "NetFlow shows one host using 70% of WAN bandwidth with cloud backup.\nWhich is the BEST action?",
+  "correct": [
+   "Throttle backup"
+  ],
+  "wrong": [
+   "Block all WAN users",
+   "Lower the WAN MTU",
+   "Disable STP on WAN"
+  ],
+  "ex": "Manage the heavy flow."
+ },
+ {
+  "q": "Which of the following queuing method gives voice a strict priority queue?",
+  "correct": [
+   "LLQ"
+  ],
+  "wrong": [
+   "FIFO",
+   "Random drop",
+   "Round robin only"
+  ],
+  "ex": "Low Latency Queuing adds a priority queue."
+ },
+ {
+  "q": "An admin enables QoS on access switches but not on the congested WAN router.\nWhich is the MOST likely result?",
+  "correct": [
+   "QoS gives little improvement because the congested WAN router ignores it."
+  ],
+  "wrong": [
+   "Major improvement, since access switches control WAN queues.",
+   "Voice quality gets worse on every access switch port.",
+   "The WAN link speed doubles once QoS is configured."
+  ],
+  "ex": "QoS must be applied where congestion occurs."
+ },
+ {
+  "q": "Which of the following BEST describes \"contention ratio\" for ISP services?",
+  "correct": [
+   "Shared bandwidth"
+  ],
+  "wrong": [
+   "Cable length ratio",
+   "VLAN-to-port ratio",
+   "Error-to-packet ratio"
+  ],
+  "ex": "Shared service may slow during peak use."
+ },
+ {
+  "q": "A school experiences congestion during exams delivered online.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Prioritize exams",
+   "Defer updates"
+  ],
+  "wrong": [
+   "Disable the exam site",
+   "Remove QoS policies",
+   "Lower all MTUs"
+  ],
+  "ex": "Prioritize critical apps and defer bulk traffic."
+ },
+ {
+  "q": "Windows Update downloads saturate a branch link at 10 AM daily.\nWhich is the BEST fix?",
+  "correct": [
+   "Cache/schedule"
+  ],
+  "wrong": [
+   "Disable updates forever",
+   "Lower the WAN MTU",
+   "Replace branch PCs"
+  ],
+  "ex": "Caching and scheduling reduce WAN load."
+ },
+ {
+  "q": "Which of the following describes WRED?",
+  "correct": [
+   "Early random drops"
+  ],
+  "wrong": [
+   "Strict priority queuing",
+   "An encryption method",
+   "802.1Q VLAN tagging"
+  ],
+  "ex": "Weighted Random Early Detection avoids tail drop."
+ },
+ {
+  "q": "Many TCP flows slow down simultaneously when a queue fills and drops everything at once.\nWhich phenomenon is this?",
+  "correct": [
+   "Global sync"
+  ],
+  "wrong": [
+   "A microburst",
+   "Jitter only",
+   "A broadcast storm"
+  ],
+  "ex": "Tail drop causes flows to back off together."
+ },
+ {
+  "q": "Which of the following BEST mitigates global TCP synchronization?",
+  "correct": [
+   "WRED"
+  ],
+  "wrong": [
+   "FIFO",
+   "Larger DHCP",
+   "Shorter cables"
+  ],
+  "ex": "Random early drops desynchronize flows."
+ },
+ {
+  "q": "An analyst compares shaping and policing.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Shaping buffers excess",
+   "Policing drops excess"
+  ],
+  "wrong": [
+   "Shaping drops all excess",
+   "Policing buffers all",
+   "Both encrypt"
+  ],
+  "ex": "Know the difference."
+ },
+ {
+  "q": "A provider polices traffic above 100 Mbps; the customer's bursts cause drops.\nWhich customer-side control BEST helps?",
+  "correct": [
+   "Shape to 100 Mbps"
+  ],
+  "wrong": [
+   "Police at 1 Gbps",
+   "Disable all QoS",
+   "Lower the WAN MTU"
+  ],
+  "ex": "Shaping smooths traffic under the provider's limit."
+ },
+ {
+  "q": "Which of the following describes \"bandwidth hog\"?",
+  "correct": [
+   "Heavy consumer"
+  ],
+  "wrong": [
+   "Idle device",
+   "Core router",
+   "DNS server"
+  ],
+  "ex": "One user or app consuming excessive bandwidth."
+ },
+ {
+  "q": "Users in one VLAN experience slowness, but other VLANs on the same uplink are fine.\nWhich is the MOST likely cause?",
+  "correct": [
+   "VLAN traffic surge"
+  ],
+  "wrong": [
+   "Uplink failure",
+   "Core switch failure",
+   "Duplex mismatch on uplink"
+  ],
+  "ex": "Traffic within that VLAN is the issue."
+ },
+ {
+  "q": "Which of the following BEST summarizes congestion/contention?",
+  "correct": [
+   "Excess demand"
+  ],
+  "wrong": [
+   "Wrong IP settings",
+   "Physical cable faults",
+   "Name resolution issues"
+  ],
+  "ex": "Shared capacity is overwhelmed."
+ },
+ {
+  "q": "A technician verifies congestion relief after an upgrade.\nWhich evidence helps? (Choose two.)",
+  "correct": [
+   "Lower utilization",
+   "Fewer drops"
+  ],
+  "wrong": [
+   "More output drops",
+   "Higher latency",
+   "More user complaints"
+  ],
+  "ex": "Metrics should improve."
+ },
+ {
+  "q": "After adding a second uplink in a port-channel, utilization balances but one flow still maxes a single link.\nWhich explains this?",
+  "correct": [
+   "Per-flow hashing"
+  ],
+  "wrong": [
+   "LACP negotiation failure",
+   "Spanning tree blocking",
+   "Duplex mismatch"
+  ],
+  "ex": "A single flow uses one member link."
+ },
+ {
+  "q": "Which of the following is MOST likely affected by congestion first?",
+  "correct": [
+   "Voice/video"
+  ],
+  "wrong": [
+   "Email delivery",
+   "File archiving",
+   "Nightly backups"
+  ],
+  "ex": "Real-time traffic is most sensitive."
+ }
+]

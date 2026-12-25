@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following frequency bands offers the LONGEST range through walls?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "5 GHz",
+   "6 GHz",
+   "60 GHz"
+  ],
+  "ex": "Lower frequencies penetrate obstacles and travel farther."
+ },
+ {
+  "q": "Which of the following frequency bands requires Wi-Fi 6E or newer clients?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "5 GHz",
+   "900 MHz"
+  ],
+  "ex": "Only 6E/7 devices support 6 GHz."
+ },
+ {
+  "q": "Which of the following statements BEST describes band steering?",
+  "correct": [
+   "The AP nudges capable clients to connect on 5 GHz or 6 GHz instead of 2.4 GHz."
+  ],
+  "wrong": [
+   "The AP forces every client to connect only on 2.4 GHz.",
+   "The AP assigns each client to a VLAN based on its band.",
+   "The AP encrypts client traffic differently on each band."
+  ],
+  "ex": "Band steering encourages capable clients to use less congested bands."
+ },
+ {
+  "q": "Most laptops in an office are dual-band, but they keep connecting to 2.4 GHz, which is congested.\nWhich of the following should be enabled?",
+  "correct": [
+   "Band steering"
+  ],
+  "wrong": [
+   "MAC filtering",
+   "Hidden SSID",
+   "WPS pairing"
+  ],
+  "ex": "Band steering shifts capable clients to 5 GHz."
+ },
+ {
+  "q": "A wireless engineer chooses bands for different devices.\nWhich of the following are good uses of 2.4 GHz? (Choose two.)",
+  "correct": [
+   "Legacy IoT sensors",
+   "Coverage far from AP"
+  ],
+  "wrong": [
+   "High-density lecture halls",
+   "4K video to new laptops",
+   "Wi-Fi 6E-only devices"
+  ],
+  "ex": "2.4 GHz suits older devices and range; 5/6 GHz suit capacity."
+ },
+ {
+  "q": "Which of the following is a common source of interference in 2.4 GHz?",
+  "correct": [
+   "Microwave ovens"
+  ],
+  "wrong": [
+   "Weather radar systems",
+   "Fiber patch cables",
+   "6 GHz satellites"
+  ],
+  "ex": "Microwaves and Bluetooth share 2.4 GHz."
+ },
+ {
+  "q": "Which of the following is a common source of interference considered on some 5 GHz channels?",
+  "correct": [
+   "Radar systems"
+  ],
+  "wrong": [
+   "Microwave ovens",
+   "Bluetooth mice",
+   "Baby monitors on 900 MHz"
+  ],
+  "ex": "DFS channels must avoid radar."
+ },
+ {
+  "q": "An engineer needs maximum throughput and many clean channels for a new building full of Wi-Fi 7 laptops.\nWhich band is BEST?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "5 GHz UNII-1 only",
+   "900 MHz"
+  ],
+  "ex": "6 GHz provides the most clean spectrum."
+ },
+ {
+  "q": "Some older handheld scanners can only connect to 2.4 GHz, but new laptops support 5 GHz.\nWhich of the following configurations is BEST?",
+  "correct": [
+   "Dual-band with steering"
+  ],
+  "wrong": [
+   "5 GHz only on all APs",
+   "6 GHz only on all APs",
+   "2.4 GHz only on all APs"
+  ],
+  "ex": "Keep 2.4 GHz for legacy devices while steering others to 5 GHz."
+ },
+ {
+  "q": "Which of the following does a higher frequency generally provide compared to a lower frequency?",
+  "correct": [
+   "More capacity and channels, but shorter range through walls."
+  ],
+  "wrong": [
+   "Less capacity and fewer channels, but longer range through walls.",
+   "More range through walls and more capacity at the same time.",
+   "Exactly the same range and capacity as a lower frequency."
+  ],
+  "ex": "Higher frequencies support wider channels but attenuate faster."
+ },
+ {
+  "q": "A student compares 5 GHz and 2.4 GHz.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "5 GHz has more channels",
+   "2.4 GHz travels farther"
+  ],
+  "wrong": [
+   "5 GHz travels farther",
+   "2.4 GHz has more channels",
+   "5 GHz is always slower"
+  ],
+  "ex": "5 GHz has capacity; 2.4 GHz has range."
+ },
+ {
+  "q": "Which of the following does \"dual-band\" AP mean?",
+  "correct": [
+   "Radios on 2.4 and 5 GHz"
+  ],
+  "wrong": [
+   "Two SSIDs on one band",
+   "Two antennas on 2.4 GHz",
+   "Two VLANs per SSID only"
+  ],
+  "ex": "Dual-band APs operate on both bands."
+ },
+ {
+  "q": "Which of the following does \"tri-band\" typically mean on a Wi-Fi 6E AP?",
+  "correct": [
+   "2.4, 5, and 6 GHz"
+  ],
+  "wrong": [
+   "Three 2.4 GHz radios",
+   "Three SSIDs on one radio",
+   "Three VLANs per port"
+  ],
+  "ex": "Tri-band 6E APs add a 6 GHz radio."
+ },
+ {
+  "q": "A user's new phone shows a separate SSID ending in \"-6G\" that older laptops can't see.\nWhich of the following BEST explains this?",
+  "correct": [
+   "The SSID is broadcast only on the 6 GHz radio."
+  ],
+  "wrong": [
+   "The SSID is hidden on 2.4 GHz",
+   "The laptops need WPA2",
+   "The AP is broken"
+  ],
+  "ex": "Non-6E devices can't detect 6 GHz networks."
+ },
+ {
+  "q": "Which of the following security requirement applies to 6 GHz Wi-Fi?",
+  "correct": [
+   "WPA3 required"
+  ],
+  "wrong": [
+   "WEP allowed",
+   "Open WPA2 allowed",
+   "No security needed"
+  ],
+  "ex": "Wi-Fi 6E in 6 GHz requires WPA3 (or Enhanced Open)."
+ },
+ {
+  "q": "An organization enables 6 GHz, but its SSID uses WPA2-Personal only, and the 6 GHz radio doesn't broadcast the SSID.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Enable WPA3 on the SSID"
+  ],
+  "wrong": [
+   "Lower the channel width",
+   "Disable band steering",
+   "Move the AP to channel 1"
+  ],
+  "ex": "6 GHz requires WPA3."
+ },
+ {
+  "q": "Which of the following band is MOST affected by building materials such as concrete?",
+  "correct": [
+   "Higher bands such as 5 GHz and 6 GHz lose more signal through concrete."
+  ],
+  "wrong": [
+   "Only the 2.4 GHz band is affected by building materials.",
+   "All bands are affected equally by concrete and brick walls.",
+   "No Wi-Fi band is affected by common building materials."
+  ],
+  "ex": "Higher frequencies attenuate more through walls."
+ },
+ {
+  "q": "Users in a warehouse corner far from APs get good 2.4 GHz signal but weak 5 GHz signal.\nWhich of the following BEST explains this?",
+  "correct": [
+   "5 GHz attenuates more"
+  ],
+  "wrong": [
+   "5 GHz radio is disabled",
+   "2.4 GHz uses WPA3 only",
+   "DFS blocks 2.4 GHz clients"
+  ],
+  "ex": "Higher frequencies lose strength over distance and obstacles."
+ },
+ {
+  "q": "A wireless engineer configures band steering.\nWhich considerations apply? (Choose two.)",
+  "correct": [
+   "Dual-band clients only",
+   "Same SSID on both"
+  ],
+  "wrong": [
+   "Clients must be 2.4-only",
+   "Requires separate VLANs",
+   "Requires WEP on 2.4 GHz"
+  ],
+  "ex": "Band steering works with a shared SSID and capable clients."
+ },
+ {
+  "q": "Which of the following is a drawback of aggressive band steering?",
+  "correct": [
+   "Some older or picky clients may fail to connect or keep dropping."
+  ],
+  "wrong": [
+   "It creates more non-overlapping channels in the 2.4 GHz band.",
+   "It gives clients longer range on 5 GHz than on 2.4 GHz.",
+   "It removes encryption overhead from client traffic."
+  ],
+  "ex": "Some devices may struggle if 2.4 GHz responses are delayed."
+ },
+ {
+  "q": "After enabling band steering, a few older printers intermittently fail to join the network.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Relax steering for them"
+  ],
+  "wrong": [
+   "Disable the 2.4 GHz radios",
+   "Use 160 MHz channel widths",
+   "Hide the SSID on 5 GHz"
+  ],
+  "ex": "Adjust steering for legacy devices."
+ },
+ {
+  "q": "Which of the following standards can operate in both 2.4 GHz and 5 GHz?",
+  "correct": [
+   "802.11n/ax"
+  ],
+  "wrong": [
+   "802.11a only",
+   "802.11b only",
+   "802.11ac only"
+  ],
+  "ex": "802.11n and 802.11ax support both bands; ac is 5 GHz only."
+ },
+ {
+  "q": "Which of the following Wi-Fi standard operates ONLY in 5 GHz?",
+  "correct": [
+   "802.11ac"
+  ],
+  "wrong": [
+   "802.11n",
+   "802.11g",
+   "802.11ax"
+  ],
+  "ex": "802.11ac (Wi-Fi 5) is 5 GHz only."
+ },
+ {
+  "q": "A company's new IoT sensors support only 802.11b/g/n.\nWhich band must remain enabled for them?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "5 GHz",
+   "6 GHz",
+   "5 GHz DFS"
+  ],
+  "ex": "b/g are 2.4 GHz only."
+ },
+ {
+  "q": "A network technician designs Wi-Fi for a hospital with older medical devices and new tablets.\nWhich choices are BEST? (Choose two.)",
+  "correct": [
+   "Keep 2.4 GHz for legacy",
+   "5 GHz for new tablets"
+  ],
+  "wrong": [
+   "Put legacy devices on 6 GHz",
+   "Disable 2.4 GHz entirely",
+   "Use one band only"
+  ],
+  "ex": "Support both device generations."
+ },
+ {
+  "q": "Which of the following statements BEST describes client steering or load balancing across APs?",
+  "correct": [
+   "Clients are spread across nearby APs so no single AP is overloaded."
+  ],
+  "wrong": [
+   "Clients are forced onto 2.4 GHz to balance the bands.",
+   "Client traffic is encrypted with a different key on each AP.",
+   "Clients are assigned to VLANs based on the AP they join."
+  ],
+  "ex": "Controllers balance clients to avoid overloaded APs."
+ },
+ {
+  "q": "One AP in a lecture hall has 120 clients while a nearby AP has 15.\nWhich of the following features would MOST help?",
+  "correct": [
+   "AP load balancing"
+  ],
+  "wrong": [
+   "Hidden SSID on the busy AP",
+   "WPS pairing on both APs",
+   "MAC filtering on the busy AP"
+  ],
+  "ex": "Load balancing distributes clients."
+ },
+ {
+  "q": "Which of the following statements about Bluetooth and Wi-Fi is TRUE?",
+  "correct": [
+   "Both can use the 2.4 GHz band, so they can interfere with each other."
+  ],
+  "wrong": [
+   "Both operate only in the 6 GHz band for newer devices.",
+   "Bluetooth operates only in the 5 GHz band like 802.11a.",
+   "Bluetooth and Wi-Fi can never interfere with each other."
+  ],
+  "ex": "Bluetooth shares the 2.4 GHz band."
+ },
+ {
+  "q": "Users report Wi-Fi drops whenever many wireless headsets are in use near the 2.4 GHz-only AP.\nWhich of the following is the BEST solution?",
+  "correct": [
+   "Move clients to 5 GHz"
+  ],
+  "wrong": [
+   "Increase 2.4 GHz power",
+   "Use 40 MHz on 2.4 GHz",
+   "Add more 2.4 GHz APs"
+  ],
+  "ex": "Moving to 5 GHz avoids Bluetooth interference."
+ },
+ {
+  "q": "Which of the following band typically provides the MOST non-overlapping 20 MHz channels?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "5 GHz",
+   "2.4 GHz",
+   "900 MHz"
+  ],
+  "ex": "6 GHz provides about 59 20-MHz channels."
+ },
+ {
+  "q": "A student lists 6 GHz facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Needs Wi-Fi 6E/7 clients",
+   "Requires WPA3"
+  ],
+  "wrong": [
+   "Works with all old devices",
+   "Allows WEP",
+   "Has only 3 channels"
+  ],
+  "ex": "6 GHz requires new clients and WPA3."
+ },
+ {
+  "q": "A coffee shop wants maximum client compatibility rather than maximum speed.\nWhich configuration is BEST?",
+  "correct": [
+   "2.4 and 5 GHz enabled"
+  ],
+  "wrong": [
+   "6 GHz radio only",
+   "5 GHz radio only",
+   "160 MHz widths only on 5"
+  ],
+  "ex": "Supporting common bands maximizes compatibility."
+ },
+ {
+  "q": "Which of the following does a higher frequency do to signal wavelength?",
+  "correct": [
+   "Shortens it"
+  ],
+  "wrong": [
+   "Lengthens it",
+   "Doesn't change it",
+   "Doubles it"
+  ],
+  "ex": "Wavelength decreases as frequency increases."
+ },
+ {
+  "q": "A designer must cover a large open warehouse with the fewest APs for low-speed barcode scanners.\nWhich band is BEST?",
+  "correct": [
+   "2.4 GHz"
+  ],
+  "wrong": [
+   "6 GHz",
+   "5 GHz 160 MHz",
+   "60 GHz"
+  ],
+  "ex": "2.4 GHz covers larger areas per AP."
+ },
+ {
+  "q": "Which of the following describes why 5 GHz is preferred in offices?",
+  "correct": [
+   "It has more channels and less noise than 2.4 GHz."
+  ],
+  "wrong": [
+   "Longer range than 2.4 GHz",
+   "Only band with WPA2",
+   "No interference at all"
+  ],
+  "ex": "5 GHz has more clean channels."
+ },
+ {
+  "q": "A technician troubleshoots clients stuck on 2.4 GHz.\nWhich steps help? (Choose two.)",
+  "correct": [
+   "Enable band steering",
+   "Check 5 GHz support"
+  ],
+  "wrong": [
+   "Disable the 5 GHz radio",
+   "Use 40 MHz on 2.4 GHz",
+   "Hide the SSID from clients"
+  ],
+  "ex": "Steering and verifying client capability help."
+ },
+ {
+  "q": "Which of the following is MOST likely the effect of separate SSIDs per band (e.g., \"Corp-2G\" and \"Corp-5G\")?",
+  "correct": [
+   "Users must choose the band themselves, which often leads to poor choices."
+  ],
+  "wrong": [
+   "Faster roaming between APs",
+   "Better security",
+   "Fewer channels used"
+  ],
+  "ex": "Separate SSIDs let users choose but bypass steering."
+ },
+ {
+  "q": "Users often connect to \"Corp-2G\" instead of \"Corp-5G,\" causing congestion.\nWhich change is BEST?",
+  "correct": [
+   "One SSID with steering"
+  ],
+  "wrong": [
+   "Add a third \"Corp-2G-2\" SSID",
+   "Disable WPA2 on the SSIDs",
+   "Move 2.4 GHz to channel 14"
+  ],
+  "ex": "A single SSID with band steering helps."
+ },
+ {
+  "q": "Which of the following describes \"6 GHz LPI\" mode?",
+  "correct": [
+   "Low-power indoor"
+  ],
+  "wrong": [
+   "Long-path interference mode",
+   "Legacy protocol interface",
+   "Link power increase mode"
+  ],
+  "ex": "Low-power indoor rules allow 6 GHz without AFC coordination."
+ },
+ {
+  "q": "An outdoor 6 GHz deployment at standard power must check with a database to avoid interfering with incumbents.\nWhich of the following is this system?",
+  "correct": [
+   "AFC"
+  ],
+  "wrong": [
+   "DFS",
+   "TPC only",
+   "RRM"
+  ],
+  "ex": "Automated Frequency Coordination governs standard-power 6 GHz."
+ },
+ {
+  "q": "A school compares frequency options for a new deployment.\nWhich factors should be considered? (Choose two.)",
+  "correct": [
+   "Client support",
+   "Coverage vs. capacity"
+  ],
+  "wrong": [
+   "Length of the SSID name",
+   "Number of VLANs in use",
+   "Switch port numbering"
+  ],
+  "ex": "Device capabilities and design goals determine band choice."
+ },
+ {
+  "q": "Which of the following frequency is used by 802.11a?",
+  "correct": [
+   "5 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "6 GHz",
+   "900 MHz"
+  ],
+  "ex": "802.11a operates in 5 GHz."
+ },
+ {
+  "q": "A Wi-Fi analyzer shows a strong signal on 5 GHz but very low throughput. Many neighboring APs share the same channel.\nWhich band move could help MOST if clients support it?",
+  "correct": [
+   "Move to 6 GHz"
+  ],
+  "wrong": [
+   "Move to 2.4 GHz",
+   "Hide SSID",
+   "Disable WPA3"
+  ],
+  "ex": "6 GHz offers clean spectrum."
+ },
+ {
+  "q": "Which of the following statements BEST describes band select on some controllers?",
+  "correct": [
+   "It is a vendor name for steering dual-band clients to 5 GHz."
+  ],
+  "wrong": [
+   "It disables the 5 GHz radio so clients use 2.4 GHz only.",
+   "It assigns clients to VLANs based on the band they choose.",
+   "It picks the WPA version that each client will use."
+  ],
+  "ex": "Vendors use different names for band steering."
+ },
+ {
+  "q": "A student lists band steering facts.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Prefers 5/6 GHz",
+   "Eases 2.4 congestion"
+  ],
+  "wrong": [
+   "Forces clients onto 2.4 GHz",
+   "Encrypts management frames",
+   "Needs separate SSIDs per band"
+  ],
+  "ex": "Steering reduces 2.4 GHz load."
+ },
+ {
+  "q": "An AP's 2.4 GHz radio is disabled in a dense office, and a few old devices can't connect.\nWhich of the following is the BEST compromise?",
+  "correct": [
+   "2.4 GHz on some APs"
+  ],
+  "wrong": [
+   "Leave 2.4 GHz disabled on all",
+   "Move them to 6 GHz instead",
+   "Lower the 5 GHz power"
+  ],
+  "ex": "Selective 2.4 GHz supports legacy devices while limiting interference."
+ },
+ {
+  "q": "A technician sets up Wi-Fi for a small office with a few new Wi-Fi 6 laptops and an older 802.11g label printer.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "Keep 2.4 GHz enabled",
+   "Band steering on"
+  ],
+  "wrong": [
+   "6 GHz-only SSID",
+   "Disable the 2.4 GHz radio",
+   "WEP for the printer"
+  ],
+  "ex": "Keep 2.4 GHz for the printer and steer laptops to 5 GHz."
+ },
+ {
+  "q": "A user says their laptop shows strong Wi-Fi bars in the break room but pages load slowly at lunchtime when the microwave is running.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "2.4 GHz interference"
+  ],
+  "wrong": [
+   "Expired DHCP lease",
+   "Wrong VLAN on the AP",
+   "DNS server is in outage"
+  ],
+  "ex": "Microwave ovens interfere with 2.4 GHz."
+ },
+ {
+  "q": "Which of the following bands can a Wi-Fi 6E AP use that a Wi-Fi 6 AP cannot?",
+  "correct": [
+   "6 GHz"
+  ],
+  "wrong": [
+   "2.4 GHz",
+   "5 GHz",
+   "60 GHz"
+  ],
+  "ex": "Wi-Fi 6E extends 802.11ax into 6 GHz."
+ },
+ {
+  "q": "A school wants students' new Chromebooks to use the fastest available band, but older teacher laptops must still connect to the same network name.\nWhich configuration is BEST?",
+  "correct": [
+   "One SSID, all bands, steering"
+  ],
+  "wrong": [
+   "Separate SSID per laptop type",
+   "6 GHz only SSID",
+   "2.4 GHz only SSID"
+  ],
+  "ex": "A shared SSID across bands with steering serves both."
+ }
+]

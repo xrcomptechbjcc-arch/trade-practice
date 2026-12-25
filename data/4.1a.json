@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following BEST describes the purpose of encryption?",
+  "correct": [
+   "Protect confidentiality"
+  ],
+  "wrong": [
+   "Speed up transfers",
+   "Assign IP addresses",
+   "Balance network load"
+  ],
+  "ex": "Encryption makes data unreadable to unauthorized parties."
+ },
+ {
+  "q": "Which of the following statements BEST describes data in transit encryption?",
+  "correct": [
+   "It protects data while it moves across a network between systems."
+  ],
+  "wrong": [
+   "It protects only files that are stored on a disk drive.",
+   "It protects only data that is held in a system's memory.",
+   "It protects only backup tapes stored at an off-site vault."
+  ],
+  "ex": "TLS, IPsec, and SSH protect data moving across networks."
+ },
+ {
+  "q": "Which of the following describes data at rest encryption?",
+  "correct": [
+   "Protects stored data"
+  ],
+  "wrong": [
+   "Protects wire traffic",
+   "Protects VPN tunnels",
+   "Protects RAM contents"
+  ],
+  "ex": "Disk and database encryption protect stored data."
+ },
+ {
+  "q": "A laptop containing customer records is stolen from a car.\nWhich control BEST protects the data?",
+  "correct": [
+   "Full-disk encryption"
+  ],
+  "wrong": [
+   "A longer screen saver",
+   "A stronger SSID",
+   "A VPN client"
+  ],
+  "ex": "Encryption at rest keeps data unreadable without the key."
+ },
+ {
+  "q": "Which of the following statements BEST describes a PKI?",
+  "correct": [
+   "A PKI is the system of CAs, certificates, and policies that manages digital certificates."
+  ],
+  "wrong": [
+   "A PKI is a wireless channel plan for the access points in a building.",
+   "A PKI is a routing protocol that connects WAN sites together.",
+   "A PKI is a cable labeling standard for patch panels."
+  ],
+  "ex": "Public key infrastructure issues, manages, and revokes certificates."
+ },
+ {
+  "q": "Which of the following entities issues digital certificates in a PKI?",
+  "correct": [
+   "A certificate authority"
+  ],
+  "wrong": [
+   "A DHCP server",
+   "A DNS resolver",
+   "A RADIUS server"
+  ],
+  "ex": "The CA signs and issues certificates."
+ },
+ {
+  "q": "Users see a browser warning that the internal web portal's certificate is not trusted. The admin created it on the server itself.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A self-signed certificate"
+  ],
+  "wrong": [
+   "An expired DHCP lease",
+   "A wrong VLAN",
+   "A DNS outage"
+  ],
+  "ex": "Self-signed certs aren't trusted by default."
+ },
+ {
+  "q": "A security engineer compares certificate types.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Self-signed lacks CA trust",
+   "CA-signed is widely trusted"
+  ],
+  "wrong": [
+   "Self-signed is always trusted",
+   "CA-signed needs no expiration",
+   "Self-signed requires a public CA"
+  ],
+  "ex": "Trust comes from a CA in the client's trust store."
+ },
+ {
+  "q": "Which of the following BEST describes IAM?",
+  "correct": [
+   "Managing user identities and what each can access"
+  ],
+  "wrong": [
+   "Managing IP address allocations",
+   "Managing rack power circuits",
+   "Managing wireless channels"
+  ],
+  "ex": "Identity and access management controls who can access what."
+ },
+ {
+  "q": "Which of the following statements BEST describes MFA?",
+  "correct": [
+   "Users must present two or more different types of authentication factors."
+  ],
+  "wrong": [
+   "Users must type two different passwords in a row to log in.",
+   "Users must type the same password twice to confirm it.",
+   "Users must create a single password that is very long."
+  ],
+  "ex": "MFA combines factors such as something you know, have, and are."
+ },
+ {
+  "q": "A user logs in with a password and then enters a code from an authenticator app.\nWhich security concept is this?",
+  "correct": [
+   "MFA"
+  ],
+  "wrong": [
+   "SSO only",
+   "RBAC",
+   "Geofencing"
+  ],
+  "ex": "Password (know) + app code (have) is MFA."
+ },
+ {
+  "q": "A student identifies authentication factors.\nWhich are \"something you have\"? (Choose two.)",
+  "correct": [
+   "Hardware token",
+   "Smart card"
+  ],
+  "wrong": [
+   "Memorized password",
+   "Fingerprint scan",
+   "Four-digit PIN"
+  ],
+  "ex": "Possession factors include tokens and cards."
+ },
+ {
+  "q": "Which of the following statements BEST describes single sign-on (SSO)?",
+  "correct": [
+   "Users log in once and can then access many applications without logging in again."
+  ],
+  "wrong": [
+   "Users must log in separately to each application they use.",
+   "Each application requires its own unique password from users.",
+   "No authentication is required for any of the applications."
+  ],
+  "ex": "SSO lets users authenticate once and access multiple systems."
+ },
+ {
+  "q": "Which of the following protocols is commonly used for web-based SSO between an identity provider and a cloud app?",
+  "correct": [
+   "SAML"
+  ],
+  "wrong": [
+   "SNMP",
+   "TFTP",
+   "NTP"
+  ],
+  "ex": "SAML exchanges XML assertions between IdP and SP."
+ },
+ {
+  "q": "Employees want to sign in once with corporate credentials and access a cloud CRM without a separate password.\nWhich technology is BEST?",
+  "correct": [
+   "SAML-based SSO"
+  ],
+  "wrong": [
+   "Separate local accounts",
+   "Shared team password",
+   "Telnet authentication"
+  ],
+  "ex": "SAML federation enables SSO to cloud apps."
+ },
+ {
+  "q": "Which of the following protocols is used to query and modify directory services?",
+  "correct": [
+   "LDAP"
+  ],
+  "wrong": [
+   "SMTP",
+   "NTP",
+   "SIP"
+  ],
+  "ex": "LDAP accesses directories such as Active Directory."
+ },
+ {
+  "q": "Which of the following port does LDAPS use?",
+  "correct": [
+   "636"
+  ],
+  "wrong": [
+   "389",
+   "88",
+   "445"
+  ],
+  "ex": "LDAP uses 389; LDAP over TLS uses 636."
+ },
+ {
+  "q": "Which of the following AAA protocols encrypts the entire payload and separates authentication, authorization, and accounting?",
+  "correct": [
+   "TACACS+"
+  ],
+  "wrong": [
+   "RADIUS",
+   "Kerberos",
+   "LDAP"
+  ],
+  "ex": "TACACS+ uses TCP 49 and encrypts the full body."
+ },
+ {
+  "q": "Which of the following AAA protocols is commonly used for 802.1X network access and encrypts only the password?",
+  "correct": [
+   "RADIUS"
+  ],
+  "wrong": [
+   "TACACS+",
+   "Kerberos",
+   "SAML"
+  ],
+  "ex": "RADIUS (UDP 1812/1813) encrypts only the password field."
+ },
+ {
+  "q": "Network admins need per-command authorization and full logging of commands on routers and switches.\nWhich protocol is BEST?",
+  "correct": [
+   "TACACS+"
+  ],
+  "wrong": [
+   "RADIUS",
+   "SAML",
+   "LDAP"
+  ],
+  "ex": "TACACS+ supports granular command authorization."
+ },
+ {
+  "q": "A student compares RADIUS and TACACS+.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "TACACS+ uses TCP",
+   "RADIUS uses UDP"
+  ],
+  "wrong": [
+   "RADIUS encrypts full payload",
+   "TACACS+ uses UDP 1812",
+   "Both are Cisco-only"
+  ],
+  "ex": "TACACS+ is TCP 49; RADIUS is UDP."
+ },
+ {
+  "q": "Which of the following BEST describes authorization?",
+  "correct": [
+   "What a user may do"
+  ],
+  "wrong": [
+   "Who the user claims to be",
+   "Logging what users did",
+   "Encrypting user data"
+  ],
+  "ex": "Authorization defines permissions after authentication."
+ },
+ {
+  "q": "Which of the following BEST describes least privilege?",
+  "correct": [
+   "Minimum needed access"
+  ],
+  "wrong": [
+   "Full admin for everyone",
+   "Access based on seniority",
+   "No access controls"
+  ],
+  "ex": "Users get only the permissions required for their tasks."
+ },
+ {
+  "q": "A help desk technician has domain admin rights but only needs to reset passwords.\nWhich principle is violated?",
+  "correct": [
+   "Least privilege"
+  ],
+  "wrong": [
+   "Defense in depth",
+   "Separation of networks",
+   "Implicit allow"
+  ],
+  "ex": "Excess permissions violate least privilege."
+ },
+ {
+  "q": "Which of the following statements BEST describes role-based access control (RBAC)?",
+  "correct": [
+   "Permissions are assigned to job roles, and users get them by role membership."
+  ],
+  "wrong": [
+   "Permissions are assigned based only on each user's IP address.",
+   "Permissions are assigned based only on the device's MAC address.",
+   "Permissions are assigned randomly by the network administrator."
+  ],
+  "ex": "Users inherit permissions from assigned roles."
+ },
+ {
+  "q": "When employees change departments, admins spend hours adjusting individual permissions.\nWhich model would MOST simplify this?",
+  "correct": [
+   "RBAC"
+  ],
+  "wrong": [
+   "Discretionary sharing",
+   "Mandatory labels",
+   "Shared accounts"
+  ],
+  "ex": "Moving a user to a new role updates permissions automatically."
+ },
+ {
+  "q": "Which of the following BEST describes geofencing for access control?",
+  "correct": [
+   "Location-based access rules"
+  ],
+  "wrong": [
+   "Wireless channel planning",
+   "Rack space allocation",
+   "Cable labeling"
+  ],
+  "ex": "Access is allowed or denied based on device location."
+ },
+ {
+  "q": "A company wants to block logins to its HR app from outside the country.\nWhich control is BEST?",
+  "correct": [
+   "Geofencing"
+  ],
+  "wrong": [
+   "Longer passwords",
+   "Split tunneling",
+   "A new SSID"
+  ],
+  "ex": "Location-based policies restrict access by region."
+ },
+ {
+  "q": "Which of the following BEST describes time-based authentication or access?",
+  "correct": [
+   "Access allowed by schedule"
+  ],
+  "wrong": [
+   "Passwords that never expire",
+   "Logins from any time zone",
+   "Time sync via NTP only"
+  ],
+  "ex": "Rules limit access to approved hours or time windows."
+ },
+ {
+  "q": "Contractors should be able to log in only Monday through Friday, 8 AM to 6 PM.\nWhich control is BEST?",
+  "correct": [
+   "Time-based access rules"
+  ],
+  "wrong": [
+   "Geofencing rules only",
+   "SSO for all contractors",
+   "Self-signed certificates"
+  ],
+  "ex": "Time restrictions enforce allowed hours."
+ },
+ {
+  "q": "Which of the following time-based one-time passwords changes every 30–60 seconds?",
+  "correct": [
+   "TOTP"
+  ],
+  "wrong": [
+   "HOTP",
+   "Static PIN",
+   "LDAP bind"
+  ],
+  "ex": "Time-based OTPs rotate on a schedule."
+ },
+ {
+  "q": "An admin strengthens remote access.\nWhich controls BEST reduce account takeover? (Choose two.)",
+  "correct": [
+   "MFA",
+   "Conditional access"
+  ],
+  "wrong": [
+   "Shared user accounts",
+   "Password reuse across sites",
+   "Disabled login logging"
+  ],
+  "ex": "Additional factors and context checks block stolen passwords."
+ },
+ {
+  "q": "Which of the following statements BEST describes accounting in AAA?",
+  "correct": [
+   "Accounting records what users did and when, for auditing and billing."
+  ],
+  "wrong": [
+   "Accounting proves who a user is by checking credentials.",
+   "Accounting grants a user permissions to specific resources.",
+   "Accounting encrypts a user's traffic as it crosses the network."
+  ],
+  "ex": "Accounting logs what users do."
+ },
+ {
+  "q": "An auditor wants to know when each admin logged in to network devices and what they changed.\nWhich AAA component provides this?",
+  "correct": [
+   "Accounting"
+  ],
+  "wrong": [
+   "Authentication",
+   "Authorization",
+   "Encryption"
+  ],
+  "ex": "Accounting records activity."
+ },
+ {
+  "q": "Which of the following is MOST likely a symmetric encryption algorithm?",
+  "correct": [
+   "AES"
+  ],
+  "wrong": [
+   "RSA",
+   "ECC",
+   "Diffie-Hellman"
+  ],
+  "ex": "AES uses the same key to encrypt and decrypt."
+ },
+ {
+  "q": "Which of the following is an asymmetric algorithm used in certificates?",
+  "correct": [
+   "RSA"
+  ],
+  "wrong": [
+   "AES",
+   "3DES",
+   "RC4"
+  ],
+  "ex": "RSA uses public/private key pairs."
+ },
+ {
+  "q": "A web server presents a certificate that expired yesterday.\nWhich is the MOST likely user experience?",
+  "correct": [
+   "A browser security warning"
+  ],
+  "wrong": [
+   "Faster page loads",
+   "No change at all",
+   "A DNS failure"
+  ],
+  "ex": "Browsers warn on expired certificates."
+ },
+ {
+  "q": "Which of the following lists certificates that were revoked before expiration?",
+  "correct": [
+   "CRL/OCSP"
+  ],
+  "wrong": [
+   "DNS zone file",
+   "DHCP lease table",
+   "ARP cache"
+  ],
+  "ex": "CRLs and OCSP report revocation status."
+ },
+ {
+  "q": "A PKI administrator manages certificates.\nWhich tasks are part of the certificate lifecycle? (Choose two.)",
+  "correct": [
+   "Issuance",
+   "Revocation"
+  ],
+  "wrong": [
+   "VLAN tagging",
+   "DHCP relay",
+   "Port mirroring"
+  ],
+  "ex": "Certificates are issued, renewed, and revoked."
+ },
+ {
+  "q": "A server's private key is stolen.\nWhich is the BEST immediate action?",
+  "correct": [
+   "Revoke and reissue"
+  ],
+  "wrong": [
+   "Keep using the certificate",
+   "Extend the certificate's expiry",
+   "Share the private key"
+  ],
+  "ex": "A compromised key requires revocation."
+ },
+ {
+  "q": "Which of the following BEST describes \"something you are\"?",
+  "correct": [
+   "A biometric trait"
+  ],
+  "wrong": [
+   "A password or PIN",
+   "A smart card",
+   "A hardware token"
+  ],
+  "ex": "Inherence factors include fingerprints and face."
+ },
+ {
+  "q": "Which of the following port does TACACS+ use?",
+  "correct": [
+   "TCP 49"
+  ],
+  "wrong": [
+   "UDP 1812",
+   "TCP 389",
+   "UDP 161"
+  ],
+  "ex": "TACACS+ uses TCP 49."
+ },
+ {
+  "q": "A company wants Wi-Fi users authenticated against Active Directory via 802.1X.\nWhich server type is BEST?",
+  "correct": [
+   "RADIUS"
+  ],
+  "wrong": [
+   "TACACS+",
+   "SAML IdP",
+   "NTP server"
+  ],
+  "ex": "RADIUS is standard for 802.1X."
+ },
+ {
+  "q": "An engineer designs IAM for a cloud app.\nWhich components are typical? (Choose two.)",
+  "correct": [
+   "Identity provider",
+   "SSO federation"
+  ],
+  "wrong": [
+   "A copper patch panel",
+   "A rack PDU",
+   "A fiber splice tray"
+  ],
+  "ex": "IdPs and federation centralize identity."
+ },
+ {
+  "q": "Which of the following is MOST likely a benefit of SSO?",
+  "correct": [
+   "Fewer passwords"
+  ],
+  "wrong": [
+   "More passwords to manage",
+   "No authentication needed",
+   "Weaker overall security"
+  ],
+  "ex": "Users manage one credential."
+ },
+ {
+  "q": "An SSO identity provider goes offline.\nWhich impact is MOST likely?",
+  "correct": [
+   "SSO-protected apps become unreachable"
+  ],
+  "wrong": [
+   "Users log in faster",
+   "No impact on apps",
+   "Apps become public"
+  ],
+  "ex": "SSO creates dependency on the IdP."
+ },
+ {
+  "q": "Which of the following statements BEST describes implicit deny in access control?",
+  "correct": [
+   "Anything not explicitly allowed by a rule is automatically denied."
+  ],
+  "wrong": [
+   "Anything not explicitly denied by a rule is automatically allowed.",
+   "Every request is allowed unless an administrator blocks it.",
+   "Only administrator accounts are denied by default."
+  ],
+  "ex": "Anything not explicitly permitted is blocked."
+ },
+ {
+  "q": "A new firewall rule set permits only HTTPS and DNS; everything else is blocked automatically.\nWhich concept is this?",
+  "correct": [
+   "Implicit deny"
+  ],
+  "wrong": [
+   "Implicit allow",
+   "Geofencing",
+   "SSO"
+  ],
+  "ex": "Unlisted traffic is denied."
+ },
+ {
+  "q": "A manager reviews logical security controls.\nWhich are logical controls? (Choose two.)",
+  "correct": [
+   "MFA",
+   "Encryption"
+  ],
+  "wrong": [
+   "Door locks",
+   "Security cameras",
+   "Fences"
+  ],
+  "ex": "Logical controls are technical, not physical."
+ },
+ {
+  "q": "Which of the following describes an IdP in SAML?",
+  "correct": [
+   "It authenticates users"
+  ],
+  "wrong": [
+   "It hosts the app",
+   "It routes packets",
+   "It assigns IPs"
+  ],
+  "ex": "The identity provider asserts the user's identity to service providers."
+ }
+]

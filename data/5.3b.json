@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following does a router use to choose the BEST route when several routes match a destination?",
+  "correct": [
+   "Longest prefix match"
+  ],
+  "wrong": [
+   "Shortest route name",
+   "Oldest route entry",
+   "Highest interface number"
+  ],
+  "ex": "The most specific (longest) prefix wins."
+ },
+ {
+  "q": "A router has routes for 10.0.0.0/8 and 10.1.1.0/24. A packet is destined for 10.1.1.50.\nWhich route will be used?",
+  "correct": [
+   "10.1.1.0/24"
+  ],
+  "wrong": [
+   "10.0.0.0/8",
+   "0.0.0.0/0",
+   "Both equally"
+  ],
+  "ex": "The /24 is more specific."
+ },
+ {
+  "q": "Which of the following BEST describes a default route?",
+  "correct": [
+   "Route for unknown destinations"
+  ],
+  "wrong": [
+   "Route to the local subnet only",
+   "Route with highest metric",
+   "Route for multicast only"
+  ],
+  "ex": "0.0.0.0/0 catches anything not matched by other routes."
+ },
+ {
+  "q": "A branch router can reach internal subnets but not the internet. \"show ip route\" shows no 0.0.0.0/0 entry.\nWhich is the MOST likely cause?",
+  "correct": [
+   "No default route"
+  ],
+  "wrong": [
+   "A bad patch cable",
+   "STP blocking state",
+   "Duplex mismatch on WAN"
+  ],
+  "ex": "Without a default route, unknown destinations are dropped."
+ },
+ {
+  "q": "Which of the following notation represents an IPv4 default route?",
+  "correct": [
+   "0.0.0.0/0"
+  ],
+  "wrong": [
+   "255.255.255.255/32",
+   "127.0.0.1/8",
+   "169.254.0.0/16"
+  ],
+  "ex": "0.0.0.0/0 matches all addresses."
+ },
+ {
+  "q": "Which of the following notation represents an IPv6 default route?",
+  "correct": [
+   "::/0"
+  ],
+  "wrong": [
+   "::1/128",
+   "fe80::/10",
+   "ff00::/8"
+  ],
+  "ex": "::/0 is the IPv6 default."
+ },
+ {
+  "q": "A technician reviews a routing table.\nWhich information does each entry include? (Choose two.)",
+  "correct": [
+   "Prefix",
+   "Next hop"
+  ],
+  "wrong": [
+   "Interface MTU value",
+   "VLAN membership",
+   "Route age only"
+  ],
+  "ex": "Routes specify where and how to forward."
+ },
+ {
+  "q": "Which of the following does a router use administrative distance to measure?",
+  "correct": [
+   "Trust in route source"
+  ],
+  "wrong": [
+   "Hop count to destination",
+   "Bandwidth of link",
+   "Route age in seconds"
+  ],
+  "ex": "Lower AD is preferred between routing sources."
+ },
+ {
+  "q": "A router learns 10.5.0.0/16 from OSPF (AD 110) and a static route (AD 1) to the same prefix.\nWhich route is installed?",
+  "correct": [
+   "Static route"
+  ],
+  "wrong": [
+   "OSPF route",
+   "Both load-balanced",
+   "Neither"
+  ],
+  "ex": "Lower administrative distance wins for identical prefixes."
+ },
+ {
+  "q": "Which of the following is compared AFTER prefix length and administrative distance for routes from the same protocol?",
+  "correct": [
+   "Metric"
+  ],
+  "wrong": [
+   "Interface name",
+   "Route age",
+   "Router hostname"
+  ],
+  "ex": "Within a protocol, the lowest metric wins."
+ },
+ {
+  "q": "A student orders route selection criteria.\nWhich factors are used? (Choose two.)",
+  "correct": [
+   "Prefix length",
+   "AD"
+  ],
+  "wrong": [
+   "Interface description",
+   "Router uptime",
+   "Next-hop hostname"
+  ],
+  "ex": "Longest prefix, then AD, then metric."
+ },
+ {
+  "q": "Traffic to a remote site takes a slow backup link even though a faster primary link is up.\nWhich should be checked FIRST?",
+  "correct": [
+   "Route metrics/AD"
+  ],
+  "wrong": [
+   "Patch cable color",
+   "PoE budget",
+   "DNS TTL"
+  ],
+  "ex": "Routing preferences determine the path."
+ },
+ {
+  "q": "Which of the following BEST describes a floating static route?",
+  "correct": [
+   "Backup static"
+  ],
+  "wrong": [
+   "Primary static with AD 0",
+   "A dynamic OSPF route",
+   "A connected route"
+  ],
+  "ex": "A floating static has a higher AD than the primary route."
+ },
+ {
+  "q": "A backup ISP route is configured with AD 250 and appears in the routing table only when the primary fails.\nWhich type of route is this?",
+  "correct": [
+   "A floating static route that stays hidden until the primary route fails."
+  ],
+  "wrong": [
+   "A connected route for the backup ISP's interface subnet.",
+   "A dynamic OSPF route learned from the backup provider.",
+   "A host route that points to a single backup server."
+  ],
+  "ex": "Floating statics activate on primary failure."
+ },
+ {
+  "q": "Which of the following describes a connected route?",
+  "correct": [
+   "Directly attached subnet"
+  ],
+  "wrong": [
+   "Learned via OSPF",
+   "Learned via BGP",
+   "Manually typed remote route"
+  ],
+  "ex": "Connected routes come from configured interfaces."
+ },
+ {
+  "q": "A newly configured interface 192.168.50.1/24 is up, but its subnet doesn't appear in the routing table.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The interface is down, so its connected route is not installed."
+  ],
+  "wrong": [
+   "The default route is overriding the interface's subnet.",
+   "The DNS server has not learned the new subnet yet.",
+   "The switch has not assigned a VLAN to the subnet."
+  ],
+  "ex": "Connected routes appear only when interfaces are up/up."
+ },
+ {
+  "q": "An engineer troubleshoots asymmetric routing.\nWhich tools help? (Choose two.)",
+  "correct": [
+   "traceroute",
+   "show ip route"
+  ],
+  "wrong": [
+   "show interfaces counters",
+   "show vlan brief",
+   "show mac address-table"
+  ],
+  "ex": "Compare paths and tables."
+ },
+ {
+  "q": "Which of the following BEST describes a routing loop?",
+  "correct": [
+   "Packets circle"
+  ],
+  "wrong": [
+   "Packets delivered faster",
+   "Packets dropped by an ACL",
+   "Packets sent to Null0"
+  ],
+  "ex": "Loops cause TTL expiration and wasted bandwidth."
+ },
+ {
+  "q": "Traceroute shows the same two routers repeating until TTL expires.\nWhich issue is this?",
+  "correct": [
+   "Routing loop"
+  ],
+  "wrong": [
+   "Switching loop",
+   "DNS failure",
+   "DHCP failure"
+  ],
+  "ex": "Repeating hops indicate a routing loop."
+ },
+ {
+  "q": "Which of the following field prevents routed packets from looping forever?",
+  "correct": [
+   "TTL"
+  ],
+  "wrong": [
+   "MTU size",
+   "VLAN ID",
+   "DSCP marking"
+  ],
+  "ex": "TTL decrements at each hop."
+ },
+ {
+  "q": "Two static routes on adjacent routers point to each other for 172.16.0.0/16, and the network doesn't exist.\nWhich problem results?",
+  "correct": [
+   "Routing loop"
+  ],
+  "wrong": [
+   "Faster delivery",
+   "DNS issue",
+   "STP loop"
+  ],
+  "ex": "Mutual static routes create a loop."
+ },
+ {
+  "q": "Which of the following command displays the routing table on Windows?",
+  "correct": [
+   "route print"
+  ],
+  "wrong": [
+   "arp -a",
+   "ipconfig /flushdns",
+   "nslookup"
+  ],
+  "ex": "route print shows the host routing table."
+ },
+ {
+  "q": "Which of the following command displays the routing table on Cisco IOS?",
+  "correct": [
+   "show ip route"
+  ],
+  "wrong": [
+   "show vlan brief",
+   "show mac address-table",
+   "show cdp neighbors"
+  ],
+  "ex": "show ip route lists routes and sources."
+ },
+ {
+  "q": "A technician finds a host with two default gateways on different NICs.\nWhich problems may occur? (Choose two.)",
+  "correct": [
+   "Unpredictable paths",
+   "Asymmetric routing"
+  ],
+  "wrong": [
+   "Lower route metrics",
+   "Faster convergence",
+   "Fewer routing entries"
+  ],
+  "ex": "Multiple defaults confuse route selection."
+ },
+ {
+  "q": "A laptop on Wi-Fi and wired at the same time sends some traffic out the wrong interface.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The laptop has two default routes, one for each network adapter."
+  ],
+  "wrong": [
+   "STP is blocking the wired port during part of each session.",
+   "The DNS server is returning different answers for each adapter.",
+   "The DHCP lease on the wired adapter keeps expiring."
+  ],
+  "ex": "Interface metrics determine which default is used."
+ },
+ {
+  "q": "Which of the following describes a \"host route\"?",
+  "correct": [
+   "/32 route"
+  ],
+  "wrong": [
+   "/0 default route",
+   "/8 summary route",
+   "/24 connected route"
+  ],
+  "ex": "Host routes match exactly one address."
+ },
+ {
+  "q": "A router has 10.1.1.0/24 and a host route 10.1.1.10/32 via a different next hop.\nWhere does traffic to 10.1.1.10 go?",
+  "correct": [
+   "Via the /32 next hop"
+  ],
+  "wrong": [
+   "Via the /24 next hop",
+   "Dropped",
+   "Load-balanced"
+  ],
+  "ex": "The /32 is most specific."
+ },
+ {
+  "q": "Which of the following BEST describes route summarization?",
+  "correct": [
+   "Combine prefixes"
+  ],
+  "wrong": [
+   "Split routes into hosts",
+   "Delete default routes",
+   "Encrypt routing updates"
+  ],
+  "ex": "Summaries reduce routing table size."
+ },
+ {
+  "q": "A summary route 10.0.0.0/8 points to a core router, but 10.99.0.0/16 doesn't exist anywhere.\nWhich risk exists?",
+  "correct": [
+   "Blackholed traffic"
+  ],
+  "wrong": [
+   "Faster routing",
+   "Routing loop at core",
+   "Route flapping"
+  ],
+  "ex": "Traffic matches the summary but has no real destination."
+ },
+ {
+  "q": "An engineer verifies a new static route.\nWhich checks are BEST? (Choose two.)",
+  "correct": [
+   "Route installed",
+   "Next hop reachable"
+  ],
+  "wrong": [
+   "Interface MTU set",
+   "VLAN names configured",
+   "Route summarized"
+  ],
+  "ex": "The route must be installed and usable."
+ },
+ {
+  "q": "Which of the following causes a static route to be removed from the routing table?",
+  "correct": [
+   "Next hop down"
+  ],
+  "wrong": [
+   "A higher route metric",
+   "A lower AD elsewhere",
+   "A route summary"
+  ],
+  "ex": "Static routes depend on next-hop reachability."
+ },
+ {
+  "q": "A static route uses next hop 10.0.0.2, but the connecting interface is down.\nWhich is TRUE?",
+  "correct": [
+   "The static route is not installed while its exit interface is down."
+  ],
+  "wrong": [
+   "The route is still used, and traffic is sent anyway.",
+   "Traffic is rerouted through the DNS server automatically.",
+   "The router replaces it with a host route to 10.0.0.2."
+  ],
+  "ex": "Unreachable next hops withdraw the route."
+ },
+ {
+  "q": "Which of the following describes \"gateway of last resort\" in Cisco output?",
+  "correct": [
+   "Default next hop"
+  ],
+  "wrong": [
+   "The primary DNS server",
+   "The DHCP server",
+   "The NTP server"
+  ],
+  "ex": "It's the router's default route target."
+ },
+ {
+  "q": "\"show ip route\" says \"Gateway of last resort is not set.\"\nWhich is the MOST likely impact?",
+  "correct": [
+   "Traffic to destinations without a specific route will be dropped."
+  ],
+  "wrong": [
+   "All traffic, including local subnet traffic, is dropped.",
+   "Traffic is flooded out every interface on the router.",
+   "The router automatically uses the ISP as the default."
+  ],
+  "ex": "Only destinations without routes are affected."
+ },
+ {
+  "q": "Which of the following BEST describes ECMP?",
+  "correct": [
+   "Equal-cost paths"
+  ],
+  "wrong": [
+   "Single best path only",
+   "Default route only",
+   "Static route only"
+  ],
+  "ex": "Equal-cost routes can share traffic."
+ },
+ {
+  "q": "A student matches route sources and AD values (Cisco defaults).\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Connected – 0",
+   "Static – 1"
+  ],
+  "wrong": [
+   "OSPF – AD 1",
+   "RIP – AD 0",
+   "eBGP – AD 200"
+  ],
+  "ex": "Know common AD values."
+ },
+ {
+  "q": "Which of the following is the default AD for OSPF on Cisco?",
+  "correct": [
+   "110"
+  ],
+  "wrong": [
+   "90",
+   "120",
+   "20"
+  ],
+  "ex": "OSPF AD is 110."
+ },
+ {
+  "q": "Which of the following is the default AD for eBGP on Cisco?",
+  "correct": [
+   "20"
+  ],
+  "wrong": [
+   "110",
+   "200",
+   "1"
+  ],
+  "ex": "eBGP is 20; iBGP is 200."
+ },
+ {
+  "q": "A router learns the same prefix via RIP (AD 120) and EIGRP (AD 90).\nWhich route is preferred?",
+  "correct": [
+   "EIGRP"
+  ],
+  "wrong": [
+   "RIP",
+   "Both equally",
+   "Neither"
+  ],
+  "ex": "Lower AD wins."
+ },
+ {
+  "q": "Which of the following describes \"null route\" (route to Null0)?",
+  "correct": [
+   "Drops traffic"
+  ],
+  "wrong": [
+   "Forwards to the ISP",
+   "Encrypts the traffic",
+   "Mirrors to an IDS"
+  ],
+  "ex": "Null routes discard traffic, often for summaries or blackholing."
+ },
+ {
+  "q": "An admin adds a route for a malicious IP to Null0.\nWhich effect occurs?",
+  "correct": [
+   "Traffic to that IP is silently dropped by the router."
+  ],
+  "wrong": [
+   "Traffic to that IP is encrypted before it is sent.",
+   "Traffic to that IP is mirrored to a monitoring port.",
+   "Traffic to that IP is sent to the ISP for filtering."
+  ],
+  "ex": "Null routes blackhole traffic."
+ },
+ {
+  "q": "A technician troubleshoots a branch with no internet access.\nWhich routing items should be verified? (Choose two.)",
+  "correct": [
+   "Default route",
+   "Next hop reachable"
+  ],
+  "wrong": [
+   "VLAN names on switches",
+   "Interface descriptions",
+   "Router hostname"
+  ],
+  "ex": "Default route and next hop must work."
+ },
+ {
+  "q": "Which of the following BEST describes \"route flapping\"?",
+  "correct": [
+   "Up/down cycling"
+  ],
+  "wrong": [
+   "A stable route",
+   "A static route only",
+   "A default route only"
+  ],
+  "ex": "Flapping routes cause instability."
+ },
+ {
+  "q": "A WAN link with intermittent errors causes OSPF neighbors to reset every few minutes.\nWhich symptom results?",
+  "correct": [
+   "Route flapping"
+  ],
+  "wrong": [
+   "Stable routing",
+   "DNS errors",
+   "DHCP errors"
+  ],
+  "ex": "Unstable links cause routes to come and go."
+ },
+ {
+  "q": "Which of the following tool BEST shows the hop-by-hop path to a destination?",
+  "correct": [
+   "tracert"
+  ],
+  "wrong": [
+   "ipconfig /all",
+   "arp -a",
+   "nslookup"
+  ],
+  "ex": "Traceroute lists each router hop."
+ },
+ {
+  "q": "Traceroute to a remote server stops responding after the first hop (default gateway).\nWhich is the MOST likely cause?",
+  "correct": [
+   "The default gateway has no route onward toward the remote network."
+  ],
+  "wrong": [
+   "The local PC's NIC is failing after the first hop.",
+   "The remote server's DNS name has expired today.",
+   "The switch port is in the wrong spanning tree state."
+  ],
+  "ex": "The gateway may lack a route or upstream is down."
+ },
+ {
+  "q": "Which of the following BEST describes a \"more specific route\" overriding a default?",
+  "correct": [
+   "Longer prefix wins"
+  ],
+  "wrong": [
+   "Default always wins",
+   "Oldest wins",
+   "Random choice"
+  ],
+  "ex": "Specific routes beat the default."
+ },
+ {
+  "q": "An engineer adds a default route on a branch router.\nWhich commands are valid examples? (Choose two.)",
+  "correct": [
+   "ip route 0.0.0.0 0.0.0.0 203.0.113.1",
+   "ipv6 route ::/0 2001:db8::1"
+  ],
+  "wrong": [
+   "ip route 255.255.255.255 0.0.0.0 203.0.113.1",
+   "route print 0.0.0.0",
+   "show ip route 0.0.0.0 0.0.0.0"
+  ],
+  "ex": "Correct syntax for IPv4 and IPv6 defaults."
+ },
+ {
+  "q": "After adding a default route to the wrong next hop, all internet traffic fails.\nWhich is the BEST fix?",
+  "correct": [
+   "Correct next hop"
+  ],
+  "wrong": [
+   "Remove all routes",
+   "Disable interfaces",
+   "Reboot PCs"
+  ],
+  "ex": "Point the default to the right gateway."
+ },
+ {
+  "q": "Which of the following BEST summarizes route selection?",
+  "correct": [
+   "Prefix, AD, metric"
+  ],
+  "wrong": [
+   "Metric, then router name",
+   "Route age, then AD",
+   "Random selection"
+  ],
+  "ex": "Routers choose the most specific, most trusted, lowest-cost route."
+ }
+]

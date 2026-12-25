@@ -1,0 +1,612 @@
+[
+ {
+  "q": "Which of the following statements BEST describes WPA2/WPA3-Personal authentication?",
+  "correct": [
+   "Every user and device joins with the same shared passphrase."
+  ],
+  "wrong": [
+   "Each user logs in with individual credentials checked by RADIUS.",
+   "Each device presents its own certificate issued by a private CA.",
+   "Each guest clicks through a captive portal with no password."
+  ],
+  "ex": "Personal mode uses a pre-shared key (or SAE password) shared by users."
+ },
+ {
+  "q": "Which of the following statements BEST describes WPA2/WPA3-Enterprise authentication?",
+  "correct": [
+   "Users authenticate individually with 802.1X, which is checked by a RADIUS server."
+  ],
+  "wrong": [
+   "All users share one passphrase that is typed into each device.",
+   "Users click through a captive portal before they can connect.",
+   "Users join an open SSID and authenticate later on a web page."
+  ],
+  "ex": "Enterprise mode authenticates each user or device via 802.1X."
+ },
+ {
+  "q": "A company with 800 employees wants each user to log in to Wi-Fi with their own directory credentials and be able to revoke access individually.\nWhich of the following is BEST?",
+  "correct": [
+   "WPA3-Enterprise"
+  ],
+  "wrong": [
+   "WPA3-Personal",
+   "An open SSID",
+   "WPA2-PSK"
+  ],
+  "ex": "Enterprise authentication uses individual credentials."
+ },
+ {
+  "q": "A network engineer lists components of WPA2-Enterprise.\nWhich of the following are required? (Choose two.)",
+  "correct": [
+   "RADIUS server",
+   "802.1X-capable AP"
+  ],
+  "wrong": [
+   "Shared PSK for users",
+   "WEP keys",
+   "Captive portal page"
+  ],
+  "ex": "The AP (authenticator) forwards EAP to a RADIUS server."
+ },
+ {
+  "q": "In 802.1X terminology, which of the following is the wireless client?",
+  "correct": [
+   "Supplicant"
+  ],
+  "wrong": [
+   "Authenticator device",
+   "Authentication server",
+   "Policy enforcement point"
+  ],
+  "ex": "The supplicant requests access."
+ },
+ {
+  "q": "In 802.1X terminology, which of the following is the access point or switch?",
+  "correct": [
+   "Authenticator"
+  ],
+  "wrong": [
+   "Supplicant",
+   "Authentication server",
+   "Directory server"
+  ],
+  "ex": "The authenticator relays credentials to the server."
+ },
+ {
+  "q": "In 802.1X terminology, which of the following is the RADIUS server?",
+  "correct": [
+   "Authentication server"
+  ],
+  "wrong": [
+   "Supplicant software",
+   "Authenticator device",
+   "Wireless access point"
+  ],
+  "ex": "RADIUS validates credentials."
+ },
+ {
+  "q": "A small business with five employees needs simple Wi-Fi security without running a server.\nWhich of the following is MOST appropriate?",
+  "correct": [
+   "WPA3-Personal"
+  ],
+  "wrong": [
+   "WPA2-Enterprise",
+   "EAP-TLS with PKI",
+   "RADIUS with LDAP"
+  ],
+  "ex": "Personal mode is simple for small environments."
+ },
+ {
+  "q": "Which of the following EAP methods uses certificates on both client and server?",
+  "correct": [
+   "EAP-TLS"
+  ],
+  "wrong": [
+   "PEAP-MSCHAPv2",
+   "EAP-TTLS with passwords",
+   "LEAP"
+  ],
+  "ex": "EAP-TLS provides mutual certificate authentication."
+ },
+ {
+  "q": "Which of the following EAP methods uses a server certificate and a username/password inside a TLS tunnel?",
+  "correct": [
+   "PEAP"
+  ],
+  "wrong": [
+   "EAP-TLS",
+   "WEP",
+   "WPS"
+  ],
+  "ex": "PEAP protects inner password authentication with TLS."
+ },
+ {
+  "q": "An organization wants the strongest wireless authentication and already has a PKI to issue device certificates.\nWhich method is BEST?",
+  "correct": [
+   "EAP-TLS"
+  ],
+  "wrong": [
+   "PEAP-MSCHAPv2",
+   "WPA2-PSK",
+   "Open with portal"
+  ],
+  "ex": "Mutual certificate authentication avoids passwords."
+ },
+ {
+  "q": "A student compares PSK and Enterprise modes.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "PSK shares one key",
+   "Enterprise uses 802.1X"
+  ],
+  "wrong": [
+   "PSK requires RADIUS",
+   "Enterprise uses one shared key",
+   "PSK uses certificates"
+  ],
+  "ex": "PSK is shared; Enterprise authenticates individually."
+ },
+ {
+  "q": "A PEAP wireless client is configured not to validate the server certificate. An attacker sets up a fake AP with a fake RADIUS server.\nWhich risk results?",
+  "correct": [
+   "Credentials captured"
+  ],
+  "wrong": [
+   "Faster client logins",
+   "Better roaming",
+   "Stronger encryption"
+  ],
+  "ex": "Without certificate validation, clients may send credentials to an impostor."
+ },
+ {
+  "q": "Which of the following client settings is MOST important for PEAP security?",
+  "correct": [
+   "The client should validate the RADIUS server's certificate before sending credentials."
+  ],
+  "wrong": [
+   "The client should disable certificate checks to avoid errors.",
+   "The client should fall back to WEP when PEAP fails to connect.",
+   "The client should hide the SSID so attackers cannot see it."
+  ],
+  "ex": "Validating the server prevents evil-twin credential theft."
+ },
+ {
+  "q": "Which of the following protocols carries EAP between the AP and the RADIUS server?",
+  "correct": [
+   "RADIUS"
+  ],
+  "wrong": [
+   "SNMP traps",
+   "TFTP",
+   "TACACS+"
+  ],
+  "ex": "RADIUS transports EAP messages."
+ },
+ {
+  "q": "Which of the following UDP ports does RADIUS authentication commonly use?",
+  "correct": [
+   "1812"
+  ],
+  "wrong": [
+   "1813 (accounting)",
+   "389 (LDAP)",
+   "49 (TACACS+)"
+  ],
+  "ex": "RADIUS uses 1812 for authentication and 1813 for accounting."
+ },
+ {
+  "q": "Clients fail 802.1X authentication. The RADIUS server logs show no requests from the new AP.\nWhich of the following should be checked FIRST?",
+  "correct": [
+   "AP RADIUS client entry"
+  ],
+  "wrong": [
+   "The client's SSID spelling",
+   "The DHCP lease duration",
+   "The AP channel width setting"
+  ],
+  "ex": "The AP must be configured as a RADIUS client with the right shared secret."
+ },
+ {
+  "q": "A technician troubleshoots WPA2-Enterprise failures.\nWhich items should be verified? (Choose two.)",
+  "correct": [
+   "RADIUS shared secret",
+   "Client trusts server cert"
+  ],
+  "wrong": [
+   "The WEP key length setting",
+   "The hidden SSID option",
+   "The switch PoE power budget"
+  ],
+  "ex": "Secrets and certificate trust are common failure points."
+ },
+ {
+  "q": "Which of the following is a benefit of Enterprise mode for revoking access?",
+  "correct": [
+   "Disable one account"
+  ],
+  "wrong": [
+   "Change every device key",
+   "Rename the SSID",
+   "Reboot all APs"
+  ],
+  "ex": "Individual accounts can be disabled without affecting others."
+ },
+ {
+  "q": "An employee is terminated, and the company uses WPA2-Personal. The passphrase must be changed on all devices.\nWhich of the following would have avoided this?",
+  "correct": [
+   "Enterprise mode"
+  ],
+  "wrong": [
+   "Hidden SSID",
+   "Longer DHCP leases",
+   "5 GHz only"
+  ],
+  "ex": "Enterprise auth avoids shared keys."
+ },
+ {
+  "q": "Which of the following can 802.1X Enterprise assign dynamically per user?",
+  "correct": [
+   "The user's VLAN"
+  ],
+  "wrong": [
+   "The SSID name",
+   "The AP channel",
+   "The antenna gain"
+  ],
+  "ex": "RADIUS attributes can place users into VLANs."
+ },
+ {
+  "q": "Teachers and students use the same SSID, but should land in different VLANs automatically.\nWhich of the following is BEST?",
+  "correct": [
+   "802.1X dynamic VLANs"
+  ],
+  "wrong": [
+   "Separate passphrases",
+   "MAC filtering",
+   "Hidden SSIDs"
+  ],
+  "ex": "RADIUS can assign VLANs based on identity."
+ },
+ {
+  "q": "Which of the following describes \"iPSK\" or per-user PSK?",
+  "correct": [
+   "Unique key per device"
+  ],
+  "wrong": [
+   "One key shared by all",
+   "No encryption on the SSID",
+   "Certificate-based logins"
+  ],
+  "ex": "Identity PSK gives each device or group its own passphrase."
+ },
+ {
+  "q": "IoT devices can't do 802.1X, but the company wants to revoke individual devices without changing everyone's key.\nWhich of the following is BEST?",
+  "correct": [
+   "Per-device PSK (iPSK)"
+  ],
+  "wrong": [
+   "One shared PSK",
+   "Open SSID",
+   "WEP keys"
+  ],
+  "ex": "Unique PSKs allow individual revocation."
+ },
+ {
+  "q": "A network engineer chooses authentication for different SSIDs.\nWhich matches are BEST? (Choose two.)",
+  "correct": [
+   "Staff – WPA3-Enterprise",
+   "Guests – portal/OWE"
+  ],
+  "wrong": [
+   "Staff – open SSID",
+   "Guests – domain admin login",
+   "Staff – WEP"
+  ],
+  "ex": "Enterprise auth for staff; portals for guests."
+ },
+ {
+  "q": "Which of the following describes the RADIUS shared secret?",
+  "correct": [
+   "Key between AP and RADIUS"
+  ],
+  "wrong": [
+   "The user's Wi-Fi password",
+   "The client device certificate",
+   "The SSID broadcast name"
+  ],
+  "ex": "It authenticates the AP to the RADIUS server."
+ },
+ {
+  "q": "An AP reports \"RADIUS server not responding,\" but the server is up and reachable by ping.\nWhich of the following is the MOST likely cause?",
+  "correct": [
+   "UDP 1812 blocked"
+  ],
+  "wrong": [
+   "Wrong SSID on AP",
+   "Wrong AP channel",
+   "A hidden SSID"
+  ],
+  "ex": "A firewall may block RADIUS."
+ },
+ {
+  "q": "Which of the following is MOST likely used by a RADIUS server to check user passwords?",
+  "correct": [
+   "A directory (AD/LDAP)"
+  ],
+  "wrong": [
+   "The DHCP scope",
+   "The DNS zone",
+   "The NTP server"
+  ],
+  "ex": "RADIUS often queries a directory."
+ },
+ {
+  "q": "Which of the following statements BEST describes WPA3-Personal compared with WPA2-Personal?",
+  "correct": [
+   "WPA3-Personal replaces the PSK handshake with SAE."
+  ],
+  "wrong": [
+   "WPA3-Personal requires a RADIUS server for every user.",
+   "WPA3-Personal uses WEP keys instead of AES encryption.",
+   "WPA3-Personal requires no passphrase to join the network."
+  ],
+  "ex": "Personal mode still uses a password, but with SAE."
+ },
+ {
+  "q": "A student lists Enterprise authentication facts.\nWhich of the following are TRUE? (Choose two.)",
+  "correct": [
+   "Uses EAP methods",
+   "Supports per-user audit"
+  ],
+  "wrong": [
+   "Uses one shared key",
+   "Needs no server at all",
+   "Requires WEP encryption"
+  ],
+  "ex": "EAP and individual accounts enable auditing."
+ },
+ {
+  "q": "An audit requires logging which user was on Wi-Fi at a given time.\nWhich authentication mode BEST supports this?",
+  "correct": [
+   "Enterprise (802.1X)"
+  ],
+  "wrong": [
+   "Personal PSK",
+   "Open with OWE",
+   "WEP"
+  ],
+  "ex": "Individual authentication logs identities."
+ },
+ {
+  "q": "Which of the following is a downside of Enterprise mode?",
+  "correct": [
+   "More infrastructure"
+  ],
+  "wrong": [
+   "One shared key",
+   "No user tracking",
+   "Weak encryption"
+  ],
+  "ex": "It requires RADIUS and often PKI."
+ },
+ {
+  "q": "Users' devices fail EAP-TLS after the company's internal CA certificate expires.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Renew CA and certs"
+  ],
+  "wrong": [
+   "Switch to WEP",
+   "Hide the SSID",
+   "Use open Wi-Fi"
+  ],
+  "ex": "Certificate trust must be restored."
+ },
+ {
+  "q": "Which of the following does a supplicant need for EAP-TLS?",
+  "correct": [
+   "A client certificate"
+  ],
+  "wrong": [
+   "A WEP key",
+   "A portal login",
+   "A DHCP reservation"
+  ],
+  "ex": "EAP-TLS needs a client certificate."
+ },
+ {
+  "q": "A technician configures a Windows laptop for PEAP.\nWhich settings are needed? (Choose two.)",
+  "correct": [
+   "Trusted root CA selected",
+   "User credentials"
+  ],
+  "wrong": [
+   "A WEP key",
+   "A static IP address",
+   "A hidden SSID setting only"
+  ],
+  "ex": "PEAP needs server trust and user credentials."
+ },
+ {
+  "q": "A company uses WPA2-Personal with the same passphrase for five years.\nWhich of the following is the GREATEST risk?",
+  "correct": [
+   "The key has likely spread widely or leaked over the years."
+  ],
+  "wrong": [
+   "Roaming between APs becomes faster for users.",
+   "The AP runs out of DHCP addresses for clients.",
+   "The SSID becomes hidden from new devices."
+  ],
+  "ex": "Long-lived shared keys spread beyond intended users."
+ },
+ {
+  "q": "Which of the following statements BEST describes a pre-shared key?",
+  "correct": [
+   "The same secret is configured on the AP and every client that joins."
+  ],
+  "wrong": [
+   "Each user receives a unique certificate from a private CA.",
+   "Each login uses a one-time code sent by SMS to the user.",
+   "It is the shared secret used between the AP and RADIUS."
+  ],
+  "ex": "PSKs are shared among all devices."
+ },
+ {
+  "q": "A contractor needs Wi-Fi for one day. The corporate SSID uses 802.1X.\nWhich of the following is BEST?",
+  "correct": [
+   "Temporary guest access"
+  ],
+  "wrong": [
+   "Share an employee login",
+   "Give out the RADIUS secret",
+   "Disable 802.1X"
+  ],
+  "ex": "Guests should use separate temporary access."
+ },
+ {
+  "q": "Which of the following ports does RADIUS accounting commonly use?",
+  "correct": [
+   "1813"
+  ],
+  "wrong": [
+   "1812",
+   "49",
+   "636"
+  ],
+  "ex": "Accounting uses UDP 1813."
+ },
+ {
+  "q": "An engineer migrates from PSK to Enterprise.\nWhich tasks are needed? (Choose two.)",
+  "correct": [
+   "Deploy RADIUS",
+   "Configure supplicants"
+  ],
+  "wrong": [
+   "Disable all encryption",
+   "Use WEP",
+   "Remove the SSID"
+  ],
+  "ex": "RADIUS and client configuration are required."
+ },
+ {
+  "q": "Smartphones connect to WPA2-Enterprise but warn that the server certificate isn't trusted.\nWhich of the following is MOST likely?",
+  "correct": [
+   "Untrusted private CA"
+  ],
+  "wrong": [
+   "Wrong SSID typed",
+   "WPA3 disabled",
+   "DHCP failed"
+  ],
+  "ex": "Devices don't trust the private CA by default."
+ },
+ {
+  "q": "Which of the following statements BEST describes EAP?",
+  "correct": [
+   "EAP is an authentication framework that carries many methods, such as TLS or PEAP."
+  ],
+  "wrong": [
+   "EAP is an encryption algorithm that replaces AES on wireless links.",
+   "EAP is a dynamic routing protocol used between access points.",
+   "EAP is a VLAN tagging standard used on wireless trunks."
+  ],
+  "ex": "The Extensible Authentication Protocol carries different methods."
+ },
+ {
+  "q": "A hospital wants medical carts to authenticate automatically without user passwords.\nWhich method is BEST?",
+  "correct": [
+   "EAP-TLS device certs"
+  ],
+  "wrong": [
+   "WPA2-PSK on sticky note",
+   "PEAP with shared user",
+   "Open SSID"
+  ],
+  "ex": "Device certificates enable password-less authentication."
+ },
+ {
+  "q": "Which of the following is MOST commonly used for home Wi-Fi?",
+  "correct": [
+   "Personal (PSK/SAE)"
+  ],
+  "wrong": [
+   "Enterprise 802.1X",
+   "EAP-TLS with PKI",
+   "RADIUS with LDAP lookup"
+  ],
+  "ex": "Homes typically use a passphrase."
+ },
+ {
+  "q": "A help desk technician explains PSK versus Enterprise.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "PSK is simpler to set up",
+   "Enterprise scales better"
+  ],
+  "wrong": [
+   "PSK logs each user",
+   "Enterprise needs no server",
+   "PSK uses certificates"
+  ],
+  "ex": "PSK is simple; Enterprise scales with per-user control."
+ },
+ {
+  "q": "An AP is set to WPA2-Enterprise, but no RADIUS server is configured. Clients can't connect.\nWhich of the following is the BEST fix?",
+  "correct": [
+   "Configure a RADIUS server"
+  ],
+  "wrong": [
+   "Add a WEP key",
+   "Hide the SSID",
+   "Use open mode"
+  ],
+  "ex": "Enterprise mode needs an authentication server."
+ },
+ {
+  "q": "A school deploys WPA3-Enterprise for staff laptops.\nWhich components are REQUIRED? (Choose two.)",
+  "correct": [
+   "RADIUS server",
+   "Supplicant config"
+  ],
+  "wrong": [
+   "Shared passphrase posted on the wall",
+   "WEP fallback key on every AP",
+   "Captive portal for staff sign-in"
+  ],
+  "ex": "Enterprise needs an authentication server and configured clients."
+ },
+ {
+  "q": "Which of the following does WPA3-Personal use to resist offline dictionary attacks?",
+  "correct": [
+   "SAE"
+  ],
+  "wrong": [
+   "TKIP",
+   "WEP keys",
+   "LEAP"
+  ],
+  "ex": "Simultaneous Authentication of Equals protects the passphrase exchange."
+ },
+ {
+  "q": "A coffee shop uses WPA2-Personal with the key printed on receipts. The owner asks how to stop former staff from reaching the back-office SSID.\nWhich is BEST for the back-office SSID?",
+  "correct": [
+   "Change the PSK"
+  ],
+  "wrong": [
+   "Print more receipts",
+   "Hide the SSID",
+   "Use WEP"
+  ],
+  "ex": "With PSK, removing access means changing the shared key."
+ },
+ {
+  "q": "A technician compares Enterprise EAP methods.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "EAP-TLS uses client certs",
+   "PEAP uses a TLS tunnel"
+  ],
+  "wrong": [
+   "PEAP needs no server certificate",
+   "EAP-TLS uses a shared passphrase",
+   "LEAP is the most secure method"
+  ],
+  "ex": "EAP-TLS is mutual certs; PEAP tunnels inner auth in TLS."
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a denial-of-service (DoS) attack?",
+  "correct": [
+   "It tries to make a service unavailable to its legitimate users."
+  ],
+  "wrong": [
+   "It steals passwords from users as they log in to a site.",
+   "It alters records in a database without permission.",
+   "It intercepts traffic between two hosts to read it."
+  ],
+  "ex": "DoS attacks overwhelm or crash services."
+ },
+ {
+  "q": "Which of the following BEST distinguishes a DDoS from a DoS attack?",
+  "correct": [
+   "Many attacking sources"
+  ],
+  "wrong": [
+   "Uses only one attacker host",
+   "Targets only wireless APs",
+   "Requires physical access"
+  ],
+  "ex": "Distributed attacks use many systems, often a botnet."
+ },
+ {
+  "q": "A website goes offline as thousands of IP addresses worldwide flood it with requests.\nWhich attack is this?",
+  "correct": [
+   "DDoS"
+  ],
+  "wrong": [
+   "Single-source DoS",
+   "ARP poisoning",
+   "DNS spoofing"
+  ],
+  "ex": "Many sources indicate a distributed attack."
+ },
+ {
+  "q": "Which of the following statements BEST describes a botnet?",
+  "correct": [
+   "A botnet is a group of compromised hosts that an attacker controls remotely."
+  ],
+  "wrong": [
+   "A botnet is a group of honeypots that security teams deploy.",
+   "A botnet is a load-balanced server farm for a website.",
+   "A botnet is a cluster of firewalls that share one policy."
+  ],
+  "ex": "Bots are infected machines under attacker control."
+ },
+ {
+  "q": "Thousands of infected IoT cameras are used to flood a DNS provider.\nWhich term describes the cameras?",
+  "correct": [
+   "Botnet"
+  ],
+  "wrong": [
+   "Honeynet",
+   "Server cluster",
+   "VLAN trunk"
+  ],
+  "ex": "Compromised devices form a botnet."
+ },
+ {
+  "q": "A student compares DoS types.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "DDoS uses many sources",
+   "DoS affects availability"
+  ],
+  "wrong": [
+   "DoS mainly steals data",
+   "DDoS uses one source only",
+   "DoS targets integrity first"
+  ],
+  "ex": "DoS/DDoS attack availability."
+ },
+ {
+  "q": "Which of the following describes a SYN flood?",
+  "correct": [
+   "Half-open TCP flood"
+  ],
+  "wrong": [
+   "Fake ARP replies",
+   "Forged DNS answers",
+   "Rogue DHCP offers"
+  ],
+  "ex": "The attacker sends SYNs and never completes the handshake."
+ },
+ {
+  "q": "A server's connection table fills with half-open TCP sessions and stops accepting new connections.\nWhich attack is MOST likely?",
+  "correct": [
+   "SYN flood"
+  ],
+  "wrong": [
+   "MAC flooding",
+   "DNS poisoning",
+   "Evil twin"
+  ],
+  "ex": "Unfinished handshakes exhaust resources."
+ },
+ {
+  "q": "Which of the following BEST describes a reflected/amplified DDoS?",
+  "correct": [
+   "Spoofed requests to third parties"
+  ],
+  "wrong": [
+   "ARP spoofing on the LAN",
+   "VLAN double tagging",
+   "Rogue DHCP servers"
+  ],
+  "ex": "Small spoofed requests cause large responses sent to the victim."
+ },
+ {
+  "q": "Attackers send small DNS queries with the victim's spoofed IP to open resolvers, which send large replies to the victim.\nWhich attack is this?",
+  "correct": [
+   "DNS amplification"
+  ],
+  "wrong": [
+   "DNS poisoning",
+   "DHCP starvation",
+   "ARP spoofing"
+  ],
+  "ex": "Open resolvers amplify traffic toward the victim."
+ },
+ {
+  "q": "An admin reduces exposure to amplification attacks.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Disable open resolvers",
+   "Restrict NTP monlist"
+  ],
+  "wrong": [
+   "Open DNS recursion to all",
+   "Enable SNMP public string",
+   "Disable rate limiting"
+  ],
+  "ex": "Close services that can be abused for amplification."
+ },
+ {
+  "q": "Which of the following statements BEST describes a volumetric DDoS attack?",
+  "correct": [
+   "It sends so much traffic that it consumes the target's available bandwidth."
+  ],
+  "wrong": [
+   "It exploits a SQL injection flaw in the target's web app.",
+   "It steals session cookies from users of the target site.",
+   "It guesses user passwords on the target's login page."
+  ],
+  "ex": "Volumetric attacks saturate links."
+ },
+ {
+  "q": "Which of the following statements BEST describes an application-layer DDoS?",
+  "correct": [
+   "It floods a service with application requests, such as HTTP GETs."
+  ],
+  "wrong": [
+   "It saturates fiber links with too much light from transmitters.",
+   "It changes the ARP tables on hosts in the local subnet.",
+   "It double-tags frames to jump into another VLAN."
+  ],
+  "ex": "Layer 7 attacks exhaust application resources."
+ },
+ {
+  "q": "A web server's CPU hits 100% from many legitimate-looking HTTP GET requests, while bandwidth is normal.\nWhich attack type is MOST likely?",
+  "correct": [
+   "Application-layer DDoS"
+  ],
+  "wrong": [
+   "Volumetric UDP flood",
+   "ARP cache poisoning",
+   "DHCP starvation"
+  ],
+  "ex": "L7 floods target processing, not bandwidth."
+ },
+ {
+  "q": "Which of the following is MOST effective against large volumetric DDoS attacks?",
+  "correct": [
+   "Cloud DDoS scrubbing"
+  ],
+  "wrong": [
+   "Longer user passwords",
+   "More VLANs on the LAN",
+   "Shorter DHCP leases"
+  ],
+  "ex": "Upstream scrubbing absorbs attack traffic."
+ },
+ {
+  "q": "A company's 1 Gbps internet link is saturated by a 50 Gbps attack.\nWhich mitigation is BEST?",
+  "correct": [
+   "Upstream scrubbing"
+  ],
+  "wrong": [
+   "A local firewall rule",
+   "More VLANs",
+   "A new SSID"
+  ],
+  "ex": "Local devices can't handle traffic exceeding the link."
+ },
+ {
+  "q": "A network engineer prepares DDoS defenses.\nWhich measures help? (Choose two.)",
+  "correct": [
+   "Rate limiting",
+   "DDoS protection"
+  ],
+  "wrong": [
+   "Disable all logging",
+   "Open all firewall ports",
+   "Remove the edge firewall"
+  ],
+  "ex": "Rate limiting and scrubbing reduce impact."
+ },
+ {
+  "q": "Which of the following firewall feature helps mitigate SYN floods?",
+  "correct": [
+   "SYN cookies"
+  ],
+  "wrong": [
+   "DHCP snooping",
+   "Port security",
+   "BPDU guard"
+  ],
+  "ex": "SYN cookies avoid storing half-open state."
+ },
+ {
+  "q": "A firewall logs millions of ICMP echo requests per second to the web server.\nWhich attack is this?",
+  "correct": [
+   "ICMP (ping) flood"
+  ],
+  "wrong": [
+   "DNS spoofing attack",
+   "On-path interception",
+   "Phishing campaign"
+  ],
+  "ex": "Excessive pings form a flood."
+ },
+ {
+  "q": "Which of the following CIA element is PRIMARILY targeted by DoS?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Non-repudiation"
+  ],
+  "ex": "DoS prevents access to services."
+ },
+ {
+  "q": "A DDoS attack is used to distract the security team while data is stolen.\nWhich statement BEST describes this?",
+  "correct": [
+   "DDoS as smokescreen"
+  ],
+  "wrong": [
+   "Normal backup traffic",
+   "DHCP failure",
+   "VLAN misconfig"
+  ],
+  "ex": "Attackers sometimes combine DDoS with other intrusions."
+ },
+ {
+  "q": "Which of the following statements BEST describes a slowloris attack?",
+  "correct": [
+   "The attacker holds many connections open by sending data very slowly."
+  ],
+  "wrong": [
+   "The attacker floods a server with very large UDP packets.",
+   "The attacker poisons ARP caches on the local network.",
+   "The attacker spoofs DNS replies to redirect users."
+  ],
+  "ex": "It sends partial HTTP requests to exhaust connections."
+ },
+ {
+  "q": "An analyst identifies DoS indicators.\nWhich are common indicators? (Choose two.)",
+  "correct": [
+   "Traffic spike",
+   "Service down"
+  ],
+  "wrong": [
+   "Lower CPU usage on servers",
+   "Faster page load times",
+   "Fewer open connections"
+  ],
+  "ex": "Sudden traffic and outages indicate DoS."
+ },
+ {
+  "q": "A company has an SLA with its ISP that includes DDoS mitigation.\nWhich benefit does this provide?",
+  "correct": [
+   "Upstream filtering"
+  ],
+  "wrong": [
+   "Free hardware",
+   "Faster Wi-Fi",
+   "Fewer VLANs"
+  ],
+  "ex": "The ISP can filter attack traffic before it reaches the link."
+ },
+ {
+  "q": "Which of the following is a common source of IoT-based DDoS attacks?",
+  "correct": [
+   "Default passwords"
+  ],
+  "wrong": [
+   "Strong MFA",
+   "Patched firmware",
+   "Encrypted links"
+  ],
+  "ex": "Weak IoT security enables botnets."
+ },
+ {
+  "q": "A company wants to ensure its IoT devices are not recruited into a botnet.\nWhich action is BEST?",
+  "correct": [
+   "Change default credentials"
+  ],
+  "wrong": [
+   "Expose devices to internet",
+   "Disable firmware updates",
+   "Use shared passwords"
+  ],
+  "ex": "Strong credentials and patching prevent compromise."
+ },
+ {
+  "q": "Which of the following BEST describes a UDP flood?",
+  "correct": [
+   "UDP datagram flood"
+  ],
+  "wrong": [
+   "Fake ARP replies on the LAN",
+   "Rogue DHCP server offers",
+   "Double-tagged 802.1Q frames"
+  ],
+  "ex": "UDP floods overwhelm hosts with datagrams."
+ },
+ {
+  "q": "A DNS server receives a massive number of random subdomain queries that bypass caches.\nWhich attack is MOST likely?",
+  "correct": [
+   "Random subdomain flood"
+  ],
+  "wrong": [
+   "DNS cache poisoning",
+   "DHCP starvation",
+   "ARP spoofing"
+  ],
+  "ex": "Random subdomains exhaust authoritative servers."
+ },
+ {
+  "q": "Which of the following statements BEST describes blackholing during DDoS mitigation?",
+  "correct": [
+   "All traffic to the targeted address is dropped, including legitimate traffic."
+  ],
+  "wrong": [
+   "All inbound traffic to the target is encrypted before delivery.",
+   "Attack traffic is forwarded to a partner network for analysis.",
+   "Only spoofed packets are dropped while real users get through."
+  ],
+  "ex": "Null-routing drops attack traffic (and legitimate traffic) to the victim."
+ },
+ {
+  "q": "An ISP null-routes a customer's IP under attack.\nWhich side effect occurs?",
+  "correct": [
+   "All traffic dropped"
+  ],
+  "wrong": [
+   "Only attack traffic dropped",
+   "Site speed increases",
+   "DNS resolution improves"
+  ],
+  "ex": "Blackholing stops all traffic to the target."
+ },
+ {
+  "q": "A security team writes a DDoS response plan.\nWhich items belong in it? (Choose two.)",
+  "correct": [
+   "ISP contacts",
+   "Escalation steps"
+  ],
+  "wrong": [
+   "Office seating chart",
+   "Rack unit diagram",
+   "Guest SSID names"
+  ],
+  "ex": "Plans include contacts and procedures."
+ },
+ {
+  "q": "Which of the following describes a CDN's role in DDoS defense?",
+  "correct": [
+   "Absorbs the load"
+  ],
+  "wrong": [
+   "Encrypts databases",
+   "Assigns VLANs",
+   "Manages DHCP"
+  ],
+  "ex": "CDNs spread traffic across many edges."
+ },
+ {
+  "q": "A public website wants to absorb traffic spikes and hide the origin server's IP.\nWhich is BEST?",
+  "correct": [
+   "CDN/reverse proxy"
+  ],
+  "wrong": [
+   "A flat network",
+   "More SSIDs",
+   "A new VLAN"
+  ],
+  "ex": "CDNs front-end the origin."
+ },
+ {
+  "q": "Which of the following network device can mitigate DoS by limiting connections per source?",
+  "correct": [
+   "Firewall/IPS"
+  ],
+  "wrong": [
+   "Patch panel",
+   "Media converter",
+   "Repeater"
+  ],
+  "ex": "Firewalls and IPS enforce rate and connection limits."
+ },
+ {
+  "q": "An IPS detects a flood of malformed packets aimed at crashing a server.\nWhich attack category is this?",
+  "correct": [
+   "DoS"
+  ],
+  "wrong": [
+   "Phishing",
+   "Tailgating",
+   "Shoulder surfing"
+  ],
+  "ex": "Crashing a service is DoS."
+ },
+ {
+  "q": "Which of the following describes \"ping of death\"?",
+  "correct": [
+   "Malformed ICMP"
+  ],
+  "wrong": [
+   "ARP cache poisoning",
+   "DHCP starvation",
+   "DNS hijacking"
+  ],
+  "ex": "Malformed packets crash vulnerable systems."
+ },
+ {
+  "q": "An admin reviews DDoS mitigation options.\nWhich are on-premises controls? (Choose two.)",
+  "correct": [
+   "Firewall rate limits",
+   "IPS signatures"
+  ],
+  "wrong": [
+   "Upstream ISP scrubbing",
+   "Cloud CDN edge",
+   "Anycast at provider"
+  ],
+  "ex": "On-prem controls run locally."
+ },
+ {
+  "q": "An attacker exhausts a server by opening thousands of TCP connections and keeping them idle.\nWhich attack is this?",
+  "correct": [
+   "Connection exhaustion"
+  ],
+  "wrong": [
+   "DNS cache poisoning",
+   "ARP spoofing",
+   "VLAN hopping"
+  ],
+  "ex": "Idle connections consume resources."
+ },
+ {
+  "q": "Which of the following statements BEST describes anycast in DDoS defense?",
+  "correct": [
+   "One IP address is announced from many sites, so attack traffic is spread out."
+  ],
+  "wrong": [
+   "One IP address is assigned to a single server in one site.",
+   "Traffic is broadcast to every host on the target network.",
+   "Traffic is multicast to a group of subscribed hosts."
+  ],
+  "ex": "Anycast spreads attack traffic across sites."
+ },
+ {
+  "q": "A gaming company keeps getting DDoSed by competitors' players.\nWhich long-term solution is BEST?",
+  "correct": [
+   "DDoS protection"
+  ],
+  "wrong": [
+   "Rename servers",
+   "Add VLANs",
+   "New SSIDs"
+  ],
+  "ex": "Dedicated protection handles recurring attacks."
+ },
+ {
+  "q": "Which of the following log indicators suggests a SYN flood?",
+  "correct": [
+   "Many SYN_RECV entries"
+  ],
+  "wrong": [
+   "Many DHCP ACKs",
+   "Many NXDOMAINs",
+   "Many ARP replies"
+  ],
+  "ex": "Half-open connections show as SYN_RECV."
+ },
+ {
+  "q": "A network engineer analyzes a DDoS.\nWhich data sources help? (Choose two.)",
+  "correct": [
+   "NetFlow",
+   "Firewall logs"
+  ],
+  "wrong": [
+   "Patch panel labels",
+   "Rack temps",
+   "PoE stats"
+  ],
+  "ex": "Flow and logs reveal attack patterns."
+ },
+ {
+  "q": "A DDoS attack targets the company's VPN gateway, and remote workers can't connect.\nWhich CIA element is affected?",
+  "correct": [
+   "Availability"
+  ],
+  "wrong": [
+   "Confidentiality",
+   "Integrity",
+   "Authentication"
+  ],
+  "ex": "Users cannot access the service."
+ },
+ {
+  "q": "Which of the following is MOST likely a motive for DDoS?",
+  "correct": [
+   "Extortion"
+  ],
+  "wrong": [
+   "Better uptime",
+   "Backup testing",
+   "IP assignment"
+  ],
+  "ex": "Attackers may demand ransom or cause disruption."
+ },
+ {
+  "q": "A company receives an email demanding payment or its site will be taken offline.\nWhich threat is this?",
+  "correct": [
+   "DDoS extortion"
+  ],
+  "wrong": [
+   "An evil twin",
+   "VLAN hopping",
+   "DHCP starvation"
+  ],
+  "ex": "Ransom DDoS threatens availability."
+ },
+ {
+  "q": "Which of the following describes a \"smurf\" attack?",
+  "correct": [
+   "A spoofed broadcast ping"
+  ],
+  "wrong": [
+   "ARP replies to the gateway",
+   "DHCP requests to a rogue",
+   "DNS queries to a resolver"
+  ],
+  "ex": "Broadcast pings with spoofed source amplify toward victim."
+ },
+ {
+  "q": "An engineer hardens routers against smurf attacks.\nWhich settings help? (Choose two.)",
+  "correct": [
+   "No directed broadcasts",
+   "Ingress filtering"
+  ],
+  "wrong": [
+   "Enable directed broadcasts",
+   "Allow spoofed source IPs",
+   "Permit all ICMP inbound"
+  ],
+  "ex": "Block broadcast amplification and spoofing."
+ },
+ {
+  "q": "Which of the following describes BCP 38 (ingress filtering)?",
+  "correct": [
+   "Drop spoofed sources"
+  ],
+  "wrong": [
+   "Allow all source addresses",
+   "Encrypt routing updates",
+   "Assign VLANs to customers"
+  ],
+  "ex": "ISPs drop packets with impossible source addresses."
+ },
+ {
+  "q": "A server is overwhelmed, and logs show the traffic all comes from a single IP address.\nWhich attack type is MOST likely?",
+  "correct": [
+   "DoS (single source)"
+  ],
+  "wrong": [
+   "DDoS (many sources)",
+   "Phishing",
+   "Evil twin"
+  ],
+  "ex": "One source indicates DoS."
+ },
+ {
+  "q": "Which of the following is the BEST quick mitigation for a single-source DoS?",
+  "correct": [
+   "Block source IP"
+  ],
+  "wrong": [
+   "Add more VLANs to the LAN",
+   "Change the SSID name",
+   "Lengthen DHCP leases"
+  ],
+  "ex": "Blocking one source stops simple DoS."
+ }
+]

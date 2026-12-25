@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes VLAN hopping?",
+  "correct": [
+   "An attacker sends traffic into a VLAN that the attacker's port should not reach."
+  ],
+  "wrong": [
+   "An attacker floods a switch's MAC table with fake addresses.",
+   "An attacker poisons a DNS cache with forged answers.",
+   "An attacker spoofs a DHCP server to hand out bad settings."
+  ],
+  "ex": "VLAN hopping lets an attacker send traffic into VLANs they shouldn't access."
+ },
+ {
+  "q": "Which of the following are the two main VLAN hopping methods?",
+  "correct": [
+   "Spoofing, double tags"
+  ],
+  "wrong": [
+   "ARP poisoning and DNS spoofing",
+   "Phishing and tailgating",
+   "SYN flood and ping flood"
+  ],
+  "ex": "Attackers either negotiate a trunk or add two 802.1Q tags."
+ },
+ {
+  "q": "Which of the following BEST describes switch spoofing?",
+  "correct": [
+   "Negotiates a trunk"
+  ],
+  "wrong": [
+   "Floods the MAC table",
+   "Sends fake ARP replies",
+   "Spoofs a DHCP server"
+  ],
+  "ex": "The attacker pretends to be a switch using DTP to form a trunk."
+ },
+ {
+  "q": "An attacker's laptop sends DTP frames to an access port configured as \"dynamic desirable\" and gains access to all VLANs.\nWhich attack occurred?",
+  "correct": [
+   "Switch spoofing"
+  ],
+  "wrong": [
+   "MAC flooding",
+   "DNS poisoning",
+   "ARP spoofing"
+  ],
+  "ex": "Negotiating a trunk via DTP is switch spoofing."
+ },
+ {
+  "q": "Which of the following BEST prevents switch spoofing?",
+  "correct": [
+   "Disable DTP, set access"
+  ],
+  "wrong": [
+   "Enable DTP on all ports",
+   "Use the default VLAN",
+   "Allow all VLANs on trunks"
+  ],
+  "ex": "Hard-code access ports and turn off negotiation."
+ },
+ {
+  "q": "Which of the following statements BEST describes double tagging?",
+  "correct": [
+   "The attacker adds two 802.1Q tags so the inner tag reaches another VLAN."
+  ],
+  "wrong": [
+   "The attacker assigns two MAC addresses to a single port.",
+   "The attacker runs two DHCP servers on the same VLAN.",
+   "The attacker creates two DNS records for the same host."
+  ],
+  "ex": "The outer tag is stripped; the inner tag delivers the frame to the target VLAN."
+ },
+ {
+  "q": "An attacker on VLAN 1 (the native VLAN) sends a frame with an outer tag of 1 and an inner tag of 20.\nWhich attack is this?",
+  "correct": [
+   "Double tagging"
+  ],
+  "wrong": [
+   "Switch spoofing",
+   "ARP spoofing",
+   "DHCP starvation"
+  ],
+  "ex": "Two tags exploit native VLAN handling."
+ },
+ {
+  "q": "Which of the following is required for a double-tagging attack to work?",
+  "correct": [
+   "Attacker on native VLAN"
+  ],
+  "wrong": [
+   "Attacker on a voice VLAN",
+   "Port security enabled",
+   "DTP disabled everywhere"
+  ],
+  "ex": "The outer tag must match the trunk's native VLAN."
+ },
+ {
+  "q": "A network engineer hardens switches against VLAN hopping.\nWhich actions are BEST? (Choose two.)",
+  "correct": [
+   "Change native VLAN",
+   "Disable DTP"
+  ],
+  "wrong": [
+   "Use VLAN 1 for users",
+   "Enable auto trunking",
+   "Allow all VLANs everywhere"
+  ],
+  "ex": "Unused native VLAN and no DTP block both methods."
+ },
+ {
+  "q": "Which of the following is a limitation of double-tagging attacks?",
+  "correct": [
+   "One-way traffic only"
+  ],
+  "wrong": [
+   "Needs core switch access",
+   "Works only on wireless",
+   "Requires DNS changes"
+  ],
+  "ex": "Return traffic doesn't come back double-tagged."
+ },
+ {
+  "q": "An audit finds user access ports set to \"switchport mode dynamic auto.\"\nWhich risk does this create?",
+  "correct": [
+   "Switch spoofing"
+  ],
+  "wrong": [
+   "DNS poisoning",
+   "ARP spoofing",
+   "MAC flooding"
+  ],
+  "ex": "Dynamic ports can be negotiated into trunks."
+ },
+ {
+  "q": "Which of the following command BEST hardens a user port on many Cisco switches?",
+  "correct": [
+   "switchport mode access"
+  ],
+  "wrong": [
+   "switchport mode trunk",
+   "switchport mode dynamic desirable",
+   "switchport trunk native vlan 1"
+  ],
+  "ex": "Statically configuring access mode prevents trunk negotiation."
+ },
+ {
+  "q": "Which of the following is BEST practice for the native VLAN on trunks?",
+  "correct": [
+   "Unused dedicated VLAN"
+  ],
+  "wrong": [
+   "VLAN 1 shared with users",
+   "The voice VLAN for phones",
+   "The server VLAN"
+  ],
+  "ex": "An unused native VLAN thwarts double tagging."
+ },
+ {
+  "q": "Trunks use native VLAN 1, and user PCs are also in VLAN 1.\nWhich attack is MOST likely possible?",
+  "correct": [
+   "Double tagging"
+  ],
+  "wrong": [
+   "DNS spoofing",
+   "SYN flood",
+   "Phishing"
+  ],
+  "ex": "Users on the native VLAN can double-tag."
+ },
+ {
+  "q": "A student explains VLAN hopping.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "DTP enables spoofing",
+   "Native VLAN exposure"
+  ],
+  "wrong": [
+   "Port security causes hopping",
+   "DHCP snooping enables hopping",
+   "STP causes double tagging"
+  ],
+  "ex": "DTP and native VLAN misconfig are the root causes."
+ },
+ {
+  "q": "Which of the following describes \"tag native VLAN\" on trunks?",
+  "correct": [
+   "Tag native traffic too"
+  ],
+  "wrong": [
+   "Strip all tags on trunks",
+   "Disable trunking entirely",
+   "Use VLAN 1 for everything"
+  ],
+  "ex": "Tagging native VLAN frames defeats double tagging."
+ },
+ {
+  "q": "An engineer wants to prevent double tagging without changing the native VLAN.\nWhich option is BEST?",
+  "correct": [
+   "Tag native VLAN"
+  ],
+  "wrong": [
+   "Enable DTP",
+   "Allow all VLANs",
+   "Use VLAN 1 for users"
+  ],
+  "ex": "Explicit native tagging removes the vulnerability."
+ },
+ {
+  "q": "Which of the following statements BEST describes trunk VLAN pruning?",
+  "correct": [
+   "Only the VLANs that are needed are allowed to cross each trunk."
+  ],
+  "wrong": [
+   "Every VLAN on the switch is allowed across every trunk.",
+   "All trunk links are disabled so no VLANs cross them.",
+   "Several VLANs are merged into one large VLAN."
+  ],
+  "ex": "Limiting VLANs on trunks reduces exposure."
+ },
+ {
+  "q": "A trunk to an IDF carries all 4,094 VLANs, but only 5 are used there.\nWhich is the BEST improvement?",
+  "correct": [
+   "Prune unneeded VLANs"
+  ],
+  "wrong": [
+   "Add more VLANs",
+   "Enable DTP",
+   "Use VLAN 1"
+  ],
+  "ex": "Allowed VLAN lists reduce attack surface."
+ },
+ {
+  "q": "Which of the following protocol does switch spoofing typically abuse?",
+  "correct": [
+   "DTP"
+  ],
+  "wrong": [
+   "STP",
+   "LACP",
+   "LLDP"
+  ],
+  "ex": "Dynamic Trunking Protocol negotiates trunks."
+ },
+ {
+  "q": "An auditor reviews switch port configs.\nWhich findings indicate VLAN hopping risk? (Choose two.)",
+  "correct": [
+   "DTP on access ports",
+   "Users on native VLAN"
+  ],
+  "wrong": [
+   "Access mode hard-coded",
+   "Native VLAN unused by users",
+   "Trunks pruned to needed VLANs"
+  ],
+  "ex": "Negotiation and native VLAN exposure are risks."
+ },
+ {
+  "q": "Which of the following CIA element is MOST at risk from VLAN hopping?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Availability",
+   "Power",
+   "Cooling"
+  ],
+  "ex": "Attackers reach data in segments they shouldn't."
+ },
+ {
+  "q": "An attacker on the guest VLAN reaches the finance VLAN by exploiting trunk negotiation.\nWhich control was MOST likely missing?",
+  "correct": [
+   "DTP disabled"
+  ],
+  "wrong": [
+   "Longer passwords",
+   "More APs",
+   "Bigger DHCP pool"
+  ],
+  "ex": "Trunk negotiation allowed the hop."
+ },
+ {
+  "q": "Which of the following BEST describes unused switch ports hardening?",
+  "correct": [
+   "Shut them down and assign an unused VLAN"
+  ],
+  "wrong": [
+   "Leave them enabled and assigned to VLAN 1",
+   "Set them to trunk mode so any device works",
+   "Enable DTP desirable so they negotiate trunks"
+  ],
+  "ex": "Disable and park unused ports."
+ },
+ {
+  "q": "Unused ports in a conference room are enabled and in VLAN 1.\nWhich is the BEST action?",
+  "correct": [
+   "Disable/isolate"
+  ],
+  "wrong": [
+   "Leave the ports active",
+   "Make them trunk ports",
+   "Enable DTP on them"
+  ],
+  "ex": "Unused ports are entry points."
+ },
+ {
+  "q": "Which of the following layer of the OSI model does VLAN hopping primarily target?",
+  "correct": [
+   "Layer 2"
+  ],
+  "wrong": [
+   "Layer 4",
+   "Layer 7",
+   "Layer 1"
+  ],
+  "ex": "VLANs and trunks are Layer 2 constructs."
+ },
+ {
+  "q": "A switch port connected to an IP phone and PC is accidentally configured as a dynamic trunk.\nWhich is the BEST fix?",
+  "correct": [
+   "Access + voice VLAN"
+  ],
+  "wrong": [
+   "Leave it dynamic",
+   "Use VLAN 1 for both",
+   "Enable DTP desirable"
+  ],
+  "ex": "Use access mode with a voice VLAN."
+ },
+ {
+  "q": "An engineer documents VLAN hopping defenses.\nWhich are valid defenses? (Choose two.)",
+  "correct": [
+   "Prune trunk VLANs",
+   "Tag native VLAN"
+  ],
+  "wrong": [
+   "Use VLAN 1 everywhere",
+   "Auto-negotiate trunks",
+   "Disable port security"
+  ],
+  "ex": "Pruning and native tagging reduce risk."
+ },
+ {
+  "q": "Which of the following BEST describes the default VLAN on most switches?",
+  "correct": [
+   "VLAN 1"
+  ],
+  "wrong": [
+   "VLAN 100",
+   "VLAN 999",
+   "VLAN 4095"
+  ],
+  "ex": "VLAN 1 is the default and should not carry user traffic."
+ },
+ {
+  "q": "A security baseline says \"no user traffic on VLAN 1.\"\nWhich risk does this reduce?",
+  "correct": [
+   "Double tagging"
+  ],
+  "wrong": [
+   "DNS cache poisoning",
+   "Phishing emails",
+   "SYN flood attacks"
+  ],
+  "ex": "Keeping users off the native VLAN mitigates double tagging."
+ },
+ {
+  "q": "Which of the following tool can an attacker use to craft double-tagged frames?",
+  "correct": [
+   "Packet crafter"
+  ],
+  "wrong": [
+   "A copper cable tester",
+   "A tone generator",
+   "An optical light meter"
+  ],
+  "ex": "Tools like Scapy or Yersinia craft frames."
+ },
+ {
+  "q": "An IDS alerts on DTP frames coming from a user workstation port.\nWhich attack is MOST likely being attempted?",
+  "correct": [
+   "Switch spoofing"
+  ],
+  "wrong": [
+   "DNS spoofing attack",
+   "Evil twin attack",
+   "Ransomware infection"
+  ],
+  "ex": "Users shouldn't send DTP."
+ },
+ {
+  "q": "Which of the following statements BEST describes a private VLAN (PVLAN)?",
+  "correct": [
+   "Ports in the same VLAN are isolated from each other except for permitted uplinks."
+  ],
+  "wrong": [
+   "VLAN tags are encrypted so attackers cannot read them.",
+   "Wireless SSIDs are hidden from clients that scan for them.",
+   "DNS server addresses are assigned to each port by VLAN."
+  ],
+  "ex": "PVLANs restrict communication between hosts in the same VLAN."
+ },
+ {
+  "q": "A student matches VLAN hopping methods.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Spoofing – DTP",
+   "Double tags – native"
+  ],
+  "wrong": [
+   "Double tagging – DNS",
+   "Switch spoofing – ARP",
+   "Double tagging – DHCP"
+  ],
+  "ex": "Know the mechanism for each method."
+ },
+ {
+  "q": "After hardening, an attacker's double-tagged frames are dropped at the first switch.\nWhich setting MOST likely caused this?",
+  "correct": [
+   "Native VLAN tagging"
+  ],
+  "wrong": [
+   "DTP enabled",
+   "Dynamic auto",
+   "VLAN 1 users"
+  ],
+  "ex": "Tagging native frames prevents tag stripping."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of a successful switch spoofing attack?",
+  "correct": [
+   "All trunk VLANs"
+  ],
+  "wrong": [
+   "Access to one VLAN only",
+   "DHCP pool exhaustion",
+   "A poisoned DNS cache"
+  ],
+  "ex": "A trunk carries every allowed VLAN."
+ },
+ {
+  "q": "A technician disables DTP but leaves user ports in VLAN 1, which is also the native VLAN.\nWhich risk remains?",
+  "correct": [
+   "Double tagging"
+  ],
+  "wrong": [
+   "Switch spoofing",
+   "MAC flooding",
+   "Evil twin"
+  ],
+  "ex": "Native VLAN exposure remains."
+ },
+ {
+  "q": "Which of the following is BEST practice for trunk ports?",
+  "correct": [
+   "Static, pruned trunks"
+  ],
+  "wrong": [
+   "Dynamic auto mode",
+   "All VLANs allowed",
+   "VLAN 1 native"
+  ],
+  "ex": "Manually configure and limit trunks."
+ },
+ {
+  "q": "An engineer configures a new access switch.\nWhich settings reduce VLAN hopping risk? (Choose two.)",
+  "correct": [
+   "Access mode on user ports",
+   "Unused native VLAN"
+  ],
+  "wrong": [
+   "DTP desirable on uplinks to users",
+   "Users on native VLAN",
+   "Allow all VLANs on access ports"
+  ],
+  "ex": "Static access ports and an unused native VLAN."
+ },
+ {
+  "q": "An attacker successfully double-tags frames to a server VLAN but receives no replies.\nWhich explains this?",
+  "correct": [
+   "Attack is one-way"
+  ],
+  "wrong": [
+   "Server is offline",
+   "DNS failed",
+   "Wi-Fi down"
+  ],
+  "ex": "Double tagging delivers frames only one way."
+ },
+ {
+  "q": "Which of the following statements BEST describes 802.1Q?",
+  "correct": [
+   "802.1Q is the IEEE standard for VLAN tagging on Ethernet trunks."
+  ],
+  "wrong": [
+   "802.1Q is the IEEE standard for wireless network security.",
+   "802.1Q is the IEEE standard for Power over Ethernet.",
+   "802.1Q is the IEEE standard for link aggregation."
+  ],
+  "ex": "802.1Q defines VLAN tags."
+ },
+ {
+  "q": "A penetration tester reports VLAN hopping was possible from the lobby kiosk port.\nWhich is the BEST remediation?",
+  "correct": [
+   "Harden port config"
+  ],
+  "wrong": [
+   "Remove the lobby kiosk",
+   "Add a security camera",
+   "Rename the guest SSID"
+  ],
+  "ex": "Set access mode, disable DTP, and use a proper VLAN."
+ },
+ {
+  "q": "Which of the following is NOT a VLAN hopping defense?",
+  "correct": [
+   "Users on VLAN 1"
+  ],
+  "wrong": [
+   "Disabling DTP on ports",
+   "Tagging the native VLAN",
+   "Pruning VLANs on trunks"
+  ],
+  "ex": "Users on VLAN 1 increase risk."
+ },
+ {
+  "q": "A network team writes a switch hardening standard.\nWhich items should be included? (Choose two.)",
+  "correct": [
+   "Disable unused ports",
+   "No DTP on access"
+  ],
+  "wrong": [
+   "Enable DTP everywhere",
+   "Use native VLAN 1",
+   "Skip port documentation"
+  ],
+  "ex": "Hardening reduces Layer 2 attack surface."
+ },
+ {
+  "q": "A switch port is set to \"dynamic desirable\" and connected to another switch's \"dynamic auto\" port.\nWhat will MOST likely happen?",
+  "correct": [
+   "A trunk forms"
+  ],
+  "wrong": [
+   "Port shuts down",
+   "Access link forms",
+   "Port errors"
+  ],
+  "ex": "Desirable + auto negotiates a trunk."
+ },
+ {
+  "q": "Which of the following statements BEST describes the native VLAN?",
+  "correct": [
+   "It is the VLAN whose frames cross an 802.1Q trunk without a tag."
+  ],
+  "wrong": [
+   "It is the VLAN used only for managing switches remotely.",
+   "It is the voice VLAN used by IP phones on access ports.",
+   "It is the guest wireless VLAN used by visitors."
+  ],
+  "ex": "The native VLAN carries untagged frames on an 802.1Q trunk."
+ },
+ {
+  "q": "Two switches have mismatched native VLANs on a trunk.\nWhich problem is MOST likely?",
+  "correct": [
+   "VLAN leakage"
+  ],
+  "wrong": [
+   "DNS failures",
+   "DHCP expiry",
+   "NTP drift"
+  ],
+  "ex": "Native mismatches can merge VLANs."
+ },
+ {
+  "q": "Which of the following is MOST likely logged when a native VLAN mismatch occurs?",
+  "correct": [
+   "Mismatch log"
+  ],
+  "wrong": [
+   "DNS NXDOMAIN replies",
+   "DHCP NAK messages",
+   "SNMP trap alerts"
+  ],
+  "ex": "Switches report native VLAN mismatches."
+ },
+ {
+  "q": "An analyst investigates possible VLAN hopping.\nWhich evidence is relevant? (Choose two.)",
+  "correct": [
+   "DTP from users",
+   "Double-tagged frames"
+  ],
+  "wrong": [
+   "Phishing emails to users",
+   "Rack temperature alarms",
+   "UPS battery alarms"
+  ],
+  "ex": "DTP and double tags are VLAN hopping indicators."
+ },
+ {
+  "q": "Which of the following is the BEST location to configure VLAN hopping defenses?",
+  "correct": [
+   "Switch ports"
+  ],
+  "wrong": [
+   "The DNS zone",
+   "DHCP options",
+   "The firewall"
+  ],
+  "ex": "Switch port configuration prevents hopping."
+ }
+]

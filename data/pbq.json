@@ -1,0 +1,987 @@
+[
+ {
+  "unit": 1,
+  "obj": "1.1",
+  "type": "match",
+  "title": "OSI layers",
+  "q": "You are labeling equipment and traffic for a new technician's training binder. Match each item to the OSI layer where it mainly operates.",
+  "items": [
+   [
+    "Hub that repeats signals out every port",
+    "Layer 1 – Physical"
+   ],
+   [
+    "Switch that forwards frames by MAC address",
+    "Layer 2 – Data link"
+   ],
+   [
+    "Router that forwards packets by IP address",
+    "Layer 3 – Network"
+   ],
+   [
+    "Port numbers inside a TCP segment",
+    "Layer 4 – Transport"
+   ],
+   [
+    "TLS encrypting data before it is sent",
+    "Layer 6 – Presentation"
+   ],
+   [
+    "A browser's HTTP GET request",
+    "Layer 7 – Application"
+   ]
+  ],
+  "choices": [
+   "Layer 1 – Physical",
+   "Layer 2 – Data link",
+   "Layer 3 – Network",
+   "Layer 4 – Transport",
+   "Layer 5 – Session",
+   "Layer 6 – Presentation",
+   "Layer 7 – Application"
+  ],
+  "ex": "Hubs move bits (L1), switches use MAC addresses in frames (L2), routers use IP addresses in packets (L3), and port numbers live in L4 segments. Encryption and formatting are Presentation-layer (L6) jobs, and HTTP is an Application-layer (L7) protocol.",
+  "id": "P1-01"
+ },
+ {
+  "unit": 1,
+  "obj": "1.4",
+  "type": "match",
+  "title": "Ports and protocols",
+  "q": "A new firewall is being installed at a small office. Match each service to the default port the firewall must allow.",
+  "items": [
+   [
+    "SSH for switch management",
+    "22"
+   ],
+   [
+    "DNS name lookups",
+    "53"
+   ],
+   [
+    "Secure company website",
+    "443"
+   ],
+   [
+    "Windows file shares (SMB)",
+    "445"
+   ],
+   [
+    "Remote Desktop to an admin PC",
+    "3389"
+   ],
+   [
+    "SNMP polling of a router",
+    "161"
+   ]
+  ],
+  "choices": [
+   "161",
+   "22",
+   "23",
+   "3389",
+   "389",
+   "443",
+   "445",
+   "53",
+   "80"
+  ],
+  "ex": "SSH 22, DNS 53, HTTPS 443, SMB 445, RDP 3389, and SNMP 161. Port 23 is Telnet, 80 is plain HTTP, and 389 is LDAP, so none of them fit.",
+  "id": "P1-02"
+ },
+ {
+  "unit": 1,
+  "obj": "1.5",
+  "type": "match",
+  "title": "Cables and connectors",
+  "q": "You are planning the cabling for a campus upgrade. Match each run to the best cable type.",
+  "items": [
+   [
+    "Link between two buildings about 2 km apart",
+    "Single-mode fiber"
+   ],
+   [
+    "PC to the wall jack at a desk",
+    "Cat 6 UTP patch cable"
+   ],
+   [
+    "Cable modem to the ISP's drop",
+    "RG-6 coaxial"
+   ],
+   [
+    "Run through the air-handling space above the ceiling",
+    "Plenum-rated cable"
+   ],
+   [
+    "Server SFP+ port to a switch in the same rack",
+    "Direct attach copper (DAC)"
+   ]
+  ],
+  "choices": [
+   "Cat 3",
+   "Cat 6 UTP patch cable",
+   "Direct attach copper (DAC)",
+   "Multimode fiber",
+   "Plenum-rated cable",
+   "RG-6 coaxial",
+   "Rollover (console) cable",
+   "Single-mode fiber"
+  ],
+  "ex": "Single-mode fiber carries signals for kilometers; multimode is meant for shorter runs. A standard Cat 6 patch cable connects a desk PC, cable modems use RG-6 coax, air-handling (plenum) spaces need plenum-rated jackets for fire safety, and a DAC is the low-cost choice for short SFP+ links inside a rack.",
+  "id": "P1-03"
+ },
+ {
+  "unit": 1,
+  "obj": "1.1",
+  "type": "order",
+  "title": "Data encapsulation",
+  "q": "A user sends a file to a server. Put the units of data in the order they are created as the data moves DOWN the OSI model on the sending computer.",
+  "steps": [
+   "Data (application layers)",
+   "Segment (transport layer)",
+   "Packet (network layer)",
+   "Frame (data link layer)",
+   "Bits (physical layer)"
+  ],
+  "ex": "Each layer wraps the data from the layer above: data becomes a segment when TCP or UDP adds a header, a packet when IP adds addressing, a frame when the data link layer adds MAC addresses and a trailer, and finally bits on the wire.",
+  "id": "P1-04"
+ },
+ {
+  "unit": 1,
+  "obj": "1.6",
+  "type": "match",
+  "title": "Topologies and architectures",
+  "q": "A consultant describes several network designs. Match each description to the topology or architecture it describes.",
+  "items": [
+   [
+    "Every device connects to one central switch",
+    "Star"
+   ],
+   [
+    "Every leaf switch connects to every spine switch",
+    "Spine and leaf"
+   ],
+   [
+    "Every node has a direct link to every other node",
+    "Full mesh"
+   ],
+   [
+    "Branch offices all connect through the main office",
+    "Hub and spoke"
+   ],
+   [
+    "Core, distribution, and access layers",
+    "Three-tier hierarchical"
+   ]
+  ],
+  "choices": [
+   "Bus",
+   "Full mesh",
+   "Hub and spoke",
+   "Point-to-point",
+   "Ring",
+   "Spine and leaf",
+   "Star",
+   "Three-tier hierarchical"
+  ],
+  "ex": "A star uses a central switch, spine and leaf is the common data center design, a full mesh links every node to every other node, hub and spoke routes branches through a central site, and the three-tier model splits the network into core, distribution, and access layers.",
+  "id": "P1-05"
+ },
+ {
+  "unit": 1,
+  "obj": "1.7",
+  "type": "match",
+  "title": "IPv4 address types",
+  "q": "While reviewing DHCP and firewall logs, you see these addresses. Match each address to its type.",
+  "items": [
+   [
+    "10.12.0.5",
+    "Private (RFC 1918)"
+   ],
+   [
+    "169.254.33.7",
+    "APIPA (link-local)"
+   ],
+   [
+    "127.0.0.1",
+    "Loopback"
+   ],
+   [
+    "224.0.0.9",
+    "Multicast"
+   ],
+   [
+    "8.8.8.8",
+    "Public"
+   ],
+   [
+    "172.32.1.10",
+    "Public"
+   ]
+  ],
+  "choices": [
+   "APIPA (link-local)",
+   "Broadcast",
+   "Loopback",
+   "Multicast",
+   "Private (RFC 1918)",
+   "Public"
+  ],
+  "ex": "10.0.0.0/8 is private, 169.254.0.0/16 is APIPA, 127.0.0.0/8 is loopback, and 224.0.0.0–239.255.255.255 is multicast. 8.8.8.8 is public. 172.32.1.10 is also public, because the private range is only 172.16.0.0–172.31.255.255. The Public choice is used twice.",
+  "id": "P1-06"
+ },
+ {
+  "unit": 1,
+  "obj": "1.7",
+  "type": "match",
+  "title": "Subnetting",
+  "q": "You are dividing a /24 address block for several departments. Match each prefix length to the number of usable host addresses in one subnet.",
+  "items": [
+   [
+    "/24",
+    "254"
+   ],
+   [
+    "/25",
+    "126"
+   ],
+   [
+    "/26",
+    "62"
+   ],
+   [
+    "/27",
+    "30"
+   ],
+   [
+    "/28",
+    "14"
+   ],
+   [
+    "/30",
+    "2"
+   ]
+  ],
+  "choices": [
+   "126",
+   "14",
+   "16",
+   "2",
+   "254",
+   "30",
+   "32",
+   "62",
+   "64"
+  ],
+  "ex": "Usable hosts = 2^(host bits) − 2. A /26 has 6 host bits: 64 − 2 = 62. The 64, 32, and 16 choices are total addresses per subnet, before subtracting the network and broadcast addresses.",
+  "id": "P1-07"
+ },
+ {
+  "unit": 2,
+  "obj": "2.1",
+  "type": "match",
+  "title": "Routing and switching technologies",
+  "q": "A network engineer is documenting the features configured on the company's routers and switches. Match each description to the technology.",
+  "items": [
+   [
+    "Route that an admin types in by hand",
+    "Static route"
+   ],
+   [
+    "Link-state routing protocol used inside an organization",
+    "OSPF"
+   ],
+   [
+    "Path-vector protocol used between ISPs",
+    "BGP"
+   ],
+   [
+    "Lets one physical link carry traffic for several VLANs",
+    "802.1Q trunk"
+   ],
+   [
+    "Bundles several physical links into one logical link",
+    "Link aggregation (LACP)"
+   ],
+   [
+    "Blocks redundant paths to prevent Layer 2 loops",
+    "Spanning Tree Protocol"
+   ]
+  ],
+  "choices": [
+   "802.1Q trunk",
+   "BGP",
+   "Link aggregation (LACP)",
+   "NAT",
+   "OSPF",
+   "Port mirroring",
+   "RIP",
+   "Spanning Tree Protocol",
+   "Static route"
+  ],
+  "ex": "Static routes are entered manually. OSPF is a link-state interior protocol, and BGP is the path-vector protocol that connects autonomous systems such as ISPs. 802.1Q trunks tag frames for multiple VLANs, LACP bundles links, and STP blocks loops. RIP is a distance-vector protocol, so it does not fit any description.",
+  "id": "P2-01"
+ },
+ {
+  "unit": 2,
+  "obj": "2.1",
+  "type": "order",
+  "title": "Route selection",
+  "q": "A router has several routes that could reach a destination. Put the router's decision steps in the correct order.",
+  "steps": [
+   "Read the destination IP address in the packet",
+   "Find every route whose prefix matches the destination",
+   "Choose the longest (most specific) prefix match",
+   "If tied, prefer the lowest administrative distance",
+   "If still tied, prefer the lowest metric",
+   "Forward the packet out the chosen route's interface"
+  ],
+  "ex": "Routers always choose the most specific route first. Administrative distance breaks ties between sources such as static routes and OSPF, and the metric breaks ties between routes learned from the same protocol.",
+  "id": "P2-02"
+ },
+ {
+  "unit": 2,
+  "obj": "2.3",
+  "type": "match",
+  "title": "Wireless settings",
+  "q": "You are setting up Wi-Fi for a warehouse and its office. Match each requirement to the best setting or technology.",
+  "items": [
+   [
+    "Three non-overlapping 2.4 GHz channels in North America",
+    "Channels 1, 6, and 11"
+   ],
+   [
+    "Strongest security for a small office using one passphrase",
+    "WPA3-Personal (SAE)"
+   ],
+   [
+    "Each employee signs in with their own domain credentials",
+    "WPA3-Enterprise with 802.1X"
+   ],
+   [
+    "One SSID across many access points so users can roam",
+    "Extended service set (ESS)"
+   ],
+   [
+    "Point-to-point wireless link to a building across the lot",
+    "Directional antenna"
+   ]
+  ],
+  "choices": [
+   "Channels 1, 5, and 9",
+   "Channels 1, 6, and 11",
+   "Directional antenna",
+   "Extended service set (ESS)",
+   "Omnidirectional antenna",
+   "WEP",
+   "WPA3-Enterprise with 802.1X",
+   "WPA3-Personal (SAE)"
+  ],
+  "ex": "Channels 1, 6, and 11 don't overlap in 2.4 GHz. WPA3-Personal uses SAE with a shared passphrase, while WPA3-Enterprise uses 802.1X with individual credentials. An ESS shares one SSID across many APs, and a directional antenna focuses the signal toward one point. WEP is broken and should never be used.",
+  "id": "P2-03"
+ },
+ {
+  "unit": 2,
+  "obj": "2.4",
+  "type": "match",
+  "title": "Data center and physical installation",
+  "q": "You are equipping a new server room. Match each need to the item that meets it.",
+  "items": [
+   [
+    "Keeps equipment running through a short power outage",
+    "UPS"
+   ],
+   [
+    "Supplies power during an outage that lasts hours",
+    "Generator"
+   ],
+   [
+    "Distributes power to devices inside a rack",
+    "PDU"
+   ],
+   [
+    "Keeps hot exhaust air away from equipment intakes",
+    "Hot aisle/cold aisle layout"
+   ],
+   [
+    "Puts out a fire without water damage to equipment",
+    "Clean-agent fire suppression"
+   ]
+  ],
+  "choices": [
+   "Clean-agent fire suppression",
+   "Generator",
+   "Hot aisle/cold aisle layout",
+   "KVM switch",
+   "Patch panel",
+   "PDU",
+   "UPS",
+   "Wet-pipe sprinklers"
+  ],
+  "ex": "A UPS covers short outages and gives time for a generator to start. A PDU distributes power in the rack, hot aisle/cold aisle layouts manage airflow, and clean-agent systems put out fires without the water damage that wet-pipe sprinklers would cause.",
+  "id": "P2-04"
+ },
+ {
+  "unit": 2,
+  "obj": "2.2",
+  "type": "match",
+  "title": "Switch port and address features",
+  "q": "A help desk ticket lists several switch and router changes. Match each requirement to the feature that provides it.",
+  "items": [
+   [
+    "Many private hosts share one public IP using port numbers",
+    "PAT"
+   ],
+   [
+    "Larger frames for storage traffic on the SAN switch",
+    "Jumbo frames"
+   ],
+   [
+    "Powers a desk phone over its network cable",
+    "PoE"
+   ],
+   [
+    "Both ends must match to stop late collisions and slow transfers",
+    "Duplex setting"
+   ],
+   [
+    "Copies a port's traffic to a protocol analyzer",
+    "Port mirroring"
+   ]
+  ],
+  "choices": [
+   "Duplex setting",
+   "Jumbo frames",
+   "PAT",
+   "PoE",
+   "Port mirroring",
+   "Spanning Tree Protocol",
+   "Static NAT",
+   "VLAN tagging"
+  ],
+  "ex": "PAT (NAT overload) lets many hosts share one public address by tracking port numbers, while static NAT maps one address to one address. Jumbo frames raise the MTU for storage traffic, PoE powers devices over Ethernet, mismatched duplex causes late collisions, and port mirroring copies traffic for analysis.",
+  "id": "P2-05"
+ },
+ {
+  "unit": 3,
+  "obj": "3.4",
+  "type": "order",
+  "title": "DHCP lease process",
+  "q": "A new laptop joins the network and needs an IP address. Put the DHCP messages in the order they occur.",
+  "steps": [
+   "Client broadcasts a DHCPDISCOVER",
+   "Server replies with a DHCPOFFER",
+   "Client sends a DHCPREQUEST",
+   "Server confirms with a DHCPACK"
+  ],
+  "ex": "DHCP follows the DORA sequence: Discover, Offer, Request, Acknowledge. The client accepts the lease only after it receives the ACK.",
+  "id": "P3-01"
+ },
+ {
+  "unit": 3,
+  "obj": "3.4",
+  "type": "match",
+  "title": "DNS record types",
+  "q": "You are adding records to the company's DNS zone. Match each need to the record type.",
+  "items": [
+   [
+    "Map www.example.com to an IPv4 address",
+    "A"
+   ],
+   [
+    "Map www.example.com to an IPv6 address",
+    "AAAA"
+   ],
+   [
+    "Tell other servers where to deliver email",
+    "MX"
+   ],
+   [
+    "Make shop.example.com an alias of www.example.com",
+    "CNAME"
+   ],
+   [
+    "Find the hostname for an IP address",
+    "PTR"
+   ],
+   [
+    "Publish an SPF policy for email",
+    "TXT"
+   ]
+  ],
+  "choices": [
+   "A",
+   "AAAA",
+   "CNAME",
+   "MX",
+   "NS",
+   "PTR",
+   "SOA",
+   "SRV",
+   "TXT"
+  ],
+  "ex": "A and AAAA map names to IPv4 and IPv6 addresses. MX points to mail servers, CNAME creates an alias, PTR handles reverse lookups, and TXT holds text such as SPF policies.",
+  "id": "P3-02"
+ },
+ {
+  "unit": 3,
+  "obj": "3.2",
+  "type": "match",
+  "title": "Documentation and monitoring",
+  "q": "Your manager asks what the IT team uses for each operations job. Match each job to the tool or document.",
+  "items": [
+   [
+    "Shows which switch port each device plugs into",
+    "Physical network diagram"
+   ],
+   [
+    "Records normal performance so you can spot problems",
+    "Baseline"
+   ],
+   [
+    "Commits the provider to 99.9% uptime",
+    "SLA"
+   ],
+   [
+    "Polls devices for interface counters and CPU use",
+    "SNMP"
+   ],
+   [
+    "Collects log messages from many devices in one place",
+    "Syslog server"
+   ],
+   [
+    "Tracks every device, its serial number, and its warranty",
+    "Asset inventory"
+   ]
+  ],
+  "choices": [
+   "Asset inventory",
+   "Baseline",
+   "Logical network diagram",
+   "MOU",
+   "NetFlow",
+   "Physical network diagram",
+   "SLA",
+   "SNMP",
+   "Syslog server"
+  ],
+  "ex": "Physical diagrams show cabling and ports, while logical diagrams show subnets and traffic flow. A baseline defines what normal looks like, an SLA sets uptime commitments, SNMP polls device statistics, syslog centralizes logs, and an asset inventory tracks hardware.",
+  "id": "P3-03"
+ },
+ {
+  "unit": 3,
+  "obj": "3.3",
+  "type": "match",
+  "title": "Disaster recovery terms",
+  "q": "The company is writing a disaster recovery plan. Match each term to its meaning.",
+  "items": [
+   [
+    "RPO",
+    "Most data the business can afford to lose, measured in time"
+   ],
+   [
+    "RTO",
+    "Longest a system can be down before it must be restored"
+   ],
+   [
+    "MTTR",
+    "Average time it takes to repair a failed component"
+   ],
+   [
+    "Hot site",
+    "Fully equipped site that can take over almost at once"
+   ],
+   [
+    "Cold site",
+    "Space and power only, with no equipment ready"
+   ]
+  ],
+  "choices": [
+   "Average time between failures",
+   "Average time it takes to repair a failed component",
+   "Fully equipped site that can take over almost at once",
+   "Longest a system can be down before it must be restored",
+   "Most data the business can afford to lose, measured in time",
+   "Partly equipped site that needs data restored",
+   "Space and power only, with no equipment ready"
+  ],
+  "ex": "RPO is about data loss, RTO is about downtime, and MTTR is the average repair time. The distractors describe MTBF and a warm site.",
+  "id": "P3-04"
+ },
+ {
+  "unit": 3,
+  "obj": "3.1",
+  "type": "order",
+  "title": "Change management",
+  "q": "An engineer wants to upgrade the firmware on the core switch. Put the change management steps in the correct order.",
+  "steps": [
+   "Submit a change request describing the upgrade",
+   "Assess the risk, impact, and rollback plan",
+   "Get approval from the change advisory board",
+   "Perform the upgrade during the maintenance window",
+   "Verify the switch works and document the results"
+  ],
+  "ex": "Formal change management documents and reviews a change before it is approved, schedules it in a maintenance window with a rollback plan, and closes with verification and documentation.",
+  "id": "P3-05"
+ },
+ {
+  "unit": 4,
+  "obj": "4.2",
+  "type": "match",
+  "title": "Network attacks",
+  "q": "The security team reviewed last quarter's incidents. Match each description to the attack.",
+  "items": [
+   [
+    "Floods a switch with fake source MAC addresses",
+    "MAC flooding"
+   ],
+   [
+    "Unauthorized server hands out a wrong default gateway",
+    "Rogue DHCP server"
+   ],
+   [
+    "Fake AP uses the company's SSID to capture logins",
+    "Evil twin"
+   ],
+   [
+    "Forged replies map the gateway's IP to the attacker's MAC",
+    "ARP spoofing"
+   ],
+   [
+    "Thousands of infected devices overwhelm the web server",
+    "DDoS"
+   ],
+   [
+    "Double-tagged frames reach another VLAN",
+    "VLAN hopping"
+   ]
+  ],
+  "choices": [
+   "ARP spoofing",
+   "DDoS",
+   "DNS poisoning",
+   "Evil twin",
+   "MAC flooding",
+   "Phishing",
+   "Rogue DHCP server",
+   "Tailgating",
+   "VLAN hopping"
+  ],
+  "ex": "Each description matches one Layer 2 or wireless attack. Phishing and tailgating are social engineering, and DNS poisoning corrupts name resolution rather than switching or ARP.",
+  "id": "P4-01"
+ },
+ {
+  "unit": 4,
+  "obj": "4.3",
+  "type": "match",
+  "title": "Hardening controls",
+  "q": "An audit found several risks on the campus network. Match each risk to the control that best reduces it.",
+  "items": [
+   [
+    "Unknown laptop plugged into a lobby wall jack",
+    "802.1X port-based authentication"
+   ],
+   [
+    "Rogue DHCP server on an access port",
+    "DHCP snooping"
+   ],
+   [
+    "Forged ARP replies on the user VLAN",
+    "Dynamic ARP inspection"
+   ],
+   [
+    "Admins manage switches over Telnet",
+    "Replace Telnet with SSH"
+   ],
+   [
+    "Guest Wi-Fi users can reach internal servers",
+    "Separate guest network/VLAN"
+   ],
+   [
+    "Routers use default SNMP community strings",
+    "SNMPv3 with authentication"
+   ]
+  ],
+  "choices": [
+   "802.1X port-based authentication",
+   "DHCP snooping",
+   "Dynamic ARP inspection",
+   "Jumbo frames",
+   "Port mirroring",
+   "Replace Telnet with SSH",
+   "Separate guest network/VLAN",
+   "SNMPv3 with authentication",
+   "Spanning Tree Protocol"
+  ],
+  "ex": "802.1X blocks unknown devices, DHCP snooping trusts only uplinks for DHCP offers, DAI checks ARP against the snooping table, SSH encrypts management traffic, a guest VLAN isolates visitors, and SNMPv3 adds authentication and encryption.",
+  "id": "P4-02"
+ },
+ {
+  "unit": 4,
+  "obj": "4.1",
+  "type": "match",
+  "title": "Security concepts",
+  "q": "During security training, a student lists several practices. Match each practice to the concept it best supports.",
+  "items": [
+   [
+    "Encrypting a laptop's hard drive",
+    "Confidentiality"
+   ],
+   [
+    "Comparing a download's hash to the vendor's hash",
+    "Integrity"
+   ],
+   [
+    "Installing redundant power supplies in a server",
+    "Availability"
+   ],
+   [
+    "Giving users only the access their job needs",
+    "Least privilege"
+   ],
+   [
+    "Verifying every request, even from inside the network",
+    "Zero trust"
+   ]
+  ],
+  "choices": [
+   "Availability",
+   "Confidentiality",
+   "Implicit trust",
+   "Integrity",
+   "Least privilege",
+   "Non-repudiation",
+   "Zero trust"
+  ],
+  "ex": "Encryption protects confidentiality, hashes confirm integrity, and redundancy supports availability. Least privilege limits access to what each job needs, and zero trust never assumes a request is safe just because it comes from inside the network.",
+  "id": "P4-03"
+ },
+ {
+  "unit": 4,
+  "obj": "4.1",
+  "type": "order",
+  "title": "802.1X authentication",
+  "q": "A user plugs a laptop into a switch port that uses 802.1X. Put the authentication steps in the correct order.",
+  "steps": [
+   "Laptop (supplicant) connects to the switch port",
+   "Switch (authenticator) requests credentials using EAP",
+   "Switch relays the credentials to the RADIUS server",
+   "RADIUS server checks the credentials and sends accept or reject",
+   "Switch opens the port and places the laptop in its VLAN"
+  ],
+  "ex": "In 802.1X, the switch acts as the authenticator between the supplicant and the RADIUS authentication server. Only after RADIUS accepts the credentials does the switch allow normal traffic on the port.",
+  "id": "P4-04"
+ },
+ {
+  "unit": 4,
+  "obj": "4.1",
+  "type": "match",
+  "title": "Secure protocol replacements",
+  "q": "You are removing insecure protocols from the network. Match each protocol to its secure replacement.",
+  "items": [
+   [
+    "Telnet",
+    "SSH"
+   ],
+   [
+    "HTTP",
+    "HTTPS"
+   ],
+   [
+    "FTP",
+    "SFTP"
+   ],
+   [
+    "SNMPv2c",
+    "SNMPv3"
+   ],
+   [
+    "LDAP",
+    "LDAPS"
+   ]
+  ],
+  "choices": [
+   "HTTPS",
+   "LDAPS",
+   "NTP",
+   "RDP",
+   "SFTP",
+   "SMTP",
+   "SNMPv3",
+   "SSH"
+  ],
+  "ex": "Each replacement adds encryption (and, for SNMPv3, authentication) to the older protocol. SMTP, RDP, and NTP are not secure versions of any listed protocol.",
+  "id": "P4-05"
+ },
+ {
+  "unit": 5,
+  "obj": "5.1",
+  "type": "order",
+  "title": "Troubleshooting methodology",
+  "q": "Users report that they can't reach the file server. Put the steps of the CompTIA troubleshooting methodology in order.",
+  "steps": [
+   "Identify the problem",
+   "Establish a theory of probable cause",
+   "Test the theory to determine the cause",
+   "Establish a plan of action and identify potential effects",
+   "Implement the solution or escalate as necessary",
+   "Verify full system functionality and implement preventive measures",
+   "Document findings, actions, outcomes, and lessons learned"
+  ],
+  "ex": "This is the seven-step methodology from the exam objectives. If testing disproves a theory, you go back and form a new one. Documentation is always the final step.",
+  "id": "P5-01"
+ },
+ {
+  "unit": 5,
+  "obj": "5.5",
+  "type": "match",
+  "title": "Troubleshooting tools",
+  "q": "You have a toolbag and a laptop. Match each task to the best tool.",
+  "items": [
+   [
+    "Find how far down a copper run a break is",
+    "Time-domain reflectometer (TDR)"
+   ],
+   [
+    "Trace which patch panel port a wall jack connects to",
+    "Toner and probe"
+   ],
+   [
+    "Measure the light level on a fiber link",
+    "Optical power meter"
+   ],
+   [
+    "Show the hop where packets stop on the way to a site",
+    "tracert / traceroute"
+   ],
+   [
+    "Capture packets to see a failed TLS handshake",
+    "Protocol analyzer"
+   ],
+   [
+    "Terminate wires on a patch panel",
+    "Punchdown tool"
+   ]
+  ],
+  "choices": [
+   "Cable crimper",
+   "Loopback adapter",
+   "nslookup",
+   "Optical power meter",
+   "Protocol analyzer",
+   "Punchdown tool",
+   "Time-domain reflectometer (TDR)",
+   "Toner and probe",
+   "tracert / traceroute"
+  ],
+  "ex": "A TDR measures the distance to a fault, and a toner and probe traces cable runs. An optical power meter measures fiber signal strength, traceroute shows where packets stop, a protocol analyzer captures traffic, and a punchdown tool terminates wires on patch panels and keystone jacks.",
+  "id": "P5-02"
+ },
+ {
+  "unit": 5,
+  "obj": "5.3",
+  "type": "match",
+  "title": "Symptoms and causes",
+  "q": "The help desk logged these symptoms today. Match each symptom to its most likely cause.",
+  "items": [
+   [
+    "PC shows a 169.254.x.x address",
+    "DHCP failure"
+   ],
+   [
+    "Can ping 8.8.8.8 but not www.example.com",
+    "DNS issue"
+   ],
+   [
+    "Can reach local hosts but nothing outside the subnet",
+    "Wrong default gateway"
+   ],
+   [
+    "Switch port shows rising CRC errors",
+    "Damaged cable or interference"
+   ],
+   [
+    "Link up at 100 Mbps half duplex and very slow",
+    "Duplex mismatch"
+   ],
+   [
+    "Windows warns of an address conflict",
+    "Duplicate IP address"
+   ]
+  ],
+  "choices": [
+   "Damaged cable or interference",
+   "DHCP failure",
+   "DNS issue",
+   "Duplex mismatch",
+   "Duplicate IP address",
+   "Expired certificate",
+   "VLAN hopping",
+   "Wrong default gateway"
+  ],
+  "ex": "An APIPA address means the client never got a DHCP lease. Reaching an IP but not a name points to DNS. Local-only access suggests a bad gateway, CRC errors point to physical problems, half duplex on a slow link signals a duplex mismatch, and an address conflict means two hosts share an IP.",
+  "id": "P5-03"
+ },
+ {
+  "unit": 5,
+  "obj": "5.5",
+  "type": "match",
+  "title": "Command-line tools",
+  "q": "You are troubleshooting from a Windows PC. Match each task to the command.",
+  "items": [
+   [
+    "Show IP address, mask, gateway, and DNS servers",
+    "ipconfig /all"
+   ],
+   [
+    "Check whether a host replies to ICMP echo requests",
+    "ping"
+   ],
+   [
+    "Query a DNS server for a host's record",
+    "nslookup"
+   ],
+   [
+    "List open connections and listening ports",
+    "netstat"
+   ],
+   [
+    "Display the PC's routing table",
+    "route print"
+   ],
+   [
+    "Show the MAC addresses the PC has cached for local IPs",
+    "arp -a"
+   ]
+  ],
+  "choices": [
+   "arp -a",
+   "ipconfig /all",
+   "netstat",
+   "nmap",
+   "nslookup",
+   "ping",
+   "route print",
+   "tracert"
+  ],
+  "ex": "ipconfig /all shows full addressing, ping tests reachability, nslookup queries DNS, netstat shows connections and ports, route print displays the routing table, and arp -a shows the ARP cache.",
+  "id": "P5-04"
+ },
+ {
+  "unit": 5,
+  "obj": "5.1",
+  "type": "order",
+  "title": "Bottom-up troubleshooting",
+  "q": "A user can't open an internal web app. Using a bottom-up approach, put these checks in order.",
+  "steps": [
+   "Check the cable and the link lights on the NIC",
+   "Confirm the switch learned the PC's MAC on the right VLAN",
+   "Verify the IP settings and ping the default gateway",
+   "Test the server's TCP port 443 from the PC",
+   "Open the web app and check for application errors"
+  ],
+  "ex": "A bottom-up approach starts at the Physical layer and moves up: link, then switching (Layer 2), IP (Layer 3), transport ports (Layer 4), and finally the application.",
+  "id": "P5-05"
+ }
+]

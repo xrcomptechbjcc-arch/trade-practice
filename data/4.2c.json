@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a MAC flooding attack?",
+  "correct": [
+   "The attacker overfills the switch's CAM table with fake source MAC addresses."
+  ],
+  "wrong": [
+   "The attacker poisons a DNS cache with forged address records.",
+   "The attacker spoofs a DHCP server to hand out bad gateways.",
+   "The attacker double-tags frames to reach another VLAN."
+  ],
+  "ex": "The attacker sends frames with many fake source MACs."
+ },
+ {
+  "q": "Which of the following is the result when a switch's MAC address table is full?",
+  "correct": [
+   "It floods unknown frames out every port in the VLAN."
+  ],
+  "wrong": [
+   "It drops all traffic silently until the table clears.",
+   "It encrypts every frame so attackers cannot read them.",
+   "It reboots automatically and clears its configuration."
+  ],
+  "ex": "The switch acts like a hub for unknown destinations."
+ },
+ {
+  "q": "An attacker sends thousands of frames per second with random source MAC addresses, then captures traffic meant for other hosts.\nWhich attack is this?",
+  "correct": [
+   "MAC flooding"
+  ],
+  "wrong": [
+   "DNS spoofing",
+   "VLAN double tagging",
+   "DHCP starvation"
+  ],
+  "ex": "Filling the CAM table forces flooding."
+ },
+ {
+  "q": "Which of the following is the PRIMARY goal of MAC flooding?",
+  "correct": [
+   "Sniff traffic"
+  ],
+  "wrong": [
+   "Crash the DNS server",
+   "Obtain a DHCP lease",
+   "Change the SSID"
+  ],
+  "ex": "Flooding lets the attacker see unicast traffic."
+ },
+ {
+  "q": "Which of the following switch feature BEST prevents MAC flooding?",
+  "correct": [
+   "Port security"
+  ],
+  "wrong": [
+   "DHCP relay agent",
+   "DNS forwarding",
+   "NTP authentication"
+  ],
+  "ex": "Port security limits MACs per port."
+ },
+ {
+  "q": "An engineer wants each access port to learn no more than two MAC addresses.\nWhich feature should be configured?",
+  "correct": [
+   "Port security"
+  ],
+  "wrong": [
+   "STP root guard",
+   "DHCP snooping",
+   "DNS filtering"
+  ],
+  "ex": "Port security sets a MAC limit."
+ },
+ {
+  "q": "A network engineer configures port security.\nWhich settings are common? (Choose two.)",
+  "correct": [
+   "Max MACs",
+   "Violation mode"
+  ],
+  "wrong": [
+   "DNS forwarder address",
+   "NTP stratum level",
+   "Wireless SSID name"
+  ],
+  "ex": "Limit MACs and define the violation response."
+ },
+ {
+  "q": "Which of the following port security violation mode shuts down the port?",
+  "correct": [
+   "Shutdown"
+  ],
+  "wrong": [
+   "Protect",
+   "Restrict",
+   "Monitor"
+  ],
+  "ex": "Shutdown err-disables the port."
+ },
+ {
+  "q": "Which of the following port security violation mode drops frames silently without logging?",
+  "correct": [
+   "Protect"
+  ],
+  "wrong": [
+   "Shutdown",
+   "Restrict",
+   "Err-disable"
+  ],
+  "ex": "Protect drops violating frames without notification."
+ },
+ {
+  "q": "Which of the following port security violation mode drops frames and logs/counts violations?",
+  "correct": [
+   "Restrict"
+  ],
+  "wrong": [
+   "Protect",
+   "Shutdown",
+   "Disabled"
+  ],
+  "ex": "Restrict drops and increments violation counters."
+ },
+ {
+  "q": "A port shows \"err-disabled\" after a user connects a small unmanaged switch with several PCs.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Security violation"
+  ],
+  "wrong": [
+   "A DNS resolution error",
+   "A DHCP lease failure",
+   "An NTP clock drift"
+  ],
+  "ex": "Too many MACs triggered shutdown mode."
+ },
+ {
+  "q": "Which of the following statements BEST describes sticky MAC learning?",
+  "correct": [
+   "The switch saves learned MAC addresses into the configuration for each port."
+  ],
+  "wrong": [
+   "The switch forgets every learned MAC address when it reboots.",
+   "The switch learns an unlimited number of MAC addresses per port.",
+   "The switch blocks every MAC address that it has not seen before."
+  ],
+  "ex": "Sticky MACs are retained as secure addresses."
+ },
+ {
+  "q": "An admin wants the first device plugged into each port to be remembered and others rejected.\nWhich feature is BEST?",
+  "correct": [
+   "Sticky MAC"
+  ],
+  "wrong": [
+   "DHCP snooping",
+   "BPDU guard",
+   "PortFast"
+  ],
+  "ex": "Sticky learning locks the port to learned MACs."
+ },
+ {
+  "q": "A student explains MAC flooding effects.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Acts like a hub",
+   "Enables sniffing"
+  ],
+  "wrong": [
+   "Traffic becomes encrypted",
+   "Switch blocks all frames",
+   "Hosts change IP addresses"
+  ],
+  "ex": "Flooding exposes traffic."
+ },
+ {
+  "q": "Which of the following layer of the OSI model does MAC flooding target?",
+  "correct": [
+   "Layer 2"
+  ],
+  "wrong": [
+   "Layer 3",
+   "Layer 5",
+   "Layer 7"
+  ],
+  "ex": "MAC addresses and switching are Layer 2."
+ },
+ {
+  "q": "A switch's CPU spikes and many ports see traffic meant for others. The CAM table shows 8,000 entries on one port.\nWhich attack is MOST likely?",
+  "correct": [
+   "MAC flooding"
+  ],
+  "wrong": [
+   "DNS poisoning",
+   "SYN flood",
+   "Phishing"
+  ],
+  "ex": "Thousands of MACs on one port indicate flooding."
+ },
+ {
+  "q": "Which of the following tool is commonly used to perform MAC flooding?",
+  "correct": [
+   "macof"
+  ],
+  "wrong": [
+   "nslookup",
+   "traceroute",
+   "iperf"
+  ],
+  "ex": "macof generates random MAC frames."
+ },
+ {
+  "q": "Which of the following is another name for the MAC address table?",
+  "correct": [
+   "CAM table"
+  ],
+  "wrong": [
+   "ARP cache",
+   "Routing table",
+   "DNS cache"
+  ],
+  "ex": "Content Addressable Memory stores MAC-to-port mappings."
+ },
+ {
+  "q": "An admin runs \"show mac address-table count\" and sees the table is at maximum capacity.\nWhich is the BEST next step?",
+  "correct": [
+   "Find flooding port"
+  ],
+  "wrong": [
+   "Reboot all the routers",
+   "Add more VLANs",
+   "Change the SSIDs"
+  ],
+  "ex": "Locate the flooding source."
+ },
+ {
+  "q": "A security team defends against MAC flooding.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Port security",
+   "802.1X"
+  ],
+  "wrong": [
+   "Open, unrestricted access ports",
+   "Disable switch logging",
+   "DTP auto on user ports"
+  ],
+  "ex": "Limit and authenticate devices on ports."
+ },
+ {
+  "q": "Which of the following statements BEST describes MAC address aging?",
+  "correct": [
+   "Entries that haven't been seen for a set time are removed from the table."
+  ],
+  "wrong": [
+   "Random new entries are added to the table every few minutes.",
+   "Entries in the table are encrypted so attackers cannot read them.",
+   "Entries are exported to a syslog server on a schedule."
+  ],
+  "ex": "Unused entries time out from the table."
+ },
+ {
+  "q": "After an attack ends, the switch gradually returns to normal forwarding.\nWhich mechanism restores normal operation?",
+  "correct": [
+   "MAC aging timeout"
+  ],
+  "wrong": [
+   "DNS TTL expiration",
+   "DHCP lease renewal",
+   "STP root election"
+  ],
+  "ex": "Fake entries age out."
+ },
+ {
+  "q": "Which of the following CIA elements does MAC flooding MOST threaten?",
+  "correct": [
+   "Confidentiality"
+  ],
+  "wrong": [
+   "Availability only",
+   "Integrity only",
+   "Accounting only"
+  ],
+  "ex": "Attackers can capture data not meant for them."
+ },
+ {
+  "q": "A port security violation occurs, and the admin wants the port to recover automatically after 5 minutes.\nWhich feature is BEST?",
+  "correct": [
+   "Auto recovery"
+  ],
+  "wrong": [
+   "Sticky MAC learning",
+   "DHCP snooping",
+   "STP PortFast"
+  ],
+  "ex": "Automatic recovery re-enables ports after a timer."
+ },
+ {
+  "q": "Which of the following is MOST likely logged when port security restrict mode is triggered?",
+  "correct": [
+   "Violation log"
+  ],
+  "wrong": [
+   "DNS NXDOMAIN replies",
+   "DHCP NAK messages",
+   "SNMP get requests"
+  ],
+  "ex": "Restrict logs and counts violations."
+ },
+ {
+  "q": "An engineer compares violation modes.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Shutdown disables port",
+   "Restrict logs violations"
+  ],
+  "wrong": [
+   "Protect logs violations",
+   "Restrict disables port",
+   "Shutdown ignores violations"
+  ],
+  "ex": "Know each mode's behavior."
+ },
+ {
+  "q": "A conference room port is shared by many visitors' laptops over time.\nWhich port security setting is MOST appropriate?",
+  "correct": [
+   "Aging with limit"
+  ],
+  "wrong": [
+   "Sticky MAC learning",
+   "No port security",
+   "Trunk mode on port"
+  ],
+  "ex": "Aging lets new devices connect while limiting count."
+ },
+ {
+  "q": "Which of the following statements BEST describes fail-open switch behavior during MAC flooding?",
+  "correct": [
+   "The switch floods frames out every port, behaving much like a hub."
+  ],
+  "wrong": [
+   "The switch blocks all of its ports until an admin intervenes.",
+   "The switch shuts down PoE power to every connected device.",
+   "The switch reboots and clears its configuration."
+  ],
+  "ex": "A full CAM table causes flooding."
+ },
+ {
+  "q": "A switch connected to a VoIP phone and PC needs port security.\nWhich maximum MAC setting is MOST appropriate?",
+  "correct": [
+   "2 or 3"
+  ],
+  "wrong": [
+   "1 MAC only",
+   "0 MACs",
+   "Unlimited MACs"
+  ],
+  "ex": "Phone and PC each need a MAC (phones may use more)."
+ },
+ {
+  "q": "Which of the following is MOST likely to detect MAC flooding?",
+  "correct": [
+   "IDS monitoring"
+  ],
+  "wrong": [
+   "A cable tester",
+   "A light meter",
+   "A Wi-Fi analyzer"
+  ],
+  "ex": "Monitoring sees abnormal MAC counts."
+ },
+ {
+  "q": "An analyst investigates possible MAC flooding.\nWhich evidence supports it? (Choose two.)",
+  "correct": [
+   "Full CAM table",
+   "Many MACs per port"
+  ],
+  "wrong": [
+   "Many DNS queries logged",
+   "Many DHCP NAK messages",
+   "Many TLS handshake errors"
+  ],
+  "ex": "Table exhaustion and port MAC counts are indicators."
+ },
+ {
+  "q": "Users report seeing other users' traffic in Wireshark on their own access ports.\nWhich attack is MOST likely?",
+  "correct": [
+   "MAC flooding"
+  ],
+  "wrong": [
+   "DNS spoofing",
+   "Phishing",
+   "SQL injection"
+  ],
+  "ex": "Unicast flooding exposes other traffic."
+ },
+ {
+  "q": "Which of the following describes 802.1X in relation to MAC flooding?",
+  "correct": [
+   "Authenticates ports"
+  ],
+  "wrong": [
+   "Floods MAC tables",
+   "Assigns DNS servers",
+   "Mirrors port traffic"
+  ],
+  "ex": "Only authenticated devices gain access."
+ },
+ {
+  "q": "An admin configures port security with \"maximum 1\" on a port connected to a hypervisor host with many VMs.\nWhich problem will MOST likely occur?",
+  "correct": [
+   "Port violations"
+  ],
+  "wrong": [
+   "Faster VMs",
+   "DNS errors",
+   "Better security only"
+  ],
+  "ex": "Each VM has its own MAC."
+ },
+ {
+  "q": "Which of the following is BEST to apply on unused switch ports?",
+  "correct": [
+   "Shut down"
+  ],
+  "wrong": [
+   "Trunk mode",
+   "No security",
+   "DTP desirable"
+  ],
+  "ex": "Disabled ports can't be used for attacks."
+ },
+ {
+  "q": "A student matches port security features.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Sticky – remembers",
+   "Maximum – limits"
+  ],
+  "wrong": [
+   "Sticky – floods frames",
+   "Maximum – disables STP",
+   "Protect – shuts the port"
+  ],
+  "ex": "Know port security components."
+ },
+ {
+  "q": "A switch port goes err-disabled every time a contractor connects.\nWhich is the BEST first step?",
+  "correct": [
+   "Check port log"
+  ],
+  "wrong": [
+   "Replace the switch",
+   "Change the DNS servers",
+   "Add a new SSID"
+  ],
+  "ex": "Logs show which MAC triggered the violation."
+ },
+ {
+  "q": "Which of the following statements BEST describes unknown unicast flooding?",
+  "correct": [
+   "A frame for an unknown destination MAC is sent out all ports in the VLAN."
+  ],
+  "wrong": [
+   "The switch drops every frame whose destination is unknown.",
+   "The switch routes unknown frames to the default gateway.",
+   "The switch encrypts unknown frames before sending them."
+  ],
+  "ex": "Unknown destinations are flooded within the VLAN."
+ },
+ {
+  "q": "A MAC flooding attack affects only hosts in VLAN 30.\nWhich explains the limited scope?",
+  "correct": [
+   "VLAN boundary"
+  ],
+  "wrong": [
+   "DNS isolation between VLANs",
+   "DHCP scope separation",
+   "NTP stratum levels"
+  ],
+  "ex": "Flooding occurs within the broadcast domain."
+ },
+ {
+  "q": "Which of the following is MOST effective for limiting damage from MAC flooding?",
+  "correct": [
+   "Smaller VLANs"
+  ],
+  "wrong": [
+   "One large VLAN",
+   "No VLANs",
+   "Trunk everything"
+  ],
+  "ex": "Segmentation limits exposure."
+ },
+ {
+  "q": "An engineer documents Layer 2 defenses.\nWhich address MAC flooding? (Choose two.)",
+  "correct": [
+   "Port security",
+   "NAC/802.1X"
+  ],
+  "wrong": [
+   "DNSSEC signing",
+   "NTP authentication",
+   "SPF email records"
+  ],
+  "ex": "Port-level controls defend against MAC flooding."
+ },
+ {
+  "q": "A hub is used instead of a switch in a lab.\nWhich statement is TRUE?",
+  "correct": [
+   "All traffic visible"
+  ],
+  "wrong": [
+   "Traffic is fully isolated",
+   "MAC flooding is needed first",
+   "VLANs are enforced"
+  ],
+  "ex": "Hubs repeat frames to all ports."
+ },
+ {
+  "q": "Which of the following describes a \"static secure MAC\"?",
+  "correct": [
+   "Manually set MAC"
+  ],
+  "wrong": [
+   "Learned and then forgotten",
+   "A random MAC address",
+   "The broadcast MAC"
+  ],
+  "ex": "Admins enter allowed MACs manually."
+ },
+ {
+  "q": "A kiosk must only work with one specific PC that never changes.\nWhich configuration is BEST?",
+  "correct": [
+   "Static secure MAC"
+  ],
+  "wrong": [
+   "No port security at all",
+   "Trunk mode on the port",
+   "DTP desirable mode"
+  ],
+  "ex": "Static MACs lock the port to one device."
+ },
+ {
+  "q": "Which of the following can bypass MAC-based port security?",
+  "correct": [
+   "MAC spoofing"
+  ],
+  "wrong": [
+   "Strong passwords",
+   "DNSSEC",
+   "TLS 1.3"
+  ],
+  "ex": "Attackers can clone an allowed MAC."
+ },
+ {
+  "q": "A security engineer strengthens port security against spoofing.\nWhich additions help? (Choose two.)",
+  "correct": [
+   "802.1X",
+   "NAC posture"
+  ],
+  "wrong": [
+   "MAC-only trust",
+   "DTP enabled",
+   "Open ports"
+  ],
+  "ex": "Authentication is stronger than MAC alone."
+ },
+ {
+  "q": "An attacker clones the MAC of an allowed printer to bypass port security.\nWhich control would BEST detect or prevent this?",
+  "correct": [
+   "802.1X/NAC"
+  ],
+  "wrong": [
+   "Sticky MAC",
+   "More VLANs",
+   "Longer leases"
+  ],
+  "ex": "MAC alone can be spoofed."
+ },
+ {
+  "q": "Which of the following is MOST likely the default MAC aging time on many switches?",
+  "correct": [
+   "300 seconds"
+  ],
+  "wrong": [
+   "30 seconds",
+   "3,600 seconds",
+   "86,400 seconds"
+  ],
+  "ex": "Many switches age entries after 5 minutes."
+ },
+ {
+  "q": "A switch was flooded, and the admin clears the MAC table manually.\nWhich command type would do this?",
+  "correct": [
+   "clear mac address-table"
+  ],
+  "wrong": [
+   "show ip interface",
+   "show vlan brief",
+   "show running-config"
+  ],
+  "ex": "Clearing removes dynamic entries."
+ },
+ {
+  "q": "Which of the following BEST describes the impact of MAC flooding on switch performance?",
+  "correct": [
+   "Flooded traffic adds load to every port and connected host in the VLAN."
+  ],
+  "wrong": [
+   "The switch forwards frames faster than before the attack.",
+   "The switch uses less CPU because the table is full.",
+   "The switch stops using its MAC table entirely and routes."
+  ],
+  "ex": "Flooding wastes bandwidth."
+ }
+]

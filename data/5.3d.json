@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following symptom is MOST typical of an incorrect default gateway?",
+  "correct": [
+   "Hosts can reach local devices but nothing on other subnets."
+  ],
+  "wrong": [
+   "Nothing works at all, including local file shares.",
+   "Only DNS name lookups fail for every destination.",
+   "Only the physical link light turns off on the PC."
+  ],
+  "ex": "Hosts reach the local subnet but can't leave it."
+ },
+ {
+  "q": "A PC with IP 192.168.10.25/24 has a default gateway of 192.168.20.1. It can ping local hosts but not the internet.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Gateway not on subnet"
+  ],
+  "wrong": [
+   "DHCP pool exhausted",
+   "Duplex mismatch on port",
+   "DNS server unreachable"
+  ],
+  "ex": "The gateway must be in the host's subnet."
+ },
+ {
+  "q": "Which of the following command BEST shows a Windows host's default gateway?",
+  "correct": [
+   "ipconfig"
+  ],
+  "wrong": [
+   "netstat -an",
+   "nslookup",
+   "arp -d"
+  ],
+  "ex": "ipconfig displays the gateway setting."
+ },
+ {
+  "q": "A user can ping 8.8.8.8 but can't browse by name.\nWhich is LEAST likely to be the problem?",
+  "correct": [
+   "Default gateway"
+  ],
+  "wrong": [
+   "DNS server setting",
+   "Proxy configuration",
+   "Browser settings"
+  ],
+  "ex": "Reaching 8.8.8.8 proves the gateway works."
+ },
+ {
+  "q": "A technician tests a gateway theory.\nWhich tests help? (Choose two.)",
+  "correct": [
+   "Ping gateway",
+   "Check ipconfig"
+  ],
+  "wrong": [
+   "Run a cable toner",
+   "Check the PoE budget",
+   "Check STP port roles"
+  ],
+  "ex": "Verify configuration and reachability."
+ },
+ {
+  "q": "Hosts on a VLAN receive gateway 10.1.1.254 from DHCP, but the router interface is 10.1.1.1.\nWhich is the BEST fix?",
+  "correct": [
+   "Fix option 3"
+  ],
+  "wrong": [
+   "Change the DNS servers",
+   "Expand the DHCP pool",
+   "Disable DHCP snooping"
+  ],
+  "ex": "The DHCP router option is wrong."
+ },
+ {
+  "q": "Which of the following DHCP option delivers the default gateway?",
+  "correct": [
+   "Option 3"
+  ],
+  "wrong": [
+   "Option 6",
+   "Option 15",
+   "Option 51"
+  ],
+  "ex": "Option 3 is the router."
+ },
+ {
+  "q": "A statically configured server has no default gateway set.\nWhich symptom is MOST likely?",
+  "correct": [
+   "The server can reach local hosts but not anything on remote networks."
+  ],
+  "wrong": [
+   "The server can't reach any local hosts on its subnet.",
+   "The server loses its link light every few minutes.",
+   "The server's DNS queries succeed, but its pings fail."
+  ],
+  "ex": "Without a gateway, off-subnet traffic has nowhere to go."
+ },
+ {
+  "q": "Which of the following BEST describes the default gateway's role?",
+  "correct": [
+   "Path off local subnet"
+  ],
+  "wrong": [
+   "Resolves hostnames",
+   "Assigns addresses",
+   "Bridges VLANs at Layer 2"
+  ],
+  "ex": "The gateway routes traffic to other networks."
+ },
+ {
+  "q": "An analyst reviews why only one user can't reach the internet.\nWhich settings should be compared with a working PC? (Choose two.)",
+  "correct": [
+   "Default gateway",
+   "Subnet mask"
+  ],
+  "wrong": [
+   "NIC driver version",
+   "DNS suffix order",
+   "Proxy exceptions list"
+  ],
+  "ex": "Compare IP configuration."
+ },
+ {
+  "q": "After replacing the core router, hosts still point to the old router's IP, which is now unused.\nWhich is the BEST fix?",
+  "correct": [
+   "Update the gateway address in DHCP and static configs to the new router."
+  ],
+  "wrong": [
+   "Disable DHCP on the new router and reboot every host.",
+   "Replace the core switch so it learns the new router.",
+   "Change every host's DNS server to the new router."
+  ],
+  "ex": "The gateway address must match the new router."
+ },
+ {
+  "q": "Which of the following describes FHRP's effect on gateway reliability?",
+  "correct": [
+   "Survives failure"
+  ],
+  "wrong": [
+   "Changes per host",
+   "Not needed",
+   "Slower failover"
+  ],
+  "ex": "A virtual IP stays available if one router fails."
+ },
+ {
+  "q": "The single gateway router fails, and all hosts lose off-subnet access.\nWhich is the BEST long-term fix?",
+  "correct": [
+   "Implement VRRP/HSRP"
+  ],
+  "wrong": [
+   "Static ARP on hosts",
+   "Longer DHCP leases",
+   "Bigger subnets"
+  ],
+  "ex": "First hop redundancy provides a backup gateway."
+ },
+ {
+  "q": "Which of the following tool shows whether a host's first hop is the expected gateway?",
+  "correct": [
+   "traceroute"
+  ],
+  "wrong": [
+   "nslookup",
+   "ipconfig /flushdns",
+   "arp -d"
+  ],
+  "ex": "The first traceroute hop is the gateway."
+ },
+ {
+  "q": "Traceroute shows the first hop as 192.168.1.1, but the company gateway is 10.0.0.1.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The host is configured with the wrong default gateway, such as an old router address."
+  ],
+  "wrong": [
+   "A spanning tree loop is redirecting traffic to 192.168.1.1.",
+   "The DNS server is returning the wrong address for the gateway.",
+   "The ISP has changed the company's public IP range."
+  ],
+  "ex": "An unexpected first hop suggests misconfiguration or a rogue server."
+ },
+ {
+  "q": "A technician fixes a host with the wrong gateway.\nWhich steps are BEST? (Choose two.)",
+  "correct": [
+   "Correct it",
+   "Verify access"
+  ],
+  "wrong": [
+   "Disable the NIC",
+   "Change DNS servers only",
+   "Replace the access switch"
+  ],
+  "ex": "Fix and verify."
+ },
+ {
+  "q": "Which of the following is MOST likely the cause when hosts on a new VLAN have no gateway reachable?",
+  "correct": [
+   "No SVI"
+  ],
+  "wrong": [
+   "DNS zone missing",
+   "DHCP lease time too long",
+   "PoE budget exceeded"
+  ],
+  "ex": "No routed interface exists for the VLAN."
+ },
+ {
+  "q": "A new VLAN 50 is created, and hosts get DHCP but can't reach their gateway 10.50.0.1.\nWhich is the MOST likely cause?",
+  "correct": [
+   "No SVI for VLAN"
+  ],
+  "wrong": [
+   "DNS is misconfigured",
+   "The pool is exhausted",
+   "The STP root moved"
+  ],
+  "ex": "The gateway IP must exist on a router/L3 switch."
+ },
+ {
+  "q": "Which of the following describes \"IP default-gateway\" on a Layer 2 switch?",
+  "correct": [
+   "Mgmt off-subnet"
+  ],
+  "wrong": [
+   "Routes all user traffic",
+   "Assigns IP addresses",
+   "Provides DNS service"
+  ],
+  "ex": "It lets the switch's management reach other subnets."
+ },
+ {
+  "q": "An admin can manage a switch from the same subnet but not from the IT office on another subnet.\nWhich is the MOST likely cause?",
+  "correct": [
+   "No switch gateway"
+  ],
+  "wrong": [
+   "The PoE budget",
+   "STP blocking the port",
+   "A bad patch cable"
+  ],
+  "ex": "The switch can't reply to remote subnets."
+ },
+ {
+  "q": "Which of the following BEST describes a gateway on a different VLAN than the host?",
+  "correct": [
+   "Unreachable directly"
+  ],
+  "wrong": [
+   "Always reachable",
+   "Faster routing",
+   "DNS is required"
+  ],
+  "ex": "The gateway must be on the host's local segment."
+ },
+ {
+  "q": "A student lists gateway issue causes.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "Static typo",
+   "Wrong option 3"
+  ],
+  "wrong": [
+   "Wrong DNS suffix",
+   "Bad patch cable",
+   "Failed switch fan"
+  ],
+  "ex": "Misconfiguration is the common cause."
+ },
+ {
+  "q": "A laptop works at home but not in the office, where it has a static IP and gateway from home.\nWhich is the BEST fix?",
+  "correct": [
+   "Use DHCP"
+  ],
+  "wrong": [
+   "Change the DNS server",
+   "Replace the NIC",
+   "Disable Wi-Fi"
+  ],
+  "ex": "The static home settings don't match the office."
+ },
+ {
+  "q": "Which of the following describes proxy ARP's effect when a gateway is wrong?",
+  "correct": [
+   "Masks errors"
+  ],
+  "wrong": [
+   "Always breaks routing",
+   "Assigns a new gateway",
+   "Encrypts the traffic"
+  ],
+  "ex": "Proxy ARP may let traffic work despite bad settings."
+ },
+ {
+  "q": "A host shows gateway 0.0.0.0 after DHCP.\nWhich is the MOST likely cause?",
+  "correct": [
+   "No option 3"
+  ],
+  "wrong": [
+   "A DNS failure",
+   "A spanning tree loop",
+   "A PoE budget issue"
+  ],
+  "ex": "The server didn't provide a router option."
+ },
+ {
+  "q": "Which of the following BEST verifies that a gateway is reachable at Layer 2?",
+  "correct": [
+   "ARP entry for gateway"
+  ],
+  "wrong": [
+   "DNS record for gateway",
+   "DHCP option 6",
+   "SSID visible"
+  ],
+  "ex": "A valid ARP entry shows the gateway responded."
+ },
+ {
+  "q": "\"arp -a\" shows the gateway IP with an \"incomplete\" entry.\nWhich is the MOST likely cause?",
+  "correct": [
+   "No ARP reply"
+  ],
+  "wrong": [
+   "A DNS timeout",
+   "The pool is exhausted",
+   "The STP root moved"
+  ],
+  "ex": "No ARP reply from the gateway."
+ },
+ {
+  "q": "An engineer troubleshoots a gateway reachability issue.\nWhich layers should be checked? (Choose two.)",
+  "correct": [
+   "Layer 2",
+   "Layer 3"
+  ],
+  "wrong": [
+   "Layer 7 browser cache",
+   "Layer 6 encoding",
+   "Layer 5 sessions"
+  ],
+  "ex": "Gateway issues involve L2 and L3."
+ },
+ {
+  "q": "Which of the following is MOST likely when a host's gateway is set to its own IP?",
+  "correct": [
+   "No remote access"
+  ],
+  "wrong": [
+   "Faster network access",
+   "Better DNS resolution",
+   "More available bandwidth"
+  ],
+  "ex": "The host can't route to itself."
+ },
+ {
+  "q": "Two hosts on the same subnet have different gateway addresses; one works, one doesn't.\nWhich is the BEST next step?",
+  "correct": [
+   "Fix that host"
+  ],
+  "wrong": [
+   "Replace both NICs",
+   "Reboot the core router",
+   "Change the VLAN"
+  ],
+  "ex": "Align the misconfigured host."
+ },
+ {
+  "q": "Which of the following IPv6 mechanism typically provides the default gateway?",
+  "correct": [
+   "Router Advert"
+  ],
+  "wrong": [
+   "DHCP option 3",
+   "An ARP reply",
+   "A DNS AAAA record"
+  ],
+  "ex": "RAs advertise the default router."
+ },
+ {
+  "q": "IPv6 hosts have global addresses but no default route.\nWhich is the MOST likely cause?",
+  "correct": [
+   "RAs not received"
+  ],
+  "wrong": [
+   "ARP disabled",
+   "DNS AAAA missing",
+   "STP blocking"
+  ],
+  "ex": "Hosts learn the default router from RAs."
+ },
+ {
+  "q": "A technician compares IPv4 and IPv6 gateway sources.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "IPv4: DHCP",
+   "IPv6: RA"
+  ],
+  "wrong": [
+   "IPv6 via DHCP option 3",
+   "IPv4 via RA messages",
+   "Both via DNS records"
+  ],
+  "ex": "Different mechanisms provide gateways."
+ },
+ {
+  "q": "Which of the following BEST describes a \"black hole\" caused by wrong gateway?",
+  "correct": [
+   "Silent loss"
+  ],
+  "wrong": [
+   "Traffic gets encrypted",
+   "Traffic gets duplicated",
+   "Traffic arrives faster"
+  ],
+  "ex": "Packets go nowhere useful."
+ },
+ {
+  "q": "A gateway exists and responds to ping, but it has no route to the destination network.\nWhich symptom results?",
+  "correct": [
+   "Hosts receive destination unreachable errors for that remote network."
+  ],
+  "wrong": [
+   "Packets are delivered faster through the gateway.",
+   "The host loses its link light while sending packets.",
+   "The gateway forwards packets to every port as broadcasts."
+  ],
+  "ex": "The gateway drops or rejects the traffic."
+ },
+ {
+  "q": "Which of the following ICMP message may a gateway send when it lacks a route?",
+  "correct": [
+   "Destination unreachable"
+  ],
+  "wrong": [
+   "Echo reply",
+   "Source quench",
+   "Router advertisement"
+  ],
+  "ex": "Routers report unreachable networks."
+ },
+ {
+  "q": "A host receives ICMP redirects pointing to a different router on the same subnet.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Better next hop"
+  ],
+  "wrong": [
+   "A DNS failure",
+   "A spanning tree loop",
+   "A duplex mismatch"
+  ],
+  "ex": "Routers redirect hosts to a better next hop."
+ },
+ {
+  "q": "A manager asks how to prevent gateway misconfiguration.\nWhich practices help? (Choose two.)",
+  "correct": [
+   "Use DHCP for clients",
+   "Document gateway IPs"
+  ],
+  "wrong": [
+   "Manual configs everywhere",
+   "Random gateway addresses",
+   "No documentation"
+  ],
+  "ex": "Centralized assignment and documentation reduce errors."
+ },
+ {
+  "q": "Which of the following BEST describes the typical gateway address convention?",
+  "correct": [
+   "First/last usable"
+  ],
+  "wrong": [
+   "The network address",
+   "The broadcast address",
+   "A random host IP"
+  ],
+  "ex": "Consistent conventions simplify configuration."
+ },
+ {
+  "q": "A technician sets a host's gateway to 192.168.5.0 on a 192.168.5.0/24 network.\nWhich problem exists?",
+  "correct": [
+   "Network address used"
+  ],
+  "wrong": [
+   "Correct configuration",
+   "Broadcast address used",
+   "DNS address used"
+  ],
+  "ex": "The network address can't be a gateway."
+ },
+ {
+  "q": "Which of the following is MOST likely the result of a gateway set to the subnet's broadcast address?",
+  "correct": [
+   "Invalid gateway"
+  ],
+  "wrong": [
+   "Faster routing",
+   "Valid configuration",
+   "DNS improvement"
+  ],
+  "ex": "Broadcast addresses aren't valid hosts."
+ },
+ {
+  "q": "A remote office's users can reach HQ over VPN but not the internet; split tunneling is enabled.\nWhich should be checked?",
+  "correct": [
+   "Check the remote office's local gateway and its default route to the internet."
+  ],
+  "wrong": [
+   "Check the HQ DNS servers for the remote office's records.",
+   "Check the HQ firewall rules for the remote office's VPN.",
+   "Check the patch cables on every user's PC at the remote office."
+  ],
+  "ex": "With split tunnel, internet uses the local gateway."
+ },
+ {
+  "q": "A student lists symptoms of a wrong gateway.\nWhich are typical? (Choose two.)",
+  "correct": [
+   "Local pings work",
+   "No internet"
+  ],
+  "wrong": [
+   "No link light",
+   "CRC errors on port",
+   "PoE power denied"
+  ],
+  "ex": "Local works; remote fails."
+ },
+ {
+  "q": "Which of the following BEST summarizes incorrect default gateway issues?",
+  "correct": [
+   "Remote fails"
+  ],
+  "wrong": [
+   "Local traffic fails",
+   "The physical link fails",
+   "DNS always fails"
+  ],
+  "ex": "The host can't route beyond its subnet."
+ },
+ {
+  "q": "A server's gateway was changed to a firewall IP, and inbound users can reach it, but replies go nowhere.\nWhich is the MOST likely cause?",
+  "correct": [
+   "No return path"
+  ],
+  "wrong": [
+   "A DNS failure",
+   "A bad patch cable",
+   "A duplex mismatch"
+  ],
+  "ex": "The new gateway must route replies correctly."
+ },
+ {
+  "q": "Which of the following is MOST likely when the gateway is correct but subnet mask is wrong?",
+  "correct": [
+   "Some unreachable"
+  ],
+  "wrong": [
+   "No effect at all",
+   "Faster routing",
+   "DNS stops working"
+  ],
+  "ex": "Mask errors misclassify local/remote hosts (covered in 5.3f)."
+ },
+ {
+  "q": "A technician changes the gateway and immediately confirms traceroute to the internet succeeds.\nWhich step is this?",
+  "correct": [
+   "Verification"
+  ],
+  "wrong": [
+   "Identification",
+   "Theory",
+   "Documentation"
+  ],
+  "ex": "Confirm the fix works."
+ },
+ {
+  "q": "An admin automates gateway checks.\nWhich monitoring tests help? (Choose two.)",
+  "correct": [
+   "Ping gateway",
+   "Track FHRP"
+  ],
+  "wrong": [
+   "Check the fan speed",
+   "Check the SSID list",
+   "Check port duplex"
+  ],
+  "ex": "Monitor gateway availability."
+ },
+ {
+  "q": "Which of the following setting must match between DHCP scope and router interface?",
+  "correct": [
+   "Gateway, mask"
+  ],
+  "wrong": [
+   "SSID and VLAN name",
+   "DNS TTL and lease time",
+   "PoE class and mask"
+  ],
+  "ex": "The scope's router option must be the interface IP."
+ },
+ {
+  "q": "Which of the following BEST describes the first troubleshooting step when only off-subnet access fails?",
+  "correct": [
+   "Check the host's default gateway setting before replacing hardware."
+  ],
+  "wrong": [
+   "Replace the cable between the PC and the wall jack.",
+   "Reinstall the operating system on the affected PC.",
+   "Swap the switch for a new one with more ports."
+  ],
+  "ex": "Off-subnet failures point to the gateway."
+ }
+]

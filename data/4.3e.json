@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes a trusted zone?",
+  "correct": [
+   "Internal network"
+  ],
+  "wrong": [
+   "Public internet",
+   "Guest Wi-Fi",
+   "Partner network"
+  ],
+  "ex": "Trusted zones contain the organization's managed systems."
+ },
+ {
+  "q": "Which of the following BEST describes an untrusted zone?",
+  "correct": [
+   "Public internet"
+  ],
+  "wrong": [
+   "Internal server VLAN",
+   "Management network",
+   "Data center core"
+  ],
+  "ex": "The internet is outside organizational control."
+ },
+ {
+  "q": "Which of the following BEST describes a screened subnet?",
+  "correct": [
+   "Public-service buffer"
+  ],
+  "wrong": [
+   "The internal user VLAN",
+   "A management-only VLAN",
+   "An air-gapped network"
+  ],
+  "ex": "A screened subnet (DMZ) hosts internet-facing servers between zones."
+ },
+ {
+  "q": "A company hosts a public web server and wants to keep internet users out of the internal network.\nWhere should the web server be placed?",
+  "correct": [
+   "Screened subnet"
+  ],
+  "wrong": [
+   "Internal user VLAN",
+   "Management VLAN",
+   "Database VLAN"
+  ],
+  "ex": "Public services belong in the DMZ."
+ },
+ {
+  "q": "A student lists screened subnet services.\nWhich are typical? (Choose two.)",
+  "correct": [
+   "Public web server",
+   "Mail relay"
+  ],
+  "wrong": [
+   "Domain controller",
+   "HR database",
+   "Payroll server"
+  ],
+  "ex": "Internet-facing services go in the DMZ."
+ },
+ {
+  "q": "Which of the following is an older name for a screened subnet?",
+  "correct": [
+   "DMZ"
+  ],
+  "wrong": [
+   "VLAN 1",
+   "SAN",
+   "WLAN"
+  ],
+  "ex": "Demilitarized zone is the traditional term."
+ },
+ {
+  "q": "A firewall rule allows internet traffic to the DMZ web server on TCP 443 only.\nWhich principle does this demonstrate?",
+  "correct": [
+   "Least privilege, because only the single required port is opened to the server."
+  ],
+  "wrong": [
+   "Implicit allow, because the rule permits traffic from any internet host.",
+   "Defense in depth, because the server sits behind several firewalls.",
+   "Separation of duties, because the web team manages the server."
+  ],
+  "ex": "Only necessary traffic is permitted."
+ },
+ {
+  "q": "Which of the following traffic flow is MOST restricted in a typical design?",
+  "correct": [
+   "DMZ to internal"
+  ],
+  "wrong": [
+   "Internal to DMZ",
+   "Internal to internet",
+   "Admin to DMZ"
+  ],
+  "ex": "Compromised DMZ hosts shouldn't reach internal systems freely."
+ },
+ {
+  "q": "The DMZ web server is compromised, but the attacker can't reach internal databases.\nWhich design element prevented this?",
+  "correct": [
+   "A firewall between the DMZ and the internal network blocked the attacker."
+  ],
+  "wrong": [
+   "The web server's antivirus quarantined the attacker's tools.",
+   "The DNS server refused to resolve any internal host names.",
+   "The switch's spanning tree blocked the attacker's port."
+  ],
+  "ex": "Zone separation limits lateral movement."
+ },
+ {
+  "q": "Which of the following describes a \"three-legged\" firewall?",
+  "correct": [
+   "Inside, outside, and DMZ"
+  ],
+  "wrong": [
+   "Three separate ISP links",
+   "Three VLANs, one switch",
+   "Three routers in series"
+  ],
+  "ex": "One firewall with interfaces for each zone."
+ },
+ {
+  "q": "Which of the following describes a \"back-to-back\" (dual) firewall DMZ?",
+  "correct": [
+   "DMZ between firewalls"
+  ],
+  "wrong": [
+   "Two DMZs on one switch",
+   "No firewall at all",
+   "A firewall on each PC"
+  ],
+  "ex": "An outer and inner firewall sandwich the DMZ."
+ },
+ {
+  "q": "A network architect compares DMZ designs.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Dual firewalls add depth",
+   "Three-legged uses one firewall"
+  ],
+  "wrong": [
+   "Three-legged needs no rules",
+   "Dual firewalls share one ruleset",
+   "DMZ hosts are fully trusted"
+  ],
+  "ex": "Both designs separate zones; dual adds layers."
+ },
+ {
+  "q": "A database used by the public website contains customer records.\nWhere should the database BEST be placed?",
+  "correct": [
+   "In the internal zone, reachable from the DMZ web server only on its database port."
+  ],
+  "wrong": [
+   "In the DMZ next to the web server for faster queries.",
+   "On the public internet so customers can query it directly.",
+   "On the guest Wi-Fi network so it stays isolated from staff."
+  ],
+  "ex": "Sensitive data should stay deeper inside."
+ },
+ {
+  "q": "Which of the following BEST describes zone-based firewall policy?",
+  "correct": [
+   "Rules between zones"
+  ],
+  "wrong": [
+   "Rules per cable",
+   "Rules per SSID name",
+   "No rules at all"
+  ],
+  "ex": "Policies define what flows between zones."
+ },
+ {
+  "q": "A firewall admin assigns interfaces to \"inside,\" \"outside,\" and \"dmz,\" then writes rules between them.\nWhich approach is this?",
+  "correct": [
+   "Zone-based firewall"
+  ],
+  "wrong": [
+   "Switch port security",
+   "MAC address filtering",
+   "DHCP snooping"
+  ],
+  "ex": "Zones group interfaces with shared trust."
+ },
+ {
+  "q": "Which of the following security level is typically assigned to the inside interface?",
+  "correct": [
+   "Highest"
+  ],
+  "wrong": [
+   "Lowest",
+   "Same as outside",
+   "Zero always"
+  ],
+  "ex": "Inside is most trusted."
+ },
+ {
+  "q": "Which of the following security level is typically assigned to the outside interface?",
+  "correct": [
+   "Lowest"
+  ],
+  "wrong": [
+   "Highest",
+   "Same as inside",
+   "Medium only"
+  ],
+  "ex": "The internet-facing interface is least trusted."
+ },
+ {
+  "q": "An engineer designs zones.\nWhich zones are common? (Choose two.)",
+  "correct": [
+   "Guest zone",
+   "Management zone"
+  ],
+  "wrong": [
+   "Unfiltered zone with admins",
+   "Merged everything zone",
+   "No-zone network"
+  ],
+  "ex": "Separate guests and management from users."
+ },
+ {
+  "q": "Guests on Wi-Fi should reach the internet but not internal resources or the DMZ admin interfaces.\nWhich design is BEST?",
+  "correct": [
+   "Put guests in an internet-only zone that is blocked from internal networks."
+  ],
+  "wrong": [
+   "Put guests in the trusted zone and ask them to behave.",
+   "Put guests in the DMZ with the public web servers.",
+   "Give guests the employee Wi-Fi password for the visit."
+  ],
+  "ex": "Isolate guests with internet-only access."
+ },
+ {
+  "q": "Which of the following BEST describes \"defense in depth\" relative to zones?",
+  "correct": [
+   "Layered controls"
+  ],
+  "wrong": [
+   "Single perimeter only",
+   "No internal controls",
+   "Open internal network"
+  ],
+  "ex": "Layers protect even if one fails."
+ },
+ {
+  "q": "A company has a strong perimeter firewall but a flat internal network.\nWhich risk remains?",
+  "correct": [
+   "An attacker who gets inside can move laterally to any internal host."
+  ],
+  "wrong": [
+   "Users will have no internet access through the perimeter firewall.",
+   "The perimeter firewall will block all outbound DNS traffic.",
+   "Internal switches will stop forwarding traffic between VLANs."
+  ],
+  "ex": "Internal segmentation is needed too."
+ },
+ {
+  "q": "Which of the following describes \"zero trust\" compared with traditional trusted zones?",
+  "correct": [
+   "Never trust by location"
+  ],
+  "wrong": [
+   "Trust all inside traffic",
+   "Trust all outside traffic",
+   "No authentication"
+  ],
+  "ex": "Zero trust verifies every request."
+ },
+ {
+  "q": "An organization stops granting access simply because a device is on the internal network.\nWhich model is being adopted?",
+  "correct": [
+   "Zero trust"
+  ],
+  "wrong": [
+   "Flat network",
+   "Implicit trust",
+   "Open access"
+  ],
+  "ex": "Location no longer implies trust."
+ },
+ {
+  "q": "A security team places a reverse proxy in the screened subnet.\nWhich benefits result? (Choose two.)",
+  "correct": [
+   "Hides internal servers",
+   "Central TLS termination"
+  ],
+  "wrong": [
+   "Removes need for firewall",
+   "Opens all ports",
+   "Exposes databases"
+  ],
+  "ex": "Reverse proxies shield backend servers."
+ },
+ {
+  "q": "Which of the following is MOST likely in an extranet zone?",
+  "correct": [
+   "Partner-facing services"
+  ],
+  "wrong": [
+   "Public anonymous website",
+   "Internal HR files",
+   "Admin consoles"
+  ],
+  "ex": "Extranets serve authenticated business partners."
+ },
+ {
+  "q": "Suppliers need access to an inventory portal, but not to internal systems.\nWhich zone is MOST appropriate?",
+  "correct": [
+   "Extranet zone"
+  ],
+  "wrong": [
+   "Internal user VLAN",
+   "Management zone",
+   "Core server VLAN"
+  ],
+  "ex": "Partner services belong in a controlled extranet."
+ },
+ {
+  "q": "Which of the following BEST describes \"north-south\" traffic?",
+  "correct": [
+   "In/out of data center"
+  ],
+  "wrong": [
+   "Server to server inside",
+   "Switch to switch",
+   "AP to AP"
+  ],
+  "ex": "North-south crosses the perimeter."
+ },
+ {
+  "q": "A firewall inspects only traffic entering and leaving the data center, not between servers.\nWhich traffic is NOT inspected?",
+  "correct": [
+   "East-west"
+  ],
+  "wrong": [
+   "North-south",
+   "Internet inbound",
+   "Internet outbound"
+  ],
+  "ex": "Lateral server traffic bypasses perimeter inspection."
+ },
+ {
+  "q": "Which of the following describes a \"screened host\" design?",
+  "correct": [
+   "A bastion host protected by a screening router that filters its traffic."
+  ],
+  "wrong": [
+   "A host that sits directly on the internet with no firewall.",
+   "A host placed in the management zone for administrators only.",
+   "A host on the guest Wi-Fi network with client isolation enabled."
+  ],
+  "ex": "A filtering router protects a hardened host."
+ },
+ {
+  "q": "An auditor reviews DMZ rules.\nWhich findings are problems? (Choose two.)",
+  "correct": [
+   "DMZ to internal any-any",
+   "Internet to DB port open"
+  ],
+  "wrong": [
+   "Internet to web 443 only",
+   "DMZ logging enabled",
+   "Admin via jump host"
+  ],
+  "ex": "Overly permissive rules defeat the DMZ."
+ },
+ {
+  "q": "A firewall allows the DMZ web server to initiate connections to any internal host.\nWhich is the BEST fix?",
+  "correct": [
+   "Allow only needed"
+  ],
+  "wrong": [
+   "Keep the existing rule",
+   "Add more DMZ servers",
+   "Disable firewall logging"
+  ],
+  "ex": "Restrict DMZ-to-internal flows."
+ },
+ {
+  "q": "Which of the following describes NAT's role at the trusted/untrusted boundary?",
+  "correct": [
+   "Hides addresses"
+  ],
+  "wrong": [
+   "Encrypts traffic",
+   "Signs DNS",
+   "Assigns VLANs"
+  ],
+  "ex": "NAT translates private addresses for internet use."
+ },
+ {
+  "q": "A public web server in the DMZ uses a private IP, and internet users reach it via the firewall's public IP.\nWhich feature is used?",
+  "correct": [
+   "Static NAT"
+  ],
+  "wrong": [
+   "DHCP relay agent",
+   "VLAN hopping",
+   "Spanning tree"
+  ],
+  "ex": "Inbound NAT maps public to private addresses."
+ },
+ {
+  "q": "Which of the following zone should management interfaces of firewalls be reachable from?",
+  "correct": [
+   "Management zone"
+  ],
+  "wrong": [
+   "The public internet",
+   "The guest Wi-Fi",
+   "The DMZ public side"
+  ],
+  "ex": "Admin access should be isolated."
+ },
+ {
+  "q": "A network team defines zone trust levels.\nWhich orderings are CORRECT? (Choose two.)",
+  "correct": [
+   "Inside > DMZ",
+   "DMZ > Internet"
+  ],
+  "wrong": [
+   "Internet > Inside",
+   "Guest > Inside",
+   "DMZ > Inside"
+  ],
+  "ex": "Trust decreases toward the internet."
+ },
+ {
+  "q": "A VPN user connects remotely and is placed directly into the trusted server zone with full access.\nWhich is the BEST improvement?",
+  "correct": [
+   "VPN zone, filtered"
+  ],
+  "wrong": [
+   "Keep full access for VPN",
+   "Remove VPN authentication",
+   "Use an any-any rule"
+  ],
+  "ex": "Remote users should be filtered like any other zone."
+ },
+ {
+  "q": "Which of the following describes a \"honeynet\" placement relative to zones?",
+  "correct": [
+   "Isolated decoy zone"
+  ],
+  "wrong": [
+   "Inside trusted zone with data",
+   "On management network",
+   "On payroll VLAN"
+  ],
+  "ex": "Decoys are isolated to prevent pivoting."
+ },
+ {
+  "q": "An organization uses separate firewalls between user, server, and OT zones.\nWhich concept is demonstrated?",
+  "correct": [
+   "Defense in depth"
+  ],
+  "wrong": [
+   "A flat network design",
+   "Implicit trust inside",
+   "A single perimeter only"
+  ],
+  "ex": "Multiple zones with controls between them."
+ },
+ {
+  "q": "Which of the following is MOST likely the default policy between untrusted and trusted zones?",
+  "correct": [
+   "Deny inbound"
+  ],
+  "wrong": [
+   "Allow inbound",
+   "Allow everything",
+   "Log only"
+  ],
+  "ex": "Inbound from untrusted is denied unless permitted."
+ },
+ {
+  "q": "A cloud VPC has public subnets with load balancers and private subnets with app servers.\nWhich on-premises concept does the public subnet resemble?",
+  "correct": [
+   "Screened subnet"
+  ],
+  "wrong": [
+   "Management VLAN",
+   "Air gap",
+   "Native VLAN"
+  ],
+  "ex": "Public subnets act like a DMZ."
+ },
+ {
+  "q": "A cloud architect secures VPC zones.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Security groups",
+   "Network ACLs"
+  ],
+  "wrong": [
+   "Public IPs on all VMs",
+   "Open 0.0.0.0/0 SSH",
+   "No logging"
+  ],
+  "ex": "Cloud-native filters enforce zone boundaries."
+ },
+ {
+  "q": "Which of the following BEST describes \"trust boundary\"?",
+  "correct": [
+   "Trust change point"
+  ],
+  "wrong": [
+   "A cable termination point",
+   "A rack unit boundary",
+   "A Wi-Fi channel edge"
+  ],
+  "ex": "Controls are applied where trust changes."
+ },
+ {
+  "q": "A company places its email gateway in the DMZ and internal mail servers inside.\nWhich benefit does this provide?",
+  "correct": [
+   "Mail inspected first"
+  ],
+  "wrong": [
+   "Internal servers exposed",
+   "No mail filtering at all",
+   "Faster DNS lookups"
+  ],
+  "ex": "The gateway filters before mail reaches inside."
+ },
+ {
+  "q": "Which of the following describes an \"inside-out\" connection?",
+  "correct": [
+   "From trusted side"
+  ],
+  "wrong": [
+   "Initiated from the internet",
+   "Initiated by DMZ to inside",
+   "Never allowed at all"
+  ],
+  "ex": "Outbound from inside is typically permitted statefully."
+ },
+ {
+  "q": "Internal users can browse the internet, but internet hosts can't initiate connections to users.\nWhich firewall behavior enables this?",
+  "correct": [
+   "The stateful firewall allows return traffic for sessions started from inside."
+  ],
+  "wrong": [
+   "The firewall allows all inbound traffic from any internet host.",
+   "The NAT device blocks every outbound connection from users.",
+   "The DMZ forwards all internet traffic to internal users."
+  ],
+  "ex": "Return traffic is allowed for inside-initiated sessions."
+ },
+ {
+  "q": "A student explains zones.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "DMZ is public-facing",
+   "Internet untrusted"
+  ],
+  "wrong": [
+   "DMZ is the most trusted",
+   "Internal has no controls",
+   "Guests are fully trusted"
+  ],
+  "ex": "Know zone purposes."
+ },
+ {
+  "q": "Which of the following BEST describes \"air-gapped zone\"?",
+  "correct": [
+   "Physically isolated"
+  ],
+  "wrong": [
+   "Connected via a VPN",
+   "Placed in the DMZ",
+   "Placed on guest Wi-Fi"
+  ],
+  "ex": "No network connection to other zones."
+ },
+ {
+  "q": "A web application firewall (WAF) is placed in front of DMZ web servers.\nWhich threats does it BEST mitigate?",
+  "correct": [
+   "Web app attacks"
+  ],
+  "wrong": [
+   "Physical device theft",
+   "Building power outages",
+   "Copper cable faults"
+  ],
+  "ex": "WAFs filter HTTP-layer attacks like SQL injection."
+ },
+ {
+  "q": "Which of the following BEST describes \"untrusted\" network handling?",
+  "correct": [
+   "Assume hostile"
+  ],
+  "wrong": [
+   "Trust it by default",
+   "No logging needed",
+   "Allow all inbound"
+  ],
+  "ex": "Treat untrusted traffic as potentially malicious."
+ },
+ {
+  "q": "Which of the following BEST summarizes security zones?",
+  "correct": [
+   "Trust-based groups"
+  ],
+  "wrong": [
+   "Group by cable color",
+   "Merge into one network",
+   "Remove the firewalls"
+  ],
+  "ex": "Zones organize trust and enforcement."
+ }
+]

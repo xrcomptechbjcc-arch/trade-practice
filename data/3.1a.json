@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following diagrams shows the actual location of devices, cables, and closets in a building?",
+  "correct": [
+   "A physical diagram"
+  ],
+  "wrong": [
+   "A logical diagram",
+   "An IPAM report",
+   "An SLA"
+  ],
+  "ex": "Physical diagrams show real-world placement and cabling."
+ },
+ {
+  "q": "Which of the following diagrams shows IP subnets, VLANs, and routing relationships?",
+  "correct": [
+   "A logical diagram"
+  ],
+  "wrong": [
+   "A floor plan",
+   "A rack elevation",
+   "A heat map"
+  ],
+  "ex": "Logical diagrams show how data flows, not where devices sit."
+ },
+ {
+  "q": "A technician must find which wall jack in room 214 connects to which patch panel port.\nWhich documentation is BEST?",
+  "correct": [
+   "A cable map"
+  ],
+  "wrong": [
+   "A logical diagram",
+   "An IPAM report",
+   "A heat map"
+  ],
+  "ex": "Cable maps trace jacks to panel ports."
+ },
+ {
+  "q": "A network engineer needs to see which VLANs exist on each switch and how routers connect the subnets.\nWhich documentation is BEST?",
+  "correct": [
+   "A logical diagram"
+  ],
+  "wrong": [
+   "A floor plan",
+   "A rack diagram",
+   "A heat map"
+  ],
+  "ex": "Logical diagrams show VLANs and routing."
+ },
+ {
+  "q": "Which of the following shows the position of each device in a rack by rack unit?",
+  "correct": [
+   "A rack diagram"
+  ],
+  "wrong": [
+   "A logical diagram",
+   "An IPAM report",
+   "A heat map"
+  ],
+  "ex": "Rack (elevation) diagrams show U positions."
+ },
+ {
+  "q": "A technician documents a new IDF.\nWhich documents are physical? (Choose two.)",
+  "correct": [
+   "Rack diagram",
+   "Cable map"
+  ],
+  "wrong": [
+   "Layer 3 routing diagram",
+   "VLAN logical diagram",
+   "IP subnet allocation plan"
+  ],
+  "ex": "Rack and cable maps describe physical layout."
+ },
+ {
+  "q": "Which of the following does a Layer 1 network diagram show?",
+  "correct": [
+   "Cabling and media"
+  ],
+  "wrong": [
+   "IP subnets and routing",
+   "VLAN membership",
+   "Application data"
+  ],
+  "ex": "Layer 1 diagrams show cabling and physical links."
+ },
+ {
+  "q": "Which of the following does a Layer 2 network diagram show?",
+  "correct": [
+   "Switches, VLANs, trunks"
+  ],
+  "wrong": [
+   "Routing protocols and subnets",
+   "The building floor plan",
+   "Power circuits"
+  ],
+  "ex": "Layer 2 diagrams show switching domains."
+ },
+ {
+  "q": "Which of the following does a Layer 3 network diagram show?",
+  "correct": [
+   "Subnets and routing"
+  ],
+  "wrong": [
+   "Cable jacks and panels",
+   "MAC address tables only",
+   "Rack unit positions"
+  ],
+  "ex": "Layer 3 diagrams show IP addressing and routing."
+ },
+ {
+  "q": "A troubleshooting team needs to see OSPF areas and which router interfaces are in each subnet.\nWhich diagram is BEST?",
+  "correct": [
+   "Layer 3 diagram"
+  ],
+  "wrong": [
+   "Layer 1 cabling diagram",
+   "Rack elevation drawing",
+   "Physical floor plan map"
+  ],
+  "ex": "Routing information is Layer 3."
+ },
+ {
+  "q": "Which of the following statements BEST describes the PRIMARY purpose of an asset inventory?",
+  "correct": [
+   "It tracks the organization's hardware and software, with details such as serials and locations."
+  ],
+  "wrong": [
+   "It maps Wi-Fi signal strength across each floor of a building.",
+   "It defines the uptime commitments that a provider must meet.",
+   "It assigns IP addresses to devices and tracks subnet usage."
+  ],
+  "ex": "Asset inventories list devices, models, serials, owners, and locations."
+ },
+ {
+  "q": "An auditor asks for the serial numbers, purchase dates, and locations of all switches.\nWhich document should the admin provide?",
+  "correct": [
+   "The asset inventory"
+  ],
+  "wrong": [
+   "A heat map",
+   "A logical diagram",
+   "An SLA"
+  ],
+  "ex": "Asset inventory records hardware details."
+ },
+ {
+  "q": "Which of the following does IPAM manage?",
+  "correct": [
+   "IP address space"
+  ],
+  "wrong": [
+   "Wireless channel plans",
+   "Rack power circuits",
+   "Software license keys"
+  ],
+  "ex": "IP address management tracks subnets, assignments, and DNS/DHCP."
+ },
+ {
+  "q": "Two administrators accidentally assigned the same static IP to different servers.\nWhich solution BEST prevents this?",
+  "correct": [
+   "IPAM"
+  ],
+  "wrong": [
+   "A heat map",
+   "A rack diagram",
+   "A cable map"
+  ],
+  "ex": "IPAM tracks allocations and prevents conflicts."
+ },
+ {
+  "q": "A network team adopts an IPAM tool.\nWhich benefits should they expect? (Choose two.)",
+  "correct": [
+   "Track subnet usage",
+   "Avoid IP conflicts"
+  ],
+  "wrong": [
+   "Measure Wi-Fi signal strength",
+   "Document rack power loads",
+   "Replace the need for DNS"
+  ],
+  "ex": "IPAM tracks address use and prevents duplicates."
+ },
+ {
+  "q": "Which of the following statements BEST describes an SLA?",
+  "correct": [
+   "An SLA is an agreement that defines service levels, such as uptime and response time."
+  ],
+  "wrong": [
+   "An SLA is a plan for allocating IP addresses to each subnet.",
+   "An SLA is a physical map of cable runs and wall jacks.",
+   "An SLA is a wireless coverage survey for a building."
+  ],
+  "ex": "A service level agreement defines expected performance and uptime."
+ },
+ {
+  "q": "An ISP contract states 99.9% uptime and a 4-hour repair response.\nWhich document contains these terms?",
+  "correct": [
+   "The SLA"
+  ],
+  "wrong": [
+   "An IPAM report",
+   "A logical diagram",
+   "A cable map"
+  ],
+  "ex": "SLAs define uptime and response commitments."
+ },
+ {
+  "q": "Approximately how much downtime per year does 99.9% availability allow?",
+  "correct": [
+   "About 8.76 hours"
+  ],
+  "wrong": [
+   "About 5.26 minutes",
+   "About 52.6 minutes",
+   "About 3.65 days"
+  ],
+  "ex": "0.1% of 8,760 hours ≈ 8.76 hours."
+ },
+ {
+  "q": "Approximately how much downtime per year does 99.999% availability allow?",
+  "correct": [
+   "About 5.26 minutes"
+  ],
+  "wrong": [
+   "About 8.76 hours",
+   "About 52.6 minutes",
+   "About 3.65 days"
+  ],
+  "ex": "\"Five nines\" ≈ 5.26 minutes per year."
+ },
+ {
+  "q": "A provider misses its uptime target, and the company wants service credits.\nWhich document defines the penalties?",
+  "correct": [
+   "The SLA"
+  ],
+  "wrong": [
+   "A cable map",
+   "A rack diagram",
+   "A heat map"
+  ],
+  "ex": "SLAs often specify credits for missed targets."
+ },
+ {
+  "q": "Which of the following does a wireless heat map show?",
+  "correct": [
+   "Signal strength by area"
+  ],
+  "wrong": [
+   "IP subnets by building",
+   "Rack units used by device",
+   "Patch ports mapped by jack"
+  ],
+  "ex": "Heat maps visualize RF coverage."
+ },
+ {
+  "q": "Users in the east conference room report weak Wi-Fi. The admin wants to see coverage gaps visually.\nWhich tool or document is BEST?",
+  "correct": [
+   "A heat map survey of the room's Wi-Fi coverage"
+  ],
+  "wrong": [
+   "A logical Layer 3 diagram of the whole network",
+   "An asset inventory of the equipment in the room",
+   "A signed SLA from the wireless equipment vendor"
+  ],
+  "ex": "Heat maps reveal coverage holes."
+ },
+ {
+  "q": "A technician performs a wireless site survey.\nWhich results are typically recorded? (Choose two.)",
+  "correct": [
+   "Signal strength (RSSI)",
+   "Interference sources"
+  ],
+  "wrong": [
+   "Rack unit positions used",
+   "Server serial numbers",
+   "SLA uptime percentages"
+  ],
+  "ex": "Surveys record RF levels and interference."
+ },
+ {
+  "q": "Which of the following survey types is performed before APs are installed, often using a test AP?",
+  "correct": [
+   "A predictive survey"
+  ],
+  "wrong": [
+   "A validation survey",
+   "An asset audit",
+   "A cable test"
+  ],
+  "ex": "Pre-deployment surveys plan AP locations."
+ },
+ {
+  "q": "After installing new APs, the team walks the floor with survey software to confirm coverage.\nWhich survey type is this?",
+  "correct": [
+   "A validation survey"
+  ],
+  "wrong": [
+   "A predictive survey",
+   "An asset audit",
+   "A cable survey"
+  ],
+  "ex": "Post-deployment surveys validate the design."
+ },
+ {
+  "q": "Which of the following is the BEST reason to keep network diagrams current?",
+  "correct": [
+   "Faster troubleshooting"
+  ],
+  "wrong": [
+   "Higher link speeds",
+   "Stronger encryption",
+   "More VLANs"
+  ],
+  "ex": "Accurate diagrams speed diagnosis and planning."
+ },
+ {
+  "q": "A technician spends hours tracing a link because the diagram still shows a switch removed last year.\nWhich practice would have prevented this?",
+  "correct": [
+   "Update docs after changes"
+  ],
+  "wrong": [
+   "Buy faster core switches",
+   "Add more VLANs to the switch",
+   "Lengthen the DHCP leases"
+  ],
+  "ex": "Documentation should be updated with every change."
+ },
+ {
+  "q": "A manager lists documentation for a new branch.\nWhich are logical documents? (Choose two.)",
+  "correct": [
+   "IP subnet/VLAN diagram",
+   "Routing topology"
+  ],
+  "wrong": [
+   "Rack elevation drawing",
+   "Wall jack cable map",
+   "Floor plan with APs"
+  ],
+  "ex": "Logical documents show addressing and routing."
+ },
+ {
+  "q": "Which of the following statements BEST describes a network diagram?",
+  "correct": [
+   "It is a visual representation of how the network's devices and links are arranged."
+  ],
+  "wrong": [
+   "It is a list of the software licenses the company owns.",
+   "It is a contract that sets uptime and repair terms.",
+   "It is a report of the IP addresses assigned to hosts."
+  ],
+  "ex": "Network diagrams depict devices and connections."
+ },
+ {
+  "q": "A new hire must understand how the branch office connects to headquarters over the WAN.\nWhich document is BEST?",
+  "correct": [
+   "A network diagram"
+  ],
+  "wrong": [
+   "An asset list",
+   "A rack power report",
+   "A heat map"
+  ],
+  "ex": "A network diagram shows WAN links and topology."
+ },
+ {
+  "q": "Which of the following is MOST likely included in an asset inventory?",
+  "correct": [
+   "Serial number"
+  ],
+  "wrong": [
+   "RSSI reading",
+   "SLA penalty terms",
+   "Routing metric"
+  ],
+  "ex": "Inventories include serials, models, and locations."
+ },
+ {
+  "q": "A switch fails under warranty, and the vendor asks for its serial number and purchase date.\nWhich document should the technician check?",
+  "correct": [
+   "Asset inventory"
+  ],
+  "wrong": [
+   "Logical diagram",
+   "Wireless heat map",
+   "Cable map only"
+  ],
+  "ex": "Asset records store warranty data."
+ },
+ {
+  "q": "Which of the following is a common function of IPAM tools?",
+  "correct": [
+   "Track DHCP scopes"
+  ],
+  "wrong": [
+   "Measure cable length",
+   "Map RF coverage",
+   "Track rack power"
+  ],
+  "ex": "IPAM integrates with DHCP and DNS."
+ },
+ {
+  "q": "A technician compares documentation types.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Heat map – Wi-Fi coverage",
+   "SLA – uptime terms"
+  ],
+  "wrong": [
+   "IPAM – rack unit positions",
+   "Cable map – OSPF area IDs",
+   "Rack diagram – DHCP leases"
+  ],
+  "ex": "Match each document to its purpose."
+ },
+ {
+  "q": "Which of the following statements BEST describes MTTR when it is written in an SLA?",
+  "correct": [
+   "MTTR is the average time it takes to repair a failure and restore service."
+  ],
+  "wrong": [
+   "MTTR is the average time that passes between two failures.",
+   "MTTR is the maximum amount of data loss the business allows.",
+   "MTTR is the number of outages permitted in a single year."
+  ],
+  "ex": "Mean time to repair."
+ },
+ {
+  "q": "A data center tenant needs to know which rack and U position hold their servers.\nWhich document is BEST?",
+  "correct": [
+   "Rack diagram"
+  ],
+  "wrong": [
+   "Layer 3 diagram",
+   "IPAM subnet list",
+   "Wireless survey"
+  ],
+  "ex": "Rack diagrams show device placement."
+ },
+ {
+  "q": "Which of the following statements BEST describes a cable map?",
+  "correct": [
+   "It records which wall jack connects to which patch panel and switch port."
+  ],
+  "wrong": [
+   "It records which subnet is assigned to each VLAN in the network.",
+   "It records which channel each access point uses on each floor.",
+   "It records which role each user is assigned in the directory."
+  ],
+  "ex": "Cable maps link outlets to panel/switch ports."
+ },
+ {
+  "q": "An office is relocating desks and needs to know which jacks are active.\nWhich document helps MOST?",
+  "correct": [
+   "Cable map"
+  ],
+  "wrong": [
+   "Routing table",
+   "SLA contract",
+   "Heat map"
+  ],
+  "ex": "Cable maps identify active jacks."
+ },
+ {
+  "q": "A network team is preparing for an audit.\nWhich documents should be current? (Choose two.)",
+  "correct": [
+   "Asset inventory",
+   "Network diagrams"
+  ],
+  "wrong": [
+   "Draft change requests",
+   "Old syslog archives",
+   "Vendor marketing sheets"
+  ],
+  "ex": "Inventories and diagrams support audits."
+ },
+ {
+  "q": "Which of the following documents would show the IP address, VLAN, and DNS name assigned to a server?",
+  "correct": [
+   "IPAM record"
+  ],
+  "wrong": [
+   "Rack diagram",
+   "Heat map",
+   "Floor plan"
+  ],
+  "ex": "IPAM stores addressing details."
+ },
+ {
+  "q": "A subnet is nearly full, and the admin wants to see utilization before adding devices.\nWhich tool is BEST?",
+  "correct": [
+   "IPAM usage report"
+  ],
+  "wrong": [
+   "Wireless heat map survey",
+   "Rack elevation diagram",
+   "Copper cable tester"
+  ],
+  "ex": "IPAM reports subnet usage."
+ },
+ {
+  "q": "Which of the following statements BEST describes a floor plan in network documentation?",
+  "correct": [
+   "It is a map of the physical layout that shows where equipment and jacks are."
+  ],
+  "wrong": [
+   "It is a map of the logical routing between subnets and sites.",
+   "It is a contract that defines uptime and response times.",
+   "It is an inventory of the software licenses in use."
+  ],
+  "ex": "Floor plans show rooms, jacks, APs, and closets."
+ },
+ {
+  "q": "A building owner asks where all ceiling APs are installed for a renovation.\nWhich document is BEST?",
+  "correct": [
+   "Floor plan with APs"
+  ],
+  "wrong": [
+   "Layer 3 routing diagram",
+   "IPAM subnet report",
+   "SLA contract document"
+  ],
+  "ex": "Physical floor plans show AP locations."
+ },
+ {
+  "q": "An SLA is being negotiated with a provider.\nWhich items are typically included? (Choose two.)",
+  "correct": [
+   "Uptime percentage",
+   "Response time"
+  ],
+  "wrong": [
+   "Rack unit layout plan",
+   "Wall jack label scheme",
+   "VLAN numbering plan"
+  ],
+  "ex": "SLAs define availability and response commitments."
+ },
+ {
+  "q": "Which of the following is MOST likely to require a wireless heat map?",
+  "correct": [
+   "Planning AP placement"
+  ],
+  "wrong": [
+   "Assigning VLAN IDs to ports",
+   "Mapping BGP peer sessions",
+   "Tracking hardware warranties"
+  ],
+  "ex": "Heat maps guide AP placement."
+ },
+ {
+  "q": "A new warehouse is being designed, and management wants to know how many APs to buy.\nWhich step is BEST first?",
+  "correct": [
+   "A predictive site survey"
+  ],
+  "wrong": [
+   "Buy APs and test",
+   "Copy another site",
+   "Guess the count"
+  ],
+  "ex": "A survey estimates coverage requirements."
+ },
+ {
+  "q": "Which of the following documentation would MOST likely list end-of-support dates?",
+  "correct": [
+   "Asset inventory"
+  ],
+  "wrong": [
+   "Heat map",
+   "Cable map",
+   "Layer 2 diagram"
+  ],
+  "ex": "Inventories often track lifecycle dates."
+ },
+ {
+  "q": "An engineer needs to know which switch ports are trunks and what VLANs they carry.\nWhich diagram is BEST?",
+  "correct": [
+   "Layer 2 diagram"
+  ],
+  "wrong": [
+   "Layer 1 diagram",
+   "Floor plan",
+   "Heat map"
+  ],
+  "ex": "Layer 2 diagrams show trunks and VLANs."
+ },
+ {
+  "q": "A technician creates a Layer 1 diagram.\nWhich details belong on it? (Choose two.)",
+  "correct": [
+   "Cable types",
+   "Port connections"
+  ],
+  "wrong": [
+   "OSPF link costs",
+   "DNS A records",
+   "DHCP scope options"
+  ],
+  "ex": "Layer 1 shows media and physical connections."
+ },
+ {
+  "q": "A technician is asked for documents showing where equipment physically sits.\nWhich documents should be provided? (Choose two.)",
+  "correct": [
+   "Floor plan",
+   "Rack diagram"
+  ],
+  "wrong": [
+   "Layer 3 routing topology",
+   "IPAM subnet allocation list",
+   "SLA uptime commitments"
+  ],
+  "ex": "Floor plans and rack diagrams are physical documentation."
+ }
+]

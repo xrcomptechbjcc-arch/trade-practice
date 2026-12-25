@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following is the PRIMARY reason to place IoT devices on a separate network segment?",
+  "correct": [
+   "Limit compromise impact"
+  ],
+  "wrong": [
+   "Increase their Wi-Fi speed",
+   "Reduce DHCP lease times",
+   "Simplify printer setup"
+  ],
+  "ex": "IoT devices are often weakly secured; isolation limits damage."
+ },
+ {
+  "q": "Smart thermostats and cameras share a VLAN with finance workstations. A camera is compromised.\nWhich is the GREATEST risk?",
+  "correct": [
+   "Lateral movement"
+  ],
+  "wrong": [
+   "Faster camera streams",
+   "Lower thermostat bills",
+   "Better Wi-Fi roaming"
+  ],
+  "ex": "Flat networks let attackers pivot."
+ },
+ {
+  "q": "Which of the following BEST describes SCADA?",
+  "correct": [
+   "Supervisory monitoring"
+  ],
+  "wrong": [
+   "A wireless protocol",
+   "A cloud service",
+   "A VPN method"
+  ],
+  "ex": "Supervisory Control and Data Acquisition monitors industrial processes."
+ },
+ {
+  "q": "Which of the following BEST describes ICS?",
+  "correct": [
+   "Industrial control"
+  ],
+  "wrong": [
+   "Internet content",
+   "Internal chat",
+   "Inventory sheets"
+  ],
+  "ex": "Industrial control systems run physical processes."
+ },
+ {
+  "q": "Which of the following BEST describes operational technology (OT)?",
+  "correct": [
+   "Physical process control"
+  ],
+  "wrong": [
+   "Office productivity software",
+   "Corporate email servers",
+   "Help desk ticket systems"
+  ],
+  "ex": "OT includes PLCs, sensors, and controllers."
+ },
+ {
+  "q": "A student lists industrial networking terms.\nWhich are OT/ICS components? (Choose two.)",
+  "correct": [
+   "PLC",
+   "HMI"
+  ],
+  "wrong": [
+   "SSID",
+   "CNAME",
+   "SAML IdP"
+  ],
+  "ex": "PLCs and HMIs are core ICS components."
+ },
+ {
+  "q": "A water treatment plant's PLCs are on the same network as corporate email servers.\nWhich is the BEST recommendation?",
+  "correct": [
+   "Segment OT from IT"
+  ],
+  "wrong": [
+   "Merge all the VLANs",
+   "Expose PLCs online",
+   "Remove the firewall"
+  ],
+  "ex": "OT should be isolated from IT networks."
+ },
+ {
+  "q": "Which of the following is a common reason OT devices are hard to secure?",
+  "correct": [
+   "They are often legacy systems that are rarely patched."
+  ],
+  "wrong": [
+   "They always run the latest operating system.",
+   "They have built-in MFA on every interface.",
+   "They never connect to any other network."
+  ],
+  "ex": "OT often uses old systems that can't be easily patched."
+ },
+ {
+  "q": "A factory PLC runs an unsupported OS and can't be patched without halting production.\nWhich compensating control is BEST?",
+  "correct": [
+   "Strict segmentation"
+  ],
+  "wrong": [
+   "Connect it online",
+   "Disable logging",
+   "Add guest Wi-Fi"
+  ],
+  "ex": "Isolation reduces exposure when patching isn't possible."
+ },
+ {
+  "q": "Which of the following BEST describes IIoT?",
+  "correct": [
+   "Industrial IoT devices"
+  ],
+  "wrong": [
+   "Internet Information Services",
+   "Internal IP Telephony",
+   "Integrated IPv6 Tunneling"
+  ],
+  "ex": "Industrial IoT connects sensors and machines."
+ },
+ {
+  "q": "An engineer segments an OT network.\nWhich controls are BEST? (Choose two.)",
+  "correct": [
+   "Firewall between IT/OT",
+   "Jump host for access"
+  ],
+  "wrong": [
+   "Flat shared VLAN",
+   "Direct internet to PLCs",
+   "Shared passwords"
+  ],
+  "ex": "Controlled boundaries and access paths protect OT."
+ },
+ {
+  "q": "Which of the following statements BEST describes a guest network?",
+  "correct": [
+   "It gives visitors internet access while keeping them isolated from internal systems."
+  ],
+  "wrong": [
+   "It is the management network that administrators use for devices.",
+   "It is the data center backbone that connects core switches.",
+   "It is the storage network that connects servers to arrays."
+  ],
+  "ex": "Guest networks provide internet-only access."
+ },
+ {
+  "q": "Visitors on guest Wi-Fi can browse to internal file servers.\nWhich is the BEST fix?",
+  "correct": [
+   "Isolate guest VLAN"
+  ],
+  "wrong": [
+   "Rename the SSID",
+   "Shorten the lease",
+   "Add more APs"
+  ],
+  "ex": "Guest traffic should be blocked from internal resources."
+ },
+ {
+  "q": "Which of the following statements BEST describes BYOD?",
+  "correct": [
+   "Employees use their own personal devices to access work resources."
+  ],
+  "wrong": [
+   "Employees use only company-issued laptops for all work.",
+   "Servers are placed in a data center owned by the company.",
+   "Routers are installed on the network edge at each branch."
+  ],
+  "ex": "Bring Your Own Device lets employees use personal devices."
+ },
+ {
+  "q": "Employees use personal phones to access email. IT wants to limit what those phones can reach.\nWhich is BEST?",
+  "correct": [
+   "BYOD segment/policy"
+  ],
+  "wrong": [
+   "The server VLAN",
+   "Admin rights",
+   "The mgmt VLAN"
+  ],
+  "ex": "Place BYOD on a restricted network."
+ },
+ {
+  "q": "A security team designs BYOD access.\nWhich controls are BEST? (Choose two.)",
+  "correct": [
+   "BYOD network",
+   "MDM checks"
+  ],
+  "wrong": [
+   "Full LAN access for phones",
+   "No authentication required",
+   "One shared PSK forever"
+  ],
+  "ex": "Segmentation and device management reduce risk."
+ },
+ {
+  "q": "Which of the following technology enforces network segmentation at Layer 2?",
+  "correct": [
+   "VLANs"
+  ],
+  "wrong": [
+   "DNS",
+   "NTP",
+   "SNMP"
+  ],
+  "ex": "VLANs separate broadcast domains."
+ },
+ {
+  "q": "Which of the following enforces traffic rules between segments?",
+  "correct": [
+   "Firewall/ACL"
+  ],
+  "wrong": [
+   "A patch panel",
+   "A media converter",
+   "A PoE injector"
+  ],
+  "ex": "Firewalls and ACLs control inter-segment traffic."
+ },
+ {
+  "q": "IoT devices are on their own VLAN, but the router allows all traffic between VLANs.\nWhich is the BEST improvement?",
+  "correct": [
+   "Inter-VLAN ACLs"
+  ],
+  "wrong": [
+   "More IoT SSIDs",
+   "A bigger VLAN",
+   "Longer leases"
+  ],
+  "ex": "VLANs need filtering to enforce segmentation."
+ },
+ {
+  "q": "Which of the following is MOST likely the Purdue model used for?",
+  "correct": [
+   "ICS segmentation levels"
+  ],
+  "wrong": [
+   "Wireless channel planning",
+   "Cable color coding",
+   "DNS zone design"
+  ],
+  "ex": "The Purdue model organizes ICS networks into levels."
+ },
+ {
+  "q": "A smart TV in a conference room needs internet access for streaming, but nothing internal.\nWhich network is BEST?",
+  "correct": [
+   "IoT/guest segment"
+  ],
+  "wrong": [
+   "The server VLAN",
+   "The mgmt VLAN",
+   "The core VLAN"
+  ],
+  "ex": "Internet-only devices belong on isolated segments."
+ },
+ {
+  "q": "An admin reviews segmentation enforcement.\nWhich mechanisms enforce segmentation? (Choose two.)",
+  "correct": [
+   "VLANs",
+   "Firewall rules"
+  ],
+  "wrong": [
+   "SSID names alone",
+   "DNS aliases",
+   "NTP servers"
+  ],
+  "ex": "VLANs separate; firewalls enforce rules."
+ },
+ {
+  "q": "Which of the following is MOST likely to require strict segmentation due to safety risks?",
+  "correct": [
+   "SCADA/ICS"
+  ],
+  "wrong": [
+   "Guest Wi-Fi",
+   "Printer VLAN",
+   "Lobby kiosk"
+  ],
+  "ex": "Compromise can affect physical safety."
+ },
+ {
+  "q": "An attacker reaches a power plant's HMI from the corporate network.\nWhich control failed?",
+  "correct": [
+   "IT/OT segmentation"
+  ],
+  "wrong": [
+   "Plant Wi-Fi coverage",
+   "DNS filtering",
+   "DHCP snooping"
+  ],
+  "ex": "OT should not be reachable from IT."
+ },
+ {
+  "q": "Which of the following protocols is commonly used in ICS and lacks built-in security?",
+  "correct": [
+   "Modbus"
+  ],
+  "wrong": [
+   "HTTPS",
+   "SSH",
+   "SNMPv3"
+  ],
+  "ex": "Modbus has no native authentication or encryption."
+ },
+ {
+  "q": "A plant uses Modbus/TCP between HMIs and PLCs.\nWhich control BEST protects this traffic?",
+  "correct": [
+   "Isolate on OT network"
+  ],
+  "wrong": [
+   "Expose port 502 publicly",
+   "Put PLCs on guest Wi-Fi",
+   "Disable the OT firewall"
+  ],
+  "ex": "Insecure protocols should be confined to protected segments."
+ },
+ {
+  "q": "Which of the following is a benefit of network segmentation?",
+  "correct": [
+   "Segmentation helps contain a breach to one part of the network."
+  ],
+  "wrong": [
+   "It removes the need to patch any systems.",
+   "It eliminates every type of malware completely.",
+   "It replaces the need for firewalls and ACLs."
+  ],
+  "ex": "Segmentation limits how far an attacker can move."
+ },
+ {
+  "q": "A hospital segments medical IoT devices.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Dedicated device VLAN",
+   "Allow only required flows"
+  ],
+  "wrong": [
+   "Full access to all servers",
+   "Internet access for all devices",
+   "Shared VLAN with guests"
+  ],
+  "ex": "Least-privilege network access protects devices."
+ },
+ {
+  "q": "A building's HVAC controller was used as an entry point to steal data from a retailer's network.\nWhich control would BEST have prevented this?",
+  "correct": [
+   "Segment building systems"
+  ],
+  "wrong": [
+   "Buy faster switches",
+   "Add more SSIDs",
+   "Require longer passwords"
+  ],
+  "ex": "Building systems should be isolated from data networks."
+ },
+ {
+  "q": "Which of the following statements BEST describes microsegmentation?",
+  "correct": [
+   "Each workload is isolated with its own fine-grained traffic rules."
+  ],
+  "wrong": [
+   "One flat network is shared by every system in the data center.",
+   "Larger VLANs are created so each site has fewer segments.",
+   "Internal firewalls are removed so traffic flows freely."
+  ],
+  "ex": "Microsegmentation applies policy per workload."
+ },
+ {
+  "q": "A data center wants each application tier to communicate only with the tiers it needs.\nWhich approach is BEST?",
+  "correct": [
+   "Microsegmentation"
+  ],
+  "wrong": [
+   "A flat VLAN",
+   "Open any-any",
+   "More SSIDs"
+  ],
+  "ex": "Granular policies restrict east-west traffic."
+ },
+ {
+  "q": "Which of the following describes \"east-west\" traffic?",
+  "correct": [
+   "Server-to-server inside"
+  ],
+  "wrong": [
+   "Internet to data center",
+   "User to the internet",
+   "WAN to a branch"
+  ],
+  "ex": "East-west traffic moves laterally within the network."
+ },
+ {
+  "q": "A network engineer reviews guest network design.\nWhich features are appropriate? (Choose two.)",
+  "correct": [
+   "Client isolation",
+   "Internet-only access"
+  ],
+  "wrong": [
+   "Access to file servers",
+   "Admin portal access",
+   "Domain join rights"
+  ],
+  "ex": "Guests should be isolated and limited."
+ },
+ {
+  "q": "Which of the following is MOST likely to be placed on a BYOD network?",
+  "correct": [
+   "A personal phone"
+  ],
+  "wrong": [
+   "A domain controller",
+   "The core router",
+   "A SAN array"
+  ],
+  "ex": "Personal devices go on BYOD segments."
+ },
+ {
+  "q": "A personal laptop infected with malware connects to the corporate LAN and spreads to servers.\nWhich control BEST prevents this?",
+  "correct": [
+   "BYOD NAC"
+  ],
+  "wrong": [
+   "Faster switches",
+   "More SSIDs",
+   "Longer leases"
+  ],
+  "ex": "Unmanaged devices should be restricted."
+ },
+ {
+  "q": "Which of the following is MOST likely a risk of IoT devices?",
+  "correct": [
+   "Default passwords"
+  ],
+  "wrong": [
+   "Too much patching",
+   "Excess encryption",
+   "Strong MFA"
+  ],
+  "ex": "Many IoT devices ship with weak defaults."
+ },
+ {
+  "q": "An IoT camera vendor stops releasing firmware updates.\nWhich is the BEST action?",
+  "correct": [
+   "Isolate the cameras on a restricted segment or replace them."
+  ],
+  "wrong": [
+   "Expose the cameras directly to the internet.",
+   "Ignore the problem because the cameras still work.",
+   "Give the cameras administrator access to servers."
+  ],
+  "ex": "Unsupported IoT should be contained or retired."
+ },
+ {
+  "q": "An analyst compares OT and IT priorities.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "OT favors uptime",
+   "OT patching harder"
+  ],
+  "wrong": [
+   "OT ignores safety concerns",
+   "IT and OT never differ",
+   "OT always runs latest OS"
+  ],
+  "ex": "OT emphasizes uptime and safety."
+ },
+ {
+  "q": "Which of the following statements BEST describes an air gap?",
+  "correct": [
+   "A system is physically isolated with no network connection to other networks."
+  ],
+  "wrong": [
+   "Wireless traffic is encrypted so no one can read it in the air.",
+   "VLAN tags are added to frames that cross trunk links.",
+   "DNS requests are filtered at the edge of the network."
+  ],
+  "ex": "Air-gapped systems have no network connection to others."
+ },
+ {
+  "q": "A nuclear facility's control network has no connection to any other network.\nWhich concept is this?",
+  "correct": [
+   "Air gap"
+  ],
+  "wrong": [
+   "Split tunnel",
+   "DMZ",
+   "Guest VLAN"
+  ],
+  "ex": "Complete physical separation is an air gap."
+ },
+ {
+  "q": "Which of the following is MOST likely a way malware crosses an air gap?",
+  "correct": [
+   "Removable media"
+  ],
+  "wrong": [
+   "DHCP renewals",
+   "DNS lookups",
+   "VLAN tags"
+  ],
+  "ex": "USB drives can bridge air gaps."
+ },
+ {
+  "q": "Contractors bring USB drives into an air-gapped ICS environment.\nWhich control is BEST?",
+  "correct": [
+   "Scan/restrict media"
+  ],
+  "wrong": [
+   "Allow any USB",
+   "Connect to internet",
+   "Disable logging"
+  ],
+  "ex": "Removable media must be controlled."
+ },
+ {
+  "q": "Which of the following describes a \"screened subnet\" relative to segmentation?",
+  "correct": [
+   "A buffer zone"
+  ],
+  "wrong": [
+   "The user VLAN",
+   "The mgmt VLAN",
+   "An air gap"
+  ],
+  "ex": "A screened subnet (DMZ) hosts public services between trusted and untrusted networks."
+ },
+ {
+  "q": "A school segments its network.\nWhich segments are appropriate? (Choose two.)",
+  "correct": [
+   "Student BYOD",
+   "Staff/admin"
+  ],
+  "wrong": [
+   "One flat VLAN",
+   "Guests with server access",
+   "Cameras on staff VLAN"
+  ],
+  "ex": "Separate user groups by trust level."
+ },
+ {
+  "q": "A company's printers are on the same VLAN as executive laptops and have unpatched firmware.\nWhich is the BEST recommendation?",
+  "correct": [
+   "A separate printer VLAN"
+  ],
+  "wrong": [
+   "Leave it as is",
+   "Add more SSIDs",
+   "Disable printing"
+  ],
+  "ex": "Segment devices by type and risk."
+ },
+ {
+  "q": "Which of the following describes \"least privilege\" for network segmentation?",
+  "correct": [
+   "Needed traffic only"
+  ],
+  "wrong": [
+   "Allow all traffic between",
+   "Block admins only",
+   "Allow guests to servers"
+  ],
+  "ex": "Only required flows should be permitted."
+ },
+ {
+  "q": "A firewall between IoT and servers allows \"any any\" traffic.\nWhich is the BEST fix?",
+  "correct": [
+   "Required ports only"
+  ],
+  "wrong": [
+   "Keep the any-any rule",
+   "Remove the firewall",
+   "Add more IoT devices"
+  ],
+  "ex": "Tighten rules to needed flows."
+ },
+ {
+  "q": "Which of the following is MOST likely used to identify and place devices into segments automatically?",
+  "correct": [
+   "NAC profiling"
+  ],
+  "wrong": [
+   "A patch panel",
+   "A cable tester",
+   "A PoE injector"
+  ],
+  "ex": "NAC can profile devices and assign VLANs."
+ },
+ {
+  "q": "An engineer deploys NAC for segmentation.\nWhich outcomes are expected? (Choose two.)",
+  "correct": [
+   "IoT to IoT VLAN",
+   "Guests to guest"
+  ],
+  "wrong": [
+   "All devices to one VLAN",
+   "No authentication at all",
+   "Logging disabled on NAC"
+  ],
+  "ex": "NAC assigns devices to appropriate segments."
+ },
+ {
+  "q": "A manufacturing company connects OT to the cloud for analytics.\nWhich design is BEST?",
+  "correct": [
+   "Brokered via DMZ"
+  ],
+  "wrong": [
+   "Direct PLC internet",
+   "Flat IT/OT network",
+   "No firewall"
+  ],
+  "ex": "Use an intermediate DMZ for data exchange."
+ }
+]

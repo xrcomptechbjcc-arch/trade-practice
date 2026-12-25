@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following BEST describes malware?",
+  "correct": [
+   "Malicious software"
+  ],
+  "wrong": [
+   "Firewall appliance",
+   "Survey tool",
+   "Network tester"
+  ],
+  "ex": "Malware is software designed to harm or exploit systems."
+ },
+ {
+  "q": "Which of the following malware types self-replicates across networks without user action?",
+  "correct": [
+   "Worm"
+  ],
+  "wrong": [
+   "Trojan",
+   "Logic bomb",
+   "Rootkit"
+  ],
+  "ex": "Worms spread automatically by exploiting vulnerabilities."
+ },
+ {
+  "q": "Which of the following malware types disguises itself as legitimate software?",
+  "correct": [
+   "Trojan"
+  ],
+  "wrong": [
+   "Worm",
+   "Botnet",
+   "Rootkit"
+  ],
+  "ex": "Trojans trick users into running them."
+ },
+ {
+  "q": "Which of the following malware types encrypts files and demands payment?",
+  "correct": [
+   "Ransomware"
+  ],
+  "wrong": [
+   "Spyware",
+   "Adware",
+   "Keylogger"
+  ],
+  "ex": "Ransomware holds data hostage."
+ },
+ {
+  "q": "Users can't open files on a shared drive, and each folder contains a note demanding Bitcoin.\nWhich malware is MOST likely?",
+  "correct": [
+   "Ransomware has encrypted the files and left a ransom note in each folder."
+  ],
+  "wrong": [
+   "An adware infection is hiding the files behind pop-up windows.",
+   "A rootkit has moved the files into a hidden system folder.",
+   "A keylogger has locked the files after recording user passwords."
+  ],
+  "ex": "Encrypted files plus a ransom note indicate ransomware."
+ },
+ {
+  "q": "Which of the following malware records keystrokes to steal credentials?",
+  "correct": [
+   "Keylogger"
+  ],
+  "wrong": [
+   "Worm",
+   "Adware",
+   "Ransomware"
+  ],
+  "ex": "Keyloggers capture typed input."
+ },
+ {
+  "q": "Which of the following malware hides deep in the OS to conceal its presence?",
+  "correct": [
+   "Rootkit"
+  ],
+  "wrong": [
+   "Adware",
+   "Worm",
+   "Macro virus"
+  ],
+  "ex": "Rootkits hide processes and files, often with high privileges."
+ },
+ {
+  "q": "A student matches malware types.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Worm – self-spreads",
+   "Trojan – disguised"
+  ],
+  "wrong": [
+   "Ransomware – shows ads",
+   "Keylogger – encrypts files",
+   "Adware – self-replicates"
+  ],
+  "ex": "Know each malware behavior."
+ },
+ {
+  "q": "A malware outbreak spreads to hundreds of unpatched servers within minutes via an SMB vulnerability.\nWhich malware type is MOST likely?",
+  "correct": [
+   "Worm"
+  ],
+  "wrong": [
+   "Trojan",
+   "Logic bomb",
+   "Spyware"
+  ],
+  "ex": "Rapid automatic spread is typical of worms."
+ },
+ {
+  "q": "Which of the following BEST describes a logic bomb?",
+  "correct": [
+   "Triggers on condition"
+  ],
+  "wrong": [
+   "Spreads via email only",
+   "Displays advertisements",
+   "Encrypts on install"
+  ],
+  "ex": "Logic bombs execute when a date or event occurs."
+ },
+ {
+  "q": "A disgruntled admin plants code that deletes databases if their account is disabled.\nWhich malware is this?",
+  "correct": [
+   "Logic bomb"
+  ],
+  "wrong": [
+   "A network worm",
+   "Adware bundle",
+   "A botnet client"
+  ],
+  "ex": "Condition-based malicious code is a logic bomb."
+ },
+ {
+  "q": "Which of the following BEST describes spyware?",
+  "correct": [
+   "Secretly collects data"
+  ],
+  "wrong": [
+   "Encrypts files for ransom",
+   "Floods networks",
+   "Repairs systems"
+  ],
+  "ex": "Spyware monitors and exfiltrates user activity."
+ },
+ {
+  "q": "Which of the following describes a remote access Trojan (RAT)?",
+  "correct": [
+   "Covert remote control"
+  ],
+  "wrong": [
+   "A wireless analyzer tool",
+   "A server load balancer",
+   "A DNS recursive resolver"
+  ],
+  "ex": "RATs give attackers covert remote access."
+ },
+ {
+  "q": "A network engineer looks for malware command-and-control traffic.\nWhich indicators are suspicious? (Choose two.)",
+  "correct": [
+   "Regular beaconing out",
+   "Connections to rare domains"
+  ],
+  "wrong": [
+   "Normal DNS to resolver",
+   "Scheduled backups",
+   "Patch downloads from vendor"
+  ],
+  "ex": "Periodic callbacks to unusual destinations suggest C2."
+ },
+ {
+  "q": "Which of the following BEST describes \"command and control\" (C2)?",
+  "correct": [
+   "Control channel"
+  ],
+  "wrong": [
+   "The DHCP lease process",
+   "The STP root election",
+   "The NTP time sync"
+  ],
+  "ex": "C2 servers send instructions to infected hosts."
+ },
+ {
+  "q": "A firewall blocks repeated outbound connections from a workstation to an IP flagged as a known C2 server.\nWhich is the BEST next step?",
+  "correct": [
+   "Isolate the host"
+  ],
+  "wrong": [
+   "Ignore the blocked attempts",
+   "Allow the traffic through",
+   "Reboot the firewall"
+  ],
+  "ex": "The host is likely infected."
+ },
+ {
+  "q": "Which of the following network control limits malware spread between internal hosts?",
+  "correct": [
+   "Network segmentation"
+  ],
+  "wrong": [
+   "Flat VLAN",
+   "Any-any rules",
+   "Shared accounts"
+  ],
+  "ex": "Segmentation contains outbreaks."
+ },
+ {
+  "q": "Which of the following BEST describes endpoint detection and response (EDR)?",
+  "correct": [
+   "Endpoint monitoring"
+  ],
+  "wrong": [
+   "A wireless site survey",
+   "Copper cable certification",
+   "A rack power meter"
+  ],
+  "ex": "EDR detects and responds to malicious activity on hosts."
+ },
+ {
+  "q": "A security team defends against ransomware.\nWhich controls are BEST? (Choose two.)",
+  "correct": [
+   "Offline backups",
+   "Patching"
+  ],
+  "wrong": [
+   "Admin rights for all users",
+   "Disable security logging",
+   "Open SMB to the internet"
+  ],
+  "ex": "Backups enable recovery; patching prevents infection."
+ },
+ {
+  "q": "A ransomware attack encrypts servers, but the company restores from offline backups taken the night before.\nWhich control MOST reduced impact?",
+  "correct": [
+   "Offline backups"
+  ],
+  "wrong": [
+   "Hidden SSID",
+   "Larger DHCP pool",
+   "More VLANs only"
+  ],
+  "ex": "Unreachable backups survive ransomware."
+ },
+ {
+  "q": "Which of the following describes \"fileless\" malware?",
+  "correct": [
+   "Runs in memory/scripts"
+  ],
+  "wrong": [
+   "Stored as EXE on disk only",
+   "Spreads by USB only",
+   "Requires no execution"
+  ],
+  "ex": "Fileless malware uses legitimate tools and memory."
+ },
+ {
+  "q": "An attacker uses PowerShell to run malicious code in memory without dropping files.\nWhich malware type is this?",
+  "correct": [
+   "Fileless malware"
+  ],
+  "wrong": [
+   "Adware",
+   "Boot sector virus",
+   "Logic bomb"
+  ],
+  "ex": "Living-off-the-land and memory execution are fileless techniques."
+ },
+ {
+  "q": "Which of the following BEST describes a virus?",
+  "correct": [
+   "Infects host files"
+  ],
+  "wrong": [
+   "Spreads alone with no host",
+   "Only displays advertisements",
+   "Only logs keystrokes"
+  ],
+  "ex": "Viruses infect host files and spread when run."
+ },
+ {
+  "q": "An analyst compares virus and worm.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Virus needs user action",
+   "Worm self-propagates"
+  ],
+  "wrong": [
+   "Worm needs a host file",
+   "Virus spreads automatically",
+   "Both are hardware"
+  ],
+  "ex": "Viruses rely on execution; worms spread on their own."
+ },
+ {
+  "q": "Which of the following describes adware?",
+  "correct": [
+   "Unwanted advertisements"
+  ],
+  "wrong": [
+   "Encrypts files for ransom",
+   "Steals user keystrokes",
+   "Spreads itself via SMB"
+  ],
+  "ex": "Adware displays ads, sometimes tracking users."
+ },
+ {
+  "q": "Users report constant pop-up ads and a changed browser home page after installing a free utility.\nWhich malware is MOST likely?",
+  "correct": [
+   "Adware/PUP"
+  ],
+  "wrong": [
+   "Ransomware",
+   "Rootkit only",
+   "Worm"
+  ],
+  "ex": "Bundled ad software causes pop-ups."
+ },
+ {
+  "q": "Which of the following network impact is MOST typical of a worm outbreak?",
+  "correct": [
+   "Scanning traffic"
+  ],
+  "wrong": [
+   "Lower link utilization",
+   "Fewer active connections",
+   "Quieter security logs"
+  ],
+  "ex": "Worms scan aggressively for new hosts."
+ },
+ {
+  "q": "Network monitoring shows many internal hosts scanning TCP 445 across all subnets.\nWhich is MOST likely?",
+  "correct": [
+   "A worm is propagating by scanning for hosts with SMB exposed on port 445."
+  ],
+  "wrong": [
+   "This is normal nightly backup traffic between file servers.",
+   "The DHCP server is checking hosts before renewing their leases.",
+   "A help desk inventory tool is collecting software license data."
+  ],
+  "ex": "Mass scanning of SMB indicates a worm."
+ },
+ {
+  "q": "Which of the following is MOST likely used to detect known malware signatures on the network?",
+  "correct": [
+   "IDS/IPS"
+  ],
+  "wrong": [
+   "Patch panel",
+   "Media converter",
+   "PoE injector"
+  ],
+  "ex": "Intrusion systems match known patterns."
+ },
+ {
+  "q": "A SOC builds malware detections.\nWhich data sources help? (Choose two.)",
+  "correct": [
+   "EDR telemetry",
+   "DNS logs"
+  ],
+  "wrong": [
+   "Rack temperature logs",
+   "UPS load readings",
+   "Cable map documents"
+  ],
+  "ex": "Host and DNS data reveal infections."
+ },
+ {
+  "q": "A laptop is infected with malware. The analyst wants to stop it from spreading while preserving evidence.\nWhich action is BEST?",
+  "correct": [
+   "Isolate the host from the network while keeping it powered on for analysis."
+  ],
+  "wrong": [
+   "Wipe the laptop immediately and reinstall the operating system.",
+   "Run a full antivirus scan while it stays on the network.",
+   "Unplug the laptop's power and leave it in the closet."
+  ],
+  "ex": "Isolation contains spread and keeps evidence."
+ },
+ {
+  "q": "Which of the following BEST describes a botnet's role with malware?",
+  "correct": [
+   "Hosts under C2"
+  ],
+  "wrong": [
+   "A cluster of firewalls",
+   "A set of honeynet decoys",
+   "Load-balanced web servers"
+  ],
+  "ex": "Malware enrolls devices into botnets."
+ },
+ {
+  "q": "Hundreds of company PCs send spam at night after visiting a compromised website.\nWhich is MOST likely?",
+  "correct": [
+   "The PCs are likely infected and controlled as part of a botnet."
+  ],
+  "wrong": [
+   "The DHCP server is assigning the PCs to a spam VLAN.",
+   "The email server is misconfigured as an open mail relay.",
+   "The users are scheduling bulk email campaigns before going home."
+  ],
+  "ex": "Infected hosts are being used by attackers."
+ },
+ {
+  "q": "Which of the following BEST prevents users from running unapproved programs?",
+  "correct": [
+   "Allow listing"
+  ],
+  "wrong": [
+   "A hidden SSID",
+   "Longer DHCP leases",
+   "More VLANs on the LAN"
+  ],
+  "ex": "Allow lists block unknown executables."
+ },
+ {
+  "q": "An admin reduces malware infection risk.\nWhich practices are BEST? (Choose two.)",
+  "correct": [
+   "Least privilege",
+   "Patch regularly"
+  ],
+  "wrong": [
+   "Admin rights for users",
+   "Disable AV",
+   "Open all ports"
+  ],
+  "ex": "Limit privileges and close vulnerabilities."
+ },
+ {
+  "q": "A user with local admin rights installs malware that disables antivirus.\nWhich control would have limited this?",
+  "correct": [
+   "Least privilege"
+  ],
+  "wrong": [
+   "A hidden SSID",
+   "DHCP snooping",
+   "DNSSEC validation"
+  ],
+  "ex": "Standard users can't disable protections."
+ },
+ {
+  "q": "Which of the following describes a \"dropper\"?",
+  "correct": [
+   "Installs other malware"
+  ],
+  "wrong": [
+   "Encrypts DNS queries",
+   "Signs application code",
+   "Assigns IP addresses"
+  ],
+  "ex": "Droppers deliver additional payloads."
+ },
+ {
+  "q": "A macro in an emailed document downloads and runs a ransomware payload.\nWhich delivery method is this?",
+  "correct": [
+   "The ransomware was delivered through a malicious macro in the document."
+  ],
+  "wrong": [
+   "The ransomware was delivered through an evil twin access point.",
+   "The ransomware was delivered through a DNS amplification attack.",
+   "The ransomware was delivered through a rogue DHCP server."
+  ],
+  "ex": "Document macros are a common delivery vector."
+ },
+ {
+  "q": "Which of the following BEST reduces macro-based malware?",
+  "correct": [
+   "Block web macros"
+  ],
+  "wrong": [
+   "Enable all macros by default",
+   "Disable Office updates",
+   "Give users admin rights"
+  ],
+  "ex": "Blocking untrusted macros stops this vector."
+ },
+ {
+  "q": "An analyst explains ransomware stages.\nWhich are common stages? (Choose two.)",
+  "correct": [
+   "Initial access",
+   "Encryption of data"
+  ],
+  "wrong": [
+   "Free decryption offered",
+   "Patch deployment",
+   "Cable testing"
+  ],
+  "ex": "Attackers gain access, then encrypt (and often exfiltrate)."
+ },
+ {
+  "q": "Attackers steal data before encrypting it, then threaten to publish it.\nWhich tactic is this?",
+  "correct": [
+   "Double extortion"
+  ],
+  "wrong": [
+   "Adware bundling",
+   "An evil twin attack",
+   "A smurf amplification"
+  ],
+  "ex": "Exfiltration plus encryption increases pressure."
+ },
+ {
+  "q": "Which of the following is MOST likely a sign of data exfiltration by malware?",
+  "correct": [
+   "Large uploads"
+  ],
+  "wrong": [
+   "Normal inbound updates",
+   "Routine backups to the NAS",
+   "Routine DHCP renewals"
+  ],
+  "ex": "Unexpected large uploads are suspicious."
+ },
+ {
+  "q": "DLP alerts that a workstation uploaded 20 GB to an unknown cloud storage site at 2 AM.\nWhich is the BEST next step?",
+  "correct": [
+   "Isolate the workstation and investigate what data was uploaded."
+  ],
+  "wrong": [
+   "Ignore the alert because cloud storage is commonly used.",
+   "Delete the DLP alert and increase the upload quota.",
+   "Wipe the workstation before anyone reviews its logs."
+  ],
+  "ex": "Potential exfiltration requires investigation."
+ },
+ {
+  "q": "Which of the following BEST describes a \"zero-day\" malware exploit?",
+  "correct": [
+   "Unpatched flaw"
+  ],
+  "wrong": [
+   "An old, patched flaw",
+   "A hardware failure",
+   "A copper cable fault"
+  ],
+  "ex": "No fix exists at time of attack."
+ },
+ {
+  "q": "A company protects against zero-day malware.\nWhich controls help? (Choose two.)",
+  "correct": [
+   "Behavioral EDR",
+   "Segmentation"
+  ],
+  "wrong": [
+   "Signature-only antivirus",
+   "No security logging",
+   "A flat network design"
+  ],
+  "ex": "Behavior detection and containment help when signatures don't exist."
+ },
+ {
+  "q": "A rootkit is found on a server's firmware.\nWhich is the BEST remediation?",
+  "correct": [
+   "Rebuild from trusted"
+  ],
+  "wrong": [
+   "Run an AV scan only",
+   "Reboot the server once",
+   "Rename the server"
+  ],
+  "ex": "Deep infections require rebuilding."
+ },
+ {
+  "q": "Which of the following BEST describes cryptojacking?",
+  "correct": [
+   "Unauthorized crypto mining"
+  ],
+  "wrong": [
+   "Encrypting files for ransom",
+   "Stealing passwords",
+   "Flooding networks"
+  ],
+  "ex": "Attackers use victims' resources to mine cryptocurrency."
+ },
+ {
+  "q": "Servers show sustained 100% CPU and connect to mining pool domains.\nWhich malware is MOST likely?",
+  "correct": [
+   "A cryptominer is using the servers' CPUs to mine for the attacker."
+  ],
+  "wrong": [
+   "A keylogger is recording administrator passwords on the servers.",
+   "An adware bundle is showing pop-ups on each server console.",
+   "A logic bomb is waiting for a date to delete databases."
+  ],
+  "ex": "Mining activity indicates cryptojacking."
+ },
+ {
+  "q": "Which of the following is MOST important to keep isolated from the network to survive ransomware?",
+  "correct": [
+   "Backup copies"
+  ],
+  "wrong": [
+   "User desktops",
+   "Printers",
+   "Guest Wi-Fi"
+  ],
+  "ex": "Backups must be unreachable by attackers."
+ },
+ {
+  "q": "Which of the following BEST summarizes malware's network impact?",
+  "correct": [
+   "Spread, C2, exfil"
+  ],
+  "wrong": [
+   "Faster network speeds",
+   "Better service uptime",
+   "Lower operating costs"
+  ],
+  "ex": "Malware uses the network to propagate, communicate, and steal."
+ }
+]

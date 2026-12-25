@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following monitoring solutions automatically finds devices on the network and builds an inventory or map?",
+  "correct": [
+   "Network discovery"
+  ],
+  "wrong": [
+   "Configuration monitoring",
+   "A SIEM",
+   "A packet capture"
+  ],
+  "ex": "Discovery scans subnets and protocols such as SNMP, LLDP, and CDP."
+ },
+ {
+  "q": "A new network admin inherits a network with no documentation and needs a list of all devices and how they connect.\nWhich tool is BEST to start with?",
+  "correct": [
+   "A network discovery scan"
+  ],
+  "wrong": [
+   "A single packet capture",
+   "A cable tester",
+   "A heat map"
+  ],
+  "ex": "Discovery tools build an inventory and topology."
+ },
+ {
+  "q": "Which of the following protocols helps discovery tools learn which devices are directly connected to each switch port?",
+  "correct": [
+   "LLDP/CDP"
+  ],
+  "wrong": [
+   "NTP",
+   "DHCP",
+   "DNS"
+  ],
+  "ex": "Link-layer discovery protocols advertise neighbors."
+ },
+ {
+  "q": "Which of the following monitoring solutions identifies which hosts and applications use bandwidth?",
+  "correct": [
+   "Traffic analysis"
+  ],
+  "wrong": [
+   "Availability pings only",
+   "Configuration diffing",
+   "Asset label scanning"
+  ],
+  "ex": "Traffic analysis uses flow or capture data."
+ },
+ {
+  "q": "The WAN link is saturated every afternoon, and management wants to know which application is responsible.\nWhich solution is BEST?",
+  "correct": [
+   "Traffic analysis"
+  ],
+  "wrong": [
+   "Configuration monitoring",
+   "Availability monitoring",
+   "Network discovery scan"
+  ],
+  "ex": "Traffic analysis breaks down usage by application and host."
+ },
+ {
+  "q": "Which of the following monitoring solutions tracks metrics such as latency, jitter, CPU, and utilization?",
+  "correct": [
+   "Performance monitoring"
+  ],
+  "wrong": [
+   "Network discovery",
+   "Config monitoring",
+   "Asset tracking"
+  ],
+  "ex": "Performance monitoring watches health metrics."
+ },
+ {
+  "q": "VoIP users report choppy calls, and the team needs to track latency and jitter over time.\nWhich solution is BEST?",
+  "correct": [
+   "Performance monitoring"
+  ],
+  "wrong": [
+   "Network discovery scan",
+   "Configuration compliance",
+   "Asset inventory report"
+  ],
+  "ex": "Performance tools track latency and jitter trends."
+ },
+ {
+  "q": "An engineer sets up performance monitoring.\nWhich metrics should be collected? (Choose two.)",
+  "correct": [
+   "Interface utilization",
+   "Latency/jitter"
+  ],
+  "wrong": [
+   "Number of config backups",
+   "Count of discovered devices",
+   "Syslog server disk usage"
+  ],
+  "ex": "Utilization and delay metrics show performance."
+ },
+ {
+  "q": "Which of the following monitoring solutions determines whether devices and services are up or down?",
+  "correct": [
+   "Availability monitoring"
+  ],
+  "wrong": [
+   "Configuration monitoring",
+   "Traffic flow analysis",
+   "Network discovery scans"
+  ],
+  "ex": "Availability monitoring checks reachability and service status."
+ },
+ {
+  "q": "Management wants to be alerted within one minute if the company website stops responding.\nWhich solution is BEST?",
+  "correct": [
+   "Availability monitoring"
+  ],
+  "wrong": [
+   "Traffic flow reports",
+   "Config backups",
+   "Asset scans"
+  ],
+  "ex": "Availability checks detect outages quickly."
+ },
+ {
+  "q": "Which of the following is a common method of availability monitoring?",
+  "correct": [
+   "ICMP/HTTP probes"
+  ],
+  "wrong": [
+   "Port mirroring",
+   "Config diffing",
+   "Asset label scans"
+  ],
+  "ex": "Probes test reachability and service responses."
+ },
+ {
+  "q": "A server responds to ping, but users can't load the web application.\nWhich availability check would have detected this?",
+  "correct": [
+   "An HTTP service check that loads the application page"
+  ],
+  "wrong": [
+   "An ICMP ping to the server",
+   "A cable test on the server link",
+   "A traceroute to the server"
+  ],
+  "ex": "Service-level checks test the application itself."
+ },
+ {
+  "q": "Which of the following monitoring solutions detects unauthorized changes to device configurations?",
+  "correct": [
+   "Configuration monitoring"
+  ],
+  "wrong": [
+   "Availability checks",
+   "Traffic analysis",
+   "Performance graphs"
+  ],
+  "ex": "Configuration monitoring compares configs to baselines."
+ },
+ {
+  "q": "An ACL on a perimeter router changed overnight, and no change ticket exists.\nWhich solution should have alerted the team?",
+  "correct": [
+   "Configuration monitoring"
+  ],
+  "wrong": [
+   "Performance graphs",
+   "Availability checks",
+   "Traffic analysis"
+  ],
+  "ex": "Config monitoring flags unauthorized changes."
+ },
+ {
+  "q": "A manager matches monitoring solutions to goals.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Availability – up/down",
+   "Traffic – top talkers"
+  ],
+  "wrong": [
+   "Discovery – jitter graphs",
+   "Config – bandwidth usage",
+   "Performance – asset list"
+  ],
+  "ex": "Each solution answers a different question."
+ },
+ {
+  "q": "Which of the following is MOST likely displayed on a network monitoring dashboard?",
+  "correct": [
+   "Device status/alerts"
+  ],
+  "wrong": [
+   "Employee payroll data",
+   "Office lease terms",
+   "Vendor invoice totals"
+  ],
+  "ex": "Dashboards show health and alerts."
+ },
+ {
+  "q": "An NMS sends 300 alerts when a core switch fails because every downstream device is unreachable.\nWhich feature BEST reduces the noise?",
+  "correct": [
+   "Dependency mapping"
+  ],
+  "wrong": [
+   "Disable all alerts",
+   "Add more alerts",
+   "Lower thresholds"
+  ],
+  "ex": "Dependencies suppress alerts for devices behind a failed parent."
+ },
+ {
+  "q": "Which of the following statements BEST describes alert thresholds?",
+  "correct": [
+   "They are the metric values at which the monitoring system raises an alert."
+  ],
+  "wrong": [
+   "They are the physical rack locations of monitored devices.",
+   "They are the VLAN tags carried across trunk links.",
+   "They are the fiber color codes used in patch panels."
+  ],
+  "ex": "Thresholds define when a metric is a problem."
+ },
+ {
+  "q": "CPU alerts fire constantly because the threshold is set to 30%, and normal usage is 45%.\nWhich is the BEST fix?",
+  "correct": [
+   "Tune to baseline"
+  ],
+  "wrong": [
+   "Ignore the CPU alerts",
+   "Lower the threshold",
+   "Disable CPU monitoring"
+  ],
+  "ex": "Thresholds should reflect normal baselines."
+ },
+ {
+  "q": "Which of the following monitoring capability predicts when a link will run out of capacity?",
+  "correct": [
+   "Trend analysis"
+  ],
+  "wrong": [
+   "A single ping",
+   "A cable test",
+   "A config diff"
+  ],
+  "ex": "Trending utilization projects future needs."
+ },
+ {
+  "q": "An admin investigates a slow application.\nWhich monitoring data would help MOST? (Choose two.)",
+  "correct": [
+   "Latency graphs",
+   "Flow/traffic data"
+  ],
+  "wrong": [
+   "Interface MAC addresses",
+   "Device serial numbers",
+   "Configuration line count"
+  ],
+  "ex": "Performance and traffic data reveal bottlenecks."
+ },
+ {
+  "q": "A switch port shows increasing CRC errors on the monitoring dashboard.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Bad cable"
+  ],
+  "wrong": [
+   "Wrong SNMP string",
+   "Full syslog disk",
+   "An NTP failure"
+  ],
+  "ex": "CRC errors indicate physical-layer problems."
+ },
+ {
+  "q": "Which of the following is a benefit of automated network discovery?",
+  "correct": [
+   "Finds unknown devices"
+  ],
+  "wrong": [
+   "Encrypts management traffic",
+   "Assigns host IPs",
+   "Writes device configs"
+  ],
+  "ex": "Discovery reveals unmanaged or rogue devices."
+ },
+ {
+  "q": "A discovery scan finds an unknown wireless router plugged into a conference room jack.\nWhich is the BEST next step?",
+  "correct": [
+   "Investigate and remove"
+  ],
+  "wrong": [
+   "Add it to the baseline",
+   "Ignore it entirely",
+   "Increase its power"
+  ],
+  "ex": "Unknown devices may be rogue."
+ },
+ {
+  "q": "Which of the following statements BEST describes synthetic monitoring?",
+  "correct": [
+   "Scripted test transactions simulate users to check that a service works."
+  ],
+  "wrong": [
+   "Copies of real user packets are stored for later replay.",
+   "Hardware fan speed readings are collected from each device.",
+   "Fiber optical power is measured at each patch panel."
+  ],
+  "ex": "Synthetic tests run scripted checks."
+ },
+ {
+  "q": "An admin wants to test the login process of a web portal every 5 minutes from three locations.\nWhich approach is BEST?",
+  "correct": [
+   "Synthetic tests"
+  ],
+  "wrong": [
+   "Port mirroring",
+   "Config backups",
+   "Asset scans"
+  ],
+  "ex": "Synthetic monitoring simulates users."
+ },
+ {
+  "q": "A team implements availability monitoring.\nWhich checks are useful? (Choose two.)",
+  "correct": [
+   "Ping key devices",
+   "Test service ports"
+  ],
+  "wrong": [
+   "Count SNMP OIDs per device",
+   "Compare configs to baseline",
+   "Review syslog retention"
+  ],
+  "ex": "Reachability and service checks confirm availability."
+ },
+ {
+  "q": "Which of the following describes \"uptime\" in monitoring reports?",
+  "correct": [
+   "Time available"
+  ],
+  "wrong": [
+   "Time spent patching",
+   "Time until EOS",
+   "Time since purchase"
+  ],
+  "ex": "Uptime measures availability."
+ },
+ {
+  "q": "The SLA promises 99.9% uptime, and management wants proof each month.\nWhich monitoring output is BEST?",
+  "correct": [
+   "Availability reports"
+  ],
+  "wrong": [
+   "Config diff reports",
+   "Asset inventories",
+   "Cable test results"
+  ],
+  "ex": "Availability reports document uptime."
+ },
+ {
+  "q": "Which of the following monitoring solution BEST helps capacity planning?",
+  "correct": [
+   "Performance trending"
+  ],
+  "wrong": [
+   "Config backups",
+   "Rogue detection",
+   "Port mirroring"
+  ],
+  "ex": "Trends show growth."
+ },
+ {
+  "q": "Interface utilization on the internet link has grown 5% per month for a year.\nWhich action is BEST?",
+  "correct": [
+   "Plan an upgrade"
+  ],
+  "wrong": [
+   "Disable link monitoring",
+   "Lower the thresholds",
+   "Ignore the trend"
+  ],
+  "ex": "Trending indicates a future capacity need."
+ },
+ {
+  "q": "Which of the following monitoring solutions would BEST detect a rogue DHCP server?",
+  "correct": [
+   "Traffic analysis"
+  ],
+  "wrong": [
+   "Rack power reports",
+   "Asset label scans",
+   "Config backups"
+  ],
+  "ex": "Unexpected DHCP offers appear in traffic monitoring."
+ },
+ {
+  "q": "An engineer reviews configuration monitoring.\nWhich features are useful? (Choose two.)",
+  "correct": [
+   "Change alerts",
+   "Baseline comparison"
+  ],
+  "wrong": [
+   "Wireless heat map surveys",
+   "Rack power metering",
+   "Latency and jitter graphs"
+  ],
+  "ex": "Config monitoring detects and compares changes."
+ },
+ {
+  "q": "An admin wants a single view showing topology, device status, and link utilization.\nWhich tool is BEST?",
+  "correct": [
+   "An NMS dashboard that combines topology, status, and utilization"
+  ],
+  "wrong": [
+   "A copper cable tester connected to each port",
+   "A fiber light meter used on each uplink",
+   "A loopback plug inserted in each switch"
+  ],
+  "ex": "A network management system provides a unified view."
+ },
+ {
+  "q": "Which of the following statements BEST describes passive monitoring?",
+  "correct": [
+   "It observes existing traffic without generating any test traffic."
+  ],
+  "wrong": [
+   "It sends scripted test transactions to measure the service.",
+   "It pings every host on the network on a fixed schedule.",
+   "It scans every subnet to discover new devices."
+  ],
+  "ex": "Passive monitoring analyzes real traffic."
+ },
+ {
+  "q": "Which of the following statements BEST describes active monitoring?",
+  "correct": [
+   "It generates its own test traffic, such as probes, to measure the network."
+  ],
+  "wrong": [
+   "It only observes existing traffic without sending anything.",
+   "It reads static documentation to infer network health.",
+   "It copies traffic to a monitor port for later review."
+  ],
+  "ex": "Active monitoring sends probes."
+ },
+ {
+  "q": "A team wants to measure real user experience without adding test traffic.\nWhich approach is BEST?",
+  "correct": [
+   "Passive monitoring"
+  ],
+  "wrong": [
+   "Active ICMP probes",
+   "Scheduled synthetic tests",
+   "Network scans"
+  ],
+  "ex": "Passive monitoring observes real traffic."
+ },
+ {
+  "q": "A technician compares active and passive monitoring.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Active sends probes",
+   "Passive observes traffic"
+  ],
+  "wrong": [
+   "Passive monitoring sends probes",
+   "Active monitoring adds no traffic",
+   "Both require a network TAP"
+  ],
+  "ex": "Active generates traffic; passive watches it."
+ },
+ {
+  "q": "Which of the following is MOST likely monitored by environmental sensors integrated into an NMS?",
+  "correct": [
+   "Rack temperature"
+  ],
+  "wrong": [
+   "SSID count",
+   "VLAN names",
+   "Routing tables"
+  ],
+  "ex": "NMS platforms can include environmental metrics."
+ },
+ {
+  "q": "An NMS shows a branch router as down, but users there are working normally.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Monitoring path blocked"
+  ],
+  "wrong": [
+   "The router is down",
+   "Users are offline",
+   "The SSID changed"
+  ],
+  "ex": "The NMS may be blocked from polling."
+ },
+ {
+  "q": "Which of the following statements BEST describes alert fatigue?",
+  "correct": [
+   "Staff start ignoring alerts because there are too many low-value ones."
+  ],
+  "wrong": [
+   "Hardware in the racks overheats after running for a long time.",
+   "Network cables wear out after many years of service.",
+   "UPS batteries lose capacity after several years of use."
+  ],
+  "ex": "Excessive alerts cause staff to miss important ones."
+ },
+ {
+  "q": "Engineers ignore the alert channel because it has hundreds of minor messages daily.\nWhich is the BEST improvement?",
+  "correct": [
+   "Tune and prioritize"
+  ],
+  "wrong": [
+   "Add more alerts",
+   "Mute the channel",
+   "Disable monitoring"
+  ],
+  "ex": "Tuning reduces noise."
+ },
+ {
+  "q": "An engineer uses traffic analysis.\nWhich questions can it answer? (Choose two.)",
+  "correct": [
+   "Top applications",
+   "Top talkers"
+  ],
+  "wrong": [
+   "Rack unit positions",
+   "Cable jacket types",
+   "Configuration line count"
+  ],
+  "ex": "Traffic analysis shows who and what uses bandwidth."
+ },
+ {
+  "q": "Which of the following statements BEST describes a heartbeat check?",
+  "correct": [
+   "A device or service sends or answers a periodic signal to show it is alive."
+  ],
+  "wrong": [
+   "A fiber link sends optical pulses to measure light loss.",
+   "A rack fan reports its speed to the monitoring server.",
+   "A client renews its DHCP lease at a fixed interval."
+  ],
+  "ex": "Heartbeats confirm a system is running."
+ },
+ {
+  "q": "A monitoring tool reports a device as \"flapping.\"\nWhich does this mean?",
+  "correct": [
+   "Repeatedly up/down"
+  ],
+  "wrong": [
+   "Permanently down",
+   "Always stable",
+   "Recently replaced"
+  ],
+  "ex": "Flapping means state changes frequently."
+ },
+ {
+  "q": "Which of the following is MOST likely used to discover devices across subnets?",
+  "correct": [
+   "SNMP/ICMP sweeps"
+  ],
+  "wrong": [
+   "Copper cable certifiers",
+   "Loopback plugs",
+   "Heat map surveys"
+  ],
+  "ex": "Discovery uses network protocols."
+ },
+ {
+  "q": "A discovery scan misses all devices in a remote subnet.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Firewall blocks scan"
+  ],
+  "wrong": [
+   "Too many SSIDs",
+   "Wrong NTP server",
+   "A full disk"
+  ],
+  "ex": "Firewalls may block discovery protocols."
+ },
+ {
+  "q": "A team plans network discovery.\nWhich considerations apply? (Choose two.)",
+  "correct": [
+   "Scan permissions",
+   "Credentials for SNMP"
+  ],
+  "wrong": [
+   "Rack layout of the site",
+   "Office seating chart",
+   "Wi-Fi channel width"
+  ],
+  "ex": "Discovery requires authorization and credentials."
+ },
+ {
+  "q": "A network team wants to know about outages before users call the help desk.\nWhich solutions help MOST? (Choose two.)",
+  "correct": [
+   "Availability monitoring",
+   "SNMP traps/alerts"
+  ],
+  "wrong": [
+   "An annual asset inventory audit",
+   "A printed network diagram",
+   "A yearly wireless site survey"
+  ],
+  "ex": "Proactive checks and traps provide early warning."
+ },
+ {
+  "q": "A switch's CPU spikes to 95% every hour on the hour, and the team wants to correlate it with traffic.\nWhich solution should be reviewed alongside CPU graphs?",
+  "correct": [
+   "Traffic analysis"
+  ],
+  "wrong": [
+   "Asset inventory",
+   "Cable maps",
+   "Floor plans"
+  ],
+  "ex": "Correlating flow data with CPU spikes reveals the cause."
+ }
+]

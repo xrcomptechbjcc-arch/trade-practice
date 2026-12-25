@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following is the BEST reason to monitor temperature in a server room?",
+  "correct": [
+   "Prevent overheating"
+  ],
+  "wrong": [
+   "Improve Wi-Fi",
+   "Raise UPS voltage",
+   "Speed up CPUs"
+  ],
+  "ex": "High temperatures cause failures and shutdowns."
+ },
+ {
+  "q": "Which of the following problems is MOST likely caused by humidity that is too LOW?",
+  "correct": [
+   "Electrostatic discharge"
+  ],
+  "wrong": [
+   "Condensation",
+   "Rack corrosion",
+   "Mold growth"
+  ],
+  "ex": "Dry air increases static buildup and ESD risk."
+ },
+ {
+  "q": "Which of the following problems is MOST likely caused by humidity that is too HIGH?",
+  "correct": [
+   "Condensation and corrosion"
+  ],
+  "wrong": [
+   "Electrostatic discharge",
+   "Static buildup",
+   "Dry air shocks"
+  ],
+  "ex": "Moist air causes condensation and corrosion."
+ },
+ {
+  "q": "Technicians report frequent static shocks in a data center during winter, and the humidity sensor reads 15%.\nWhich is the BEST fix?",
+  "correct": [
+   "Add humidification"
+  ],
+  "wrong": [
+   "Lower the temperature",
+   "Turn off the fans",
+   "Add more racks"
+  ],
+  "ex": "Raise humidity to reduce ESD."
+ },
+ {
+  "q": "Equipment in an IDF located in a basement shows rust on connectors, and the humidity sensor reads 80%.\nWhich is the BEST fix?",
+  "correct": [
+   "Dehumidify the room"
+  ],
+  "wrong": [
+   "Add a humidifier",
+   "Raise the PoE budget",
+   "Move the router"
+  ],
+  "ex": "Lower humidity to stop corrosion."
+ },
+ {
+  "q": "A technician installs environmental sensors in an MDF.\nWhich should be monitored? (Choose two.)",
+  "correct": [
+   "Temperature",
+   "Humidity"
+  ],
+  "wrong": [
+   "Rack door open time",
+   "UPS output frequency",
+   "Noise level in dB"
+  ],
+  "ex": "Temperature and humidity are core environmental metrics."
+ },
+ {
+  "q": "Which of the following fire suppression types is BEST for a data center because it does not damage electronics?",
+  "correct": [
+   "Clean agent gas"
+  ],
+  "wrong": [
+   "Standard wet-pipe sprinklers",
+   "Portable water extinguishers",
+   "Foam-based suppression"
+  ],
+  "ex": "Clean agents (e.g., FM-200, Novec 1230) leave no residue."
+ },
+ {
+  "q": "Which of the following statements BEST describes a wet-pipe sprinkler system?",
+  "correct": [
+   "Water is always held in the pipes and releases when a head opens."
+  ],
+  "wrong": [
+   "The pipes are filled with air until an alarm triggers water.",
+   "A clean agent gas is released instead of any water.",
+   "No water is used, and foam is released when it triggers."
+  ],
+  "ex": "Wet-pipe systems hold water and discharge when heads open."
+ },
+ {
+  "q": "Which of the following describes a dry-pipe sprinkler system?",
+  "correct": [
+   "Pressurized air in pipes"
+  ],
+  "wrong": [
+   "Pipes always hold water",
+   "Uses clean agent gas only",
+   "Uses foam inside the pipes"
+  ],
+  "ex": "Water enters only after the valve trips."
+ },
+ {
+  "q": "A server room must use water-based suppression by code, but management wants to reduce accidental water damage from a broken pipe.\nWhich system is BEST?",
+  "correct": [
+   "Pre-action"
+  ],
+  "wrong": [
+   "Wet-pipe",
+   "Deluge",
+   "Garden hose"
+  ],
+  "ex": "Pre-action requires detection before water fills the pipes."
+ },
+ {
+  "q": "Which of the following statements BEST describes a pre-action system?",
+  "correct": [
+   "Detection must trigger first, then the pipes fill before any head opens."
+  ],
+  "wrong": [
+   "The pipes are always filled with water, ready to discharge.",
+   "Foam is released immediately into the protected room.",
+   "No detection is used, and every head opens at once."
+  ],
+  "ex": "A detection event fills pipes; heads must still open."
+ },
+ {
+  "q": "A manager compares fire suppression for a data center.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Clean agents spare gear",
+   "Pre-action reduces leaks"
+  ],
+  "wrong": [
+   "Wet-pipe protects electronics best",
+   "Water never harms servers",
+   "Foam is ideal for server rooms"
+  ],
+  "ex": "Clean agents and pre-action reduce damage to equipment."
+ },
+ {
+  "q": "Which class of fire involves energized electrical equipment (US)?",
+  "correct": [
+   "Class C"
+  ],
+  "wrong": [
+   "Class A",
+   "Class B",
+   "Class K"
+  ],
+  "ex": "Class C fires involve live electrical equipment."
+ },
+ {
+  "q": "A small fire starts at a power strip in a wiring closet.\nWhich extinguisher is BEST?",
+  "correct": [
+   "CO2 or Class C rated"
+  ],
+  "wrong": [
+   "Water-based Class A only",
+   "Wet chemical Class K only",
+   "Foam for flammable liquids"
+  ],
+  "ex": "Use non-conductive agents on electrical fires."
+ },
+ {
+  "q": "Which of the following is a common target temperature range for data centers?",
+  "correct": [
+   "64–81°F (18–27°C)"
+  ],
+  "wrong": [
+   "40–50°F (4–10°C)",
+   "90–100°F (32–38°C)",
+   "100–110°F (38–43°C)"
+  ],
+  "ex": "ASHRAE recommends roughly 18–27°C inlet."
+ },
+ {
+  "q": "Which of the following is a common target relative humidity for data centers?",
+  "correct": [
+   "About 40–60%"
+  ],
+  "wrong": [
+   "About 5–10%",
+   "About 80–95%",
+   "Exactly 100%"
+  ],
+  "ex": "Moderate humidity balances ESD and condensation risks."
+ },
+ {
+  "q": "Temperature sensors show the top of a rack is 10°F hotter than the bottom.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Hot air recirculation"
+  ],
+  "wrong": [
+   "The room is too cold",
+   "The UPS is old",
+   "The PDU is unlabeled"
+  ],
+  "ex": "Hot exhaust returns to upper intakes, often due to missing blanking panels."
+ },
+ {
+  "q": "An IDF closet has no ventilation, and the switch logs high-temperature alarms every afternoon.\nWhich is the BEST fix?",
+  "correct": [
+   "Add cooling or ventilation"
+  ],
+  "wrong": [
+   "Install a larger PDU",
+   "Add a second switch",
+   "Lower the PoE"
+  ],
+  "ex": "Small closets need airflow or dedicated cooling."
+ },
+ {
+  "q": "Which of the following is the MOST likely result of sustained overheating?",
+  "correct": [
+   "Hardware failure"
+  ],
+  "wrong": [
+   "Faster processing",
+   "Lower power usage",
+   "Better signal"
+  ],
+  "ex": "Heat shortens equipment life and causes shutdowns."
+ },
+ {
+  "q": "A technician configures environmental monitoring alerts.\nWhich alerts are MOST useful? (Choose two.)",
+  "correct": [
+   "High temperature",
+   "Water detected"
+  ],
+  "wrong": [
+   "Low UPS load reading",
+   "Rack door opened",
+   "PDU outlet switched"
+  ],
+  "ex": "Temperature and leak alerts protect equipment."
+ },
+ {
+  "q": "Which of the following sensor detects leaks under a raised floor?",
+  "correct": [
+   "Water/leak sensor"
+  ],
+  "wrong": [
+   "Smoke-only detector",
+   "Motion sensor",
+   "Door contact switch"
+  ],
+  "ex": "Leak sensors detect water from pipes or cooling units."
+ },
+ {
+  "q": "A CRAC unit drips condensate under a raised floor, but no one notices until cables are damaged.\nWhich control would have helped MOST?",
+  "correct": [
+   "Leak detection sensors"
+  ],
+  "wrong": [
+   "More rack blanking panels",
+   "Additional PDU outlets",
+   "Brighter room lighting"
+  ],
+  "ex": "Leak sensors alert staff early."
+ },
+ {
+  "q": "Which of the following statements BEST describes a CRAC unit?",
+  "correct": [
+   "It is a computer room air conditioner that cools data center equipment."
+  ],
+  "wrong": [
+   "It is a rack power distribution unit with metered outlets.",
+   "It is a fire suppression tank that stores clean agent gas.",
+   "It is a battery cabinet that supplies backup power."
+  ],
+  "ex": "Computer room air conditioning cools the space."
+ },
+ {
+  "q": "A data center's cooling unit fails over a weekend, and servers shut down from heat.\nWhich design improvement is BEST?",
+  "correct": [
+   "Redundant cooling"
+  ],
+  "wrong": [
+   "A larger PDU",
+   "More patch cords",
+   "A second SSID"
+  ],
+  "ex": "N+1 cooling prevents single-unit failure from causing outages."
+ },
+ {
+  "q": "Which of the following is the purpose of hot/cold aisle containment?",
+  "correct": [
+   "To keep hot exhaust and cold supply air separated"
+  ],
+  "wrong": [
+   "To lock out visitors without badges",
+   "To store spare cables near racks",
+   "To suppress fires faster in each row"
+  ],
+  "ex": "Containment prevents mixing of hot and cold air."
+ },
+ {
+  "q": "An audit finds that clean agent suppression will discharge, but staff do not know what to do when the alarm sounds.\nWhich is the BEST action?",
+  "correct": [
+   "Train evacuation steps"
+  ],
+  "wrong": [
+   "Disable the alarm system",
+   "Replace with wet-pipe",
+   "Remove the agent tanks"
+  ],
+  "ex": "Staff must evacuate before agent discharge."
+ },
+ {
+  "q": "Which of the following is a safety concern with some gas suppression systems?",
+  "correct": [
+   "Oxygen displacement"
+  ],
+  "wrong": [
+   "Water damage",
+   "Static discharge",
+   "Corrosive foam"
+  ],
+  "ex": "Some agents (e.g., CO2) reduce oxygen and endanger people."
+ },
+ {
+  "q": "A technician lists clean-agent suppression features.\nWhich are TRUE? (Choose two.)",
+  "correct": [
+   "Leaves no residue",
+   "Safe for electronics"
+  ],
+  "wrong": [
+   "Floods the room with water",
+   "Requires foam cleanup",
+   "Conducts electricity"
+  ],
+  "ex": "Clean agents protect electronics without residue."
+ },
+ {
+  "q": "Which of the following is the term for a damaging discharge of static electricity?",
+  "correct": [
+   "ESD"
+  ],
+  "wrong": [
+   "EMI",
+   "RFI",
+   "UPS fault"
+  ],
+  "ex": "Electrostatic discharge damages components."
+ },
+ {
+  "q": "A technician replaces RAM in a switch during a dry winter month.\nWhich practice BEST protects the component?",
+  "correct": [
+   "An ESD strap and mat"
+  ],
+  "wrong": [
+   "Work on carpet",
+   "Wear wool clothing",
+   "Rub the case first"
+  ],
+  "ex": "Grounding prevents ESD damage."
+ },
+ {
+  "q": "Which of the following measures \"dew point\"?",
+  "correct": [
+   "The temperature at which condensation forms"
+  ],
+  "wrong": [
+   "The highest safe voltage for rack equipment",
+   "The maximum fan speed of the CRAC unit",
+   "The lowest safe humidity for the room"
+  ],
+  "ex": "Dew point is the temperature at which moisture condenses."
+ },
+ {
+  "q": "Cold supply air enters a humid room, and water droplets form on rack doors.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Equipment surfaces are cooler than the room's dew point."
+  ],
+  "wrong": [
+   "Static discharge is building up on the rack doors.",
+   "The UPS battery is low and overheating the racks.",
+   "The PDU breaker is overloaded by the new servers."
+  ],
+  "ex": "Surfaces below the dew point collect condensation."
+ },
+ {
+  "q": "Which of the following is MOST likely to trigger an early-warning smoke detection system (VESDA)?",
+  "correct": [
+   "Smoke particles"
+  ],
+  "wrong": [
+   "A rack door opening",
+   "High humidity alone",
+   "Network traffic"
+  ],
+  "ex": "VESDA samples air for smoke particles."
+ },
+ {
+  "q": "A data center wants to detect smoldering cables before visible smoke appears.\nWhich is BEST?",
+  "correct": [
+   "Air-sampling detection"
+  ],
+  "wrong": [
+   "Standard wet sprinklers",
+   "Door access logs",
+   "Motion detectors"
+  ],
+  "ex": "Aspirating smoke detectors catch early particles."
+ },
+ {
+  "q": "An engineer designs environmental controls for an MDF.\nWhich items should be included? (Choose two.)",
+  "correct": [
+   "HVAC with monitoring",
+   "Fire suppression"
+  ],
+  "wrong": [
+   "Carpeted flooring",
+   "Open windows",
+   "Portable space heaters"
+  ],
+  "ex": "Climate control and suppression protect the room."
+ },
+ {
+  "q": "Which of the following is the BEST reason to avoid carpet in server rooms?",
+  "correct": [
+   "Static buildup"
+  ],
+  "wrong": [
+   "Cable routing",
+   "Lower humidity",
+   "Faster cooling"
+  ],
+  "ex": "Carpet increases static."
+ },
+ {
+  "q": "An IDF shares a room with a water heater.\nWhich is the GREATEST environmental risk?",
+  "correct": [
+   "A leak or heat from the water heater could damage the equipment."
+  ],
+  "wrong": [
+   "Electrostatic discharge from the dry closet air",
+   "An overloaded PDU circuit in the closet",
+   "Wireless interference from the water heater"
+  ],
+  "ex": "Water and heat sources threaten network gear."
+ },
+ {
+  "q": "Which of the following is the purpose of an emergency power off (EPO) switch?",
+  "correct": [
+   "To cut power to the room quickly in an emergency"
+  ],
+  "wrong": [
+   "To start the backup generator during outages",
+   "To reset the UPS alarm after a test",
+   "To reboot a single server that has stopped"
+  ],
+  "ex": "EPO cuts power to the room in emergencies."
+ },
+ {
+  "q": "Firefighters need to remove electrical hazards before using water in a data center.\nWhich control helps MOST?",
+  "correct": [
+   "An EPO switch"
+  ],
+  "wrong": [
+   "A blanking panel",
+   "Patch panel labels",
+   "Leak sensors"
+  ],
+  "ex": "EPO de-energizes equipment."
+ },
+ {
+  "q": "A technician audits a wiring closet's environment.\nWhich findings are problems? (Choose two.)",
+  "correct": [
+   "90°F ambient temp",
+   "85% humidity"
+  ],
+  "wrong": [
+   "45% relative humidity",
+   "70°F ambient temp",
+   "Leak sensor installed"
+  ],
+  "ex": "High temperature and humidity both threaten gear."
+ },
+ {
+  "q": "Which of the following is the BEST location for temperature sensors in a rack?",
+  "correct": [
+   "At the server inlets"
+  ],
+  "wrong": [
+   "On the floor outside",
+   "Inside the PDU only",
+   "Behind the UPS"
+  ],
+  "ex": "Inlet temperature matters most for equipment."
+ },
+ {
+  "q": "Room thermostat reads 68°F, but servers report high inlet temperatures.\nWhich is the MOST likely issue?",
+  "correct": [
+   "Poor airflow at the rack is letting hot exhaust reach the inlets."
+  ],
+  "wrong": [
+   "The room is being kept far too cold for the servers.",
+   "The UPS is overloaded and is heating the server inlets.",
+   "The humidity is too low, so static is heating the servers."
+  ],
+  "ex": "Room averages can hide localized hot spots."
+ },
+ {
+  "q": "Which of the following statements BEST describes a hot spot in a data center?",
+  "correct": [
+   "It is a localized area that is much hotter than the rest of the room."
+  ],
+  "wrong": [
+   "It is a wireless hotspot that provides internet to guests.",
+   "It is an overloaded outlet on a rack power distribution unit.",
+   "It is a fully charged UPS that is ready to supply power."
+  ],
+  "ex": "Hot spots are areas with insufficient cooling."
+ },
+ {
+  "q": "Management wants to receive a text when the server room exceeds 85°F.\nWhich is BEST?",
+  "correct": [
+   "Networked env monitor"
+  ],
+  "wrong": [
+   "Wall thermometer only",
+   "Weekly walkthrough",
+   "Sticky-note reminder"
+  ],
+  "ex": "Networked sensors can send alerts."
+ },
+ {
+  "q": "Which of the following fire classes involves ordinary combustibles such as paper (US)?",
+  "correct": [
+   "Class A"
+  ],
+  "wrong": [
+   "Class B",
+   "Class C",
+   "Class D"
+  ],
+  "ex": "Class A covers ordinary solids."
+ },
+ {
+  "q": "A technician explains humidity risks.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Low – ESD",
+   "High – condensation"
+  ],
+  "wrong": [
+   "Low – corrosion",
+   "High – static shocks",
+   "Low – mold growth"
+  ],
+  "ex": "Dry air causes ESD; moist air causes condensation."
+ },
+ {
+  "q": "Which of the following suppression systems floods all heads at once with water?",
+  "correct": [
+   "Deluge"
+  ],
+  "wrong": [
+   "Pre-action",
+   "Clean agent",
+   "Dry chemical"
+  ],
+  "ex": "Deluge systems have open heads and discharge everywhere."
+ },
+ {
+  "q": "A data center designer must choose a system that minimizes both fire damage and water damage to servers.\nWhich is BEST?",
+  "correct": [
+   "Clean agent"
+  ],
+  "wrong": [
+   "Deluge system",
+   "Wet-pipe only",
+   "Water hoses"
+  ],
+  "ex": "Clean agents extinguish without water."
+ },
+ {
+  "q": "A technician recommends fire protection for a new server room.\nWhich choices are BEST? (Choose two.)",
+  "correct": [
+   "Clean agent system",
+   "Early smoke detection"
+  ],
+  "wrong": [
+   "Deluge sprinklers over the racks",
+   "Water extinguishers by the door",
+   "No detection to avoid false alarms"
+  ],
+  "ex": "Clean agents and early detection protect equipment."
+ },
+ {
+  "q": "Sensors in a closet show 95°F and rising after the building HVAC shuts off on weekends.\nWhich is the BEST long-term fix?",
+  "correct": [
+   "Dedicated closet cooling"
+  ],
+  "wrong": [
+   "Lower the PoE budget",
+   "Add another switch",
+   "Open the door"
+  ],
+  "ex": "Network closets need cooling that runs 24/7."
+ }
+]

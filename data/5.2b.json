@@ -1,0 +1,610 @@
+[
+ {
+  "q": "Which of the following interface counters indicates frames with bad checksums?",
+  "correct": [
+   "CRC errors"
+  ],
+  "wrong": [
+   "Output drops counter",
+   "Giants counter",
+   "Broadcast counter"
+  ],
+  "ex": "CRC errors mean the frame check sequence failed."
+ },
+ {
+  "q": "Which of the following BEST describes a runt?",
+  "correct": [
+   "Frame under 64 bytes"
+  ],
+  "wrong": [
+   "Frame over 1518 bytes",
+   "Frame with valid size",
+   "Frame with VLAN tag"
+  ],
+  "ex": "Runts are undersized frames, often from collisions or faults."
+ },
+ {
+  "q": "Which of the following BEST describes a giant?",
+  "correct": [
+   "Frame over max size"
+  ],
+  "wrong": [
+   "Frame under 64 bytes",
+   "Frame with bad CRC only",
+   "Frame sent to broadcast"
+  ],
+  "ex": "Giants exceed the maximum frame size (often an MTU mismatch)."
+ },
+ {
+  "q": "An interface shows rapidly increasing CRC errors, and users report slow transfers.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A bad cable or connection is corrupting frames on that interface."
+  ],
+  "wrong": [
+   "Output drops caused by congestion on the upstream uplink.",
+   "A routing loop between the core and distribution switches.",
+   "A DNS server returning slow answers to the users."
+  ],
+  "ex": "CRC errors usually indicate Layer 1 problems."
+ },
+ {
+  "q": "A trunk port logs many giants after jumbo frames were enabled on only one side.\nWhich is the MOST likely cause?",
+  "correct": [
+   "MTU mismatch"
+  ],
+  "wrong": [
+   "A bad cable on the trunk",
+   "Duplex auto-negotiation",
+   "Native VLAN mismatch"
+  ],
+  "ex": "One side sends frames larger than the other accepts."
+ },
+ {
+  "q": "A technician reviews interface counters.\nWhich counters suggest physical-layer issues? (Choose two.)",
+  "correct": [
+   "CRC errors",
+   "Runts"
+  ],
+  "wrong": [
+   "Unicast packets",
+   "Broadcast packets",
+   "Input bytes"
+  ],
+  "ex": "CRCs and runts point to physical problems or collisions."
+ },
+ {
+  "q": "Which of the following BEST describes output drops?",
+  "correct": [
+   "Egress queue drops"
+  ],
+  "wrong": [
+   "Bad received CRC",
+   "Undersized frames",
+   "PoE power loss"
+  ],
+  "ex": "Output drops occur when egress buffers overflow (congestion)."
+ },
+ {
+  "q": "A switch uplink shows increasing output drops during backup windows.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The uplink is congested by backup traffic, so its egress queue overflows."
+  ],
+  "wrong": [
+   "A duplex mismatch that only appears during backups.",
+   "A bad patch cable that fails when the backups start.",
+   "A spanning tree loop that forms at night only."
+  ],
+  "ex": "Too much traffic for the link causes drops."
+ },
+ {
+  "q": "Which of the following port status indicates the port was shut down by a protection feature?",
+  "correct": [
+   "Err-disabled"
+  ],
+  "wrong": [
+   "Administratively down",
+   "Up/up",
+   "Connected"
+  ],
+  "ex": "Features like port security or BPDU guard err-disable ports."
+ },
+ {
+  "q": "Which of the following port status indicates an admin manually shut the port?",
+  "correct": [
+   "Admin down"
+  ],
+  "wrong": [
+   "Err-disabled state",
+   "LACP suspended state",
+   "Up/up state"
+  ],
+  "ex": "\"shutdown\" puts the port in admin down."
+ },
+ {
+  "q": "\"show interfaces status\" shows a user port as err-disabled after the user connected a small switch.\nWhich feature MOST likely caused this?",
+  "correct": [
+   "BPDU guard shut the port after the user plugged in a switch."
+  ],
+  "wrong": [
+   "UDLD detected a one-way link on the copper user port.",
+   "Port security learned too many DNS servers on the port.",
+   "LACP suspended the port after the user rebooted the PC."
+  ],
+  "ex": "Protective features err-disable ports on violations."
+ },
+ {
+  "q": "A port is listed as \"administratively down.\" The user has no link.\nWhich is the BEST fix?",
+  "correct": [
+   "no shutdown"
+  ],
+  "wrong": [
+   "Replace switch",
+   "Clear counters",
+   "Swap cables"
+  ],
+  "ex": "Enable the port with \"no shutdown.\""
+ },
+ {
+  "q": "A technician recovers an err-disabled port.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Fix root cause",
+   "Bounce the port"
+  ],
+  "wrong": [
+   "Ignore the root cause",
+   "Disable all port security",
+   "Replace the core switch"
+  ],
+  "ex": "Correct the problem, then bounce the port."
+ },
+ {
+  "q": "Which of the following port status is common for LACP members that aren't bundling correctly?",
+  "correct": [
+   "Suspended"
+  ],
+  "wrong": [
+   "Administratively down",
+   "Err-disabled always",
+   "Connected normal"
+  ],
+  "ex": "LACP suspends ports with mismatched settings."
+ },
+ {
+  "q": "Two ports in a port-channel show \"suspended,\" and the bundle runs on only one link.\nWhich is the MOST likely cause?",
+  "correct": [
+   "An LACP mismatch, such as one side set to on and the other to active."
+  ],
+  "wrong": [
+   "A bad patch cable on one member of the port-channel.",
+   "A DNS misconfiguration on the switches at both ends.",
+   "A PoE budget that is exhausted on both switches."
+  ],
+  "ex": "Mismatched speed/duplex/mode suspends members."
+ },
+ {
+  "q": "Which of the following duplex issue causes late collisions and CRC errors?",
+  "correct": [
+   "A duplex mismatch"
+  ],
+  "wrong": [
+   "Full on both",
+   "Half on both",
+   "Auto on both"
+  ],
+  "ex": "One side half, other full causes collisions and errors."
+ },
+ {
+  "q": "A server link set to 100/full on the switch and auto on the server shows late collisions.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Duplex mismatch"
+  ],
+  "wrong": [
+   "MTU mismatch",
+   "VLAN mismatch",
+   "Native VLAN mismatch"
+  ],
+  "ex": "Auto facing a hard-coded port may fall back to half duplex."
+ },
+ {
+  "q": "Which of the following counter BEST indicates collisions on a half-duplex link?",
+  "correct": [
+   "Late collisions"
+  ],
+  "wrong": [
+   "Giants counter",
+   "Output bytes counter",
+   "Unicast packet count"
+  ],
+  "ex": "Late collisions often signal duplex mismatch."
+ },
+ {
+  "q": "An engineer troubleshoots a duplex mismatch.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Match both ends",
+   "Auto on both"
+  ],
+  "wrong": [
+   "Hard-code one side only",
+   "Disable the server port",
+   "Change the access VLAN"
+  ],
+  "ex": "Settings must match."
+ },
+ {
+  "q": "Which of the following describes \"input errors\" counter?",
+  "correct": [
+   "Receive errors"
+  ],
+  "wrong": [
+   "Packets sent",
+   "Broadcasts received",
+   "Port resets"
+  ],
+  "ex": "Input errors summarize receive-side problems."
+ },
+ {
+  "q": "Counters show input errors rising only on one access port; other ports are clean.\nWhich is the BEST first step?",
+  "correct": [
+   "Check that link's cable, patch cord, and NIC before anything else."
+  ],
+  "wrong": [
+   "Replace the switch, since one port is showing errors.",
+   "Clear the counters on every port and ignore the errors.",
+   "Reboot the core switch to reset all interface counters."
+  ],
+  "ex": "Localized errors point to the connected link."
+ },
+ {
+  "q": "Which of the following command clears interface counters on many Cisco switches?",
+  "correct": [
+   "clear counters"
+  ],
+  "wrong": [
+   "show counters",
+   "erase startup-config",
+   "reload"
+  ],
+  "ex": "Clearing counters helps see new errors."
+ },
+ {
+  "q": "A technician clears counters and five minutes later sees CRC errors increasing again.\nWhich conclusion is BEST?",
+  "correct": [
+   "Active issue"
+  ],
+  "wrong": [
+   "Old errors only",
+   "No problem exists",
+   "A counter display bug"
+  ],
+  "ex": "Increasing errors after clearing indicate a current issue."
+ },
+ {
+  "q": "Which of the following BEST describes \"interface resets\" increasing?",
+  "correct": [
+   "Link instability"
+  ],
+  "wrong": [
+   "A normal steady link",
+   "A recently cleared counter",
+   "A configured port speed"
+  ],
+  "ex": "Resets suggest link instability."
+ },
+ {
+  "q": "A student matches counters to causes.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Giants – MTU",
+   "Drops – congestion"
+  ],
+  "wrong": [
+   "Runts – MTU mismatch",
+   "CRC – congestion",
+   "Giants – duplex auto"
+  ],
+  "ex": "Know common counter causes."
+ },
+ {
+  "q": "A port shows \"up/down\" status in \"show ip interface brief.\"\nWhich is the MOST likely meaning?",
+  "correct": [
+   "Protocol down"
+  ],
+  "wrong": [
+   "Fully operational link",
+   "Admin shut on the port",
+   "Port err-disabled now"
+  ],
+  "ex": "Line protocol down suggests Layer 2 issues like keepalive or encapsulation mismatch."
+ },
+ {
+  "q": "Which of the following describes \"down/down\" on an interface?",
+  "correct": [
+   "No physical link"
+  ],
+  "wrong": [
+   "Fully operational",
+   "Admin shutdown only",
+   "Protocol only down"
+  ],
+  "ex": "Down/down usually means no cable or remote end down."
+ },
+ {
+  "q": "A router serial interface shows \"up/down\" after replacing the remote router.\nWhich is the MOST likely cause?",
+  "correct": [
+   "An encapsulation mismatch between the old and new routers."
+  ],
+  "wrong": [
+   "A bad fiber patch cable at the router's serial interface.",
+   "A DNS failure on the remote router after it was replaced.",
+   "An expired DHCP lease on the router's serial interface."
+  ],
+  "ex": "Mismatched encapsulation keeps protocol down."
+ },
+ {
+  "q": "Which of the following feature automatically re-enables err-disabled ports after a timer?",
+  "correct": [
+   "Auto recovery"
+  ],
+  "wrong": [
+   "STP PortFast mode",
+   "BPDU filtering",
+   "VTP pruning"
+  ],
+  "ex": "Recovery timers bring ports back after a set interval."
+ },
+ {
+  "q": "A technician investigates high output drops on a server port.\nWhich solutions help? (Choose two.)",
+  "correct": [
+   "Faster link",
+   "Apply QoS"
+  ],
+  "wrong": [
+   "Lower MTU to 500 bytes",
+   "Disable the server port",
+   "Enable half duplex"
+  ],
+  "ex": "More bandwidth or prioritization reduce drops."
+ },
+ {
+  "q": "An interface shows input queue drops during traffic bursts.\nWhich is the MOST likely cause?",
+  "correct": [
+   "CPU/buffer limits"
+  ],
+  "wrong": [
+   "A duplex mismatch",
+   "A wrong access VLAN",
+   "A missing native VLAN"
+  ],
+  "ex": "Input drops indicate processing or buffer limits."
+ },
+ {
+  "q": "Which of the following BEST describes \"err-disabled\" causes?",
+  "correct": [
+   "Protection features"
+  ],
+  "wrong": [
+   "Manual shutdown only",
+   "LACP member mismatch",
+   "Normal link-up event"
+  ],
+  "ex": "Port security, BPDU guard, UDLD, and others trigger it."
+ },
+ {
+  "q": "A fiber link becomes err-disabled with reason \"udld.\"\nWhich issue is MOST likely?",
+  "correct": [
+   "One-way link"
+  ],
+  "wrong": [
+   "A duplex mismatch",
+   "An MTU mismatch",
+   "PoE overload on port"
+  ],
+  "ex": "UDLD detects one-way fiber links."
+ },
+ {
+  "q": "Which of the following describes the \"show interfaces\" command use?",
+  "correct": [
+   "View counters"
+  ],
+  "wrong": [
+   "Configure VLANs",
+   "Reset admin passwords",
+   "Show the ARP cache"
+  ],
+  "ex": "It displays interface statistics and errors."
+ },
+ {
+  "q": "An engineer checks port status.\nWhich states require admin action to restore? (Choose two.)",
+  "correct": [
+   "Admin down",
+   "Err-disabled"
+  ],
+  "wrong": [
+   "Connected state",
+   "Up/up state",
+   "STP forwarding"
+  ],
+  "ex": "These states need intervention."
+ },
+ {
+  "q": "A port shows \"notconnect\" in \"show interfaces status.\"\nWhich is the MOST likely cause?",
+  "correct": [
+   "No link"
+  ],
+  "wrong": [
+   "Admin shutdown",
+   "Err-disabled state",
+   "LACP suspended"
+  ],
+  "ex": "notconnect means no link detected."
+ },
+ {
+  "q": "Which of the following counter would MOST likely increase due to a bad NIC transmitting garbage?",
+  "correct": [
+   "Input errors"
+  ],
+  "wrong": [
+   "Unicast packet count",
+   "Output byte count",
+   "Interface uptime"
+  ],
+  "ex": "Corrupt frames cause receive errors."
+ },
+ {
+  "q": "A switch port has CRC errors. Replacing the cable doesn't help, but moving the PC to another port does.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Bad switch port"
+  ],
+  "wrong": [
+   "A bad patch cable",
+   "A bad PC NIC",
+   "A duplex mismatch"
+  ],
+  "ex": "The original port is suspect."
+ },
+ {
+  "q": "Which of the following describes \"giants\" when jumbo frames are expected?",
+  "correct": [
+   "MTU not raised"
+  ],
+  "wrong": [
+   "Correct normal operation",
+   "A duplex mismatch",
+   "A bad cable termination"
+  ],
+  "ex": "Ports must allow larger MTU for jumbo frames."
+ },
+ {
+  "q": "A storage network uses jumbo frames.\nWhich settings must match end to end? (Choose two.)",
+  "correct": [
+   "Switch MTU",
+   "Host MTU"
+  ],
+  "wrong": [
+   "Port speed on hosts",
+   "Native VLAN on trunks",
+   "STP priority on switches"
+  ],
+  "ex": "All devices in the path must support the MTU."
+ },
+ {
+  "q": "A port shows many \"runts\" and \"collisions\" on a half-duplex link to an old hub.\nWhich is the BEST improvement?",
+  "correct": [
+   "Replace the hub"
+  ],
+  "wrong": [
+   "Shorten the patch cables",
+   "Raise the MTU",
+   "Enable PoE on the port"
+  ],
+  "ex": "Switches with full duplex eliminate collisions."
+ },
+ {
+  "q": "Which of the following port status indicates normal operation on Cisco \"show interfaces status\"?",
+  "correct": [
+   "connected"
+  ],
+  "wrong": [
+   "err-disabled",
+   "disabled",
+   "notconnect"
+  ],
+  "ex": "connected means the port is up."
+ },
+ {
+  "q": "After a BPDU guard violation, the port is err-disabled. The user removed the switch they connected.\nWhich is the BEST action?",
+  "correct": [
+   "Re-enable the port"
+  ],
+  "wrong": [
+   "Disable BPDU guard",
+   "Replace the switch",
+   "Ignore it"
+  ],
+  "ex": "With the cause removed, re-enable the port."
+ },
+ {
+  "q": "Which of the following counter indicates traffic exceeding the configured rate in a policer?",
+  "correct": [
+   "Exceed drops"
+  ],
+  "wrong": [
+   "CRC error counter",
+   "Runts counter",
+   "Giants counter"
+  ],
+  "ex": "Policers drop or mark excess traffic."
+ },
+ {
+  "q": "A technician interprets port status.\nWhich pairs are CORRECT? (Choose two.)",
+  "correct": [
+   "Admin – shutdown",
+   "Err – violation"
+  ],
+  "wrong": [
+   "Suspended – bad cable",
+   "Connected – no link",
+   "Notconnect – working"
+  ],
+  "ex": "Know each status meaning."
+ },
+ {
+  "q": "A port with an IP phone and PC shows err-disabled due to \"psecure-violation.\"\nWhich setting is MOST likely wrong?",
+  "correct": [
+   "Max MAC too low"
+  ],
+  "wrong": [
+   "MTU set too large",
+   "Duplex set to half",
+   "Speed set to 10 Mbps"
+  ],
+  "ex": "Phone and PC need at least two MACs."
+ },
+ {
+  "q": "Which of the following BEST describes the importance of baselining interface counters?",
+  "correct": [
+   "Spot anomalies"
+  ],
+  "wrong": [
+   "Hide existing errors",
+   "Reduce port speed",
+   "Disable unused ports"
+  ],
+  "ex": "Baselines show what is normal."
+ },
+ {
+  "q": "An uplink shows 0.01% CRC errors that have been stable for months.\nWhich is the BEST action?",
+  "correct": [
+   "Keep monitoring the uplink, since the low error rate has been stable."
+  ],
+  "wrong": [
+   "Replace the core switch now before the errors grow.",
+   "Disable error counters so the issue no longer appears.",
+   "Shut down the uplink until the vendor can inspect it."
+  ],
+  "ex": "Trending determines urgency."
+ },
+ {
+  "q": "Which of the following BEST summarizes interface issues?",
+  "correct": [
+   "Counters, states"
+  ],
+  "wrong": [
+   "Routing tables only",
+   "DNS records only",
+   "VLAN names only"
+  ],
+  "ex": "Interface troubleshooting uses counters and status."
+ },
+ {
+  "q": "Which of the following is MOST likely when a port shows \"disabled\" status?",
+  "correct": [
+   "Admin shutdown"
+  ],
+  "wrong": [
+   "Active link",
+   "Normal forwarding",
+   "Connected device"
+  ],
+  "ex": "Disabled indicates the port is shut."
+ }
+]

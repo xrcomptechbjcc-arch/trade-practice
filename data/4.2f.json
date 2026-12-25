@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes ARP spoofing?",
+  "correct": [
+   "Forged ARP impersonation"
+  ],
+  "wrong": [
+   "Forged DNS record injection",
+   "Rogue DHCP lease offers",
+   "Double-tagged VLAN frames"
+  ],
+  "ex": "The attacker sends ARP messages claiming another host's IP."
+ },
+ {
+  "q": "Which of the following host does an attacker MOST often impersonate with ARP spoofing?",
+  "correct": [
+   "Default gateway"
+  ],
+  "wrong": [
+   "Root DNS server",
+   "Public website",
+   "Printer queue"
+  ],
+  "ex": "Impersonating the gateway captures off-subnet traffic."
+ },
+ {
+  "q": "An attacker's laptop replies to ARP requests for 10.1.1.1 with its own MAC address.\nWhich attack is this?",
+  "correct": [
+   "ARP spoofing"
+  ],
+  "wrong": [
+   "DNS spoofing",
+   "DHCP starvation",
+   "MAC flooding"
+  ],
+  "ex": "Answering for another IP is ARP spoofing."
+ },
+ {
+  "q": "A student compares ARP spoofing and ARP poisoning.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "Spoofing sends ARP",
+   "Poisoning is result"
+  ],
+  "wrong": [
+   "Spoofing targets DNS caches",
+   "Poisoning requires a DHCP server",
+   "Neither one affects Layer 2"
+  ],
+  "ex": "Spoofed messages lead to poisoned caches."
+ },
+ {
+  "q": "Which of the following is a prerequisite for ARP spoofing?",
+  "correct": [
+   "Local network access"
+  ],
+  "wrong": [
+   "Control of a DNS root",
+   "An ISP peering session",
+   "A public certificate"
+  ],
+  "ex": "ARP spoofing works within a broadcast domain."
+ },
+ {
+  "q": "A rogue device in a classroom spoofs the IP of the school's file server via ARP.\nWhich impact is MOST likely?",
+  "correct": [
+   "Students' traffic meant for the file server can be intercepted by the rogue device."
+  ],
+  "wrong": [
+   "The file server gains extra bandwidth from the rogue device.",
+   "Every switch port in the classroom is shut down automatically.",
+   "The DHCP server stops issuing leases to the classroom."
+  ],
+  "ex": "Clients send file traffic to the impostor."
+ },
+ {
+  "q": "Which of the following switch features drops ARP packets whose IP-MAC pair doesn't match a binding?",
+  "correct": [
+   "Dynamic ARP Inspection"
+  ],
+  "wrong": [
+   "Storm control on ports",
+   "Spanning tree root guard",
+   "Link aggregation control"
+  ],
+  "ex": "DAI enforces valid ARP."
+ },
+ {
+  "q": "An engineer prevents ARP spoofing on access switches.\nWhich configurations are needed? (Choose two.)",
+  "correct": [
+   "DHCP snooping",
+   "DAI on user VLANs"
+  ],
+  "wrong": [
+   "Trust all access ports",
+   "Disable snooping",
+   "Use VLAN 1 for users"
+  ],
+  "ex": "Snooping builds bindings; DAI enforces them."
+ },
+ {
+  "q": "Which of the following describes MAC spoofing?",
+  "correct": [
+   "Changing NIC's MAC"
+  ],
+  "wrong": [
+   "Changing DNS records",
+   "Changing DHCP options",
+   "Changing VLAN tags"
+  ],
+  "ex": "Attackers set their NIC to another device's MAC address."
+ },
+ {
+  "q": "An attacker changes their laptop's MAC to match an authorized printer to bypass MAC filtering.\nWhich attack is this?",
+  "correct": [
+   "MAC spoofing"
+  ],
+  "wrong": [
+   "ARP poisoning",
+   "DNS hijacking",
+   "VLAN hopping"
+  ],
+  "ex": "Cloning a MAC is MAC spoofing."
+ },
+ {
+  "q": "Which of the following controls is WEAK against MAC spoofing?",
+  "correct": [
+   "MAC filtering only"
+  ],
+  "wrong": [
+   "802.1X with certificates",
+   "NAC with posture",
+   "EAP-TLS authentication"
+  ],
+  "ex": "MAC addresses are easily changed."
+ },
+ {
+  "q": "A wireless network relies only on MAC filtering, and an attacker sniffs an allowed MAC and connects.\nWhich is the BEST improvement?",
+  "correct": [
+   "802.1X auth"
+  ],
+  "wrong": [
+   "A longer SSID name",
+   "A hidden SSID",
+   "More access points"
+  ],
+  "ex": "Real authentication replaces MAC trust."
+ },
+ {
+  "q": "A security analyst lists spoofing attacks.\nWhich are spoofing attacks? (Choose two.)",
+  "correct": [
+   "ARP spoofing",
+   "MAC spoofing"
+  ],
+  "wrong": [
+   "SYN cookie protection",
+   "Dynamic ARP Inspection",
+   "IPv6 RA Guard"
+  ],
+  "ex": "Spoofing impersonates addresses."
+ },
+ {
+  "q": "Which of the following log message would MOST likely appear when DAI blocks spoofing?",
+  "correct": [
+   "Invalid ARP drop"
+  ],
+  "wrong": [
+   "A DNS timeout",
+   "A DHCP NAK",
+   "An STP change"
+  ],
+  "ex": "DAI logs dropped invalid ARPs."
+ },
+ {
+  "q": "A help desk receives calls that the network \"drops every few seconds\" for users near one desk where a new device was plugged in.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A device on the LAN is spoofing the gateway's MAC address intermittently."
+  ],
+  "wrong": [
+   "The DNS server is misconfigured with the wrong forwarders.",
+   "The DHCP scope has run out of available addresses.",
+   "The switch in the wiring closet is overheating because of poor rack cooling."
+  ],
+  "ex": "A device spoofing the gateway disrupts traffic."
+ },
+ {
+  "q": "Which of the following is the BEST way to verify the real MAC of the default gateway?",
+  "correct": [
+   "Check the router interface"
+  ],
+  "wrong": [
+   "Check the DNS records",
+   "Check the DHCP leases",
+   "Check the hosts file"
+  ],
+  "ex": "Compare against the router's actual interface MAC."
+ },
+ {
+  "q": "A technician compares the gateway MAC on a PC with the router's interface MAC; they don't match.\nWhich is the MOST likely conclusion?",
+  "correct": [
+   "Gateway spoofed"
+  ],
+  "wrong": [
+   "Router misnamed",
+   "DNS stale",
+   "DHCP full"
+  ],
+  "ex": "A mismatch indicates spoofing."
+ },
+ {
+  "q": "Which of the following describes an attacker sending gratuitous ARPs for the gateway IP?",
+  "correct": [
+   "ARP spoofing"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "Smurf attack",
+   "Slowloris"
+  ],
+  "ex": "Gratuitous ARPs can announce a false owner."
+ },
+ {
+  "q": "An incident responder handles active ARP spoofing.\nWhich steps are appropriate? (Choose two.)",
+  "correct": [
+   "Shut attacker port",
+   "Restore ARP caches"
+  ],
+  "wrong": [
+   "Disable encryption",
+   "Enable DTP",
+   "Trust all ports"
+  ],
+  "ex": "Contain and recover."
+ },
+ {
+  "q": "Which of the following protocols is MOST at risk from ARP spoofing on a LAN?",
+  "correct": [
+   "Telnet"
+  ],
+  "wrong": [
+   "SSH (TCP 22)",
+   "HTTPS (TCP 443)",
+   "SFTP over SSH"
+  ],
+  "ex": "Unencrypted protocols expose data when intercepted."
+ },
+ {
+  "q": "An admin manages switches via Telnet on a LAN where ARP spoofing is possible.\nWhich risk is GREATEST?",
+  "correct": [
+   "An attacker can capture the admin's Telnet credentials in cleartext."
+  ],
+  "wrong": [
+   "Switch management sessions will become noticeably faster for the admin.",
+   "The switches will automatically upgrade their firmware over Telnet.",
+   "The DHCP server will stop issuing leases to the switches."
+  ],
+  "ex": "Telnet credentials are cleartext."
+ },
+ {
+  "q": "Which of the following BEST protects management credentials from ARP-spoofing interception?",
+  "correct": [
+   "SSH"
+  ],
+  "wrong": [
+   "Telnet",
+   "HTTP",
+   "TFTP"
+  ],
+  "ex": "SSH encrypts sessions."
+ },
+ {
+  "q": "A security team wants to stop ARP spoofing in a server VLAN where all servers use static IPs.\nWhich is BEST?",
+  "correct": [
+   "DAI with ARP ACLs"
+  ],
+  "wrong": [
+   "DAI without bindings",
+   "Disable DAI",
+   "Use VLAN 1"
+  ],
+  "ex": "Static hosts need ARP ACLs for DAI."
+ },
+ {
+  "q": "Which of the following describes an \"ARP ACL\"?",
+  "correct": [
+   "Static IP-MAC bindings"
+  ],
+  "wrong": [
+   "DNS filter list",
+   "DHCP scope list",
+   "Firewall NAT rule"
+  ],
+  "ex": "ARP ACLs define allowed bindings for static hosts."
+ },
+ {
+  "q": "An admin deploys DAI on a VLAN with DHCP clients and static servers.\nWhich are needed? (Choose two.)",
+  "correct": [
+   "Snooping bindings",
+   "Static ARP ACLs"
+  ],
+  "wrong": [
+   "Trust all access ports",
+   "Disable DHCP snooping",
+   "Remove the VLAN entirely"
+  ],
+  "ex": "Both dynamic and static hosts need valid bindings."
+ },
+ {
+  "q": "Wi-Fi guests are spoofing the gateway's MAC to intercept other guests' traffic.\nWhich wireless feature BEST prevents this?",
+  "correct": [
+   "Client isolation"
+  ],
+  "wrong": [
+   "Hidden SSID name",
+   "Longer DHCP leases",
+   "Wider channel width"
+  ],
+  "ex": "Isolation blocks client-to-client frames."
+ },
+ {
+  "q": "Which of the following OSI layer address is forged in ARP spoofing?",
+  "correct": [
+   "MAC (Layer 2)"
+  ],
+  "wrong": [
+   "Port (Layer 4)",
+   "URL (Layer 7)",
+   "Signal (Layer 1)"
+  ],
+  "ex": "ARP spoofing falsifies the MAC binding."
+ },
+ {
+  "q": "An attacker uses ARP spoofing to redirect traffic, then modifies DNS responses passing through.\nWhich combination of attacks is this?",
+  "correct": [
+   "ARP + DNS spoofing"
+  ],
+  "wrong": [
+   "MAC flooding and phishing",
+   "VLAN hopping and smurf",
+   "Evil twin and SYN flood"
+  ],
+  "ex": "On-path position enables response tampering."
+ },
+ {
+  "q": "Which of the following describes the role of ARP spoofing in on-path attacks?",
+  "correct": [
+   "Positions the attacker"
+  ],
+  "wrong": [
+   "Encrypts the channel",
+   "Assigns IP addresses",
+   "Resolves host names"
+  ],
+  "ex": "Spoofing places the attacker between endpoints."
+ },
+ {
+  "q": "A network engineer reviews ARP spoofing indicators.\nWhich are indicators? (Choose two.)",
+  "correct": [
+   "Gateway MAC change",
+   "IP conflicts"
+  ],
+  "wrong": [
+   "Faster DNS replies",
+   "Normal ARP traffic volume",
+   "Stable ARP caches"
+  ],
+  "ex": "Changing mappings and IP conflicts are clues."
+ },
+ {
+  "q": "Windows hosts show \"IP address conflict\" warnings for the gateway address.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A device is spoofing the gateway's IP address with forged ARP replies."
+  ],
+  "wrong": [
+   "The DNS cache on each host contains outdated gateway entries.",
+   "The DHCP server is issuing leases that are far too long.",
+   "The switch is running an old version of spanning tree protocol on its uplinks."
+  ],
+  "ex": "Another device claims the gateway IP."
+ },
+ {
+  "q": "Which of the following features prevents IP spoofing at the switch port level by filtering source IPs?",
+  "correct": [
+   "IP Source Guard"
+  ],
+  "wrong": [
+   "BPDU guard on edge ports",
+   "STP PortFast on edges",
+   "VTP pruning on trunks"
+  ],
+  "ex": "IP Source Guard uses snooping bindings to filter traffic."
+ },
+ {
+  "q": "An attacker spoofs a different IP address on an access port to bypass ACLs.\nWhich switch feature BEST prevents this?",
+  "correct": [
+   "IP Source Guard"
+  ],
+  "wrong": [
+   "Broadcast storm control",
+   "LACP link bundling",
+   "STP root guard"
+  ],
+  "ex": "Source Guard blocks unbound source IPs."
+ },
+ {
+  "q": "Which of the following three features together form common Layer 2 first-hop security?",
+  "correct": [
+   "Snoop, DAI, IPSG"
+  ],
+  "wrong": [
+   "STP, VTP, and CDP",
+   "DNS, NTP, and SNMP",
+   "LACP, PAgP, and DTP"
+  ],
+  "ex": "These features validate DHCP, ARP, and source IPs."
+ },
+ {
+  "q": "A security engineer deploys first-hop security.\nWhich features protect against spoofing? (Choose two.)",
+  "correct": [
+   "DAI",
+   "IP Source Guard"
+  ],
+  "wrong": [
+   "STP PortFast on edges",
+   "LACP link bundling",
+   "CDP neighbor discovery"
+  ],
+  "ex": "Both validate address bindings."
+ },
+ {
+  "q": "A school wants students' laptops unable to impersonate teacher devices on the wired network.\nWhich approach is BEST?",
+  "correct": [
+   "802.1X + DAI"
+  ],
+  "wrong": [
+   "Hidden SSID",
+   "More VLAN 1 ports",
+   "Telnet"
+  ],
+  "ex": "Authentication and ARP validation prevent impersonation."
+ },
+ {
+  "q": "Which of the following describes \"ARP spoofing for DoS\"?",
+  "correct": [
+   "Map gateway to fake MAC"
+  ],
+  "wrong": [
+   "Encrypt gateway traffic",
+   "Speed up gateway",
+   "Assign gateway via DHCP"
+  ],
+  "ex": "Pointing the gateway to a nonexistent MAC blackholes traffic."
+ },
+ {
+  "q": "All hosts on a VLAN lose internet access, and their caches show the gateway IP mapped to 00:00:00:00:00:01.\nWhich attack is MOST likely?",
+  "correct": [
+   "ARP spoofing DoS"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "DHCP exhaustion",
+   "Evil twin"
+  ],
+  "ex": "A bogus MAC blackholes traffic."
+ },
+ {
+  "q": "Which of the following is the BEST long-term defense against ARP spoofing in enterprise LANs?",
+  "correct": [
+   "DAI"
+  ],
+  "wrong": [
+   "Static ARP on every host",
+   "Hidden SSIDs",
+   "Telnet"
+  ],
+  "ex": "DAI scales better than per-host static entries."
+ },
+ {
+  "q": "An admin compares spoofing defenses.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Static ARP is hard to scale",
+   "DAI scales centrally"
+  ],
+  "wrong": [
+   "DAI requires static ARP everywhere",
+   "Static ARP is automatic",
+   "DAI disables DHCP"
+  ],
+  "ex": "DAI is centralized; static ARP is manual."
+ },
+ {
+  "q": "An attacker on the voice VLAN spoofs the call manager's IP.\nWhich control BEST prevents this?",
+  "correct": [
+   "DAI on voice VLAN"
+  ],
+  "wrong": [
+   "Disable QoS on phones",
+   "Hide the voice SSID",
+   "Install a larger PDU"
+  ],
+  "ex": "Apply DAI on all user-facing VLANs."
+ },
+ {
+  "q": "Which of the following is MOST likely to be logged by a host when its IP is spoofed by another device?",
+  "correct": [
+   "An IP conflict warning"
+  ],
+  "wrong": [
+   "A DNS NXDOMAIN reply",
+   "A DHCP lease renewal",
+   "A BPDU guard event"
+  ],
+  "ex": "Hosts detect duplicate IP usage."
+ },
+ {
+  "q": "An analyst finds an ARP reply where the sender IP is the gateway but the sender MAC belongs to a Raspberry Pi.\nWhich is the BEST conclusion?",
+  "correct": [
+   "A device on the network is spoofing the gateway with forged ARP replies."
+  ],
+  "wrong": [
+   "This is normal gateway behavior and needs no further action.",
+   "The DNS server is returning the wrong address for the gateway.",
+   "The DHCP server has assigned the gateway a new address."
+  ],
+  "ex": "The Pi is impersonating the gateway."
+ },
+ {
+  "q": "Which of the following tool can generate spoofed ARP replies?",
+  "correct": [
+   "arpspoof"
+  ],
+  "wrong": [
+   "dig (DNS lookup)",
+   "tracert (path trace)",
+   "ping (ICMP echo)"
+  ],
+  "ex": "arpspoof is part of the dsniff suite."
+ },
+ {
+  "q": "A team writes an ARP spoofing response playbook.\nWhich steps belong in it? (Choose two.)",
+  "correct": [
+   "Find attacker MAC",
+   "Isolate port"
+  ],
+  "wrong": [
+   "Disable all of the VLANs",
+   "Turn off the DHCP server",
+   "Remove internal DNS"
+  ],
+  "ex": "Identify and contain."
+ },
+ {
+  "q": "Which of the following is MOST likely used to locate the switch port of a spoofing MAC?",
+  "correct": [
+   "MAC table"
+  ],
+  "wrong": [
+   "The DNS zone file",
+   "The DHCP option list",
+   "The NTP peer list"
+  ],
+  "ex": "The MAC table shows which port learned the MAC."
+ },
+ {
+  "q": "A technician finds the spoofing MAC learned on port Gi1/0/24 of an IDF switch.\nWhich is the BEST next step?",
+  "correct": [
+   "Shut down port Gi1/0/24 and investigate the device connected to it."
+  ],
+  "wrong": [
+   "Reboot the core switch to clear every MAC address table.",
+   "Disable DAI on the IDF switch so the alerts stop.",
+   "Change the SSID on all wireless access points in the building."
+  ],
+  "ex": "Disabling the port stops the attack."
+ },
+ {
+  "q": "Which of the following BEST describes the difference between ARP spoofing and IP spoofing?",
+  "correct": [
+   "Fakes MAC binding"
+  ],
+  "wrong": [
+   "ARP fakes a DNS name",
+   "Both fake VLAN tags",
+   "Both fake SSID names"
+  ],
+  "ex": "ARP spoofing falsifies IP-to-MAC; IP spoofing falsifies source IP."
+ },
+ {
+  "q": "A company encrypts all internal traffic and enables DAI.\nWhich statement about ARP spoofing is TRUE?",
+  "correct": [
+   "The risk is greatly reduced, though DAI and encryption do not remove it entirely."
+  ],
+  "wrong": [
+   "The risk is greatly increased because encryption hides the attacks.",
+   "ARP spoofing becomes impossible on every VLAN in the company.",
+   "The risk is unchanged because neither control affects Layer 2 at all."
+  ],
+  "ex": "Layered controls block and neutralize spoofing."
+ },
+ {
+  "q": "Which of the following BEST summarizes ARP spoofing?",
+  "correct": [
+   "Impersonating an IP"
+  ],
+  "wrong": [
+   "Flooding the CAM table",
+   "Forging DHCP leases",
+   "Double-tagging frames"
+  ],
+  "ex": "The attacker falsely answers for another address."
+ }
+]

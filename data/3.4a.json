@@ -1,0 +1,609 @@
+[
+ {
+  "q": "Which of the following statements BEST describes a DHCP scope?",
+  "correct": [
+   "It is the range of addresses and options a DHCP server can lease on a subnet."
+  ],
+  "wrong": [
+   "It is the list of DNS records that the zone server holds.",
+   "It is the group of VLANs that are carried on a trunk link.",
+   "It is the set of firewall rules applied to a subnet."
+  ],
+  "ex": "A scope defines the addresses and options DHCP can hand out."
+ },
+ {
+  "q": "Which of the following BEST describes a DHCP reservation?",
+  "correct": [
+   "Fixed IP for a MAC"
+  ],
+  "wrong": [
+   "A range excluded from leasing",
+   "A relay to another subnet",
+   "A lease time for all clients"
+  ],
+  "ex": "Reservations always give the same address to a specific client."
+ },
+ {
+  "q": "A network printer must always receive 10.1.1.50 from DHCP so users' print queues keep working.\nWhich is the BEST configuration?",
+  "correct": [
+   "A DHCP reservation"
+  ],
+  "wrong": [
+   "An exclusion range",
+   "A static scope",
+   "A shorter lease"
+  ],
+  "ex": "A reservation ties the address to the printer's MAC."
+ },
+ {
+  "q": "Which of the following statements BEST describes a DHCP exclusion?",
+  "correct": [
+   "It is a range of addresses inside the scope that the server will not assign."
+  ],
+  "wrong": [
+   "It is a set of addresses that are always given to one MAC.",
+   "It is a set of addresses that are relayed to another server.",
+   "It is a set of addresses reserved for APIPA."
+  ],
+  "ex": "Exclusions keep part of the scope for static use."
+ },
+ {
+  "q": "Servers in 192.168.10.0/24 use static IPs .1 through .20. The DHCP scope is .1 through .254.\nWhich change BEST prevents conflicts?",
+  "correct": [
+   "Exclude .1–.20"
+  ],
+  "wrong": [
+   "Reserve .21–.254",
+   "Shorten the lease",
+   "Add DNS options"
+  ],
+  "ex": "Exclude statically assigned addresses from the scope."
+ },
+ {
+  "q": "A technician configures a new DHCP scope.\nWhich settings are commonly included? (Choose two.)",
+  "correct": [
+   "Default gateway option",
+   "DNS server option"
+  ],
+  "wrong": [
+   "The switch's SNMP community",
+   "The AP's SSID broadcast name",
+   "The router's OSPF area ID"
+  ],
+  "ex": "Gateway (option 3) and DNS (option 6) are standard options."
+ },
+ {
+  "q": "Which of the following DHCP options specifies the default gateway?",
+  "correct": [
+   "Option 3"
+  ],
+  "wrong": [
+   "Option 6",
+   "Option 15",
+   "Option 51"
+  ],
+  "ex": "Option 3 is the router (default gateway)."
+ },
+ {
+  "q": "Which of the following DHCP options specifies DNS servers?",
+  "correct": [
+   "Option 6"
+  ],
+  "wrong": [
+   "Option 3",
+   "Option 43",
+   "Option 66"
+  ],
+  "ex": "Option 6 lists DNS servers."
+ },
+ {
+  "q": "Which of the following DHCP options is commonly used to provide a TFTP server for IP phones?",
+  "correct": [
+   "Option 66/150"
+  ],
+  "wrong": [
+   "Option 3",
+   "Option 6",
+   "Option 51"
+  ],
+  "ex": "Options 66 and 150 point phones to TFTP servers."
+ },
+ {
+  "q": "Clients get IP addresses but cannot browse the internet by name. They can ping 8.8.8.8.\nWhich DHCP setting is MOST likely missing?",
+  "correct": [
+   "DNS server option"
+  ],
+  "wrong": [
+   "Default gateway option",
+   "Lease time option",
+   "Subnet mask setting"
+  ],
+  "ex": "Name resolution fails without DNS servers."
+ },
+ {
+  "q": "Clients receive IPs and can reach local hosts but nothing on other subnets.\nWhich DHCP option is MOST likely wrong?",
+  "correct": [
+   "The default gateway option"
+  ],
+  "wrong": [
+   "The DNS domain suffix",
+   "The lease time",
+   "The TFTP option"
+  ],
+  "ex": "Without a gateway, traffic can't leave the subnet."
+ },
+ {
+  "q": "Which of the following statements BEST describes DHCP lease time?",
+  "correct": [
+   "It is how long a client may use an assigned address before renewing it."
+  ],
+  "wrong": [
+   "It is how long the DHCP server takes to boot after a restart.",
+   "It is how long a resolver caches a DNS name before expiring it.",
+   "It is how long an ARP entry stays in a host's cache."
+  ],
+  "ex": "Lease time controls how long a client may use an address."
+ },
+ {
+  "q": "A coffee shop's guest DHCP scope runs out of addresses each afternoon. Customers stay about an hour.\nWhich change is BEST?",
+  "correct": [
+   "Shorten lease time"
+  ],
+  "wrong": [
+   "Lengthen lease to 8 days",
+   "Add DNS servers",
+   "Disable DHCP"
+  ],
+  "ex": "Short leases recycle addresses quickly."
+ },
+ {
+  "q": "Which of the following statements BEST describes a DHCP relay (IP helper)?",
+  "correct": [
+   "It forwards DHCP broadcasts from a client subnet to a server on another subnet."
+  ],
+  "wrong": [
+   "It assigns IP addresses only to network switches.",
+   "It caches DNS answers locally for DHCP clients.",
+   "It translates private addresses into public addresses."
+  ],
+  "ex": "Relays convert broadcasts to unicast toward the DHCP server."
+ },
+ {
+  "q": "A new VLAN is created, and clients on it get APIPA (169.254.x.x) addresses. The DHCP server is on a different subnet.\nWhich is the BEST fix?",
+  "correct": [
+   "Configure ip helper"
+  ],
+  "wrong": [
+   "Shorten the lease time",
+   "Add DNS options",
+   "Enable PortFast"
+  ],
+  "ex": "The router must relay DHCP broadcasts to the server."
+ },
+ {
+  "q": "A technician troubleshoots clients receiving 169.254.x.x addresses.\nWhich are likely causes? (Choose two.)",
+  "correct": [
+   "DHCP server unreachable",
+   "Scope exhausted"
+  ],
+  "wrong": [
+   "DNS record misspelled",
+   "NTP server offline",
+   "Wrong SSID password saved"
+  ],
+  "ex": "APIPA means no DHCP offer was received."
+ },
+ {
+  "q": "Which of the following is the correct order of the DHCP process?",
+  "correct": [
+   "Discover, Offer, Request, Ack"
+  ],
+  "wrong": [
+   "Request, Offer, Discover, Ack",
+   "Offer, Discover, Ack, Request",
+   "Discover, Request, Offer, Ack"
+  ],
+  "ex": "DORA: Discover, Offer, Request, Acknowledge."
+ },
+ {
+  "q": "Which of the following UDP ports does a DHCP server listen on?",
+  "correct": [
+   "67"
+  ],
+  "wrong": [
+   "68",
+   "53",
+   "123"
+  ],
+  "ex": "Servers use UDP 67; clients use UDP 68."
+ },
+ {
+  "q": "Two DHCP servers exist on a VLAN. One was added by a user and hands out wrong gateways.\nWhich feature BEST prevents this?",
+  "correct": [
+   "DHCP snooping"
+  ],
+  "wrong": [
+   "Longer lease times",
+   "More DHCP options",
+   "Larger scopes"
+  ],
+  "ex": "Snooping blocks DHCP offers from untrusted ports."
+ },
+ {
+  "q": "Which of the following statements BEST describes SLAAC?",
+  "correct": [
+   "IPv6 hosts build their own addresses from the prefix in router advertisements."
+  ],
+  "wrong": [
+   "It is an IPv4 DHCP relay feature that forwards requests.",
+   "It is a DNS zone transfer method between servers.",
+   "It is an IPv4 private addressing scheme for LANs."
+  ],
+  "ex": "Stateless address autoconfiguration builds IPv6 addresses from router advertisements."
+ },
+ {
+  "q": "Which of the following message types do IPv6 hosts use to learn the network prefix for SLAAC?",
+  "correct": [
+   "Router Advertisement"
+  ],
+  "wrong": [
+   "DHCP Discover",
+   "ARP request",
+   "DNS query"
+  ],
+  "ex": "RAs announce the prefix and gateway."
+ },
+ {
+  "q": "IPv6 hosts configure addresses automatically but receive no DNS server information.\nWhich is the BEST solution?",
+  "correct": [
+   "Stateless DHCPv6/RDNSS"
+  ],
+  "wrong": [
+   "Disable SLAAC entirely",
+   "Use APIPA addresses",
+   "Add static ARP entries"
+  ],
+  "ex": "DNS info can come from stateless DHCPv6 or RDNSS in RAs."
+ },
+ {
+  "q": "A student compares SLAAC and DHCPv6.\nWhich statements are CORRECT? (Choose two.)",
+  "correct": [
+   "SLAAC uses RAs",
+   "Stateful DHCPv6 logs leases"
+  ],
+  "wrong": [
+   "SLAAC requires a DHCP server",
+   "DHCPv6 relies on ARP requests",
+   "SLAAC is used only for IPv4"
+  ],
+  "ex": "SLAAC is router-driven; stateful DHCPv6 tracks assignments."
+ },
+ {
+  "q": "Which of the following does EUI-64 use to create the interface ID?",
+  "correct": [
+   "MAC address"
+  ],
+  "wrong": [
+   "Router hostname",
+   "DHCP lease ID",
+   "VLAN number"
+  ],
+  "ex": "EUI-64 inserts FFFE into the MAC and flips the U/L bit."
+ },
+ {
+  "q": "A security policy forbids IPv6 addresses that reveal the device's MAC address.\nWhich feature should be used?",
+  "correct": [
+   "Privacy extensions"
+  ],
+  "wrong": [
+   "EUI-64 IDs",
+   "Static MAC IDs",
+   "Link-local only"
+  ],
+  "ex": "Privacy (temporary) addresses are random."
+ },
+ {
+  "q": "Which of the following RA flag tells hosts to use stateful DHCPv6 for addresses?",
+  "correct": [
+   "M (managed) flag"
+  ],
+  "wrong": [
+   "O (other) flag only",
+   "A flag turned off",
+   "R flag for routers"
+  ],
+  "ex": "M=1 indicates stateful DHCPv6."
+ },
+ {
+  "q": "Which of the following RA flag tells hosts to get other info (like DNS) from DHCPv6?",
+  "correct": [
+   "O (other) flag"
+  ],
+  "wrong": [
+   "M (managed) flag",
+   "L (on-link) flag",
+   "H (home agent) flag"
+  ],
+  "ex": "O=1 means stateless DHCPv6 for options."
+ },
+ {
+  "q": "An admin wants central logging of which IPv6 address each host uses.\nWhich method is BEST?",
+  "correct": [
+   "Stateful DHCPv6"
+  ],
+  "wrong": [
+   "SLAAC only",
+   "Link-local only",
+   "Static on hosts"
+  ],
+  "ex": "Stateful DHCPv6 records leases."
+ },
+ {
+  "q": "A technician plans DHCP high availability.\nWhich approaches help? (Choose two.)",
+  "correct": [
+   "DHCP failover pair",
+   "Split scopes"
+  ],
+  "wrong": [
+   "Single server only",
+   "Disable relay",
+   "Remove exclusions"
+  ],
+  "ex": "Failover and split scopes provide redundancy."
+ },
+ {
+  "q": "Which of the following statements BEST describes a split scope (80/20)?",
+  "correct": [
+   "Two DHCP servers share one subnet's pool, with each serving part of it."
+  ],
+  "wrong": [
+   "One DHCP server serves two separate VLANs from one pool.",
+   "Two scopes are created, each serving its own subnet.",
+   "One scope is created with no options configured."
+  ],
+  "ex": "Each server leases a portion of the same subnet."
+ },
+ {
+  "q": "A DHCP server fails, and clients slowly lose connectivity over the next day.\nWhich is the BEST explanation?",
+  "correct": [
+   "Leases can't renew"
+  ],
+  "wrong": [
+   "DNS cache entries expired",
+   "ARP entries aged out",
+   "NTP clocks drifted"
+  ],
+  "ex": "Clients keep addresses until leases end."
+ },
+ {
+  "q": "Which of the following describes when a DHCP client first tries to renew its lease?",
+  "correct": [
+   "At 50% of lease"
+  ],
+  "wrong": [
+   "At 10% of lease",
+   "At 100% of lease",
+   "At 200% of lease"
+  ],
+  "ex": "T1 renewal occurs at 50%."
+ },
+ {
+  "q": "A user's laptop shows \"duplicate IP address\" warnings. The other device has a static IP inside the DHCP range.\nWhich is the BEST fix?",
+  "correct": [
+   "Exclude or reserve it"
+  ],
+  "wrong": [
+   "Shorten all lease times",
+   "Add more DNS servers",
+   "Disable the laptop's NIC"
+  ],
+  "ex": "Keep static IPs out of the dynamic pool."
+ },
+ {
+  "q": "Which of the following IPv4 addresses indicates a host failed to get DHCP?",
+  "correct": [
+   "169.254.12.7"
+  ],
+  "wrong": [
+   "10.0.0.15",
+   "172.16.4.2",
+   "192.168.1.20"
+  ],
+  "ex": "APIPA uses 169.254.0.0/16."
+ },
+ {
+  "q": "A technician configures DHCP relay.\nWhich statements are TRUE? (Choose two.)",
+  "correct": [
+   "Configured on router/L3",
+   "Points to DHCP server IP"
+  ],
+  "wrong": [
+   "Configured on the client",
+   "Requires SLAAC",
+   "Uses UDP 53"
+  ],
+  "ex": "The L3 interface forwards DHCP to the server."
+ },
+ {
+  "q": "A switch port is connected to the authorized DHCP server, and DHCP snooping is enabled. Clients get no addresses.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Port not trusted"
+  ],
+  "wrong": [
+   "Lease too long",
+   "DNS missing",
+   "Option 3 missing"
+  ],
+  "ex": "Server-facing ports must be trusted."
+ },
+ {
+  "q": "Which of the following DHCP option is used by some lightweight APs to find a controller?",
+  "correct": [
+   "Option 43"
+  ],
+  "wrong": [
+   "Option 3 (router)",
+   "Option 6 (DNS)",
+   "Option 51 (lease)"
+  ],
+  "ex": "Option 43 carries vendor-specific data."
+ },
+ {
+  "q": "IP phones boot but can't download their configuration files.\nWhich DHCP option should be checked?",
+  "correct": [
+   "Option 150/66"
+  ],
+  "wrong": [
+   "Option 3",
+   "Option 6",
+   "Option 51"
+  ],
+  "ex": "Phones need TFTP server info."
+ },
+ {
+  "q": "Which of the following BEST describes DHCP option 51?",
+  "correct": [
+   "Lease time"
+  ],
+  "wrong": [
+   "Default gateway",
+   "DNS server list",
+   "Domain name suffix"
+  ],
+  "ex": "Option 51 is IP address lease time."
+ },
+ {
+  "q": "A technician sizes a DHCP scope for 300 hosts.\nWhich subnets provide enough addresses? (Choose two.)",
+  "correct": [
+   "/23",
+   "/22"
+  ],
+  "wrong": [
+   "/24",
+   "/25",
+   "/26"
+  ],
+  "ex": "/24 has only 254 usable; /23 and larger fit 300."
+ },
+ {
+  "q": "A /24 scope has 254 addresses, but 270 devices visit each day for short periods.\nWhich is the BEST quick fix?",
+  "correct": [
+   "Shorten lease time"
+  ],
+  "wrong": [
+   "Lengthen lease time",
+   "Add DNS servers",
+   "Use EUI-64"
+  ],
+  "ex": "Shorter leases free addresses sooner."
+ },
+ {
+  "q": "Which of the following describes a \"static\" IP assignment?",
+  "correct": [
+   "Manually configured"
+  ],
+  "wrong": [
+   "Leased from DHCP",
+   "Created by SLAAC",
+   "Assigned by APIPA"
+  ],
+  "ex": "Static addresses are set by hand."
+ },
+ {
+  "q": "Core routers and DNS servers should never change addresses, even if DHCP fails.\nWhich assignment is BEST?",
+  "correct": [
+   "Static addresses"
+  ],
+  "wrong": [
+   "Dynamic DHCP leases",
+   "APIPA addresses",
+   "Temporary IPv6"
+  ],
+  "ex": "Infrastructure usually uses static IPs."
+ },
+ {
+  "q": "Which of the following IPv6 address types is always auto-generated on every interface?",
+  "correct": [
+   "Link-local (fe80::/10)"
+  ],
+  "wrong": [
+   "Global unicast",
+   "Unique local",
+   "Multicast"
+  ],
+  "ex": "Link-local addresses are created automatically."
+ },
+ {
+  "q": "A technician reviews DHCP messages in a capture.\nWhich are sent by the client? (Choose two.)",
+  "correct": [
+   "Discover",
+   "Request"
+  ],
+  "wrong": [
+   "Offer",
+   "Acknowledgment",
+   "Router Advertisement"
+  ],
+  "ex": "Clients send Discover and Request."
+ },
+ {
+  "q": "An admin wants clients in a VLAN to get a domain suffix so short hostnames resolve.\nWhich DHCP option should be set?",
+  "correct": [
+   "Option 15"
+  ],
+  "wrong": [
+   "Option 3 (router)",
+   "Option 51 (lease)",
+   "Option 43 (vendor)"
+  ],
+  "ex": "Option 15 sets the DNS domain name."
+ },
+ {
+  "q": "Which of the following describes DHCPv6 relay?",
+  "correct": [
+   "Forwards across links"
+  ],
+  "wrong": [
+   "An IPv4 NAT translation feature",
+   "A DNS zone transfer method",
+   "Router Advertisement suppression"
+  ],
+  "ex": "Relays forward DHCPv6 to servers on other links."
+ },
+ {
+  "q": "A rogue router on a VLAN sends Router Advertisements, and hosts use it as the IPv6 gateway.\nWhich feature BEST prevents this?",
+  "correct": [
+   "RA Guard"
+  ],
+  "wrong": [
+   "DHCP options",
+   "APIPA",
+   "Longer leases"
+  ],
+  "ex": "RA Guard blocks unauthorized RAs."
+ },
+ {
+  "q": "Which of the following statements BEST describes DHCP exhaustion?",
+  "correct": [
+   "The scope has no free addresses left to lease to new clients."
+  ],
+  "wrong": [
+   "Too many DNS servers are listed in the DHCP options.",
+   "The lease time is set too short for the scope.",
+   "The relay agent is misconfigured on the router."
+  ],
+  "ex": "The pool has no available addresses."
+ },
+ {
+  "q": "An attacker floods DHCP requests with spoofed MAC addresses until the pool is empty.\nWhich attack is this?",
+  "correct": [
+   "DHCP starvation"
+  ],
+  "wrong": [
+   "DNS poisoning",
+   "VLAN hopping",
+   "ARP spoofing"
+  ],
+  "ex": "Starvation exhausts the address pool."
+ }
+]

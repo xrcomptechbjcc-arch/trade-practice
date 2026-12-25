@@ -1,0 +1,611 @@
+[
+ {
+  "q": "Which of the following BEST describes DHCP address pool exhaustion?",
+  "correct": [
+   "No free addresses left"
+  ],
+  "wrong": [
+   "DNS server unreachable",
+   "Default route missing",
+   "Duplicate MAC addresses"
+  ],
+  "ex": "All leasable addresses are in use."
+ },
+ {
+  "q": "New devices in a conference room receive 169.254.x.x addresses, while existing devices work normally.\nWhich is the MOST likely cause?",
+  "correct": [
+   "DHCP pool exhausted"
+  ],
+  "wrong": [
+   "Wrong subnet mask set",
+   "Missing default route",
+   "Duplex mismatch on port"
+  ],
+  "ex": "New clients can't get leases when the pool is full."
+ },
+ {
+  "q": "Which of the following symptom is MOST typical of pool exhaustion?",
+  "correct": [
+   "APIPA on new clients"
+  ],
+  "wrong": [
+   "All clients lose DNS",
+   "Wrong gateway on all",
+   "CRC errors increase"
+  ],
+  "ex": "New clients fail to obtain addresses."
+ },
+ {
+  "q": "A technician confirms pool exhaustion.\nWhich checks help? (Choose two.)",
+  "correct": [
+   "Scope stats",
+   "Lease count"
+  ],
+  "wrong": [
+   "Switch PoE budget",
+   "Spanning tree root",
+   "Fiber Rx power levels"
+  ],
+  "ex": "Scope stats show utilization."
+ },
+ {
+  "q": "A guest Wi-Fi scope is a /24 with 8-day leases. Hundreds of visitors pass through daily.\nWhich is the BEST fix?",
+  "correct": [
+   "Shorten lease time"
+  ],
+  "wrong": [
+   "Lengthen lease time",
+   "Change DNS server",
+   "Add a static route"
+  ],
+  "ex": "Short leases free addresses for new visitors."
+ },
+ {
+  "q": "A /24 user VLAN keeps running out of addresses as the company grows to 300 devices.\nWhich is the BEST long-term fix?",
+  "correct": [
+   "Resize the VLAN to a larger subnet, such as a /23, with a matching scope."
+  ],
+  "wrong": [
+   "Use a shorter DNS TTL so names resolve faster for users.",
+   "Add a second SSID so wireless users get their own pool.",
+   "Shorten the leases to one minute for every user device."
+  ],
+  "ex": "Expand the subnet to fit more hosts."
+ },
+ {
+  "q": "Which of the following subnet sizes provides at least 500 usable host addresses?",
+  "correct": [
+   "/23"
+  ],
+  "wrong": [
+   "/24",
+   "/25",
+   "/26"
+  ],
+  "ex": "A /23 has 510 usable addresses."
+ },
+ {
+  "q": "An engineer resolves pool exhaustion on a busy VLAN.\nWhich actions help? (Choose two.)",
+  "correct": [
+   "Expand scope",
+   "Shorter leases"
+  ],
+  "wrong": [
+   "Add more DNS servers",
+   "Disable the DHCP server",
+   "Raise the lease time"
+  ],
+  "ex": "More addresses or faster reuse."
+ },
+ {
+  "q": "Which of the following attack deliberately causes pool exhaustion?",
+  "correct": [
+   "DHCP starvation"
+  ],
+  "wrong": [
+   "DNS amplification",
+   "VLAN hopping",
+   "SYN flood"
+  ],
+  "ex": "Attackers request many leases with spoofed MACs."
+ },
+ {
+  "q": "The DHCP server shows thousands of leases to random MAC addresses from one switch port.\nWhich is the MOST likely cause?",
+  "correct": [
+   "A DHCP starvation attack is consuming the pool with fake MAC addresses."
+  ],
+  "wrong": [
+   "Normal business growth from new employees this week.",
+   "A DNS server misconfiguration on the user VLAN.",
+   "A spanning tree loop that duplicates DHCP requests."
+  ],
+  "ex": "Many fake MACs indicate starvation."
+ },
+ {
+  "q": "Which of the following BEST prevents DHCP starvation?",
+  "correct": [
+   "Port security"
+  ],
+  "wrong": [
+   "Longer DHCP leases",
+   "A larger DNS cache",
+   "More VLAN interfaces"
+  ],
+  "ex": "Limiting MACs and DHCP rates blocks starvation."
+ },
+ {
+  "q": "A company adds 50 IoT sensors to the user VLAN, and laptops start failing to get addresses.\nWhich is the BEST solution?",
+  "correct": [
+   "Separate IoT VLAN"
+  ],
+  "wrong": [
+   "A shorter DNS TTL",
+   "A bigger interface MTU",
+   "Longer DHCP leases"
+  ],
+  "ex": "Separate devices into their own scope."
+ },
+ {
+  "q": "Which of the following DHCP setting reserves addresses that the pool won't hand out?",
+  "correct": [
+   "Exclusions"
+  ],
+  "wrong": [
+   "Lease time",
+   "Option 3",
+   "Option 6"
+  ],
+  "ex": "Exclusions remove addresses from the pool."
+ },
+ {
+  "q": "Admins excluded 150 addresses from a /24 for static devices, but only 20 statics exist.\nWhich is the MOST likely cause of exhaustion?",
+  "correct": [
+   "Excessive exclusions"
+  ],
+  "wrong": [
+   "Too many DNS servers",
+   "Short leases",
+   "STP loop"
+  ],
+  "ex": "Over-excluding shrinks the pool unnecessarily."
+ },
+ {
+  "q": "A student lists causes of pool exhaustion.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "Too many devices",
+   "Leases too long"
+  ],
+  "wrong": [
+   "Wrong DNS server",
+   "Bad fiber",
+   "STP root"
+  ],
+  "ex": "Demand and lease duration drive exhaustion."
+ },
+ {
+  "q": "Which of the following describes \"lease time\" impact on exhaustion?",
+  "correct": [
+   "Long leases hold addresses"
+  ],
+  "wrong": [
+   "Long leases free addresses",
+   "No impact",
+   "Only affects DNS"
+  ],
+  "ex": "Long leases keep addresses reserved for departed clients."
+ },
+ {
+  "q": "The DHCP server shows 100% utilization, but only 120 of 254 devices are online.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Stale leases from departed devices are still holding addresses."
+  ],
+  "wrong": [
+   "A bad patch cable on the DHCP server's uplink port.",
+   "The DNS server is caching old records for users.",
+   "The router's ARP table is full on that interface."
+  ],
+  "ex": "Offline devices still hold leases."
+ },
+ {
+  "q": "Which of the following tool shows DHCP leases on a Windows DHCP server?",
+  "correct": [
+   "DHCP console"
+  ],
+  "wrong": [
+   "arp -a on a client",
+   "tracert to the server",
+   "nslookup on a client"
+  ],
+  "ex": "The DHCP management console lists leases."
+ },
+ {
+  "q": "An admin wants to be warned before a scope runs out.\nWhich is BEST?",
+  "correct": [
+   "Usage alerts"
+  ],
+  "wrong": [
+   "Longer lease times",
+   "Disabling DHCP",
+   "Static IPs for all hosts"
+  ],
+  "ex": "Alerts give time to act."
+ },
+ {
+  "q": "Which of the following IPv6 approach reduces concerns about address pool exhaustion on a LAN?",
+  "correct": [
+   "SLAAC in /64"
+  ],
+  "wrong": [
+   "/30 subnets",
+   "APIPA only",
+   "Static /128 only"
+  ],
+  "ex": "A /64 provides vastly more addresses than needed."
+ },
+ {
+  "q": "An engineer designs DHCP for a large event venue.\nWhich settings are BEST? (Choose two.)",
+  "correct": [
+   "Large subnet",
+   "Short leases"
+  ],
+  "wrong": [
+   "30-day leases",
+   "/28 subnet",
+   "No DHCP"
+  ],
+  "ex": "Size for peak demand with fast reuse."
+ },
+ {
+  "q": "A VPN concentrator's client address pool is a /26, and remote users beyond 62 can't connect.\nWhich is the MOST likely cause?",
+  "correct": [
+   "VPN pool full"
+  ],
+  "wrong": [
+   "A DNS timeout",
+   "A routing loop",
+   "A missing default route"
+  ],
+  "ex": "VPN pools can also run out."
+ },
+ {
+  "q": "Which of the following BEST describes NAT pool exhaustion?",
+  "correct": [
+   "No ports/IPs left"
+  ],
+  "wrong": [
+   "No DNS records remain",
+   "No VLANs available",
+   "No DHCP leases left"
+  ],
+  "ex": "NAT can run out of translations."
+ },
+ {
+  "q": "Users intermittently fail to reach websites. The firewall logs show \"PAT port allocation failed.\"\nWhich is the MOST likely cause?",
+  "correct": [
+   "PAT exhaustion"
+  ],
+  "wrong": [
+   "DHCP starvation",
+   "A bad patch cable",
+   "A spanning tree loop"
+  ],
+  "ex": "The NAT device ran out of ports."
+ },
+ {
+  "q": "Which of the following BEST fixes PAT port exhaustion?",
+  "correct": [
+   "More public IPs"
+  ],
+  "wrong": [
+   "Shorten DHCP lease times",
+   "Add more VLANs",
+   "Disable DNS caching"
+  ],
+  "ex": "More addresses provide more ports."
+ },
+ {
+  "q": "A technician reviews a full DHCP scope.\nWhich quick fixes are appropriate? (Choose two.)",
+  "correct": [
+   "Remove exclusions",
+   "Clear stale leases"
+  ],
+  "wrong": [
+   "Disable the DHCP server",
+   "Assign APIPA manually",
+   "Change the DNS suffix"
+  ],
+  "ex": "Reclaim wasted addresses."
+ },
+ {
+  "q": "A hotel uses a /24 for guests with 24-hour leases. At check-in peaks, new guests can't connect.\nWhich change BEST helps?",
+  "correct": [
+   "Shorten the guest lease time so addresses are released sooner."
+  ],
+  "wrong": [
+   "Lengthen the guest leases so devices keep their addresses.",
+   "Add more DNS servers to the guest DHCP options.",
+   "Disable DHCP and assign guests static addresses manually."
+  ],
+  "ex": "Faster reuse and more addresses."
+ },
+ {
+  "q": "Which of the following is MOST likely the first sign of exhaustion for users?",
+  "correct": [
+   "No IP on new devices"
+  ],
+  "wrong": [
+   "Slow DNS for all users",
+   "Faster connections",
+   "CRC errors on uplinks"
+  ],
+  "ex": "New devices fail to get addresses."
+ },
+ {
+  "q": "Clients on VLAN 20 get addresses, but VLAN 30 clients don't. Both use the same DHCP server.\nWhich should be checked FIRST?",
+  "correct": [
+   "VLAN 30 scope"
+  ],
+  "wrong": [
+   "VLAN 20 cabling",
+   "DNS records for VLAN 30",
+   "The STP root bridge"
+  ],
+  "ex": "Check the specific scope."
+ },
+ {
+  "q": "Which of the following describes DHCP \"split scope\" for redundancy?",
+  "correct": [
+   "Shared range"
+  ],
+  "wrong": [
+   "One server with no backup",
+   "A DNS split-horizon zone",
+   "A VLAN split on a trunk"
+  ],
+  "ex": "Each server holds part of the pool."
+ },
+ {
+  "q": "One of two split-scope DHCP servers fails, and the remaining 20% portion fills quickly.\nWhich is the BEST improvement?",
+  "correct": [
+   "Replace split scope with DHCP failover so either server can serve all clients."
+  ],
+  "wrong": [
+   "Disable DHCP and configure every client with a static address.",
+   "Shrink the remaining server's scope so leases last longer.",
+   "Move the remaining server to a different VLAN."
+  ],
+  "ex": "Failover lets one server serve the full pool."
+ },
+ {
+  "q": "An analyst distinguishes exhaustion from relay failure.\nWhich observations indicate exhaustion? (Choose two.)",
+  "correct": [
+   "Scope at 100%",
+   "Old clients work"
+  ],
+  "wrong": [
+   "No offers reach the VLAN",
+   "DHCP relay missing",
+   "All clients failing"
+  ],
+  "ex": "Exhaustion affects new clients; relay failure affects all."
+ },
+ {
+  "q": "All clients on a new VLAN get APIPA, and the DHCP server shows no requests from that subnet.\nWhich is MORE likely than exhaustion?",
+  "correct": [
+   "Missing DHCP relay"
+  ],
+  "wrong": [
+   "Full scope",
+   "Long leases",
+   "Too many exclusions"
+  ],
+  "ex": "No requests reaching the server points to relay."
+ },
+ {
+  "q": "Which of the following describes a \"reservation\" effect on the pool?",
+  "correct": [
+   "Fixed MAC address"
+  ],
+  "wrong": [
+   "It expands the pool",
+   "It shortens the leases",
+   "It disables DHCP"
+  ],
+  "ex": "Reservations still consume addresses."
+ },
+ {
+  "q": "An admin created 200 reservations in a /24 for printers that were later retired.\nWhich is the BEST action?",
+  "correct": [
+   "Remove stale ones"
+  ],
+  "wrong": [
+   "Add more reservations",
+   "Disable DHCP",
+   "Lengthen lease times"
+  ],
+  "ex": "Clean up unused reservations."
+ },
+ {
+  "q": "Which of the following describes how many usable hosts a /25 provides?",
+  "correct": [
+   "126"
+  ],
+  "wrong": [
+   "254",
+   "62",
+   "510"
+  ],
+  "ex": "2^7 − 2 = 126."
+ },
+ {
+  "q": "Which of the following describes how many usable hosts a /22 provides?",
+  "correct": [
+   "1022"
+  ],
+  "wrong": [
+   "510",
+   "254",
+   "2046"
+  ],
+  "ex": "2^10 − 2 = 1022."
+ },
+ {
+  "q": "A network expands a user VLAN from /24 to /23.\nWhich must be updated? (Choose two.)",
+  "correct": [
+   "Gateway mask",
+   "Scope mask"
+  ],
+  "wrong": [
+   "The SSID name",
+   "The PoE budget",
+   "The STP priority"
+  ],
+  "ex": "The gateway and scope must match the new mask."
+ },
+ {
+  "q": "After expanding the DHCP scope to a /23, clients with new addresses can't reach the gateway.\nWhich is the MOST likely cause?",
+  "correct": [
+   "The router's gateway interface still uses the old /24 mask."
+  ],
+  "wrong": [
+   "A bad DNS server option was added to the new scope.",
+   "The new clients have faulty NICs that need replacing.",
+   "The DHCP lease time is too long for the new range."
+  ],
+  "ex": "The router interface still uses /24."
+ },
+ {
+  "q": "Which of the following BEST describes \"address conflict detection\" in DHCP?",
+  "correct": [
+   "Ping before offering"
+  ],
+  "wrong": [
+   "Reserve all addresses",
+   "Disable leases",
+   "Encrypt leases"
+  ],
+  "ex": "The server checks that an address isn't in use."
+ },
+ {
+  "q": "Mobile phones with randomized MACs consume multiple leases each day on a corporate Wi-Fi.\nWhich is the MOST likely impact?",
+  "correct": [
+   "Faster depletion"
+  ],
+  "wrong": [
+   "Slower DNS lookups",
+   "Higher PoE usage",
+   "Frequent STP changes"
+  ],
+  "ex": "Each new MAC takes a new lease."
+ },
+ {
+  "q": "Which of the following BEST mitigates randomized MACs exhausting a guest pool?",
+  "correct": [
+   "Short lease times"
+  ],
+  "wrong": [
+   "Longer lease times",
+   "Static IPs",
+   "Disable DHCP"
+  ],
+  "ex": "Short leases recycle addresses quickly."
+ },
+ {
+  "q": "A technician monitors DHCP health.\nWhich metrics are useful? (Choose two.)",
+  "correct": [
+   "Utilization %",
+   "NAK count"
+  ],
+  "wrong": [
+   "Rack temperature",
+   "Cable lengths",
+   "SSID count"
+  ],
+  "ex": "Utilization and errors show health."
+ },
+ {
+  "q": "DHCP logs show many DHCPNAK messages after a subnet renumbering.\nWhich is the MOST likely cause?",
+  "correct": [
+   "Old IP requests"
+  ],
+  "wrong": [
+   "Pool exhaustion only",
+   "A spanning tree loop",
+   "A PoE budget issue"
+  ],
+  "ex": "Old leases are refused on the new subnet."
+ },
+ {
+  "q": "Which of the following BEST describes the DORA step missing when the pool is exhausted?",
+  "correct": [
+   "Offer"
+  ],
+  "wrong": [
+   "Discover",
+   "Request",
+   "Acknowledge only"
+  ],
+  "ex": "The server has no address to offer."
+ },
+ {
+  "q": "A packet capture shows clients sending DHCP Discover repeatedly with no Offer from the server, and the scope is full.\nWhich conclusion is BEST?",
+  "correct": [
+   "Pool exhaustion"
+  ],
+  "wrong": [
+   "Relay working fine",
+   "DNS failure",
+   "STP loop"
+  ],
+  "ex": "No offers due to a full pool."
+ },
+ {
+  "q": "Which of the following would MOST likely reveal exhaustion in a monitoring system?",
+  "correct": [
+   "Scope alert"
+  ],
+  "wrong": [
+   "A PoE budget alarm",
+   "A fan failure alarm",
+   "An SFP power alarm"
+  ],
+  "ex": "Scope monitoring alerts on utilization."
+ },
+ {
+  "q": "A student lists exhaustion fixes.\nWhich are valid? (Choose two.)",
+  "correct": [
+   "Bigger subnet",
+   "Shorter leases"
+  ],
+  "wrong": [
+   "Disable DHCP",
+   "Longer leases",
+   "Remove gateway"
+  ],
+  "ex": "More addresses or faster reuse."
+ },
+ {
+  "q": "Which of the following BEST summarizes address pool exhaustion?",
+  "correct": [
+   "Demand exceeds pool"
+  ],
+  "wrong": [
+   "A DNS server failure",
+   "A routing loop",
+   "A copper cable fault"
+  ],
+  "ex": "The pool can't serve all clients."
+ },
+ {
+  "q": "A school's student VLAN runs out of addresses every morning at 8:15 AM.\nWhich is the BEST long-term action?",
+  "correct": [
+   "Resize the subnet so the pool fits the morning peak of devices."
+  ],
+  "wrong": [
+   "Reboot the DHCP server every morning at 8:00 AM.",
+   "Ask students to connect their devices one at a time.",
+   "Disable Wi-Fi for students until after 8:15 AM."
+  ],
+  "ex": "Plan capacity for peak demand."
+ }
+]
