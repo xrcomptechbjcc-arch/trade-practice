@@ -1,0 +1,1277 @@
+[
+ {
+  "unit": 1,
+  "obj": "1.1",
+  "type": "match",
+  "title": "Methodology fit",
+  "q": "Your PMO asks you to recommend a delivery approach for four upcoming projects. Match each project to the approach that fits it BEST.",
+  "items": [
+   [
+    "Replace the fire alarm wiring in a hospital wing to a fixed code-approved design",
+    "Waterfall"
+   ],
+   [
+    "Build a new customer mobile app where features will be shaped by user feedback each month",
+    "Scrum"
+   ],
+   [
+    "Run a help desk improvement effort where requests arrive continuously and vary in size",
+    "Kanban"
+   ],
+   [
+    "Build a data center on a fixed plan, then deliver its monitoring software in sprints",
+    "Hybrid"
+   ]
+  ],
+  "choices": [
+   "Waterfall",
+   "Scrum",
+   "Kanban",
+   "Hybrid",
+   "PRINCE2 only"
+  ],
+  "ex": "Fixed, regulated designs suit Waterfall. Evolving features with regular feedback suit Scrum. Continuous, varied work suits Kanban's flow. A fixed build plus iterative software is a hybrid approach.",
+  "id": "PJ1-01"
+ },
+ {
+  "unit": 1,
+  "obj": "1.2",
+  "type": "match",
+  "title": "Scrum roles and events",
+  "q": "A new team member is learning Scrum. Match each description to the correct Scrum role, event, or artifact.",
+  "items": [
+   [
+    "Orders the product backlog to maximize value",
+    "Product owner"
+   ],
+   [
+    "Removes impediments and coaches the team on Scrum",
+    "Scrum Master"
+   ],
+   [
+    "15-minute daily meeting to plan the next day's work",
+    "Daily scrum"
+   ],
+   [
+    "Team inspects how it worked and agrees on improvements",
+    "Sprint retrospective"
+   ],
+   [
+    "Stakeholders see the working increment and give feedback",
+    "Sprint review"
+   ],
+   [
+    "Items the team selected for the current sprint",
+    "Sprint backlog"
+   ]
+  ],
+  "choices": [
+   "Product owner",
+   "Scrum Master",
+   "Daily scrum",
+   "Sprint retrospective",
+   "Sprint review",
+   "Sprint backlog",
+   "Project sponsor"
+  ],
+  "ex": "The product owner manages the backlog; the Scrum Master removes impediments. The daily scrum plans the day, the review shows the product, and the retrospective improves the process. The sprint backlog holds the sprint's selected work.",
+  "id": "PJ1-02"
+ },
+ {
+  "unit": 1,
+  "obj": "1.3",
+  "type": "order",
+  "title": "Change control process",
+  "q": "A stakeholder asks to add single sign-on to a project that is already in execution. Put the change control steps in the correct order.",
+  "steps": [
+   "Document the request in a change request form",
+   "Log the request in the change log",
+   "Assess the impact on scope, schedule, cost, and risk",
+   "Present the request to the change control board for a decision",
+   "Update the plan and baselines for the approved change",
+   "Communicate the decision to stakeholders"
+  ],
+  "ex": "Changes are documented and logged first, then analyzed for impact, then decided by the CCB. Approved changes update the plan and baselines, and the outcome is communicated.",
+  "id": "PJ1-03"
+ },
+ {
+  "unit": 1,
+  "obj": "1.4",
+  "type": "match",
+  "title": "Risk responses",
+  "q": "You are planning responses for the risks in your project's register. Match each planned action to the risk response strategy it represents.",
+  "items": [
+   [
+    "Buy insurance against hardware damage during shipping",
+    "Transfer"
+   ],
+   [
+    "Use a proven firewall model instead of an untested one",
+    "Avoid"
+   ],
+   [
+    "Add extra testers to lower the chance of defects",
+    "Mitigate"
+   ],
+   [
+    "Note a minor printer-delay risk and take no action",
+    "Accept"
+   ],
+   [
+    "Raise a company-wide hiring freeze risk to the PMO",
+    "Escalate"
+   ],
+   [
+    "Assign your best engineer to secure an early-finish bonus",
+    "Exploit"
+   ]
+  ],
+  "choices": [
+   "Transfer",
+   "Avoid",
+   "Mitigate",
+   "Accept",
+   "Escalate",
+   "Exploit",
+   "Enhance"
+  ],
+  "ex": "Insurance transfers impact. Choosing a proven option avoids the risk. Extra testers mitigate. Taking no action accepts. Risks beyond the PM's authority are escalated. Making sure an opportunity happens is exploiting it.",
+  "id": "PJ1-04"
+ },
+ {
+  "unit": 1,
+  "obj": "1.4",
+  "type": "cfg",
+  "title": "Risk scoring and EMV",
+  "q": "Your risk register shows: Risk A has a 20% chance of costing $50,000. Risk B has a 50% chance of costing $8,000. Opportunity C has a 40% chance of saving $15,000. Complete the analysis.",
+  "fields": [
+   {
+    "label": "EMV of Risk A",
+    "answer": "-$10,000",
+    "opts": [
+     "-$10,000",
+     "-$50,000",
+     "-$2,500",
+     "-$40,000"
+    ]
+   },
+   {
+    "label": "EMV of Risk B",
+    "answer": "-$4,000",
+    "opts": [
+     "-$4,000",
+     "-$8,000",
+     "-$16,000",
+     "-$400"
+    ]
+   },
+   {
+    "label": "EMV of Opportunity C",
+    "answer": "+$6,000",
+    "opts": [
+     "+$6,000",
+     "+$15,000",
+     "+$9,000",
+     "-$6,000"
+    ]
+   },
+   {
+    "label": "Combined EMV of A, B, and C",
+    "answer": "-$8,000",
+    "opts": [
+     "-$8,000",
+     "-$20,000",
+     "-$14,000",
+     "+$8,000"
+    ]
+   },
+   {
+    "label": "Highest-priority threat",
+    "answer": "Risk A",
+    "opts": [
+     "Risk A",
+     "Risk B",
+     "Opportunity C"
+    ]
+   }
+  ],
+  "ex": "EMV = probability x impact. A: 0.20 x -50,000 = -10,000. B: 0.50 x -8,000 = -4,000. C: 0.40 x 15,000 = +6,000. Combined: -10,000 - 4,000 + 6,000 = -8,000. Risk A has the largest expected loss.",
+  "id": "PJ1-05"
+ },
+ {
+  "unit": 1,
+  "obj": "1.6",
+  "type": "cfg",
+  "title": "Earned value status",
+  "q": "At the end of month 4, your project has a BAC of $200,000. PV = $100,000, EV = $80,000, AC = $100,000. Complete the earned value report.",
+  "fields": [
+   {
+    "label": "Schedule variance (SV)",
+    "answer": "-$20,000",
+    "opts": [
+     "-$20,000",
+     "$20,000",
+     "-$0",
+     "$180,000"
+    ]
+   },
+   {
+    "label": "Cost variance (CV)",
+    "answer": "-$20,000",
+    "opts": [
+     "-$20,000",
+     "$20,000",
+     "$0",
+     "-$100,000"
+    ]
+   },
+   {
+    "label": "SPI",
+    "answer": "0.80",
+    "opts": [
+     "0.80",
+     "1.25",
+     "1.00",
+     "0.20"
+    ]
+   },
+   {
+    "label": "CPI",
+    "answer": "0.80",
+    "opts": [
+     "0.80",
+     "1.25",
+     "1.00",
+     "0.50"
+    ]
+   },
+   {
+    "label": "EAC (BAC / CPI)",
+    "answer": "$250,000",
+    "opts": [
+     "$250,000",
+     "$160,000",
+     "$200,000",
+     "$220,000"
+    ]
+   },
+   {
+    "label": "Project status",
+    "answer": "Behind schedule and over budget",
+    "opts": [
+     "Behind schedule and over budget",
+     "Ahead of schedule and under budget",
+     "On schedule and on budget",
+     "Behind schedule but under budget"
+    ]
+   }
+  ],
+  "ex": "SV = EV - PV = -20,000. CV = EV - AC = -20,000. SPI = 80/100 = 0.80. CPI = 80/100 = 0.80. EAC = 200,000 / 0.80 = 250,000. Both indexes below 1.0 mean behind schedule and over budget.",
+  "id": "PJ1-06"
+ },
+ {
+  "unit": 1,
+  "obj": "1.6",
+  "type": "match",
+  "title": "Testing types",
+  "q": "You are writing the test plan for a new billing system. Match each test activity to its testing type.",
+  "items": [
+   [
+    "A developer checks that one tax function returns the right value",
+    "Unit testing"
+   ],
+   [
+    "The team checks that billing sends invoices to the CRM correctly",
+    "Integration testing"
+   ],
+   [
+    "Finance staff run real billing scenarios before signing off",
+    "User acceptance testing"
+   ],
+   [
+    "After a bug fix, the team reruns existing tests on all features",
+    "Regression testing"
+   ],
+   [
+    "The team checks the system with 5,000 users at once",
+    "Load testing"
+   ]
+  ],
+  "choices": [
+   "Unit testing",
+   "Integration testing",
+   "User acceptance testing",
+   "Regression testing",
+   "Load testing",
+   "Smoke testing"
+  ],
+  "ex": "Unit tests check single components, integration tests check connections, UAT confirms business needs, regression tests protect existing features, and load tests check performance under demand.",
+  "id": "PJ1-07"
+ },
+ {
+  "unit": 1,
+  "obj": "1.8",
+  "type": "cfg",
+  "title": "Critical path",
+  "q": "Your schedule has these tasks: A (4 days, no predecessor), B (6 days, after A), C (3 days, after A), D (5 days, after C), E (2 days, after B and D). Complete the analysis.",
+  "fields": [
+   {
+    "label": "Duration of path A-B-E",
+    "answer": "12 days",
+    "opts": [
+     "12 days",
+     "10 days",
+     "14 days",
+     "9 days"
+    ]
+   },
+   {
+    "label": "Duration of path A-C-D-E",
+    "answer": "14 days",
+    "opts": [
+     "14 days",
+     "12 days",
+     "10 days",
+     "16 days"
+    ]
+   },
+   {
+    "label": "Critical path",
+    "answer": "A-C-D-E",
+    "opts": [
+     "A-C-D-E",
+     "A-B-E",
+     "A-B-D-E",
+     "A-C-E"
+    ]
+   },
+   {
+    "label": "Project duration",
+    "answer": "14 days",
+    "opts": [
+     "14 days",
+     "12 days",
+     "20 days",
+     "10 days"
+    ]
+   },
+   {
+    "label": "Total float on Task B",
+    "answer": "2 days",
+    "opts": [
+     "2 days",
+     "0 days",
+     "4 days",
+     "6 days"
+    ]
+   }
+  ],
+  "ex": "A-B-E = 4 + 6 + 2 = 12. A-C-D-E = 4 + 3 + 5 + 2 = 14. The longest path, A-C-D-E, is critical and sets a 14-day duration. Task B's path is 2 days shorter, so B has 2 days of float.",
+  "id": "PJ1-08"
+ },
+ {
+  "unit": 1,
+  "obj": "1.8",
+  "type": "cfg",
+  "title": "PERT and velocity",
+  "q": "Complete these estimates. Task X: optimistic 4 days, most likely 7 days, pessimistic 16 days. Your Scrum team's last three sprints delivered 22, 26, and 24 points, and 120 points remain in the release.",
+  "fields": [
+   {
+    "label": "PERT estimate for Task X",
+    "answer": "8 days",
+    "opts": [
+     "8 days",
+     "7 days",
+     "9 days",
+     "27 days"
+    ]
+   },
+   {
+    "label": "Standard deviation for Task X",
+    "answer": "2 days",
+    "opts": [
+     "2 days",
+     "4 days",
+     "12 days",
+     "1 day"
+    ]
+   },
+   {
+    "label": "Average velocity",
+    "answer": "24 points",
+    "opts": [
+     "24 points",
+     "22 points",
+     "26 points",
+     "72 points"
+    ]
+   },
+   {
+    "label": "Sprints needed to finish the release",
+    "answer": "5",
+    "opts": [
+     "5",
+     "4",
+     "6",
+     "24"
+    ]
+   }
+  ],
+  "ex": "PERT = (4 + 4x7 + 16) / 6 = 48 / 6 = 8. Standard deviation = (16 - 4) / 6 = 2. Velocity = (22 + 26 + 24) / 3 = 24. 120 / 24 = 5 sprints.",
+  "id": "PJ1-09"
+ },
+ {
+  "unit": 1,
+  "obj": "1.11",
+  "type": "match",
+  "title": "Procurement documents and contracts",
+  "q": "You are running procurement for a network refresh. Match each situation to the document or contract type that fits it BEST.",
+  "items": [
+   [
+    "You want to learn what solutions vendors offer before writing requirements",
+    "RFI"
+   ],
+   [
+    "You know the exact switch model and need prices from three vendors",
+    "RFQ"
+   ],
+   [
+    "You need vendors to propose a design, approach, schedule, and cost",
+    "RFP"
+   ],
+   [
+    "You must protect your network diagrams before sharing them",
+    "NDA"
+   ],
+   [
+    "Scope is fully defined and you want cost certainty",
+    "Fixed-price contract"
+   ],
+   [
+    "You need a consultant for an unknown number of hours",
+    "Time and materials contract"
+   ]
+  ],
+  "choices": [
+   "RFI",
+   "RFQ",
+   "RFP",
+   "NDA",
+   "Fixed-price contract",
+   "Time and materials contract",
+   "MOU"
+  ],
+  "ex": "RFIs gather information, RFQs request prices for defined items, and RFPs request proposed solutions. NDAs protect confidential information. Fixed price suits defined scope; T&M suits uncertain effort.",
+  "id": "PJ1-10"
+ },
+ {
+  "unit": 2,
+  "obj": "2.1",
+  "type": "cfg",
+  "title": "Financial justification",
+  "q": "The sponsor is comparing two proposals. Project A costs $100,000 and returns $150,000 in benefits, saving $25,000 per year. Project B costs $60,000 and returns $72,000, saving $20,000 per year. Complete the analysis.",
+  "fields": [
+   {
+    "label": "ROI of Project A",
+    "answer": "50%",
+    "opts": [
+     "50%",
+     "150%",
+     "33%",
+     "25%"
+    ]
+   },
+   {
+    "label": "ROI of Project B",
+    "answer": "20%",
+    "opts": [
+     "20%",
+     "120%",
+     "12%",
+     "33%"
+    ]
+   },
+   {
+    "label": "Payback period of Project A",
+    "answer": "4 years",
+    "opts": [
+     "4 years",
+     "3 years",
+     "6 years",
+     "2 years"
+    ]
+   },
+   {
+    "label": "Payback period of Project B",
+    "answer": "3 years",
+    "opts": [
+     "3 years",
+     "4 years",
+     "5 years",
+     "2 years"
+    ]
+   },
+   {
+    "label": "Benefit-cost ratio of Project A",
+    "answer": "1.5",
+    "opts": [
+     "1.5",
+     "0.67",
+     "2.0",
+     "1.2"
+    ]
+   },
+   {
+    "label": "Better ROI",
+    "answer": "Project A",
+    "opts": [
+     "Project A",
+     "Project B",
+     "They are equal"
+    ]
+   }
+  ],
+  "ex": "ROI A = (150,000 - 100,000) / 100,000 = 50%. ROI B = 12,000 / 60,000 = 20%. Payback A = 100,000 / 25,000 = 4 years; B = 60,000 / 20,000 = 3 years. BCR A = 150,000 / 100,000 = 1.5. Project A has the higher ROI, even though B pays back sooner.",
+  "id": "PJ2-01"
+ },
+ {
+  "unit": 2,
+  "obj": "2.1",
+  "type": "order",
+  "title": "From idea to execution",
+  "q": "A department has an idea for a new scheduling system. Put the project activities in the order they normally happen.",
+  "steps": [
+   "Perform current state and gap analysis",
+   "Write the business case",
+   "Obtain approval and sign the project charter",
+   "Identify stakeholders and hold the kickoff meeting",
+   "Develop the scope statement, WBS, and schedule",
+   "Execute the work and track progress"
+  ],
+  "ex": "Discovery (current state and gap analysis) feeds the business case. An approved business case leads to a signed charter. Initiation identifies stakeholders and holds kickoff, then planning builds scope and schedule, then execution begins.",
+  "id": "PJ2-02"
+ },
+ {
+  "unit": 2,
+  "obj": "2.2",
+  "type": "match",
+  "title": "Power/interest grid",
+  "q": "You have plotted stakeholders for an ERP rollout. Match each stakeholder to the engagement strategy that fits their position on the power/interest grid.",
+  "items": [
+   [
+    "CFO who funds the project and asks about it weekly (high power, high interest)",
+    "Manage closely"
+   ],
+   [
+    "Board member who rarely asks about IT projects (high power, low interest)",
+    "Keep satisfied"
+   ],
+   [
+    "Accounts payable clerks whose daily work will change (low power, high interest)",
+    "Keep informed"
+   ],
+   [
+    "Cafeteria vendor with no link to the system (low power, low interest)",
+    "Monitor"
+   ]
+  ],
+  "choices": [
+   "Manage closely",
+   "Keep satisfied",
+   "Keep informed",
+   "Monitor",
+   "Remove from register"
+  ],
+  "ex": "High power and high interest: manage closely. High power, low interest: keep satisfied. Low power, high interest: keep informed. Low power and low interest: monitor.",
+  "id": "PJ2-03"
+ },
+ {
+  "unit": 2,
+  "obj": "2.2",
+  "type": "cfg",
+  "title": "Building a RACI chart",
+  "q": "You are filling in the RACI chart for the deliverable \"Network design document.\" The network engineer writes it, the infrastructure manager approves it and owns the result, the security lead gives input before approval, and the help desk lead needs to know when it is done. Assign each RACI code.",
+  "fields": [
+   {
+    "label": "Network engineer",
+    "answer": "R",
+    "opts": [
+     "R",
+     "A",
+     "C",
+     "I"
+    ]
+   },
+   {
+    "label": "Infrastructure manager",
+    "answer": "A",
+    "opts": [
+     "R",
+     "A",
+     "C",
+     "I"
+    ]
+   },
+   {
+    "label": "Security lead",
+    "answer": "C",
+    "opts": [
+     "R",
+     "A",
+     "C",
+     "I"
+    ]
+   },
+   {
+    "label": "Help desk lead",
+    "answer": "I",
+    "opts": [
+     "R",
+     "A",
+     "C",
+     "I"
+    ]
+   }
+  ],
+  "ex": "Responsible does the work, Accountable owns and approves the result (only one per deliverable), Consulted gives input beforehand, and Informed is told about progress or completion.",
+  "id": "PJ2-04"
+ },
+ {
+  "unit": 2,
+  "obj": "2.2",
+  "type": "match",
+  "title": "Charter content",
+  "q": "You are drafting a project charter and sorting your notes. Match each note to the charter section it belongs in.",
+  "items": [
+   [
+    "Replace the phone system at three sites by June 30",
+    "Objective"
+   ],
+   [
+    "Budget may not exceed $250,000",
+    "Constraint"
+   ],
+   [
+    "The vendor will deliver handsets within four weeks",
+    "Assumption"
+   ],
+   [
+    "Key staff may be pulled to another project",
+    "High-level risk"
+   ],
+   [
+    "Mobile app upgrades are not part of this project",
+    "Out of scope"
+   ],
+   [
+    "Go live with no critical defects and 85% user satisfaction",
+    "Success criteria"
+   ]
+  ],
+  "choices": [
+   "Objective",
+   "Constraint",
+   "Assumption",
+   "High-level risk",
+   "Out of scope",
+   "Success criteria",
+   "Lessons learned"
+  ],
+  "ex": "Objectives state what will be achieved. Constraints are limits. Assumptions are believed true. High-level risks are uncertain events. Exclusions set boundaries, and success criteria define how success is judged.",
+  "id": "PJ2-05"
+ },
+ {
+  "unit": 2,
+  "obj": "2.3",
+  "type": "match",
+  "title": "Which plan or document?",
+  "q": "Your team is building the project management plan. Match each piece of content to the document where it belongs.",
+  "items": [
+   [
+    "Who receives the status report, how often, and in what format",
+    "Communication management plan"
+   ],
+   [
+    "Probability and impact scales and how often risks are reviewed",
+    "Risk management plan"
+   ],
+   [
+    "Contract types and vendor selection criteria",
+    "Procurement management plan"
+   ],
+   [
+    "Acceptance criteria and how deliverables will be tested",
+    "Quality management plan"
+   ],
+   [
+    "Training, documentation, and handover to the help desk",
+    "Transition plan"
+   ],
+   [
+    "Detailed description and owner of each work package",
+    "WBS dictionary"
+   ]
+  ],
+  "choices": [
+   "Communication management plan",
+   "Risk management plan",
+   "Procurement management plan",
+   "Quality management plan",
+   "Transition plan",
+   "WBS dictionary",
+   "Business case"
+  ],
+  "ex": "Each subsidiary plan covers a specific area, and the WBS dictionary describes each WBS element in detail.",
+  "id": "PJ2-06"
+ },
+ {
+  "unit": 2,
+  "obj": "2.3",
+  "type": "cfg",
+  "title": "Building the budget",
+  "q": "Your work package estimates total $400,000. Risk analysis supports a contingency reserve of $40,000. Management holds a reserve of $20,000. Complete the budget.",
+  "fields": [
+   {
+    "label": "Cost baseline",
+    "answer": "$440,000",
+    "opts": [
+     "$440,000",
+     "$400,000",
+     "$460,000",
+     "$420,000"
+    ]
+   },
+   {
+    "label": "Total project budget",
+    "answer": "$460,000",
+    "opts": [
+     "$460,000",
+     "$440,000",
+     "$400,000",
+     "$480,000"
+    ]
+   },
+   {
+    "label": "Who controls the management reserve",
+    "answer": "Sponsor or management",
+    "opts": [
+     "Sponsor or management",
+     "The project team",
+     "The vendor",
+     "The end users"
+    ]
+   },
+   {
+    "label": "Reserve used for an identified, accepted risk",
+    "answer": "Contingency reserve",
+    "opts": [
+     "Contingency reserve",
+     "Management reserve",
+     "Neither reserve"
+    ]
+   }
+  ],
+  "ex": "Cost baseline = estimates + contingency = 440,000. Total budget = baseline + management reserve = 460,000. Management reserve is controlled by management and covers unknown risks; contingency covers identified risks.",
+  "id": "PJ2-07"
+ },
+ {
+  "unit": 2,
+  "obj": "2.4",
+  "type": "match",
+  "title": "Conflict resolution",
+  "q": "Several conflicts came up during execution. Match each action the project manager took to the conflict resolution technique it represents.",
+  "items": [
+   [
+    "Brought two leads together to find a design both fully support",
+    "Collaborating"
+   ],
+   [
+    "Asked each team to give up part of its preferred schedule",
+    "Compromising"
+   ],
+   [
+    "Played down a disagreement over document fonts",
+    "Smoothing"
+   ],
+   [
+    "Made an immediate call during a security outage",
+    "Forcing"
+   ],
+   [
+    "Left a minor disagreement alone, hoping it would fade",
+    "Avoiding"
+   ]
+  ],
+  "choices": [
+   "Collaborating",
+   "Compromising",
+   "Smoothing",
+   "Forcing",
+   "Avoiding",
+   "Crashing"
+  ],
+  "ex": "Collaborating seeks a win-win, compromising splits the difference, smoothing emphasizes agreement, forcing uses authority, and avoiding steps away from the conflict.",
+  "id": "PJ2-08"
+ },
+ {
+  "unit": 2,
+  "obj": "2.5",
+  "type": "order",
+  "title": "Closing the project",
+  "q": "All work on a project is complete. Put the closing activities in the order they should happen.",
+  "steps": [
+   "Validate deliverables against acceptance criteria",
+   "Obtain formal sign-off from the customer",
+   "Close vendor contracts and settle final payments",
+   "Release resources and remove access",
+   "Hold the closure meeting and capture lessons learned",
+   "Archive project records"
+  ],
+  "ex": "Deliverables are validated and accepted first, then contracts are closed and resources released. The closure meeting captures lessons learned, and records are archived last.",
+  "id": "PJ2-09"
+ },
+ {
+  "unit": 3,
+  "obj": "3.1",
+  "type": "match",
+  "title": "Choosing the right log",
+  "q": "Several things happened on your project this week. Match each item to the log or register where it should be recorded.",
+  "items": [
+   [
+    "A vendor might deliver late next month",
+    "Risk register"
+   ],
+   [
+    "The test server has crashed and testing has stopped",
+    "Issue log"
+   ],
+   [
+    "A stakeholder asked to add a reporting module",
+    "Change log"
+   ],
+   [
+    "The steering committee chose to delay go-live two weeks",
+    "Decision log"
+   ],
+   [
+    "Testers found the login page rejects valid passwords",
+    "Defect log"
+   ],
+   [
+    "A developer must research a new tool by Friday",
+    "Action item log"
+   ]
+  ],
+  "choices": [
+   "Risk register",
+   "Issue log",
+   "Change log",
+   "Decision log",
+   "Defect log",
+   "Action item log",
+   "Stakeholder register"
+  ],
+  "ex": "Future uncertain events go in the risk register, current problems in the issue log, change requests in the change log, key decisions in the decision log, product flaws in the defect log, and assigned tasks in the action item log.",
+  "id": "PJ3-01"
+ },
+ {
+  "unit": 3,
+  "obj": "3.1",
+  "type": "match",
+  "title": "Choosing the right chart",
+  "q": "You need visuals for several audiences. Match each need to the tool that fits it BEST.",
+  "items": [
+   [
+    "Show the board only key dates such as design complete and go-live",
+    "Milestone chart"
+   ],
+   [
+    "Show every task as a bar on a timeline for the delivery team",
+    "Gantt chart"
+   ],
+   [
+    "Trace task dependencies to find the critical path",
+    "Network diagram"
+   ],
+   [
+    "Show who is responsible and accountable for each deliverable",
+    "RACI chart"
+   ],
+   [
+    "Show work moving through To Do, In Progress, and Done with WIP limits",
+    "Kanban board"
+   ]
+  ],
+  "choices": [
+   "Milestone chart",
+   "Gantt chart",
+   "Network diagram",
+   "RACI chart",
+   "Kanban board",
+   "Pareto chart"
+  ],
+  "ex": "Milestone charts suit executives, Gantt charts show task timing, network diagrams show dependencies, RACI charts show roles, and Kanban boards show workflow status.",
+  "id": "PJ3-02"
+ },
+ {
+  "unit": 3,
+  "obj": "3.2",
+  "type": "match",
+  "title": "Productivity tools",
+  "q": "Your remote team needs tools for different jobs. Match each need to the tool that fits it BEST.",
+  "items": [
+   [
+    "Formal update to stakeholders that serves as a record",
+    "Email"
+   ],
+   [
+    "Quick question to a teammate that needs an answer in minutes",
+    "Instant messaging"
+   ],
+   [
+    "Design review with screen sharing across three countries",
+    "Video conferencing"
+   ],
+   [
+    "Several people editing the project plan at the same time",
+    "Real-time co-editing"
+   ],
+   [
+    "Restore yesterday's version of a configuration file",
+    "Version control"
+   ],
+   [
+    "Track each support request with an owner, priority, and status",
+    "Ticketing system"
+   ]
+  ],
+  "choices": [
+   "Email",
+   "Instant messaging",
+   "Video conferencing",
+   "Real-time co-editing",
+   "Version control",
+   "Ticketing system",
+   "Printed memo"
+  ],
+  "ex": "Each tool fits a purpose: email for formal records, chat for quick questions, video for real-time discussion, co-editing for shared documents, version control for history, and ticketing for tracked requests.",
+  "id": "PJ3-03"
+ },
+ {
+  "unit": 3,
+  "obj": "3.3",
+  "type": "cfg",
+  "title": "Reading a Pareto chart",
+  "q": "Defect counts by category for the last release are: Login 45, Reports 30, Printing 10, Search 8, Other 7 (total 100). Complete the analysis.",
+  "fields": [
+   {
+    "label": "Category to fix FIRST",
+    "answer": "Login",
+    "opts": [
+     "Login",
+     "Reports",
+     "Printing",
+     "Other"
+    ]
+   },
+   {
+    "label": "Cumulative percentage of the top two categories",
+    "answer": "75%",
+    "opts": [
+     "75%",
+     "45%",
+     "30%",
+     "85%"
+    ]
+   },
+   {
+    "label": "Principle this analysis applies",
+    "answer": "80/20 rule",
+    "opts": [
+     "80/20 rule",
+     "Rule of seven",
+     "100% rule",
+     "Triple constraint"
+    ]
+   },
+   {
+    "label": "Best chart for this data",
+    "answer": "Pareto chart",
+    "opts": [
+     "Pareto chart",
+     "Gantt chart",
+     "Burnup chart",
+     "Network diagram"
+    ]
+   }
+  ],
+  "ex": "Login has the most defects, so it comes first. Login and Reports together are 75 of 100, or 75%. Focusing on the vital few causes is the Pareto (80/20) principle.",
+  "id": "PJ3-04"
+ },
+ {
+  "unit": 3,
+  "obj": "3.3",
+  "type": "cfg",
+  "title": "Reading a control chart",
+  "q": "A control chart of daily server response times has a mean of 100 ms, an upper control limit of 120 ms, and a lower control limit of 80 ms. Answer each question.",
+  "fields": [
+   {
+    "label": "A reading of 135 ms is",
+    "answer": "Outside the control limits",
+    "opts": [
+     "Outside the control limits",
+     "Within normal variation",
+     "On the center line"
+    ]
+   },
+   {
+    "label": "Seven readings in a row just above 100 ms suggest",
+    "answer": "A possible process shift",
+    "opts": [
+     "A possible process shift",
+     "A perfectly stable process",
+     "A data entry error only"
+    ]
+   },
+   {
+    "label": "Readings varying randomly between 85 and 115 ms show",
+    "answer": "A stable process",
+    "opts": [
+     "A stable process",
+     "An out-of-control process",
+     "A broken chart"
+    ]
+   },
+   {
+    "label": "First action after an out-of-control signal",
+    "answer": "Investigate the special cause",
+    "opts": [
+     "Investigate the special cause",
+     "Widen the control limits",
+     "Delete the reading"
+    ]
+   }
+  ],
+  "ex": "Points outside the limits and runs of seven on one side of the mean signal problems to investigate. Random variation within the limits is normal (common cause) variation.",
+  "id": "PJ3-05"
+ },
+ {
+  "unit": 3,
+  "obj": "3.3",
+  "type": "match",
+  "title": "Quality and Agile charts",
+  "q": "Match each analysis need to the chart that answers it BEST.",
+  "items": [
+   [
+    "Find which few causes create most defects",
+    "Pareto chart"
+   ],
+   [
+    "Group possible causes of outages into categories",
+    "Fishbone diagram"
+   ],
+   [
+    "Check whether more users relates to slower response",
+    "Scatter diagram"
+   ],
+   [
+    "See work remaining in the current sprint each day",
+    "Burndown chart"
+   ],
+   [
+    "See work completed and total scope across a release",
+    "Burnup chart"
+   ],
+   [
+    "Compare two options using probabilities and expected value",
+    "Decision tree"
+   ]
+  ],
+  "choices": [
+   "Pareto chart",
+   "Fishbone diagram",
+   "Scatter diagram",
+   "Burndown chart",
+   "Burnup chart",
+   "Decision tree",
+   "RACI chart"
+  ],
+  "ex": "Pareto charts rank causes, fishbone diagrams list causes, scatter diagrams show relationships, burndown and burnup charts show Agile progress, and decision trees compare options by EMV.",
+  "id": "PJ3-06"
+ },
+ {
+  "unit": 4,
+  "obj": "4.1",
+  "type": "match",
+  "title": "ESG factors",
+  "q": "Your sustainability committee asked you to classify project considerations. Match each item to the ESG factor it falls under.",
+  "items": [
+   [
+    "Recycling old laptops through a certified e-waste vendor",
+    "Environmental"
+   ],
+   [
+    "Choosing energy-efficient servers and cooling",
+    "Environmental"
+   ],
+   [
+    "Making the new website work with screen readers",
+    "Social"
+   ],
+   [
+    "Supporting staff whose jobs change after automation",
+    "Social"
+   ],
+   [
+    "Declining a gift from a vendor during bidding",
+    "Governance"
+   ],
+   [
+    "Reporting delays honestly to the steering committee",
+    "Governance"
+   ]
+  ],
+  "choices": [
+   "Environmental",
+   "Social",
+   "Governance"
+  ],
+  "ex": "Environmental factors cover energy and waste, social factors cover effects on people, and governance covers ethics, transparency, and oversight.",
+  "id": "PJ4-01"
+ },
+ {
+  "unit": 4,
+  "obj": "4.2",
+  "type": "match",
+  "title": "Compliance requirements",
+  "q": "Your project handles several kinds of data. Match each situation to the regulation or standard that MOST directly applies.",
+  "items": [
+   [
+    "An online store will accept credit card payments",
+    "PCI DSS"
+   ],
+   [
+    "A U.S. hospital portal stores patient treatment records",
+    "HIPAA"
+   ],
+   [
+    "A company collects personal data from customers in the EU",
+    "GDPR"
+   ],
+   [
+    "A public U.S. company upgrades its financial reporting system",
+    "SOX"
+   ],
+   [
+    "A company collects personal data from California residents",
+    "CCPA"
+   ]
+  ],
+  "choices": [
+   "PCI DSS",
+   "HIPAA",
+   "GDPR",
+   "SOX",
+   "CCPA",
+   "ISO 9001"
+  ],
+  "ex": "PCI DSS covers payment card data, HIPAA covers U.S. health data, GDPR covers EU personal data, SOX covers public company financial controls, and CCPA covers California residents' personal data.",
+  "id": "PJ4-02"
+ },
+ {
+  "unit": 4,
+  "obj": "4.3",
+  "type": "match",
+  "title": "Security controls",
+  "q": "You are reviewing the security plan for a new data center project. Match each control to its type.",
+  "items": [
+   [
+    "Badge readers on the server room door",
+    "Physical"
+   ],
+   [
+    "Security cameras and visitor escorts",
+    "Physical"
+   ],
+   [
+    "Password plus phone code to log in",
+    "Digital"
+   ],
+   [
+    "Encrypting backups and laptops",
+    "Digital"
+   ],
+   [
+    "Background checks for contractors",
+    "Operational"
+   ],
+   [
+    "Separating who requests and who approves payments",
+    "Operational"
+   ]
+  ],
+  "choices": [
+   "Physical",
+   "Digital",
+   "Operational"
+  ],
+  "ex": "Physical controls protect spaces and equipment, digital controls protect systems and data, and operational controls cover people and processes.",
+  "id": "PJ4-03"
+ },
+ {
+  "unit": 4,
+  "obj": "4.4",
+  "type": "order",
+  "title": "Deploying an infrastructure change",
+  "q": "Your team will upgrade the core switches in production. Put the operational change-control steps in order.",
+  "steps": [
+   "Submit the change request with impact and rollback plan",
+   "Test the change in a non-production environment",
+   "Obtain change advisory board approval",
+   "Notify affected users of the maintenance window",
+   "Implement the change during the maintenance window",
+   "Verify services and close the change record"
+  ],
+  "ex": "The change is requested with a rollback plan, tested, approved by the CAB, and announced. It is implemented in the approved window, then verified and closed.",
+  "id": "PJ4-04"
+ },
+ {
+  "unit": 4,
+  "obj": "4.5",
+  "type": "match",
+  "title": "Cloud models",
+  "q": "Your company is moving several systems to the cloud. Match each scenario to the cloud service or deployment model it describes.",
+  "items": [
+   [
+    "Rent virtual servers and manage your own operating systems",
+    "IaaS"
+   ],
+   [
+    "Developers deploy code on a managed runtime and database",
+    "PaaS"
+   ],
+   [
+    "Staff use a web-based email suite the provider fully manages",
+    "SaaS"
+   ],
+   [
+    "A bank's cloud environment is used only by the bank",
+    "Private cloud"
+   ],
+   [
+    "Sensitive data stays private while other workloads use a public provider",
+    "Hybrid cloud"
+   ]
+  ],
+  "choices": [
+   "IaaS",
+   "PaaS",
+   "SaaS",
+   "Private cloud",
+   "Hybrid cloud",
+   "Public cloud"
+  ],
+  "ex": "IaaS gives the most control, PaaS manages the platform, and SaaS delivers complete applications. A private cloud serves one organization, and a hybrid cloud combines private and public.",
+  "id": "PJ4-05"
+ }
+]
